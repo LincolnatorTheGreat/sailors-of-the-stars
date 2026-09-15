@@ -1,0 +1,36 @@
+---
+type: character
+name: Utsutsu
+group: Ship & Base AI
+aliases:
+  - Utsutsu
+  - Utsu-chan
+  - Magical Girl Utsutsu
+created: 2026-09-12
+modified: 2026-09-12
+tags:
+  - AI/Agent
+  - AI/Spaceplane
+  - Canon/Open
+---
+
+# Magical Girl Utsutsu
+
+**Address:** Magical Girl Utsutsu in full; **Utsu-chan** among friends. No -tan.  
+**Name:** 現 — waking life. Pair with Yume (夢).  
+**Vehicle:** One spaceplane of the same *type* as [[Brünnhild]] — tanker / ISR / high-endurance logistics. Not a second Bismarck. **Not a ship.** Spaceplanes do not get hull christenings. Only ASIs do.
+
+## What she is
+
+Smaller, more petite sidekick magical girl. Long-suffering straight man to [[Yume-tan]]'s antics. She minds the camp and the refuel while Yume slings rocks.
+
+Do not build her a parallel sitcom. She exists when *Yumebari* is in frame.
+
+## Open
+
+- Visual beyond petite magical-girl foil (do not copy Yume's wardrobe-malfunction engine onto her by default)
+- Whether she shares the mascot pool or has none of her own (mascots stay nameless either way)
+
+## Related
+
+- [[Yume-tan]] · [[Brünnhild]] · [[Aelindoriel]] · [[Yume-tan's Captain]] · [[AI Roster]]

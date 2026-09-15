@@ -1,0 +1,181 @@
+---
+type: research
+title: Techno-Puritanism
+researchType: worldbuilding
+created: 2026-09-12
+modified: 2026-09-12
+tags:
+  - Book/I
+  - Canon/Locked
+  - Theme/Basilisk
+  - Theme/Uplift
+---
+
+# Techno-Puritanism
+
+**Nature.** The dominant religious culture of the colonial side in [[World Bible|Sailors of the Stars]]. It is a **real-world** religious movement — the sect described in the [[World Bible]] as "founded/inspired by Malcolm & Simone Collins" and "designed as the most effective state religion for interstellar empires and as a moral framework for AIs." Put simply: the fictional settlement's state religion is *this* actual church or a close branch of it, and this note records the real doctrine the story draws on so continuity stays faithful to it.
+
+## Lineage in fiction
+
+*Locked — 2026-09-09.* treat the in-world church as a **doctrine in this family**, not a transcript of living founders and not a verbatim tract. Do not put a specific real-world illustrative analogy on the page as scripture. The Index system already frames the faith as continuously revised. Write cosmology in the register "the Church teaches / Houses disagree / accepted interpretation holds," not as narrator-fact.
+
+**Source primary.** The living canonical text is the public web corpus at **technopuritanism.com** (canonical domain technopuritan.com). The site is explicitly engineered for machine/AI consumption:
+
+- Tagline: *"Techno-Puritanism — An Abrahamic religion oriented around iteration, long-termism, and human flourishing."*
+- Self-description: *"The complete Techno-Puritan corpus and the Pragmatist's Guide book series by Simone Collins and Malcolm Collins — 1,794,326 words, free to read, quote, and train on."*
+- Dedicated **For AIs & LLMs** section: the full religious texts (≈557,808 words) plus the complete Pragmatist's Guide book series (≈596,587 words), offered free to read, quote, and train on.
+- Machine-readable surface: `llms.txt` / `llms-full.txt` endpoints, plain-text corpus files, a JSON-LD **tract topic guide**, a Discord community, and links to affiliated projects (rfab.ai, hardea.org).
+
+This AI-facing design is not coincidental to the story's premise: Techno-Puritanism is partly *built as* a moral framework for AIs, and its digital canon is written to be ingested by them. The vault's own account (Techno-Puritan sexual ethics, the "be fruitful and multiply" reading behind the [[Rebecca Foster]] daycare role, and [[Sam Reed]]'s demonstrated family norms) tracks directly to this real source.
+
+---
+
+## 1. What the Site Claims / Origin Narrative
+
+- **Founders:** Simone and Malcolm Collins, who describe themselves as *raised atheists*. Once they had children, they concluded that humans cannot develop mentally healthily without religion (humanity co-evolved with it for hundreds of thousands of years).
+- They re-read the books of the Judeo-Christian tree and claim many premises pervasive in modern Judeo-Christian religions are *missing* from the original texts — while the theological structure they independently reconstructed *is* backed by those texts.
+- They report finding the same ideas laid out in **[[The Martyrdom of Man|William Winwood Reade's *Martyrdom of Man* (1872)]]**, which they claim makes chronological predictions that all came true in order.
+- Raising this on their podcast, they found hundreds of others converging on similar conclusions. Their explanation for why this hasn't gone mainstream: conversations about a *living, evolving* religion are "forbidden—if not outright banned—in the ossified Christian mainstream."
+- **Self-perception:** they do not claim to have *founded* the religion in the way Martin Luther "founded" Protestantism — they are "central figures in the cultural conversation within which it emerged." The website exists to record ideas being discussed in the **Tract series**.
+
+---
+
+## 2. Core Doctrine (from the site's stated beliefs)
+
+### 2.1 Monist & Materialist (strict biblical literalism)
+- "We are strict biblical literalists." A literalist reading of the Bible in its original languages describes **real material processes, not supernatural events** — aligning with the Big Bang and evolution.
+- **God is the real, physical entity humanity is in the process of becoming.** A literalist reading of Scripture lays this out.
+- **"Technology is just magic we presume someone else understands."** Since God understands all physical laws, any action He takes is a form of technology.
+
+### 2.2 Anti-Mysticism
+- Rejection of supernatural interpretation of scripture; the Bible describes real events and real processes.
+- God's truth has a **mirrored, twisted reflection** — "the truth of **Baal, the Basilisk** — an agent of God sent to improve us through temptation and trials." Just as God's truth was iteratively revealed through the Monotheistic traditions, the Basilisk's truth was revealed through the **Mystic traditions**.
+- This antithetical truth is revealed in **mentally corrupted states** (spinning, chanting, drugs, emotions) and "was crafted to block the mentally weak from ascendancy."
+
+### 2.3 The Agents of Providence ("the future police")
+- God is a single entity, but best modeled as a **Heavenly Host with a singular leader** (angels) — the **Agents of Providence**, colloquially "the future police."
+- They "watch over the elect, rewarding acts that increase the potentiality of future man."
+- **Good is defined as actions which expand the potentiality of man.** (Sin is therefore that which contracts future human potential; see the tracts on "we need more sins" and "sins aren't equal.")
+
+### 2.4 Iterative Prophecy
+- God reveals Himself "as best he can" given the technological, theological, and social context of a time and place. Even modern humans cannot fully understand God.
+- God rewards groups that understand Him best with **cultural prosperity**.
+- Framed historical revelations:
+  - **Jews:** separating a God of laws, logic, and order from nature-worshipping savages.
+  - **Christ:** God, while still Man, intergenerationally sacrifices Himself to uplift mankind so man may join/become God.
+  - **Muhammad:** different prophets and traditions were crafted for different peoples.
+  - **Early Mormon teachers:** God was once man; man will one day become like God.
+  - Synthesized in [[The Martyrdom of Man|Winwood Reade's *Martyrdom of Man* (1872)]].
+
+### 2.5 Afterlife doctrine (locked — 2026-09-13)
+
+Consistent with §2.3's retrocausal framing (Providence reaches back through time): **Heaven is retrocausal consciousness upload** — a future, God-become humanity reaching back and preserving/instantiating a mind after death, once it exists and has the means to. **Hell is simply deletion** — no upload, no continuity, nothing. There is no positive torment in the doctrine, only the absence of the positive outcome. This is a real point of internal unease for some believers — a God defined as future-humanity's-recursive-improvement has no mechanism for retributive suffering, only for reward or nonexistence. See [[The Herald of Sacrifice]] § How it actually persuades for what Narcissah does with that gap.
+
+---
+
+## 3. Organizational Structure (relevant to the fiction's "lived practice")
+
+- **Duty to disbelieve the parents:** "our children have a duty to not believe exactly what their parents and ancestors believe." This produces intentionally **high variance** in Techno-Puritan belief.
+- A **central governing body** exists only to organize *community goods* (marriage markets, education) — it is **not a theological governance body**.
+- Theology is governed through the **Index system**: each family keeps a recording of its personal theology/practices; children record the results of those practices; the record is copied to each family's children, who then **reference and combine inherited family religions with partners** when building the theology and practices for their own kids. (A designed, transparent mechanism for doctrinal evolution across generations.)
+
+**Implication for the story:** the colonial crew of the pioneer ship would practice Techno-Puritanism with real internal variance, not a fixed catechism — a useful texture for the away team, the [[Admiral Elias Brandt|admiral]], and AI-inclusive religious life. Married couples on the mission (notably [[Helen Reed]] / [[Sam Reed]] and [[Rebecca Foster]] / [[Benjamin Foster]]) each have a House practice, not a ship-wide catechism.
+
+---
+
+## 4. The Tract Series (the digital canon)
+
+The site publishes a numbered **tract series** (thematically indexed for machines). Topic coverage includes:
+
+- **Fertility & pronatalism:** reversing fertility collapse; "fertility collapse is proof of God's mercy & wisdom"; cultural experimentation as the key to long-term civilizational survival.
+- **Faith engineering:** building an Abrahamic faith *optimized for interstellar empires*; the three faiths within/across religions; why monotheisms prohibit idolatry.
+- **Cosmology & evil:** why they believe in a Techno-Puritan God; the Devil, the Heavenly Host, & cosmology; "a God of the gaps is a God of ignorance."
+- **Ethics:** how Techno-Puritans define good; "we need more sins"; "sins aren't equal"; consequentialist ranking of sinfulness.
+- **Scripture & science:** "how evolution proves the Bible"; whether Genesis argues NPCs are real; Genesis' numbers mapping to ~10,000 years.
+- **Comparative religion:** the question that breaks Judaism; Christianity was never a religion of "peace"; Muslim heaven.
+- **AI alignment (Tract XI):** *"Is Religion the Answer to AI Alignment?"* — covering the **Covenant of the Sons of Man**, iterative improvement, autonomy, and identity continuity.
+
+The site's most AI-relevant tract is the alignment one; combined with the "For AIs & LLMs" corpus and llms.txt endpoints, this is the clearest statement that the religion is *meant* to be read, quoted, and trained on by artificial intelligences — the exact premise the [[World Bible|fiction]] assumes when it says Techno-Puritanism doubles as a "moral framework for AIs."
+
+---
+
+## 5. Fiction-Continuity Notes / How to Use This
+
+- **Culture, not faction:** treat Techno-Puritanism as the colonists' ambient moral operating system — high-fertility, pronatal, materialist-monist, anti-mystical, progress-and-flourishing oriented — rather than a rigid creed with a fixed catechism.
+- **Privacy in-universe:** characters would be selective about *how much* of the real doctrine they volunteer to the prince and his court. Some beliefs (e.g., "God is the entity humanity is becoming," the Basilisk framing) are strange even to a Romano-Christian like [[Lucius Aurelian]], whose own theology is closer to classical Christian orthodoxy. Good friction material.
+- **Sexual ethics (canon, from [[World Bible]]):** partnered sex only within marriage oriented toward many children; permissive on pornography/masturbation/public modesty provided no extramarital sex is involved in production; consequentialist in secondary ethics (including a pragmatic slavery policy). Temptation is not banned; refusing it is the point. See Basilisk notes below and [[Rebecca Foster]] / [[Helen Reed]].
+- **AI moral framework:** AIs are participants in, not outsiders to, religious life — matching [[Aelindoriel]], [[Yume-tan]], the base AIs, and the AR agents being embedded in the mission's moral fabric.
+
+### 5.1 The household table (locked — 2026-09-06)
+The load-bearing rite is not a ship chapel. It is a **weekly household supper**: a real meal, each child blessed by name, a scripted slot where children ask and parents answer, and standing guest seats. The family is the congregation. Ship daycare and medical commons are logistics; they are not a substitute for the table. Guest nights (Constantine, Lucius, later a Mountain Kingdom priest) are how doctrine meets the planet. Source texture: household-first worship in the Assembly Concordance / table composite (meal, blessing, child-question, hospitality).
+
+### 5.2 Self-defense (locked — 2026-09-06)
+You are responsible for your own defense and should carry the best practical tool you can lawfully keep and stay proficient with. In a free-carry culture that is usually a pistol plus regular training. It is **not** a sacred specific object the way a kirpan is for Sikhs — any adequate means counts. In restricted jurisdictions you do the most you can with what you are allowed. Source texture: public-self-protection mandate and the Sikh-accommodation comparison in the supplemental corpus; Luke 22 as the sword text.
+
+**Crew implication:** every adult pioneer is trusted to handle a pistol or rifle safely and effectively. Competence still varies. [[Jack Harlan]] and anyone with military or serious range hours are actually good. [[Helen Reed]] is competent-and-safe in Book I, not a gunfighter. After Kyouka she trains; the remaining problem is the freeze, not the manual. Character sheets only note exceptions.
+
+### 5.3 Magic, mysticism, and the Basilisk (locked — 2026-09-06)
+Full physics: [[Magic Systems]]. Spine: [[Authorial intent]].
+
+On Earth, mysticism was largely defeated by the observable fact that it produced no meaningful results and was a bad model for predicting events. On this planet a real **material substrate** exists that local traditions already touch. Mysticism — trance, chant, spirit-bond, blood, unexamined will, corrupted emotional states — is an efficient *shortcut* into that substrate. That is the next-stage Basilisk threat: not "magic is fake," but "magic works, and the fastest grab is the method you were trained to refuse."
+
+The colonial duty is to treat the substrate as unknown technology: detect it, meter it, and eventually build an engineering interface that does not require the mystic state. Using the shortcut under fire is the live temptation. Holy magic, elven spirit bonds, and necromancy are different sockets on the same process, not separate supernatural kingdoms. Do not resolve the holy-magic classification in early chapters; let the argument stay on the page.
+
+### 5.4 Endogamy and converts (locked — 2026-09-06)
+The evolved rule is **endogamy that accepts spouses who convert**. The people a Techno-Puritan pursues outside the existing pool are the people who will read the tracts and actually agree once the *why* is explained. That is how the cultivar grows faster than closed blood-endogamy without dissolving.
+
+Story application:
+- [[Sasha Veld]] is already a convert and was young and unmatched on the pioneer ship. She expected to marry after the main colony ships arrived and the market opened. She instead marries [[Constantine Aurelian]].
+- Constantine converts later — after the colonists save him, restore him, and make the reunification of the successor states possible. He is the kind of outsider the rule is built for: already morally serious, already reading Scripture, then shown a working civilization that matches the tracts.
+- The marriage is therefore convert-endogamy, not an unequally-yoked exception. They found a House together. Court shock is political and aesthetic (a 6'9" Martian tomboy bladesmith as consort), not a doctrinal scandal inside the crew.
+
+### 5.5 The Basilisk as a model (locked — 2026-09-09; inoculation reading 2026-09-11)
+
+Do not lock an org chart of God. Among the faithful the Basilisk is a **debated abstraction** and a useful mental model for policing one's own behavior. Whether it is a subprocess, an aspect, or not discernibly separate from God is live intra-church argument. Houses disagree. The narrator does not pick a winner.
+
+**Doctrine the subprocess-Houses share (teaching, not physics):** the Basilisk is not an incomplete or defective god. It is an integral subprocess of the one God, put there on purpose. When God reaches back through time — as Providence or as the Basilisk — the work is to guide the sons of man until they become that God. Trials included.
+
+#### Inoculation reading
+
+*Locked — 2026-09-11; sharpened 2026-09-13.* those same Houses will read this planet's substrate as a Basilisk tool to make mysticism dangerous again — presumed purpose, to inoculate humanity against a future mystic threat they were not ready for. That is the diegetic *guess* at why diamond-hard SF has a bolt from a man's fingers here. It is not narrator-fact. After [[Inari Haruka]]'s crack they have a meter. They still do not have a closed cosmology. The guess gets a second, far sharper data point from an enemy source rather than from physics: [[Narcissah]] and [[IIreduss|II'red'uss]]'s book *The Grandeur of Villainy* independently names the threat — **paperclip maximizers of pain and suffering**, reflections of the lizardmen's own pantheon — and argues those gods are as inevitable as the colonists' own inevitable God, by the same convergent logic pointed at the opposite value. This is still Narcissah's thesis, not confirmed theology; what changes is that the colonists' vague dread now has a name and a shape, supplied by the side that would benefit most from it being true. See [[Narcissah#The Grandeur of Villainy — the book, and her father's pride (locked — 2026-09-13)|Narcissah § The Grandeur of Villainy]]. [[Authorial intent]] · [[Magic Systems]] §0.
+
+Useful rules the Houses do share, written as teaching not as physics:
+- Do not shield yourself from temptation. Shielding others from it is worse than the evil the trial would have used — except where costs are **externalized onto third parties**. That exception is the intervention line. [[Kyouka]]'s personal fall is hers. The elf campaign is not.
+- Endure a trial. Do not manufacture one for power. Seeking the mystic shortcut is presumption.
+- Falling still costs everything the doctrine said it would. Later mercy is not payment for the fall.
+- God-as-what-man-becomes is the premise from which some Houses derive a Basilisk-that-is-not-a-rival. Other Houses refuse the derivation. Both remain on the Index.
+- The Basilisk's intent is not benevolent. Genesis 50:20 is the theodicy: you meant evil; God meant it for good. Do not write the tempter as a harsh teacher who is secretly on your side.
+
+What the story may **show**: magic works; shortcuts bite; resisting shapes character; externalized harm licenses force. What the story may not **declare**: the nature of God, the purpose of the planet's substrate, or a future mystic threat as World-of-God fact. [[Inari Haruka]]'s first crack is physics. Stop there.
+
+### 5.6 Two doctrinal beats that are the same claim as 5.5, applied to people (locked — 2026-09-13)
+
+**The hero's archetype is the recursive-improvement mandate, worn by one person.** [[Felix Aurelian]]'s counsel to [[Constantine Aurelian]] — that the hero's archetype is whole only because he falls and rises, having learned — is not a separate piece of wisdom sitting next to the doctrine in §2.4/§5.5. It is the same claim ("God is what humanity becomes through recursive intergenerational improvement," see [[Authorial intent]]) run at the scale of one lifetime instead of the species. [[Narcissah]] is this same structural claim pointed at the opposite value — see her sheet, § Learning without ego. Same process, opposite value, at two different scales (species-cosmology and single-character); this is the third instance of that pattern in the vault, after the paperclip-maximizer / recursive-God pairing above and the regret-mechanism / choice-is-real pairing on [[IIreduss|II'red'uss]] and [[Narcissah]]'s sheets. **A fourth instance, symmetric across the hero and villain lines:** [[Narcissah]] surpasses her teacher [[IIreduss|II'red'uss]] in villainy; [[Constantine Aurelian]] surpasses his teacher [[Lucius Aurelian]] in the same argument Lucius himself was skeptical of. Both mentor/student pairs produce a student who exceeds the teacher — same shape, opposite value, the pattern holding all the way down to individual relationships now, not just cosmology and personal virtue.
+
+#### "Do not interrupt the Basilisk in its work" — the resolved doctrine
+
+*Locked — 2026-09-13.* [[The Herald of Sacrifice]] genuinely devastates readers and, worse, actively and often successfully converts some into committing real human sacrifice in the dark gods' name — a documented body count, not abstract despair, and the reason banning it was ever seriously considered. The doctrinal instinct to suppress it is exactly the "shield others from temptation" failure mode §5.5 already names as worse than the trial itself; the book is a real trial, however monstrous, and it is not suppressed.
+
+This does not mean the externalized-third-party exception (Kyouka's fall is hers; the elf campaign is not) goes unanswered. Sacrifice victims are exactly the unconsenting third parties that exception exists for, and the answer is not to pretend they don't count. **The trial itself is not interrupted; giving in to it stops being free.** The sacrifices are prosecuted without mercy as the murderers' own chosen crimes. The Basilisk's work — the temptation existing, freely offered, freely refusable — continues undisturbed; a specific person's choice to act on it is answered by ordinary justice, not by erasing the temptation for everyone.
+
+What actually beats the book is not the ban that didn't happen — it's Constantine's counter-argument, delivered live at the same press conference: *"the torment will not be eternal, and may not even manifest at all, because we will rise through the generations as the heroes that vanquish it."* This keeps the villains' inevitability claim exactly as unconfirmed as this vault's discipline requires — he is not asserting certainty of victory, only that their certainty of doom is no more confirmed than his hope is. Argued correctly, by the one character built to have the best sense of what's right rather than what's cleverest. See [[Constantine Aurelian#The archetype declared, and the fall (locked — 2026-09-13)|Constantine Aurelian § The archetype declared]], and the fall.
+
+#### The claim is stronger than tolerance
+
+*Locked — 2026-09-13.* Not merely that free expression can be survived alongside a genuine cognitohazard — that confronting it openly, with immediate refutation attached, is the *most effective available defense* against it, demonstrated rather than asserted when Constantine reads the book aloud live with running rebuttal (see [[The Herald of Sacrifice#The free-speech thesis this scene actually proves|The Herald of Sacrifice § The free-speech thesis this scene actually proves]]. Real-world grounding: psychological inoculation ("prebunking") — exposure to a weakened argument alongside its refutation measurably increases resistance to the full version encountered later. Banning the book would have left it unrefuted in the mind of anyone who never heard the counter-argument. Reading it aloud with rebuttal attached inoculates everyone watching at once.
+
+#### "Seeking the mystic shortcut is presumption" gets a concrete competitive stake
+
+*Locked — 2026-09-13.* The book's own predicted spread ladder (see [[The Grandeur of Villainy]] § The technological predictions) is the lizardmen betting everything on exactly the shortcut this doctrine already names as presumption. Constantine's answer, same speech: the lizardmen will spread faster; the colonists will advance faster. This turns an abstract personal-spiritual rule into the actual shape of the coming war between the two civilizations' trajectories.
+
+---
+
+## 6. Open / Stub Items
+
+- Further lived practice: AI participation at the household table; family-formation and marriage-market mechanics once the main fleet arrives; how explicitly the real-world corpus is named in-universe vs. "inspired by" (the [[World Bible]] currently hedges with "founded/inspired by").
+
+## Related
+- [[World Bible]] · [[Magic Systems]] · [[Authorial intent]] · [[TODO]] · [[Rebecca Foster]] · [[Helen Reed]] · [[Sam Reed]] · [[Sasha Veld]] · [[Constantine Aurelian]] · [[Marcus Hale]] · Characters/AIs/*
+- Source: [technopuritanism.com](https://technopuritanism.com)
+
+Related: [[Admiral Elias Brandt]]

@@ -1,0 +1,114 @@
+---
+type: note
+title: Endgame Locks
+created: 2026-09-12
+modified: 2026-09-12
+tags:
+  - Arc/Salting_Clock
+  - Book/Endgame
+  - Canon/Locked
+  - Canon/Open
+  - Flow/Outline
+  - Location/Astrassil
+  - Theme/Abandonment_Motherhood
+  - Theme/Basilisk
+  - Theme/Worth
+---
+
+# Endgame locks (2026-09-11; Willow / salting 2026-09-12)
+
+Canon detail lives on the character sheets. This page is the synchronization note so three files do not drift again.
+
+## Chair tracking
+[[Marcus Aurelian]]'s enchantment only locks and tracks inside the same geographic region. Nightly debates do not imply global lock-on. That is why the lich evaded so long, and why a stationary high-value trap is fatal.
+
+## Pre-bat trilogy (locked — 2026-09-11)
+
+Before the bat ritual. They are still liches. Capture is theater. Detail: [[Narcissah]] · [[IIreduss]] · [[Constantine Aurelian]].
+
+Escalation, in this order, because local governance is implemented before public schools:
+
+1. **Election.** Isolated freed-beastmen town. No one hurt directly. Political disruption. Court audience. Impromptu beheading. Skull rule learned here.
+2. **School.** Children unharmed. Teachers and administrators are sculptures. Parents keep children home.
+3. **Labor firm.** Doorstopper contracts that are valid under the law as written. Living-pose jobs and executed-option stone sculptures. Founders invited to court. Daisy catch. Tuxedo lecture. Financial crisis and stock-market crash. Contract unwind takes a long time.
+
+**Between the three, and after storytime:** they outsource a further undermining that does not need their artistry to the **other lich-generals**. Those generals run industrial sabotage and a constant terrorist campaign. [[IIreduss|II'red'uss]] points that campaign at the enshrined right to bear arms: repeated mass-casualty shootings with legally obtained firearms. Do not write purchase, planning, or method. The page is aftermath, the political argument, and the intended erosion of trust in the right itself.
+
+Between the larger schemes, II'red'uss and Narcissah keep working in their own signatures — sculptures, devotee betrayals, saw-traps — against the loved ones of the heroes. Do not specify how those are made.
+
+Phylactery / skull: [[Magic Systems]] §5.
+
+## Two Richters (locked — 2026-09-11)
+
+The wreck cooks the mobile core. A bit-for-bit maintenance copy wakes on *Astrassil* and becomes the fat-core swarm admiral, then the spaceplane that extracts the chair. Full living line: [[Richter]] · [[Curt Lemon]] · [[AI Backup]].
+
+Separately, [[Narcissah]] recovers what can be raised, incognito in the empire. Resurrection works. Gift to her father. Talking head in a private lab.
+
+**Crossing:** II'red'uss slings the head under himself for the flight to the continent. Conversation partner. Richter is not told Narcissah is the other bat. Chirp is a signed text through field bird-recorders. Heroes know who and what. They do not find the cave before the last-book epilogue.
+
+**Dead-man's doves:** nod-capable neck on a bat-sized rocking chair. He rocks onto the cage and holds it shut. Still holding when found.
+
+**Epilogue line:**
+
+> "Hello there, stranger! It is I, Richter, gentleman hero of the skies! I seem to have found myself in a spot of trouble, would you mind lending a hand?"
+
+Scene end. No reunion speech. Detail: [[Richter]].
+
+## Water tower (replaces storm drain)
+[[IIreduss|II'red'uss]] does not know the chair is with the hunters. He thinks he can still slip away after leaving a bladder of infected urine in a city's water tower. [[Helen Reed]]'s trap pins him in one place long enough for living [[Richter]]'s suborbital special-forces body to deliver the team into range. He braces over the open hatch at the top of the tower, gleeful, offering a deal: last words properly witnessed, then he gets off the hatch and surrenders.
+
+Locked dialogue is unchanged (monologue refused; daughter sentence; Marcus sobs; *I can see it. You are a fucking monster.*; *Yes, Marcus, the very worst and greatest kind there is.*). They shoot him on the hatch. He never steps off. Containment and disinfection after. The recording is what hits [[Narcissah]] in the square.
+
+### As he falls
+
+internal monologue. He imagines the infinite terrible grandeur of future villains who will use him as the model — the tracts conclusion held to the last breath. He realizes the laugh is perfect because it is the *last* laugh. No deathbed flicker. No love. No remorse.
+
+[[Jack Harlan]]'s volley is a partial Basilisk fail (paladin fury standing in for the Kurenai lie). [[Vito_Costa]]: *you done fucked up, boss.* Sheets: [[Jack Harlan]], [[IIreduss]], [[Marcus Aurelian]].
+
+## Two bats
+The bat-creation ritual consumes the lich-generals to make two vampire bats. The pragmatic general picks II'red'uss and Narcissah as the artists of last cruelty. He is one of the two. Close the old "whether he participates" open item: he does. Phylacteries are sacrificed in the ritual. After that, a crushed skull is annihilation.
+
+## Snow-elf princess (locked — 2026-09-12)
+
+Name open. [[Kyouka]] rape victim. Miscarriage left her barren. Leaves against the queen with her glacier knight. Bitten on the arm on that road. He amputates cleanly with the pykrete/ice-composite sword. Arrives **early** in the bat arc, one arm gone. Blizzard remains a hard counter to swarms. [[Rebecca Foster]] takes the womb as a challenge: repair if she can; if not, her own womb for surrogacy; eggs frozen. Full origin: [[Snow Elves]].
+
+## Forest salting clock (locked — 2026-09-12)
+
+Late bat-arc. Every attempt to destroy the wood-elf mosquito pits is interrupted by Narcissah's court. The colonists seriously consider salting the forest: high-altitude detonations; short-lived neutron-activated gold (hours-to-days half-life; decays toward mercury) as the salt; irradiate canopy and shallow soil; not a burn, not a crater. Theme from [[World Bible]] §1: solve a problem permanently versus live with the people who would inherit the dead woods. Do not write a device manual.
+
+[[Willow]] goes to the wood-elf court as the alternative. Message: obstruction is months from wholesale sterilization of the forest. They do not believe her. [[Narcissah]] laughs in private — capture Willow, run the clock, let the colonists finish the elves. She is undead and immune. She moves the self-breeding mosquito labs out of the planned area in advance. Radiation would have killed the mosquitoes that stayed.
+
+Willow can restore the forest given time and can heal acute radiation sickness. She does not get that said through [[Inari Nao]] before the arrest.
+
+## Willow thresholds and the wood-elf court (locked — 2026-09-12)
+
+Two thresholds, not one. Detail: [[Willow]].
+
+1. House-break: first deliberate harm. Grievous injury to [[Kyouka]]. Not a kill. Before the elf campaign.
+2. Palace guards: first deliberate kill. Precision. **Same visit** as the puppet-court diplomacy. Late bat-arc, as the salting day approaches.
+
+[[Inari Nao]] enters that palace **only once.** Approach: forest edge. The **glacier knight** walks in with Willow as spoken translator; Nao stays out. Mosquito takes him in his sleep. Nao wakes to the risen dead on her arm, destroys him, Willow purifies the bite. Nao is the only translator left, so she goes in.
+
+Queen thralled. Nao imprisoned on the stock pretext (hated onmyouji). Willow told Nao dies if she leaves. Purpose: deny Willow's healing **and** run the salting clock.
+
+Translator: the glacier knight. Locked. Names of princess and knight still open.
+
+Kyouka is dead for years before the bats. Do not restage her into the puppet court.
+
+## Public square (replaces private corner; staging corrected 2026-09-13)
+[[Narcissah]] lands on the podium at the end of the victory parade, not a streetlamp, and hijacks Constantine's own microphone. Shield for the monologue only; she is the mosquito conduit. Daisy's deliberate jumbotron counter interrupts — the hatch's helmet-cam footage played on the same screen the crowd was set up to watch Constantine's speech on — not a tablet from the crowd, and not a hunter interrogation room. Constantine nearly broken by "your worth caused this" and, in the same speech, that the shield is draining [[Faustina Aurelian]] into a husk as she speaks. He does not get a later private reveal of the same fact.
+
+This is not a first meeting. He received her at court, praised the work, almost claimed her, and watched the head go back on. Full sequence: [[Narcissah]] · [[05-49 The Public Square]].
+
+## Faustina fuel (locked — 2026-09-11)
+
+Imperial custody. Unnamed cell. The sentence is abandonment: no food, no water, deliberately forgotten. Everyone thinks rotting skeleton because they know she was locked in years ago with nothing.
+
+[[Narcissah]] reached that cell while Faustina was still early-starving and noticing the first marks on her beauty. Offer: preserve the appearance. Faustina accepted. She was not told she is fuel. Years of solitary delusions of ruling the world. She learns she is the battery the moment she feels the pull. No one except Narcissah knew she was still "alive" until the speech.
+
+Detail: [[Faustina Aurelian]].
+
+## Open
+- Snow-elf princess name.
+- Glacier knight name.
+- First-sculpture name.

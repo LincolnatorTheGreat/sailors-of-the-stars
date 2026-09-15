@@ -1,0 +1,38 @@
+---
+type: scene
+title: Metrology Before Machines
+sequence: 11
+act: 1
+chapter: 1
+status: idea
+pov: ""
+synopsis: Sasha is how Lucius understands the deepest civilizational difference. Marcus can lecture industrialization. She cannot stop doing recursive tooling i…
+characters:
+  - "[[Sasha Veld]]"
+location: ""
+notesFile: StoryLine/Sailors of the Stars/SceneNotes/Metrology Before Machines - Notes.md
+created: 2026-09-12
+modified: 2026-09-15
+sourceNote: "[[Sasha Veld]]"
+wordcount: 242
+---
+
+> [!NOTE] Beat notes — moved here from [[Sasha Veld#Book I teaching (locked — 2026-09-07)|Sasha Veld § Book I teaching]] (locked — 2026-09-07)
+> This is locked canon, not prose. Draft the scene below the rule; keep
+> the locks intact or update the codex entry to match.
+
+Sasha is how Lucius understands the deepest civilizational difference. Marcus can lecture industrialization. She cannot stop *doing* recursive tooling in front of him. Full contact frame: [[Book I Contact]].
+
+**Metrology before machines.** First products from scarce colonial machine-time are measurement infrastructure, not lathes. Whitworth three-plate scraping. The line she actually says: *this flat slab of iron is the foundation our mechanical wonders grow from.* Gauge blocks. Micrometers. GD&T so a file and chisel can hold the errors that matter.
+
+**The demo is bins, not a pair.** Twenty shafts from several shops. Twenty mates from other shops. No fitting during manufacture. A skeptical master picks at random. They fit. He picks again. Every acceptable A mates with every acceptable B. Two fitted parts is craft. Two bins is a manufacturing system.
+
+**Relay computer.** After a short primer on binary and logic, she builds a telegraph-relay machine Lucius can watch click. Principle is almost disappointing. Then: how many switches are in that fingernail.
+
+**Photography before the fab.** Glass-plate / film he can stand in the darkroom for. Photographic reduction. Microdot. Then logic diagrams mapped onto a 3D die, zoom to actual scale, chip in his palm. Only then the fab.
+
+Do not stack these three lessons as consecutive chapters.
+
+---
+
+## Draft

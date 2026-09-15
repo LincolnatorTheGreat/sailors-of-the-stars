@@ -1,0 +1,90 @@
+---
+type: note
+title: Characters — Index
+tags:
+  - Arc/Lucius_Realization
+  - Book/I
+  - Book/II
+  - Canon/Locked
+  - Flow/Index
+  - Location/Astrassil
+---
+
+# Characters
+
+Master index of all character notes. Obsidian wikilinks throughout.
+
+## Colonial – Away Team
+→ [[Away Team]]
+
+- [[Marcus Hale]] — Historian / classicist / theoretical physicist / official chronicler
+- [[Jack Harlan]] — Security veteran / field trauma medic (eventual: [[Tetsuyama Kurenai]]); stops [[Kyouka]]'s attempt on Helen; leads the endgame hunter team that carries the chair
+- [[Helen Reed]] — Doctor / botanist; Book II target of [[Kyouka]]
+- [[Sam Reed]] — Helen’s husband (off-page)
+- [[Sasha Veld]] — Engineer / bladesmith (Martian; eventual partner of [[Constantine Aurelian]]; Q for the Nursemaids in Book II)
+
+## Colonial – Command
+- [[Admiral Elias Brandt]] — Veteran flag officer; fleet command; widower; steadfast against [[Inari Tamamo]] (locked: Elias Brandt)
+- [[Second Pioneer Admiral]] — Industrial / systems type (name open)
+
+## Colonial – Ship & Base AIs
+→ [[AI Roster]]
+
+- [[Aelindoriel]] — Main Pioneer Ship *Astrassil* (crew nickname: Dori)
+- [[Yume-tan]] — System runabout (*Yumebari*); CNT tether rocket; belt / off-world industrial setup
+- [[Jīnshū]] — Moon base / industrial AI (locked: Jīnshū)
+- [[Mimir]] — Mining base / mining AI (locked: Mimir)
+- [[Brünnhild]] — Away-team spaceplane (Bismarck archetype)
+- [[Richter]] — Away-team VTOL
+- [[Taillights]] — Away-team truck (Stig-successor)
+
+## Colonial – AR Agents
+- [[Daisy]] → [[Constantine Aurelian]]
+- [[Minerva Quill]] → [[Marcus Hale]]
+- [[Vito_Costa]] → [[Jack Harlan]]
+- [[Montague Hargreaves]] → [[Helen Reed]]
+- [[Vespera]] → [[Sasha Veld]]
+- [[Gregorius]] → [[Lucius Aurelian]]
+
+## Locals – Aurelian Line & Household
+- [[Constantine Aurelian]] — Heir of [[House Aurelian]]; eventual Sasha’s husband; convert; only son of Felix
+- [[Felix Aurelian]] — Figurehead emperor; father of Constantine; brother of Lucius; cowardly (not stupid); redemptive abdication; later raises the nameless girl and marries Ruth
+- [[Faustina Aurelian]] — Current Empress; witch; planted Scripture as bait; wants succubus god-empresshood
+- [[Lucius Aurelian]] — Paternal uncle; country-seat host; realization arc (terror ladder)
+- [[Augustinian Aurelius]] — Historical figure; brother whose conversion shattered the empire
+- [[Marcus Aurelian]] — Younger brother of the converting heir; eternal captive “rocking chair” of [[IIreduss|II'red'uss]]; father of [[Narcissah]]
+- [[Caesar Aurelian]] — Supporting figure of the line
+- [[Ruth the Maid]] — Wet nurse; [[Aurelian Secret Society]] operative; refused to confiscate the planted book (locked: Ruth)
+- Constantine's two full sisters — names open
+- Nameless girl — Kyouka × Felix; never named; ~7–8 at rescue; adopted by Felix and Ruth
+- [[Court Spymaster]] — Ordered the assassination (name open)
+
+## Locals – Eastern Kitsune Empire
+- [[Inari Tamamo]] — The Empress; hedonist; mother of [[Kyouka]] and [[Inari Haruka]]; grandmother who visits the nameless girl
+- [[Inari Haruka]] — Princess; ambassador after the adoption report; scientific curiosity; not firstborn
+- [[Tetsuyama Kurenai]] — Hybrid oni samurai guard to Haruka; clan inherits the ruined general; eventual romance with [[Jack Harlan]]
+
+## Locals – Witch layer
+- [[Tullia]] — Favorite succubus of Kyouka; stallion; backstage courts
+
+## Antagonists
+- [[IIreduss|II'red'uss]] — Eccentric lich-general; artist of eternal agony ([[Lizardmen]])
+- [[Narcissah]] — Human lich; daughter of [[Marcus Aurelian]]; protégé of II'red'uss
+- [[Kyouka]] — First succubus; Tamamo's nameless first child; Book II threat to Helen
+- [[Faustina Aurelian]] — also listed under household; Book II court antagonist
+
+## Colonial – Shipboard
+- [[Rebecca Foster]] — Shipboard ob/gyn / daycare lead; bunny-eared; fertility-goddess (locked: Rebecca Foster)
+- [[Benjamin Foster]] — Security operator; First proper husband of Rebecca; shares her pregnancy fetish (locked: Benjamin Foster)
+
+## Factions
+- [[House Aurelian]]
+- [[Aurelian Secret Society]]
+- [[Lizardmen]]
+- [[Kitsune Empire]]
+
+## Master Reference
+- [[World Bible]]
+- [[Plot Outline]]
+
+Related: [[Away team]]

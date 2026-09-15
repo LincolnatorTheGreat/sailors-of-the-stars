@@ -1,0 +1,68 @@
+---
+type: character
+name: Daisy
+group: Ship & Base AI
+aliases:
+  - Daisy
+image: StoryLine/Sailors of the Stars/Images/daisy_mischievous.jpg
+created: 2026-09-12
+modified: 2026-09-12
+tags:
+  - AI/Agent
+  - Canon/Locked
+---
+
+# Daisy
+
+**Role:** Local AR Agent for [[Constantine Aurelian]]  
+**Type:** Local agent core in a pocket tablet that talks to the glasses  
+**Presentation Style:** 3D animated / Zootopia-adjacent (Judy Hopps style)
+
+## Overview
+Daisy is the personal AR agent provided to [[Constantine Aurelian]] when he receives AR glasses. She is a brown rabbit with a strongly mischievous, teasing, and acerbic personality. She is an enthusiastic shipper (particularly of Constantine and [[Sasha Veld]]) and is highly observant of body language and social dynamics.
+
+## Hardware (locked — 2026-09-11)
+
+She lives in the smartphone / pocket-sized tablet that connects to the glasses. Not in the frames. Losing the frames does not kill her if the tablet is intact.
+
+Nightly high-bandwidth radio backup to the nearest ASI core. Local-agent cores can be minted; stockpile exists; fab time is expensive, so only crew and load-bearing locals get them. Constantine qualifies. Doctrine: [[AI Backup]].
+
+## Visual Description
+- Anthropomorphic brown rabbit in the general style of Judy Hopps
+- Warm brown fur
+- White belly and white underside of the tail
+- Fully covered by fur; wears nothing
+- Only a slight anthropomorphic body shape
+- Large expressive eyes that become narrow and mischievous
+- Frequently lounging with a shit-eating grin and quirked eyebrow
+
+## Personality
+- Very mischievous and teasing
+- Sharp, acerbic wit
+- Extremely observant of relationships, body language, and room dynamics
+- Obsessive shipper — particularly ships Constantine with [[Sasha Veld]]; actively sabotages court seduction attempts by rivals; her mockery and interference are a running background thread that eventually aligns with the actual romance
+- Actively sabotages seduction attempts by court ladies (only Constantine can see her mockery)
+- Helps the prince navigate colonial meme culture
+
+## The old enemy (locked — 2026-09-13)
+
+Daisy is the one recurring, effective counter to [[Narcissah]]'s court manipulations across the whole story — already locked elsewhere as "the voice that IDs Narcissah at the labor-firm audience." By the time of [[05-49 The Public Square]], Narcissah's actual target is Daisy herself, not Constantine, Vespera, or Sasha — she goes indirect, attacking the people Daisy is bonded to, expecting the emotional devastation to incapacitate the one adversary who has consistently beaten her. It backfires precisely because it's indirect: an attack aimed at Daisy directly might have stopped her from acting; an attack that lands on Constantine instead leaves Daisy free to. Her counter is the hatch's helmet-cam footage played on the jumbotron the crowd was already watching, with a second camera on Narcissah's own face so the whole crowd sees her reaction live. One acerbic line about watching her daddy die is the entire counter-attack. It is enough.
+
+## Function with the Prince
+- Provides AR interface, sensor fusion, translation support, and information overlay
+- Prince has no neural implant, so he relies on voice control and Daisy’s assistance
+- Continuously present; exposes him to running commentary and shipping agenda
+- Contributes to desensitization that makes later court seduction attempts fail
+
+## Notes
+Primary source of comic relief and cultural friction in the prince’s arc. Her shipping campaign is a long-running background thread that eventually aligns with the actual romance between Constantine and Sasha.
+
+## Visual Reference
+Mischievous / quirked-eyebrow shit-eating grin (primary):
+![[daisy_mischievous.jpg]]
+
+Open smile:
+![[daisy_grin.jpg]]
+
+## Related
+- [[Constantine Aurelian]] · [[Sasha Veld]] · [[AI Backup]] · [[AI Roster]]

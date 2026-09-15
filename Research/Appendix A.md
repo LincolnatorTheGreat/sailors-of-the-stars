@@ -1,0 +1,91 @@
+---
+type: research
+title: Appendix A
+researchType: worldbuilding
+created: 2026-09-12
+modified: 2026-09-12
+tags:
+  - Book/I
+  - Book/II
+  - Canon/Open
+  - Flow/Index
+  - Location/Astrassil
+---
+
+# Appendix A — Live Open-Names List
+
+**Single source of truth for what is still unnamed.** Rebuilt 2026-09-12 by
+reading every codex, research and scene page rather than by editing the previous
+list. [[Name Roster]] holds locked names; this page holds open ones; the working
+checklist is [[TODO]].
+
+**Rule:** if a role appears below, **do not invent a name for it.** Propose, get
+it locked, move the row to [[Name Roster]], delete it here.
+
+## Open personal names
+
+| Role | Where the "open" marker actually lives |
+|---|---|
+| Court Spymaster | [[Court Spymaster]] · [[Name Roster]] |
+| Second Pioneer Admiral | [[Second Pioneer Admiral]] · [[Name Roster]] |
+| Yume-tan's Captain | [[Yume-tan's Captain]] — "Personal name **open**. Do not invent." |
+| Snow-elf princess | [[05-39 The Snow-Elf Princess]] |
+| Glacier knight (her failed protector; later Willow's translator) | [[05-40 The Glacier Knight]] |
+| First-sculpture witness (the slave-father's son) | [[Narcissah#First sculpture (locked — 2026-09-10)\|Narcissah § First sculpture]] — "Name still open" |
+| Kyouka's father, the Tetsuyama oni general | [[Kyouka]] § What she is · [[Inari Tamamo]] · [[Kitsune Empire]] |
+| Kyouka's foster-mother / governess (the general's wife) | [[Kyouka#What she is\|Kyouka § What she is]], § Childhood ladder |
+| The hag (the only hag on-page) | [[Hags]] · [[Kyouka]] § Childhood ladder |
+| The Satyr | [[Willow]] § Hippie-nymphs · [[Witches]] |
+| The assassin leader (Kyouka's eye, later liquidated by the spymaster) | [[Court Spymaster]] § The two assassins |
+| His replacement (the sloppy serial-killer assassin) | [[Court Spymaster]] § The two assassins |
+| The nymph prophet (author of [[The Apotheosis of Bliss]]) | [[The Apotheosis of Bliss]] · [[Narcissah]] § Where this goes later, entirely without her knowledge |
+| The old flame (homeworld priest, plaguecraft expert, II'red'uss's married-couple-bit partner) | [[Lizardmen]] § The old flame |
+| The captured Roman commander who trains the red-team legion | [[Lizardmen]] § The Red-Team Legion |
+| The captured Roman smith (fire-gilding) | [[Lizardmen#The Red-Team Legion (locked — 2026-09-13)\|Lizardmen § The Red-Team Legion]], [[K'Har'Inn]] |
+| Constantine's two full sisters | [[Felix Aurelian]] · [[Faustina Aurelian]] |
+| Historical Empress (Caesar Aurelian's wife) | [[Caesar Aurelian#The Empress (Unnamed — Open)\|Caesar Aurelian § The Empress]] (Unnamed — Open) |
+| **The nameless girl** (Kyouka × Felix) | [[Book II]] §5 — she is named *on the page* at the adoption. That naming is the beat. Do not name her in the bible first. |
+
+## Open place, polity and vessel names
+
+| Thing | Where |
+|---|---|
+| Faustina's birth successor state | [[Faustina Aurelian]] — "high noble of a neighboring successor state (state name **open**)" |
+| Formal Kitsune imperial capital | [[Kitsune Empire]] |
+| Named successor states and map labels | [[Geography]] · [[TODO]] |
+| Trailing main-colony ship names | [[TODO]] — *Astrassil* and *Yumebari* are locked |
+
+## Deliberately unnamed — not open items
+
+These have no name **by design**. Do not add them above, do not name them.
+
+- The brothel mistress and the bandit queen — [[Kyouka]] § Childhood ladder is
+  "sheet and implication only"; those scenes are explicitly not staged.
+- The cell Faustina is thrown into — [[02-28 The Forgotten Cell]]. The
+  namelessness *is* the sentence.
+- The raided peasant household — [[02-27 Kyouka Contacts the Crew]].
+
+## Locked — do not re-list as open
+
+- Maid — [[Ruth the Maid|Ruth]]
+- First Pioneer Admiral — [[Admiral Elias Brandt|Elias Brandt]]
+- Confucian industrial AI — [[Jīnshū]]
+- Lucius's AR agent — [[Gregorius]]
+- The Uncle — [[Lucius Aurelian]]
+- Figurehead emperor — [[Felix Aurelian]]
+- Main pioneer ship *Astrassil*; system runabout *Yumebari*
+
+## What changed 2026-09-12
+
+- Dropped the claim that this page supersedes "the stale bullet at the bottom of
+  [[World Bible]]". That bullet no longer exists — World Bible is an index now —
+  so the sentence pointed at nothing.
+- Added five roles that were open in the sheets but missing here: Yume-tan's
+  Captain, the Satyr, the nameless girl, Faustina's birth state, the Kitsune
+  imperial capital.
+- Added the "deliberately unnamed" section so those three stop being re-proposed
+  as gaps.
+- Every row now cites the page its marker lives on, so the list can be
+  re-verified instead of trusted.
+
+Related: [[Name Roster]] · [[TODO]] · [[World Bible]]

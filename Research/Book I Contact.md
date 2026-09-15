@@ -1,0 +1,157 @@
+---
+type: research
+title: Book I Contact
+researchType: worldbuilding
+created: 2026-09-12
+modified: 2026-09-12
+tags:
+  - Arc/Lucius_Realization
+  - Book/Endgame
+  - Book/I
+  - Canon/Locked
+  - Canon/Open
+  - Location/Astrassil
+  - Theme/Abandonment_Motherhood
+  - Theme/Contact
+  - Theme/Pride
+  - Theme/Sanctuary
+  - Theme/Worth
+---
+
+# Book I — Contact Locks (2026-09-07 / opening 2026-09-11)
+
+Nearly the first full book is the sanctuary period with [[Lucius Aurelian]]. That is the thesis-bearing portion of the novel, not a transitional chapter. Protect the early Constantine/Ruth sequence and then *stay* at the manor long enough for the model of reality to break and be rebuilt.
+
+## Opening — Constantine's want (locked — 2026-09-11)
+
+**Want:** to be worthy. Trauma: he was told he was unworthy as a child and believed it. Impostor syndrome survives restoration, Caesar-hail, and teachers he trusts. All later doubts ask the same question.
+
+**Chapter 1 closer (preferred):** first tutor slams the door; Faustina walks him to the book that was not there yesterday; he discards his own correct perception. That is the wound caught in the act.
+
+### Tutor one — broke Euclid
+Constantine tries to impress his math tutor with a proof that is recognizably more modern than the court's Euclid. He is an Euler-like genius stuffed in geometry treatises. The tutor is quietly terrified. The lesson introduces fictional historical geometers. When Constantine quotes a scholar who martyred himself for the cursed cross-prophet, the tutor scolds him: that man's arguments must be taken with the highest suspicion. The tutor leaves slamming the door.
+
+Cut to the sweating tutor reporting to an annoyed [[Court Spymaster]]: the boy *just broke Euclid*; the charade is nearing the end of being practical. The boy is the greatest mathematical genius of his generation. The spymaster: no one will find his body if he tells the boy. He hints that the last emperor had an unfortunate accident — **[[Dominicus Aurelian]]**, crowned for about a month, then murdered; [[Felix Aurelian]] took the throne. Wording on the page should name the heir-who-wore-the-crown, not invent a second dead monarch.
+
+The first tutor is never seen again. A replacement arrives. Constantine concludes yet another teacher left because he was not worthy.
+
+### Faustina and the book
+[[Faustina Aurelian]] overhears the report. She finds her crying son, comforts him warmly, admits she cannot grasp the proof, and walks him through the library. He has already read every book. He notices Scripture *because he does not remember that book being there.* He knows the library like the back of his hand. She smiles: maybe he would have noticed it earlier if he were not beating himself up. Hug, kiss, I love you. She tears up, has to go, hesitates, chews her lip, tells him maybe he should consider that he might know better than the tutors. [[Ruth the Maid]] is present: his mother is skipping an important court function to see him; cheer up and read the new book she took the time to find with him.
+
+To the reader she is a genuinely warm mother in this scene. Justification for silence: the spymaster just admitted he has killed an emperor. Tears are the pain of not being able to warn him. Do not wink the long game here.
+
+Constantine thinks *I could have sworn that book was never there* and discards the thought — first small instance of unwarranted self-doubt overriding a correct sense. He takes the book. Once he comprehends the danger he thinks of her words and keeps reading anyway. Then fear wins for a stretch: he hides it and stops.
+
+### Tutor two — if the math is right
+The replacement is briefed: stick to the plan or what happened to the last tutor happens to you. He valiantly tries and fails to poke holes. Constantine considers the proof his magnum opus. He still doubts *himself*; he does not doubt the mathematics. Math is the one place the tutors cannot lie.
+
+The tutor's last redoubt that works is: the theory resembles work by scholars who turned out to be Christians, so it must be wrong. Constantine leaves defeated.
+
+Ruth later asks what the hidden book is. He says a boring historical treatise. She offers to take it back. He refuses — might as well finish it; nothing else to read. She teases smut; he flees flustered.
+
+Question he cannot park: *if the math isn't wrong, are the Christians actually right?* He does not open Scripture first. He reads every secondary scholarly source on Christianity in the library and starts building arguments.
+
+Next lesson: "And why are the Christians wrong?" Circular arguments. He cites. The tutor is terrified, funded by the spymaster with rare books and confiscations. Money works at first. Constantine is backed into a corner. One source left. He reads the Bible. Everything the tutor has said about it is categorically wrong.
+
+He shows Ruth and explains. This is when she must decide whether to take the book for his safety. She is not confident that "private debate with a tutor" will save him.
+
+He asks the tutor: have you actually read Scripture? Nervous no. Constantine excuses himself (not converting like the ancestor; private philosophy only) and quotes. By the end he feels true pride — the proof is unassailable; they have to recognize him now. He looks up. Wide-eyed primal terror: not only the political implication of the heir holding a Bible, but the tutor's own theological presuppositions shattered. The tutor bolts and reports.
+
+Ruth comforts him in the library, privately terrified.
+
+### Incident one — palace escape (not the throat)
+Ruth brings a meal cart. She trips. The cart jams between bed and closet door. A whistle outside: signal for assassins in the closet. Bedroom door barred from outside; guards on an unreported break. Closet jammed by the cart.
+
+They cannot use the door. Ruth holds the cart. Constantine doubts himself — worst day of his life; the Bible argument is getting them killed — then, after panicked encouragement from Ruth, ties bedsheets with seaman's knots into a rope. Pillowcases lash the cart so she can let go. She grabs jewelry, gold, traveling clothes, travel-safe food. He hesitates, then takes the book. They climb a straight several-story wall into the streets.
+
+Leaving the city, Ruth leaves a short charcoal dead-drop for the Ladies of Our Martyr: what happened; they are heading to Lucius's estate. She begins explaining the Shattering from the Society's history because he asks what the drop is.
+
+Guards later burst in to play the script that Christian spies assassinated the prince. They find assassins still beating a jammed closet and tied bedsheets out the window.
+
+**Two incidents, not one.** This palace night is wit, no blood. The already-locked throat-cut / paralytic / field-surgery ambush is a later forest attempt on the road. Do not collapse them.
+
+### Incident two — forest, away team, medevac
+A search party canvasses dense forest. They are confused by the [[Away Team]] on a botanical sample collection and treat them as the targets. That confusion drives the two groups together and delays the catch until they run into each other.
+
+[[Jack Harlan]] and the team kill the immediately nearby assassins with gunfire and call [[Richter]]. Forest too dense to land. Richter drops [[Taillights]] through the canopy to extract to a clearing.
+
+**Jack's sword-catch, second beat:** out of ammunition, cybernetic hand catches a blade. First beat remains initial failed first-contact de-escalation, before guns. Deliberate two-instance motif.
+
+[[Sasha Veld]] holds the other side with the zweihander. [[Vespera]] highlights arrow trajectories. Sasha has VR-trained the swat with subscriber archers. Not precognition. Expert human on machine-assisted information. Martian anti-atrophy dose was calibrated for ordinary activity; her obsessive training outran it; she was too poor to get it checked until streaming paid for a real doctor. Corrected before the mission.
+
+Assassin leader: grizzled, eyepatch, scars radiating from under it. **The same assassin the spymaster promoted rather than liquidated after Kyouka's threat (see [[Court Spymaster]] § The office) — the causal irony belongs here as much as there.** The hand catching a sword triggers PTSD from the order to dispose of the pregnant courtesan who was [[Kyouka]]: she caught his blade, bent it, tore his eye out, and **kept it as a keepsake** rather than destroying it, laughing with an inhuman gekkering. **Revised 2026-09-13:** she does not chew and spit it back — the eye survives intact, which is what makes it usable as a weapon against the man who ordered it later. See [[Court Spymaster#The office (locked — 2026-09-13)|Court Spymaster § The office]], and [[Kyouka#The reward, the pregnancy, and the assassination attempt|Kyouka § The reward]], the pregnancy, and the assassination attempt. The spymaster ordered this expecting her to be on contraceptives like every other courtesan; his actual motive was not political liability but his own established inferiority complex — one more insufferably capable Aurelian bastard in the world was more than he could stand. He orders stop and regroup, composes, is angry at his own weakness, orders the attack again. Hesitation is long enough for Taillights to crash through the canopy to *Ride of the Valkyries* (Richter could not help himself), donut the ring, run over most of the surrounding assassins, doors pop. Team piles in with Ruth and Constantine. Helen and Jack work on Ruth.
+
+Leader: "AFTER THEM, YOU FOOLS!" Richter keeps playing and circling as a distracting target, spooking horses. [[Marcus Hale]] takes Jack's rifle and the extra ammo in Taillights and shoots at chasing horsemen. Horses beat the truck in dense trees. On the road Taillights opens the throttle and leaves them.
+
+### Ruth's pulse (locked — 2026-09-11)
+Comfort habit: she lets him hold her hand and feel her heartbeat. In the truck he holds it. They were so busy patching the neck they had not put an EKG on her yet (MARCH: hemorrhage and airway first). His sobbing *Her heart stopped!* is the warning that they need the defibrillator *right now*. He feels the heartbeat stop and restart several times until she is stable enough for ascent. He personally feels the sky-people pull his mother-figure back from death.
+
+He is initially confused that they are still working. Dressing and an airway tube map onto categories he has. Controlled pulses of lightning into a stopped heart do not. In his world a stopped heart is where hope ends. Let him grieve prematurely for one beat, then the jolt.
+
+This is his private courtyard-bolt: possibility rewritten through the person he loves, not a stranger's parlor trick. He does not get to feel heroic. He was just terrified. It is still why she lives.
+
+## What the awe is of
+A sufficiently intelligent ancient man can understand a rifle. The revelation is **where the rifle came from**: mines, furnaces, gauges, schools, law, capital, millions of strangers who made parts of a thing they never saw assembled. The rifle is an unremarkable mass-produced object. That is the mind-breaking part.
+
+Lucius is not a gawking primitive. He is a peer born into a poorer information environment. He will start predicting implications. Marcus should notice.
+
+## Crab bucket, not "early"
+The same ~2,500 years passed on both worlds. This civilization had time, intelligence, mathematics, states, trade, and capital. What it lacks is a mechanism that can break a stable equilibrium that rewards exploitation.
+
+Slavery is a chain on the neck of the empire: cheap coerced labor depresses wages, kills a blue-collar middle class, and makes mechanization an uninteresting investment next to slave raids. Brilliant devices become curiosities. People like Lucius have been born for twenty-five centuries. It was not enough.
+
+Do **not** write the clean slogan "Christianity → abolition → expensive labor → industry." Historical Earth will not survive that. The locked proposition is narrower: **the philosophical system determines which equilibria a civilization can morally attack.** A good-master ethic is compatible with slavery forever. The explosive claim is that there is no natural class of human beings another may own. Christianity supplies a persecuted minority with that universalism. It does not auto-abolish. Elites should have intelligent lock-in arguments (who pays, food, war captives, neighboring raiders). Lucius can grasp the *economic* case for expensive labor before he accepts the *moral* absolute. Marcus considers slavery an obscenity even if it maximized GDP. That gulf takes months.
+
+## Toolkit they actually have
+There was no prepackaged first-contact doctrine. There are **history books and engineers**. Inventories do not define capability. *Astrassil* is a seed. Locals will keep counting rifles. The question is what they can make, and whether Earth already tried the social version of the problem.
+
+The default colonial instinct is recursive tooling: even when building the tool costs more than doing the job once, workshop the design and save it. [[Sasha Veld]] cannot stop doing this in front of Lucius. Full pedagogy: her note.
+
+## Interleave, do not stack classrooms
+Plates/bins, the relay computer, and photo → microdot → die are locked teaching scenes. They are not consecutive acts. Court discovery that Constantine lives, a slave-market or policy fight, Ruth's body, or a mapping trip belongs between them.
+
+## Teaching split (locked — 2026-09-10)
+
+[[Marcus Hale]] + provided books: modern math and physics (months through Newton). [[Gregorius]]: later articles of faith and practices; idle curiosities; library index (volume and page; Lucius reads). Load-bearing nights stay human. Slavery as politics stays between two landowners. Detail: [[Lucius Aurelian]], [[Gregorius]].
+
+## Core conceit talk (locked — 2026-09-10)
+
+After the courtyard bolt. Marcus drives man-becomes-God. Not the catechism. Slavery and the full abortion/infanticide brief are later. Witchcraft in this talk: enough concrete for Marcus's stomach, plus one sentence that abortion and infanticide are a grave sin, then the park.
+
+Two catches only:
+
+1. Stable equilibrium as third path. Apology for the unstated assumption; he is the unbudgeted shock; adapt or die; destinations collapse to two. Do not preach “nothing is eternal.”
+2. Why not stability-with-adaptation? Overreach examples granted if the verb means conquest. Relentlessness = refuse a finished state in compounding capability; caution included. Selection: a relentless actor sets the tempo. Do not say “always wins.”
+
+Then engineered-to-evolve religion. Lucius laughs at the arrogance and grants the surface logic. Stop.
+
+## First *Astrassil* (locked — 2026-09-10)
+
+After the laugh. Exhilarating guest ascent — not Constantine's medevac. Third humanoid avatar: [[Aelindoriel]], after [[Brünnhild]] and [[Richter]]. Shock at scale of the vision. Resemblance to the legendary wandering elf-woman noted, not solved. Delay before he understands she *is the ship*. Manufactured minor god is *his* word. First major blow to presumption. He does not kneel in the corridor.
+
+## Terror ladder (private — Lucius and Constantine)
+Public concealment of propulsion and the arsenal remains locked ([[TODO]] §2.3; [[World Bible]] §2.2). This sequence is a **private** breach with two men who derived it. The *world* still learns at first nuclear use against the lizardmen.
+
+1. Accurate astronomy + Newton. Lucius derives the KKV. Delight, then horror, then the silence in months of talk.
+2. KKV is a **false summit**. Once he has trajectories and detection, he can imagine a defense. Frightening, comprehensible.
+3. Confrontation with [[Marcus Hale]]. Reluctance. Castle Bravo (*Trinity and Beyond*). Yield first. It was a *test*. It exceeded design yield. Delivery systems. No reliable shield for generations. False alarms. Constantine: primal terror at the image. Lucius: terror at the strategic condition. He tries not to shake and fails.
+4. Chronology: powered flight 1903 → fission 1945 → thermonuclear shortly after → ICBMs while spaceflight is still infancy. They acquired civilization-ending weapons while barely leaving the ground.
+5. "Do you have one?" Yes. Not in the trailing fleet. **Aboard *Astrassil*. Over their heads. Right now.** Hundreds of pulse units at **30 kt** and dozens at **5–10 Mt**. The ship is a machine built to survive repeated nuclear explosions, more than that: it is meant to ride the fury of bottled suns like wind in a ship's sails. Constantine looks at the ceiling.
+6. Why bring them? Not a SIOP. Civil engineering for a world that was supposed to be geology. PAL-style interlocks and sanity checks only. No elaborate colonial-nuclear command architecture. Delivery for war is a jury-rigged cargo ejector in [[Brünnhild]]'s rear cargo door. Mission planners packed excavators.
+7. Then the drive. Same objects. Bomb, catch, repeat. Laser-sail boost plus Orion is how the pioneers crossed. The keys to destruction are the keys to the stars — a literal engineering description, not just metaphor. They cannot throw the magazine overboard as a peace gesture. It is the engine and the shovel.
+8. **Small-end yield (locked — 2026-09-10):** ~1 kt is a modified 30 kt pulse charge (boosting removed; implosion symmetry deliberately mistimed). Discussed earlier as a tactical concept; not a fielded second magazine. [[Jack Harlan]] gives ground-effect numbers for that small end only. Lucius or Marcus scales to 30 kt and 5–10 Mt. “Quarter mile inside the fireball” is a megaton picture, not a 30 kt one.
+
+Restraint after first contact is **improvised**. There is no Prime Directive in the flight manual. Earth cannot be asked in useful time. The people at the table are deciding what the civilization means.
+
+Afterward: ordinary breakfast. Same Sasha, same pump repair. Heirs of a species that manufactured artificial suns, who treat not using them as default.
+
+## Endgame square — Constantine (locked — 2026-09-11)
+
+After elven resistance collapses and the pits burn, a morale parade. Constantine thinks the war is won. The cheering people have finally made him worthy.
+
+Then [[Narcissah]]'s monologue: proving that worth — rebuking comfortable slavery, bringing the villains to the brink — caused the mosquito apocalypse. "You will all die for the heroes' principles." He is nearly destroyed. He does not rebut on that street. The tablet interrupts *her*. Detail: [[Narcissah]], [[Constantine Aurelian]].
+
+## Still open (do not invent)
+- Tutor names.
+- Holy magic as a visible moral instrument: what scientifically trained colonial Christians are allowed to conclude, and how soon it is displayed. Flag only. See [[Magic Systems]].
+- Willow first-kill fork: house-break vs [[Kyouka]] remains the locked first deliberate harm unless the user closes the Narcissah-cell variant. See [[Willow]].

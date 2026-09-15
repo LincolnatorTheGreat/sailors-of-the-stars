@@ -1,0 +1,96 @@
+---
+type: character
+name: Jack Harlan
+group: Away Team
+aliases:
+  - Jack
+  - Harlan
+image: StoryLine/Sailors of the Stars/Images/jack_harlan.jpg
+created: 2026-09-12
+modified: 2026-09-12
+tags:
+  - Book/Endgame
+  - Book/I
+  - Book/II
+  - Canon/Locked
+  - Race/Human
+  - Theme/Pride
+---
+
+# Jack Harlan
+
+**Role:** Security Veteran / Field Medic (trauma-focused)  
+**Affiliation:** First Pioneer Ship – [[Away Team]]  
+**Status:** Active
+
+## Overview
+Jack Harlan is the primary security officer and field trauma medic for the away team. He is a grizzled special-forces veteran with a cybernetic arm. Outwardly he mirrors the hard, blunt, demanding archetype of Colonel Quaritch; underneath he genuinely cares about the people he is charged to protect and train. His harshness is intentional — he believes the best way to keep people alive is to refuse to let them become careless.
+
+## Physical Description
+- Close-cropped silver military haircut
+- Well-muscled and broad-shouldered
+- Clean-shaven
+- Weathered, stern face held in a perpetual frown
+- Cybernetic arm (lost the original in the line of duty; the prosthetic moves naturally as if it were flesh)
+- Jerusalem cross tattoo on the organic (non-cybernetic) forearm
+- Typical field clothing: camo cargo pants, tank top, dog tags
+
+## Personality & Manner
+- Outwardly almost a perfect mirror of Quaritch: hard, blunt, demanding, intimidating
+- Internally cares deeply about those under his protection
+- Protects by being harsh enough that people do not get careless
+- Extremely competent and no-nonsense in the field
+- Martial/guardian culture counterpart to Marcus (science) and Sasha (engineering)
+- Preternaturally good fieldcraft, survival, scouting, and reconnaissance training (ex-special forces)
+
+## Skills & Capabilities
+- Cybernetic arm capable of catching a sword blade — **two locked instances**, not one
+- Field trauma medicine (more specialized in battlefield injuries than [[Helen Reed]]’s general medical knowledge)
+- Elite fieldcraft, survival, scouting, and reconnaissance
+- Combat experience and training of others
+- Holy magic / paladin vigor later (see below)
+- [[Constantine Aurelian]] eagerly absorbs everything Jack is willing to teach
+
+## Key Incidents
+- **Blade-catch, beat one — first contacts:** before guns are drawn, he catches a drawn sword in the cybernetic hand as de-escalation. The sight of a metal arm that moves as flesh lets the team talk into an escape and a second chance elsewhere.
+- **Blade-catch, beat two — Book I forest (locked — 2026-09-11):** out of ammunition in the search-party fight that collides with Constantine and Ruth. Same image, opposite register: diplomacy then desperation. Full blocking: [[Book I Contact]]. He and Helen stabilize Ruth in [[Taillights]]; Constantine's hand on her pulse is the missing monitor.
+- **Book II — first [[Kyouka]] contact (locked — 2026-09-08):** Helen is still on the channel after the glasses come off. Jack kicks the silenced door and empties a rifle magazine into Kyouka's back. First grievous injury she has taken in centuries. At this point he has shot a courtesan-druid, not a named kitsune.
+- **The wreck (locked — 2026-09-09):** Well after the Empress arc. He is in [[Taillights]]. He arrives only in time to put tourniquets on [[Tetsuyama Kurenai]]. Afterward he does not want her in battle again. He must accept she is an oni samurai. She must learn to put family before the oath if they are ever to marry.
+- **Book I — small-yield brief (locked — 2026-09-10):** After Bravo, ground-effect numbers for the *small* end only (~1 kt modified 30 kt). Lucius or [[Marcus Hale]] scales up. See [[Book I Contact]].
+- **Endgame — the chair hunt (locked — 2026-09-10 / staging 2026-09-11):** He leads the special-forces team that carries [[Marcus Aurelian]] in to [[IIreduss|II'red'uss]] at the **water-tower hatch**, not a storm drain. Regional tracking only; Helen's trap is what pins the lich long enough. After a beat of genuine horror they shoot him on the infected hatch and damn the last-words bargain. Afterward: containment and disinfection. Full lines: [[IIreduss|II'red'uss]]. [[Richter]] is still the extract bird (suborbital SF body by then).
+
+## Paladin thread (locked — 2026-09-11)
+
+Moved to scene → [[01-20 Jack's Paladin Thread]]
+
+## Pride and blind spot (locked — 2026-09-12)
+Proud of his skill in every martial discipline — earned, ex-special-forces — though even he loses to [[Sasha Veld]] in a knife fight or barehanded. His conceit is believing he understands *this* war better than the locals do, and for the most part he genuinely does. But Sasha knows how the locals actually fight — the historical weapons, armor, and technique underneath the tactics — far better than he does, from years of study he assumes doesn't matter next to real combat experience. He underestimates her there specifically because his own competence is so total elsewhere.
+
+### Rearmament disagreement
+
+*Locked — 2026-09-12.* Jack wants to rush straight to arming the local military with modern guns, because guns are the tool he understands. Sasha reads the industrial constraints better — she pushes instead for Hussite-style war wagons, flails, haubitzen, and handgonnes: something that stomps through the current legion structures with what the locals can actually build and maintain. In later, modern weapons development the disagreement inverts: Sasha pushes for bigger effect, Jack — correctly, from practical experience — pushes for sharper, more precise tools over bigger hammers.
+
+## Character Arc
+- Harsh protector doctrine.
+- Warming to Constantine.
+- Romance with Kurenai; the lie under the fury; the admission that restores the magic.
+- Word given, word broken at the hatch.
+
+## Relationships
+- **[[Constantine Aurelian]]**: fieldcraft instructor.
+- **[[Helen Reed]]**: protectee.
+- **[[Kyouka]]**: first rifle.
+- **[[Tetsuyama Kurenai]]**: eventual partner; the lie; the tourniquets.
+- **[[Taillights]]**: the truck.
+- **[[Marcus Aurelian]]**: the chair he carries in.
+- **[[IIreduss|II'red'uss]]**: the laughing man on the hatch.
+- **[[Vito_Costa]]**: local AR agent; the line at the tower.
+- Protective of the entire [[Away Team]].
+
+## Local AR Agent
+**[[Vito_Costa]]** – Looney Tunes-style dachshund in trench coat, fedora, and cigar. Godfather-esque Italian gangster hitman personality. Gruff, loyal, permanently unimpressed. Has been arguing him off mysticism the whole hunt.
+
+## Visual Reference
+![[jack_harlan.jpg]]
+
+Related: [[Away team]] · [[Book I Contact]] · [[Magic Systems]]

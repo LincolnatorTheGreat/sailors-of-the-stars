@@ -1,0 +1,35 @@
+---
+type: scene
+title: The Planted Book
+sequence: 3
+act: 1
+chapter: 1
+status: idea
+pov: ""
+synopsis: She placed the book in the library and took Constantine on a motherly walk through that section so he would be tempted to read. She overhears the tuto…
+characters:
+  - "[[Faustina Aurelian]]"
+  - "[[Court Spymaster]]"
+  - "[[Lucius Aurelian]]"
+  - "[[Ruth the Maid]]"
+location: ""
+notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Planted Book - Notes.md
+created: 2026-09-12
+modified: 2026-09-15
+sourceNote: "[[Faustina Aurelian]]"
+wordcount: 233
+---
+
+> [!NOTE] Beat notes — moved here from [[Faustina Aurelian#Scripture and the opening walk (locked — 2026-09-11)|Faustina Aurelian § Scripture and the opening walk]] (locked — 2026-09-11)
+> This is locked canon, not prose. Draft the scene below the rule; keep
+> the locks intact or update the codex entry to match.
+
+She placed the book in the library and took Constantine on a motherly walk through that section so he would be tempted to read. She overhears the tutor telling the [[Court Spymaster]] that the boy broke Euclid. She finds her crying son, cannot grasp the proof, comforts him, walks past the planted shelf. He notices the book because it was not there yesterday. She tells him maybe he would have noticed it earlier if he were not beating himself up; maybe he knows better than the tutors. Hug, kiss, I love you; tears; she flees to a court function she is skipping.
+
+On the page this is a warm mother. Tears are the pain of not warning him after the spymaster has just admitted he has killed an emperor. Do not wink the long game in the opening. He leaves believing he found a book. The recording of Kyouka and Ruth's arithmetic are a Book II knife.
+
+The [[Aurelian Secret Society]] was too careful to give him Scripture in that house. Their debate, and [[Lucius Aurelian]]'s interrogation of [[Ruth the Maid]], is about *not taking it from him*. Ruth refused because she was the only person who had told him he was worth something.
+
+---
+
+## Draft

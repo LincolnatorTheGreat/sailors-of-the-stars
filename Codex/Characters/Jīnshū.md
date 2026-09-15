@@ -1,0 +1,59 @@
+---
+type: character
+name: Jīnshū
+group: Ship & Base AI
+aliases:
+  - Confucian Industrial AI
+  - Moonbase AI
+  - Industrial AI
+  - the Confucian
+  - Jīnshū
+  - Jinshu
+  - Chang'e
+created: 2026-09-12
+modified: 2026-09-12
+tags:
+  - AI/Base
+  - AI/Industrial
+---
+
+# Jīnshū (金淑) — Confucian Industrial AI
+
+**Role:** Primary AI of the colonial moon base and industrial complex  
+**Affiliation:** Pioneer / colony industrial infrastructure  
+**Presentation Style:** Disney *Mulan* (1998) cartoon style — classical Chinese court official  
+**Personal name:** **Jīnshū** (金淑) — “metal/gold + virtuous”  
+**Pet name used by the Mimir:** **Chang’e** (嫦娥)
+
+## Overview
+Prim, proper, long-suffering classical Confucian court official rendered in the clean, expressive line style of the original Disney *Mulan*. She runs schedules, production, and industrial order with Confucian seriousness — and loses composure in highly specific, industrial ways when those schedules are disrupted.
+
+Her first projection into the presence of [[Constantine Aurelian]] is his first real glimpse of modern industrial machinery.
+
+## Visual Description
+- Female classical Chinese court official in Disney *Mulan* (1998) cartoon aesthetic
+- Silk court robes with **animated embroidery** of massive industrial machinery: arc furnaces pouring white-hot metal, stamping presses, rolling forges, bucket excavators eating hillsides
+- When composure breaks: the embroidered machines overflow, jam, and wrench free with the screech of tortured metal
+- Court hat is a **stylized Bessemer converter / basic oxygen furnace**; when she is agitated it blows flame and smoke from the cauldron
+- When angry: smoke and flame from her nose as well
+- Eye-twitches when schedules are disrupted
+- Full composure break: crumples scrolls and tablets in her fist, snaps calligraphy brushes, spills ink from inkpots
+
+### Sub-agents
+- **Origami paper cranes** are her sub-agents.
+- The deployed machinery and vehicles around the moonbase (excavator, hauler, furnace-tender, etc.) **represent themselves as metal-rabbit constructs** with basalt-fiber “fur,” superseding the older crane agents for floor work.
+- Those metal-rabbit machinery units ship Jīnshū with the Mimir and are actively unhelpful when she tries to rebuff his affection.
+
+## Personality
+- Prim, proper, schedule-obsessed
+- Long-suffering straight man to the ship AIs’ chaos
+- Genuinely competent industrial manager
+- Flustered (against her will) by the Mimir’s flirtation; affection is not entirely one-sided but she will never admit it
+
+## Relationships
+- **[[Mimir]]**: Constant target of his rough, charming flirtation. He calls her **Chang’e** — “beautiful goddess of the moon” — as a deliberate, affectionate pet name. She protests; the rabbit agents egg him on and refuse to help her shut it down.
+- **[[Aelindoriel]]** / **[[Yume-tan]]**: Primary sources of schedule-disrupting antics.
+- **Colonial industry**: Absolute authority over moon-base and factory operations within her domain. Panopticon-style awareness of factory floors (foils much industrial espionage).
+
+## Notes
+Name locked as **Jīnshū**. The Chang’e pet-name is used only by the Mimir (and gleefully repeated by the rabbit sub-agents). She is the embodiment of ordered industrial civilization — which is exactly why her first appearance to Constantine is thematically important.

@@ -1,0 +1,54 @@
+---
+type: note
+title: AI Roster
+created: 2026-09-12
+modified: 2026-09-12
+tags:
+  - Canon/Locked
+  - Flow/Index
+  - Location/Astrassil
+---
+
+# AI Roster
+
+All colonial AIs deliberately use non-photorealistic avatars (anime, cartoon, stylized 3D).
+
+Backup doctrine: [[AI Backup]].
+
+**Hull christenings belong to ASIs only.** Spaceplanes are not ships and do not get a separate keel name.
+
+## Ship AIs
+- [[Aelindoriel]] — Main Pioneer Ship (ecchi wood-elf shortstack) — hull *Astrassil*
+- [[Yume-tan]] — system runabout; CNT tether rocket; belt and off-world industrial setup — hull ***Yumebari***
+- [[Mother Edith]] — Main colony ship (goddess-nun / teacher-and-weapon; lidded eyes) — hull ***Lucerna Davidis***
+
+## Base / Industrial AIs
+- [[Jīnshū]] — Moon base / industrial complex (locked: Jīnshū)
+- [[Mimir]] — Mining operations; living-mine dwarf (locked)
+
+In-system mutual backup before Edith docks: Aelindoriel, Yume-tan, Jīnshū, Mimir. Edith is the fifth.
+
+## Vehicle AIs
+- [[Brünnhild]] — Away-team spaceplane (Bismarck archetype; locked). Not a ship.
+- [[Utsutsu]] — Yume-tan's carried spaceplane; petite sidekick magical girl; Utsu-chan. Not a ship.
+- [[Richter]] — Away-team VTOL; later fat-core swarm admiral; later SF spaceplane; undead talking head is a second body
+- [[Curt Lemon]] — Cartoon Curtis LeMay; takes the swarms when the main ship arrives
+- [[Taillights]] / "Tails" — Away-team ATV truck (Stig-successor; locked)
+
+## Personal AR Agents
+Live in the pocket tablet, not the frames. Nightly radio backup to the nearest ASI.
+- [[Daisy]] — [[Constantine Aurelian]]
+- [[Minerva Quill]] — [[Marcus Hale]]
+- [[Vito_Costa]] — [[Jack Harlan]]
+- [[Montague Hargreaves]] — [[Helen Reed]]
+- [[Vespera]] — [[Sasha Veld]]
+- [[Gregorius]] — [[Lucius Aurelian]] (locked 2026-09-10: capuchin in brown Capuchin habit; Socratic theologian-sage; library index)
+
+## See Also
+- [[Characters]] — master index
+- [[Away Team]]
+- [[World Bible]]
+- [[AI Backup]]
+- [[Yume-tan's Captain]] — not an admiral
+
+Related: [[Away team]]

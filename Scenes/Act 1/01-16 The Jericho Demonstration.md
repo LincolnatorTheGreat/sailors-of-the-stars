@@ -1,0 +1,35 @@
+---
+type: scene
+title: The Jericho Demonstration
+sequence: 16
+act: 1
+chapter: 1
+status: idea
+pov: ""
+synopsis: Sasha runs an Iron-Man-style Jericho-missile demo — an MLRS firing thermobaric cluster munitions built partly by local hands — and the locals see what they helped make.
+characters:
+  - "[[Sasha Veld]]"
+  - "[[Vespera]]"
+  - "[[Lucius Aurelian]]"
+location: ""
+notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Jericho Demonstration - Notes.md
+created: 2026-09-12
+modified: 2026-09-15
+sourceNote: "[[Sasha Veld]]"
+wordcount: 293
+---
+
+> [!NOTE] Beat notes — new material, locked 2026-09-12, from [[Sasha Veld]] § Current pride and blind spot
+> Placed after [[01-11 Metrology Before Machines]]: local smiths need to have already engaged with real precision metrology, and to have helped hand-build parts themselves, for the ending to land.
+
+Sasha is more enthusiastic about building weapons than shields — it is easier, in both steel blades and modern systems, to make a sword or a missile than a suit of armor or a tank. She is drawn to spectacular explosions the way rednecks are drawn to inadvisable things with tannerite in the backyard. [[Vespera]]'s own personality is a reflection of her partner, and it is Vespera who gives this demonstration its shape.
+
+**The demonstration.** Nearly beat-for-beat the Jericho missile test from the opening of the first *Iron Man* film — Sasha in the Tony Stark role, cackling mad-genius energy, showing off a weapon she is proud of to a crowd that has no framework for what it is about to see. The weapon is an MLRS system firing thermobaric cluster munitions. The target is a quarter-mile circle of forest on a distant hilltop.
+
+She fires. In a breath, earthshaking thunder rolls across the valley and the hilltop forest is turned to splinters. The local crowd watches wide-eyed and terrified; some faint outright when the smoke clears on a cratered wasteland of splinters and overturned dirt where dense forest stood a moment before.
+
+**The turn.** The local craftsmen in the crowd made every part of this themselves — launcher, explosives, rockets, submunitions, hand-built under Sasha's teaching since the metrology lessons. They stand in silent, trembling horror at what they built with their own hands. They can now erase an entire legion in an instant, from over a mile away.
+
+---
+
+## Draft

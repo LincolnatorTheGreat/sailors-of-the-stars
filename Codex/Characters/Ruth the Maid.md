@@ -1,0 +1,74 @@
+---
+type: character
+name: Ruth the Maid
+group: Local
+aliases:
+  - The Maid
+  - Wet Nurse
+  - Ruth
+  - the prince's maid
+created: 2026-09-12
+modified: 2026-09-12
+tags:
+  - Book/I
+  - Canon/Locked
+  - Faction/House_Aurelian
+  - Race/Human
+  - Theme/Abandonment_Motherhood
+  - Theme/Succession
+  - Theme/Worth
+---
+
+# Ruth (The Maid / Wet Nurse)
+
+**Role:** Lifelong caregiver and wet nurse to [[Constantine Aurelian]]; secret Christian operative of the [[Aurelian Secret Society]]  
+**Affiliation:** [[House Aurelian]] household  
+**Status:** Active (survived near-fatal wounds only through colonial field surgery)  
+**Personal name:** **Ruth**
+
+## Overview
+Ruth has cared for [[Constantine Aurelian]] his entire life and loves him as the son she never had. That personal devotion is inseparable from her second mission: she is a member of the Christian secret society that has protected the Aurelian line from the shadows for generations because they regard it as the legitimate imperial succession of the converted heir.
+
+She is the only person who told him he was worth something. That is why she did not take the book.
+
+## Background
+- Daughter of a modest noble house with minor lands outside the capital.
+- Her family effectively pawned her off into palace service as a nursemaid.
+- She was hired first; only *after* entering the household was she secretly recruited and converted by the [[Aurelian Secret Society]].
+- While serving, she witnessed the exposure (infanticide) of several newborn daughters who were unwanted.
+- She herself suffered a series of miscarriages with her husband and is childless.
+- Her only live-born child was a daughter; her husband exposed the infant. The marriage has been loveless ever since.
+- Constantine became the child she never got to keep.
+
+## Appearance
+- Middle-aged; brown hair; large breasts, good figure; plain matronly face
+- Simple Roman tunic/stola; functional, not a costume maid uniform
+
+## Key Facts (Locked)
+- Wet nurse and lifelong attendant. Protected by Imperial Nursemaid status.
+- Secret Christian; Society operative — Ladies of Our Martyr / Imperial Nursemaids.
+- **Scripture (revised 2026-09-08):** She did **not** give him the book. [[Faustina Aurelian]] planted it and walked him to that shelf. The Society was too careful to hand an heir Scripture in that house. Ruth refused to confiscate it because taking the book he was learning from, when she was the only adult who had told him he was worth something, would have destroyed him. Lucius interrogates her about *leaving* it.
+- Comfort habit: she lets him hold her hand and feel her heartbeat.
+- Smut tease when he is nervous about the hidden "historical treatise."
+- Opening blocking: [[Book I Contact]].
+
+## Two incidents (locked — 2026-09-11)
+
+Moved to scene → [[01-04 Ruth Refuses the Confiscation]]
+
+## Fertility beat — egg extraction (locked — 2026-09-13)
+
+Right after the Heaven misunderstanding clears — before the party moves on to Lucius's estate — [[Rebecca Foster]] learns Ruth's history: the miscarriages, the exposed daughter, the loveless marriage. She offers, gently and not casually, to extract and freeze Ruth's eggs. No obligation to ever use them. Ruth barely understands what is being offered at first — another alien thing stacked on top of the Heaven confusion — and agrees to the extraction itself; whether to ever use the eggs is a question she is not ready to answer, still married, still grieving. They are banked and not spoken of again for years.
+
+This is the beat that makes the already-locked payoff possible: after the court is broken and she marries [[Felix Aurelian]], the eggs banked here are what Rebecca's IVF uses. See [[Felix Aurelian]] § Ruth, [[01-04 Ruth Refuses the Confiscation]]. Full scene → [[01-06 Ruth's Fertility Offer]].
+
+## Relationships
+- **[[Constantine Aurelian]]**: the son she never had.
+- **[[Faustina Aurelian]]**: employer and, later, the woman whose costume of motherhood Ruth can finally name.
+- **[[Felix Aurelian]]**: later husband, after abdication and rescue.
+- **[[Lucius Aurelian]]**: will interrogate her about the book.
+- **[[Aurelian Secret Society]]**: operative.
+- **[[Helen Reed]] / [[Jack Harlan]]**: they saved her life.
+- **Husband (first)**: loveless after he exposed their infant daughter.
+
+Related: [[Lucius Aurelian]] · [[Aurelian Secret Society]] · [[Faustina Aurelian]] · [[Book I Contact]]

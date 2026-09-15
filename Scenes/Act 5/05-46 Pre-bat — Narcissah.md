@@ -1,0 +1,73 @@
+---
+type: scene
+title: Pre-bat — Narcissah
+sequence: 46
+act: 5
+chapter: 5
+status: idea
+pov: ""
+synopsis: "Before the bat ritual. They are still liches. Capture is theater. Phylactery / skull: Magic Systems §5. Sync: Endgame Locks."
+characters:
+  - "[[Narcissah]]"
+  - "[[Constantine Aurelian]]"
+  - "[[Sasha Veld]]"
+  - "[[Daisy]]"
+location: ""
+notesFile: StoryLine/Sailors of the Stars/SceneNotes/Pre-bat — Narcissah - Notes.md
+created: 2026-09-12
+modified: 2026-09-15
+sourceNote: "[[Narcissah]]"
+wordcount: 658
+---
+
+> [!NOTE] Beat notes — moved here from [[Narcissah#Pre-bat humiliation (locked — 2026-09-11)|Narcissah § Pre-bat humiliation]] (locked — 2026-09-11)
+> This is locked canon, not prose. Draft the scene below the rule; keep
+> the locks intact or update the codex entry to match.
+
+Before the bat ritual. They are still liches. Capture is theater. Phylactery / skull: [[Magic Systems]] §5. Sync: [[Endgame Locks]].
+
+Escalation, in this order, because colonial local governance is implemented before public schools:
+
+1. Election — harmless and politically disruptive. No one hurt directly.
+2. School — children unharmed; teachers and administrators tortured into sculptures.
+3. Labor firm — murderous torture and slavery for the employees; some executed-option stone sculptures.
+
+Recognition gets faster each time. Do not let her walk into court unrecognized a third time.
+
+### 1. Election
+
+Isolated freed-beastmen enclave. Proud of diverse elected leadership. Loyal to [[Constantine Aurelian]] for the manumission. Line they believe: if they turn out evil they will not survive the next election. **No one is hurt directly.** Thralls delay news of who the candidates are — not "they do not read papers."
+
+[[IIreduss|II'red'uss]] is mayor: skeletal, charming, obviously smart. She is representative. She does not disguise. She looks like a beautiful court lady.
+
+First audience: Constantine admires the work and the apparent care for the town. Lookalike-denial (`Narci`). Confirm by sending someone to the town: skeletal mayor.
+
+**Impromptu beheading.** [[Sasha Veld]] is pissed off. She draws, stomps forward, and makes a clean decapitating strike on the laughing woman. Until now they have shot liches until they stopped moving. The headless body picks the head up, puts it back, keeps laughing. That is how they learn the skull rule. Public. Everyone who heard him praise her sees this.
+
+Constantine was about to claim her as family. The thought that stops him: *what if she already knew the parentage and this was an act with her father?* Fear of the pointed laugh. Not fear of dying. Full beat: [[Constantine Aurelian]].
+
+### 2. School
+
+[[IIreduss|II'red'uss]] arrives as uninvited storytime guest. Doting grandfather. Charms the children. Returns them to waiting parents unharmed. Teachers, principal, administrators are sculptures in their offices. AI-free school is why this is not caught in the room. Parents keep children home for a month. A large fraction pulled from school. His face and method are then public.
+
+### 3. Labor firm
+
+Gig / contractor firm. Hire with great pay and benefits. After a week or two you "meet the founders." Everyone who meets them sings praises for life and works without food or sleep.
+
+Pre-reveal hiring is not free. It is very low-cost labor that is only implausibly cheap when you do the math.
+
+A significant number of employees are hired into the company itself on a short term of a day or two as **living sculptures**: an honest job. Pose artfully in the buildings. Get paid. Leave.
+
+Some had an **option executed** on the hiring contract: become a necromantic torture sculpture made to look like stone. Hired for an hour, then "free to leave" — impossible; they are now an immobile sculpture everyone reads as marble.
+
+Rival firms scream abuse. Constantine invites the founders to court to take their measure. One founder is "busy" — opening the imperial economic conference. Second founder comes. `Cissa` steps out of a limo, low-cut modern dress, sunglasses. Gets less far than the election. [[Daisy]], in Constantine's ear: **"FUCK! IT'S HER!"** Capture with a laugh. She tells him to watch Daddy's lecture.
+
+[[IIreduss|II'red'uss]] in a tuxedo. Candid presentation: under the empire's law as written, the business was *legally* turning people into undead thralls for slave labor. Then he explains how to do the same thing without necromancy or thralldom, via cultish company culture and twisted incentives. Bows. Thunderous applause from his employees. Horrified silence from everyone else. He exits.
+
+Authorial frame: this is a legal-loophole smear of an entire system, not the narrator agreeing that markets are slavery. The freedmen town is the counter-exhibit. The lecture should unsettle and lose.
+
+Fallout: financial crisis and a catastrophic crash of the burgeoning stock market. The contract unwind takes a long time.
+
+---
+
+## Draft

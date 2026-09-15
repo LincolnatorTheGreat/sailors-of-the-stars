@@ -1,0 +1,229 @@
+---
+type: character
+name: Kyouka
+group: Antagonist
+aliases:
+  - Kyouka
+  - the first daughter
+  - the nameless daughter
+  - the first succubi
+image: StoryLine/Sailors of the Stars/Images/Kyouka.jpg
+created: 2026-09-12
+modified: 2026-09-12
+tags:
+  - Book/Endgame
+  - Book/I
+  - Book/II
+  - Canon/Locked
+  - Canon/Open
+  - Faction/Kitsune_Empire
+  - Race/Kitsune
+  - Theme/Abandonment_Motherhood
+  - Theme/Basilisk
+  - Tradition/Kitsune_Magic/Ninja
+  - Tradition/Witchcraft/Nymphs
+  - Tradition/Witchcraft/Witches
+  - Tradition/Witches/Succubi
+---
+
+# Kyouka
+
+**Role:** Personal antagonist; inverted daughter of [[Inari Tamamo]]; first succubus
+**Name:** **Kyouka** only. Inari stripped at first exile. Not Tetsuyama.
+**Status:** Active on the human continent. Kill-on-sight in the [[Kitsune Empire]] only. Some human-state identities have wanted posters; glamour makes them weak.
+**Book placement:** Book I rumor offstage (ladies who age too well, court miscarriages), except the **coda**: she is on-page as a nameless glamoured courtesan. Ears and tail hidden. No personal name. No Inari. Faustina calls her **the first succubus** once. Book II on-page as the threat. Not a state-level war. Full coda: [[Book I Coda]] · [[Faustina Aurelian]].
+
+## Book I coda (locked — 2026-09-11)
+
+Moved to scene → [[01-25 Book I Coda — First Succubus]]
+
+## What she is
+Tamamo's **first child**, not [[Inari Haruka]]. Campaign child of Tamamo's first love: a noble, loyal [[Tetsuyama]] oni general (clan ancestor of [[Tetsuyama Kurenai]]; personal name **open**). Already married. His only moral weakness was beautiful women. Tamamo did not count that a flaw. His wife did.
+
+They did not raise the girl. The general left her with his wife. The wife was a governess with a grievance, not a mother. Full ladder below. Personal name **open**. Dead: seppuku after the exile.
+
+After the first exile she learned hedge witchery from **one lone hag** on the human continent, not from a coven school ([[Magic Systems]] §8). She came back, performed the grafting ritual with her father as the unwilling donor, earned kill-on-sight, escaped. She hates her mother. She wants her. Same appetite.
+
+The delusion that organizes the tragedy: she was exiled because the cock was fake; a real one would make Tamamo love her. That reading is wrong. It is her reading.
+
+The general lived diminished and castrated and served as general and advisor until a mortal death centuries ago. Oni are not as long-lived as kitsune.
+
+Among witch covens she is a legendary figure: **the first succubus**. A true grafted cock from her hand is treated as apotheosis. The Basilisk swallowed her whole. She dove. She did **not** look back with open eyes — that sentence belongs to [[IIreduss|II'red'uss]]. She hid the question from herself. She is a predatory sexual beast with human intelligence, only capable of fondness for her favorite toys. Fondness is a leak the cut did not fully take.
+
+## Childhood ladder (locked — 2026-09-11)
+
+Sheet and implication only. Do not stage the brothel, the bandit camp, the carved object, the peasant "practice," or the hag kitchen.
+
+Every mother-figure wanted her **gone**. Concealment was the passing grade. That is why inward shadow later exists, and why a serial rapist grew up unnoticed.
+
+1. **[[Inari Tamamo]]** leaves the campaign child with the general's wife. First abandonment.
+2. **Foster mother / governess.** Duty was to raise and contain the girl, not to love her. Punishment for *visible* mischief, not for the act. Ninja training so the house never has to look at her. When she is present, dump her on oni household guards — that is how she got ki technique; oni heritage is why she could absorb it. Overheard rants: Tamamo only wanted the general for his cock; the wife was the one who loved him. Predation is trained to be silent, not cured.
+3. **Age eighteen.** The governess sends her to a brothel under the guise of "ninja seduction training" — an excuse to get her out of the house.
+4. **Brothel mistress.** Real teacher of beauty and seduction. Kyouka surpasses her in her own trade. Sold to bandits out of professional jealousy.
+5. **Bandit queen.** Owns her as a camp toy. Berates her as a pathetic slut. Doctrine: rapists and raiders sit above sluts to be taken. Kyouka learns the lesson and applies it. The queen never clocks that the toy is the strongest warrior in the camp. Kyouka carves a strapon in imitation of her father's cock, uses it on the queen, leaves.
+6. Returns to the governess. Told to **wait out of sight** until Tamamo finishes the campaign and takes her to the palace. She waits out of sight. She also practices rape and murder on nearby peasants, undetected.
+7. Reports of a serial predator terrify the governess. She sends for Tamamo: hunt the menace *and* pick up the daughter.
+8. Tamamo cannot find the menace. Reunion. Kyouka excitedly reports the practice and shows the carved cock. Tamamo exiles her on the spot, strips **Inari**, screams that she does not want the fake cock. Kyouka's reading: rejected because it wasn't *real*.
+9. The governess understands she catastrophically failed her duty as governess and commits **seppuku**. Love-as-mother was never the duty. The dishonor is the failure to raise and contain the charge.
+10. Tamamo vows never again to lie with a married man. Cause of the practice already on her sheet. See [[Inari Tamamo]].
+11. Exile on the human continent. **The hag** is the next mother-figure. Unwilling teacher. Repeated deniable murder attempts (poison as "potion," miscarriage-drain meant to kill her) that fail and become Kyouka's toolkit. Pregnancy-drain protects her from miscarriage cost and feeds ki. Hag gives in and tries to grow her a cock just to get her out. Ritual fails until **Kyouka's** insight: park life-force in the organ with sex, then castrate. First working graft is a **man's** organ, not an animal's. Kyouka thanks her. Unasked payment: she parks her *own* life-force in that organ, castrates herself, heals, and grafts it onto the hag. The hag did not want it. That is the only graft-transfer that has ever happened. See §8.
+12. Centuries later she drags [[Tullia]] in. The hag bullshits the new student too and is glad when they leave. Later she laughs off a demand to supplicate before the new shadow mistress. Tullia's mercenaries chase her deep into elf forest. Gardens and tools left behind.
+13. Return. Father graft. Kill-on-sight. **The cut.**
+
+The carved object is not the legendary succubus organ. It is a child's wrong answer. The father-graft is the second attempt at the same wrong answer.
+
+### The graft principle outlives the graft
+
+*Locked — 2026-09-12.* *park the life-force in the part you intend to sever, then sever it.* She reuses it centuries later to survive her own decapitation — all of her life-force concentrated into her head before she detaches it. See [[05-36 Kyouka's Fake Death]].
+
+## The cut (locked — 2026-09-09)
+
+After the graft exile she concludes she was not strong enough to be loved. She begins the power project. Then the doubt arrives: *what if power is not what her mother wanted.* That doubt threatens every test she thought she passed. Dissociation. Breakdown.
+
+The cut is **early** — constitutive of the later monster, before the legendary-succubus era and before Tullia. Reconstruction: willfully ignore the question; indulge the impulse of the moment as pain-distraction. She succeeds at this the way she succeeds at every test.
+
+**Hide, not delete.** Inward shadow magic conceals the question from conscious thought. She cannot articulate it or think it. It remains, gnaws, and steers action. She cannot retrieve it on purpose. Outside evidence can still strike — the newspaper photograph and the talking implant child are that strike. Do not give this inward use to other shadow-users. It is her misuse of a childhood skill (concealment as the only passing grade), not clan doctrine.
+
+Two channels after the cut:
+- **Impulse of the moment** — hunt, breed, raid, shatter hospitality. What the centaurs get.
+- **Buried belonging** — stay, tolerate, take apprentices, let a coven build a theology she does not believe. What the witch cults get. That is why she does not randomly murder them the way she slaughters centaurs. A cult is the counterfeit mother she will accept without knowing why.
+
+Book II Helen weeks are the *mask*, not the sitcom era. The sitcom/gag phase is before the cut, when she still thought she was passing tests. After the cut the same behavior is appetite with a costume.
+
+**The unused out:** send a letter and ask Tamamo what she wanted. The clean window is after the first exile and before the graft — Tamamo had already refused the axe. Kyouka never sent it. She was more afraid the answer was *I did not want you* than of any other fate. The graft is what she built instead of the letter.
+
+Do not put "pre-adamite" in her mouth. Colonial/doctrinal language only.
+
+## Appearance and manner
+Predatory warlike reflection of Tamamo. Same wide childbearing hips. Heavy round breasts a few steps under Tamamo's (not quite head-sized). Visible muscle and amazon stature from the oni father. Dark hair and tail like her mother. More tanned from traveling often unglamoured. Slitted **yellow-orange** eyes. Long pointed tongue.
+
+Two faces:
+- **Courtesan / druid:** tongue put away, glamour on, human intelligence doing a job.
+- **Mask off:** wide grin, tongue hanging, blood on claws. When she cums with her cock the tongue lolls out, the eyes roll back, speech slurs. When fully unrestrained and reveling in instinctual pleasure, she gekkers like a fox — not exactly the same sound, close enough to be unmistakably non-human, yet recognizably human enough to still read as mad, wild cackling. Use after cover drops.
+
+Shadow-clothes as default dress. Cock is hidden in a shadow/spatial pocket under a crotch tattoo until she wants it seen. Virility improved past the donor over centuries of ki work: almost no refractory period; loads that do not thin no matter how many she releases one after the other. A whole coven can be bred across a single 48-hour weekend.
+
+## Why she hunts
+She likes a type: beautiful, sexually manipulative, hungry for power. Those women become repeating partners and apprentices. [[Helen Reed]] is the opposite — craft, marriage, strictly heterosexual — which is why weeks of flirting die. The seduction was doomed even without Sam.
+
+Default mode: seduction, sometimes a rape in an inn and no pretense, leave town. Barbarian raid-mood is rare. Bandits who take her on the road are a joke she lets them finish (she enjoys getting bred, so having the whole bandit camp brutally fuck her until they exhaust themselves is funny to her) before she tears the camp apart. Sometimes she cripples the bandits by breaking their legs, before fucking them to death by exhaustion and dehydration, and lets the captured women have a go at some revenge. She walks the other captured women out because the camp is in the way. She is not a rescuer.
+
+She wants Tamamo and, once she knows the sister exists outside of her homeland, Haruka. She does not learn Haruka is with the colonists until *after* the Helen attempt.
+
+Because of her lust for her mother, and her mother being the platonic ideal of the seductive, full-figured MILF, she is not aroused by petite or overly young women.
+
+Courtesan identities in successor courts give real political weight she does not personally care about. [[Tullia]] insisted she walk those rooms. She enjoys cucking high nobles who mock a courtesan behind her back or even to her face, and bedding those same husbands, who do not know she is why their wives miscarry. Many of those pregnancies were hers.
+
+## Magic and body
+- **Oni ki:** catches blades, shatters steel, tears a man limb from limb with pure brute strength. Steel blades and arrows barely scratch her.
+- **Shadow ninja arts:** short shadow-step, concealment, glamour, summoned clothes, hide ears and tail, hide her cock. **Inward concealment (locked — 2026-09-09):** she can hide a thought from herself. Hide, not erase. She cannot retrieve it on purpose. Outside evidence can still strike. Hers alone.
+- **Witchery:** mystic shortcut. Fuel is destroyed pregnancy. She does not need life-extension as a kitsune, which leaves her more power to use to fuel her Ki and curses. See [[Magic Systems]] §8.
+- **Druid cover:** midwife/healer front.
+- **The grafting of male genitalia:** she can draw male life-force through sex (decades off the lifespan and prolonged physical weakening of their vitality, not instant death for healthy, strong men), park it in the organ, then take it by castration and grafting onto a witch's pubic mound. She did this to her father. Reveal by Kurenai's story — **after the Empress arc**, not after the first rifle. Do not stage the surgery.
+- **Transfer (locked — 2026-09-11):** moving a graft already worn requires the current wearer to park life-force in it and be cut the same way. Kyouka can do that to herself and heal. She did it **once**, onto the hag, first working (man's) organ. Nobody else can park life-force, so nobody else can transfer. Fake-death pulp destroys her own graft. No salvage. [[Magic Systems]] §8.
+- **Helen's biology knowledge, order of use:** (1) track her *own* fertility windows when she seduces men; she feels implantation almost immediately — that confirms the teaching. (2) covertly track Helen's cycle and time the assault for a fertile day. (3) give the *calendar* knowledge to covens; it spreads among witches as immediately useful. (4) after escape, forced implantation through contraceptives — cheap ki, remote-miscarriage return ≈ cost, fetish not a farm. she is also able to manipulate her own ovulation cycle to make herself more fertile and have twins or triplets, after she learns the mechanism of it from Helen, which increases the speed of her growth and recovery of power.
+
+**Gun cap (Book II crawl):** pistol hurts and does not always stop her, needs direct hits to weak points (eyes, neck) to seriously injure her enough to drive her off. Rifle can stop the fight, and grievously injure her, but not penetrate the skull other than through her eye sockets. She cannot fully heal in combat. After Jack she flees. Later plate changes what HMGs do. It does not change this first fight.
+
+## Covens and succubi
+Heads of covens with grafted cocks are titled **succubi**. About twelve in total number. Kyouka must be in the room guiding the ritual for a lasting graft. Ordinary witches stay witches. Lesser hedge circles are weather. Honored guest at any coven she visits; she will bed and impregnate the circle. Her late-term fetuses (kitsune magic + oni blood, never born alive when she is the sire) are premium fuel and buy a few extra years.
+
+She privately holds coven ideology in contempt. She still tolerates the cults. The buried question wants a mother; worship is the counterfeit. [[Tullia]] is found already post-cut. Funny is the conscious excuse. The buried reason is that Tullia stood in the massacre and demanded a place in the story.
+
+### Teachability
+
+*Locked — 2026-09-11.* Oni ki is bloodline; witches cannot become her that way. Shadow requires a mental state of emptiness — "you do not exist" — which is incompatible with the ego and vanity the cult runs on. Inward concealment is her childhood misuse, not coven doctrine. Witchery is what the franchise actually scales. She is an indifferent figurehead. Tullia is the theologian. A few sharp witches realize they cannot become Kyouka and refuse to think it, because the thought attacks their vanity. Tullia kills anyone who says it aloud.
+
+#### Exception
+
+*Locked — 2026-09-09.* one fetus from that cock survives. [[Inari Tamamo]] implants a sample taken at the Helen scene, carried in Tamamo's own modified womb with colonial obstetrics. Genetically the Tetsuyama general's daughter. See Two daughters and [[Inari Tamamo]].
+
+She can be a **mother**. She cannot be the living **father**. One known *carried* child exists: the nameless girl by [[Felix Aurelian]], raised by a coven for [[Faustina Aurelian]]. See those sheets.
+
+### The reward, the pregnancy, and the assassination attempt
+
+*Locked — 2026-09-13.* She is not chosen for Felix by chance — the [[Court Spymaster]] hands her to him as a reward for coercing him into berating Constantine (see [[01-05 The Performance]], [[Court Spymaster#The reward|Court Spymaster § The reward]]. The resulting pregnancy becomes a target: the spymaster expected her to be on contraceptives like every other courtesan, and his actual motive for the order to "dispose of the pregnant courtesan" (see [[Book I Contact]] § forest ambush) was not political liability but his own established inferiority complex — one more insufferably capable Aurelian bastard was more than he could stand. She survives by tearing the assassin leader's eye out mid-fight and keeping it as a keepsake rather than destroying it — the origin of his already-locked PTSD trigger, and the instrument she later uses against the spymaster himself. See [[Court Spymaster#The office (locked — 2026-09-13)|Court Spymaster § The office]]. She becomes entangled with [[Faustina Aurelian]] later, not from this incident directly but from Felix panic-offering her as a slave after Constantine's escape — see [[01-02 The Peace Offering]]. This is the actual origin of the "occasional lover after her marriage" relationship already locked on Faustina's sheet.
+
+[[Tullia]] is her favorite succubus (“stallion”). Faustina's mother sits in Tullia's coven.
+
+## Two daughters (locked — 2026-09-09)
+
+They are not the same beat. Both are outside evidence walking around the ward. She does not decide to ask. She is shown an answer she never requested.
+
+| Child | How she exists | Raised by | What she does to Kyouka |
+| --- | --- | --- | --- |
+| Nameless girl | Kyouka carried [[Felix Aurelian]]'s child to term | Felix and [[Ruth the Maid]]; Tamamo visits as grandma | A newspaper photo of Tamamo loving her is what triggers **surrender** |
+| Implant girl | Semen from the Helen assault, given to the Kitsune Empire for a tracking ritual that failed, kept by Tamamo, implanted after Tamamo leaves the breeding frenzy | Tamamo, mother-first | Pictures in the cell, child just beginning to talk, love visible and mutual — this is what makes Kyouka request **seppuku**, forgive the original abandonment, and refuse to shame that daughter |
+
+Clinic cover: unlabeled imperial donor. [[Rebecca Foster]] suspects and allows it; both men who could be called father would have said yes. Detail: [[Inari Tamamo]].
+
+## Centaurs (locked — 2026-09-09)
+
+They fill her like nothing else. They are also the only sapient species fast and durable enough to escape her on foot with any reliability, and their archery unhorses a chase. She will not spend a life becoming a wyvern rider.
+
+She could have had welcome visits — the strange fox the tribe half-fears and half-receives. She shattered hospitality by murdering a host chieftain. That massacre is the **Tullia** incident, centuries ago, and it *is* the origin of the bogeyman reputation. She has raided them ever since instead of being received. Impulse channel, not belonging channel. Do not reconcile her with the tribes later.
+
+Later colonial chases (taillights, aircraft) bring the memory back: she is fast; she is not a horse at full gallop.
+
+## What the crew knows, and when (locked — 2026-09-09)
+
+The reader has already seen the courtesan's cock and the title *first succubus* at the Book I coda. The crew has not. After the Helen attempt the crew has a traveling druid who tried to rape Helen. [[Ruth the Maid]] IDs the glamour-down recording as the **courtesan who seduced Felix**. Not kitsune. Not a name. The recording must not read as fox.
+
+[[Tetsuyama Kurenai]] puts the name on it only after the Empress arc culminates: the rescued nameless girl is kitsune and looks like Tamamo; that child came from the courtesan; [[Faustina Aurelian]]'s last monologue says the courtesan sired her miscarriages. Ancestor story waits for that assembly. Do not have Kurenai brief the room after Jack's first magazine.
+
+Kyouka herself knows Haruka exists after the Helen escape. Dramatic irony lives in the gap between the rifle and the monologue, not in the later wreck.
+
+## Book II contact with the crew (locked)
+
+Moved to scene → [[02-27 Kyouka Contacts the Crew]]
+
+## Tools of man and the wreck (locked — 2026-09-09)
+
+Moved to scene → [[05-31 Tools of Man and the Wreck]]
+
+## Elves and the long hunt (locked — 2026-09-09)
+
+Moved to scene → [[05-35 Elves and the Long Hunt]]
+
+## Fake death, wandering, surrender, seppuku (locked — 2026-09-09; womb/lock 2026-09-12)
+
+Moved to scene → [[05-36 Kyouka's Fake Death]]
+
+## Visual reference
+Standing / unglamoured:
+
+![[Kyouka.jpg]]
+
+glamoured druid identity:
+
+![[Kyouka glamoured druid.jpg]]
+
+Courtesan identity:
+
+![[Kyouka courtesan.jpg]]
+
+Mask off / hunt:
+
+![[Kyouka pounce.jpg]]
+
+![[Kyouka pounce bloody.jpg]]
+
+![[Kyouka strut bloody.jpg]]
+
+![[Kyouka crawl bloody.jpg]]
+
+## Open
+- Father's personal name
+- Wife's / governess's personal name (dead: seppuku after exile)
+- Hag's personal name (only hag on-page; do not invent)
+- Brothel mistress and bandit queen need no names
+
+## Related
+- [[Inari Tamamo]] — mother; grandmother of the nameless girl; mother of the implant girl
+- [[Inari Haruka]] — later sister
+- [[Tetsuyama Kurenai]] — clan of the ruined general
+- [[Tullia]] — favorite succubus; stallion; bureaucratic Basilisk
+- [[Faustina Aurelian]] — student, occasional lover after her marriage, would-be god-empress
+- [[Narcissah]] — her bedroom skill is one of three things Narcissah's synthesis-seductress archetype combines and exceeds (locked — 2026-09-13; see [[Narcissah]] § The archetype seductress)
+- [[IIreduss|II'red'uss]] — the dive that never looked back; contrast, not ally
+- [[Helen Reed]] · [[Jack Harlan]] · [[Richter]] · [[Rebecca Foster]] · [[Magic Systems]] §8 · [[Plot Outline]] · [[Endgame]] · [[Book I Coda]] · [[Snow Elves]]

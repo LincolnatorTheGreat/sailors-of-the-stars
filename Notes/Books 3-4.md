@@ -1,0 +1,45 @@
+---
+type: note
+title: Books 3-4
+created: 2026-09-12
+modified: 2026-09-12
+tags:
+  - Arc/Brandt_Tamamo_Romance
+  - Arc/Felix
+  - Canon/Locked
+  - Flow/Outline
+  - Theme/Abandonment_Motherhood
+---
+
+# Books 3–4 — Tamamo In Person
+
+Locked (2026-09-08): This is when the empress leaves the letter and the pout. Tamamo enters the diplomatic picture in person after Book II reports exist.
+
+---
+
+## Brandt / Tamamo Romance & Redemption Arc
+
+- **Pursuit of [[Admiral Elias Brandt]]:** Tamamo offers herself. Brandt refuses (honor / crew morale). She offers marriage + monogamy. He still refuses while she is Empress.
+- **Fertility-mod hunger** after Haruka's letters about [[Rebecca Foster]]; Rebecca's warning; the decade of abandon; Brandt's revulsion at *scale*, not clothing; clinic, surrogacy, pull-back.
+- **Redemption path:** Surrogacy clinic. She stops sleeping with others. Eventual epilogue: abdicates after training a successor, converts, marries Brandt. Large family.
+
+---
+
+## Haruka / Marcus
+
+- Haruka may convert and marry Marcus by late Book II or early Book III; she keeps some knowledge back from home.
+- The *empress's* redemption (abdication, conversion, marriage) does not happen until after training a successor — this is a multi-book arc, not a quick resolution.
+
+---
+
+## Political Payload — Reunification (Books 3–4)
+
+This is the core political outcome of Books 3–4, not endgame.
+
+- **Successful (or partial) reunification** of the human empire under Constantine as **legitimate restorer** — not a usurper, but the heir of the converted official successor — with colonial backing. This is the political payload of the society's centuries-long work.
+- **The accession (locked — 2026-09-08):** When Constantine returns able to genuinely rule, the figurehead emperor [[Felix Aurelian]] — his father — finds the courage to voluntarily abdicate in favor of his returning heir, openly denying the ambitions of the courtiers who raised him, and in so doing breaks the cycle of suffocating courtiers controlling the throne. See [[Felix Aurelian]] Character Arc.
+- Growing discontent calls Constantine the "puppet emperor" through Books 2–3. The reveal that the sky-people *could* have trivially conquered the empire and instead spent blood and treasure to *restore* it becomes a central pillar of his legitimacy — this reveal comes with the public nuclear disclosure during the lizardmen invasion (see [[Endgame]]), but the reunification itself is complete by the time that crisis begins.
+
+---
+
+Related: [[Overview]] · [[Book I]] · [[Book II]] · [[Endgame]] · [[Inari Tamamo]] · [[Admiral Elias Brandt]] · [[TODO]]

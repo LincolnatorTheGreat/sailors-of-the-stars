@@ -1,0 +1,59 @@
+---
+type: scene
+title: The Terror Ladder
+sequence: 17
+act: 1
+chapter: 1
+status: idea
+pov: ""
+synopsis: Supersedes the shorter Bravo-only note.
+characters:
+  - "[[Lucius Aurelian]]"
+  - "[[Marcus Hale]]"
+  - "[[Brünnhild]]"
+  - "[[Jack Harlan]]"
+location: ""
+notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Terror Ladder - Notes.md
+created: 2026-09-12
+modified: 2026-09-15
+sourceNote: "[[Lucius Aurelian]]"
+wordcount: 867
+---
+
+> [!NOTE] Beat notes — moved here from [[Lucius Aurelian#Realization — Terror ladder (locked — 2026-09-07)|Lucius Aurelian § Realization]] — Terror ladder (locked — 2026-09-07)
+> This is locked canon, not prose. Draft the scene below the rule; keep
+> the locks intact or update the codex entry to match.
+
+Supersedes the shorter Bravo-only note.
+
+### Time scale
+
+*Locked — 2026-09-08.* The full sequence — modern algebra, calculus, modern number systems (Roman numerals and abaci are Lucius's baseline), through to practical Newtonian mechanics — takes **close to a year, or at least several months**, at Lucius's estate. This is not a weekend tutorial. The learning is slow because the gap is so fundamental: a Roman-educated scholar must rebuild arithmetic and symbolic reasoning before physics can land.
+
+### Constantine's parallel
+
+*Locked — 2026-09-08.* Constantine figures out the mathematical side faster — there is less to unlearn — and dives into the harder, more abstract branches: electromagnetic physics of vector fields, linear algebra, and higher pure mathematics that Lucius does not need for practical mechanics. He is the elder student's faster mathematical twin, even as he is the younger one by birth.
+
+After accurate astronomy and Newton (momentum, kinetic energy, orbit as continuous fall), Lucius derives city-killing kinetic bombardment by himself. Delight, then the arithmetic, then the worse fact: months of conversation have a hole in them. Marcus was being remarkably candid for a foreigner with diverging interests: Marcus has told him plainly who they are, why they are here, and exactly what they want, which is a degree of honesty that is unexpected in his Roman political frame of reference, though he certainly appreciates the honesty. That is, until he derives the implications of KKVs, and realizes Marcus has been candid about what Marcus considers harmless. Lucius does not know where that line is.
+
+The KKV is a **false summit**. Trajectories can be seen and, in principle, intercepted. Frightening, comprehensible, defensible given detection. He can live with it as a statesman.
+
+He confronts [[Marcus Hale]]. Marcus is reluctant because Lucius has just demonstrated why they were silent. Castle Bravo (*Trinity and Beyond*). Prepare him with numbers before the cloud: yield, that it was a *test*, that it exceeded design intent. Constantine is in the room (he overheard the KKV talk) and takes the image in the guts. Marcus had hesitated before bringing him in — **excluding him would reopen the "not good enough" wound left by the court tutors who told Constantine he was inadequate**, and Marcus recognized the risk. After the hesitation, Marcus decided the greater harm was secrecy: if Constantine was smart enough to overhear and understand, he was smart enough to be included, and hiding it from him would confirm exactly the suppression the tutors had taught him to believe. So Constantine is in the room when Marcus shows Castle Bravo, and takes it in the guts. Lucius takes the system: powered flight 1903, fission 1945, thermonuclear and ICBMs while spaceflight is infancy, no reliable shield, retaliation as "defense," false alarms, human judgment as the last wall. He tries not to shake. His body does it anyway. The toga is soaked by the end. He is angry at the body. Unlike Constantine, who was rendered gibbering in terror by the sight of a mile-wide fireball, Lucius is not so afraid of the existence of city-destroying weapons in and of themselves; he could calculate the means to make his own. What terrified him was the ***absolute screaming madness*** that was the strategic condition of the cold war, where at any moment the world could end in an afternoon with no feasible means of defense. A shaken, solemn question to Marcus follows: "*how are you people still alive?*"
+
+"Do you have one?"
+
+Yes. Not the trailing fleet. **Aboard *Astrassil*. Over their heads. Hundreds** of pulse units at 30kt and **dozens** at 5–10 Mt. The ship is not just a machine built to survive repeated nuclear explosions, but built to ride the fury of bottled suns as wind upon its sail to travel between stars. The bottled suns are the engine (Orion + laser-sail boost) and were packed as dual-use civil-engineering charges for a world that was supposed to be empty rock. PAL and sanity checks. No colonial first-contact nuclear doctrine. War delivery is a jury-rigged cargo ejection rack on [[Brünnhild]].
+
+### Small-end yield
+
+*Locked — 2026-09-10.* ~1 kt is not a separate tactical stockpile. It is a 30 kt pulse charge with boosting removed and implosion symmetry deliberately mistimed to cut compression — discussed earlier as a tactical-deployment concept. [[Jack Harlan]] gives ground-effect numbers for that *small* end only. Lucius or Marcus scales to the 30 kt and the 5–10 Mt charges. Jack does not walk them through boosting or symmetry. “Quarter mile inside the fireball” attaches to the megaton magazine, not the 30 kt units.
+
+The keys to humanity's destruction are the keys to the stars — literal engineering. They cannot jettison the magazine as theater. It is propulsion and a shovel.
+
+He walks the estate the next morning. Same breakfast. Same pump. Restraint is one of their technologies, and they are improvising its use on *him*.
+
+Slavery track, separate and slower: he can accept the economic argument (cheap coerced labor kills investment in machines) before he accepts Marcus's moral absolute. Do not patch him in one conversation.
+
+---
+
+## Draft

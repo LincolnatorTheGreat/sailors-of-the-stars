@@ -1,0 +1,114 @@
+---
+type: character
+name: Sasha Veld
+group: Away Team
+aliases:
+  - Sasha
+  - Veld
+image: StoryLine/Sailors of the Stars/Images/sasha_veld.jpg
+created: 2026-09-12
+modified: 2026-09-12
+tags:
+  - Arc/Constantine
+  - Book/Endgame
+  - Book/I
+  - Canon/Locked
+  - Race/Human
+  - Theme/Pride
+---
+
+# Sasha Veld
+
+**Role:** Engineer / Mechanic / Tinkerer / Bladesmith  
+**Affiliation:** First Pioneer Ship – [[Away Team]]  
+**Status:** Active  
+**Origin:** Martian (grew up in lower gravity)
+
+## Overview
+Sasha Veld is the away team’s primary engineer, mechanic, and tinkerer. She has a serious hobby of traditional fine craftsmanship with hand tools and “climbing the ladder of mechanical precision.” She is an excitable genki motormouth whose first instinct is to start chattering at the nearest blacksmith or carpenter about whether her knowledge of traditional historical craftsmanship is accurate. She is also a highly skilled HEMA practitioner and master bladesmith who hand-forges intricate pictorial Damascus steel.
+
+She is a **Techno-Puritan convert**, young and still unmatched when the pioneer ship launched. She expected to enter the marriage market when the main colony ships arrived. She is the eventual romantic interest of [[Constantine Aurelian]] (see Character Arc).
+
+## Character Arc
+- **Pride → humiliation → conversion:** She succumbs to well-earned pride before twenty; after poorly considered words to a collaborator, she recognizes she was being a dick and that hogging credit was sabotaging the project. She makes public apologies that are personally humiliating but restore her image. One of those collaborators introduces her to [[Techno-Puritanism]]; she converts.
+- **The pioneer mission:** Shortlisted because she personally built an industrial base from almost nothing — the exact pioneer problem. The pride lesson is load-bearing: it is why this convert stayed unmatched and hungry for a people, not an audience, and why she can teach Constantine without being worshipped.
+- **Mentor → admirer → wife:** She begins as the cool big-sister teaching [[Constantine Aurelian]] engineering and swords; over ~2 years she comes to admire the man he becomes; romance develops; marriage is in-faith after his conversion → he lands a hero-consort role.
+
+## Origin (locked — 2026-09-06)
+Relatively poor Martian orphan. As a child she saw a documentary on blacksmithing and the industrial revolution and became obsessed with the history of craftsmanship. She taught herself to pull metal out of rock in bloomeries and to forge it, with AI help and almost no money.
+
+She is a singular genius at material craftsmanship. She started a YouTube channel on historical blacksmithing and on building progressively more capable DIY machine tools from scratch. The capstone was an industrial CNC machine built from first principles — starting from literal rocks, natural materials, and her hands — mostly to prove it could be done. The pictorial Damascus blades plus the from-nothing industrial ladder plus a boisterous teasing tomboy personality earned her a real following. She played up the 6'9" muscle-mommy tomboy-nerd bit as brand.
+
+**Pride.** She succumbed to it. Well-earned, in her case, but still pride: before twenty she decided she was better than most people because she had done this herself. After poorly considered words to another creator on a collaboration she recognized that she was being a dick, and worse, that hogging credit for a full DIY-from-nothing industrial base was going to sabotage the project itself. She made public apologies that were personally humiliating and that restored her image. Views and donations had already dropped after the mistreatment of collaborators. She considered leaning harder into the sexual side of the muscle-mommy persona on Patreon to keep funding the work.
+
+One of those collaborators introduced her to [[Techno-Puritanism]]. She converted. The mission shortlisted her because she had personally built an industrial base from almost nothing but knowledge and skill — the exact pioneer problem.
+
+The pride beat is load-bearing. It is why a convert this competent was still unmatched and still hungry for a people, not just an audience. It is also why she can teach Constantine without needing him to worship her: she already learned what happens when the project becomes about her.
+
+### Martian dose
+
+*Locked — 2026-09-11.* Government anti-atrophy drugs were calibrated for ordinary human activity, not her daily intense workouts. She was too poor to get a proper doctor visit and never asked whether the standard prescription was still correct. Streaming money finally bought a checkup. Corrected before the mission. Poverty left a physical mark, not just an origin story.
+
+## Book I teaching (locked — 2026-09-07)
+
+Moved to scene → [[01-11 Metrology Before Machines]]
+
+## Current pride and blind spot (locked — 2026-09-12)
+The youth pride above (fame, hogging credit) is resolved — that is what the conversion cost her. What she has never had reason to examine is a different pride, active now: pride in engineering and craftsmanship first, strength and physique and traditional-weapons skill second. She hates playing politics and would rather win a problem through technological power or raw might than through subtlety. It is not the same flaw as the YouTube-era one; it is the temperament the humbled version of her still has. In modern weapons development she pushes for bigger effect ("more biggatons"); [[Jack Harlan]] is the one who correctly argues for sharper, smaller tools over bigger hammers, from practical military experience she does not have. She also reads local combat capability worse than he'd expect from her — except she actually understands *how the locals fight*, historically and technically, far better than Jack does; he underestimates her on that specifically because he assumes his modern-war experience generalizes downward, and it does not.
+
+### The Jericho demonstration
+
+*Locked — 2026-09-12.* Book I, once local smiths have engaged with real precision metrology (after [[01-11 Metrology Before Machines]]) and helped hand-build the parts themselves. Full scene → [[01-16 The Jericho Demonstration]].
+
+## Book I forest (locked — 2026-09-11)
+
+Moved to scene → [[01-18 Book I Forest — Sasha]]
+
+## Endgame
+By the square she and Constantine (and Daisy and Vespera) are beloved public figures. In the run-up to the square, she has been enthusiastically, publicly explaining weapons of mass destruction — including bioweapons — to crowds who adore her for it, the same enthusiasm already locked as her core pride (§ Current pride and blind spot). [[Narcissah]] wants the mob to tear them apart, not to kill them herself. **Corrected 2026-09-13:** at the square itself, Sasha and Vespera's reaction is shock and horror only, in the moment — the monologue has exactly one payload, and it isn't aimed at them (see [[05-49 The Public Square]] § Simplified to one payload). Any reckoning with her own public enthusiasm having the same shape as the paperclip-maximizer logic belongs in a later scene, not this one. When Vespera considers erasing her own personality after learning she inspired the bat-plague, Sasha stops her. Protect that scene.
+
+## Physical Description
+- **Height:** 6'9" (Martian upbringing + intense physical labor + standard Martian muscle-and-bone growth medicines; dose corrected before mission)
+- **Skin:** Properly black
+- **Hair:** Naturally dark iridescent purple (genetic editing); long
+- **Build:** Extremely muscular and amazonian, yet well-proportioned (big perky breasts, wide hips, firm ass).
+- Can casually lift and carry a grown man over her head.
+- **Typical clothing:** Skintight leggings, loose tank tops and/or sports bras; wraparound safety glasses when working
+- Often sweaty and forge-sooted when working metal
+
+## Personality & Manner
+- Genki, excitable, motormouth
+- Whimsical and vulgar sense of humor shaped by internet culture (may unironically say “poggers”)
+- Open disdain for courtly manners
+- Enthusiastic teacher
+- Sees the prince first as a little brother; later admires the man he becomes
+
+## Skills & Capabilities
+- Advanced engineering, mechanics, and tinkering
+- Traditional fine craftsmanship and historical tool technology
+- Master bladesmith: hand-forges complex pictorial Damascus patterns
+- HEMA practitioner; extremely skilled and patient swordsmanship teacher
+- Proven ability to stand up a tool chain from ore and first principles — bloomeries through CNC
+- [[Constantine Aurelian]] becomes highly skilled with a blade under her instruction
+
+## Signature Weapons & Craft
+- **Primary showpiece:** Nearly 5-foot zweihander (~4 feet of blade) with a repeating detailed scene of dolphins jumping through flaming rings over ocean waves. Vibrant colors from oxides, selective anodization, and different alloys.
+- Smaller pieces include a celestial dagger (crescent moon + Milky Way) and a vulgar “bollocks” dagger with swordfighting-penises pattern and bulbous mushroom profile.
+
+## Relationships
+- **[[Constantine Aurelian]]**: mentor → wife after conversion. [[Daisy]] ships them.
+- **[[Vespera]]**: local AR agent; arrow overlay; the personality-surgery refusal.
+- Works closely with the rest of the [[Away Team]].
+
+## Local AR Agent
+**[[Vespera]]** – Female vampire bat with comically dramatic chuunibyou (Megumin-like) personality. Enormous floppy wizard hat.
+
+## Notes
+Sasha is one of the most immediately alien-looking members of the crew to local eyes. Inside the crew the later marriage is not a doctrinal scandal: she was already in the faith, and he converts.
+
+Her civilization treated a rocks-to-CNC bootstrap as a YouTube hobby. That is the fact Lucius has to live with after he understands the three-plate method.
+
+## Visual Reference
+![[sasha_veld.jpg]]
+
+Related: [[Away team]] · [[Book I Contact]]

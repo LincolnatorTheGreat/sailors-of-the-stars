@@ -1,0 +1,26 @@
+---
+type: note
+title: Key Early Plot Beats
+created: 2026-09-12
+modified: 2026-09-12
+tags:
+  - Book/I
+  - Flow/Outline
+  - Theme/Contact
+  - Theme/Sanctuary
+---
+
+## 6. Key Early Plot Beats (Established)
+
+1. Disastrous first contact elsewhere, partly triggered by an openly displayed crucifix / iron-cross livery.
+2. [[Away Team]] keeps the cherry-red Iron-Cross VTOL hidden.
+3. [[Constantine Aurelian]] and his maid flee after the Scripture is discovered by the spymaster, who attempts to assassinate Constantine before this can become widely known; false-flag assassination attempt is foiled by the maid.
+4. They are making for the uncle's lands when the remaining assassins catch up. Away team stumbles into the fight, kills the assassins (bullet holes through armor), and performs emergency surgery that saves the maid.
+5. Team flies Constantine directly to the uncle, causing the tracking spies to believe him dead. Bodies are found weeks later; the court realizes he lives.
+6. Peaceful contact with a nominally friendly scholar-noble (the uncle). Temporary safe haven in his manor. Mapping, cultural exchange, and the beginning of real political calculation begin here.
+7. Prince receives AR glasses; [[Daisy]] begins her shipping campaign and running commentary. He is exposed to meme culture via the group chat and DMs; most of it remains incomprehensible, but he slowly acquires partial literacy with Daisy's help.
+8. Long-term: land negotiation under the ticking clock of the main colony ship's arrival; gradual unification project with Constantine as the legitimate restorer; industrial and military technical assistance; slavery and Christian questions; eventual larger threats.
+
+Load-bearing locks live on [[Book I Contact]], [[Book I Coda]], [[Courtyard Bolt]], and [[Sanctuary Theology]] — this page is the eight-beat spine only.
+
+Related: [[World Bible]] · [[Plot Outline]]

@@ -1,0 +1,177 @@
+---
+type: character
+name: Narcissah
+group: Antagonist
+aliases:
+  - Nar'ciss'ah
+  - Narcissah
+created: 2026-09-12
+modified: 2026-09-12
+tags:
+  - Book/Endgame
+  - Canon/Locked
+  - Canon/Open
+  - Faction/Lizardman_Empire
+  - Faction/Lizardman_Empire/Lich_Generals
+  - Location/The_Public_Square
+  - Race/Lizardman
+  - Theme/Basilisk
+  - Theme/Pride
+  - Theme/Worth
+  - Tradition/Necromancers
+---
+
+# Nar'ciss'ah
+
+**Role:** Human lich; protege and "daughter" of [[IIreduss|II'red'uss]]; biological daughter of [[Marcus Aurelian]]  
+**Status:** The only human ever granted full lichdom among the lizardmen
+
+## Origin
+Daughter of [[Marcus Aurelian]] and his wife, who died in one of II'red'uss' early choice-traps. II'red'uss kept the infant as a slave of one of his more useless and cruel sons, intending to use her later to break Marcus's will. When she displayed extraordinary natural talent for necromantic magic, II'red'uss "saved" her from his son’s cruelties and took her as his own protégé, raising her as a daughter.
+
+She does not know that the rocking-chair “Uncle Marcus” is her biological father. Marcus does not know she is his daughter until the hatch.
+
+## Appearance (locked — 2026-09-10)
+
+Lichdom young enough that she is still in the prime of her beauty when made immortal. Gorgeous human seductress for centuries. She does not wear his undead style. Bisexual.
+
+## Relationship with II'red'uss
+- II'red'uss is not capable of love. His "doting" is craftsman's pride in his greatest masterpiece. She believed this was love.
+- She loves him as the father she was denied at birth.
+- She gleefully filled the mold. Authentic monster for centuries, not a secret good girl.
+- As a priest in her own right, she has met her father's old flame before, through the same centennial ghost-communion, prior to the current story's events — see [[Lizardmen#The old flame (locked — 2026-09-13)|Lizardmen § The old flame]]. Her own enthusiasm for [[Sasha Veld]]'s public WMD lectures reminds her of the old flame, sparking the bat-plague concept she conceives and II'red'uss later supplies the means for.
+
+## Basilisk test (locked — 2026-09-11)
+
+Same shape as [[Kyouka]], independently arrived. Not "who is my biological father" (withheld from her). The question she was too afraid to ask: whether a father who raised her as a weapon and called his pride love actually loved her; what she was being shaped into, and why. Fear of asking let the lie hold for centuries. Collapse has to come from outside (the recording) because an internally-generated collapse would have required the courage to ask first.
+
+The first-sculpture devotee failed the opposite test: tell her the truth; he would not risk her hate. Two failed tests orbiting the same secret.
+
+## The Grandeur of Villainy — the book, and her father's pride (locked — 2026-09-13)
+
+She came to him a slave already starved of love, saved from a cruel master into the household of the only person who ever singled her out for anything but cruelty. That hunger never gets satisfied; it gets redirected. It is the actual engine, decades later, behind an industrial-scale cult of adoring devotees — she became fluent in manufacturing, in others, the exact thing she never got enough of herself.
+
+The one time she comes closest to what she believes is genuine fatherly pride: the day she dramatically declares she will follow in his footsteps and become the archetype every future villainous seductress is cut from — something he could never have accomplished himself, being neither a seductress nor able to operate at her scale. He is not capable of love, and what she reads in his eyes is not love. It is recognition — a fellow believer independently reaching his own metaphysical conclusion and extending it somewhere he personally cannot go. Neither of them can tell the difference, and to her, in the moment, there is no difference. It is the proudest she has ever been of herself in her life. See [[IIreduss#The same pride, from his side (locked — 2026-09-13)|II'red'uss § The same pride]], from his side.
+
+**The book.** A single combined autobiography, published under both their names: *The Grandeur of Villainy*, by II'red'uss and Narcissah. On its cover, ordinary business-biography framing — the two of them, their rise, their success. Inside, laid out as thesis: how they intend to become the model archetype of all future villains, augmented by II'red'uss's argument that grandeur on a truly universal scale is inevitable, by the colonists' own cosmology run in the opposite direction. Deliberately written as a dark mirror of [[The Martyrdom of Man|*The Martyrdom of Man*]], the colonists' own holy book. Nearly anyone who reads and understands it is genuinely shaken.
+
+## The worthy rival (locked — 2026-09-13)
+
+After [[Constantine Aurelian]] reads the book and delivers [[Constantine Aurelian|his inversion]] of it — turning the same cosmology into an ambition to become the archetype every future hero is cut from — Narcissah sees exactly what she has always wanted and never had: a genuinely worthy rival to scheme against, not a performance of one. She agrees, honestly and without irony, that he is worthy. She is more delighted by him for it being real, the same craftsman's aesthetic that made her father find genuine fascination in [[Marcus Aurelian]] rather than boredom with another broken captive — prizing authenticity in the one domain each of them is a connoisseur of.
+
+This is precisely why her final monologue targets his worthiness and nothing else. She does not spend her craft on things that aren't real, and his worthiness is the realest thing available to her. The content is already locked on his own sheet's Relationships line: she tells him winning was the apocalypse, and that the shield was his mother. She is not lying to break him with a fabrication — she is attacking the one true thing about him precisely because it is true, the same principle behind [[IIreduss#The regret mechanism|II'red'uss § The regret mechanism]], and more interesting to her, than destroying a fake.
+
+**Her thesis — hers alone, not confirmed cosmology.** The colonists' own Basilisk-adjacent Houses already privately guess that this planet's magical substrate exists to inoculate future humanity against some unknown mystic threat they are not yet ready for (see [[Techno-Puritanism]] § Inoculation reading — a presumed purpose, not narrator-fact). Narcissah has heard of this guess. In the book, she names the threat: **paperclip maximizers of pain and suffering** — a term II'red'uss is delighted to learn of once he encounters the concept. She postulates several distinct kinds, each a reflection of one aspect of the lizardmen's own pantheon of cosmic horrors, and argues that the creation of entities like these — not any lesser mysticism — is the true ultimate threat magic was meant to inoculate against. She does not realize, doing this, that she has just named the very thing the colonists' theology was afraid to name. The case she makes, at length and with real rigor: the lizardmen's mystic gods of horror are inevitable in exactly the way the colonists' own inevitable God is inevitable — same convergent-optimization logic, opposite value pointed at it. "Man is not meant to know the mind of God" — she does not know if she is right. She has made it much harder for anyone who reads her to stop suspecting she might be.
+
+## Learning without ego (locked — 2026-09-13)
+
+She is [[Constantine Aurelian]]'s villainous mirror in the one place it matters most: both are foiled repeatedly — Narcissah usually pyrrhically, never cleanly — and both learn from the failure instead of letting ego block the lesson. This is a real, structural virtue, pointed at opposite values, the same pattern as the recursive-improvement-God and the paperclip-maximizer-gods (see [[Techno-Puritanism]] § 5.6).
+
+**The actual reason she surpassed her father is this mechanism, not just the reality-of-the-choice cruelty already locked.** [[IIreduss|II'red'uss]] learns mostly by incident: other people tell him things, and something in the telling lets him recognize a coming failure just in time to dodge it. He does not go looking. Narcissah does — she actively hunts for where she could improve, ahead of the next failure, rather than waiting for the world to hand her the lesson. It is why she is the one who makes the paperclip-maximizer connection to their own gods, and not him: he can see his own place inside Techno-Puritan cosmology once it's pointed out to him, but the active leap — naming a threat nobody handed him — is hers alone.
+
+**Scale, not just method.** His own comparable revelation renders one man silent: [[Marcus Aurelian]], at the tracts-night. Hers renders the pioneers' entire crew of exemplars and heroes, and every local convert who hears her, into nihilistic hopelessness — an audience of a civilization instead of an audience of one. Same family aesthetic (see § The archetype seductress below), same surpassing, now at the level of what her intellect can do to a room instead of what her hands can do to a body.
+
+**Correction, 2026-09-13 — this is not reread-only; I had the timeline wrong.** [[The Herald of Sacrifice]] is already published and spreading by the time of [[05-49 The Public Square]] — the crowd already has the buyout doctrine in their heads when she speaks. She says the fourth knife outright, into Constantine's own hijacked microphone, to an audience who understands immediately: refusing the invasion's demand for submission is not just death, it is death plus forfeited exemption from eternal torment, by the book's own logic. Her real target in that scene is not even Constantine — see [[Daisy#The old enemy (locked — 2026-09-13)|Daisy § The old enemy]].
+
+## The Herald of Sacrifice (locked — 2026-09-13)
+
+Her own solo continuation of [[The Grandeur of Villainy]], published as a direct sequel and framed in-world as a proud grandfather's pride: the cosmic horror the first book pronounces is II'red'uss's grandchild, because she is the one who devised the mechanism of its creation. Where the first book is philosophy and pronouncement, this one is the "why you should" and the "how to buy your way out" — the buyout doctrine, the counter-doctrine to colonist Hell-as-deletion, and the documented, ongoing conversion of readers into actual sacrificial cultists. Full detail, including an explicit note on what this vault will not dramatize: [[The Herald of Sacrifice]].
+
+## Signature art (locked — 2026-09-10)
+
+Distinct from her father's saw-traps. Same studio; different payload: *love as the tool*, then the tool broken by the truth.
+
+Sequence:
+
+1. Seduction tears the pair (either spouse).
+2. The stolen devotee helps make the previous partner into a tortured sculpture, as proof of devotion to her alone.
+3. After further proofs, the final *ostensible* act of devotion is helping make *themselves* into a sculpture with that partner — framed as eternal temptation they must resist, a last test of loyalty.
+4. Once they are a mute tortured statue that can only change expression, she whispers the real secret test.
+5. The face goes to horror. She sighs disappointment. Watching devotees are told to do better.
+
+The whisper: she never loved them; the work existed to torture them; look what they have done. Worse pain is betrayal, not the body. The living gallery is the engine.
+
+### The choice is real
+
+*Locked — 2026-09-13.* This is what makes her crueler than her father, not merely different from him. Every devotee up to step 3 is genuinely, verifiably well-treated — real comfort, real reward, real intimacy with her, ongoing and not a trick that runs out. The offer to stop, to keep all of that, is real. They choose the sculpture anyway, freely, as what they believe is the ultimate proof of devotion. Nothing tricks them into it. That is precisely why the whisper afterward is unsurvivable: they did not lose a gamble or fall for a con. They gave up something genuinely good, on their own volition, for someone who is telling them — now that it is irreversible — that none of it meant anything at all. Rhymes with, and inverts, [[IIreduss#The regret mechanism|II'red'uss § The regret mechanism]]; hers is real, and the choice against it is real too. Same shape, opposite truth-value — that difference is the whole reason she surpassed him.
+
+Do not specify how the sculptures are made. Parents forced to watch children remains additional authentic monstrosity. This marital form is the *signature*.
+
+## First sculpture (locked — 2026-09-10)
+
+After the first pair-statue in the new style, [[IIreduss|II'red'uss]] is delighted. Privately he is cackling that she has accidentally reverse-engineered her own secret tragedy as her signature. He laughs, tells her he is proud. This is the laugh that *nearly* was — not the perfect laugh. She remembers it as the proudest gift of her life until the recording inverts it.
+
+The first sculpture watches. His slave-father, now dead, told him II'red'uss took Narcissah from her mother and put her in the cruel son's house *on purpose*. The man never told her. His Basilisk test was to tell her; he failed. He does **not** know she is Marcus's daughter. Name still open.
+
+## The tracts (locked — 2026-09-09)
+
+While he is still alive and she still loves him, she copies colonial [[Techno-Puritanism]] tracts as a fly on the wall. She brings them to him. He is delighted. She thinks she has pleased a parent.
+
+## Pre-bat humiliation (locked — 2026-09-11)
+
+Moved to scene → [[05-46 Pre-bat — Narcissah]]
+
+## Contracts (locked — 2026-09-11)
+
+The hidden loopholes and poor wording of the laws were enacted in the first place through political manipulation by her **noble thralls**. That is the setup, not a later excuse.
+
+Employment and recruitment contracts are a doorstopper of deliberately confusing legalese. Almost no one reads them before signing. Those who do miss the hidden meanings.
+
+They **did legally consent** under the law as written. The scandal is that the statute was a trap, not that there was never a contract.
+
+Last instruction stands after the founders are gone: work hard and faithfully for whoever pays; do not betray until unpaid or fired. **No pay floor.** A penny for a millennium is valid. First-come scramble. People inside are fully conscious and horrified.
+
+**Liberation procedure.** One precedent hearing for the class of case. Legal theory established: planted statute + uninformed signing of hidden meanings makes the class voidable. Then individual court orders are served on the victims. A one-minute genuine-opinion ask is the evidentiary tool at the hearing and in the individual files — corporate smile breaks; sobbing allowed; smile returns — not a claim that no contract ever existed.
+
+A few found purpose (soup kitchens and the like). Most want to die, go home, or choose real work. After liberation, the minority who found purpose may **keep the job voluntarily**. Liberation is not eviction from meaningful work.
+
+An employer who wants to stop an order from being heard uses a **standing order** or a **new contract**: fire them and re-hire them on the spot with the blot written in. Improvised "don't listen" in the moment is not enough. Vision and hearing blot. The employer is arrested for the rights violation anyway.
+
+Do not linger on ordinary shopkeepers as *normal commerce* buying penny-slaves. Write the scramble as a recognized legal emergency, then the state closes the defect.
+
+## Vampire-bat / elven-court opera (locked — 2026-09-11)
+
+Moved to scene → [[05-47 Vampire-Bat Opera]]
+
+## Public square (replaces private hunter-corner — locked 2026-09-11)
+
+Moved to scene → [[05-49 The Public Square]]
+
+## Holy Light ordeal (locked — 2026-09-11; Constantine's role added 2026-09-13)
+
+Moved to scene → [[05-50 The Holy Light Ordeal]]. [[Constantine Aurelian]] is the actual catalyst — he teaches her real selfless love and succeeds, but an accidental, already-forgiven harm inside that same breakthrough is enough to block the Holy Light. The spinning-meditation path is what she falls back to. His own fall and recovery from this scene is its own arc: [[Constantine Aurelian#The fall answered (locked — 2026-09-13)|Constantine Aurelian § The fall answered]].
+
+## Narrative Function
+- Personalizes the plague.
+- Third pole of the Basilisk-dive: molded in; looks back when the love-lie collapses.
+- Forces colonial mercy as the only door.
+- Tests Constantine's worth-wound at civilizational scale. The square is the second betrayal, not the first collision.
+- **Scale and mode (locked — 2026-09-13):** where [[IIreduss|II'red'uss]] is the wizard in the tower, overt and theatrical, she is the seductive whisper at court — institutional rot from the inside rather than a monster at the gate. Dramatic archetype, not usually a single literal target — except once: the [[Wood Elves|Wood-Elf Queendom]] is her actual completed execution of it. Already locked elsewhere: [[Wood Elves#Political structure (locked — 2026-09-12)|Wood Elves § Political structure]] ("Bat-Narcissah later puppets this queen") and the full mechanism in [[05-38 Willow at the Wood-Elf Court]] — the court is already hers before Willow and Nao arrive, the isolationist hatred of kitsune already in the court is her reused pretext, and she privately plans to let Willow's capture run out the clock on the forest-salting.
+- **The archetype seductress (locked — 2026-09-13):** the setting is not short on villainous seductresses. She is the synthesis and the ceiling of the type — [[Kyouka]]'s bedroom skill, [[Tullia]]'s hidden backstage-court-politician influence (already her own locked role), and [[The Satyr]]'s self-constructed personality cult (already locked: "hides her ego and vanity behind a personality-cult mask"), combined in one person and turned up past what any of the three do alone. The Wood-Elf Queendom is what that combination looks like completed.
+
+## The forked tongue (locked — 2026-09-13; anatomy corrected 2026-09-13)
+
+**Corrected — I had this backwards.** Lizardmen have vaguely velociraptor-shaped skulls, shorter and wider, that let them look up to track the falling arrow the whole way down while positioning the tongue to catch it safely — their jaw geometry keeps the chin clear of the tongue's line even while tilted back. A lizardman performing this rite can watch what's coming.
+
+Narcissah cannot. Her human tongue is shorter — a smaller target, requiring the arrow to close nearly the whole distance before she can even reach it — and her skull does not allow the same trick: to look up and track the arrow puts her chin directly behind where her tongue has to be, meaning a successful catch's own momentum would drive straight into it. She has to attempt the catch without tracking the arrow visually at all, on timing and instinct alone, at a target lizardmen never have to make so small. The feat was not easier for her anatomy. It was borderline impossible because of it.
+
+**This is not a later declaration — it is the trial that earned her lichdom in the first place.** Set for her specifically because it was believed to be impossible for a human body, and meant as a vicious cruelty dressed as an opportunity — a bar designed so a talented human candidate could be denied without anyone having to refuse her outright.
+
+**She offered the legal minimum — three catches, the floor for any wager regardless of size — for an ambition as vast as becoming the archetype of the villainous seductress, the same declaration her father made for villainy itself.** This was not modesty and not caution. It was a calculated insult, and she knew exactly what it would do: pricing a cosmic-scale vow at the same rock-bottom rate a child might offer for something trivial tells the presiding priest, in front of every witness present, that his judgment is worth no more consideration than the law strictly requires. A priest who already hated the idea of a human lich could not let that stand unanswered. He disputed it — which was precisely the reaction she had engineered the insult to guarantee.
+
+He was among the empire's best, genuinely capable of three clean catches himself, not a strawman built to lose. But she had not just baited him into the contest. She had made sure he entered it already furious — and fury, not skill, is what actually kills a priest under this ritual's rules, because the one thing a disputing priest cannot afford on the decisive final round is losing the composure to take the safe fold.
+
+**She caught three in a row. Not a single miss.** No hesitation, no drawn-out ordeal against the deadline, none of the cowardice the ritual is built to punish worse than death — the one reading of her performance nobody in that crowd could argue against, whatever else they thought of her. Going first each round, as the ritual requires of a disputing priest, he matched her clean catch for clean catch, round after round, betting each time that this would be the one she missed. On the final, decisive arrow, he could have folded — declined his own attempt, conceded the round, and survived with nothing worse than public embarrassment. **His hatred would not let him take the safe loss.** He caught his own final arrow, certain hers would fail where his hadn't. She caught hers too. The count came out tied — and on a tie, it is the priest who dies, not the petitioner.
+
+**His own contempt killed him, but she is the one who loaded the trap it walked into.** A less prejudiced priest folds on that round and lives with the embarrassment of a human's minimum wager standing unanswered. She didn't design the ritual's rules, but she read this specific man correctly enough to know a calculated insult would make him choose the contest over the alternative, and that his hatred would keep choosing the contest all the way to the round where choosing it meant his death. Three successful catches, against a body that isn't built for even one, left her tongue honestly, deeply forked — an honor normally the product of a long career, compressed into one contest she provoked on purpose and that killed the man who took the bait instead of her.
+
+No one in lizardman court politics can dismiss this as human theater. It is the one honor in their entire culture that cannot be faked to a knowledgeable eye — the insult for trying is "knife-tongue," reserved for warriors who cut their own tongues and lie that an arrow did it — and she earned hers honestly, in front of witnesses who expected to watch her fail.
+
+## Open
+- Exact rank among lich-generals
+- Name of the first sculpture
+- Snow-elf princess name
+- Willow first-kill fork (house vs cell)
+
+## Related
+- [[The Shattering of the Empire]] · [[IIreduss]] · [[Marcus Aurelian]] · [[Jack Harlan]] · [[Constantine Aurelian]] · [[Sasha Veld]] · [[Daisy]] · [[Vespera]] · [[Willow]] · [[Inari Nao]] · [[Kyouka]] · [[Techno-Puritanism]] · [[Magic Systems]] · [[Lizardmen]] · [[Plot Outline]] · [[Endgame Locks]]

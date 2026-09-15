@@ -1,0 +1,81 @@
+---
+type: note
+title: Scene Index
+tags:
+  - Arc/Lucius_Realization
+  - Book/I
+  - Book/II
+  - Canon/Locked
+  - Flow/Index
+  - Location/Astrassil
+  - Location/The_Public_Square
+  - Theme/Pacifism
+  - Theme/Pride
+  - Theme/Sanctuary
+  - Theme/Validation
+---
+
+# Scene Index
+
+Generated at migration. Storyline's Storyline / Corkboard / Timeline views are
+the live version of this; the table is for reading order at a glance.
+
+| # | Act | Scene | Beat notes came from |
+|---|---|---|---|
+| 0.5 | 1 | [[01-05 The Performance]] | [[Felix Aurelian#Want and Wound (locked — 2026-09-13)\|Felix Aurelian § Want and Wound]] (locked — 2026-09-13) |
+| 1 | 1 | [[01-01 The Tutor's Proof]] | [[Constantine Aurelian#Opening sequence (locked — 2026-09-11)\|Constantine Aurelian § Opening sequence]] (locked — 2026-09-11) |
+| 1.5 | 1 | [[01-02 The Peace Offering]] | [[Faustina Aurelian#Long game (locked — 2026-09-08)\|Faustina Aurelian § Long game]] (locked — 2026-09-13) — deliberately ambiguous, do not spoil in prose |
+| 2 | 1 | [[01-03 The Planted Book]] | [[Faustina Aurelian#Scripture and the opening walk (locked — 2026-09-11)\|Faustina Aurelian § Scripture and the opening walk]] (locked — 2026-09-11) |
+| 3 | 1 | [[01-04 Ruth Refuses the Confiscation]] | [[Ruth the Maid#Two incidents (locked — 2026-09-11)\|Ruth the Maid § Two incidents]] (locked — 2026-09-11) |
+| 3.5 | 1 | [[01-06 Ruth's Fertility Offer]] | [[Ruth the Maid#Fertility beat — egg extraction (locked — 2026-09-13)\|Ruth the Maid § Fertility beat]] — egg extraction (locked — 2026-09-13) |
+| 4 | 1 | [[01-07 The Spymaster's Validation]] | [[Court Spymaster#Validation compulsion (locked — 2026-09-11)\|Court Spymaster § Validation compulsion]] (locked — 2026-09-11) |
+| 5 | 1 | [[01-08 The Teaching Split]] | [[Lucius Aurelian#Teaching split (locked — 2026-09-10)\|Lucius Aurelian § Teaching split]] (locked — 2026-09-10) |
+| 6 | 1 | [[01-10 Two Catches Only]] | [[Lucius Aurelian#Core conceit — two catches only (locked — 2026-09-10)\|Lucius Aurelian § Core conceit]] — two catches only (locked — 2026-09-10) |
+| 7 | 1 | [[01-07 First Astrassil]] | [[Lucius Aurelian#First *Astrassil* (locked — 2026-09-10)\|Lucius Aurelian § First *Astrassil*]] (locked — 2026-09-10) |
+| 8 | 1 | [[01-11 Metrology Before Machines]] | [[Sasha Veld#Book I teaching (locked — 2026-09-07)\|Sasha Veld § Book I teaching]] (locked — 2026-09-07) |
+| 9 | 1 | [[01-12 The Courtyard Bolt]] | [[Courtyard Bolt]] § Courtyard Bolt |
+| 10 | 1 | [[01-13 Marcus and the Bolt]] | [[Marcus Hale#Courtyard bolt (locked — 2026-09-11 / theology 2026-09-12)\|Marcus Hale § Courtyard bolt]] (locked — 2026-09-11 / theology 2026-09-12) |
+| 11 | 1 | [[01-14 Same Night — the Satan Line]] | [[Sanctuary Theology]] § 1. Same night as the bolt |
+| 12 | 1 | [[01-15 The Later Sitting]] | [[Sanctuary Theology]] § 2. Later sitting (locked — 2026-09-12) |
+| 12.5 | 1 | [[01-16 The Jericho Demonstration]] | [[Sasha Veld#Current pride and blind spot (locked — 2026-09-12)\|Sasha Veld § Current pride and blind spot]] (locked — 2026-09-12) |
+| 13 | 1 | [[01-17 The Terror Ladder]] | [[Lucius Aurelian#Realization — Terror ladder (locked — 2026-09-07)\|Lucius Aurelian § Realization]] — Terror ladder (locked — 2026-09-07) |
+| 14 | 1 | [[01-18 Book I Forest — Sasha]] | [[Sasha Veld#Book I forest (locked — 2026-09-11)\|Sasha Veld § Book I forest]] (locked — 2026-09-11) |
+| 15 | 1 | [[01-19 Book I Forest — Vespera]] | [[Vespera#Book I forest (locked — 2026-09-11)\|Vespera § Book I forest]] (locked — 2026-09-11) |
+| 16 | 1 | [[01-20 Jack's Paladin Thread]] | [[Jack Harlan#Paladin thread (locked — 2026-09-11)\|Jack Harlan § Paladin thread]] (locked — 2026-09-11) |
+| 17 | 1 | [[01-21 Book I Closer — Abdication]] | [[Constantine Aurelian#Book I closer (locked — 2026-09-11)\|Constantine Aurelian § Book I closer]] (locked — 2026-09-11) |
+| 18 | 1 | [[01-22 Faustina's Mask Off]] | [[Faustina Aurelian#Book I closer (locked — 2026-09-11)\|Faustina Aurelian § Book I closer]] (locked — 2026-09-11) |
+| 19 | 1 | [[01-23 The Courtesan]] | [[Felix Aurelian#The courtesan (locked — 2026-09-11)\|Felix Aurelian § The courtesan]] (locked — 2026-09-11) |
+| 19.5 | 1 | [[01-24 The Crown of Thorns]] | [[Court Spymaster#The office (locked — 2026-09-13)\|Court Spymaster § The office]] (locked — 2026-09-13) |
+| 20 | 1 | [[01-25 Book I Coda — First Succubus]] | [[Kyouka#Book I coda (locked — 2026-09-11)\|Kyouka § Book I coda]] (locked — 2026-09-11) |
+| 21 | 2 | [[02-26 Witchery on the Page]] | [[Faustina Aurelian]] § Book II |
+| 22 | 2 | [[02-27 Kyouka Contacts the Crew]] | [[Kyouka#Book II contact with the crew (locked)\|Kyouka § Book II contact with the crew]] (locked) |
+| 23 | 2 | [[02-28 The Forgotten Cell]] | [[Faustina Aurelian#Forgotten cell (locked — 2026-09-11)\|Faustina Aurelian § Forgotten cell]] (locked — 2026-09-11) |
+| 24 | 5 | [[05-29 Kurenai and the Wreck]] | [[Tetsuyama Kurenai#The wreck (locked — 2026-09-09)\|Tetsuyama Kurenai § The wreck]] (locked — 2026-09-09) |
+| 25 | 5 | [[05-30 Richter's Wreck]] | [[Richter#The wreck (locked — 2026-09-09)\|Richter § The wreck]] (locked — 2026-09-09) |
+| 26 | 5 | [[05-31 Tools of Man and the Wreck]] | [[Kyouka#Tools of man and the wreck (locked — 2026-09-09)\|Kyouka § Tools of man and the wreck]] (locked — 2026-09-09) |
+| 27 | 5 | [[05-32 Living Richter]] | [[Richter#Living Richter (locked — 2026-09-11)\|Richter § Living Richter]] (locked — 2026-09-11) |
+| 28 | 5 | [[05-33 Third Living Body — Spaceplane]] | [[Richter#Third living body — spaceplane (locked — 2026-09-09 / handoff 2026-09-11)\|Richter § Third living body]] — spaceplane (locked — 2026-09-09 / handoff 2026-09-11) |
+| 29 | 5 | [[05-34 Undead Richter]] | [[Richter#Undead Richter (locked — 2026-09-11)\|Richter § Undead Richter]] (locked — 2026-09-11) |
+| 30 | 5 | [[05-35 Elves and the Long Hunt]] | [[Kyouka#Elves and the long hunt (locked — 2026-09-09)\|Kyouka § Elves and the long hunt]] (locked — 2026-09-09) |
+| 31 | 5 | [[05-36 Kyouka's Fake Death]] | [[Kyouka#Fake death, wandering, surrender, seppuku (locked — 2026-09-09; womb/lock 2026-09-12)\|Kyouka § Fake death]], wandering, surrender, seppuku (locked — 2026-09-09; womb/lock 2026-09-12) |
+| 32 | 5 | [[05-37 Willow — Two Thresholds]] | [[Willow]] § Pacifism — two thresholds (locked — 2026-09-12) |
+| 33 | 5 | [[05-38 Willow at the Wood-Elf Court]] | [[Willow#Diplomacy approach (locked — 2026-09-12)\|Willow § Diplomacy approach]] (locked — 2026-09-12) |
+| 34 | 5 | [[05-39 The Snow-Elf Princess]] | [[Snow Elves#The princess (locked — 2026-09-12)\|Snow Elves § The princess]] (locked — 2026-09-12) |
+| 35 | 5 | [[05-40 The Glacier Knight]] | [[Snow Elves#The glacier knight (locked — 2026-09-12)\|Snow Elves § The glacier knight]] (locked — 2026-09-12) |
+| 36 | 5 | [[05-41 The Barren-Womb Clinic]] | [[Snow Elves]] § Clinic (locked — 2026-09-12) |
+| 37 | 5 | [[05-42 Rebecca and the Princess]] | [[Rebecca Foster#Snow-elf princess (locked — 2026-09-12)\|Rebecca Foster § Snow-elf princess]] (locked — 2026-09-12) |
+| 38 | 5 | [[05-43 Water Tower]] | [[Vito_Costa#Water tower (locked — 2026-09-11)\|Vito_Costa § Water tower]] (locked — 2026-09-11) |
+| 39 | 5 | [[05-44 Pre-bat — Constantine]] | [[Constantine Aurelian#Pre-bat humiliation (locked — 2026-09-11)\|Constantine Aurelian § Pre-bat humiliation]] (locked — 2026-09-11) |
+| 40 | 5 | [[05-45 Pre-bat — II'red'uss]] | [[IIreduss#Pre-bat humiliation (locked — 2026-09-11)\|IIreduss § Pre-bat humiliation]] (locked — 2026-09-11) |
+| 41 | 5 | [[05-46 Pre-bat — Narcissah]] | [[Narcissah#Pre-bat humiliation (locked — 2026-09-11)\|Narcissah § Pre-bat humiliation]] (locked — 2026-09-11) |
+| 42 | 5 | [[05-47 Vampire-Bat Opera]] | [[Narcissah#Vampire-bat / elven-court opera (locked — 2026-09-11)\|Narcissah § Vampire-bat / elven-court opera]] (locked — 2026-09-11) |
+| 43 | 5 | [[05-48 Bat Crossing]] | [[Richter#Bat crossing (locked — 2026-09-11)\|Richter § Bat crossing]] (locked — 2026-09-11) |
+| 44 | 5 | [[05-49 The Public Square]] | [[Narcissah#Public square (replaces private hunter-corner — locked 2026-09-11)\|Narcissah § Public square]] (replaces private hunter-corner — locked 2026-09-11) |
+| 45 | 5 | [[05-45 Square Fuel]] | [[Faustina Aurelian#Square fuel (locked — 2026-09-11)\|Faustina Aurelian § Square fuel]] (locked — 2026-09-11) |
+| 46 | 5 | [[05-50 The Holy Light Ordeal]] | [[Narcissah#Holy Light ordeal (locked — 2026-09-11; Constantine's role added 2026-09-13)\|Narcissah § Holy Light ordeal]] (locked — 2026-09-11) |
+| 47 | 5 | [[05-51 Marcus Aurelian's Death]] | [[Marcus Aurelian#Death scene (locked — 2026-09-09 / 2026-09-10)\|Marcus Aurelian § Death scene]] (locked — 2026-09-09 / 2026-09-10) |
+| 48 | 5 | [[05-52 II'red'uss's Death]] | [[IIreduss#Death scene (locked — 2026-09-09 / dialogue 2026-09-10; hatch 2026-09-11)\|IIreduss § Death scene]] (locked — 2026-09-09 / dialogue 2026-09-10; hatch 2026-09-11) |
+| 49 | 5 | [[05-53 Dead-Man's Doves]] | [[Richter#Dead-man's doves (locked — 2026-09-11)\|Richter § Dead-man's doves]] (locked — 2026-09-11) |
+| 50 | 5 | [[05-54 Richter — Epilogue]] | [[Richter]] § Epilogue (locked — 2026-09-11) |
+
+Related: [[Plot Outline]] · [[TODO]] · [[Characters]]

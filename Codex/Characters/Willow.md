@@ -1,0 +1,97 @@
+---
+type: character
+name: Willow
+group: Local
+aliases:
+  - Willow
+  - the nameless elf
+  - Blush
+image: StoryLine/Sailors of the Stars/Images/willow.jpg
+created: 2026-09-12
+modified: 2026-09-12
+tags:
+  - Book/Endgame
+  - Canon/Locked
+  - Race/Wood_Elf
+  - Theme/Basilisk
+  - Theme/Pacifism
+  - Tradition/Witchcraft/Nymphs
+---
+
+# Willow
+
+**Role:** Speech-deaf wandering wood-elf druid; innocent mystic-hazard; later [[Inari Nao]]'s partner
+**Public name:** **Willow** — sign-name given by Nao. Gloss the crew uses.
+**Private name:** **Blush** — Nao's cheek-tap only. No one else.
+**Birth name:** Unparsed noise. Do not reveal it as a twist. She never understood it.
+**Status:** Centuries old. Small mortal frame. Portable grove.
+
+## What she is
+
+A wood elf whose language never resolved speech. Hearing works. Wind, pain, a snapped twig: clear. Spoken words are acoustic junk. She can pair a mouth-noise with an outcome the way a dog pairs a whistle with food. That is not parsing.
+
+Sign and writing were always possible. No one who kept her also knew the channel. Ninja sign exists; [[Suzuya]] and the colonists finally put it on her hands. The tragedy is pedagogical, not a missing soul.
+
+Intelligence is high. She thinks in places, faces, weather, obligations. The grove talks in pressure and green, never in words. Of course she trusted it. It was the only channel that was never noise.
+
+## Body
+
+Small. A grown man can pick her up. No warrior strength. Regen does not make her a fighter. It makes her a toy that does not get used up.
+
+Plush short hourglass: heavy chest, soft waist, wide hips. Blonde, working tan, sun-streaks. Pointed ears. Quiet face. Continuous rich milk; she sells it for a bed and a latch. Clothes never quite fit the chest.
+
+[[Aelindoriel]] will say twinsies on hair and ears and tan. Height is not the joke she thinks it is.
+
+## The grove (locked — 2026-09-09; forest recovery 2026-09-12)
+
+She *is* the domain. The bond lives in her body. That is why a cell sprouts trees and why heals ignore a human template. Life restores *life*, not *shape*.
+
+**Cast costs:** the asked thing happens, then extra living thing happens with it. Arm grows back; antlers and a tail come with it. Field ripens in a week; the rows become thistle.
+
+**Leftovers persist.** Side effects do not reliably fade when she walks away. The soldier who got his arm back still has the antlers. The thistle field keeps growing back. Nao's seals stop new growth. They do not remove antlers or existing thistles.
+
+**Passive only:** lust. A cock grows on her when she wants a woman. Sometimes it grows on the nearby woman she wants to be taken by. [[Helen Reed]] is a predictable trigger. Sample from the organ on Helen: **Helen is the genetic father.** Same rule on Willow. Mundane abortifacients and contraceptives fail on her body **and on children she fathers**. Only the ritual witch abortion ends a Willow-sired pregnancy. [[Magic Systems]] §8.
+
+### Bat-arc recovery
+
+*Locked — 2026-09-12.* Given time she can fully restore a salted forest. She can heal acute radiation sickness. She cannot get that said through [[Inari Nao]] before the arrest. The radiation that would kill the trees would also kill the mosquitoes.
+
+## Desire and Kyouka
+
+No sexual interest in men as people. [[Kyouka]] is shameful obsessive lust. Default: Kyouka burns those pregnancies with the rite. Do not add a third named Kyouka-child by accident.
+
+**Reveal beat:** Kyouka is chasing a peasant family. Willow steps into the path and lets herself be taken so they can run.
+
+She loves children. She cannot raise them alone. Elves rejected her for failing verse and take the babies.
+
+## Hippie-nymphs, the Satyr, three doors (locked — 2026-09-09)
+
+They call her messiah. Full fuel and Satyr: [[Magic Systems]] §8.
+
+**Before the Satyr** the circles were rite-free. Then a Tullia disciple: lasting deer cock, antlers, tail. Herald of Willow. **Satyr.** Personal name open.
+
+**After speech,** three doors: (A) sacredize only her babies; (B) name the Satyr false prophet and the rite as baby-killing — correct act, strongest bliss-temptation; (C) silence / family with Nao — worst morally, best shield. B pays in the life the Basilisk wants.
+
+## Travel arc (locked — 2026-09-09)
+
+After custody and naming, she and [[Inari Nao]] go around fixing leftovers where they can. Visibility is how [[Kyouka]] hears Willow is *there*. The arc culminates in the house-break.
+
+## Pacifism — two thresholds (locked — 2026-09-12)
+
+Moved to scene → [[05-37 Willow — Two Thresholds]]
+
+## Diplomacy approach (locked — 2026-09-12)
+
+Moved to scene → [[05-38 Willow at the Wood-Elf Court]]
+
+## Crawl-out
+
+She gives herself to colonial custody. [[Inari Nao]] arrives to seal the bond. Nao names her Willow. Tease becomes romance. Comfort when the oneness-itch hits is this woman, not the spirits.
+
+## Visual reference
+
+![[willow.jpg]]
+
+## Related
+
+- [[Inari Nao]] · [[Shizune]] · [[Suzuya]] · [[Kyouka]] · [[Narcissah]] · [[Tullia]] · [[Helen Reed]] · [[Rebecca Foster]] · [[Inari Haruka]] · [[Aelindoriel]] · [[Magic Systems]] · [[Techno-Puritanism]] · [[Endgame Locks]] · [[Wood Elves]] · [[Snow Elves]]

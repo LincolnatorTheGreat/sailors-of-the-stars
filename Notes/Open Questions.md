@@ -1,0 +1,60 @@
+---
+type: note
+title: Open Questions
+created: 2026-09-12
+modified: 2026-09-12
+tags:
+  - Book/Endgame
+  - Book/I
+  - Book/II
+  - Flow/Outline
+  - Theme/Worth
+---
+
+# Open Plot Questions / Gaps
+
+Full working checklist: see [[TODO]]. This page tracks the plot-facing gaps that affect sequence and continuity. Character-level gaps stay in character notes; faction-level gaps stay in faction notes.
+
+---
+
+## Critical (Book I blocking)
+
+- What Constantine wants — **RESOLVED (2026-09-11):** to be worthy. Childhood unworthiness-wound. Impostor syndrome survives restoration. Endgame square is the test. Sheets: [[Constantine Aurelian]], [[Book I Contact]], [[Narcissah]].
+- Exact sequence and locations of the failed first contacts before meeting Constantine.
+- Specific land package(s) the colonists ultimately negotiate for.
+- Timeline of industrial milestones vs. political milestones.
+- Formal name, size, hierarchy, and reach of the [[Aurelian Secret Society]].
+
+---
+
+## High Value (Book I–II boundary)
+
+- Detailed political map and rival successor-state agendas.
+- Holy-magic display vs. colonial theological reaction (flag; do not resolve in early chapters).
+- Exact chapter of Book II where [[Inari Haruka]] presents credentials (open; gate is locked, beat list is not a scene outline).
+
+---
+
+## Medium-Term (Book II–3)
+
+- Industrial espionage mechanics: what exactly leaks and what the AI panopticon stops.
+- Wyvern order aerial contest schedule: when, where, and whether the VTOL loss triggers the pulse-detonation aircraft share.
+- Constant's maturation timeline: when does the crush fade, when does the mutual attraction with [[Sasha Veld]] begin.
+
+---
+
+## Long-Term / Endgame (Tracked, not blocking)
+
+- Main colony ship arrival visual description: full scene or summary?
+- Laser campaign tactical details: which fortresses, which resistance.
+- Plague swarm patient-zero sequence: how many, how detected.
+- Final conversion / redemption scenes for [[Inari Tamamo]] and [[Narcissah]]: full scenes or reported?
+- Willow first-kill fork — **RESOLVED (2026-09-12):** two thresholds. House-break is first deliberate harm (not a kill). Palace guards are first kill. Endgame cell is a later reuse. [[Willow]].
+
+---
+
+*Keep this file thin. When a gap is resolved, move the detail to the relevant phase page (Book I, Book II, etc.) and mark it done. Maintain the master checklist in [[TODO]].*
+
+---
+
+Related: [[Overview]] · [[Book I]] · [[Book II]] · [[Books 3-4]] · [[Endgame]] · [[TODO]]
