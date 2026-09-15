@@ -10,3 +10,4 @@ Never edit System/. Never rename Storyline folders.
 Never invent names on [[Appendix A]].
 Vault file beats chat memory.
 All Obsidian tags must be nested under sailors-of-the-stars/ (e.g. sailors-of-the-stars/Book/I). Never create unprefixed project tags.
+When naming a person, place, thing, faction, god, or titled work, wikilink it (`[[Name]]` or piped form) even if the target page does not exist yet.
