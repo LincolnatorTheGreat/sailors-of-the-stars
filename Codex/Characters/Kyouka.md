@@ -3,27 +3,59 @@ type: character
 name: Kyouka
 group: Antagonist
 aliases:
-  - Kyouka
-  - the first daughter
-  - the nameless daughter
-  - the first succubi
+- Kyouka
+- the first daughter
+- the nameless daughter
+- the first succubi
+nickname: Kyouka, the first daughter, the nameless daughter, the first succubi
+tagline: role
+occupation: First succubus; courtesan and glamoured-druid cover identities on the human continent
+role: Personal antagonist; inverted daughter of Inari Tamamo; Book II on-page threat
+family: "Tamamo's first child (not Haruka). Campaign child of Tamamo's first love: a noble loyal Tetsuyama oni general (personal name open). Clan ancestor of Tetsuyama Kurenai."
 image: StoryLine/Sailors of the Stars/Images/Kyouka.jpg
+gallery:
+- path: StoryLine/Sailors of the Stars/Images/Kyouka.jpg
+  caption: Standing / unglamoured
+- path: StoryLine/Sailors of the Stars/Images/Kyouka glamoured druid.jpg
+  caption: Glamoured druid identity
+- path: StoryLine/Sailors of the Stars/Images/Kyouka courtesan.jpg
+  caption: Courtesan identity
+- path: StoryLine/Sailors of the Stars/Images/Kyouka pounce.jpg
+  caption: Mask off / hunt
+- path: StoryLine/Sailors of the Stars/Images/Kyouka pounce bloody.jpg
+  caption: Mask off / hunt
+- path: StoryLine/Sailors of the Stars/Images/Kyouka strut bloody.jpg
+  caption: Mask off / hunt
+- path: StoryLine/Sailors of the Stars/Images/Kyouka crawl bloody.jpg
+  caption: Mask off / hunt
+appearance: "Predatory warlike reflection of Tamamo. Same wide childbearing hips; heavy round breasts a few steps under Tamamo's; visible muscle and amazon stature from oni father. Dark hair and tail like mother; more tanned from traveling unglamoured. Slitted yellow-orange eyes; long pointed tongue. Shadow-clothes as default; cock hidden in shadow/spatial pocket under crotch tattoo until wanted seen."
+distinguishingFeatures: Slitted yellow-orange eyes; long pointed tongue; two faces — courtesan/druid (tongue put away, glamour on) vs mask off (wide grin, tongue hanging, blood on claws; gekkers like a fox when fully unrestrained).
+personality: Predatory sexual beast with human intelligence; only capable of fondness for favorite toys. Fondness is a leak the cut did not fully take. Hates her mother; wants her — same appetite.
+externalMotivation: "Wants Tamamo and, once she knows the sister exists, Haruka. Likes a type: beautiful, sexually manipulative, hungry for power. After exile concludes she was not strong enough to be loved and begins the power project. Helen is the wrong target (craft, marriage, strictly heterosexual)."
+strengths: Oni ki (catches blades, shatters steel); shadow ninja arts including inward concealment of a thought from herself; witchery fueled by destroyed pregnancy; grafting of male genitalia; graft principle reused to survive decapitation.
+flaws: Hid the question from herself (inward shadow concealment) — dove the Basilisk but did not look back with open eyes. Impulse channel vs buried belonging (cult as counterfeit mother).
+fears: "More afraid the answer to \"what did Tamamo want\" was I did not want you than of any other fate — never sent the letter; built the graft instead."
+misbelief: "Delusion that organizes the tragedy: she was exiled because the cock was fake; a real one would make Tamamo love her. That reading is wrong. It is her reading."
+formativeMemories: "Childhood ladder: every mother-figure wanted her gone; concealment was the passing grade. Exile strip of Inari; the cut early — willfully ignore whether power is what mother wanted. Father-graft and kill-on-sight."
+secrets: Inward shadow magic conceals the constitutive question from conscious thought — hide, not delete. She cannot retrieve it on purpose; outside evidence can still strike.
+startingPoint: Active on the human continent; kill-on-sight in the Kitsune Empire. Book I on-page as nameless glamoured courtesan; Book II as the threat.
+goal: "Tamamo's love / power enough to be loved; hunt the type; once known, Haruka."
 created: 2026-09-12
-modified: 2026-09-12
+modified: '2026-09-15'
 tags:
-  - sailors-of-the-stars/Book/Endgame
-  - sailors-of-the-stars/Book/I
-  - sailors-of-the-stars/Book/II
-  - sailors-of-the-stars/Canon/Locked
-  - sailors-of-the-stars/Canon/Open
-  - sailors-of-the-stars/Faction/Kitsune_Empire
-  - sailors-of-the-stars/Race/Kitsune
-  - sailors-of-the-stars/Theme/Abandonment_Motherhood
-  - sailors-of-the-stars/Theme/Basilisk
-  - sailors-of-the-stars/Tradition/Kitsune_Magic/Ninja
-  - sailors-of-the-stars/Tradition/Witchcraft/Nymphs
-  - sailors-of-the-stars/Tradition/Witchcraft/Witches
-  - sailors-of-the-stars/Tradition/Witches/Succubi
+- sailors-of-the-stars/Book/Endgame
+- sailors-of-the-stars/Book/I
+- sailors-of-the-stars/Book/II
+- sailors-of-the-stars/Canon/Locked
+- sailors-of-the-stars/Canon/Open
+- sailors-of-the-stars/Faction/Kitsune_Empire
+- sailors-of-the-stars/Race/Kitsune
+- sailors-of-the-stars/Theme/Abandonment_Motherhood
+- sailors-of-the-stars/Theme/Basilisk
+- sailors-of-the-stars/Tradition/Kitsune_Magic/Ninja
+- sailors-of-the-stars/Tradition/Witchcraft/Nymphs
+- sailors-of-the-stars/Tradition/Witchcraft/Witches
+- sailors-of-the-stars/Tradition/Witches/Succubi
 ---
 
 # Kyouka

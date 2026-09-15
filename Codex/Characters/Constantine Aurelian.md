@@ -3,24 +3,41 @@ type: character
 name: Constantine Aurelian
 group: Local
 aliases:
-  - Constantine
-  - the prince
-  - Prince Constantine
+- Constantine
+- the prince
+- Prince Constantine
+nickname: Constantine, the prince, Prince Constantine
+tagline: role
+age: 16–17 at opening; ~19 at abdication
+occupation: Teenage heir of House Aurelian
+role: Local protagonist
+family: Direct descendant of the legitimate converted heir of the last great emperor. Son of Felix and Faustina Aurelian; nephew of Lucius; raised with Ruth the Maid as wet nurse.
+appearance: Lean and still growing; relatively tall for his age; dark hair; intelligent fine-featured face with a clear patrician nose; dark observant eyes; Mediterranean / Roman complexion. Currently underfed and weathered from being on the run; aristocratic bone structure and posture remain.
+personality: Intelligent, well-read, morally serious; seed of a great leader; eager student. Comfort in mathematics — the tutors cannot gaslight a proof.
+externalMotivation: To be worthy. Impostor syndrome survives restoration, being hailed as the return of Caesar, and teachers he admires telling him he is brilliant. Every later doubt asks the same question.
+strengths: "Absorbs fieldcraft from Jack, swordsmanship and engineering from Sasha, history and moral framing from Marcus. Moral clarity that later inverts the villains' cosmology into purpose."
+flaws: "Impostor syndrome that makes him distrust his own correct perception. Later pride-trap: mistaking seeing clearly for being personally, singularly necessary — believing himself the keystone between the universe and eternal horror."
+belief: "Story's moral center: compared to away-team mentors, consistently has the best sense of what is right — not cleverest, not most pragmatic. As confidence grows he pushes back when pragmatic and right diverge."
+misbelief: Told he was unworthy as a child and believed it. Court Spymaster ordered tutors to call him inadequate and forced Felix, under threat of death, to berate him as a failure — the most credible source for the lie.
+formativeMemories: "Childhood: tutors replaced and told the old ones left because he wasn't good enough; father forced to berate him. Mechanism on page one: notices a book that was not in the library yesterday and talks himself out of trusting his own correct perception. Relentless self-study in the imperial library."
+startingPoint: On the run after being discovered with Scripture; hidden brilliance the court failed to finish smothering.
+goal: "To be worthy — later declared publicly: to become the archetype every future brave, wise, and great leader and hero will be cut from."
+expectedChange: "Hidden brilliance → sanctuary → conversion → marriage in-faith to Sasha → abdication coda → restorer who still asks if he is worthy → the Inversion speech → fall and rise after the Holy Light ordeal (Felix reaches him: the archetype includes falling and getting back up)."
 created: 2026-09-12
-modified: 2026-09-12
+modified: '2026-09-15'
 tags:
-  - sailors-of-the-stars/Arc/Constantine
-  - sailors-of-the-stars/Book/Endgame
-  - sailors-of-the-stars/Book/I
-  - sailors-of-the-stars/Canon/Locked
-  - sailors-of-the-stars/Canon/Open
-  - sailors-of-the-stars/Theme/Pride
-  - sailors-of-the-stars/Faction/House_Aurelian
-  - sailors-of-the-stars/Race/Human
-  - sailors-of-the-stars/Theme/Pride
-  - sailors-of-the-stars/Theme/Sanctuary
-  - sailors-of-the-stars/Theme/Succession
-  - sailors-of-the-stars/Theme/Worth
+- sailors-of-the-stars/Arc/Constantine
+- sailors-of-the-stars/Book/Endgame
+- sailors-of-the-stars/Book/I
+- sailors-of-the-stars/Canon/Locked
+- sailors-of-the-stars/Canon/Open
+- sailors-of-the-stars/Theme/Pride
+- sailors-of-the-stars/Faction/House_Aurelian
+- sailors-of-the-stars/Race/Human
+- sailors-of-the-stars/Theme/Pride
+- sailors-of-the-stars/Theme/Sanctuary
+- sailors-of-the-stars/Theme/Succession
+- sailors-of-the-stars/Theme/Worth
 ---
 
 # Constantine Aurelian

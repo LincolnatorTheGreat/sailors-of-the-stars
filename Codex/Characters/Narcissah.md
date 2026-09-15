@@ -3,22 +3,39 @@ type: character
 name: Narcissah
 group: Antagonist
 aliases:
-  - Nar'ciss'ah
-  - Narcissah
+- "Nar'ciss'ah"
+- Narcissah
+nickname: "Nar'ciss'ah, Narcissah"
+tagline: role
+occupation: Human lich; only human ever granted full lichdom among the lizardmen
+role: "Major antagonist; protege and \"daughter\" of II'red'uss; biological daughter of Marcus Aurelian; seductive whisper at court"
+family: "Biological daughter of Marcus Aurelian; raised as daughter/protege by II'red'uss (incapable of love)."
+appearance: "Lichdom young enough that she is still in the prime of her beauty when made immortal. Gorgeous human seductress for centuries; does not wear II'red'uss's undead style. Honestly, deeply forked tongue — lichdom honor earned in the arrow-catch trial."
+distinguishingFeatures: Forked tongue earned by catching three arrows in a row in a trial designed to be impossible for a human body.
+externalMotivation: "Declared she would become the archetype every future villainous seductress is cut from. After Constantine's inversion she sees what she always wanted: a genuinely worthy rival to scheme against — and targets his worthiness because it is real."
+strengths: Learns from failure without ego — actively hunts where she could improve ahead of the next failure (why she surpassed her father). Signature devotion-sculpture art; institutional rot from inside (Wood-Elf Queendom completed execution).
+flaws: Hunger for love never satisfied — redirected into manufacturing adoring devotees at industrial scale. Collapse of the love-lie has to come from outside (the recording).
+fears: "The question she was too afraid to ask: whether he loved her; what she was being shaped into, and why."
+misbelief: "Believed II'red'uss's craftsman's pride was love. Fear of asking whether a father who raised her as a weapon actually loved her let the lie hold for centuries."
+formativeMemories: "Daughter of Marcus Aurelian and his wife (who died in an early choice-trap). Kept as slave of a cruel son, then \"saved\" and molded by II'red'uss as the blade to pierce Marcus's heart. Does not know rocking-chair Uncle Marcus is her biological father."
+accomplishments: Co-author The Grandeur of Villainy; solo sequel The Herald of Sacrifice; forked-tongue lichdom trial (three catches, priest dies on tie); bat-plague concept; synthesis ceiling of villainous-seductress type.
+secrets: "Does not know Uncle Marcus is her father (and he does not know until the hatch). First-sculpture devotee's withheld truth orbits the same secret."
+startingPoint: Authentic monster for centuries — gleefully filled the mold; molded in, not a secret good girl.
+expectedChange: "Third pole of the Basilisk-dive: looks back when the love-lie collapses. Holy Light ordeal — Constantine teaches her real selfless love and succeeds, but accidental already-forgiven harm in the same breakthrough blocks the Light."
 created: 2026-09-12
-modified: 2026-09-12
+modified: '2026-09-15'
 tags:
-  - sailors-of-the-stars/Book/Endgame
-  - sailors-of-the-stars/Canon/Locked
-  - sailors-of-the-stars/Canon/Open
-  - sailors-of-the-stars/Faction/Lizardman_Empire
-  - sailors-of-the-stars/Faction/Lizardman_Empire/Lich_Generals
-  - sailors-of-the-stars/Location/The_Public_Square
-  - sailors-of-the-stars/Race/Lizardman
-  - sailors-of-the-stars/Theme/Basilisk
-  - sailors-of-the-stars/Theme/Pride
-  - sailors-of-the-stars/Theme/Worth
-  - sailors-of-the-stars/Tradition/Necromancers
+- sailors-of-the-stars/Book/Endgame
+- sailors-of-the-stars/Canon/Locked
+- sailors-of-the-stars/Canon/Open
+- sailors-of-the-stars/Faction/Lizardman_Empire
+- sailors-of-the-stars/Faction/Lizardman_Empire/Lich_Generals
+- sailors-of-the-stars/Location/The_Public_Square
+- sailors-of-the-stars/Race/Lizardman
+- sailors-of-the-stars/Theme/Basilisk
+- sailors-of-the-stars/Theme/Pride
+- sailors-of-the-stars/Theme/Worth
+- sailors-of-the-stars/Tradition/Necromancers
 ---
 
 # Nar'ciss'ah

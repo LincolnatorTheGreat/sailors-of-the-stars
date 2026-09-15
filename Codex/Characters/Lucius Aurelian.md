@@ -3,22 +3,34 @@ type: character
 name: Lucius Aurelian
 group: Local
 aliases:
-  - The Uncle
-  - Constantine's uncle
-  - Lucius Aurelian
-  - Lord Lucius
+- The Uncle
+- "Constantine's uncle"
+- Lucius Aurelian
+- Lord Lucius
+nickname: "The Uncle, Constantine's uncle, Lucius Aurelian, Lord Lucius"
+tagline: occupation
+occupation: Scholar, war mage, general; former intended tutor of Constantine
+role: Paternal uncle; sanctuary host; Book I peer intellect reconstructing industrial civilization
+residency: Family country estate and surrounding lands — the sanctuary manor away from the capital court
+family: Younger brother of Felix (figurehead emperor); brother of Dominicus (dead); paternal uncle of Constantine. House Aurelian.
+personality: "Inclusive Roman supremacist: jingoistic about Romanitas, inclusive about who can become Roman. Of the capital and not of the court — no patience left for palace manners. Glad to see his nephew alive; grateful to the sky-people who saved him."
+strengths: War mage and general on border wars; already concludes the two chains on the empire are (1) the unjust war on Christianity and (2) slavery — before the colonists arrive. Peer intellect with Marcus on physics, conceit, and the terror ladder.
+belief: "Secretly read Scripture and concluded nothing wrong except that it is not Roman — and that the empire's violent opposition to Christianity, not Christianity itself, shattered the state."
+formativeMemories: "Young Constantine impressed him at a birthday party; left country seat to tutor him; courtiers blocked with \"accidental\" scheduling; withdrew to estates in frustration. Constantine kept fond memories of a wise, fatherly uncle — why he flees to him."
+startingPoint: Stoic scholar-lord on extra-capital estates after the court blocked his attempt to interrupt the figurehead system.
+expectedChange: "Book I: reconstructs what industrial civilization is and why his world sat in the bucket. Endgame: learns the paperclip-maximizer threat; tells Constantine he has completed the philosophical argument from Two Catches Only and that the student has finally surpassed the teacher."
 created: 2026-09-12
-modified: 2026-09-12
+modified: '2026-09-15'
 tags:
-  - sailors-of-the-stars/Arc/Felix
-  - sailors-of-the-stars/Arc/Lucius_Realization
-  - sailors-of-the-stars/Book/I
-  - sailors-of-the-stars/Canon/Locked
-  - sailors-of-the-stars/Faction/House_Aurelian
-  - sailors-of-the-stars/Location/Astrassil
-  - sailors-of-the-stars/Race/Human
-  - sailors-of-the-stars/Theme/Sanctuary
-  - sailors-of-the-stars/Tradition/Platonic_Mages
+- sailors-of-the-stars/Arc/Felix
+- sailors-of-the-stars/Arc/Lucius_Realization
+- sailors-of-the-stars/Book/I
+- sailors-of-the-stars/Canon/Locked
+- sailors-of-the-stars/Faction/House_Aurelian
+- sailors-of-the-stars/Location/Astrassil
+- sailors-of-the-stars/Race/Human
+- sailors-of-the-stars/Theme/Sanctuary
+- sailors-of-the-stars/Tradition/Platonic_Mages
 ---
 
 # Lucius Aurelian

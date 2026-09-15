@@ -3,19 +3,41 @@ type: character
 name: Helen Reed
 group: Away Team
 aliases:
-  - Helen
-  - Helen Reed
+- Helen
+- Helen Reed
+nickname: Helen, Helen Reed
+tagline: occupation
+occupation: Doctor / Botanist
+role: Away Team physician and botanist
+family: Happily married to Sam Reed (shy software engineer / machinist; off-page presence via gifts and letters).
 image: StoryLine/Sailors of the Stars/Images/helen_reed.jpg
+gallery:
+- path: StoryLine/Sailors of the Stars/Images/helen_reed.jpg
+  caption: Without glasses
+- path: StoryLine/Sailors of the Stars/Images/helen_reed_glasses.jpg
+  caption: Field glasses (thin wire rims)
+appearance: "Extremely physically attractive — full, very well-endowed and perfectly proportioned figure (genetic enhancement + natural lottery) and a gorgeous face that does not require makeup. Summer field clothing often daisy dukes and tight bikini tops (work clothes plus craftsman's pride). Wide-brim field hat; hiking boots and slouch socks. Peak-human health and fitness."
+distinguishingFeatures: AR glasses with thin gold/wire rims (field kit, not always on); passively, unconsciously sensual posture from childhood beauty optimization — not intent.
+quirks: Unsolicited health advice is her tell; regular yoga and workouts in form-fitting gear; openly platonic physical affection (face-first hugs) without romantic intent.
+personality: Warm, caring, professionally competent; socially a little oblivious; autistically blunt about helping people live healthy lives. Not completely naïve about force and evil, but historically under-prepared for pre-Christian everyday brutality.
+externalMotivation: Wanted to become a doctor and nutritionist so other people could reach the bodily health she had.
+strengths: General medical knowledge and practice; nutrition and botany; working Latin; surgical capability within pioneer suites; court political intuition — better than Marcus at actually convincing politicians.
+flaws: "Self-defense lax about personal weapons until Kyouka's attempted rape; several later encounters she still freezes when it is her body again. Conscious pride/self-deception: will not admit she wants the attention itself for vanity."
+misbelief: Consciously plays the innocent ingénue and reframes her own display as a harmless basilisk test she is generously giving others. Proudest of her body as all-natural (no cosmetic surgery), privately believing she passed a basilisk test Rebecca failed — wrong twice over.
+formativeMemories: "Daughter of a rich family pornographic-model business; break at sixteen when they wanted to parade her and had planned a virginity sex-tape at eighteen. Escaped; Techno-Puritan tracts clicked where her parents' philosophy failed. Family cut her off."
+startingPoint: Optimistic Techno-Puritan convert who understands evil in the abstract but is unprepared for a pre-Christian world where genocide is ordinary.
+goal: Help people be healthy and grow good food; practice medicine and nutrition.
+expectedChange: Optimism cracks as atrocity becomes concrete; growth into competence with horror without losing the caring core. Freeze breaks at the wreck because someone else was on the altar — other-directed courage, not self-rescue.
 created: 2026-09-12
-modified: 2026-09-12
+modified: '2026-09-15'
 tags:
-  - sailors-of-the-stars/Book/I
-  - sailors-of-the-stars/Book/II
-  - sailors-of-the-stars/Canon/Locked
-  - sailors-of-the-stars/Race/Human
-  - sailors-of-the-stars/Theme/Basilisk
-  - sailors-of-the-stars/Theme/Contact
-  - sailors-of-the-stars/Theme/Pride
+- sailors-of-the-stars/Book/I
+- sailors-of-the-stars/Book/II
+- sailors-of-the-stars/Canon/Locked
+- sailors-of-the-stars/Race/Human
+- sailors-of-the-stars/Theme/Basilisk
+- sailors-of-the-stars/Theme/Contact
+- sailors-of-the-stars/Theme/Pride
 ---
 
 # Helen Reed

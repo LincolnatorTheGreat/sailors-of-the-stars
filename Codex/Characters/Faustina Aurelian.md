@@ -3,21 +3,32 @@ type: character
 name: Faustina Aurelian
 group: Local
 aliases:
-  - Faustina
-  - the Empress
-  - Faustina Aurelian
-  - the Dowager
+- Faustina
+- the Empress
+- Faustina Aurelian
+- the Dowager
+nickname: Faustina, the Empress, Faustina Aurelian, the Dowager
+tagline: occupation
+occupation: Empress of the Capital State until the Book I abdication
+role: Court antagonist; witch; wife of Felix; mother of Constantine
+family: High noble of a neighboring successor state (name open). Wife of Felix; mother of Constantine and two full sisters (names open).
+externalMotivation: Wants to become a succubus and an immortal god-empress. Wants years, beauty, and a throne that would not need a husband.
+formativeMemories: "Mother was frequent lover and witch-student of Kyouka in Tullia's coven. Faustina remembers Kyouka as favorite auntie and her mother's close friend; witchcraft taught as a favor. Sexual relationship with Kyouka begins only after she marries Felix."
+secrets: "Long game: nameless girl for sacrifice fuel; Scripture planted so the court would treat the only son as treason. After Constantine's escape, engineers circumstances expecting Felix to die declaring his son's worth to the spymaster — rage in The Peace Offering is that plan failing, not grief over her son."
+startingPoint: Current Empress; witch; occasional lover of Kyouka after marriage.
+goal: Life-extension from a sacrificed child (the nameless girl); drain Felix and take his graft; found her own coven as immortal god-empress of the Capital State. Bait the court into treating Constantine as treason via planted Scripture.
+expectedChange: Fails. Dies as fuel (square).
 created: 2026-09-12
-modified: 2026-09-12
+modified: '2026-09-15'
 tags:
-  - sailors-of-the-stars/Book/Endgame
-  - sailors-of-the-stars/Book/I
-  - sailors-of-the-stars/Book/II
-  - sailors-of-the-stars/Canon/Locked
-  - sailors-of-the-stars/Canon/Open
-  - sailors-of-the-stars/Faction/House_Aurelian
-  - sailors-of-the-stars/Race/Human
-  - sailors-of-the-stars/Tradition/Witchcraft/Witches
+- sailors-of-the-stars/Book/Endgame
+- sailors-of-the-stars/Book/I
+- sailors-of-the-stars/Book/II
+- sailors-of-the-stars/Canon/Locked
+- sailors-of-the-stars/Canon/Open
+- sailors-of-the-stars/Faction/House_Aurelian
+- sailors-of-the-stars/Race/Human
+- sailors-of-the-stars/Tradition/Witchcraft/Witches
 ---
 
 # Faustina Aurelian

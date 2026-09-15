@@ -3,18 +3,37 @@ type: character
 name: Sasha Veld
 group: Away Team
 aliases:
-  - Sasha
-  - Veld
+- Sasha
+- Veld
+nickname: Sasha, Veld
+tagline: occupation
+occupation: Engineer / Mechanic / Tinkerer / Bladesmith
+role: Away Team primary engineer; eventual romantic interest and wife of Constantine
 image: StoryLine/Sailors of the Stars/Images/sasha_veld.jpg
+gallery:
+- path: StoryLine/Sailors of the Stars/Images/sasha_veld.jpg
+  caption: ""
+appearance: "Height 6'9\" (Martian upbringing + labor + Martian growth medicines). Properly black skin; naturally dark iridescent purple hair, long. Extremely muscular and amazonian yet well-proportioned. Typical clothing: skintight leggings, loose tank tops and/or sports bras; wraparound safety glasses when working. Often sweaty and forge-sooted."
+distinguishingFeatures: "6'9\" Martian stature; iridescent purple hair; can casually lift and carry a grown man over her head."
+quirks: "First instinct is to chatter at the nearest blacksmith or carpenter about whether her historical craftsmanship knowledge is accurate; may unironically say \"poggers.\""
+props: "Primary showpiece: nearly 5-foot zweihander (~4 feet of blade) with repeating dolphins jumping through flaming rings over ocean waves (oxides, anodization, alloys). Also celestial dagger and vulgar \"bollocks\" dagger."
+personality: Genki, excitable, motormouth; whimsical and vulgar internet-shaped humor; open disdain for courtly manners; enthusiastic teacher.
+strengths: Advanced engineering and tinkering; traditional fine craftsmanship; master bladesmith of pictorial Damascus; HEMA practitioner and patient swordsmanship teacher; proven rocks-to-CNC industrial bootstrap.
+flaws: "Youth fame/credit-hogging pride is resolved by conversion. Current blind spot: pride in engineering and craftsmanship first, strength and traditional-weapons skill second — hates politics, would rather win through technological power or raw might than subtlety; in modern weapons pushes for bigger effect while Jack correctly argues for sharper tools."
+formativeMemories: Relatively poor Martian orphan obsessed with blacksmithing/industrial history; taught herself bloomery-to-forge with almost no money. Succumbed to well-earned pride before twenty; public apologies after mistreating collaborators; converted to Techno-Puritanism. Martian anti-atrophy dose miscalibrated for her workouts — poverty left a physical mark; corrected before mission.
+accomplishments: YouTube historical blacksmithing and DIY machine tools; capstone industrial CNC from first principles (rocks and hands); shortlisted for pioneer mission because she personally built an industrial base from almost nothing.
+startingPoint: Techno-Puritan convert, young and still unmatched when the pioneer ship launched; expected to enter the marriage market when main colony ships arrived.
+goal: Teach and build — climbing the ladder of mechanical precision; later, a people rather than an audience.
+expectedChange: Mentor → admirer → wife of Constantine over ~2 years after his conversion; he lands a hero-consort role. Pride lesson is why she can teach him without being worshipped.
 created: 2026-09-12
-modified: 2026-09-12
+modified: '2026-09-15'
 tags:
-  - sailors-of-the-stars/Arc/Constantine
-  - sailors-of-the-stars/Book/Endgame
-  - sailors-of-the-stars/Book/I
-  - sailors-of-the-stars/Canon/Locked
-  - sailors-of-the-stars/Race/Human
-  - sailors-of-the-stars/Theme/Pride
+- sailors-of-the-stars/Arc/Constantine
+- sailors-of-the-stars/Book/Endgame
+- sailors-of-the-stars/Book/I
+- sailors-of-the-stars/Canon/Locked
+- sailors-of-the-stars/Race/Human
+- sailors-of-the-stars/Theme/Pride
 ---
 
 # Sasha Veld

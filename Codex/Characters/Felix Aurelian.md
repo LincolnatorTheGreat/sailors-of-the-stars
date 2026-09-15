@@ -3,20 +3,34 @@ type: character
 name: Felix Aurelian
 group: Local
 aliases:
-  - Felix Aurelian
-  - the figurehead emperor
-  - Constantine's father
-  - the happy father
+- Felix Aurelian
+- the figurehead emperor
+- "Constantine's father"
+- the happy father
+nickname: "Felix Aurelian, the figurehead emperor, Constantine's father, the happy father"
+tagline: occupation
+occupation: Figurehead emperor of the Capital State
+role: Father of Constantine; older brother of Lucius; husband of Faustina until the marriage is politically dead
+family: "One son (Constantine) and two full daughters by Faustina (names open). Daughter by Kyouka: the nameless girl, adopted after rescue. Later marries Ruth the Maid."
+personality: Cowardly, not stupid. Raised to be pleasant and irrelevant. Fond but distant — the shape coercion took from the outside.
+externalMotivation: To become a father worthy of the incredible son he does not feel he deserves to be the father of.
+flaws: "Complicity by docility. Learned the lesson the spymaster taught with Dominicus perfectly, and paid twice — once in his brother's blood, once in his own son's face."
+fears: "Fear is not secondhand: Dominicus was crowned emperor for about a month before an \"unfortunate accident.\" Felix inherited knowing exactly what the crown had just done."
+misbelief: "Was forced under threat of death to personally berate Constantine as a failure — a lie he never believed. From outside: \"fond, distant\"; from inside: watching himself do to his son exactly what he knew was false."
+formativeMemories: "Forced childhood berating of Constantine (Court Spymaster's reward afterward was Kyouka). Dominicus's murder as demonstration. Abdication declares the crimes in open court and tells Constantine he knew he was worthy all along."
+startingPoint: Emperor in name only; courtiers raised him to be pleasant and irrelevant after Dominicus died resisting them.
+goal: Become, by degrees, the father he was forced to fail.
+expectedChange: "Abdication is first real courage (still closer to withdrawal). Book II: raising the nameless girl with Ruth is actual fatherhood rehearsal. Endgame Holy Light / post-declaration moments: first times he says without a blade at his throat what he always believed about his son. Marries Ruth after the court is broken."
 created: 2026-09-12
-modified: 2026-09-12
+modified: '2026-09-15'
 tags:
-  - sailors-of-the-stars/Book/I
-  - sailors-of-the-stars/Book/II
-  - sailors-of-the-stars/Canon/Locked
-  - sailors-of-the-stars/Canon/Open
-  - sailors-of-the-stars/Faction/House_Aurelian
-  - sailors-of-the-stars/Race/Human
-  - sailors-of-the-stars/Theme/Succession
+- sailors-of-the-stars/Book/I
+- sailors-of-the-stars/Book/II
+- sailors-of-the-stars/Canon/Locked
+- sailors-of-the-stars/Canon/Open
+- sailors-of-the-stars/Faction/House_Aurelian
+- sailors-of-the-stars/Race/Human
+- sailors-of-the-stars/Theme/Succession
 ---
 
 # Felix Aurelian — The Figurehead Emperor

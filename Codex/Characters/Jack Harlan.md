@@ -3,18 +3,36 @@ type: character
 name: Jack Harlan
 group: Away Team
 aliases:
-  - Jack
-  - Harlan
+- Jack
+- Harlan
+nickname: Jack, Harlan
+tagline: occupation
+occupation: Security Veteran / Field Medic (trauma-focused)
+role: Primary security officer and field trauma medic for the Away Team
 image: StoryLine/Sailors of the Stars/Images/jack_harlan.jpg
+gallery:
+- path: StoryLine/Sailors of the Stars/Images/jack_harlan.jpg
+  caption: ""
+appearance: "Close-cropped silver military haircut; well-muscled and broad-shouldered; clean-shaven; weathered stern face in a perpetual frown. Typical field clothing: camo cargo pants, tank top, dog tags."
+distinguishingFeatures: Cybernetic arm (lost the original in the line of duty; prosthetic moves naturally as flesh); Jerusalem cross tattoo on the organic forearm.
+personality: Outwardly hard, blunt, demanding, intimidating (Quaritch mirror); internally cares deeply about those under his protection. Extremely competent and no-nonsense in the field.
+externalMotivation: Wants to rush straight to arming the local military with modern guns — guns are the tool he understands. (Later, in modern weapons development, he correctly pushes for sharper, more precise tools over bigger hammers.)
+strengths: Elite fieldcraft, survival, scouting, and reconnaissance (ex-special forces); field trauma medicine specialized in battlefield injuries; cybernetic arm capable of catching a sword blade; combat experience and training of others.
+flaws: Proud of skill in every martial discipline — earned — but conceit is believing he understands this war better than the locals. Underestimates Sasha specifically on how the locals actually fight (historical weapons, armor, technique).
+fears: After the wreck, he does not want Tetsuyama Kurenai in battle again.
+formativeMemories: Lost his original arm in the line of duty; cybernetic replacement.
+startingPoint: Harsh protector doctrine — believes the best way to keep people alive is to refuse to let them become careless.
+goal: Keep the people he is charged to protect and train alive.
+expectedChange: Warming to Constantine; romance with Kurenai; the lie under the fury and the admission that restores the magic; word given, word broken at the hatch.
 created: 2026-09-12
-modified: 2026-09-12
+modified: '2026-09-15'
 tags:
-  - sailors-of-the-stars/Book/Endgame
-  - sailors-of-the-stars/Book/I
-  - sailors-of-the-stars/Book/II
-  - sailors-of-the-stars/Canon/Locked
-  - sailors-of-the-stars/Race/Human
-  - sailors-of-the-stars/Theme/Pride
+- sailors-of-the-stars/Book/Endgame
+- sailors-of-the-stars/Book/I
+- sailors-of-the-stars/Book/II
+- sailors-of-the-stars/Canon/Locked
+- sailors-of-the-stars/Race/Human
+- sailors-of-the-stars/Theme/Pride
 ---
 
 # Jack Harlan
