@@ -33,6 +33,7 @@ distinguishingFeatures: Slitted yellow-orange eyes; long pointed tongue; two fac
 personality: Predatory sexual beast with human intelligence; only capable of fondness for favorite toys. Fondness is a leak the cut did not fully take. Hates her mother; wants her — same appetite.
 externalMotivation: "Wants Tamamo and, once she knows the sister exists, Haruka. Likes a type: beautiful, sexually manipulative, hungry for power. After exile concludes she was not strong enough to be loved and begins the power project. Helen is the wrong target (craft, marriage, strictly heterosexual)."
 strengths: Oni ki (catches blades, shatters steel); shadow ninja arts including inward concealment of a thought from herself; witchery fueled by destroyed pregnancy; grafting of male genitalia; graft principle reused to survive decapitation.
+accomplishments: "Peak personal strength before the cut: singlehandedly slaughtered an entire legion with bare hands in one day. Not to a man — they routed when the fight became hopeless and she could not chase survivors in every direction at once — but the legion held discipline through horrific losses; she had grievously maimed or killed at least a majority (50%+), likely two-thirds, of its starting full strength. She had beaten the continent's strongest direct combatant, easily. The gulf between even a whole legion and her mother remained vast, and there was no one else left to test her strength against."
 flaws: Hid the question from herself (inward shadow concealment lobotomy) — dove into the Basilisk but did not look back with open eyes. Impulse channel vs buried belonging (cult as counterfeit mother).
 fears: More afraid the answer to "what did Tamamo want" was I did not want you than of any other fate — never sent the letter; built the graft instead.
 misbelief: "Delusion that organizes the tragedy: she was exiled because the cock was fake; a real one would make Tamamo love her. That reading is wrong. It is her reading."
@@ -112,7 +113,16 @@ The carved object is not the legendary succubus organ. It is a child's wrong ans
 
 ## The cut (locked — 2026-09-09)
 
-After the graft exile she concludes she was not strong enough to be loved. She begins the power project. Then the doubt arrives: *what if power is not what her mother wanted.* That doubt threatens every test she thought she passed. Dissociation. Breakdown.
+After the graft exile she concludes she was not strong enough to be loved. She begins the power project. Then, at the peak of personal strength defined below, the doubt arrives: *what if power is not what her mother wanted.* That doubt threatens every test she thought she passed. Dissociation. Breakdown.
+
+### Peak strength — the legion (locked — 2026-09-15)
+
+This is when the doubt that *power is what mother wanted* starts.
+
+Then-peak of her personal strength: she singlehandedly slaughters an entire legion with her **bare hands** in one day. Not to a man — they route and scatter as the fight against her becomes obviously hopeless, and she cannot chase down the survivors in every direction at once. But the legion holds its discipline through horrific losses. She has grievously maimed or killed at least the majority (**50%+**), likely **two-thirds**, of the legion's starting full strength by the time they break.
+
+She has beaten the strongest direct combatant on the continent, easily. The gulf between even a whole legion and her mother is still a vast one. There is no one else left that she can test her strength against.
+
 
 The cut is **early** — constitutive of the later monster, before the legendary-succubus era and before Tullia. Reconstruction: willfully ignore the question; indulge the impulse of the moment as pain-distraction. She succeeds at this the way she succeeds at every test.
 
