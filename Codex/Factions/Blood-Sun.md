@@ -18,7 +18,7 @@ tags:
 
 **Epithet only — personal name still open.** Do not invent a proper name until the director locks one. Same naming discipline as his siblings: not a borrowed real Mexica deity name.
 
-Brother of [[Xolvashtor|Xol'vash'tor]]. War-god / **war-hunger**: honor from captives taken honestly by strength and skill.
+Half-brother of [[Xolvashtor|Xol'vash'tor]] and [[Smoking Scheme]] (shared father [[Drowning Rain]]; his mother is [[Devouring Earth]], theirs is the mistress [[Flayed Renewal]]). War-god / **war-hunger** / war-sun: honor from captives taken honestly by strength and skill.
 
 ## War-hunger versus daylight luck (locked — 2026-09-15)
 
@@ -26,6 +26,10 @@ Brother of [[Xolvashtor|Xol'vash'tor]]. War-god / **war-hunger**: honor from cap
 
 Domains (working, under the epithet): **war**, **blood**, **sun / daylight battle**, **captives**, **honorable taking**. Refine when his personal name locks.
 
-Sibling set: [[Xolvashtor|Xol'vash'tor]] (day schemer) · [[Blood-Sun]] (war-hunger) · [[Smoking Scheme]] (night schemer).
+## Parentage (locked — 2026-09-15)
 
-Related: [[Lizardmen]] · [[Xolvashtor|Xol'vash'tor]] · [[Smoking Scheme]]
+Mother [[Devouring Earth]] · father [[Drowning Rain]] (wife-line). When the rain’s seed is stolen for life through the mistress, his mother’s wrath is volcanism and earthquakes — see [[Drowning Rain]] § The constant relationship drama.
+
+Sibling set: [[Xolvashtor|Xol'vash'tor]] (day schemer, half) · [[Blood-Sun]] (war-hunger) · [[Smoking Scheme]] (night schemer, half).
+
+Related: [[Lizardmen]] · [[Devouring Earth]] · [[Drowning Rain]] · [[Flayed Renewal]] · [[Xolvashtor|Xol'vash'tor]] · [[Smoking Scheme]]

@@ -36,12 +36,16 @@ During the arrow-catching wager ritual, [[Xolvashtor|Xol'vash'tor]] can send a *
 At RKKV scale, the same theology names the too-close band: total ritual success erased at random when the emptied, blind vessel still strikes the world just claimed. Riders who attempt conquest rather than mere annihilation knowingly gamble against him by name.
 
 
-## Siblings (locked — 2026-09-15)
+## Parentage and siblings (locked — 2026-09-15)
 
-[[Xolvashtor|Xol'vash'tor]] is one of three named sibling seats (personal names open for the other two; they use epithets for now):
+**Parents of the schemers:** mother [[Flayed Renewal]], father [[Drowning Rain]] (she is the rain’s mistress; his wife is [[Devouring Earth]]).
 
-- **Schemer of the day** — himself: openly visible luck, daylight chaos, the tipped public wager.
+[[Xolvashtor|Xol'vash'tor]] is one of three half-sibling seats through [[Drowning Rain]] (personal names open for the others; epithets for now):
+
+- **Schemer of the day** — himself: openly visible luck, daylight chaos, the tipped public wager. Full sibling of [[Smoking Scheme]] (same mother).
 - **[[Smoking Scheme]]** — his sister, **schemer of the night**: the carefully planned knife to the skull. Same scheming family; opposite mode.
-- **[[Blood-Sun]]** — his brother, the **war-hunger**: wants captives taken by strength and skill. He hates when daylight luck makes an opponent trip and fall to stupid chance instead — that lessens the honor of the taking.
+- **[[Blood-Sun]]** — his half-brother (mother [[Devouring Earth]]), the **war-hunger**: wants captives taken by strength and skill. He hates when daylight luck makes an opponent trip and fall to stupid chance instead — that lessens the honor of the taking.
 
-Related: [[Lizardmen]] · [[Smoking Scheme]] · [[Blood-Sun]] · [[K'Har'Inn]] · [[Narcissah]] · [[The Grandeur of Villainy]]
+The rain’s marriage/mistress drama that feeds and endangers the world: [[Drowning Rain]] § The constant relationship drama.
+
+Related: [[Lizardmen]] · [[Flayed Renewal]] · [[Drowning Rain]] · [[Devouring Earth]] · [[Smoking Scheme]] · [[Blood-Sun]] · [[K'Har'Inn]] · [[Narcissah]] · [[The Grandeur of Villainy]]

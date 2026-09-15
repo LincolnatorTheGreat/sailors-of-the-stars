@@ -123,9 +123,11 @@ This reframes the divert-into-a-hit outcome from a mechanical quirk into an acce
 
 In the tongue-catch / arrow-wager ritual (below), he can send a **gust of wind at any time** to throw the arrow's outcome — killing either the **wagerer** or the **disapproving priest**. The culture reads the gust as the god collecting tribute from a rigged game he owns.
 
-### Siblings — day schemer, night schemer, war-hunger (locked — 2026-09-15)
+### Siblings and parents — day schemer, night schemer, war-hunger (locked — 2026-09-15)
 
-[[Xolvashtor|Xol'vash'tor]] is the **schemer of the day**: openly visible luck and daylight chaos. His sister [[Smoking Scheme]] (epithet; personal name open) is the **schemer of the night** — the carefully planned knife to the skull. His brother [[Blood-Sun]] (epithet; personal name open) is the **war-hunger**, who wants captives taken by strength and skill and is lessened in honor when daylight luck makes an opponent trip and fall to stupid chance instead.
+[[Xolvashtor|Xol'vash'tor]] is the **schemer of the day**: openly visible luck and daylight chaos. His full sister [[Smoking Scheme]] (epithet; personal name open) is the **schemer of the night** — the carefully planned knife to the skull. Their mother is [[Flayed Renewal]]; their father is [[Drowning Rain]] (she is his mistress). His half-brother [[Blood-Sun]] (epithet; personal name open) — mother [[Devouring Earth]], the rain’s wife — is the **war-hunger**, who wants captives taken by strength and skill and is lessened in honor when daylight luck makes an opponent trip and fall to stupid chance instead.
+
+**The rain’s marriage drama (locked — 2026-09-15):** the living world needs [[Drowning Rain]] with his mistress [[Flayed Renewal]] often enough that seed becomes food, and with his wife [[Devouring Earth]] often enough that seed stays in the water table — or her wrath answers as volcanism and earthquakes. Full lock: [[Drowning Rain]] § The constant relationship drama.
 
 Canonical stub page: [[Xolvashtor|Xol'vash'tor]].
 
