@@ -16,7 +16,7 @@ tags:
 
 # Xol'vash'tor
 
-Lizardman god of **luck**, **rigged games**, **wind**, and **archery** — and of capricious annihilation at the moment of victory. The named hazard riders gamble against when they attempt conquest rather than mere annihilation.
+Lizardman god of **luck**, **rigged games**, **wind**, and **archery** — **schemer of the day**, and of capricious annihilation at the moment of victory. The named hazard riders gamble against when they attempt conquest rather than mere annihilation.
 
 **Not the real Mexica deity's name** — functionally close enough for the same cultural effect of capricious, amoral fortune-reversal, without borrowing the actual name. Full faction framing: [[Lizardmen#Xol'vash'tor — the god riders knowingly gamble against (locked — 2026-09-13)|Lizardmen § Xol'vash'tor]].
 
@@ -35,4 +35,13 @@ During the arrow-catching wager ritual, [[Xolvashtor|Xol'vash'tor]] can send a *
 
 At RKKV scale, the same theology names the too-close band: total ritual success erased at random when the emptied, blind vessel still strikes the world just claimed. Riders who attempt conquest rather than mere annihilation knowingly gamble against him by name.
 
-Related: [[Lizardmen]] · [[K'Har'Inn]] · [[Narcissah]] · [[The Grandeur of Villainy]]
+
+## Siblings (locked — 2026-09-15)
+
+[[Xolvashtor|Xol'vash'tor]] is one of three named sibling seats (personal names open for the other two; they use epithets for now):
+
+- **Schemer of the day** — himself: openly visible luck, daylight chaos, the tipped public wager.
+- **[[Smoking Scheme]]** — his sister, **schemer of the night**: the carefully planned knife to the skull. Same scheming family; opposite mode.
+- **[[Blood-Sun]]** — his brother, the **war-hunger**: wants captives taken by strength and skill. He hates when daylight luck makes an opponent trip and fall to stupid chance instead — that lessens the honor of the taking.
+
+Related: [[Lizardmen]] · [[Smoking Scheme]] · [[Blood-Sun]] · [[K'Har'Inn]] · [[Narcissah]] · [[The Grandeur of Villainy]]
