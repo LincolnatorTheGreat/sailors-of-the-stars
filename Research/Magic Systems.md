@@ -5,8 +5,8 @@ researchType: worldbuilding
 created: 2026-09-12
 modified: 2026-09-12
 tags:
-  - Arc/Willow
-  - Book/I
+  - sailors-of-the-stars/Arc/Willow
+  - sailors-of-the-stars/Book/I
 ---
 
 # Magic Systems

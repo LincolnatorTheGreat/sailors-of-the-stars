@@ -7,9 +7,9 @@ aliases:
 created: 2026-09-12
 modified: 2026-09-12
 tags:
-  - Canon/Open
-  - Location/Astrassil
-  - Race/Human
+  - sailors-of-the-stars/Canon/Open
+  - sailors-of-the-stars/Location/Astrassil
+  - sailors-of-the-stars/Race/Human
 ---
 
 # Second Pioneer Admiral

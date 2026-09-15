@@ -5,7 +5,7 @@ researchType: worldbuilding
 created: 2026-09-12
 modified: 2026-09-12
 tags:
-  - Location/Astrassil
+  - sailors-of-the-stars/Location/Astrassil
 ---
 
 ## 3. Away Team & Key Colonial Characters

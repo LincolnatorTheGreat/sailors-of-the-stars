@@ -8,8 +8,8 @@ image: StoryLine/Sailors of the Stars/Images/daisy_mischievous.jpg
 created: 2026-09-12
 modified: 2026-09-12
 tags:
-  - AI/Agent
-  - Canon/Locked
+  - sailors-of-the-stars/AI/Agent
+  - sailors-of-the-stars/Canon/Locked
 ---
 
 # Daisy

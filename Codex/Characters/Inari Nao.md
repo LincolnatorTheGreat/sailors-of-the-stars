@@ -10,12 +10,12 @@ image: StoryLine/Sailors of the Stars/Images/Inari Nao.jpg
 created: 2026-09-12
 modified: 2026-09-12
 tags:
-  - Book/Endgame
-  - Canon/Locked
-  - Faction/Kitsune_Empire
-  - Race/Kitsune
-  - Theme/Pacifism
-  - Tradition/Kitsune_Magic/Onmyouji
+  - sailors-of-the-stars/Book/Endgame
+  - sailors-of-the-stars/Canon/Locked
+  - sailors-of-the-stars/Faction/Kitsune_Empire
+  - sailors-of-the-stars/Race/Kitsune
+  - sailors-of-the-stars/Theme/Pacifism
+  - sailors-of-the-stars/Tradition/Kitsune_Magic/Onmyouji
 ---
 
 # Inari Nao — 直

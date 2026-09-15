@@ -8,8 +8,8 @@ aliases:
 created: 2026-09-12
 modified: 2026-09-12
 tags:
-  - AI/Agent
-  - AI/Swarm_Admiral
+  - sailors-of-the-stars/AI/Agent
+  - sailors-of-the-stars/AI/Swarm_Admiral
 ---
 
 # Curt Lemon

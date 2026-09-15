@@ -9,12 +9,12 @@ aliases:
 created: 2026-09-12
 modified: 2026-09-12
 tags:
-  - Book/Endgame
-  - Canon/Locked
-  - Canon/Open
-  - Race/Human
-  - Tradition/Witchcraft/Nymphs
-  - Tradition/Witchcraft/Witches
+  - sailors-of-the-stars/Book/Endgame
+  - sailors-of-the-stars/Canon/Locked
+  - sailors-of-the-stars/Canon/Open
+  - sailors-of-the-stars/Race/Human
+  - sailors-of-the-stars/Tradition/Witchcraft/Nymphs
+  - sailors-of-the-stars/Tradition/Witchcraft/Witches
 ---
 
 # The Satyr — Herald of Willow

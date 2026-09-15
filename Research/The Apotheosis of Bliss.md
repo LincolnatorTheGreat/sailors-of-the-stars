@@ -3,10 +3,10 @@ type: research
 title: The Apotheosis of Bliss
 researchType: worldbuilding
 tags:
-  - Canon/Locked
-  - Canon/Open
-  - Theme/Basilisk
-  - Tradition/Witchcraft/Nymphs
+  - sailors-of-the-stars/Canon/Locked
+  - sailors-of-the-stars/Canon/Open
+  - sailors-of-the-stars/Theme/Basilisk
+  - sailors-of-the-stars/Tradition/Witchcraft/Nymphs
 created: 2026-09-13
 modified: 2026-09-13
 ---

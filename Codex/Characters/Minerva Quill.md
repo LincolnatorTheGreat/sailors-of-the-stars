@@ -8,7 +8,7 @@ image: StoryLine/Sailors of the Stars/Images/minerva_quill.jpg
 created: 2026-09-12
 modified: 2026-09-12
 tags:
-  - AI/Agent
+  - sailors-of-the-stars/AI/Agent
 ---
 
 # Minerva Quill

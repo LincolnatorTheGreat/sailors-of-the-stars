@@ -3,9 +3,9 @@ type: research
 title: The Martyrdom of Man
 researchType: worldbuilding
 tags:
-  - Canon/Locked
-  - Theme/Basilisk
-  - Theme/Contact
+  - sailors-of-the-stars/Canon/Locked
+  - sailors-of-the-stars/Theme/Basilisk
+  - sailors-of-the-stars/Theme/Contact
 created: 2026-09-13
 modified: 2026-09-13
 ---

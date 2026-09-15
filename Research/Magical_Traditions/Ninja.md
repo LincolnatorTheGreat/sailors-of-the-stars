@@ -5,10 +5,10 @@ researchType: worldbuilding
 created: 2026-09-12
 modified: 2026-09-12
 tags:
-  - Canon/Locked
-  - Race/Cat_Person
-  - Race/Tanuki
-  - Tradition/Kitsune_Magic/Ninja
+  - sailors-of-the-stars/Canon/Locked
+  - sailors-of-the-stars/Race/Cat_Person
+  - sailors-of-the-stars/Race/Tanuki
+  - sailors-of-the-stars/Tradition/Kitsune_Magic/Ninja
 ---
 
 # Ninja

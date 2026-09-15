@@ -5,14 +5,14 @@ title: Kitsune Empire
 created: 2026-09-12
 modified: 2026-09-12
 tags:
-  - Book/I
-  - Book/II
-  - Canon/Locked
-  - Race/Cat_Person
-  - Race/Kitsune
-  - Race/Tanuki
-  - Theme/Contact
-  - Theme/Succession
+  - sailors-of-the-stars/Book/I
+  - sailors-of-the-stars/Book/II
+  - sailors-of-the-stars/Canon/Locked
+  - sailors-of-the-stars/Race/Cat_Person
+  - sailors-of-the-stars/Race/Kitsune
+  - sailors-of-the-stars/Race/Tanuki
+  - sailors-of-the-stars/Theme/Contact
+  - sailors-of-the-stars/Theme/Succession
 ---
 
 # Inari-no-Kuni (Kitsu-koku) — The Eastern Kitsune Empire

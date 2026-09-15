@@ -10,12 +10,12 @@ image: StoryLine/Sailors of the Stars/Images/willow.jpg
 created: 2026-09-12
 modified: 2026-09-12
 tags:
-  - Book/Endgame
-  - Canon/Locked
-  - Race/Wood_Elf
-  - Theme/Basilisk
-  - Theme/Pacifism
-  - Tradition/Witchcraft/Nymphs
+  - sailors-of-the-stars/Book/Endgame
+  - sailors-of-the-stars/Canon/Locked
+  - sailors-of-the-stars/Race/Wood_Elf
+  - sailors-of-the-stars/Theme/Basilisk
+  - sailors-of-the-stars/Theme/Pacifism
+  - sailors-of-the-stars/Tradition/Witchcraft/Nymphs
 ---
 
 # Willow

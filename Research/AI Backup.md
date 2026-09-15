@@ -5,8 +5,8 @@ researchType: worldbuilding
 created: 2026-09-12
 modified: 2026-09-12
 tags:
-  - Canon/Locked
-  - Location/Astrassil
+  - sailors-of-the-stars/Canon/Locked
+  - sailors-of-the-stars/Location/Astrassil
 ---
 
 # AI backup (locked — 2026-09-11)

@@ -5,12 +5,12 @@ researchType: worldbuilding
 created: 2026-09-12
 modified: 2026-09-12
 tags:
-  - Book/I
-  - Canon/Locked
-  - Canon/Open
-  - Race/Human
-  - Theme/Basilisk
-  - Tradition/Witchcraft/Witches
+  - sailors-of-the-stars/Book/I
+  - sailors-of-the-stars/Canon/Locked
+  - sailors-of-the-stars/Canon/Open
+  - sailors-of-the-stars/Race/Human
+  - sailors-of-the-stars/Theme/Basilisk
+  - sailors-of-the-stars/Tradition/Witchcraft/Witches
 ---
 
 # Witches

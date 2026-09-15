@@ -5,11 +5,11 @@ researchType: worldbuilding
 created: 2026-09-12
 modified: 2026-09-12
 tags:
-  - Location/Beastman_Steppe
-  - Location/Coastal_Regions
-  - Race/Human
-  - Race/Snow_Elf
-  - Race/Wood_Elf
+  - sailors-of-the-stars/Location/Beastman_Steppe
+  - sailors-of-the-stars/Location/Coastal_Regions
+  - sailors-of-the-stars/Race/Human
+  - sailors-of-the-stars/Race/Snow_Elf
+  - sailors-of-the-stars/Race/Wood_Elf
 ---
 
 # Geography of the Human Continent

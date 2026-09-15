@@ -4,10 +4,10 @@ title: Colony Ship Arrival — Draft Idea
 created: 2026-09-12
 modified: 2026-09-12
 tags:
-  - Arc/Society_Reveal
-  - Book/Endgame
-  - Canon/Open
-  - Flow/Fleeting
+  - sailors-of-the-stars/Arc/Society_Reveal
+  - sailors-of-the-stars/Book/Endgame
+  - sailors-of-the-stars/Canon/Open
+  - sailors-of-the-stars/Flow/Fleeting
 ---
 
 # Colony Ship Arrival — Draft Idea (NOT LOCKED)

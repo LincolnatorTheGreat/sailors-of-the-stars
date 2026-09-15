@@ -9,18 +9,18 @@ aliases:
 created: 2026-09-12
 modified: 2026-09-12
 tags:
-  - Arc/Constantine
-  - Book/Endgame
-  - Book/I
-  - Canon/Locked
-  - Canon/Open
-  - Theme/Pride
-  - Faction/House_Aurelian
-  - Race/Human
-  - Theme/Pride
-  - Theme/Sanctuary
-  - Theme/Succession
-  - Theme/Worth
+  - sailors-of-the-stars/Arc/Constantine
+  - sailors-of-the-stars/Book/Endgame
+  - sailors-of-the-stars/Book/I
+  - sailors-of-the-stars/Canon/Locked
+  - sailors-of-the-stars/Canon/Open
+  - sailors-of-the-stars/Theme/Pride
+  - sailors-of-the-stars/Faction/House_Aurelian
+  - sailors-of-the-stars/Race/Human
+  - sailors-of-the-stars/Theme/Pride
+  - sailors-of-the-stars/Theme/Sanctuary
+  - sailors-of-the-stars/Theme/Succession
+  - sailors-of-the-stars/Theme/Worth
 ---
 
 # Constantine Aurelian

@@ -5,9 +5,9 @@ title: Lizardmen
 created: 2026-09-12
 modified: 2026-09-12
 tags:
-  - Race/Lizardman
-  - Theme/Worth
-  - Theme/Contact
+  - sailors-of-the-stars/Race/Lizardman
+  - sailors-of-the-stars/Theme/Worth
+  - sailors-of-the-stars/Theme/Contact
 ---
 
 # Lizardmen Empires

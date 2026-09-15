@@ -4,9 +4,9 @@ title: The Educated Slave — Viewpoint Character
 created: 2026-09-12
 modified: 2026-09-12
 tags:
-  - Arc/Lizardman_Invasion
-  - Canon/Open
-  - Flow/Fleeting
+  - sailors-of-the-stars/Arc/Lizardman_Invasion
+  - sailors-of-the-stars/Canon/Open
+  - sailors-of-the-stars/Flow/Fleeting
 ---
 
 # The Educated Slave — Viewpoint Character (DRAFT IDEA)

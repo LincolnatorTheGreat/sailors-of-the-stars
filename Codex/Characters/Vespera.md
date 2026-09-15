@@ -8,10 +8,10 @@ image: StoryLine/Sailors of the Stars/Images/vespera.jpg
 created: 2026-09-12
 modified: 2026-09-12
 tags:
-  - AI/Agent
-  - Book/Endgame
-  - Book/I
-  - Canon/Locked
+  - sailors-of-the-stars/AI/Agent
+  - sailors-of-the-stars/Book/Endgame
+  - sailors-of-the-stars/Book/I
+  - sailors-of-the-stars/Canon/Locked
 ---
 
 # Vespera

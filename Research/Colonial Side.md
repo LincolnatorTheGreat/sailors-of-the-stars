@@ -5,10 +5,10 @@ researchType: worldbuilding
 created: 2026-09-12
 modified: 2026-09-12
 tags:
-  - Canon/Locked
-  - Location/Astrassil
-  - Theme/Basilisk
-  - Theme/Contact
+  - sailors-of-the-stars/Canon/Locked
+  - sailors-of-the-stars/Location/Astrassil
+  - sailors-of-the-stars/Theme/Basilisk
+  - sailors-of-the-stars/Theme/Contact
 ---
 
 ## 2. Colonial Side – Technology, Culture & Constraints

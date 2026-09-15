@@ -10,8 +10,8 @@ aliases:
 created: 2026-09-12
 modified: 2026-09-12
 tags:
-  - AI/Agent
-  - Book/I
+  - sailors-of-the-stars/AI/Agent
+  - sailors-of-the-stars/Book/I
 ---
 
 # Gregorius

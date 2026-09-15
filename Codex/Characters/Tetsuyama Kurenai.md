@@ -11,13 +11,13 @@ image: StoryLine/Sailors of the Stars/Images/Tetsuyama Kurenai.jpg
 created: 2026-09-12
 modified: 2026-09-12
 tags:
-  - Canon/Locked
-  - Canon/Open
-  - Faction/Kitsune_Empire
-  - Race/Oni
-  - Theme/Abandonment_Motherhood
-  - Theme/Pride
-  - Tradition/Kitsune_Magic/Oni_Ki
+  - sailors-of-the-stars/Canon/Locked
+  - sailors-of-the-stars/Canon/Open
+  - sailors-of-the-stars/Faction/Kitsune_Empire
+  - sailors-of-the-stars/Race/Oni
+  - sailors-of-the-stars/Theme/Abandonment_Motherhood
+  - sailors-of-the-stars/Theme/Pride
+  - sailors-of-the-stars/Tradition/Kitsune_Magic/Oni_Ki
 ---
 
 # Tetsuyama Kurenai — Sworn Sword of Princess Inari Haruka

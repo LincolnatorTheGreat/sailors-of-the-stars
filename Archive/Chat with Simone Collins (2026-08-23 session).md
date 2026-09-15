@@ -4,15 +4,15 @@ title: Chat with Simone Collins (2026-08-23 session)
 created: 2026-09-12
 modified: 2026-09-12
 tags:
-  - Book/Endgame
-  - Canon/Open
-  - Flow/Archive
-  - Theme/Abandonment_Motherhood
-  - Theme/Contact
-  - Theme/Pacifism
-  - Theme/Sanctuary
-  - Theme/Succession
-  - Theme/Uplift
+  - sailors-of-the-stars/Book/Endgame
+  - sailors-of-the-stars/Canon/Open
+  - sailors-of-the-stars/Flow/Archive
+  - sailors-of-the-stars/Theme/Abandonment_Motherhood
+  - sailors-of-the-stars/Theme/Contact
+  - sailors-of-the-stars/Theme/Pacifism
+  - sailors-of-the-stars/Theme/Sanctuary
+  - sailors-of-the-stars/Theme/Succession
+  - sailors-of-the-stars/Theme/Uplift
 ---
 # Chat with Simone Collins
 

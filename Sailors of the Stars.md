@@ -5,10 +5,10 @@ created: 2026-09-12
 language: en
 author: Lincoln
 tags:
-  - Book/Endgame
-  - Book/I
-  - Book/II
-  - Theme/Uplift
+  - sailors-of-the-stars/Book/Endgame
+  - sailors-of-the-stars/Book/I
+  - sailors-of-the-stars/Book/II
+  - sailors-of-the-stars/Theme/Uplift
 ---
 
 Hard-SF / fantasy uplift novel. A sublight Christian techno-puritan pioneer fleet

@@ -3,10 +3,10 @@ type: research
 title: The Grandeur of Villainy
 researchType: worldbuilding
 tags:
-  - Canon/Locked
-  - Theme/Basilisk
-  - Theme/Pride
-  - Theme/Contact
+  - sailors-of-the-stars/Canon/Locked
+  - sailors-of-the-stars/Theme/Basilisk
+  - sailors-of-the-stars/Theme/Pride
+  - sailors-of-the-stars/Theme/Contact
 created: 2026-09-13
 modified: 2026-09-13
 ---

@@ -2,7 +2,7 @@
 type: note
 title: Ruth Fertility Treatment Beat
 tags:
-  - Flow/Archive
+  - sailors-of-the-stars/Flow/Archive
 created: 2026-09-12
 modified: 2026-09-13
 ---

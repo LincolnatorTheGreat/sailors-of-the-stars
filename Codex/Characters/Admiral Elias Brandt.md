@@ -10,12 +10,12 @@ aliases:
 created: 2026-09-12
 modified: 2026-09-12
 tags:
-  - Book/I
-  - Book/II
-  - Canon/Locked
-  - Location/Astrassil
-  - Race/Human
-  - Theme/Basilisk
+  - sailors-of-the-stars/Book/I
+  - sailors-of-the-stars/Book/II
+  - sailors-of-the-stars/Canon/Locked
+  - sailors-of-the-stars/Location/Astrassil
+  - sailors-of-the-stars/Race/Human
+  - sailors-of-the-stars/Theme/Basilisk
 ---
 
 # Admiral Elias Brandt

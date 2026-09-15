@@ -4,7 +4,7 @@ title: Away team
 created: 2026-09-12
 modified: 2026-09-12
 tags:
-  - Flow/Index
+  - sailors-of-the-stars/Flow/Index
 ---
 
 # Away Team

@@ -4,12 +4,12 @@ title: Book II
 created: 2026-09-12
 modified: 2026-09-12
 tags:
-  - Arc/Kyouka_Helen_Faustina
-  - Book/II
-  - Canon/Locked
-  - Flow/Outline
-  - Theme/Basilisk
-  - Theme/Contact
+  - sailors-of-the-stars/Arc/Kyouka_Helen_Faustina
+  - sailors-of-the-stars/Book/II
+  - sailors-of-the-stars/Canon/Locked
+  - sailors-of-the-stars/Flow/Outline
+  - sailors-of-the-stars/Theme/Basilisk
+  - sailors-of-the-stars/Theme/Contact
 ---
 
 # Book II — Kitsune Ambassador & Court Politics

@@ -5,17 +5,17 @@ researchType: worldbuilding
 created: 2026-09-12
 modified: 2026-09-12
 tags:
-  - Arc/Lucius_Realization
-  - Book/Endgame
-  - Book/I
-  - Canon/Locked
-  - Canon/Open
-  - Location/Astrassil
-  - Theme/Abandonment_Motherhood
-  - Theme/Contact
-  - Theme/Pride
-  - Theme/Sanctuary
-  - Theme/Worth
+  - sailors-of-the-stars/Arc/Lucius_Realization
+  - sailors-of-the-stars/Book/Endgame
+  - sailors-of-the-stars/Book/I
+  - sailors-of-the-stars/Canon/Locked
+  - sailors-of-the-stars/Canon/Open
+  - sailors-of-the-stars/Location/Astrassil
+  - sailors-of-the-stars/Theme/Abandonment_Motherhood
+  - sailors-of-the-stars/Theme/Contact
+  - sailors-of-the-stars/Theme/Pride
+  - sailors-of-the-stars/Theme/Sanctuary
+  - sailors-of-the-stars/Theme/Worth
 ---
 
 # Book I — Contact Locks (2026-09-07 / opening 2026-09-11)

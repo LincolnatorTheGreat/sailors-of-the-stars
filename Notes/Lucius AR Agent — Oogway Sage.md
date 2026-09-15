@@ -4,10 +4,10 @@ title: Lucius AR Agent — Oogway Sage
 created: 2026-09-12
 modified: 2026-09-12
 tags:
-  - Arc/Society_Reveal
-  - Canon/Open
-  - Flow/Fleeting
-  - Theme/Sanctuary
+  - sailors-of-the-stars/Arc/Society_Reveal
+  - sailors-of-the-stars/Canon/Open
+  - sailors-of-the-stars/Flow/Fleeting
+  - sailors-of-the-stars/Theme/Sanctuary
 ---
 
 # Lucius AR Agent — Oogway Sage (DRAFT)

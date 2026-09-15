@@ -5,8 +5,8 @@ researchType: worldbuilding
 created: 2026-09-12
 modified: 2026-09-12
 tags:
-  - Race/Kitsune
-  - Tradition/Kitsune_Magic/Shrine_Maidens
+  - sailors-of-the-stars/Race/Kitsune
+  - sailors-of-the-stars/Tradition/Kitsune_Magic/Shrine_Maidens
 ---
 
 # Shrine_Maidens

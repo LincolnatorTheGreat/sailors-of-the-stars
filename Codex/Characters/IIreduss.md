@@ -10,16 +10,16 @@ aliases:
 created: 2026-09-12
 modified: 2026-09-12
 tags:
-  - Book/Endgame
-  - Canon/Locked
-  - Canon/Open
-  - Faction/Lizardman_Empire
-  - Faction/Lizardman_Empire/Lich_Generals
-  - Race/Lizardman
-  - Theme/Basilisk
-  - Theme/Pride
-  - Theme/Worth
-  - Tradition/Necromancers
+  - sailors-of-the-stars/Book/Endgame
+  - sailors-of-the-stars/Canon/Locked
+  - sailors-of-the-stars/Canon/Open
+  - sailors-of-the-stars/Faction/Lizardman_Empire
+  - sailors-of-the-stars/Faction/Lizardman_Empire/Lich_Generals
+  - sailors-of-the-stars/Race/Lizardman
+  - sailors-of-the-stars/Theme/Basilisk
+  - sailors-of-the-stars/Theme/Pride
+  - sailors-of-the-stars/Theme/Worth
+  - sailors-of-the-stars/Tradition/Necromancers
 ---
 
 # II'red'uss

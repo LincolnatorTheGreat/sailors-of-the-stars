@@ -4,11 +4,11 @@ title: Plot Outline
 created: 2026-09-12
 modified: 2026-09-12
 tags:
-  - Arc/Lucius_Realization
-  - Book/Endgame
-  - Book/I
-  - Book/II
-  - Theme/Sanctuary
+  - sailors-of-the-stars/Arc/Lucius_Realization
+  - sailors-of-the-stars/Book/Endgame
+  - sailors-of-the-stars/Book/I
+  - sailors-of-the-stars/Book/II
+  - sailors-of-the-stars/Theme/Sanctuary
 ---
 
 # Plot Outline (redirect)

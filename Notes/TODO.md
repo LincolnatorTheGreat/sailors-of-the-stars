@@ -4,21 +4,21 @@ title: TODO
 created: 2026-09-12
 modified: 2026-09-12
 tags:
-  - Arc/Kitsune_First_Contact
-  - Arc/Lucius_Realization
-  - Arc/Society_Reveal
-  - Book/Endgame
-  - Book/I
-  - Book/II
-  - Canon/Locked
-  - Canon/Open
-  - Location/Astrassil
-  - Theme/Abandonment_Motherhood
-  - Theme/Contact
-  - Theme/Sanctuary
-  - Theme/Succession
-  - Theme/Validation
-  - Theme/Worth
+  - sailors-of-the-stars/Arc/Kitsune_First_Contact
+  - sailors-of-the-stars/Arc/Lucius_Realization
+  - sailors-of-the-stars/Arc/Society_Reveal
+  - sailors-of-the-stars/Book/Endgame
+  - sailors-of-the-stars/Book/I
+  - sailors-of-the-stars/Book/II
+  - sailors-of-the-stars/Canon/Locked
+  - sailors-of-the-stars/Canon/Open
+  - sailors-of-the-stars/Location/Astrassil
+  - sailors-of-the-stars/Theme/Abandonment_Motherhood
+  - sailors-of-the-stars/Theme/Contact
+  - sailors-of-the-stars/Theme/Sanctuary
+  - sailors-of-the-stars/Theme/Succession
+  - sailors-of-the-stars/Theme/Validation
+  - sailors-of-the-stars/Theme/Worth
 ---
 
 # Living TODO — Sailors of the Stars

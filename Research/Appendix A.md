@@ -5,11 +5,11 @@ researchType: worldbuilding
 created: 2026-09-12
 modified: 2026-09-12
 tags:
-  - Book/I
-  - Book/II
-  - Canon/Open
-  - Flow/Index
-  - Location/Astrassil
+  - sailors-of-the-stars/Book/I
+  - sailors-of-the-stars/Book/II
+  - sailors-of-the-stars/Canon/Open
+  - sailors-of-the-stars/Flow/Index
+  - sailors-of-the-stars/Location/Astrassil
 ---
 
 # Appendix A — Live Open-Names List

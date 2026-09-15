@@ -5,9 +5,9 @@ researchType: worldbuilding
 created: 2026-09-12
 modified: 2026-09-12
 tags:
-  - Book/I
-  - Race/Human
-  - Tradition/Holy_Light_Magic
+  - sailors-of-the-stars/Book/I
+  - sailors-of-the-stars/Race/Human
+  - sailors-of-the-stars/Tradition/Holy_Light_Magic
 ---
 
 # Holy_Light_Magic

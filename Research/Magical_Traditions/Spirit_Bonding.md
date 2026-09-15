@@ -5,11 +5,11 @@ researchType: worldbuilding
 created: 2026-09-12
 modified: 2026-09-12
 tags:
-  - Canon/Locked
-  - Race/Snow_Elf
-  - Race/Wood_Elf
-  - Theme/Basilisk
-  - Tradition/Spirit_Bonding
+  - sailors-of-the-stars/Canon/Locked
+  - sailors-of-the-stars/Race/Snow_Elf
+  - sailors-of-the-stars/Race/Wood_Elf
+  - sailors-of-the-stars/Theme/Basilisk
+  - sailors-of-the-stars/Tradition/Spirit_Bonding
 ---
 
 # Spirit_Bonding

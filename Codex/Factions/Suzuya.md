@@ -5,9 +5,9 @@ title: Suzuya
 created: 2026-09-12
 modified: 2026-09-12
 tags:
-  - Canon/Locked
-  - Faction/Kitsune_Empire
-  - Race/Cat_Person
+  - sailors-of-the-stars/Canon/Locked
+  - sailors-of-the-stars/Faction/Kitsune_Empire
+  - sailors-of-the-stars/Race/Cat_Person
 ---
 
 # Suzuya — 鈴屋 (Bell House)

@@ -9,13 +9,13 @@ image: StoryLine/Sailors of the Stars/Images/helen_reed.jpg
 created: 2026-09-12
 modified: 2026-09-12
 tags:
-  - Book/I
-  - Book/II
-  - Canon/Locked
-  - Race/Human
-  - Theme/Basilisk
-  - Theme/Contact
-  - Theme/Pride
+  - sailors-of-the-stars/Book/I
+  - sailors-of-the-stars/Book/II
+  - sailors-of-the-stars/Canon/Locked
+  - sailors-of-the-stars/Race/Human
+  - sailors-of-the-stars/Theme/Basilisk
+  - sailors-of-the-stars/Theme/Contact
+  - sailors-of-the-stars/Theme/Pride
 ---
 
 # Helen Reed

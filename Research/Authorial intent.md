@@ -3,8 +3,8 @@ type: research
 title: Authorial Intent
 researchType: worldbuilding
 tags:
-  - Canon/Locked
-  - Flow/Guide
+  - sailors-of-the-stars/Canon/Locked
+  - sailors-of-the-stars/Flow/Guide
 created: 2026-09-13
 modified: 2026-09-13
 ---

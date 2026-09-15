@@ -5,11 +5,11 @@ researchType: worldbuilding
 created: 2026-09-12
 modified: 2026-09-12
 tags:
-  - Book/Endgame
-  - Book/I
-  - Book/II
-  - Canon/Locked
-  - Theme/Sanctuary
+  - sailors-of-the-stars/Book/Endgame
+  - sailors-of-the-stars/Book/I
+  - sailors-of-the-stars/Book/II
+  - sailors-of-the-stars/Canon/Locked
+  - sailors-of-the-stars/Theme/Sanctuary
 ---
 
 # Book I closer (locked — 2026-09-11)

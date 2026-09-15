@@ -4,10 +4,10 @@ title: Kitsune Cultural Gifts — Draft Ideas
 created: 2026-09-12
 modified: 2026-09-12
 tags:
-  - Arc/Kitsune_First_Contact
-  - Canon/Open
-  - Flow/Fleeting
-  - Theme/Contact
+  - sailors-of-the-stars/Arc/Kitsune_First_Contact
+  - sailors-of-the-stars/Canon/Open
+  - sailors-of-the-stars/Flow/Fleeting
+  - sailors-of-the-stars/Theme/Contact
 ---
 
 # Kitsune Cultural Gifts — Draft Ideas (DRAFT)

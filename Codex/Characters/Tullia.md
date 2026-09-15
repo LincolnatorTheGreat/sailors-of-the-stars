@@ -8,15 +8,15 @@ aliases:
 created: 2026-09-12
 modified: 2026-09-12
 tags:
-  - Book/Endgame
-  - Book/I
-  - Book/II
-  - Canon/Locked
-  - Faction/Kitsune_Empire
-  - Race/Human
-  - Theme/Basilisk
-  - Tradition/Witchcraft/Witches
-  - Tradition/Witches/Succubi
+  - sailors-of-the-stars/Book/Endgame
+  - sailors-of-the-stars/Book/I
+  - sailors-of-the-stars/Book/II
+  - sailors-of-the-stars/Canon/Locked
+  - sailors-of-the-stars/Faction/Kitsune_Empire
+  - sailors-of-the-stars/Race/Human
+  - sailors-of-the-stars/Theme/Basilisk
+  - sailors-of-the-stars/Tradition/Witchcraft/Witches
+  - sailors-of-the-stars/Tradition/Witches/Succubi
 ---
 
 # Tullia

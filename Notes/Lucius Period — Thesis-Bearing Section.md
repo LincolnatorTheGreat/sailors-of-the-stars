@@ -4,8 +4,8 @@ title: Lucius Period — Thesis-Bearing Section
 created: 2026-09-12
 modified: 2026-09-12
 tags:
-  - Flow/Fleeting
-  - Theme/Sanctuary
+  - sailors-of-the-stars/Flow/Fleeting
+  - sailors-of-the-stars/Theme/Sanctuary
 ---
 
 # Lucius Period — Thesis-Bearing Section (DRAFT)

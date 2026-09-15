@@ -10,12 +10,12 @@ aliases:
 created: 2026-09-12
 modified: 2026-09-12
 tags:
-  - Book/Endgame
-  - Canon/Locked
-  - Faction/House_Aurelian
-  - Race/Human
-  - Theme/Worth
-  - Tradition/Necromancers
+  - sailors-of-the-stars/Book/Endgame
+  - sailors-of-the-stars/Canon/Locked
+  - sailors-of-the-stars/Faction/House_Aurelian
+  - sailors-of-the-stars/Race/Human
+  - sailors-of-the-stars/Theme/Worth
+  - sailors-of-the-stars/Tradition/Necromancers
 ---
 
 # Marcus Aurelian

@@ -10,10 +10,10 @@ aliases:
 created: 2026-09-12
 modified: 2026-09-12
 tags:
-  - Canon/Open
-  - Faction/House_Aurelian
-  - Race/Human
-  - Theme/Succession
+  - sailors-of-the-stars/Canon/Open
+  - sailors-of-the-stars/Faction/House_Aurelian
+  - sailors-of-the-stars/Race/Human
+  - sailors-of-the-stars/Theme/Succession
 ---
 
 # Augustinian Aurelius

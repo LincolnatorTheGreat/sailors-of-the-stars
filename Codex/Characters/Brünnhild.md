@@ -9,9 +9,9 @@ aliases:
 created: 2026-09-12
 modified: 2026-09-12
 tags:
-  - AI/Agent
-  - AI/Spaceplane
-  - Canon/Locked
+  - sailors-of-the-stars/AI/Agent
+  - sailors-of-the-stars/AI/Spaceplane
+  - sailors-of-the-stars/Canon/Locked
 ---
 
 # Brünnhild

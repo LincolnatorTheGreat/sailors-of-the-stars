@@ -4,8 +4,8 @@ title: Moral Framework — What Better Civilization Means
 created: 2026-09-12
 modified: 2026-09-12
 tags:
-  - Flow/Fleeting
-  - Theme/Uplift
+  - sailors-of-the-stars/Flow/Fleeting
+  - sailors-of-the-stars/Theme/Uplift
 ---
 
 # Moral Framework — What Better Civilization actually Means (DRAFT)

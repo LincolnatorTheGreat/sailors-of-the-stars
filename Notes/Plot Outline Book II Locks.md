@@ -4,8 +4,8 @@ title: Plot Outline Book II Locks
 created: 2026-09-12
 modified: 2026-09-12
 tags:
-  - Book/I
-  - Book/II
+  - sailors-of-the-stars/Book/I
+  - sailors-of-the-stars/Book/II
 ---
 
 # Book II Locks (redirect)

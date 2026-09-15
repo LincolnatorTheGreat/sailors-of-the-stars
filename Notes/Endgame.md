@@ -4,12 +4,12 @@ title: Endgame
 created: 2026-09-12
 modified: 2026-09-12
 tags:
-  - Arc/Kyoukas_Hunt
-  - Book/Endgame
-  - Canon/Locked
-  - Flow/Outline
-  - Theme/Basilisk
-  - Theme/Worth
+  - sailors-of-the-stars/Arc/Kyoukas_Hunt
+  - sailors-of-the-stars/Book/Endgame
+  - sailors-of-the-stars/Canon/Locked
+  - sailors-of-the-stars/Flow/Outline
+  - sailors-of-the-stars/Theme/Basilisk
+  - sailors-of-the-stars/Theme/Worth
 ---
 
 # Endgame / Long-Term Hooks

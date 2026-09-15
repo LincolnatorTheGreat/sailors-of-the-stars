@@ -11,9 +11,9 @@ image: StoryLine/Sailors of the Stars/Images/aelindoriel.jpg
 created: 2026-09-12
 modified: 2026-09-12
 tags:
-  - AI/Main_Ship
-  - Book/I
-  - Canon/Locked
+  - sailors-of-the-stars/AI/Main_Ship
+  - sailors-of-the-stars/Book/I
+  - sailors-of-the-stars/Canon/Locked
 ---
 
 # Aelindoriel

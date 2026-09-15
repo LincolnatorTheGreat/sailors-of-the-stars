@@ -5,10 +5,10 @@ researchType: worldbuilding
 created: 2026-09-12
 modified: 2026-09-12
 tags:
-  - Canon/Locked
-  - Location/Astrassil
-  - Theme/Uplift
-  - Theme/Contact
+  - sailors-of-the-stars/Canon/Locked
+  - sailors-of-the-stars/Location/Astrassil
+  - sailors-of-the-stars/Theme/Uplift
+  - sailors-of-the-stars/Theme/Contact
 ---
 
 ## 1. Core Premise

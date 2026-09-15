@@ -2,17 +2,17 @@
 type: note
 title: Scene Index
 tags:
-  - Arc/Lucius_Realization
-  - Book/I
-  - Book/II
-  - Canon/Locked
-  - Flow/Index
-  - Location/Astrassil
-  - Location/The_Public_Square
-  - Theme/Pacifism
-  - Theme/Pride
-  - Theme/Sanctuary
-  - Theme/Validation
+  - sailors-of-the-stars/Arc/Lucius_Realization
+  - sailors-of-the-stars/Book/I
+  - sailors-of-the-stars/Book/II
+  - sailors-of-the-stars/Canon/Locked
+  - sailors-of-the-stars/Flow/Index
+  - sailors-of-the-stars/Location/Astrassil
+  - sailors-of-the-stars/Location/The_Public_Square
+  - sailors-of-the-stars/Theme/Pacifism
+  - sailors-of-the-stars/Theme/Pride
+  - sailors-of-the-stars/Theme/Sanctuary
+  - sailors-of-the-stars/Theme/Validation
 ---
 
 # Scene Index

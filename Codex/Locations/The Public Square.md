@@ -4,7 +4,7 @@ name: The Public Square
 created: 2026-09-12
 modified: 2026-09-12
 tags:
-  - Book/Endgame
+  - sailors-of-the-stars/Book/Endgame
 ---
 
 Endgame. Narcissah's turn.

@@ -2,12 +2,12 @@
 type: note
 title: Characters — Index
 tags:
-  - Arc/Lucius_Realization
-  - Book/I
-  - Book/II
-  - Canon/Locked
-  - Flow/Index
-  - Location/Astrassil
+  - sailors-of-the-stars/Arc/Lucius_Realization
+  - sailors-of-the-stars/Book/I
+  - sailors-of-the-stars/Book/II
+  - sailors-of-the-stars/Canon/Locked
+  - sailors-of-the-stars/Flow/Index
+  - sailors-of-the-stars/Location/Astrassil
 ---
 
 # Characters

@@ -4,7 +4,7 @@ title: ideas
 created: 2026-09-12
 modified: 2026-09-12
 tags:
-  - Flow/Fleeting
+  - sailors-of-the-stars/Flow/Fleeting
 ---
 
 # Ideas

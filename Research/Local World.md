@@ -5,19 +5,19 @@ researchType: worldbuilding
 created: 2026-09-12
 modified: 2026-09-12
 tags:
-  - Book/Endgame
-  - Canon/Locked
-  - Race/Cat_Person
-  - Race/Human
-  - Race/Kitsune
-  - Race/Lizardman
-  - Race/Oni
-  - Race/Snow_Elf
-  - Race/Tanuki
-  - Race/Wood_Elf
-  - Theme/Contact
-  - Theme/Succession
-  - Theme/Worth
+  - sailors-of-the-stars/Book/Endgame
+  - sailors-of-the-stars/Canon/Locked
+  - sailors-of-the-stars/Race/Cat_Person
+  - sailors-of-the-stars/Race/Human
+  - sailors-of-the-stars/Race/Kitsune
+  - sailors-of-the-stars/Race/Lizardman
+  - sailors-of-the-stars/Race/Oni
+  - sailors-of-the-stars/Race/Snow_Elf
+  - sailors-of-the-stars/Race/Tanuki
+  - sailors-of-the-stars/Race/Wood_Elf
+  - sailors-of-the-stars/Theme/Contact
+  - sailors-of-the-stars/Theme/Succession
+  - sailors-of-the-stars/Theme/Worth
 ---
 
 ## 4. Local World – Geography, Politics & Peoples

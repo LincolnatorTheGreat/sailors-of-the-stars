@@ -10,9 +10,9 @@ image: StoryLine/Sailors of the Stars/Images/shizune.jpg
 created: 2026-09-12
 modified: 2026-09-12
 tags:
-  - Faction/Kitsune_Empire
-  - Race/Cat_Person
-  - Tradition/Kitsune_Magic/Ninja
+  - sailors-of-the-stars/Faction/Kitsune_Empire
+  - sailors-of-the-stars/Race/Cat_Person
+  - sailors-of-the-stars/Tradition/Kitsune_Magic/Ninja
 ---
 
 # Shizune — 静音

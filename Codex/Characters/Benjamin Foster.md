@@ -10,7 +10,7 @@ image: StoryLine/Sailors of the Stars/Images/security_operator_husband.jpg
 created: 2026-09-12
 modified: 2026-09-12
 tags:
-  - Race/Human
+  - sailors-of-the-stars/Race/Human
 ---
 
 # Benjamin Foster

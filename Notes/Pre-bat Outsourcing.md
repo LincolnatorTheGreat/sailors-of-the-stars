@@ -4,9 +4,9 @@ title: Pre-bat Outsourcing
 created: 2026-09-12
 modified: 2026-09-12
 tags:
-  - Book/Endgame
-  - Canon/Locked
-  - Flow/Outline
+  - sailors-of-the-stars/Book/Endgame
+  - sailors-of-the-stars/Canon/Locked
+  - sailors-of-the-stars/Flow/Outline
 ---
 
 # Pre-bat outsourcing (locked — 2026-09-11)

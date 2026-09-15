@@ -9,7 +9,7 @@ aliases:
 created: 2026-09-12
 modified: 2026-09-12
 tags:
-  - AI/Mining
+  - sailors-of-the-stars/AI/Mining
 ---
 
 # Mimir

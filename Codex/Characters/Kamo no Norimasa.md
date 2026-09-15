@@ -9,9 +9,9 @@ aliases:
 created: 2026-09-12
 modified: 2026-09-12
 tags:
-  - Faction/Kitsune_Empire
-  - Race/Kitsune
-  - Tradition/Kitsune_Magic/Onmyouji
+  - sailors-of-the-stars/Faction/Kitsune_Empire
+  - sailors-of-the-stars/Race/Kitsune
+  - sailors-of-the-stars/Tradition/Kitsune_Magic/Onmyouji
 ---
 
 # Kamo no Norimasa — 賀茂 則正

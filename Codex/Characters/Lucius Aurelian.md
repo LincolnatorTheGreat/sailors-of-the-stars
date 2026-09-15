@@ -10,15 +10,15 @@ aliases:
 created: 2026-09-12
 modified: 2026-09-12
 tags:
-  - Arc/Felix
-  - Arc/Lucius_Realization
-  - Book/I
-  - Canon/Locked
-  - Faction/House_Aurelian
-  - Location/Astrassil
-  - Race/Human
-  - Theme/Sanctuary
-  - Tradition/Platonic_Mages
+  - sailors-of-the-stars/Arc/Felix
+  - sailors-of-the-stars/Arc/Lucius_Realization
+  - sailors-of-the-stars/Book/I
+  - sailors-of-the-stars/Canon/Locked
+  - sailors-of-the-stars/Faction/House_Aurelian
+  - sailors-of-the-stars/Location/Astrassil
+  - sailors-of-the-stars/Race/Human
+  - sailors-of-the-stars/Theme/Sanctuary
+  - sailors-of-the-stars/Tradition/Platonic_Mages
 ---
 
 # Lucius Aurelian

@@ -10,8 +10,8 @@ aliases:
 created: 2026-09-12
 modified: 2026-09-12
 tags:
-  - AI/Agent
-  - AI/Truck
+  - sailors-of-the-stars/AI/Agent
+  - sailors-of-the-stars/AI/Truck
 ---
 
 # Taillights ("Tails") — Taillights (Stig-successor)

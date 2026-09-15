@@ -5,12 +5,12 @@ researchType: worldbuilding
 created: 2026-09-12
 modified: 2026-09-12
 tags:
-  - Arc/Salting_Clock
-  - Book/Endgame
-  - Book/I
-  - Theme/Contact
-  - Theme/Sanctuary
-  - Theme/Uplift
+  - sailors-of-the-stars/Arc/Salting_Clock
+  - sailors-of-the-stars/Book/Endgame
+  - sailors-of-the-stars/Book/I
+  - sailors-of-the-stars/Theme/Contact
+  - sailors-of-the-stars/Theme/Sanctuary
+  - sailors-of-the-stars/Theme/Uplift
 ---
 
 # World Bible: Alpha Centauri Uplift / New Rome Setting

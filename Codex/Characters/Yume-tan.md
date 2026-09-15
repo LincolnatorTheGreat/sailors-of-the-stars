@@ -11,10 +11,10 @@ image: StoryLine/Sailors of the Stars/Images/yume-tan.jpg
 created: 2026-09-12
 modified: 2026-09-12
 tags:
-  - AI/Runabout
-  - Canon/Locked
-  - Canon/Open
-  - Location/Astrassil
+  - sailors-of-the-stars/AI/Runabout
+  - sailors-of-the-stars/Canon/Locked
+  - sailors-of-the-stars/Canon/Open
+  - sailors-of-the-stars/Location/Astrassil
 ---
 
 # Magical Girl Yume-tan

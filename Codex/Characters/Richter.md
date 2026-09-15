@@ -10,12 +10,12 @@ aliases:
 created: 2026-09-12
 modified: 2026-09-12
 tags:
-  - AI/Agent
-  - AI/VTOL
-  - Book/Endgame
-  - Book/I
-  - Canon/Locked
-  - Theme/Contact
+  - sailors-of-the-stars/AI/Agent
+  - sailors-of-the-stars/AI/VTOL
+  - sailors-of-the-stars/Book/Endgame
+  - sailors-of-the-stars/Book/I
+  - sailors-of-the-stars/Canon/Locked
+  - sailors-of-the-stars/Theme/Contact
 ---
 
 # Richter

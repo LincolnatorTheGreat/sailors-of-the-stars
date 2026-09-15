@@ -5,15 +5,15 @@ aliases:
   - README
   - Vault README
 created: 2026-09-12
-modified: 2026-09-12
+modified: 2026-09-15
 tags:
-  - Book/Endgame
-  - Book/I
-  - Book/II
-  - Canon/Locked
-  - Canon/Open
-  - Flow/Index
-  - Flow/Meta
+  - sailors-of-the-stars/Book/Endgame
+  - sailors-of-the-stars/Book/I
+  - sailors-of-the-stars/Book/II
+  - sailors-of-the-stars/Canon/Locked
+  - sailors-of-the-stars/Canon/Open
+  - sailors-of-the-stars/Flow/Index
+  - sailors-of-the-stars/Flow/Meta
 ---
 
 # Sailors of the Stars — vault contract
@@ -63,9 +63,9 @@ restarted per act.
 | A dramatised beat — something happening on the page | a scene page | [[Adding a Scene]] |
 | Standing truth about a person, place or faction | a codex entry | [[Codex Entries]] |
 | Setting rules, theology, magic, tech | `Research/` | [[Codex Entries]] |
-| A half-formed thought | `Notes/`, tagged `#Flow/Fleeting` | [[Notes, Ideas and the FLAP Loop]] |
-| Structural planning across scenes | `Notes/`, tagged `#Flow/Outline` | — |
-| Something superseded | `Archive/`, tagged `#Flow/Archive` | — |
+| A half-formed thought | `Notes/`, tagged `#sailors-of-the-stars/Flow/Fleeting` | [[Notes, Ideas and the FLAP Loop]] |
+| Structural planning across scenes | `Notes/`, tagged `#sailors-of-the-stars/Flow/Outline` | — |
+| Something superseded | `Archive/`, tagged `#sailors-of-the-stars/Flow/Archive` | — |
 
 The commonest mistake in this vault's history was putting **scenes inside
 character sheets**. That is what caused the sprawl. Beats live on scene pages;
@@ -121,7 +121,21 @@ Detail: [[Canon Locks and Open Names]].
 
 ---
 
-## 5. Working sessions
+## 5. Tag namespace (parent vault)
+
+This vault is a **subfolder of a larger Obsidian vault**. Every tag MUST live
+under `sailors-of-the-stars/` so the parent vault tag pane can collapse the
+project.
+
+- Examples: `sailors-of-the-stars/Book/I`, `#sailors-of-the-stars/Flow/Fleeting`
+- **New tags:** always prefix; never invent bare `Book/...`, `Flow/...`, etc.
+- **Assistants:** when adding tags, always use the prefix; prefer extending
+  existing roots (AI, Arc, Book, Canon, Faction, Flow, Location, Race, Theme,
+  Tradition)
+
+---
+
+## 6. Working sessions
 
 Ideation happens in **thoughtmaster**, then lands here as vault edits. The loop
 and the rules an assistant must follow: [[Working With AI Assistants]].
@@ -131,7 +145,7 @@ claiming a fix; never silently reconcile a contradiction — surface it.
 
 ---
 
-## 6. Guides
+## 7. Guides
 
 - [[Vault Structure]] — the folder contract and why it is fixed
 - [[Adding a Scene]] — scene frontmatter, numbering, act moves
@@ -143,7 +157,7 @@ claiming a fix; never silently reconcile a contradiction — surface it.
 - [[Working With AI Assistants]] — session protocol
 - [[Export and Publish]] — Enhancing Export, the Book LaTeX template
 
-## 7. Open maintenance items
+## 8. Open maintenance items
 
 - [[Magic Systems Overview]] is an empty stub that [[World Bible]] §5 links to as
   if it holds the tradition table.

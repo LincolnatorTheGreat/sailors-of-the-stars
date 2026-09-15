@@ -4,11 +4,11 @@ title: Open Questions
 created: 2026-09-12
 modified: 2026-09-12
 tags:
-  - Book/Endgame
-  - Book/I
-  - Book/II
-  - Flow/Outline
-  - Theme/Worth
+  - sailors-of-the-stars/Book/Endgame
+  - sailors-of-the-stars/Book/I
+  - sailors-of-the-stars/Book/II
+  - sailors-of-the-stars/Flow/Outline
+  - sailors-of-the-stars/Theme/Worth
 ---
 
 # Open Plot Questions / Gaps

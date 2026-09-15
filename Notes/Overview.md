@@ -4,14 +4,14 @@ title: Overview
 created: 2026-09-12
 modified: 2026-09-12
 tags:
-  - Arc/Lucius_Realization
-  - Book/Endgame
-  - Book/I
-  - Book/II
-  - Canon/Locked
-  - Flow/Outline
-  - Theme/Sanctuary
-  - Theme/Uplift
+  - sailors-of-the-stars/Arc/Lucius_Realization
+  - sailors-of-the-stars/Book/Endgame
+  - sailors-of-the-stars/Book/I
+  - sailors-of-the-stars/Book/II
+  - sailors-of-the-stars/Canon/Locked
+  - sailors-of-the-stars/Flow/Outline
+  - sailors-of-the-stars/Theme/Sanctuary
+  - sailors-of-the-stars/Theme/Uplift
 ---
 
 # Plot Outline — Overview

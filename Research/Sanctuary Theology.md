@@ -5,10 +5,10 @@ researchType: worldbuilding
 created: 2026-09-12
 modified: 2026-09-12
 tags:
-  - Book/I
-  - Canon/Locked
-  - Location/Astrassil
-  - Theme/Sanctuary
+  - sailors-of-the-stars/Book/I
+  - sailors-of-the-stars/Canon/Locked
+  - sailors-of-the-stars/Location/Astrassil
+  - sailors-of-the-stars/Theme/Sanctuary
 ---
 
 # Sanctuary theology (locked — 2026-09-12)

@@ -4,15 +4,15 @@ title: Book I
 created: 2026-09-12
 modified: 2026-09-12
 tags:
-  - Arc/Lucius_Realization
-  - Book/I
-  - Flow/Outline
-  - Location/Astrassil
-  - Theme/Contact
-  - Theme/Sanctuary
-  - Theme/Succession
-  - Theme/Uplift
-  - Theme/Worth
+  - sailors-of-the-stars/Arc/Lucius_Realization
+  - sailors-of-the-stars/Book/I
+  - sailors-of-the-stars/Flow/Outline
+  - sailors-of-the-stars/Location/Astrassil
+  - sailors-of-the-stars/Theme/Contact
+  - sailors-of-the-stars/Theme/Sanctuary
+  - sailors-of-the-stars/Theme/Succession
+  - sailors-of-the-stars/Theme/Uplift
+  - sailors-of-the-stars/Theme/Worth
 ---
 
 # Book I — Contact, Sanctuary, Industry

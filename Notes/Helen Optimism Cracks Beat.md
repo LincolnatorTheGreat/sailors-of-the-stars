@@ -4,9 +4,9 @@ title: Helen Optimism Cracks Beat
 created: 2026-09-12
 modified: 2026-09-12
 tags:
-  - Canon/Open
-  - Flow/Fleeting
-  - Theme/Uplift
+  - sailors-of-the-stars/Canon/Open
+  - sailors-of-the-stars/Flow/Fleeting
+  - sailors-of-the-stars/Theme/Uplift
 ---
 
 # Helen Optimism Cracks Beat (DRAFT)

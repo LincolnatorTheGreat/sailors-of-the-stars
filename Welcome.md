@@ -2,7 +2,7 @@
 type: note
 title: Welcome
 tags:
-  - Flow/Index
+  - sailors-of-the-stars/Flow/Index
 ---
 
 # Sailors of the Stars
@@ -20,7 +20,7 @@ folder contract the **Storyline** plugin actually expects.
 | `StoryLine/Sailors of the Stars/Codex/Locations/` | Places | codex locations |
 | `StoryLine/Sailors of the Stars/Codex/Factions/` | Factions (custom category) | codex |
 | `StoryLine/Sailors of the Stars/Research/` | World Bible, Techno-Puritanism, magic | research |
-| `StoryLine/Sailors of the Stars/Notes/` | Plot outline, TODO, `#Flow/Fleeting` ideas | notes |
+| `StoryLine/Sailors of the Stars/Notes/` | Plot outline, TODO, `#sailors-of-the-stars/Flow/Fleeting` ideas | notes |
 | `StoryLine/Sailors of the Stars/Archive/` | Superseded session logs | archive |
 | `templates/` | Scene / Character / Location / Research / Fleeting | — |
 
@@ -39,8 +39,8 @@ from the project file's location, so renaming a folder disconnects that view.
 ## Conventions carried over from No Boilerplate
 
 - **Links, not folders.** Folders exist only where Storyline requires them.
-- **Tags for type**, filenames for identity: `#Flow/Fleeting` for raw ideas,
-  `#Flow/Outline` for plot pages, `#Flow/Archive` for superseded material.
+- **Tags for type**, filenames for identity: `#sailors-of-the-stars/Flow/Fleeting` for raw ideas,
+  `#sailors-of-the-stars/Flow/Outline` for plot pages, `#sailors-of-the-stars/Flow/Archive` for superseded material.
 - **Ideas are fleeting notes.** Process them into locked canon on a codex or
   research page, or delete them. Don't let `Notes/` become a second bible.
 - **Plain text, one idea per page.** High cohesion, low coupling.

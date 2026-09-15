@@ -9,12 +9,12 @@ image: StoryLine/Sailors of the Stars/Images/sasha_veld.jpg
 created: 2026-09-12
 modified: 2026-09-12
 tags:
-  - Arc/Constantine
-  - Book/Endgame
-  - Book/I
-  - Canon/Locked
-  - Race/Human
-  - Theme/Pride
+  - sailors-of-the-stars/Arc/Constantine
+  - sailors-of-the-stars/Book/Endgame
+  - sailors-of-the-stars/Book/I
+  - sailors-of-the-stars/Canon/Locked
+  - sailors-of-the-stars/Race/Human
+  - sailors-of-the-stars/Theme/Pride
 ---
 
 # Sasha Veld

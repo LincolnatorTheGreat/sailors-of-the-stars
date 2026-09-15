@@ -10,16 +10,16 @@ image: StoryLine/Sailors of the Stars/Images/Inari Tamamo.jpg
 created: 2026-09-12
 modified: 2026-09-12
 tags:
-  - Book/I
-  - Book/II
-  - Canon/Locked
-  - Canon/Open
-  - Faction/Kitsune_Empire
-  - Race/Kitsune
-  - Theme/Abandonment_Motherhood
-  - Theme/Basilisk
-  - Theme/Succession
-  - Tradition/Kitsune_Magic/Shrine_Maidens
+  - sailors-of-the-stars/Book/I
+  - sailors-of-the-stars/Book/II
+  - sailors-of-the-stars/Canon/Locked
+  - sailors-of-the-stars/Canon/Open
+  - sailors-of-the-stars/Faction/Kitsune_Empire
+  - sailors-of-the-stars/Race/Kitsune
+  - sailors-of-the-stars/Theme/Abandonment_Motherhood
+  - sailors-of-the-stars/Theme/Basilisk
+  - sailors-of-the-stars/Theme/Succession
+  - sailors-of-the-stars/Tradition/Kitsune_Magic/Shrine_Maidens
 ---
 
 # Inari Tamamo — The Current Empress of the Kitsune Empire

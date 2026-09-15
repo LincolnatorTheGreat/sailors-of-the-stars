@@ -5,8 +5,8 @@ researchType: worldbuilding
 created: 2026-09-12
 modified: 2026-09-12
 tags:
-  - Race/Oni
-  - Tradition/Kitsune_Magic/Oni_Ki
+  - sailors-of-the-stars/Race/Oni
+  - sailors-of-the-stars/Tradition/Kitsune_Magic/Oni_Ki
 ---
 
 # Oni_Ki

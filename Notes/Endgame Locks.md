@@ -4,15 +4,15 @@ title: Endgame Locks
 created: 2026-09-12
 modified: 2026-09-12
 tags:
-  - Arc/Salting_Clock
-  - Book/Endgame
-  - Canon/Locked
-  - Canon/Open
-  - Flow/Outline
-  - Location/Astrassil
-  - Theme/Abandonment_Motherhood
-  - Theme/Basilisk
-  - Theme/Worth
+  - sailors-of-the-stars/Arc/Salting_Clock
+  - sailors-of-the-stars/Book/Endgame
+  - sailors-of-the-stars/Canon/Locked
+  - sailors-of-the-stars/Canon/Open
+  - sailors-of-the-stars/Flow/Outline
+  - sailors-of-the-stars/Location/Astrassil
+  - sailors-of-the-stars/Theme/Abandonment_Motherhood
+  - sailors-of-the-stars/Theme/Basilisk
+  - sailors-of-the-stars/Theme/Worth
 ---
 
 # Endgame locks (2026-09-11; Willow / salting 2026-09-12)

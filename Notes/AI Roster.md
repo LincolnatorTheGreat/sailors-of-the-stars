@@ -4,9 +4,9 @@ title: AI Roster
 created: 2026-09-12
 modified: 2026-09-12
 tags:
-  - Canon/Locked
-  - Flow/Index
-  - Location/Astrassil
+  - sailors-of-the-stars/Canon/Locked
+  - sailors-of-the-stars/Flow/Index
+  - sailors-of-the-stars/Location/Astrassil
 ---
 
 # AI Roster

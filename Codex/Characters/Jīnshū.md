@@ -13,8 +13,8 @@ aliases:
 created: 2026-09-12
 modified: 2026-09-12
 tags:
-  - AI/Base
-  - AI/Industrial
+  - sailors-of-the-stars/AI/Base
+  - sailors-of-the-stars/AI/Industrial
 ---
 
 # Jīnshū (金淑) — Confucian Industrial AI

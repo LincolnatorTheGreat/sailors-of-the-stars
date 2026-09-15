@@ -9,13 +9,13 @@ image: StoryLine/Sailors of the Stars/Images/marcus_hale.jpg
 created: 2026-09-12
 modified: 2026-09-12
 tags:
-  - Arc/Lucius_Realization
-  - Book/I
-  - Canon/Locked
-  - Race/Human
-  - Theme/Pride
-  - Theme/Sanctuary
-  - Tradition/Platonic_Mages
+  - sailors-of-the-stars/Arc/Lucius_Realization
+  - sailors-of-the-stars/Book/I
+  - sailors-of-the-stars/Canon/Locked
+  - sailors-of-the-stars/Race/Human
+  - sailors-of-the-stars/Theme/Pride
+  - sailors-of-the-stars/Theme/Sanctuary
+  - sailors-of-the-stars/Tradition/Platonic_Mages
 ---
 
 # Marcus Hale

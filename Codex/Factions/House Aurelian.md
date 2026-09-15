@@ -5,7 +5,7 @@ title: House Aurelian
 created: 2026-09-12
 modified: 2026-09-12
 tags:
-  - Race/Human
+  - sailors-of-the-stars/Race/Human
 ---
 
 # House Aurelian

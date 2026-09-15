@@ -4,11 +4,11 @@ title: Books 3-4
 created: 2026-09-12
 modified: 2026-09-12
 tags:
-  - Arc/Brandt_Tamamo_Romance
-  - Arc/Felix
-  - Canon/Locked
-  - Flow/Outline
-  - Theme/Abandonment_Motherhood
+  - sailors-of-the-stars/Arc/Brandt_Tamamo_Romance
+  - sailors-of-the-stars/Arc/Felix
+  - sailors-of-the-stars/Canon/Locked
+  - sailors-of-the-stars/Flow/Outline
+  - sailors-of-the-stars/Theme/Abandonment_Motherhood
 ---
 
 # Books 3–4 — Tamamo In Person

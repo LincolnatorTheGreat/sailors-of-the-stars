@@ -5,8 +5,8 @@ researchType: worldbuilding
 created: 2026-09-12
 modified: 2026-09-12
 tags:
-  - Canon/Locked
-  - Race/Snow_Elf
+  - sailors-of-the-stars/Canon/Locked
+  - sailors-of-the-stars/Race/Snow_Elf
 ---
 
 # Snow Elves — The Frozen Queens

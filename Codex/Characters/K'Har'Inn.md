@@ -8,13 +8,13 @@ aliases:
 created: 2026-09-13
 modified: 2026-09-13
 tags:
-  - Book/Endgame
-  - Canon/Locked
-  - Faction/Lizardman_Empire
-  - Faction/Lizardman_Empire/Lich_Generals
-  - Race/Lizardman
-  - Theme/Pride
-  - Tradition/Necromancers
+  - sailors-of-the-stars/Book/Endgame
+  - sailors-of-the-stars/Canon/Locked
+  - sailors-of-the-stars/Faction/Lizardman_Empire
+  - sailors-of-the-stars/Faction/Lizardman_Empire/Lich_Generals
+  - sailors-of-the-stars/Race/Lizardman
+  - sailors-of-the-stars/Theme/Pride
+  - sailors-of-the-stars/Tradition/Necromancers
 ---
 
 # K'Har'Inn

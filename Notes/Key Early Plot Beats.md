@@ -4,10 +4,10 @@ title: Key Early Plot Beats
 created: 2026-09-12
 modified: 2026-09-12
 tags:
-  - Book/I
-  - Flow/Outline
-  - Theme/Contact
-  - Theme/Sanctuary
+  - sailors-of-the-stars/Book/I
+  - sailors-of-the-stars/Flow/Outline
+  - sailors-of-the-stars/Theme/Contact
+  - sailors-of-the-stars/Theme/Sanctuary
 ---
 
 ## 6. Key Early Plot Beats (Established)

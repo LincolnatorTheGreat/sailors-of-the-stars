@@ -5,8 +5,8 @@ researchType: worldbuilding
 created: 2026-09-12
 modified: 2026-09-12
 tags:
-  - Race/Human
-  - Tradition/Witchcraft/Succubi
+  - sailors-of-the-stars/Race/Human
+  - sailors-of-the-stars/Tradition/Witchcraft/Succubi
 ---
 
 # Succubi

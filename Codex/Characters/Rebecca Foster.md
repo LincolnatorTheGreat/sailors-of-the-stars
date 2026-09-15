@@ -11,11 +11,11 @@ image: StoryLine/Sailors of the Stars/Images/bunny_daycare_doctor.jpg
 created: 2026-09-12
 modified: 2026-09-12
 tags:
-  - Canon/Locked
-  - Race/Human
-  - Theme/Abandonment_Motherhood
-  - Theme/Basilisk
-  - Theme/Pride
+  - sailors-of-the-stars/Canon/Locked
+  - sailors-of-the-stars/Race/Human
+  - sailors-of-the-stars/Theme/Abandonment_Motherhood
+  - sailors-of-the-stars/Theme/Basilisk
+  - sailors-of-the-stars/Theme/Pride
 ---
 
 # Rebecca Foster

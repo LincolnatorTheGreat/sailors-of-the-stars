@@ -11,19 +11,19 @@ image: StoryLine/Sailors of the Stars/Images/Kyouka.jpg
 created: 2026-09-12
 modified: 2026-09-12
 tags:
-  - Book/Endgame
-  - Book/I
-  - Book/II
-  - Canon/Locked
-  - Canon/Open
-  - Faction/Kitsune_Empire
-  - Race/Kitsune
-  - Theme/Abandonment_Motherhood
-  - Theme/Basilisk
-  - Tradition/Kitsune_Magic/Ninja
-  - Tradition/Witchcraft/Nymphs
-  - Tradition/Witchcraft/Witches
-  - Tradition/Witches/Succubi
+  - sailors-of-the-stars/Book/Endgame
+  - sailors-of-the-stars/Book/I
+  - sailors-of-the-stars/Book/II
+  - sailors-of-the-stars/Canon/Locked
+  - sailors-of-the-stars/Canon/Open
+  - sailors-of-the-stars/Faction/Kitsune_Empire
+  - sailors-of-the-stars/Race/Kitsune
+  - sailors-of-the-stars/Theme/Abandonment_Motherhood
+  - sailors-of-the-stars/Theme/Basilisk
+  - sailors-of-the-stars/Tradition/Kitsune_Magic/Ninja
+  - sailors-of-the-stars/Tradition/Witchcraft/Nymphs
+  - sailors-of-the-stars/Tradition/Witchcraft/Witches
+  - sailors-of-the-stars/Tradition/Witches/Succubi
 ---
 
 # Kyouka

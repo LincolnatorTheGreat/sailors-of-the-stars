@@ -4,8 +4,8 @@ title: Civilization Encounter — Industrial Ladder Thesis
 created: 2026-09-12
 modified: 2026-09-12
 tags:
-  - Flow/Fleeting
-  - Theme/Uplift
+  - sailors-of-the-stars/Flow/Fleeting
+  - sailors-of-the-stars/Theme/Uplift
 ---
 
 # Civilization Encounter — The Industrial Ladder (DRAFT)

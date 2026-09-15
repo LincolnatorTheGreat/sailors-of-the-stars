@@ -5,9 +5,9 @@ researchType: worldbuilding
 created: 2026-09-12
 modified: 2026-09-12
 tags:
-  - Canon/Locked
-  - Race/Lizardman
-  - Tradition/Necromancers
+  - sailors-of-the-stars/Canon/Locked
+  - sailors-of-the-stars/Race/Lizardman
+  - sailors-of-the-stars/Tradition/Necromancers
 ---
 
 # Necromancers

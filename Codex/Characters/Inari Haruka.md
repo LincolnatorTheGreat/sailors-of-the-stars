@@ -9,15 +9,15 @@ image: StoryLine/Sailors of the Stars/Images/Inari Haruka.jpg
 created: 2026-09-12
 modified: 2026-09-12
 tags:
-  - Book/Endgame
-  - Book/I
-  - Book/II
-  - Canon/Locked
-  - Faction/Kitsune_Empire
-  - Race/Kitsune
-  - Theme/Pride
-  - Theme/Worth
-  - Tradition/Kitsune_Magic/Shrine_Maidens
+  - sailors-of-the-stars/Book/Endgame
+  - sailors-of-the-stars/Book/I
+  - sailors-of-the-stars/Book/II
+  - sailors-of-the-stars/Canon/Locked
+  - sailors-of-the-stars/Faction/Kitsune_Empire
+  - sailors-of-the-stars/Race/Kitsune
+  - sailors-of-the-stars/Theme/Pride
+  - sailors-of-the-stars/Theme/Worth
+  - sailors-of-the-stars/Tradition/Kitsune_Magic/Shrine_Maidens
 ---
 
 # Inari Haruka — Kitsune Empress's Daughter
