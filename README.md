@@ -98,11 +98,6 @@ Detail: [[Canon Locks and Open Names]].
 - **Bare wikilinks only.** Write `[[Book I Contact]]`, never the path-prefixed form.
   All 230-odd page basenames are currently unique; keep it that way, because path
   links break on every move.
-- **Link every named person, place, thing, faction, god, or titled work** — even when
-  the target page does not exist yet. Unresolved links are intentional breadcrumbs;
-  plain prose for a proper name is a maintenance miss. Prefer creating a thin stub
-  that points at the lock when the referent already lives as a section on another
-  page (e.g. `[[Xolvashtor|Xol'vash'tor]]` → [[Lizardmen]]).
 - **A name that doesn't match its filename needs a piped link, always** — e.g.
   `[[IIreduss|II'red'uss]]`, never a bare `[[II'red'uss]]`. Frontmatter aliases
   are not reliable enough on their own to trust silently; a bare mismatched link
