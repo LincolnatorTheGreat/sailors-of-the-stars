@@ -6,6 +6,8 @@ aliases:
   - Smoking Scheme
   - the Night Schemer
   - schemer of the night
+  - knife-tongue
+  - Knife-Tongue
 created: 2026-09-15
 modified: 2026-09-15
 tags:
@@ -24,7 +26,23 @@ Sister of [[Xolvashtor|Xol'vash'tor]] (same mother). Both are schemers; they spl
 
 Where her brother is the **schemer of the day** — openly visible luck, daylight chaos, the tipped wager everyone can see — [[Smoking Scheme]] is the **carefully planned knife to the skull in the night**. Same family of scheming; opposite mode. His work is public fortune-reversal. Hers is private, deliberate, and finished before the victim knows a game was being played.
 
-Domains (working, under the epithet): **night**, **hidden plots**, **assassination**, **smoked / obscured counsel**. Refine when her personal name locks.
+## Knife-tongue given form (locked — 2026-09-15)
+
+She is **knife-tongue given form** — the lying, grasping schemer as a seat of the pantheon, not only a mortal insult (see [[Lizardmen]] § The RKKV System for the cultural slur).
+
+**Shelter from her brother:** [[Xolvashtor|Xol'vash'tor]] strips luck from unearned-honor lies. [[Smoking Scheme]] can **protect liars from his wrath** if they pay her price:
+
+- **secrets** offered to her
+- **unnecessary, more blatant lies** that harm the speaker
+- lies that **require more lies** to keep the cover on
+
+The payment is meant to dig the liar deeper: cover that costs, escalates, and binds them to her economy of smoke.
+
+**Exposure:** when a lie is **exposed**, she **pulls her favor**. The shelter ends; the brother’s luck-theft and daylight justice can land. She does not defend a broken cover — a failed lie is a debt she declines to carry.
+
+**Favor:** she grants **more favor** to those who can make the world believe the **most outlandish** lies. Skill at making the impossible stick is what she loves; small, careful falsehoods buy less of her than magnificent ones that somehow hold.
+
+Domains (working, under the epithet): **night**, **hidden plots**, **assassination**, **smoked / obscured counsel**, **knife-tongue / protective lies**, **secrets-as-tithe**, **outlandish belief**. Refine when her personal name locks.
 
 ## Parentage (locked — 2026-09-15)
 

@@ -36,6 +36,8 @@ During the arrow-catching wager ritual, [[Xolvashtor|Xol'vash'tor]] can send a *
 
 Likewise, **claiming his honor — or any honor under his eye — without having earned it** makes him steal **all your luck** as payment for the crime. Knife-tongue lies (faking an arrow-earned fork; see [[Lizardmen]] § The RKKV System) are the textbook case.
 
+**Exception — sister’s shelter:** his sister [[Smoking Scheme]] is knife-tongue given form. She can protect a liar from his wrath if they pay her in secrets and in unnecessary, escalating, self-harming cover-lies (see [[Smoking Scheme]] § Knife-tongue given form). If the lie is exposed, she pulls her favor and his collection can resume.
+
 **Ritual manifestation:** in the tongue-catch, that payment often arrives as arrows **blown off course into the audience**, killing spectators. The god collects from the liar’s luck-pool by spending it as lethal wind on whoever stands near enough to be paid with.
 
 
@@ -51,7 +53,7 @@ At RKKV scale, the same theology names the too-close band: total ritual success 
 [[Xolvashtor|Xol'vash'tor]] is one of three half-sibling seats through [[Drowning Rain]] (personal names open for the others; epithets for now):
 
 - **Schemer of the day** — himself: openly visible luck, daylight chaos, the tipped public wager. Full sibling of [[Smoking Scheme]] (same mother).
-- **[[Smoking Scheme]]** — his sister, **schemer of the night**: the carefully planned knife to the skull. Same scheming family; opposite mode.
+- **[[Smoking Scheme]]** — his sister, **schemer of the night** / **knife-tongue given form**: the carefully planned knife to the skull; shelters liars from his luck-theft when paid in secrets and escalating cover-lies.
 - **[[Blood-Sun]]** — his half-brother (mother [[Devouring Earth]]), the **war-hunger**: wants captives taken by strength and skill. He hates when daylight luck makes an opponent trip and fall to stupid chance instead — that lessens the honor of the taking.
 
 The rain’s marriage/mistress drama that feeds and endangers the world: [[Drowning Rain]] § The constant relationship drama.
