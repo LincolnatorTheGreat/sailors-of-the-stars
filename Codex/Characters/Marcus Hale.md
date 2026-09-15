@@ -3,38 +3,40 @@ type: character
 name: Marcus Hale
 group: Away Team
 aliases:
-- Marcus
-- Hale
+  - Marcus
+  - Hale
 nickname: Marcus, Hale
 tagline: occupation
 occupation: Expedition Historian / Classicist / Theoretical Physicist / Official Chronicler
 role: Away Team chronicler; mentor and father-figure to Constantine
 image: StoryLine/Sailors of the Stars/Images/marcus_hale.jpg
 gallery:
-- path: StoryLine/Sailors of the Stars/Images/marcus_hale.jpg
-  caption: ""
+  - path: StoryLine/Sailors of the Stars/Images/marcus_hale.jpg
+    caption: ""
 appearance: "Pale blonde hair; very well-groomed handlebar mustache; round-lens half-rimmed glasses with thin wire frames; lean but competent scholar-athlete build; mid-to-late 30s / early 40s. Typical clothing: button-up long-sleeve collared shirts, no tie, top buttons undone."
 distinguishingFeatures: Handlebar mustache; thin wire half-rimmed glasses; intelligent, slightly sharp face that tends to look serious even when amused.
-quirks: Always filing observations away for the historical record.
+quirks: Always filing observations away for the historical record, loves teaching any willing and attentive student.
 personality: Observant, slightly dry; quietly intense professionalism mixed with genuine scholarly curiosity.
 externalMotivation: Has wanted for years to found his own university teaching history and science woven together — volunteering as official chronicler was never only duty; the post gave him the influence to found it.
 strengths: Fluent Latin and Greek; deep classical education; genuine best on the away team at high-level political strategy and designing legal systems; multipurpose field training; effective mentor; physical-sciences counterpart (experimental method, measurement, modeling magic as unmetered process).
 flaws: "Blind spot is execution: Helen is better at actually convincing politicians in the room. With Lucius, so delighted to have a genuine student that he does not see the weapon in the lesson. Quieter wound: his own relativity textbook written for locals becomes clear enough for the wrong reader (K'Har'Inn)."
-formativeMemories: "The courtyard bolt makes the scientific model of magic personal. Later, receiving II'red'uss's polite thanks for \"Professor Marcus\" and the textbook that enabled the RKKV recognition — a quieter version of the same wound."
+formativeMemories: The courtyard bolt makes the scientific model of magic personal. Later, receiving II'red'uss's polite thanks for "Professor Marcus" and the textbook that enabled the RKKV recognition — a quieter version of the same wound.
 accomplishments: Official chronicler of first-contact events; privately developing a combined history-and-science university curriculum long before the mission; wrote a general relativity textbook specifically understandable by locals.
-startingPoint: "Sent as the expedition's designated historian to create the official record — the job assumes he will document events, not shape them."
+startingPoint: Sent as the expedition's designated historian to create the official record — the job assumes he will document events, not shape them.
 goal: Found a university teaching a combined course of history and science woven together.
 expectedChange: "The chronicler becomes a participant: mentor to Constantine, teaches Lucius experimental science, explains mechanism to Haruka. Detachment erodes as the people he studies become people he loves."
 created: 2026-09-12
-modified: '2026-09-15'
+modified: 2026-09-15
 tags:
-- sailors-of-the-stars/Arc/Lucius_Realization
-- sailors-of-the-stars/Book/I
-- sailors-of-the-stars/Canon/Locked
-- sailors-of-the-stars/Race/Human
-- sailors-of-the-stars/Theme/Pride
-- sailors-of-the-stars/Theme/Sanctuary
-- sailors-of-the-stars/Tradition/Platonic_Mages
+  - sailors-of-the-stars/Arc/Lucius_Realization
+  - sailors-of-the-stars/Book/I
+  - sailors-of-the-stars/Canon/Locked
+  - sailors-of-the-stars/Race/Human
+  - sailors-of-the-stars/Theme/Pride
+  - sailors-of-the-stars/Theme/Sanctuary
+  - sailors-of-the-stars/Tradition/Platonic_Mages
+caseSensitive: false
+internalMotivation: To share and teach others the beauty he sees in the drama that is the history of humanity and science
 ---
 
 # Marcus Hale
