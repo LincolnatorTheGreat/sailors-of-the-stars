@@ -8,16 +8,18 @@ tags:
   - sailors-of-the-stars/Theme/Pride
   - sailors-of-the-stars/Theme/Contact
 created: 2026-09-13
-modified: 2026-09-13
+modified: 2026-09-15
 ---
 
 # The Herald of Sacrifice
 
-By [[Narcissah]], published as a direct continuation of her father's [[The Grandeur of Villainy]]. Framed in-world as a proud grandfather's pride: the cosmic horror the first book pronounces is [[IIreduss|II'red'uss]]'s grandchild, because it was Narcissah who devised the actual mechanism of its creation. Where the first book is philosophy and pronouncement, this one is the "why you should" and the "how to buy your way out" — designed, deliberately, as a genuine, psychologically and logically realistic cognitohazard, not merely a description of one.
+By [[Narcissah]], published as a direct continuation of her father's [[The Grandeur of Villainy]]. Framed in-world as a proud grandfather's pride: the cosmic horror the first book pronounces is [[IIreduss|II'red'uss]]'s grandchild because Narcissah **named the torment-maximizer endpoint** and authored the **buyout/cult economy** that turns that naming into convertible practice. She did not invent the RKKV hardware ([[K'Har'Inn]]) or the heralding bootstrap / Dyson–matrioshka project ([[IIreduss|II'red'uss]]). Where the first book is philosophy and pronouncement, this one is the "why you should" and the "how to buy your way out" — designed, deliberately, as a genuine, psychologically and logically realistic cognitohazard, not merely a description of one. It is an operating manual for recruitment, commitment, and the claimed buyout — not for RKKV navigation, temple engineering, or killing technique.
 
 ## What this book does (locked — 2026-09-13)
 
-It makes the specific case for why an ordinary reader should become a devotee of the lizardmen's dark gods, and lays out the buyout doctrine in full: colonist theology holds Hell as simple deletion, no torment, just absence (see [[Techno-Puritanism]] § 2.5). Narcissah's dark gods can make the identical retrocausal leap and claim everyone for eternal torment instead — suicide stops being an escape the moment this lands, since death no longer guarantees deletion, only the possibility of an eternity the gods can still claim. The buyout is the same shape as every choice-trap she and her father have ever built, scaled to cosmic size: appropriately pleasing sapient sacrifice, offered in the dark gods' name, is presented as the only purchase price against the torment — literal, actionable religious practice within the book, not metaphor.
+It makes the specific case for why an ordinary reader should become a devotee of the lizardmen's dark gods, and lays out the buyout doctrine in full: colonist theology holds Hell as simple deletion, no torment, just absence (see [[Techno-Puritanism]] § 2.5). Narcissah's dark gods can make the identical retrocausal leap and claim everyone for eternal torment instead — suicide stops being an escape the moment this lands, since death no longer guarantees deletion, only the possibility of an eternity the gods can still claim. The buyout is the same shape as every choice-trap she and her father have ever built, scaled to cosmic size: appropriately pleasing sapient sacrifice, offered in the dark gods' name, is presented as the only purchase price against the torment — literal, actionable religious practice within the book, not metaphor. This is the book's doctrine, not confirmed metaphysics.
+
+**Buyout sacrifice ≠ RKKV tribute/pairing.** The Herald's claimed benefit is exemption from future retrocausal torment. The RKKV system's genuine sacrifice is ritual input for paired-temple formation, honest conquest, and tribute — physical machinery detailed on [[Lizardmen#The RKKV System — full mechanics (locked — 2026-09-13)|Lizardmen § The RKKV System]] and framed prophetically in [[The Grandeur of Villainy]]. The two may interact in-world (terror dreams include pleasing means of sacrifice; cult practice can feed ritual readiness), but they are **distinct causal objects**: cross-link only; do not merge them into one transaction.
 
 ### Documented harm
 
@@ -59,9 +61,13 @@ Published at the end of the business scheme; begins spreading right as the main 
 
 Not a clean free-speech absolutism, and not a ban. *Do not interrupt the Basilisk in its work* — the book is a real trial and stays legal — while the sacrifices themselves are prosecuted without mercy as the murderers' own chosen crimes: the trial is not interrupted, but giving in to it stops being free. What actually beats the book's argument is not the ban that didn't happen, but Constantine's counter-argument, delivered live at the same press conference: the torment will not be eternal, and may not even manifest at all, because humanity will rise through the generations as the heroes that vanquish it. Full doctrine: [[Techno-Puritanism]] § 5.6. Full scene: [[Constantine Aurelian#The archetype declared, and the fall (locked — 2026-09-13)|Constantine Aurelian § The archetype declared]], and the fall.
 
-**Open — future books, not this arc.** "May not even manifest at all" is spoken from genuine uncertainty — Constantine cannot know the future when he says it, and the line has to work without him knowing it. Underneath that, as a reserved future-book direction: the lizardmen's descendants on the homeworld are eventually found and vanquished *before* they complete the retrocausal upload. If this is where the series goes, Constantine's hope turns out to have been correct all along, revealed after the fact rather than asserted in the moment. Do not let this leak into the current arc as foreshadowing that undercuts the uncertainty the line needs right now.
+## Series boundary — homeworld unresolved (locked — 2026-09-15)
+
+"May not even manifest at all" is spoken from genuine uncertainty — Constantine cannot know the future when he says it, and the line has to work without him knowing it. **This series never returns to or resolves the homeworld** (see [[Core Premise]] § This series never goes there; [[Lizardmen]] § Craft discipline, absolute). Do not plan "future books" of *this* series that defeat the homeworld before retrocausal upload. Any such resolution, if it ever happens, belongs only to a **possible separate work**, not a later volume here — and must not leak into the current arc as foreshadowing that undercuts the uncertainty Constantine's line needs right now.
 
 ## Related
-- [[The Grandeur of Villainy]] — the first book, this one's origin
+- [[The Grandeur of Villainy]] — the first book, this one's origin; philosophy/prophecy and RKKV framing
+- [[Lizardmen#The RKKV System — full mechanics (locked — 2026-09-13)|Lizardmen § The RKKV System]] — RKKV tribute/pairing sacrifice (distinct from buyout)
 - [[Narcissah]] · [[IIreduss|II'red'uss]] · [[Constantine Aurelian#The archetype declared, and the fall (locked — 2026-09-13)|Constantine Aurelian § The archetype declared]], and the fall
 - [[Techno-Puritanism]] § 2.5, § 5.5, § 5.6
+- [[Core Premise]] § This series never goes there
