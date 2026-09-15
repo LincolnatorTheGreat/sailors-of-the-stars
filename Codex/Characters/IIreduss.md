@@ -40,7 +40,7 @@ tags:
 
 **Role:** Lich-general; primary individual antagonist among the [[Lizardmen]]  
 **Nature:** Eccentric, charismatic, affable carnival-of-horrors personality  
-**Tone references:** Jack Slash (*Worm*); the mad Sith who treated galactic terror as a “gift”
+**Tone references:** Jack Slash (*Worm*); Darth Jadus (*Star Wars: The Old Republic* — “democratization of fear” / galactic terror as a gift)
 
 ## Overview
 II'red'uss is a lich-general of the lizardman empires — not the supreme strategic commander, but the most memorable and personally dangerous personality among them. He is warmly affable, theatrical, and delighted by conversation. That affability is the surface of a mind organized entirely around **artistic torture**.
