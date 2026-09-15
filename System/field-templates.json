@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "fields": [],
+  "sectionOrders": {
+    "Personality|character": [
+      {
+        "kind": "builtin",
+        "key": "personality"
+      },
+      {
+        "kind": "builtin",
+        "key": "internalMotivation"
+      },
+      {
+        "kind": "builtin",
+        "key": "strengths"
+      },
+      {
+        "kind": "builtin",
+        "key": "externalMotivation"
+      },
+      {
+        "kind": "builtin",
+        "key": "flaws"
+      },
+      {
+        "kind": "builtin",
+        "key": "fears"
+      },
+      {
+        "kind": "builtin",
+        "key": "belief"
+      },
+      {
+        "kind": "builtin",
+        "key": "misbelief"
+      }
+    ]
+  }
+}
