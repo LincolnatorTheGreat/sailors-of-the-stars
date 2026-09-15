@@ -22,14 +22,22 @@ Lizardman god of **luck**, **rigged games**, **wind**, and **archery** — **sch
 
 ## Domains (locked — 2026-09-15)
 
-- **Luck** — zero-sum. One person's good luck is someone else's bad luck. [[Xolvashtor|Xol'vash'tor]] only ever *moves* luck around; he takes a cut for himself in every trade as tribute. There is no free creation of fortune.
+- **Luck** — zero-sum. One person's good luck is someone else's bad luck. [[Xolvashtor|Xol'vash'tor]] only ever *moves* luck around; he takes a cut for himself in every trade as tribute. There is no free creation of fortune. He also **strips all luck** from those who lie about unearned honor (see below).
 - **Rigged games** — wagers, contests, and rituals whose outcomes can be tipped. The culture already treats sacred contests as adjudicated risks; he is the named finger on the scale.
 - **Wind** — the physical means of tipping an arrow in flight.
 - **Archery** — especially the tongue-catch / arrow-wager rituals (see [[Lizardmen#The RKKV System — full mechanics (locked — 2026-09-13)|Lizardmen § The RKKV System]] and [[K'Har'Inn]] § The Silent Riders).
 
-## The arrow-catch gust (locked — 2026-09-15)
+## The arrow-catch gust (locked — 2026-09-15; audience kills locked — 2026-09-15)
 
-During the arrow-catching wager ritual, [[Xolvashtor|Xol'vash'tor]] can send a **gust of wind at any time** to throw the outcome — either to kill the **wagerer**, or to kill the **disapproving priest**. The culture reads this as the god taking his tribute from the game itself: luck moved, a cut taken, someone else pays.
+During the arrow-catching wager ritual, [[Xolvashtor|Xol'vash'tor]] can send a **gust of wind at any time** to throw the arrow — killing the **wagerer**, the **disapproving priest**, or (when the crime is unearned honor) a member of the **audience**. The culture reads ordinary gust-tribute as the god taking his cut from the game itself: luck moved, someone else pays. Audience kills are his payment-collection when someone present has claimed honor they did not earn, or has tried to steal honor that was already earned — see § Unearned honor and luck-theft.
+## Unearned honor and luck-theft (locked — 2026-09-15)
+
+[[Xolvashtor|Xol'vash'tor]] trips you in the **earning** of honor — that is his daylight chaos: the gust, the stupid fall, the tipped wager while the stake is still open. **Once honor is honestly earned, it is not someone else's to take without his permission.** Stealing or stripping a warrior of earned honor without that leave is a crime against his ledger.
+
+Likewise, **claiming his honor — or any honor under his eye — without having earned it** makes him steal **all your luck** as payment for the crime. Knife-tongue lies (faking an arrow-earned fork; see [[Lizardmen]] § The RKKV System) are the textbook case.
+
+**Ritual manifestation:** in the tongue-catch, that payment often arrives as arrows **blown off course into the audience**, killing spectators. The god collects from the liar’s luck-pool by spending it as lethal wind on whoever stands near enough to be paid with.
+
 
 ## Cosmic scale — riderless vessel (locked — 2026-09-13)
 
