@@ -76,7 +76,7 @@ There is no targeted radio message, no diversion code, and no late communicative
 **Blind three-band diversion (when diversion is attempted).** The diversion is a tongue-catch wager executed completely blind:
 - **Too far:** a safe physical miss, but unwitnessed — the vow fails culturally even though nobody dies.
 - **Correct band:** a naked-eye visible pass — "rides past in the glory of your submission" — maximizing terror/proof and founding myth.
-- **Too close:** accidental planetary impact. This can still happen after correct ritual work, sacrifice, swap, duel, and victory; the emptied vessel remains blind. Total ritual success and total physical catastrophe can both be true at once (see [[Lizardmen]] § Xol'vash'tor).
+- **Too close:** accidental planetary impact. This can still happen after correct ritual work, sacrifice, swap, duel, and victory; the emptied vessel remains blind. Total ritual success and total physical catastrophe can both be true at once (see [[Xolvashtor|Xol'vash'tor]]).
 
 **Self-bootstrapping epistemic trap.** A world that experiences the terror, improvises a sacrifice, and survives may credit the sacrifice for survival when the vehicle simply missed. The invented rite becomes real and self-sustaining. Survival plus sacrifice is **not** proof that sacrifice caused survival — permanently unknowable even to lizardman priests. The manifesto may sell inevitability; the locked system does not sell "submit and live."
 
