@@ -25,7 +25,14 @@ She receives her husband’s seed into the **water table**. When that seed is st
 
 The priesthood’s standing problem (see [[Drowning Rain]] § The constant relationship drama): keep the rain with his wife enough that this wrath stays quiet, without starving the mistress-path that feeds the people.
 
-Domains (working): **earth**, **water table**, **volcanism**, **earthquakes**, **devouring / burying**, **marital claim on the rain**. Refine when her personal name locks. Ritual earthquake/storm projection in [[Lizardmen]] § Ritual Power Projection is the mortal craft; this seat is the theological mother of why the ground itself can answer.
+
+## Horror — fossil bone and stolen water (locked — 2026-09-15)
+
+[[Devouring Earth]] wants the **dry bones to fossilize** — the dead locked into stone in her depths, not recycled as soft meat for another cycle. Where [[Flayed Renewal]] claims flesh, she claims the mineral end-state.
+
+She also wants to **suck all surface water into her depths**. Wells are theft. Drawing water from underground extracts a **sharp price** from her for that theft — the culture treats well-use as bargained-with danger, not free commons. Surface moisture that stays up is contested; what she successfully pulls down is hers.
+
+Domains (working): **earth**, **water table**, **volcanism**, **earthquakes**, **devouring / burying**, **fossilization**, **well-price**, **marital claim on the rain**. Refine when her personal name locks. Ritual earthquake/storm projection in [[Lizardmen]] § Ritual Power Projection is the mortal craft; this seat is the theological mother of why the ground itself can answer.
 
 Family: husband [[Drowning Rain]] · rival mistress [[Flayed Renewal]] · son [[Blood-Sun]] · half-kin of the schemers [[Xolvashtor|Xol'vash'tor]] and [[Smoking Scheme]].
 

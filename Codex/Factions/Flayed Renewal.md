@@ -23,7 +23,14 @@ Mother of the two schemer siblings [[Xolvashtor|Xol'vash'tor]] and [[Smoking Sch
 
 [[Drowning Rain]] floods her with the seed of his rain to **renew the life of the earth**. When his seed is absorbed as life through her, crops and living things are fed. That same absorption is what [[Devouring Earth]] experiences as theft: seed that should have gone into the water table instead of into life.
 
-Domains (working): **renewal**, **flaying / skin-change of the living world**, **vegetation**, **mistress-share of the rain**. Refine when her personal name locks.
+
+## Horror — flesh for fertility (locked — 2026-09-15)
+
+[[Flayed Renewal]] wants the **flesh as sustenance to renew fertility** — soft meat and living tissue fed back into the cycle so the world can green again. Where [[Devouring Earth]] wants dry bones fossilized in the deep, she wants the body kept in the wet economy of life: flayed, consumed, returned as growth.
+
+This is the mistress-path’s terrible face, not only its harvest face. Fertility rites that feed her are not gentle metaphors; they are how the culture pays for renewal in flesh.
+
+Domains (working): **renewal**, **flaying / skin-change of the living world**, **vegetation**, **flesh-as-fertility**, **mistress-share of the rain**. Refine when her personal name locks.
 
 Family: husband-figure [[Drowning Rain]] (as mistress) · co-mother rivalry with [[Devouring Earth]] · children [[Xolvashtor|Xol'vash'tor]] · [[Smoking Scheme]].
 

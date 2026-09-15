@@ -31,6 +31,13 @@ This is not comic side-color — it is how the priesthood explains why both fert
 
 Children: with [[Flayed Renewal]] — [[Xolvashtor|Xol'vash'tor]], [[Smoking Scheme]]; with [[Devouring Earth]] — [[Blood-Sun]]. The three are **half-siblings** through him.
 
-Domains (working): **rain**, **flood**, **seed / semen of the sky**, **drowning**. Refine when his personal name locks.
+
+## Horror — stagnant rot and the roof that holds (locked — 2026-09-15)
+
+[[Drowning Rain]] is not only flood and fertile seed. He is also **stagnant water that rots** — the wet that softens timber, dissolves mortar, collapses what was built, and returns ordered ground to wilderness mush.
+
+That horror is exactly why **institutions beat wilderness** in this theology: a **sturdy roof over your head**, and thus **rulership with a temple**, are required to keep everything you have built from washing away or rotting into collapse. The structure of society must be **rigid and unbowing**; if it softens, the rain will wash it away. Temple and throne are not optional pageantry — they are the hard shell that keeps his rot and flood from reclaiming the work.
+
+Domains (working): **rain**, **flood**, **seed / semen of the sky**, **drowning**, **stagnant rot**, **anti-wilderness / institutional rigidity**. Refine when his personal name locks.
 
 Related: [[Lizardmen]] · [[Flayed Renewal]] · [[Devouring Earth]] · [[Xolvashtor|Xol'vash'tor]] · [[Smoking Scheme]] · [[Blood-Sun]]

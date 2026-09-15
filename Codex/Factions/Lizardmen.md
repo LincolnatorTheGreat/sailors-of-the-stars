@@ -129,6 +129,8 @@ In the tongue-catch / arrow-wager ritual (below), he can send a **gust of wind a
 
 **The rain’s marriage drama (locked — 2026-09-15):** the living world needs [[Drowning Rain]] with his mistress [[Flayed Renewal]] often enough that seed becomes food, and with his wife [[Devouring Earth]] often enough that seed stays in the water table — or her wrath answers as volcanism and earthquakes. Full lock: [[Drowning Rain]] § The constant relationship drama.
 
+**Parental horrors (locked — 2026-09-15):** [[Devouring Earth]] wants dry bones fossilized and pulls surface water into her depths — wells extract a sharp price for that theft. [[Flayed Renewal]] wants flesh as sustenance to renew fertility. [[Drowning Rain]] is also stagnant water that rots; a sturdy roof and rigid temple-backed rulership are what keep built order from washing away or collapsing into wilderness. Full locks on each seat’s Horror section.
+
 Canonical stub page: [[Xolvashtor|Xol'vash'tor]].
 
 ## The RKKV System — full mechanics (locked — 2026-09-13)
