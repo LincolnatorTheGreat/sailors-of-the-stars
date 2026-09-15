@@ -9,6 +9,7 @@ tags:
   - sailors-of-the-stars/Book/I
   - sailors-of-the-stars/Book/II
   - sailors-of-the-stars/Theme/Uplift
+bookId: ad36fd64-447b-46f0-b277-75fb6271a288
 ---
 
 Hard-SF / fantasy uplift novel. A sublight Christian techno-puritan pioneer fleet

@@ -1,0 +1,14 @@
+{
+  "characterCustomSections": [],
+  "locationCustomSections": [],
+  "codexCategoryCustomSections": {},
+  "codexVisualGroups": {
+    "location": [],
+    "character": []
+  },
+  "customLocationTypes": [],
+  "codexCustomCategories": [],
+  "codexEnabledCategories": [
+    "items"
+  ]
+}
