@@ -23,12 +23,12 @@ externalMotivation: "Protect the princess. Marriage terms: she must learn to pla
 strengths: Elite swordsmanship and personal combat; tactical awareness; deep knowledge of oni martial traditions and honor codes; bridge between cultures when the princess is too excited to speak clearly.
 flaws: Protective intensity creates recurring social friction; must learn to put family before the oath if they are ever to marry.
 belief: "Honor and duty as moral commitment — Jack gives her the philosophical foundation: duty is the structure that prevents chaos, and honor is its visible form. The Book of Five Rings gives language for what she has lived but never fully articulated."
-formativeMemories: "Clan shame: the Tetsuyama general who was Tamamo's first love (graft victim of Kyouka) is this clan's ancestor. She inherits that as family memory; assembles and speaks the ancestor's name only after the Empress arc culminates."
+formativeMemories: "Clan shame: the Tetsuyama general who was Tamamo's first love (graft victim of Kyouka) is this clan's ancestor. She inherits that as family memory."
 startingPoint: Full adult; enters with the princess in the second book as sworn sword and closest companion.
 goal: Keep Haruka safe; after Empress assembly, also keep Haruka from the sister who now has a name — and live with clan shame as liturgy copied in covens.
 expectedChange: Romance with Jack builds through parallel missions; the wreck is the test. She must place family before samurai duty to marry; he must accept she is an oni samurai who cannot be coddled.
 created: 2026-09-12
-modified: '2026-09-15'
+modified: 2026-09-15
 tags:
 - sailors-of-the-stars/Canon/Locked
 - sailors-of-the-stars/Canon/Open

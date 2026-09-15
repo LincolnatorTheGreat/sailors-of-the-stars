@@ -17,12 +17,12 @@ externalMotivation: To become a father worthy of the incredible son he does not 
 flaws: "Complicity by docility. Learned the lesson the spymaster taught with Dominicus perfectly, and paid twice — once in his brother's blood, once in his own son's face."
 fears: "Fear is not secondhand: Dominicus was crowned emperor for about a month before an \"unfortunate accident.\" Felix inherited knowing exactly what the crown had just done."
 misbelief: "Was forced under threat of death to personally berate Constantine as a failure — a lie he never believed. From outside: \"fond, distant\"; from inside: watching himself do to his son exactly what he knew was false."
-formativeMemories: "Forced childhood berating of Constantine (Court Spymaster's reward afterward was Kyouka). Dominicus's murder as demonstration. Abdication declares the crimes in open court and tells Constantine he knew he was worthy all along."
+formativeMemories: "Forced childhood berating of Constantine under Court Spymaster threat (reward afterward was Kyouka). Dominicus's murder as demonstration that resisting the court is fatal."
 startingPoint: Emperor in name only; courtiers raised him to be pleasant and irrelevant after Dominicus died resisting them.
 goal: Become, by degrees, the father he was forced to fail.
 expectedChange: "Abdication is first real courage (still closer to withdrawal). Book II: raising the nameless girl with Ruth is actual fatherhood rehearsal. Endgame Holy Light / post-declaration moments: first times he says without a blade at his throat what he always believed about his son. Marries Ruth after the court is broken."
 created: 2026-09-12
-modified: '2026-09-15'
+modified: 2026-09-15
 tags:
 - sailors-of-the-stars/Book/I
 - sailors-of-the-stars/Book/II
