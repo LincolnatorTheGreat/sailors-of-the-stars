@@ -16,11 +16,11 @@ family: Younger brother of Felix (figurehead emperor); brother of Dominicus (dea
 personality: "Inclusive Roman supremacist: jingoistic about Romanitas, inclusive about who can become Roman. Of the capital and not of the court — no patience left for palace manners. Glad to see his nephew alive; grateful to the sky-people who saved him."
 strengths: War mage and general on border wars; already concludes the two chains on the empire are (1) the unjust war on Christianity and (2) slavery — before the colonists arrive. Peer intellect with Marcus on physics, conceit, and the terror ladder.
 belief: "Secretly read Scripture and concluded nothing wrong except that it is not Roman — and that the empire's violent opposition to Christianity, not Christianity itself, shattered the state."
-formativeMemories: "Young Constantine impressed him at a birthday party; left country seat to tutor him; courtiers blocked with \"accidental\" scheduling; withdrew to estates in frustration. Constantine kept fond memories of a wise, fatherly uncle — why he flees to him."
+formativeMemories: "Young Constantine (age 11–12) impressed him at a birthday party and cast the lightning-bolt spell after seeing it once; left country seat to tutor him; refused at the palace gate and nearly used war magic on the guards; courtiers blocked with \"accidental\" scheduling; withdrew to estates in frustration. Spymaster-sent border war he was meant to die in — returned conquering general; began anti-slavery economic experiments with control groups. Constantine kept fond memories of a wise, fatherly uncle — why he flees to him."
 startingPoint: Stoic scholar-lord on extra-capital estates after the court blocked his attempt to interrupt the figurehead system.
 expectedChange: "Book I: reconstructs what industrial civilization is and why his world sat in the bucket. Endgame: learns the paperclip-maximizer threat; tells Constantine he has completed the philosophical argument from Two Catches Only and that the student has finally surpassed the teacher."
 created: 2026-09-12
-modified: '2026-09-15'
+modified: '2026-09-16'
 tags:
 - sailors-of-the-stars/Arc/Felix
 - sailors-of-the-stars/Arc/Lucius_Realization
@@ -45,7 +45,7 @@ tags:
 ## Origin
 Lucius was born in the old capital as a member of [[House Aurelian]]. The throne passed to his elder brother (Constantine’s father), who was raised — like most Aurelian heirs — as a manageable figurehead. Lucius took the other path the house still allows a younger son: arms, command, and letters.
 
-He made his name as a **war mage and general** on the border wars against beast-kingdoms and rival successors, then inherited the family’s extra-capital estates — the rural seat historically used when the clan wanted distance from the palace. After the court blocked his attempt to tutor Constantine, he withdrew to those lands in frustration and lived as a stoic scholar-lord until his nephew arrived on the run.
+He made his name as a **war mage and general** on the border wars against beast-kingdoms and rival successors — including the pointless border war the [[Court Spymaster]] sent him to hoping he would die, from which he returned the conquering general (locked — 2026-09-16) — then inherited the family’s extra-capital estates — the rural seat historically used when the clan wanted distance from the palace. After the court blocked his attempt to tutor Constantine, he withdrew to those lands in frustration and lived as a stoic scholar-lord until his nephew arrived on the run.
 
 He is therefore both *of the capital* and *not of the court*: Aurelian blood, Roman education, independent territorial power, and no patience left for palace manners.
 
@@ -66,10 +66,39 @@ Lucius saw through this and tried to interrupt it.
 ## Tutorship History (Locked)
 - At a childhood birthday party, young Constantine impressed Lucius with intelligence and curiosity.
 - Lucius left his country seat to tutor the boy personally in the capital.
-- Courtiers repeatedly blocked this with “accidental” scheduling conflicts and interruptions.
+- Courtiers repeatedly blocked this with “accidental” scheduling conflicts and interruptions. **Escalation (locked — 2026-09-16):** refused entry at the palace gate when he came to tutor the boy after hearing of the lightning cast, he nearly used war magic on the guards.
 - Unable to actually teach him, Lucius eventually left the capital in frustration and returned to his estates.
 - Constantine kept **fond childhood memories of a wise and fatherly uncle**.
 - That remembered bond is why Constantine flees *to him*, and why the reunion is emotionally real rather than merely political.
+
+## Border war and the spymaster (locked — 2026-09-16)
+
+- **The border war.** The [[Court Spymaster]] sent Lucius to a pointless border war hoping he would die. Lucius came back the conquering general.
+- **Nearly war-magic at the gate (locked — 2026-09-16).** Lucius heard about Constantine's lightning cast at the birthday party. Refused entry at the palace gate when he came to tutor the boy, he nearly used war magic on the guards. This **escalates** the "scheduling sabotage" version already on this sheet (§ Tutorship History) — the blockade was not only calendar tricks.
+- **Years of patient opposition.** Lucius has been eroding the spymaster's support for years, with slow but steady progress.
+
+## Anti-slavery experiment and control groups (locked — 2026-09-16)
+
+- **Anti-slavery, on pure economic and political grounds.** Lucius has lobbied large noble houses for years to give up slaves.
+- **Inciting event:** returning as conquering general from the border war the spymaster sent him to die in, he suddenly had abundant slaves. His estate's costs went up and production went down. He did the math and saw that slaves are not free labour.
+- **The proof:** a **controlled experiment** on his own lands showed adequately paid free workers cost less in aggregate operating cost than slaves doing the same work.
+- **Control groups (locked — 2026-09-16):** Lucius still keeps slaves, split across several **control groups**. He is still collecting data in the fruitless hope of persuading the nobles with more evidence.
+  - He treats them well, as a good master, and is actively working to dismantle the institution.
+  - He does **not** see the moral problem yet (Book I gulf with [[Marcus Hale]]).
+
+*Do not lock PROPOSED implications from [[Book I — Structure Draft]] §7 (Marcus macro picture, etc.) as canon here.*
+
+## Slavery arc — Book I (locked — 2026-09-16)
+
+1. **Burden.** Lucius comes to see his slaves more and more as a moral burden on himself, and lets them have freedom.
+2. **Slaves in name only.** He avoids the politically dangerous step of freeing them publicly. Instead he pays them a salary and lets them live essentially as free men. *(The control-group experiment effectively ends here.)*
+3. **The chain shirt.** He sees that one of his slaves has **bought a chain shirt and still comes to work in the morning**. That is when he fully accepts the moral argument and begins **freeing his slaves quietly**.
+4. **Public declaration (locked — 2026-09-16): at the end of Book I.**
+   - Lucius watches [[Felix Aurelian]] show more public courage than he has: Felix not only denounces the spymaster, he **abdicates to his son**.
+   - Lucius is **privately embarrassed** that his cowardly brother has out-braved him, and summons the courage to make his own declaration.
+   - In substance: *I have not owned a single slave for months, and I have concluded that the institution is categorically evil on moral, not just economic, grounds.*
+
+**Colonial policy (locked — 2026-09-16):** the colonists plan to erode slavery and abuse of power slowly, as a passive background act, by making **personal arms and armour cheap and common** for anyone a capricious lord might abuse. Lucius agrees and supports it.
 
 ## Teaching split (locked — 2026-09-10)
 
@@ -86,6 +115,15 @@ Moved to scene → [[01-07 First Astrassil]]
 ## Realization — Terror ladder (locked — 2026-09-07)
 
 Moved to scene → [[01-17 The Terror Ladder]]
+
+
+## Book I war track role (locked — 2026-09-16)
+
+Source: [[Book I — Structure Draft]] §13 / §14 / §16.
+
+- **Phase 1 runaround:** after Constantine arrives, the [[Court Spymaster]] demands his return under edicts in [[Felix Aurelian]]'s name. Lucius gives the **political runaround** while [[Sasha Veld]] trains smiths and tools up **Lucius's personal legion** (the legion Constantine later commands).
+- **Horn → KKV spark:** the **Horn of Jacob** prototype comes **after** Jericho. It shows Lucius that telegraph relays can guide a weapon accurately. **Refinement, not supersession,** of deriving KKV from Newton ([[Book I Contact]]): the Horn is the spark.
+- **Last beat:** Book I ends with Constantine finally asking Lucius to **teach him magic**. (Final-scene order vs Faustina mask-off still OPEN.)
 
 ## The argument completed (locked — 2026-09-13; resolved — he does learn)
 

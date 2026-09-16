@@ -17,12 +17,12 @@ externalMotivation: To become a father worthy of the incredible son he does not 
 flaws: "Complicity by docility. Learned the lesson the spymaster taught with Dominicus perfectly, and paid twice — once in his brother's blood, once in his own son's face."
 fears: "Fear is not secondhand: Dominicus was crowned emperor for about a month before an \"unfortunate accident.\" Felix inherited knowing exactly what the crown had just done."
 misbelief: "Was forced under threat of death to personally berate Constantine as a failure — a lie he never believed. From outside: \"fond, distant\"; from inside: watching himself do to his son exactly what he knew was false."
-formativeMemories: "Forced childhood berating of Constantine under Court Spymaster threat (reward afterward was Kyouka). Dominicus's murder as demonstration that resisting the court is fatal."
+formativeMemories: "Forced berating of Constantine (age 11–12) after the boy replicated Lucius's lightning-bolt spell; under Court Spymaster threat Felix bans him from magic (reward afterward was Kyouka). Dominicus's murder as demonstration that resisting the court is fatal."
 startingPoint: Emperor in name only; courtiers raised him to be pleasant and irrelevant after Dominicus died resisting them.
 goal: Become, by degrees, the father he was forced to fail.
 expectedChange: "Abdication is first real courage (still closer to withdrawal). Book II: raising the nameless girl with Ruth is actual fatherhood rehearsal. Endgame post-declaration moment remains; Holy Light reach beat superseded 2026-09-15 (A10) — replacement OPEN. Marries Ruth after the court is broken."
 created: 2026-09-12
-modified: 2026-09-15
+modified: '2026-09-16'
 tags:
 - sailors-of-the-stars/Book/I
 - sailors-of-the-stars/Book/II
@@ -61,9 +61,34 @@ His arc across the books is becoming, by degrees, the father he was forced to fa
 
 *Locked — 2026-09-13.* A flashback to Constantine's childhood shows Felix forced to berate him. Inside that flashback, Felix has a flashback of his own: the [[Court Spymaster]] cruelly congratulating him on his "performance" afterward, and rewarding him with a new, extraordinarily beautiful, wildly seductive courtesan to enjoy — unbeknownst to the reader at the time, [[Kyouka]]. This is the actual origin of "the incredible night" already locked on [[01-23 The Courtesan]] and Kyouka's own sheet: not chance, but the spymaster's reward mechanism for successful cruelty, with the nameless girl conceived from an encounter that began as payment for an act against her own half-brother. Full scene: [[01-05 The Performance]].
 
-### The peace offering, much later
+## The peace offering (locked — 2026-09-13; timeline RULED — 2026-09-16)
 
-*Locked — 2026-09-13.* After Constantine's escape, hearing Faustina's rage from outside her chambers, Felix flashes back to the one other time she was this angry — right after the reward encounter above. He offers her Kyouka as a slave, panicked, not understanding the real reason for her fury (see [[Faustina Aurelian#Long game (locked — 2026-09-08)|Faustina Aurelian § Long game]] — it was never really about their son). This is the actual origin of Faustina's already-locked "occasional lover after her marriage" relationship with Kyouka. Watching Kyouka arrive afterward, he privately grieves another miscarriage from earlier that week — wanting a fresh-start son rather than doing the harder work of repairing things with Constantine — grateful to the very person most likely responsible for taking that fresh start away from him. Full scene, deliberately ambiguous on a first read: [[01-02 The Peace Offering]].
+*Supersedes the 2026-09-13 conflation that put the courtesan-offer in the present.* Full scene: [[01-02 The Peace Offering]].
+
+- **Present (after Constantine's escape):** Faustina's rage is the **failed Felix-death plan** (RULED) — she had hoped he would get himself killed declaring his son's worth / taking a fatal risk against the [[Court Spymaster]]; his cowardice foils it. First-pass reading is grief over their missing son. See [[Faustina Aurelian#Long game (locked — 2026-09-08)|Faustina Aurelian § Long game]].
+- **Flashback (years earlier, right after the reward night above):** the earlier rage; she calls him a **worthless coward**; his panicked offer of [[Kyouka]] as a slave; her shocked laugh; the remark about preferring women's company. That night is the origin of Faustina's "occasional lover after her marriage" relationship with Kyouka and the start of that relationship. The earlier rage was "never really about their son" — **what it *was* about remains OPEN**; do not invent.
+- **Present close:** Kyouka arrives to comfort Faustina; Felix privately grieves another miscarriage from earlier that week — wanting a fresh-start son rather than repairing things with Constantine — grateful to the person most likely responsible for taking that fresh start away. Deliberately ambiguous on first read.
+
+## The Performance berating trigger (locked — 2026-09-16)
+
+**What precipitates the coerced berating** (scene: [[01-05 The Performance]]; detail on Constantine's side: [[Constantine Aurelian#The Performance — lightning berating (locked — 2026-09-16)|Constantine Aurelian § The Performance]]):
+
+1. At Constantine's birthday party (Constantine age **11–12**), [[Lucius Aurelian]] demonstrates the lightning-bolt spell — feared because it often **stops the heart** with little visible damage.
+2. After seeing it **once**, Constantine replicates and casts it to impress his tutor (geometry genius; Platonic magic as nested 3-D visualization).
+3. Under the [[Court Spymaster]]'s coercion, Felix berates him for suicidally careless use of that spell and **bans him from magic** until he learns responsibility.
+4. To Constantine this is the first and only time his father was ever angry with him.
+
+The nested flashback reward ([[Kyouka]] as "performance" payment) already locked under § The core berating scene stands. This section locks **why** that berating happens: the lightning cast, not a generic failure lecture.
+
+
+## Ultimatum, barred gates, and second motive (locked — 2026-09-16)
+
+Source: [[Book I — Structure Draft]] §8 / §20.
+
+- Spymaster refuses surrender and orders the **gates barred** so no one can leave — that is what makes Felix **denounce him**.
+- **Second motive:** the spymaster announced the gate-barring **as an edict in Felix's name**. The city's people would have torn Felix apart for it. Denouncement is courage and survival at once.
+- **Peace Offering placement:** right after Constantine's escape; flashback while Felix hesitates at Faustina's screaming door; ends when the courtesan arrives. Scene: [[01-02 The Peace Offering]].
+- **Chess interlude (Movement One):** the spymaster is trolled at chess by Felix, leaves angrily, and receives the first-contact caravan report (metal arm catching a sword). See [[Book I Contact#Movement One POV structure (locked — 2026-09-16)|Book I Contact § Movement One POV]].
 
 ## The courtesan (locked — 2026-09-11)
 
@@ -71,7 +96,7 @@ Moved to scene → [[01-23 The Courtesan]]
 
 ## Character Arc
 - Learned fear after Dominicus. Complicity by docility.
-- **Abdication (locked — Book I closer):** When Constantine returns capable of rule, Felix voluntarily steps aside and denies the courtiers. He declares the spymaster's crimes in open court, in front of Constantine, and tells him directly he knew he was worthy all along and was too much of an unworthy coward to say so — expecting to be killed for it, saved only by last-second intervention from the away team. Name becomes briefly true. The [[Court Spymaster]] falls in the same movement. See [[Faustina Aurelian]] for the private mask-off that follows.
+- **Abdication (locked — Book I closer; save supersession — 2026-09-16):** When Constantine returns capable of rule, Felix voluntarily steps aside and denies the courtiers. He declares the spymaster's crimes in open court, in front of Constantine, and tells him directly he knew he was worthy all along and was too much of an unworthy coward to say so — expecting to be killed for it. **Saved by his own praetorian guard**, finally doing their actual job (terrified of dying pointlessly to artillery for the spymaster's pride). **Supersedes** "saved only by last-second intervention from the away team." Name becomes briefly true. The [[Court Spymaster]] falls in the same movement. See [[Faustina Aurelian]] for the private mask-off that follows. Detail: [[Book I]] § Ultimatum and the throne room.
 - **The girl (Book II, after abdication):** Faustina moves the sacrifice date up because she is impatient that he grew a spine. The Nursemaids and colonists pull the child out. Felix finds out the courtesan suspicion was a daughter. Raising her with [[Ruth the Maid]] is actual fatherhood. Naming her is the first human thing anyone does for her. She is about seven or eight, kitsune-eared; Haruka later teaches grooming he cannot.
 - **Ruth:** After the court is broken he marries Ruth. Rebecca's IVF gives them more children. The eggs were banked years earlier, in Book I, right after Ruth's rescue — see [[Ruth the Maid#Fertility beat — egg extraction (locked — 2026-09-13)|Ruth the Maid § Fertility beat]]. Do not collapse this into Book I.
 - **Square:** he learns Faustina was still "alive" in the forgotten cell with everyone else, or not at all. Default with the street: he hears Narcissah say it. He does not get a private briefing first.

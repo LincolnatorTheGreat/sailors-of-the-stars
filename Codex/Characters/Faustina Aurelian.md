@@ -14,12 +14,12 @@ role: Court antagonist; witch; wife of Felix; mother of Constantine
 family: High noble of a neighboring successor state (name open). Wife of Felix; mother of Constantine and two full sisters (names open).
 externalMotivation: Wants to become a succubus and an immortal god-empress. Wants years, beauty, and a throne that would not need a husband.
 formativeMemories: "Mother was frequent lover and witch-student of Kyouka in Tullia's coven. Faustina remembers Kyouka as favorite auntie and her mother's close friend; witchcraft taught as a favor. Sexual relationship with Kyouka begins only after she marries Felix."
-secrets: "Long game: nameless girl for sacrifice fuel; Scripture planted so the court would treat the only son as treason. After Constantine's escape, engineers circumstances expecting Felix to die declaring his son's worth to the spymaster — rage in The Peace Offering is that plan failing, not grief over her son."
+secrets: "Long game: nameless girl for sacrifice fuel; Scripture planted so the court would treat the only son as treason — planted copy found hidden in her chambers, left by a previous Christian empress (which empress OPEN); finding it is when the untraceable-assassination plan took shape. After Constantine's escape, engineers circumstances expecting Felix to die declaring his son's worth to the spymaster — rage in The Peace Offering is that plan failing, not grief over her son."
 startingPoint: Current Empress; witch; occasional lover of Kyouka after marriage.
 goal: Life-extension from a sacrificed child (the nameless girl); drain Felix and take his graft; found her own coven as immortal god-empress of the Capital State. Bait the court into treating Constantine as treason via planted Scripture.
 expectedChange: Fails. Dies as fuel (square).
 created: 2026-09-12
-modified: '2026-09-15'
+modified: '2026-09-16'
 tags:
 - sailors-of-the-stars/Book/Endgame
 - sailors-of-the-stars/Book/I
@@ -59,9 +59,56 @@ Kyouka could not resist cucking an emperor. Faustina wanted years, beauty, and a
 
 Moved to scene → [[01-03 The Planted Book]]
 
-## Book I closer (locked — 2026-09-11)
+
+## Planted-copy provenance (locked — 2026-09-16)
+
+**Answered (LOCKED 2026-09-16):** Faustina found a **hidden copy of Scripture in her own chambers, left by a previous Christian empress**. Finding it is when her plan to have [[Constantine Aurelian]] assassinated **untraceably** took shape.
+
+- She then planted that copy in the imperial library and walked him to that section (see [[01-03 The Planted Book]]; § Scripture and the opening walk).
+- **Which previous empress:** OPEN. Do not invent a name. Do **not** lock the PROPOSED identification with [[Caesar Aurelian]]'s wife / Nursemaids' founder as canon (see [[Appendix A]]; [[Book I — Structure Draft]] §3).
+
+*Trap reading already locked under § Long game stands: she baited the court into treating the only son as treason.*
+
+## Pamphlets, maid scenes, and abortifacient lie (locked — 2026-09-16)
+
+Source: [[Book I — Structure Draft]] §21.
+
+### Mid-war pamphlets
+Faustina tells the spymaster she has built a weapon of her own.
+- Patron of many **art parlours**; secretly running **print shops** inside them.
+- Pamphlets detail how the spymaster has **coerced the imperial family all their lives**.
+- **Crates** to trusted, secret **escrow holders**, paid to begin distribution **if her death or her husband's is reported**.
+- Later reveal: the girls running the print shops were **coven members** (why it stayed secret).
+- Two readings: in the moment, a mother threatening the danger to her family; in hindsight, her weapon to get the spymaster **ousted** as part of her rise to empress.
+
+### Real plan (locked — 2026-09-16)
+Once the spymaster had **crushed Constantine, Lucius, and the sky-people**, she would stage a **false-flag assassination of Felix**, trigger the switch herself, and play the **grieving wife**.
+
+### Two maid scenes, in order (locked — 2026-09-16)
+1. **The interrogation (Movement One)**, from the **maid's POV**, comes **right after Constantine's escape** and **immediately before** Felix at the door. The maid leaves; Faustina's screams of anger and grief hit Felix through the open door; door closes with him in front of it; then the Peace Offering flashback.
+2. **The Bible drop (mid-war)** comes later. By then the maid believes the Empress sympathises with Christianity and is comfortable carrying Scripture in her pocket around her.
+
+### Where the pamphlet idea came from — mid-war Bible-drop interlude (locked — 2026-09-16)
+- An **Imperial Nursemaid** drops one of the small Bibles; Faustina picks it up.
+- Tearful admission that she sympathises with Christians' **love of babies**; asks how letters were made so small; nursemaid tells her about the **press**; visible dawning realisation; calls for a carriage ("has a place to be"). Sets up the pamphlet-crate reveal.
+
+### Abortifacient lie (locked — 2026-09-16)
+- The claim that she **may be secretly poisoned with abortifacients by the spymaster** (explaining miscarriages) is a **lie**, told to make her more sympathetic. True cause of miscarriages still OPEN.
+- **Told in the interrogation (Movement One), not at the Bible drop.**
+
+### Mask-off detail (locked — 2026-09-16)
+In the reveal scene Faustina **curses in multiple languages, including Greek**. This exposes her "Latin only" claim from the interrogation as a lie. Scene: [[01-22 Faustina's Mask Off]].
+
+### Confrontation with Nursemaids (locked — 2026-09-16)
+- Nursemaids knew Faustina planted the book. Her maid **pressingly demands why** she put Scripture in the library.
+- Faustina tearfully claims she had **no idea it was Scripture**: found in a **secret compartment in her chambers**; wanted to give it to her son **to cheer him up**; reads **only Latin, not Greek**; **blames herself** for dooming her son.
+- Society knows Caesar's empress was Christian (founded the order). Greek cursing at mask-off confirms the Latin-only claim was a lie.
+
+## Book I closer (locked — 2026-09-11; engagement trigger RULED — 2026-09-16)
 
 Moved to scene → [[01-22 Faustina's Mask Off]]
+
+**Engagement / reveal order — RULED (2026-09-16):** [[Constantine Aurelian]] proposes to [[Sasha Veld]] late in Book I (after his conversion); she accepts; Faustina runs out in tears that first read as joy for her boy — **those tears are rage**. Direct trigger for the mask-off line “blacksmith barbarian… supposed to be Empress.” Then: [[01-24 The Crown of Thorns]] (Faustina **absent** from the execution) → Faustina’s reveal / mask-off. Rhymes with the Ch1 walk, where her tears also read as love. Wedding itself: **TO CONFIRM** (presumably after Book I).
 
 ## Book II
 

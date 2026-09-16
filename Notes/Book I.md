@@ -2,7 +2,7 @@
 type: note
 title: Book I
 created: 2026-09-12
-modified: 2026-09-12
+modified: '2026-09-16'
 tags:
   - sailors-of-the-stars/Arc/Lucius_Realization
   - sailors-of-the-stars/Book/I
@@ -55,7 +55,7 @@ Book I body: nearly the full first book is the sanctuary period with [[Lucius Au
 ### 3b. Medevac to Orbit
 
 - Constantine and the still-unconscious Ruth are medevac'd to the spaceplane and then to the pioneer ship in orbit for proper surgery.
-- Tracking spies believe the prince is dead (the assassin team went silent and the tripwire teams along his path of travel did not report his presence).
+- **Public status — RULED (2026-09-16):** Constantine is publicly *missing*, not believed dead. The assassin leader reports to the [[Court Spymaster]] immediately, so the spymaster knows at once that Constantine was **abducted** by strange people with flying machines (deafening alien music), impossibly fast horseless carriages, and rapid-shooting crossbows that throw tiny slingstones at impossible speed — he does not know where they took him. He keeps the truth quiet. Supersedes the stale “tracking spies believe the prince is dead” line.
 - During ascent Constantine receives AR glasses and meets [[Daisy]] for the first time.
 - He is a premodern teenage boy experiencing his first orbital flight less than an hour after meeting the strangers who saved him and Ruth.
 - Through the AR glasses he sees through the spaceplane as it finishes atmospheric acceleration to nearly Mach 3, then switches to internal propellant, pulls up, and accelerates hard out of the remaining atmosphere.
@@ -76,7 +76,8 @@ Book I body: nearly the full first book is the sanctuary period with [[Lucius Au
 ## 4. Sanctuary with Lucius Aurelian (Book I body — thesis-bearing section)
 
 - After recovery, the team brings Constantine (and Ruth) to [[Lucius Aurelian]]'s country seat. **This period is nearly the first full book.** Meals, translation failures, mapping, Constantine learning, Marcus discovering inconvenient differences in his historical analogues, Sasha repairing with local materials, Helen meeting local medicine, Ruth watching Christians who do not fit her categories. See [[Lucius Period — Thesis-Bearing Section]] (idea) and [[Civilization Encounter — Industrial Ladder Thesis]] (idea).
-- Weeks later the bodies of the assassins are found; the court realizes Constantine lives due to unknown benefactors with some means of throwing slingstones clean through steel plate.
+- **Weeks later — RULED (2026-09-16):** a spy in [[Lucius Aurelian]]’s household (unnamed) sends a panicked report: the sky-people are *at the manor with Constantine*, allying with Lucius, and teaching him their powerful magic. Supersedes “bodies found weeks later; the court realizes he lives.”
+- **Open (TO CONFIRM):** is the old bodies-found beat cut entirely, or does it survive as something else? Do not invent a replacement until confirmed.
 - [[Lucius Aurelian]] is glad to see his nephew and grateful to the sky-people. He grants them temporary sanctuary at his manor. The reunion fulfills the education the capital court spent years preventing.
 - Peaceful, intellectually serious contact begins. The away team offers to pay for their residence with modern topographical and photographically accurate terrain maps of the area, to Lucius' amazement at the incredible quality and accuracy of the maps: he also is quietly terrified that they claim to have mapped the **entire surface of the world** with similar quality in *less than a month* from their arrival. This is a relatively trivial exercise for the colonists, with a small constellation of low orbit hyperspectral imaging and SAR satellites.
 - The Away Team are open and honest with the mission architecture and the timeline of the oncoming colony ships, and freely describe the trailing main colony vessels once peaceful sanctuary allows. They conceal the propulsion details (Medusa drive / laser-boost mechanics) and the presence and nature of the nuclear arsenal — until the private terror-ladder breach below.
@@ -107,6 +108,16 @@ Sasha builds a handmade telegraph-relay computer after a short binary/CS primer.
 
 ---
 
+### 4d. Teaching track order + secret Scripture (locked — 2026-09-16)
+
+Full ordered list: [[Book I Contact#Teaching track — order (locked — 2026-09-16)|Book I Contact § Teaching track]]. Summary:
+
+- [[Marcus Hale]] introduces the Gutenberg press **early**; public mass-printed **log/trig tables**; **at the same time, in secret**, small-print **Scripture** (and [[The Martyrdom of Man]]) for the [[Aurelian Secret Society]] to distribute.
+- Telegraph/Morse after metrology; Kepler/Newton start **as soon as the math is understood** (alongside, not after); KKV trigger is the Horn of Jacob prototype + kinetic-warhead remark.
+- Interleave; never stack. Do not treat PROPOSED season-layout notes as locked.
+
+Also: [[Lucius Aurelian]]'s public anti-slavery declaration at end of Book I (after abdication pressure from Felix's courage) — see [[Lucius Aurelian#Slavery arc — Book I (locked — 2026-09-16)|Lucius § Slavery arc]].
+
 ## 5. Ongoing Early Phase (Concurrent / Following)
 
 - Land negotiation under the constant pressure of the approaching main colony ship.
@@ -118,10 +129,137 @@ Sasha builds a handmade telegraph-relay computer after a short binary/CS primer.
   - Swordsmanship (and later engineering concepts) from [[Sasha Veld]]
   - Historical and moral perspective, as well as the history of science and mathematics from [[Marcus Hale]]
 - Constantine's initial crush on [[Helen Reed]] (who is happily married and uninterested) fades. Prolonged exposure to Helen, [[Sasha Veld]], and [[Aelindoriel]]'s avatar changes his tastes; later court seduction attempts fail.
-- **Scripture truth (hidden in Book I):** Constantine leaves believing he found the book himself. The truth — that [[Faustina Aurelian]] planted it as bait, that the [[Aurelian Secret Society]] debated confiscation, and that [[Ruth the Maid]] refused to take it because doing so would destroy the only proof he had that someone believed he was worth something — remains unrevealed until later. Faustina's long game (life-extension through a sacrificed child; the nameless girl fathered by [[Felix Aurelian]] upon [[Kyouka]]; founding her own coven as immortal god-empress) operates off-page in Book I but is the hidden engine of the court's malice.
-- **Spymaster survival:** The false-flag assassin survives court protection. He remains a resent observer through Constantine's early restoration. His private chess humiliation with Felix (Felix intentionally lets him win; the spymaster knows it) is the micro-level version of his structural defeat: the figurehead was never as useless as the court arranged him to be.
+- **Scripture truth (hidden in Book I):** Constantine leaves believing he found the book himself. The truth — that [[Faustina Aurelian]] planted it as bait (**provenance locked 2026-09-16:** she found a hidden copy in her chambers left by a previous Christian empress; which empress OPEN — see [[Faustina Aurelian#Planted-copy provenance (locked — 2026-09-16)|Faustina § Planted-copy provenance]]), that the [[Aurelian Secret Society]] debated confiscation, and that [[Ruth the Maid]] refused to take it because doing so would destroy the only proof he had that someone believed he was worth something — remains unrevealed until later. Faustina's long game (life-extension through a sacrificed child; the nameless girl fathered by [[Felix Aurelian]] upon [[Kyouka]]; founding her own coven as immortal god-empress) operates off-page in Book I but is the hidden engine of the court's malice. **Secret colonial printing** of Scripture for Society distribution runs in Movement Two (see §4d).
+- **Spymaster death (RULED — 2026-09-16):** The [[Court Spymaster]] does **not** survive Book I — he dies horribly in [[01-24 The Crown of Thorns]]. Supersedes “Spymaster survival / resent observer through early restoration.” His private chess humiliation with Felix (Felix intentionally lets him win; the spymaster knows it) remains load-bearing through Book I as the micro-level version of the figurehead never being as useless as the court arranged him to be — but it ends with his execution, not a lingering post-abdication presence.
 - [[Daisy]] actively ships Constantine × Sasha and sabotages rival approaches. At first what was an attempt to redirect potentially problematic lust eventually becomes mutual attraction after a couple years, where Constantine has matured significantly and is now 19, and an accomplished leader of men in battle and statecraft.
 
 ---
 
-Related: [[Overview]] · [[Book II]] · [[Books 3-4]] · [[Endgame]] · [[Book I Contact]] · [[TODO]]
+---
+
+## War track — Movement Two phases (locked — 2026-09-16)
+
+Source: [[Book I — Structure Draft]] §13. Interleave with teaching; never stack classrooms.
+
+### Phase 1: the runaround
+- Manor days begin with the [[Court Spymaster]] demanding [[Constantine Aurelian]]'s return, backed by **edicts issued in [[Felix Aurelian]]'s name**.
+- [[Lucius Aurelian]] gives him the **political runaround** to delay as long as possible.
+- The delay buys time for [[Sasha Veld]] to **train the local smiths** and start **tooling up military power with Lucius's personal legion**.
+- The spymaster accepts the delay. He does not grasp the military threat building.
+
+### Phase 2: the assassins
+- People start dying in Lucius's lands, **chopped to pieces**.
+- Attempts are made on the characters **while they are treating with potential allies**.
+- The attempts fail, largely because of the **local near-omniscience of the AR glasses**.
+- **The poisoning.** [[Helen Reed]] saves Constantine from poison with **improvised activated carbon from ground charcoal** and an **improvised stomach pump that Sasha assembles on the spot**.
+
+### Phase 3: legions and the Jericho demonstration
+- The killer keeps failing. The spymaster runs out of patience and **summons legions to march on the estate**.
+- The **Jericho demonstration** happens and foils that (see below).
+- **The arrow.** At the demonstration, while Sasha laughs like a madwoman at the destruction, a **poisoned arrow** is loosed at her from the treeline.
+  - [[Vespera]] warns her.
+  - Sasha **deflects it with her "bollocks" dagger**.
+  - The assassin **escapes**.
+
+**Then:** the mercenaries, the mercy battle, the approach, the drone, and the capital (see §§ below).
+
+---
+
+## Jericho demonstration (locked — 2026-09-16)
+
+Source: [[Book I — Structure Draft]] §8 / §13.
+- Staged for a crowd of **neutral observers**. Purpose: convince them to withhold their house legions *without killing good Romans*.
+- It works, which **forces the spymaster to buy mercenaries**.
+- **The spymaster drains the treasury** paying for them.
+- Full scene file: [[01-16 The Jericho Demonstration]].
+
+---
+
+## Houses that send legions anyway / the mercy battle (locked — 2026-09-16)
+
+Source: [[Book I — Structure Draft]] §8 / §10.
+- Airstrikes hit **only their baggage trains**; aircraft drop **propaganda leaflets**.
+- Legions that reach battle meet **Constantine leading a legion in full-body steel plate with transparent visors, carrying basalt-fibre-reinforced plywood shields with transparent eye windows**. They are beaten and **mostly captured**. *(Supersedes earlier "modern riot armour with polycarbonate shields.")*
+- **Captives.** Rank-and-file legionaries are stripped of their equipment and sent home with their personal belongings and money. Officers are held prisoner in reasonable conditions for possible demotion after the war.
+- [[Sasha Veld]] fields the **first locally produced armoured vehicles**. High-pressure **water cannons** knock formations apart and double as **flamethrowers**, laying impassable burning terrain that funnels the enemy and breaks formation.
+- The enemy fights **humiliated not only by strength, but by mercy.**
+
+### Armour, C2, kit (detail on sheets)
+- **Armour (Sasha's insight):** modern CAD designs adjustable full-body plate that does not need to be bespoke; local smiths hammer plates from her blueprints. See [[Sasha Veld]].
+- **Industrial rule:** modern technology is not forbidden; the *number of modern precision-manufactured parts is limited in scale*.
+- **Command and control:** Constantine's legion gets **officer radios** and **accurate watches**.
+- **Constantine's kit:** minimap in visor (AI-assisted awareness); armour personally forged by Sasha; sword and halberd she trained him with; mostly uses the **billhook to capture men and pull shields down**. See [[Constantine Aurelian]].
+
+---
+
+## The mail machine (locked — 2026-09-16)
+
+Source: [[Book I — Structure Draft]] §14.
+- Sasha's design: a **chainmail-making machine using an electric spot welder**.
+- Culmination of **many months of work with the local smiths**; **they build it themselves**.
+- **Waterwheel-powered**; does the most gruelling part of armouring a legion.
+- **Civilian mail.** Cheap mail can be **galvanised with zinc**. Surplus is **freely sold to people in Lucius's lands** as vests and shirts (colonists' right-to-bear-arms philosophy) — armour cheap enough for common people against **bandits**.
+- Enemies think them fools (proxy purchase arms the enemy too). It does not matter: the mercy battle is almost pure **blunt force** from Constantine's side; mail does nothing against **thermobaric cluster warheads** used on the mercenary legions.
+
+---
+
+## Horn of Jacob prototype order (locked — 2026-09-16)
+
+Source: [[Book I — Structure Draft]] §14 (S4 order).
+- The **Horn of Jacob** prototype (wall-buster) comes **after** the Jericho demonstration.
+- It also shows Lucius that **telegraph relays can guide a weapon** to hit a specific target accurately, in contrast to unguided rocket artillery.
+- **Refinement, not supersession,** of [[Book I Contact]]'s "Lucius derives kinetic kill from Newton": the Horn prototype is the spark. Detail: [[Lucius Aurelian]].
+
+---
+
+## V-1 drone / replacement killer (locked — 2026-09-16)
+
+Source: [[Book I — Structure Draft]] §8.
+- Replacement killer's attempts drag on over **several seasons**. Ends when [[Jack Harlan]] has had enough and personally flies a **kamikaze drone** into the killer while he is having lunch on a balcony.
+- **Theme:** cautious restraint is a civilizational technology, and it must be **tempered by decisiveness**. Proportionate means (drone, little to no collateral — not nuking the mountain).
+- **Drone decision:** Jack gets **sign-off**. The restraint argument is about **fear among neutral potential allies** (death from the sky with no frame for a power that refuses to threaten a tenuous ally that way) — a **microcosm of the future nuclear release**. Earlier weapons broke *armies*; this reaches a man in private gardens, **300 miles away**.
+- **Sasha's fury:** weapons are catharsis when she or people she cares about are genuinely threatened; she builds weapons of spectacular destructive power. **She was never going to launch** without approval. Her rage-built **pulse-detonation-engine V-1 analogue**, fitted with remote video link and remote control, *is* the drone Jack flies. *(Supersedes earlier framing that the drone pre-empted an unauthorized Sasha launch.)*
+- **Warhead (LOCKED):** same mass as the historical V-1's; payload is a **lead-weighted razor-wire mesh** that deploys moments before impact (ironic justice for the killer's signature desecration).
+- **Why/when:** the killer never stops once paid; the debate happens as they **close on the capital with Constantine's legion** — if the city falls he will flee *and keep coming*; right now he is on a predictable schedule/location.
+- **Wall-buster:** Sasha's rocket — sideways, self-propelled inversion of a bunker-buster; **wire-guided (MCLOS)**; needs only to embed in a city wall, then explode.
+
+---
+
+## Siege of the capital (locked — 2026-09-16)
+
+Source: [[Book I — Structure Draft]] §8.
+- **The mole.** Defenders watch one of Sasha's engineering armoured vehicles (dozer blades; immune to arrows and catapults) build a **mole** (earthen siege ramp) in **hours**.
+- **The breach.** One of the **"Horns of Jacob"** collapses a section of wall.
+- **The demand.** [[Richter]] flies over with **megaphones** to demand surrender.
+- **Inversion of Roman doctrine:** traditionally, once the ram touched the walls, surrender time had passed. Here they **breach first, then demand surrender.**
+
+---
+
+## Ultimatum and the throne room (locked — 2026-09-16)
+
+Source: [[Book I — Structure Draft]] §8.
+- **Threat:** turn on the city the indiscriminate artillery that flattened legions in the field. They do not want door-to-door fighting.
+- **Evacuation offer:** anyone may leave before bombardment with what they can carry on their back but **no arms or armour**.
+- **Spymaster:** refuses surrender and orders the **gates barred**.
+- **Felix's moment:** that is what makes **Felix denounce him**.
+- **The save:** Felix is saved by **his own praetorian guard**, finally doing their actual job, because they are terrified of dying pointlessly to artillery for the spymaster's pride.
+  - **Supersedes** "saved only by last-second intervention from the away team" (stale on [[Felix Aurelian]] and [[01-21 Book I Closer — Abdication]]).
+- **Would the colonists have fired on a barred city?** The clock was a **plan**: ultimatum long enough that the people would revolt to escape. As the deadline neared they would have **announced one section of the city to be targeted the next day**, flattened it, then moved on (**evacuation offer in miniature, inside the walls**). Some casualties if people stay in targeted districts; colonists have done everything they can to avoid them.
+- **Felix's second motive:** the spymaster announced the gate-barring **as an edict in Felix's name**. The city's people would have torn Felix apart for it. Denouncement is courage and survival at once.
+
+### Jack's lesson: "shoot the baby" (locked — 2026-09-16)
+- [[Jack Harlan]] once faced a religious-extremist militant enemy that shielded itself by strapping babies and young children to fighters' chests.
+- Lesson: the correct moral answer is to *shoot the baby to prove the tactic doesn't work*. It is the enemy's sin that forces the killing; you **cannot** let it stop you, or you prove the tactic works.
+- **[[Constantine Aurelian]]:** he sees the logic, and **hates that it is correct**.
+- On the page the bombardment never happens, because Felix and the guards act first.
+
+---
+
+## The last beat (locked — 2026-09-16)
+
+Source: [[Book I — Structure Draft]] §16.
+- **Book I ends with Constantine finally asking Lucius to teach him magic.**
+- Final-scene order relative to Faustina's mask-off ([[Book I Coda]], [[01-25 Book I Coda — First Succubus]]) remains **OPEN** — do not invent.
+
+
+Related: [[Overview]] · [[Book II]] · [[Books 3-4]] · [[Endgame]] · [[Book I Contact]] · [[Book I — Structure Draft]] · [[TODO]]

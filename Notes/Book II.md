@@ -2,7 +2,7 @@
 type: note
 title: Book II
 created: 2026-09-12
-modified: 2026-09-12
+modified: 2026-09-16
 tags:
   - sailors-of-the-stars/Arc/Kyouka_Helen_Faustina
   - sailors-of-the-stars/Book/II
@@ -67,4 +67,26 @@ Abdication is **not** in this list. It already happened at the end of Book I.
 
 ---
 
-Related: [[Overview]] · [[Book I]] · [[Books 3-4]] · [[Endgame]] · [[Plot Outline Book II Locks]] · [[TODO]] · [[Faustina Aurelian]]
+---
+
+## Naval lead-in (locked — 2026-09-16)
+
+Source: [[Book I — Structure Draft]] §19. Book II opens with the lead-in to the next wartime plot.
+
+- **The coastal houses flee.** The rich, slave-owning coastal houses that ruled the ports (the same houses that sent legions and were humiliated by mercy) **burn the ports and every ship they do not take**, load the rest with slaves, and **sack their own city** before leaving, rather than give up their slaves.
+- **No navy.** [[Constantine Aurelian]] is left without one, and other powers begin to **raid his coastline**.
+- **This drives the naval battle arcs.**
+
+### Wingships (locked — 2026-09-16)
+Local shipbuilding meets modern ideas: **hydrofoil catamaran sailboats**.
+- Sail at **20–25 knots**; extremely manoeuvrable; very stable firing platforms.
+- Carry **direct-fire thermobaric rocket barrages** for close-range drive-bys that **punch through hulls and wreck the inside** of enemy ships.
+- Practical upper size limit; right tool to stop coastal raiding while colonists upgrade shipyards for **steamships and ironclads**.
+- **Blast deflectors**; growing **vinylon** textile industry (more fire- and rot-resistant than pitch-covered rope and oiled canvas).
+- Hull sealed with pitch and **copper-coated**.
+- **Foils:** not steel — **copper-clad** over an internal structure of **treated, engineered wood** (weight trade-off accepted to keep production **fully local**). Fastenings should still be copper-alloy.
+
+### Reconciliation with existing Book II opening — TO CONFIRM (dual-track)
+Existing lock above: Book II *opens* with witchery on the page and [[Faustina Aurelian]] clawing the court back. This naval lead-in is also locked as the Book II wartime opening. **Presumably both run together** (external naval crisis + internal court plot); Faustina exploiting the crisis is a natural link. **TO CONFIRM** — do not delete either lock until confirmed.
+
+Related: [[Overview]] · [[Book I]] · [[Books 3-4]] · [[Endgame]] · [[Plot Outline Book II Locks]] · [[Book I — Structure Draft]] · [[TODO]] · [[Faustina Aurelian]]

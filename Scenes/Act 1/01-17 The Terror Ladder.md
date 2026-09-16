@@ -15,7 +15,7 @@ characters:
 location: ""
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Terror Ladder - Notes.md
 created: 2026-09-12
-modified: 2026-09-15
+modified: 2026-09-16
 sourceNote: "[[Lucius Aurelian]]"
 wordcount: 867
 ---
@@ -44,9 +44,21 @@ He confronts [[Marcus Hale]]. Marcus is reluctant because Lucius has just demons
 
 Yes. Not the trailing fleet. **Aboard *Astrassil*. Over their heads. Hundreds** of pulse units at 30kt and **dozens** at 5–10 Mt. The ship is not just a machine built to survive repeated nuclear explosions, but built to ride the fury of bottled suns as wind upon its sail to travel between stars. The bottled suns are the engine (Orion + laser-sail boost) and were packed as dual-use civil-engineering charges for a world that was supposed to be empty rock. PAL and sanity checks. No colonial first-contact nuclear doctrine. War delivery is a jury-rigged cargo ejection rack on [[Brünnhild]].
 
-### Small-end yield
+> **Supersession note (2026-09-16):** arsenal presence and Orion dual-use remain. The *drive reveal on the page* is now Constantine's plate/pistons deduction + Marcus confirm, with Lucius fleeing when he grasps they *have* the arsenal; detailed yields/effects that night per § Drive reveal above. See [[Book I Contact]].
 
-*Locked — 2026-09-10.* ~1 kt is not a separate tactical stockpile. It is a 30 kt pulse charge with boosting removed and implosion symmetry deliberately mistimed to cut compression — discussed earlier as a tactical-deployment concept. [[Jack Harlan]] gives ground-effect numbers for that *small* end only. Lucius or Marcus scales to the 30 kt and the 5–10 Mt charges. Jack does not walk them through boosting or symmetry. “Quarter mile inside the fireball” attaches to the megaton magazine, not the 30 kt units.
+### Drive reveal and yield brief (locked — 2026-09-10; path updated — 2026-09-16)
+
+Source: [[Book I — Structure Draft]] §23 · [[Book I Contact#The drive stays hidden from the reader (locked — 2026-09-16)|Book I Contact § The drive stays hidden]].
+
+*Setting:* at [[Lucius Aurelian]]'s estate. [[Marcus Hale]] uses the AR glasses to build a **virtual home cinema** for Lucius and Constantine.
+
+**Supersedes** colonists *telling* the drive as a narrated step 7, and the older "Jack small-end only; Lucius/Marcus scales" split.
+
+- Propulsion stays **hidden from the reader** until this night. Fair-play exterior clue earlier: thick flat plate on stilts (Orion pusher plate).
+- After Bravo: Constantine, past gibbering terror, **realises what the plate and pistons are for**. At the end of Lucius's MAD horror, **Constantine quietly asks whether his guess is correct; Marcus confirms.**
+- **What breaks Lucius:** learning they **actually have** a nuclear arsenal (not just abstract MAD). He **flees the room in a cold sweat**.
+- **Later that night:** Lucius returns asking for details. **Constantine tells him the yields** (he stayed for the propulsion lesson). **[[Jack Harlan]]** describes practical effects including the minimum modified warhead and gives **ground effects for all three** (~1 kt modified, 30 kt, 5–10 Mt). “Quarter mile inside the fireball” with the thermonuclear charges. Delivery on [[Brünnhild]], sanity checks, PAL. Dawn of how unprepared the pioneers were. Lucius **laughs hysterically, almost brokenly**, at 10 Mt civil-engineering charges meant for a lifeless world.
+- ~1 kt remains a modified 30 kt pulse charge (boosting removed; symmetry mistimed) — not a separate stockpile. Jack does not walk them through boosting or symmetry mechanics (TO CONFIRM retain).
 
 The keys to humanity's destruction are the keys to the stars — literal engineering. They cannot jettison the magazine as theater. It is propulsion and a shovel.
 

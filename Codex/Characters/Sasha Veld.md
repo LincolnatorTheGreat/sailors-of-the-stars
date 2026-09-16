@@ -8,7 +8,7 @@ aliases:
 nickname: Sasha, Veld
 tagline: occupation
 occupation: Engineer / Mechanic / Tinkerer / Bladesmith
-role: Away Team primary engineer; eventual romantic interest and wife of Constantine
+role: Away Team primary engineer; eventual romantic interest and wife of Constantine (engaged end of Book I; wedding TO CONFIRM)
 image: StoryLine/Sailors of the Stars/Images/sasha_veld.jpg
 gallery:
 - path: StoryLine/Sailors of the Stars/Images/sasha_veld.jpg
@@ -24,9 +24,9 @@ formativeMemories: Relatively poor Martian orphan obsessed with blacksmithing/in
 accomplishments: YouTube historical blacksmithing and DIY machine tools; capstone industrial CNC from first principles (rocks and hands); shortlisted for pioneer mission because she personally built an industrial base from almost nothing.
 startingPoint: Techno-Puritan convert, young and still unmatched when the pioneer ship launched; expected to enter the marriage market when main colony ships arrived.
 goal: Teach and build — climbing the ladder of mechanical precision; later, a people rather than an audience.
-expectedChange: Mentor → admirer → wife of Constantine over ~2 years after his conversion; he lands a hero-consort role. Pride lesson is why she can teach him without being worshipped.
+expectedChange: Mentor → admirer over ~2 years; fiancée at end of Book I after his late conversion (RULED 2026-09-16); wedding TO CONFIRM; he lands a hero-consort role. Pride lesson is why she can teach him without being worshipped.
 created: 2026-09-12
-modified: '2026-09-15'
+modified: 2026-09-16
 tags:
 - sailors-of-the-stars/Arc/Constantine
 - sailors-of-the-stars/Book/Endgame
@@ -51,7 +51,7 @@ She is a **Techno-Puritan convert**, young and still unmatched when the pioneer 
 ## Character Arc
 - **Pride → humiliation → conversion:** She succumbs to well-earned pride before twenty; after poorly considered words to a collaborator, she recognizes she was being a dick and that hogging credit was sabotaging the project. She makes public apologies that are personally humiliating but restore her image. One of those collaborators introduces her to [[Techno-Puritanism]]; she converts.
 - **The pioneer mission:** Shortlisted because she personally built an industrial base from almost nothing — the exact pioneer problem. The pride lesson is load-bearing: it is why this convert stayed unmatched and hungry for a people, not an audience, and why she can teach Constantine without being worshipped.
-- **Mentor → admirer → wife:** She begins as the cool big-sister teaching [[Constantine Aurelian]] engineering and swords; over ~2 years she comes to admire the man he becomes; romance develops; marriage is in-faith after his conversion → he lands a hero-consort role.
+- **Mentor → admirer → fiancée (Book I end):** She begins as the cool big-sister teaching [[Constantine Aurelian]] engineering and swords; over ~2 years she comes to admire the man he becomes; romance develops; he converts **late in Book I** and proposes; she accepts (RULED 2026-09-16). Match is in-faith → he lands a hero-consort role. **Wedding TO CONFIRM** (presumably after Book I). Supersedes any implication that they marry inside Book I.
 
 ## Origin (locked — 2026-09-06)
 Relatively poor Martian orphan. As a child she saw a documentary on blacksmithing and the industrial revolution and became obsessed with the history of craftsmanship. She taught herself to pull metal out of rock in bloomeries and to forge it, with AI help and almost no money.
@@ -78,6 +78,38 @@ The youth pride above (fame, hogging credit) is resolved — that is what the co
 ### The Jericho demonstration
 
 *Locked — 2026-09-12.* Book I, once local smiths have engaged with real precision metrology (after [[01-11 Metrology Before Machines]]) and helped hand-build the parts themselves. Full scene → [[01-16 The Jericho Demonstration]].
+
+
+## Book I war kit — armour, watches, industrial rule, Constantine's kit (locked — 2026-09-16)
+
+Source: [[Book I — Structure Draft]] §8 / §10 / §14.
+
+### Armour CAD
+Modern CAD makes adjustable full-body plate that does not need to be bespoke. She gives local smiths the blueprints for each plate to hammer out. Payoff of [[01-11 Metrology Before Machines]].
+
+### Industrial rule (clarified)
+Modern technology is not forbidden. The rule is that the *number of modern precision-manufactured parts is limited in scale*. Pipe fittings, precise nozzles, reactor catalysts into local chambers, and a few bushings for basalt-fibre drawing are valid.
+
+### Watches
+Local, made by master smiths under her teaching and by Sasha herself; mechanical horology is one of her interests within precision-manufacturing history. A few springs in modern optimised spring alloys. **Massive future naval implications.** Officer radios + these watches are the more important C2 upgrade for Constantine's legion.
+
+### Constantine's kit
+- A **minimap inside his visor** with superhuman AI-assisted battlefield awareness.
+- A suit of armour **personally forged for him by Sasha**.
+- A **sword and a halberd** she trained him with.
+- He is a monster with them, but mostly uses the **billhook to capture men and pull shields down**.
+
+### Mail machine
+Chainmail-making machine using an **electric spot welder**; waterwheel-powered; local smiths build it after months of work. Surplus **galvanised** mail sold cheaply in Lucius's lands. See [[Book I]] § The mail machine.
+
+### V-1 / fury / wall-busters
+- Weapons are **catharsis** when she or people she cares about are genuinely threatened; she builds spectacular destructive power. Everyday frustration is milder (dojo/VR).
+- **She was never going to launch** without approval. Her rage-built **pulse-detonation-engine V-1 analogue** (remote video + control) becomes the scalpel Jack flies. **Warhead:** lead-weighted razor-wire mesh. *(Supersedes "drone pre-empts unauthorized Sasha launch.")*
+- **Horn of Jacob:** sideways self-propelled bunker-buster inversion; **wire-guided (MCLOS)**. Prototype **after** Jericho. Engineering vehicles with dozer blades build the capital **mole** in hours.
+- First locally produced armoured vehicles: high-pressure **water cannons** / **flamethrowers** for the mercy battle.
+- At Jericho: poisoned arrow from the treeline; [[Vespera]] warns; she **deflects with the "bollocks" dagger**; assassin escapes.
+
+Future reversal: the grave military threat neighbouring nations must not provoke is the **empress**, not the emperor.
 
 ## Book I forest (locked — 2026-09-11)
 
@@ -115,7 +147,7 @@ By the square she and Constantine (and Daisy and Vespera) are beloved public fig
 - Smaller pieces include a celestial dagger (crescent moon + Milky Way) and a vulgar “bollocks” dagger with swordfighting-penises pattern and bulbous mushroom profile.
 
 ## Relationships
-- **[[Constantine Aurelian]]**: mentor → wife after conversion. [[Daisy]] ships them.
+- **[[Constantine Aurelian]]**: mentor → fiancée at Book I end after his late conversion (wedding TO CONFIRM). [[Daisy]] ships them.
 - **[[Vespera]]**: local AR agent; arrow overlay; the personality-surgery refusal.
 - Works closely with the rest of the [[Away Team]].
 
@@ -123,7 +155,7 @@ By the square she and Constantine (and Daisy and Vespera) are beloved public fig
 **[[Vespera]]** – Female vampire bat with comically dramatic chuunibyou (Megumin-like) personality. Enormous floppy wizard hat.
 
 ## Notes
-Sasha is one of the most immediately alien-looking members of the crew to local eyes. Inside the crew the later marriage is not a doctrinal scandal: she was already in the faith, and he converts.
+Sasha is one of the most immediately alien-looking members of the crew to local eyes. Inside the crew the later marriage is not a doctrinal scandal: she was already in the faith, and he converts (late Book I; wedding timing TO CONFIRM).
 
 Her civilization treated a rocks-to-CNC bootstrap as a YouTube hobby. That is the fact Lucius has to live with after he understands the three-plate method.
 

@@ -19,12 +19,12 @@ strengths: "Absorbs fieldcraft from Jack, swordsmanship and engineering from Sas
 flaws: "Impostor syndrome that makes him distrust his own correct perception. Later pride-trap: mistaking seeing clearly for being personally, singularly necessary — believing himself the keystone between the universe and eternal horror."
 belief: "Story's moral center: compared to away-team mentors, consistently has the best sense of what is right — not cleverest, not most pragmatic. As confidence grows he pushes back when pragmatic and right diverge."
 misbelief: Told he was unworthy as a child and believed it. Court Spymaster ordered tutors to call him inadequate and forced Felix, under threat of death, to berate him as a failure — the most credible source for the lie.
-formativeMemories: "Childhood: tutors replaced and told the old ones left because he wasn't good enough; father forced to berate him. Mechanism on page one: notices a book that was not in the library yesterday and talks himself out of trusting his own correct perception. Relentless self-study in the imperial library."
+formativeMemories: "Age 11–12 birthday party: replicates Lucius's lightning-bolt spell after seeing it once; Felix, under spymaster coercion, berates him and bans him from magic — first and only time father was angry with him. Tutors replaced and told the old ones left because he wasn't good enough. Mechanism on page one: notices a book that was not in the library yesterday and talks himself out of trusting his own correct perception. Relentless self-study in the imperial library. Defibrillator later: no visible arc — does not recognise it as lightning until explained."
 startingPoint: On the run after being discovered with Scripture; hidden brilliance the court failed to finish smothering.
 goal: "To be worthy — later declared publicly: to become the archetype every future brave, wise, and great leader and hero will be cut from."
-expectedChange: "Hidden brilliance → sanctuary → conversion → marriage in-faith to Sasha → abdication coda → restorer who still asks if he is worthy → the Inversion speech → fall after Narcissah's forgive-then-laugh scheme and Apotheosis (A10/A11: believes he forgave too late) → rise OPEN (Felix answer superseded; replacement OPEN) → epilogue: son takes the podium against the Satyr's daughter in the Apotheosis-vs-tracts replacement debate (A12)."
+expectedChange: "Hidden brilliance → sanctuary → conversion late Book I → proposal/acceptance with Sasha (end of Book I; wedding TO CONFIRM) → abdication coda / Crown of Thorns / Faustina mask-off order per RULED 2026-09-16 → restorer who still asks if he is worthy → the Inversion speech → fall after Narcissah's forgive-then-laugh scheme and Apotheosis (A10/A11: believes he forgave too late) → rise OPEN (Felix answer superseded; replacement OPEN) → epilogue: son takes the podium against the Satyr's daughter in the Apotheosis-vs-tracts replacement debate (A12)."
 created: 2026-09-12
-modified: '2026-09-15'
+modified: 2026-09-16
 tags:
 - sailors-of-the-stars/Arc/Constantine
 - sailors-of-the-stars/Book/Endgame
@@ -225,23 +225,66 @@ Constantine himself is not an open convert at story start.
 
 Moved to scene → [[01-01 The Tutor's Proof]]
 
-## Book I closer (locked — 2026-09-11)
+
+## Book I war — mercy battle kit and Jack's lesson (locked — 2026-09-16)
+
+Source: [[Book I — Structure Draft]] §8 / §10 / §16.
+
+- Commands **[[Lucius Aurelian]]'s personal legion** in the mercy battle: full-body steel plate (transparent visors), basalt-fibre-reinforced plywood shields with transparent eye windows.
+- **Kit from [[Sasha Veld]]:** minimap in visor (AI-assisted awareness); armour she personally forged; sword and halberd she trained him with; mostly uses the **billhook to capture men and pull shields down**.
+- **Jack's "shoot the baby" lesson** (pre-ultimatum planning): he sees the logic, and **hates that it is correct**.
+- **Last beat:** Book I ends with him finally asking Lucius to **teach him magic**.
+
+### Movement One POV (pointer)
+Constantine POV from the room assassination attempt through the rescue; interludes and Heaven/colonist flashback rules on [[Book I Contact#Movement One POV structure (locked — 2026-09-16)|Book I Contact § Movement One POV]].
+
+## Book I closer (locked — 2026-09-11; end-order RULED — 2026-09-16)
 
 Moved to scene → [[01-21 Book I Closer — Abdication]]
 
-## Conversion (locked — 2026-09-06)
-He **does convert** later. The path is not a sudden altar call. He sees what the colonists can build, they save his life and [[Ruth the Maid]], they restore him, and they make it possible to reform the Capital State and reunify the successor states after millennia of pointless war. He is already the kind of person Techno-Puritan endogamy is built to recruit: morally serious, already reading Scripture, then shown a working civilization whose *why* matches the tracts. After conversion the marriage to [[Sasha Veld]] is in-faith, not unequally yoked. Full rule: [[Techno-Puritanism]] §5.4.
+End-of-Book-I order after abdication (RULED): Lucius’s anti-slavery declaration (placement confirmed elsewhere) → **proposal → acceptance → Faustina tears exit** → [[01-24 The Crown of Thorns]] → Faustina’s reveal. He is not in Faustina’s chambers for the mask-off.
+
+## Conversion (locked — 2026-09-06; timing/engagement RULED — 2026-09-16)
+
+He **does convert** — **late in Book I** (RULED 2026-09-16). Supersedes any earlier implication that conversion or marriage is mid-book or that the wedding closes Book I.
+
+The path is not a sudden altar call. He sees what the colonists can build, they save his life and [[Ruth the Maid]], they restore him, and they make it possible to reform the Capital State and reunify the successor states after millennia of pointless war. He is already the kind of person Techno-Puritan endogamy is built to recruit: morally serious, already reading Scripture, then shown a working civilization whose *why* matches the tracts. Full rule: [[Techno-Puritanism]] §5.4.
+
+**Engagement — RULED (2026-09-16):** At the very end of Book I he asks [[Sasha Veld]] to marry him and she agrees. Order: **proposal → acceptance → Faustina leaves in tears → [[01-24 The Crown of Thorns]] → Faustina’s reveal** ([[01-22 Faustina's Mask Off]]). The engagement is the direct trigger for Faustina’s “blacksmith barbarian… supposed to be Empress” rant. After conversion the match is in-faith, not unequally yoked.
+
+- **Wedding:** presumably after Book I — **TO CONFIRM**. Do not lock a Book I wedding.
+- **Open:** is the conversion *public* before the abdication? (A Christian heir taking the throne is the ancestor’s civil-war trigger.)
 
 ## Court Politics & Childhood (Locked)
 In the Capital State the Aurelian emperor is largely a **figurehead**. Courtiers and servants raise heirs to be indolent, uninterested, and incapable of rule so that real power stays with the court.
 
 Constantine is the exception the court failed to finish smothering:
-- As a young child at a birthday party, he impressed his paternal uncle [[Lucius Aurelian]] with intelligence and curiosity.
+- At age **11–12** (locked — 2026-09-16), at a birthday party, he impressed his paternal uncle [[Lucius Aurelian]] with intelligence and curiosity — and cast the lightning-bolt spell after seeing it once (see § The Performance — lightning berating).
 - Lucius left his country seat to tutor him personally in the capital.
 - Courtiers repeatedly blocked the tutorship with “accidental” scheduling conflicts and interruptions.
 - Once the court recognized how bright he was, they replaced his tutors and told him the old ones had left because he wasn't good enough. Deliberate: they wanted the failure to feel like his.
 - Relentless self-study in the imperial library. Several languages by comparing translations. Mechanics and mathematics demonstrated to tutors who were quietly terrified.
 - Lucius returned to his estates in frustration. Constantine kept fond memories of a wise, fatherly uncle — which is why he flees toward those lands.
+
+## The Performance — lightning berating (locked — 2026-09-16)
+
+**Trigger for the berating** (see [[01-05 The Performance]]; [[Felix Aurelian]] § The Performance berating trigger):
+
+1. At the birthday party, [[Lucius Aurelian]] shows Constantine the lightning-bolt spell. It is feared not for wounds but because it often **stops the heart** with little visible damage.
+2. After seeing it **once**, Constantine replicates it and casts it to impress his tutor. His geometry genius makes that possible — Platonic magic is nested 3-D visualization.
+3. Under the [[Court Spymaster]]'s coercion, [[Felix Aurelian]] berates him for being suicidally careless with such a dangerous spell and **bans him from magic** until he learns responsibility.
+4. To Constantine, this is the first and only time his father was ever angry with him.
+
+**Ages (locked — 2026-09-16):** the birthday party happens when Constantine is **11–12**. *(Supersedes any "young child" framing that implied a toddler-age cast.)*
+
+**Payoff chain (locked — 2026-09-16):**
+- In Taillights, lightning restarts [[Ruth the Maid]]'s stopped heart (see [[Book I Contact]] § Ruth's pulse).
+- Later he learns a defibrillator is a controlled lightning-pulse generator and connects it to the spell's danger.
+- **Defibrillation shows no visible arc.** He does **not** recognise it as lightning until someone explains it later. The [[Book I Contact]] "no category" line stands as written.
+- At the manor he could demonstrate the spell and will not, because he refuses to be that careless again. That is why [[Lucius Aurelian]] is the one who shows the crew ([[01-12 The Courtyard Bolt]]).
+- Result: a trauma-fueled fear of miscasting dangerous magic. He must overcome it to become the great war mage he has the talent to be.
+
+**The tutor who saw the cast** stays unnamed and appears only in the abstract, inside Felix's berating. Do not invent a name (see [[Appendix A]]).
 
 ## Pre-bat humiliation (locked — 2026-09-11)
 
@@ -257,7 +300,7 @@ Moved to scene → [[05-44 Pre-bat — Constantine]]
 - Currently underfed and weathered from being on the run; aristocratic bone structure and posture remain
 
 ## Character Arc
-- Hidden brilliance → tutor siege → book that was not there → two flights → hand on Ruth's pulse → sanctuary → Sasha over ~2 years → conversion → marriage in-faith at ~19 → abdication coda → restorer who still asks if he is worthy → election audience and the head that goes back on → the square almost takes the answer away.
+- Hidden brilliance → tutor siege → book that was not there → two flights → hand on Ruth's pulse → sanctuary → Sasha over ~2 years → **conversion late Book I** → **proposal/acceptance at Book I end** (wedding **TO CONFIRM**) → abdication / Crown of Thorns / Faustina mask-off (RULED order) → restorer who still asks if he is worthy → election audience and the head that goes back on → the square almost takes the answer away.
 - **Forgiveness and Apotheosis (locked — 2026-09-15, A10/A11; scheme — 2026-09-16):** [[Narcissah]]'s foulest scheme (forgive-to-save-the-world, then laugh); he goes to forgive; she sees herself in his eyes and actually repents; arrives as she spins, flashes holy light, and turns to ash; fall = believes he forgave too late and midwifed [[The Apotheosis of Bliss]]. Inscribed copy as repenting older sister — the one book he cannot read. How he rises after: OPEN (Felix answer superseded).
 - **Epilogue (locked — 2026-09-15, A12; opponent locked — 2026-09-16):** replacement debate (Apotheosis vs Techno-Puritan tracts, not a ban); [[The Satyr]]'s daughter argues for overwrite; he cannot go; unnamed son takes the podium. Distinct from the Herald open-court ban / Tutor's Proof mirror arc.
 
@@ -276,7 +319,7 @@ Moved to scene → [[05-44 Pre-bat — Constantine]]
 - **[[Ruth the Maid]]**: Wet nurse and lifelong caregiver; she loves him as a son and nearly died saving him. Pulse habit. Member of the Christian [[Aurelian Secret Society]].
 - **[[Lucius Aurelian]]**: Paternal uncle. Destination of the flight. First person to tell him, on arrival at the manor, that he was worthy of tutelage and that the spymaster had robbed him of it — true, and not enough to kill the wound on its own. Much later, the one who tells him he has completed the philosophical argument from [[01-10 Two Catches Only]], and that the student has finally surpassed the teacher.
 - **[[Court Spymaster]]**: Executes him personally, at the end of Book I, with a thermal-expansion crown of thorns built from materials science learned from the colonists. See [[01-24 The Crown of Thorns]].
-- **[[Sasha Veld]]**: Mentor → wife after conversion. Impromptu beheading after the election audience. Faustina's "blacksmith barbarian from the sky."
+- **[[Sasha Veld]]**: Mentor → fiancée at end of Book I after late conversion (RULED 2026-09-16); wedding **TO CONFIRM**. Impromptu beheading after the election audience. Faustina's "blacksmith barbarian from the sky."
 - **[[Daisy]]**: AR agent. Aggressive shipper. The voice that IDs Narcissah at the labor-firm audience.
 - **[[Narcissah]]**: Received at court. Almost claimed as family (leave that beat alone — Public Square / almost-claimed material unchanged). The voice that later tells him winning was the apocalypse and that the shield is his mother. **Locked 2026-09-15 (A10/A11; scheme — 2026-09-16):** square-born scheme — extract his world-saving forgiveness then laugh in his face; when he forgives she sees herself in his eyes and actually repents (not an act); she dies in holy light as he arrives. Signs the inscribed [[The Apotheosis of Bliss]] as his **repenting older sister**. See § The fall answered, § The inscribed copy.
 - **[[Away Team]]**: Rescued him and saved the Maid.
