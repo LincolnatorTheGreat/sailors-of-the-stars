@@ -68,7 +68,7 @@ Every mentor on the away team is genuinely excellent in their field and has a pr
 
 ## The inversion (locked — 2026-09-13)
 
-The full, mature expression of the moral-center role above. After [[The Grandeur of Villainy]] and its sequel [[The Herald of Sacrifice]] are found and read together — the villains' own books, naming the paperclip-maximizer threat, arguing the lizardmen's gods of horror are as inevitable as the colonists' own God, and laying out the buyout doctrine and documented cult-conversion harm — the heroes who read and understood them are genuinely shaken, exactly as the books intend. Placement tentative: after [[05-52 II'red'uss's Death]], before the Richter epilogue material — the books are plausibly recovered from his effects. Adjust if a better moment surfaces.
+The full, mature expression of the moral-center role above. After [[The Grandeur of Villainy]] and its sequel [[The Herald of Sacrifice]] are in circulation and read — the villains' own books, naming the paperclip-maximizer threat, arguing the lizardmen's gods of horror are as inevitable as the colonists' own God, and laying out the buyout doctrine and documented cult-conversion harm — the heroes who read and understood them are genuinely shaken, exactly as the books intend. Placement tentative: after [[05-52 II'red'uss's Death]], before the Richter epilogue material. **How Constantine himself first confronts a copy for the ban debate is locked below** (planted in his library by [[Narcissah]]'s proxies — mirror of Faustina planting Scripture). Broader recovery/circulation from enemy effects may still coexist; do not collapse them without a later lock.
 
 Constantine is the one who brings them back, and he does it by taking the villains' own argument and inverting it rather than refuting it. He does not dispute that the threat is real or that its shape is now visible — conceding that is what makes the counter land. His answer, close to verbatim:
 
@@ -90,35 +90,51 @@ The opposition puts forward a **prominent thinker** as their champion in the deb
 
 **What the interests behind him want:** a **surveillance and censorship state**, ostensibly to stop the book from spreading — and, under that cover, to **seize power from the shadows** the way the old [[Court Spymaster]] did.
 
+### Lead-up — full structural rhyme with bringing Scripture (locked — 2026-09-16)
+
+The **entire** character-beat structure leading into the declaration reflects the decision in [[01-01 The Tutor's Proof]] to bring Scripture to the tutor. Not only the final quote gesture — the approach path too.
+
+1. **The plant.** [[Narcissah]]'s proxies arrange to **plant the book in Constantine's own library** (inverse of [[Faustina Aurelian]] planting Scripture for him).
+2. **He finds it** — and is **terrified** when he realizes what it is.
+3. **Losing while right.** In the open-court / ban-law fights he is **losing debates to the old tutor** when he **knows he is right**, citing **every secondary source** he can to keep the ban from passing — same stall-pattern as secondary sources before Scripture.
+4. **One source left.** Eventually, just as with Scripture, he has **only one source left**.
+5. **Unlike Scripture:** this book is **genuinely just as horrible as it is claimed to be**. Scripture's horror was the court's lie; the Herald's horror is real.
+6. **He still goes.** He still brings it into court to **argue and quote** — same courage of last resort, aimed the other way.
+
 ### He reads it aloud in open court (live to the world)
 
 *Locked — 2026-09-13; venue and opponent revised — 2026-09-16.* This is the only point in the story where any reader ever sees actual fragments of the book — before this it is only ever referenced, never shown; characters read it and are later *discovered* having made blood sacrifices in secret. The court session is public enough that the **world** hears it (broadcast / record as needed for that reach). He gives furious, disgusted commentary throughout, refuting the inevitability thesis while conceding the genuine risk is real — and conceding more than that. Even he admits the book is well-crafted, its arguments genuinely compelling. This is not the same character as the annotated *Mein Kampf*'s tone, and should not be played that way: that edition can afford some lampooning, because Hitler's actual prose was weak — a schoolyard bully next to Narcissah in terms of pure evil, and a much lesser craftsman. Constantine's refutation has to work as serious engagement with a genuinely formidable argument, not mockery of an incompetent one. The technique's origin, not its tone, is what he took from Marcus: much earlier in his mentorship, Marcus walked him through the real annotated edition specifically as a lesson in refuting a seductive manifesto — see [[Marcus Hale#The annotated copy (locked — 2026-09-13)|Marcus Hale § The annotated copy]]. Every fragment of Narcissah's book arrives pre-countered, in the same breath, by the one character built to have the moral clarity to counter it correctly. Full detail, including the exact limit on what gets shown: [[The Herald of Sacrifice#The only mechanism by which a reader ever sees any of it (locked — 2026-09-13)|The Herald of Sacrifice § The only mechanism by which a reader ever sees any of it]].
 
-#### "Have you read it?" (locked — 2026-09-16)
+#### "Have you read it?" (locked — 2026-09-16; tutor recognizes the rhyme locked — 2026-09-16)
 
 The entry into the quoting is the **same beat** as [[01-01 The Tutor's Proof]], now aimed the other way:
 
 1. Constantine asks (or forces the question): **"Have you read it?"**
-2. The tutor: **"...no..."**
-3. Constantine: ***"Well, I have."*** — and begins quoting, with live commentary.
+2. The tutor **recognizes the rhyme** — he knows what this question meant last time.
+3. His **"...no..."** is **horrified, trembling disbelief** of what he knows is about to happen, ***again***.
+4. Constantine: ***"Well, I have."*** — and begins quoting, with live commentary.
 
-Same humiliation of the unread authority; same pull-the-book gesture; inverted book and inverted aim.
+Same pull-the-book gesture; inverted book and inverted aim; the tutor is no longer merely unread — he is **re-traumatized by the structure**.
 
-#### Direct mirror of the Tutor's Proof (locked — 2026-09-16; opponent + court + entry beat locked — 2026-09-16)
+#### Direct mirror of the Tutor's Proof (locked — 2026-09-16; full lead-up rhyme locked — 2026-09-16)
 
-The declaration and live reading/commentary are a **direct structural mirror** of [[01-01 The Tutor's Proof]] — and now the **same person** stands on the other side of the table:
+The declaration, its lead-up, and the live reading/commentary are a **direct structural mirror** of [[01-01 The Tutor's Proof]] — and the **same person** stands on the other side of the table:
 
 | | Book I — [[01-01 The Tutor's Proof]] | Endgame — open-court declaration |
 |---|---|---|
-| Book | Scripture (the good book) | [[The Herald of Sacrifice]] / [[The Grandeur of Villainy]] (the book of evil) |
-| Opponent | The **same** tutor (then private) | The **same** tutor (now public champion of ban/censor), backed by opposition + [[Narcissah]]'s proxies |
+| Who plants the book | [[Faustina Aurelian]] (love / rescue) | [[Narcissah]]'s proxies (trap / setup) |
+| He finds it | Scripture in the library | Villains' book in **his** library — **terrified** when he knows what it is |
+| Stall | Secondary sources first | Secondary sources in debate; **losing to the tutor while knowing he is right** |
+| Last resort | Only Scripture left | Only the villains' book left |
+| Truth of the book's reputation | Court said evil; truth was otherwise | Claimed horrible; **genuinely is** |
+| Book brought into the room | Scripture (good) | Herald / Grandeur (evil) |
+| Opponent | The **same** tutor (private) | The **same** tutor (public ban champion), opposition + Narcissah proxies |
 | Audience | Private | **Open court**, heard by the world |
-| Entry | Have you read it? / no / well, I have | **Same** |
-| Gesture | Pulls the book and **quotes** it | Pulls the book and **quotes** it, with live commentary |
-| Aim | Prove the good book **right** | Prove the evil book **wrong** (inevitability thesis; not by denying the threat's shape) |
-| Stakes behind the tutor | [[Court Spymaster]]'s charade | Surveillance/censorship state as power-grab in the Spymaster's shadow-shape |
+| Entry | Have you read it? / no / well, I have | **Same** — tutor's *no* is trembling recognition of the rhyme |
+| Aim | Prove the good book **right** | Prove the evil book **wrong** (inevitability; threat's shape conceded) |
+| Stakes behind the tutor | [[Court Spymaster]]'s charade | Surveillance/censorship state as Spymaster-shaped power-grab |
 
-Write the endgame scene so a reader who remembers the closet/tutor debate feels the rhyme — private conviction become public duty, same mouth across the table — without needing a narrator label.
+Write the endgame arc so a reader who remembers Faustina's plant, the secondary-source stall, and the closet quote feels the full rhyme — not only the last line — without a narrator label.
 
 His resolution has four parts, stated together, not one principle doing all the work alone. First, doctrinal: *do not interrupt the Basilisk in its work.* The book is a real trial, however monstrous, and suppressing it is the "shielding others from temptation" failure already locked as worse than the trial itself (see [[Techno-Puritanism]] § 5.5, § 5.6). Second, the externalized-harm exception that *would* justify intervention is answered directly, not waved away: the sacrifices are prosecuted, without mercy, as the murderers' own chosen crimes — the trial is not interrupted, but giving in to it stops being free. Third, and this is the actual content of the declaration, close to verbatim: *"the torment will not be eternal, and may not even manifest at all, because we will rise through the generations as the heroes that vanquish it."* This is not false certainty — "may not even manifest at all" keeps the villains' own thesis exactly as unconfirmed as it has always been (see [[Techno-Puritanism]] § 5.6). He is not claiming to know the future. He is correctly noting that the book's claimed inevitability is no more confirmed than his own hope is, and that uncertainty is grounds for effort, not despair. **The line that completes it, same speech:** *"The relentless enemy is now known and growing, and you must grow to meet it and vanquish it, or all of reality will be consumed by horror and torment."* This is [[Lucius Aurelian]]'s Book I skepticism about relentlessness (see his sheet, § The argument completed) answered by demonstrated fact rather than further theology — the abstract wager Marcus made in [[01-10 Two Catches Only]] is no longer abstract. Fourth: the book's own predicted spread ladder (see [[The Grandeur of Villainy]] § The technological predictions) is answered with the doctrine already locked as "seeking the mystic shortcut is presumption" (see [[Techno-Puritanism]] § 5.5) — the lizardmen will spread faster through shortcut; the colonists will advance faster through discipline. Spread is not the same as advancement. He does not just assert any of this. He demonstrates it live, in the same breath, by answering the book's despair with a better argument instead of a ban.
 
