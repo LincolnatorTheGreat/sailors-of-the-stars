@@ -22,9 +22,9 @@ misbelief: Told he was unworthy as a child and believed it. Court Spymaster orde
 formativeMemories: "Childhood: tutors replaced and told the old ones left because he wasn't good enough; father forced to berate him. Mechanism on page one: notices a book that was not in the library yesterday and talks himself out of trusting his own correct perception. Relentless self-study in the imperial library."
 startingPoint: On the run after being discovered with Scripture; hidden brilliance the court failed to finish smothering.
 goal: "To be worthy — later declared publicly: to become the archetype every future brave, wise, and great leader and hero will be cut from."
-expectedChange: "Hidden brilliance → sanctuary → conversion → marriage in-faith to Sasha → abdication coda → restorer who still asks if he is worthy → the Inversion speech → fall and rise after the Holy Light ordeal (Felix reaches him: the archetype includes falling and getting back up)."
+expectedChange: "Hidden brilliance → sanctuary → conversion → marriage in-faith to Sasha → abdication coda → restorer who still asks if he is worthy → the Inversion speech → fall after deliberate betrayal and Apotheosis (A10/A11: believes he forgave too late) → rise OPEN (Felix answer superseded; replacement OPEN) → epilogue: son takes the podium in the Apotheosis-vs-tracts replacement debate (A12)."
 created: 2026-09-12
-modified: '2026-09-16'
+modified: '2026-09-15'
 tags:
 - sailors-of-the-stars/Arc/Constantine
 - sailors-of-the-stars/Book/Endgame
@@ -158,19 +158,51 @@ That better idea is his own ambition, declared publicly for the first time: to b
 
 [[Narcissah]] sees exactly what she has always wanted in him: a genuinely worthy rival to scheme against, not a performance of one. She agrees, honestly, that he is worthy — and is delighted by it precisely because it's real, the same aesthetic that made her father fascinated by [[Marcus Aurelian]] rather than bored by another broken captive. That genuine respect is *why* her final monologue targets his worthiness specifically, not incidentally: she does not waste her craft on things that aren't real, and his worthiness is the realest thing in the room. The monologue's actual content is already locked on his Relationships line — she tells him winning was the apocalypse, and that the shield was his mother. That confrontation happens earlier, at the Public Square (see Relationships, below). What follows below is later, and is not a repeat of it.
 
-## The fall answered (locked — 2026-09-13)
+## The fall answered (locked — 2026-09-15)
 
-Full scene: [[05-50 The Holy Light Ordeal]]. Constantine goes to Narcissah to teach her what brotherly, selfless love actually is, fully aware of the risk that this could be her final and worst betrayal of him. **He succeeds.** She understands, genuinely, for the first time in her life — and laughs in real joy, congratulating him on finally defeating his greatest villainous rival, playing their whole relationship's vocabulary straight even inside a real transformation.
+**Supersedes** the 2026-09-13 lock of this section in full. The following are **no longer live canon**: teaching-succeeds; joyful-laugh-misread as betrayal; accidental harm blocking Holy Light; Richter-unflappability self-blame; Felix's two attempts as the answer that reaches him. Do not leave that material as the working fall.
 
-His own wound — told he was unworthy as a child, believed it, every doubt since asking the same question — reads her joy as the deepest possible betrayal: that it was always an act, that she is laughing at him. He collapses, sobbing. She is horrified, explains immediately; he understands, forgives her happily and tearfully, and they laugh about it together. It resolves.
+Full scene: [[05-50 The Holy Light Ordeal]].
 
-Then it doesn't, sideways: the accidental pain he felt in that collapse, however brief and already forgiven, happened inside the same minutes as her actual breakthrough into real selfless love — and that is enough to block her from channeling the Holy Light. Not because the love wasn't real. Because it wasn't unblemished.
+### Holy Light ladder — Constantine's rung (A9 pointer)
 
-He decides he failed. Not the teaching — his own reaction to the misunderstanding. He measures himself against [[Richter]]'s absolute, unfeeling machine calm and concludes that if he had responded the way Richter would have — no collapse, immediate playful correction — she never would have hurt him at all, and the Light would have come clean. He cannot be shown this was her limitation, not his; that holding a human moment of real, understandable pain to an unfeeling machine's standard is itself the mistake, not the collapse it's being measured against.
+Plan lock only (full ladder lives on [[Narcissah]]'s Holy Light ordeal): (1) Father's love — fails; (2) **Constantine's love — fails**; (3) Mother's love — comes an inch from working; (4) replaying happiest moment with mother, "rocking back and forth" line hits — destroyed again. This sheet's fall (A10) is the deliberate-betrayal expression of rung 2 failing — not accidental teaching-harm.
 
-His father reaches him where nothing else does — first almost, then fully. Felix's first attempt: his worth is in the fact that he tried at all, having summoned a bravery no one in history managed before him. Close, not enough. What lands: part of what makes the hero's archetype *whole* is that he falls, and gets back up, having learned. Constantine was incomplete as the archetype he declared himself without this exact failure inside it. If he still wants to be what he said he'd be, standing back up is not optional — it's the next required part of the same vocation. See [[Felix Aurelian#What finally reaches his son (locked — 2026-09-13)|Felix Aurelian § What finally reaches his son]].
+### Deliberate betrayal, then the attempt to forgive (A10)
 
-**The unstated thematic pairing (interpretive addition — confirm or correct):** [[IIreduss|II'red'uss]]'s own ideal of villainy is explicitly static — he "has not bothered changing his torture for over a century," perfection as an unchanging archetype. The hero's archetype, as Felix states it here, is the opposite: defined by falling and rising, not by never falling at all. That contrast may be worth stating as doctrine somewhere more central than a single scene, if it's meant to be load-bearing.
+[[Narcissah]]'s betrayal of Constantine's familial love was **deliberate**, not accidental. Afterward she wanted to repent — she saw her own pain in his eyes. Constantine, even in anguish, sees her dawning horror; with great courage he goes to forgive her. He arrives, sees her spinning briefly, then she flashes holy light and turns to ash.
+
+### His fall
+
+He believes he did not forgive fast enough to prevent [[The Apotheosis of Bliss]]; he believes his cowardice caused the birth of a second cosmic horror. That self-blame is the fall — not accidental teaching-harm, not failure to match [[Richter]]'s machine calm.
+
+### Apotheosis authored by Narcissah (A11 — origin pointer)
+
+After realizing the depths of her evil, she writes [[The Apotheosis of Bliss]] herself as atonement for [[The Herald of Sacrifice]] and [[The Grandeur of Villainy]]. She proposes the opposite of a pain god; films herself in spinning meditation to show even she can be saved; misses the mark on love — the book inadvertently creates and warns of a threat greater than pain maximizers. One spin; the video catches her glowing with holy light and turning to ash. Constantine is in the footage; the later cult connects his forgiveness of the most horrific betrayal to the blessing of bliss, and cites willingness to forgive again as improving everyone around you. Detail on the inscribed copy and what he can/cannot read: § The inscribed copy below. Full research lock: [[The Apotheosis of Bliss]].
+
+### What reaches him after — OPEN
+
+[[Felix Aurelian]]'s former two-attempt answer (worth-in-trying; archetype includes falling and rising) is **superseded** with this fall rewrite. **Replacement how Felix (or anyone) finally reaches Constantine after this fall: OPEN.** Do not reinstate the 2026-09-13 Felix-two-attempts content as live canon. See [[Felix Aurelian#What finally reaches his son|Felix Aurelian § What finally reaches his son]].
+
+### Interpretive note (was: II'red'uss static ideal vs falling/rising)
+
+*Supersedes dependency on the 2026-09-13 Felix answer.* The earlier pairing (II'red'uss's static villainy ideal vs the hero-archetype defined by falling and rising) depended on Felix's superseded "get back up" lock. **Do not treat that pairing as load-bearing from the old fall.** Whether a related contrast remains doctrine is **OPEN** pending the replacement answer above (confirm or correct).
+
+## The inscribed copy (locked — 2026-09-15)
+
+From A11. [[Narcissah]] leaves Constantine an **inscribed copy** of [[The Apotheosis of Bliss]], signed as his **repenting older sister**, in his chambers, with a will dedicating the book to the public domain. He reads the inscription on the cover. It is the **one book he cannot read**.
+
+Distinct from the Herald / Grandeur open-court ban material above (§ The inversion / Tutor's Proof mirror): that arc is about banning or censoring the pain-god tracts. This inscribed copy belongs to the Apotheosis aftermath and the epilogue replacement debate (§ below) — do not collapse the two.
+
+## Epilogue — the replacement debate (locked — 2026-09-15)
+
+**A12 — EPISODE replacement debate. Keep distinct from the Herald ban / Tutor's Proof mirror locks above.** Those remain for the Herald ban arc unless separately superseded; this section is **not** a ban debate.
+
+- The debate is **not** about banning. It is about whether [[The Apotheosis of Bliss]] should **replace** Techno-Puritan tracts.
+- Bliss worshippers = omnipotent moral busybodies.
+- Constantine **cannot** debate it (cannot read the book; see § The inscribed copy).
+- His son (**unnamed** — never invent a name) takes the inscribed copy; asks *"Have you read it?"* Constantine: *"...no..."* Son: *"Don't worry about it, I got this, dad."* — **not** derisive *"well I have"*; learned from the best; goes to the podium in his father's place.
+- Theme: intergenerational improvement; greatest hero surpassed by the next generation.
 
 ## Lineage (Locked)
 Constantine is a **direct descendant** of the official, **legitimate heir** of the last great emperor — the man who publicly converted to Christianity after reading Scripture following his father’s death. That conversion, and the empire’s violent opposition to it, caused the civil war that shattered the old empire.
@@ -216,6 +248,8 @@ Moved to scene → [[05-44 Pre-bat — Constantine]]
 
 ## Character Arc
 - Hidden brilliance → tutor siege → book that was not there → two flights → hand on Ruth's pulse → sanctuary → Sasha over ~2 years → conversion → marriage in-faith at ~19 → abdication coda → restorer who still asks if he is worthy → election audience and the head that goes back on → the square almost takes the answer away.
+- **Forgiveness and Apotheosis (locked — 2026-09-15, A10/A11):** deliberate betrayal by [[Narcissah]]; he goes to forgive; arrives as she spins, flashes holy light, and turns to ash; fall = believes he forgave too late and midwifed [[The Apotheosis of Bliss]]. Inscribed copy as repenting older sister — the one book he cannot read. How he rises after: OPEN (Felix answer superseded).
+- **Epilogue (locked — 2026-09-15, A12):** replacement debate (Apotheosis vs Techno-Puritan tracts, not a ban); he cannot debate; unnamed son takes the podium. Distinct from the Herald open-court ban / Tutor's Proof mirror arc.
 
 ## Personality
 - Intelligent, well-read, morally serious
@@ -234,7 +268,7 @@ Moved to scene → [[05-44 Pre-bat — Constantine]]
 - **[[Court Spymaster]]**: Executes him personally, at the end of Book I, with a thermal-expansion crown of thorns built from materials science learned from the colonists. See [[01-24 The Crown of Thorns]].
 - **[[Sasha Veld]]**: Mentor → wife after conversion. Impromptu beheading after the election audience. Faustina's "blacksmith barbarian from the sky."
 - **[[Daisy]]**: AR agent. Aggressive shipper. The voice that IDs Narcissah at the labor-firm audience.
-- **[[Narcissah]]**: Received at court. Almost claimed. The voice that later tells him winning was the apocalypse and that the shield is his mother.
+- **[[Narcissah]]**: Received at court. Almost claimed as family (leave that beat alone — Public Square / almost-claimed material unchanged). The voice that later tells him winning was the apocalypse and that the shield is his mother. **Locked 2026-09-15 (A10/A11):** deliberate betrayal of his familial love; he went to forgive her; she dies in holy light as he arrives. Signs the inscribed [[The Apotheosis of Bliss]] as his **repenting older sister**. See § The fall answered, § The inscribed copy.
 - **[[Away Team]]**: Rescued him and saved the Maid.
 
 ## Notes
