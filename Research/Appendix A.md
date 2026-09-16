@@ -44,6 +44,7 @@ it locked, move the row to [[Name Roster]], delete it here.
 | The captured Roman smith (fire-gilding) | [[Lizardmen#The Red-Team Legion (locked — 2026-09-13)\|Lizardmen § The Red-Team Legion]], [[K'Har'Inn]] |
 | Constantine's two full sisters | [[Felix Aurelian]] · [[Faustina Aurelian]] |
 | Constantine's son (epilogue champion; takes inscribed *Apotheosis* copy to the podium) | [[The Apotheosis of Bliss]] § Epilogue — the replacement debate · [[Constantine Aurelian]] — **unnamed; do not invent** |
+| The Satyr's daughter (epilogue opponent; argues bliss overwrite of tracts; inherited mother's beauty and deer-cock) | [[The Satyr]] § The Satyr's daughter · [[The Apotheosis of Bliss]] § Epilogue — the replacement debate · [[Constantine Aurelian]] — **unnamed; do not invent** |
 | Historical Empress (Caesar Aurelian's wife) | [[Caesar Aurelian#The Empress (Unnamed — Open)\|Caesar Aurelian § The Empress]] (Unnamed — Open) |
 | **The nameless girl** (Kyouka × Felix) | [[Book II]] §5 — she is named *on the page* at the adoption. That naming is the beat. Do not name her in the bible first. |
 

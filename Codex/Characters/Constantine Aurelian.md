@@ -22,7 +22,7 @@ misbelief: Told he was unworthy as a child and believed it. Court Spymaster orde
 formativeMemories: "Childhood: tutors replaced and told the old ones left because he wasn't good enough; father forced to berate him. Mechanism on page one: notices a book that was not in the library yesterday and talks himself out of trusting his own correct perception. Relentless self-study in the imperial library."
 startingPoint: On the run after being discovered with Scripture; hidden brilliance the court failed to finish smothering.
 goal: "To be worthy — later declared publicly: to become the archetype every future brave, wise, and great leader and hero will be cut from."
-expectedChange: "Hidden brilliance → sanctuary → conversion → marriage in-faith to Sasha → abdication coda → restorer who still asks if he is worthy → the Inversion speech → fall after deliberate betrayal and Apotheosis (A10/A11: believes he forgave too late) → rise OPEN (Felix answer superseded; replacement OPEN) → epilogue: son takes the podium in the Apotheosis-vs-tracts replacement debate (A12)."
+expectedChange: "Hidden brilliance → sanctuary → conversion → marriage in-faith to Sasha → abdication coda → restorer who still asks if he is worthy → the Inversion speech → fall after deliberate betrayal and Apotheosis (A10/A11: believes he forgave too late) → rise OPEN (Felix answer superseded; replacement OPEN) → epilogue: son takes the podium against the Satyr's daughter in the Apotheosis-vs-tracts replacement debate (A12)."
 created: 2026-09-12
 modified: '2026-09-15'
 tags:
@@ -194,14 +194,15 @@ From A11. [[Narcissah]] leaves Constantine an **inscribed copy** of [[The Apothe
 
 Distinct from the Herald / Grandeur open-court ban material above (§ The inversion / Tutor's Proof mirror): that arc is about banning or censoring the pain-god tracts. This inscribed copy belongs to the Apotheosis aftermath and the epilogue replacement debate (§ below) — do not collapse the two.
 
-## Epilogue — the replacement debate (locked — 2026-09-15)
+## Epilogue — the replacement debate (locked — 2026-09-15; Satyr's daughter as opponent locked — 2026-09-16)
 
 **A12 — EPISODE replacement debate. Keep distinct from the Herald ban / Tutor's Proof mirror locks above.** Those remain for the Herald ban arc unless separately superseded; this section is **not** a ban debate.
 
 - The debate is **not** about banning. It is about whether [[The Apotheosis of Bliss]] should **replace** Techno-Puritan tracts.
 - Bliss worshippers = omnipotent moral busybodies.
-- Constantine **cannot** debate it (cannot read the book; see § The inscribed copy).
-- His son (**unnamed** — never invent a name) takes the inscribed copy; asks *"Have you read it?"* Constantine: *"...no..."* Son: *"Don't worry about it, I got this, dad."* — **not** derisive *"well I have"*; learned from the best; goes to the podium in his father's place.
+- The side arguing **for** bliss to overwrite the tracts is led by **[[The Satyr]]'s daughter** (personal name **open** — never invent). She has inherited her mother's **beauty** and **deer-cock**. See [[The Satyr]] § The Satyr's daughter.
+- Constantine **cannot** debate it (cannot read the book; see § The inscribed copy) — he cannot manage to go to this debate.
+- His son (**unnamed** — never invent a name) takes the inscribed copy; asks *"Have you read it?"* Constantine: *"...no..."* Son: *"Don't worry about it, I got this, dad."* — **not** derisive *"well I have"*; learned from the best; goes to the podium in his father's place (against the Satyr's daughter).
 - Theme: intergenerational improvement; greatest hero surpassed by the next generation.
 
 ## Lineage (Locked)
@@ -249,7 +250,7 @@ Moved to scene → [[05-44 Pre-bat — Constantine]]
 ## Character Arc
 - Hidden brilliance → tutor siege → book that was not there → two flights → hand on Ruth's pulse → sanctuary → Sasha over ~2 years → conversion → marriage in-faith at ~19 → abdication coda → restorer who still asks if he is worthy → election audience and the head that goes back on → the square almost takes the answer away.
 - **Forgiveness and Apotheosis (locked — 2026-09-15, A10/A11):** deliberate betrayal by [[Narcissah]]; he goes to forgive; arrives as she spins, flashes holy light, and turns to ash; fall = believes he forgave too late and midwifed [[The Apotheosis of Bliss]]. Inscribed copy as repenting older sister — the one book he cannot read. How he rises after: OPEN (Felix answer superseded).
-- **Epilogue (locked — 2026-09-15, A12):** replacement debate (Apotheosis vs Techno-Puritan tracts, not a ban); he cannot debate; unnamed son takes the podium. Distinct from the Herald open-court ban / Tutor's Proof mirror arc.
+- **Epilogue (locked — 2026-09-15, A12; opponent locked — 2026-09-16):** replacement debate (Apotheosis vs Techno-Puritan tracts, not a ban); [[The Satyr]]'s daughter argues for overwrite; he cannot go; unnamed son takes the podium. Distinct from the Herald open-court ban / Tutor's Proof mirror arc.
 
 ## Personality
 - Intelligent, well-read, morally serious

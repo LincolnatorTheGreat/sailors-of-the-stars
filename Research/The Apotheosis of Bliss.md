@@ -42,11 +42,13 @@ His threat (*Grandeur* / pain maximizers) is obviously evil — anyone with sens
 
 **This is exactly the kind of threat Techno-Puritan doctrine is built to catch where instinct alone would fail.** "Good is defined as actions which expand the potentiality of man; sin is that which contracts future human potential" (see [[Techno-Puritanism]] § 2.3) already gives a correct answer here without needing disgust or horror to supply it: a species reduced to passive, unthinking experiencers of engineered pleasure, with no further growth, agency, or potential left to expand, is the total contraction of everything the doctrine calls good — regardless of how the experience feels from the inside. Gut instinct would be seduced by this threat, not repelled by it. Only a doctrine that defines good by something other than felt pleasure catches what instinct misses. This is the strongest possible argument for having a reasoned theology at all, rather than trusting moral intuition alone — precisely the kind of case the whole Techno-Puritan project has been built to handle.
 
-## Epilogue — the replacement debate (locked — 2026-09-15)
+## Epilogue — the replacement debate (locked — 2026-09-15; Satyr's daughter as opponent locked — 2026-09-16)
 
-Debate is **not** about banning the book; it is about whether *The Apotheosis of Bliss* should replace Techno-Puritan tracts. Bliss worshippers = omnipotent moral busybodies. Constantine cannot debate it (the one book he cannot read; the footage of his forgiveness is load-bearing for the cult).
+Debate is **not** about banning the book; it is about whether *The Apotheosis of Bliss* should replace Techno-Puritan tracts. Bliss worshippers = omnipotent moral busybodies. Constantine cannot debate it — cannot manage to go (the one book he cannot read; the footage of his forgiveness is load-bearing for the cult).
 
-His son (unnamed — see [[Appendix A]]) takes the inscribed copy; asks "Have you read it?" Constantine: "…no…" Son: "Don't worry about it, I got this, dad." — not derisive "well I have"; learned from the best; goes to the podium in his father's place.
+**Opponent (locked — 2026-09-16):** [[The Satyr]]'s daughter argues for bliss to overwrite the tracts. She has inherited her mother's **beauty** and **deer-cock**. Personal name **open** — see [[Appendix A]] · [[The Satyr]] § The Satyr's daughter.
+
+His son (unnamed — see [[Appendix A]]) takes the inscribed copy; asks "Have you read it?" Constantine: "…no…" Son: "Don't worry about it, I got this, dad." — not derisive "well I have"; learned from the best; goes to the podium in his father's place **against her**.
 
 **Theme:** intergenerational improvement; the greatest hero surpassed by the next generation.
 
@@ -59,4 +61,4 @@ His son (unnamed — see [[Appendix A]]) takes the inscribed copy; asks "Have yo
 **Author-ask (do not invent):** the 2026-09-13 nymph-prophet row remains in [[Appendix A]] pending author review — this page no longer treats a nymph prophet as author. Confirm whether that Appendix A row should be retired, reassigned, or kept for a different role.
 
 ## Related
-- [[The Grandeur of Villainy]] · [[The Herald of Sacrifice]] · [[Techno-Puritanism]] § 5.6 · [[Narcissah]] · [[Constantine Aurelian]] · [[05-50 The Holy Light Ordeal]] · [[Core Premise]] · [[Appendix A]]
+- [[The Grandeur of Villainy]] · [[The Herald of Sacrifice]] · [[Techno-Puritanism]] § 5.6 · [[Narcissah]] · [[Constantine Aurelian]] · [[The Satyr]] · [[05-50 The Holy Light Ordeal]] · [[Core Premise]] · [[Appendix A]]

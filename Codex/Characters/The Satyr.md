@@ -7,7 +7,7 @@ aliases:
   - Satyr
   - Herald of Willow
 created: 2026-09-12
-modified: 2026-09-12
+modified: 2026-09-16
 tags:
   - sailors-of-the-stars/Book/Endgame
   - sailors-of-the-stars/Canon/Locked
@@ -58,6 +58,13 @@ The three doors apply to Willow's moral trial. The Satyr is part of the landscap
 - Door C (silence): do nothing; raise a family with Nao; leave the circles alone. The killing continues. Worst moral choice.
 
 No personal name. Do not invent it.
+
+
+## The Satyr's daughter (locked — 2026-09-16)
+
+She has a **daughter** (personal name **open** — never invent; track in [[Appendix A]]). The daughter **inherits her mother's beauty and deer-cock**.
+
+**Epilogue role (locked — 2026-09-16):** she is the one arguing **for** [[The Apotheosis of Bliss]] to overwrite the Techno-Puritan tracts in the replacement debate Constantine cannot manage to attend. Constantine's unnamed son takes the podium against her. See [[Constantine Aurelian#Epilogue — the replacement debate|Constantine Aurelian § Epilogue — the replacement debate]] · [[The Apotheosis of Bliss]] § Epilogue — the replacement debate.
 
 ## Related
 - [[Willow]] · [[Inari Nao]] · [[Kyouka]] · [[Tullia]] · [[Magic Systems]] §8 · [[Authorial intent]] · [[Endgame Locks]] · [[Kitsune Empire]] · [[Willow]]
