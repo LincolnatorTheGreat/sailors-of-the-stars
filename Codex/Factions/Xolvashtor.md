@@ -36,7 +36,7 @@ During the arrow-catching wager ritual, [[Xolvashtor|Xol'vash'tor]] can send a *
 
 Likewise, **claiming his honor — or any honor under his eye — without having earned it** makes him steal **all your luck** as payment for the crime. Knife-tongue lies (faking an arrow-earned fork; see [[Lizardmen]] § The RKKV System) are the textbook case.
 
-**Exception — sister’s shelter:** his sister [[Smoking Scheme]] is knife-tongue given form. She can protect a liar from his wrath if they pay her in secrets and in unnecessary, escalating, self-harming cover-lies (see [[Smoking Scheme]] § Knife-tongue given form). If the lie is exposed, she pulls her favor and his collection can resume.
+**Exception — sister’s shelter:** his sister [[Smoking Scheme]] is knife-tongue given form. She can protect a liar from his wrath if they pay her in secrets and in unnecessary, escalating, self-harming cover-lies (see [[Smoking Scheme]] § Knife-tongue given form). If the lie is exposed, she pulls her favor and his collection can resume. His own daylight curse keeps her **obsidian knife jammed in her forked tongue** — knife-tongue made permanent (see [[Smoking Scheme]] § The stuck knife).
 
 **Ritual manifestation:** in the tongue-catch, that payment often arrives as arrows **blown off course into the audience**, killing spectators. The god collects from the liar’s luck-pool by spending it as lethal wind on whoever stands near enough to be paid with.
 

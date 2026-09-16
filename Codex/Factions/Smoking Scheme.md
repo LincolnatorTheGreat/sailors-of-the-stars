@@ -28,6 +28,11 @@ Where her brother is the **schemer of the day** — openly visible luck, dayligh
 
 ## Knife-tongue given form (locked — 2026-09-15)
 
+
+## The stuck knife (locked — 2026-09-15)
+
+She has a **deeply forked tongue** as well — but not by arrow. The **obsidian knife** she used to split it is **jammed and stuck** in the fork, held there by a **curse from her brother** [[Xolvashtor|Xol'vash'tor]]. Knife-tongue given form is literal: the lying split, and the blade that made it, fused into her mouth as his daylight answer to what she is.
+
 She is **knife-tongue given form** — the lying, grasping schemer as a seat of the pantheon, not only a mortal insult (see [[Lizardmen]] § The RKKV System for the cultural slur).
 
 **Shelter from her brother:** [[Xolvashtor|Xol'vash'tor]] strips luck from unearned-honor lies. [[Smoking Scheme]] can **protect liars from his wrath** if they pay her price:
@@ -42,7 +47,7 @@ The payment is meant to dig the liar deeper: cover that costs, escalates, and bi
 
 **Favor:** she grants **more favor** to those who can make the world believe the **most outlandish** lies. Skill at making the impossible stick is what she loves; small, careful falsehoods buy less of her than magnificent ones that somehow hold.
 
-Domains (working, under the epithet): **night**, **hidden plots**, **assassination**, **smoked / obscured counsel**, **knife-tongue / protective lies**, **secrets-as-tithe**, **outlandish belief**. Refine when her personal name locks.
+Domains (working, under the epithet): **night**, **hidden plots**, **assassination**, **smoked / obscured counsel**, **knife-tongue / protective lies**, **secrets-as-tithe**, **outlandish belief**, **stuck obsidian knife / cursed fork**. Refine when her personal name locks.
 
 ## Parentage (locked — 2026-09-15)
 
@@ -50,4 +55,4 @@ Mother [[Flayed Renewal]] · father [[Drowning Rain]] (mistress-line). Full sist
 
 Sibling set: [[Xolvashtor|Xol'vash'tor]] (day schemer) · [[Blood-Sun]] (war-hunger half-brother) · [[Smoking Scheme]] (night schemer).
 
-Related: [[Lizardmen]] · [[Flayed Renewal]] · [[Drowning Rain]] · [[Devouring Earth]] · [[Xolvashtor|Xol'vash'tor]] · [[Blood-Sun]]
+Related: [[Lizardmen]] · [[Flayed Renewal]] · [[Drowning Rain]] · [[Devouring Earth]] · [[Xolvashtor|Xol'vash'tor]] · [[Blood-Sun]] · [[Narcissah]]

@@ -10,8 +10,8 @@ tagline: role
 occupation: Human lich; only human ever granted full lichdom among the lizardmen
 role: "Major antagonist; protege and \"daughter\" of II'red'uss; biological daughter of Marcus Aurelian; seductive whisper at court"
 family: "Biological daughter of Marcus Aurelian; raised as daughter/protege by II'red'uss (incapable of love)."
-appearance: "Lichdom young enough that she is still in the prime of her beauty when made immortal. Gorgeous human seductress for centuries; does not wear II'red'uss's undead style. Honestly, deeply forked tongue — lichdom honor earned in the arrow-catch trial."
-distinguishingFeatures: Forked tongue earned by catching three arrows in a row in a trial designed to be impossible for a human body.
+appearance: "Lichdom young enough that she is still in the prime of her beauty when made immortal. Gorgeous human seductress for centuries; does not wear II'red'uss's undead style. Honestly, deeply forked tongue — lichdom honor earned in the arrow-catch trial. Sharpened obsidian tongue piercing as far back toward the base as can be managed — devotee mark of [[Smoking Scheme]]."
+distinguishingFeatures: Forked tongue earned by catching three arrows in a row in a trial designed to be impossible for a human body; sharpened obsidian tongue piercing seated as far back toward the base of the tongue as can be managed (Smoking Scheme devotee mark — cuts the palate less on pleasing lies, more on truth).
 externalMotivation: "Declared she would become the archetype every future villainous seductress is cut from. After Constantine's inversion she sees what she always wanted: a genuinely worthy rival to scheme against — and targets his worthiness because it is real."
 strengths: Learns from failure without ego — actively hunts where she could improve ahead of the next failure (why she surpassed her father). Signature devotion-sculpture art; institutional rot from inside (Wood-Elf Queendom completed execution).
 flaws: Hunger for love never satisfied — redirected into manufacturing adoring devotees at industrial scale. Collapse of the love-lie has to come from outside (the recording).
@@ -184,6 +184,14 @@ He was among the empire's best, genuinely capable of three clean catches himself
 
 No one in lizardman court politics can dismiss this as human theater. It is the one honor in their entire culture that cannot be faked to a knowledgeable eye — the insult for trying is "knife-tongue," reserved for warriors who cut their own tongues and lie that an arrow did it — and she earned hers honestly, in front of witnesses who expected to watch her fail.
 
+## Obsidian tongue piercing — devotee of [[Smoking Scheme]] (locked — 2026-09-15)
+
+**Separate from the earned fork.** The arrow-trial fork is honest honor under [[Xolvashtor|Xol'vash'tor]]'s ledger. The piercing is worship of his sister.
+
+As a devotee of [[Smoking Scheme]], [[Narcissah]] took a **sharpened obsidian tongue piercing**. She went **as far as she could go**: the piercing seated **as far back toward the base of her tongue as could be managed**. The goddess herself wears her split held open by a cursed stuck knife (see [[Smoking Scheme]] § The stuck knife); the devotee’s mark is the mortal echo — blade-in-tongue without claiming the unearned fork.
+
+**Folk / cult claim (not confirmed physics):** it supposedly **cuts the roof of the mouth less** when you speak **pleasing lies**, and **cuts more** when you speak **truth**. Whether that is real divine favor, trained habit, or useful superstition is left open; what is locked is that she wears it, that she pushed it to the anatomical limit, and that her circle treats the cut-rule as the piercing’s point.
+
 ## Open
 - Exact rank among lich-generals
 - Name of the first sculpture
@@ -191,4 +199,4 @@ No one in lizardman court politics can dismiss this as human theater. It is the 
 - Willow first-kill fork (house vs cell)
 
 ## Related
-- [[The Shattering of the Empire]] · [[IIreduss]] · [[Marcus Aurelian]] · [[Jack Harlan]] · [[Constantine Aurelian]] · [[Sasha Veld]] · [[Daisy]] · [[Vespera]] · [[Willow]] · [[Inari Nao]] · [[Kyouka]] · [[Techno-Puritanism]] · [[Magic Systems]] · [[Lizardmen]] · [[Plot Outline]] · [[Endgame Locks]]
+- [[The Shattering of the Empire]] · [[IIreduss]] · [[Marcus Aurelian]] · [[Jack Harlan]] · [[Constantine Aurelian]] · [[Sasha Veld]] · [[Daisy]] · [[Vespera]] · [[Willow]] · [[Inari Nao]] · [[Kyouka]] · [[Smoking Scheme]] · [[Xolvashtor|Xol'vash'tor]] · [[Techno-Puritanism]] · [[Magic Systems]] · [[Lizardmen]] · [[Plot Outline]] · [[Endgame Locks]]
