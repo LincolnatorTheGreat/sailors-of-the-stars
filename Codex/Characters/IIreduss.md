@@ -13,7 +13,7 @@ occupation: Lich-general of the lizardman empires
 role: Primary individual antagonist among the Lizardmen; the completed Basilisk-dive
 personality: Eccentric, charismatic, conversationally pleasant; warmly affable carnival-of-horrors. Treats horror as hospitality and terror as a gift. Loves dramatic monologues. Acts as a doting grandfather chiding victims as beloved grandchildren (Nurgle tone). Incapable of love.
 externalMotivation: Artistic torture with worthy heroes as audience. Intends to be the storybook villain later storybook villains are cut from — giddy to be one in a long train forcing heroes to taste the finest vintages of pain. Relieved and ecstatic when pioneers proved real heroes with serious strength.
-strengths: Breaking minds through patience, reasoning, and the regret mechanism; theatrical presence; curiosity about colonial tech and faith used to find cracks. Founder-generation lizardman (portal origin).
+strengths: Master of pyramid-ritual long-distance disaster projection (storms/earthquakes); breaking minds through patience, reasoning, and the regret mechanism; theatrical presence; curiosity about colonial tech and faith used to find cracks. Founder-generation lizardman (portal origin).
 flaws: "Prices the colonists as a \"class of toy\" — same error as letting a resistance nest grow under his floor for amusement. Learns mostly by incident; does not hunt lessons ahead of failure. Craftsman's pride in Narcissah mistaken by her for love."
 fears: Boredom is the only apocalypse he fears. Competent overmatch without despair or monologues is an aesthetic disaster.
 belief: "Consciously agrees an inevitable God (colonists' cosmology) is the most likely correct map — and takes the square labeled villain as vocation. Does not convert."
@@ -101,7 +101,7 @@ Recognizing genius in Narcissah's paperclip-maximizer thesis, he escalates past 
 
 **Corrected 2026-09-13 — not Marcus Hale, not relativity.** The insight is quantum entanglement, misapplied as a concept rather than understood correctly, stolen from a minor, unnamed colonist figure — deliberately not Marcus Hale again, so the culpability doesn't concentrate on one man twice. Same pattern as his earlier theft of Plato's Forms from [[Marcus Aurelian]]: he does not invent breakthroughs, he takes frames from well-meaning teachers and points them somewhere unintended.
 
-The ritual he applies it to is not new magic — it's a deeper application of the centennial ghost-communion he has personally attended for a thousand years, for entirely frivolous reasons (see [[Lizardmen]] § The old flame). He realizes the ghost-window can be pushed into a real physical **swap**. He swaps himself in first to obtain the old flame — knowledge of necromantic plaguecraft, the true origin of the bat-plague; he did not go to deliver a prophecy, he went shopping, and delivered one incidentally. He lays *The Grandeur of Villainy* and every colonist science and engineering text he could gather at the head emperor-priest's feet in person — no herald before him ever produced that proof. He proclaims the day has come. The homeworld receives it eagerly. He then swaps [[K'Har'Inn]] out, sending him to become the first RKKV rider. Both ends of the empire then destroy the means of further contact on purpose. **Both he and the old flame end up reunited, physically and permanently, on the colonists' world** — the same visit that finally unites them in person also destroys the mechanism that sustained their relationship for the likely majority of a millennium.
+The ritual he applies it to is not new magic — it's a deeper application of the centennial ghost-communion he has personally attended for a thousand years, for entirely frivolous reasons (see [[Lizardmen]] § The old flame). He realizes the ghost-window can be pushed into a real physical **swap**. He swaps himself in first to obtain the old flame — **Supersedes earlier "true origin of the bat-plague" framing for this visit (locked — 2026-09-15):** bats = [[Narcissah]]'s form and function; the old flame comes to the new world to complete the bats' plague functions (and designed the mosquito plague). He still went shopping for plaguecraft partnership, not primarily to deliver a prophecy, and delivered one incidentally. He lays *The Grandeur of Villainy* and every colonist science and engineering text he could gather at the head emperor-priest's feet in person — no herald before him ever produced that proof. He proclaims the day has come. The homeworld receives it eagerly. He then swaps [[K'Har'Inn]] out, sending him to become the first RKKV rider. Both ends of the empire then destroy the means of further contact on purpose. **Both he and the old flame end up reunited, physically and permanently, on the colonists' world** — the same visit that finally unites them in person also destroys the mechanism that sustained their relationship for the likely majority of a millennium.
 
 The severing was always ritually mandated, on pain of "interrupting the gods coming" — pure dogma before him. His own account: an open connection keeps both ends correlated, and the far side's transformation cannot fully detach and complete while still entangled with its origin. Severing is not cleanup; on his understanding, it's the mechanism that lets the coming finish rather than hang suspended. His confident belief, not confirmed physics — see [[Lizardmen#Why the severing was always mandated, and why no one understood it until now|Lizardmen § Why the severing was always mandated]].
 
@@ -125,17 +125,31 @@ Marcus returns having given up all hope of converting him. Verdict: this one bei
 
 Do not put Narcissah in the room for that night unless a later pass requires her to misread it.
 
-## The estate resistance (locked — 2026-09-09)
+## The estate resistance (locked — 2026-09-09; rival-prune and network learning locked — 2026-09-15)
 
-He knows about the caves. He has known for a long time. He lets the network grow on his own estate because it amuses him that the other houses tear the continent apart looking for a resistance base they will never find under his floor.
+He knows about the caves. He has known for a long time. He lets the network grow on his own estate because it amuses him that the other houses tear the continent apart looking for a resistance base they will never find under his floor. **Own-estate garden kept** — weeds on his floor as amusement and audience-maintenance.
 
 The other houses never search here. They read him as an eldritch monster, not a politician with a household. A conventional cell would not nest in that.
 
 He lets [[Marcus Aurelian]] think the chair is getting one over on him. That is part of the evening’s art: the only man who actually *understands* him, allowed a secret so the conversation stays alive. Marcus is his favorite chair for that reason — not love. Audience. The one interlocutor who can follow the work.
 
+**Rival prune as art (locked — 2026-09-15).** Beyond the own-estate garden: he deliberately lets known cells die; the network is art — a garden of weeds on *others'* estates. Pattern: destroys cells in rivals' estates [[Marcus Aurelian]] is least nervous of losing (does not refrain). Usually both saw-trap options hit a cell. Asks Marcus which is more ironic punishment (e.g. stables vs captive barracks) — Marcus helps choose who dies. How he learns the map: see § The chair as informant.
+
 This arrogance is how the chair reaches the heroes. He treats colonial Morse and a hunter team as the same class of toy as rival-house patrols. They are not. The joke he dies laughing at — beaten by his chair — is a joke he funded.
 
 Do not have him “secretly rooting” for Marcus. He is keeping a garden of other people’s failure and a worthy mind in the same house. The hunters are the crop he did not mean to grow.
+
+## Disaster projection as trap craft (locked — 2026-09-15)
+
+Master of long-distance disaster projection via pyramid-ritual storms/earthquakes.
+
+**Why this craft.** Ordinary lizardmen don't care about spouses like humans; torturing a lizardman's wife isn't important. Therefore he connects disaster rituals to saw-trap choices: the victim chooses which part of the fief **and** which part of the clan house is destroyed.
+
+## The chair as informant (locked — 2026-09-15)
+
+Monologues at lizardman victims from a rocking chair. [[Marcus Aurelian]] must watch silent/still about which location may hold a resistance base.
+
+Marcus does **not** know that II'red'uss knows the extent of the network Marcus manages — this is how II'red'uss learns where most resistance cells are. Deliberately lets known cells die; network as art / garden of weeds on others' estates (own-estate garden remains: see § The estate resistance). Pattern: destroys cells in rivals' estates Marcus is least nervous of losing (does not refrain). Usually both options hit a cell. Asks Marcus which is more ironic punishment (e.g. stables vs captive barracks) — Marcus helps choose who dies.
 
 ## Necromantic “Art”
 His greatest achievement, in his own ranking, is the ability to **imbue undead constructs with the feeling of pain**.
@@ -163,6 +177,8 @@ II'red'uss gave Marcus a tracking enchantment for himself so he would know and d
 *Locked — 2026-09-13.* He writes the tracking-enchantment detail into [[The Grandeur of Villainy]] deliberately, as a calculated bet: he has correctly read the colonists as a civilization that held nuclear weapons for centuries and never used them to conquer, and wagers they won't risk bombing a structure that might hold his one visibly innocent, still-conscious captive. It converts the chair from a private cruelty into a human shield scaled to protect an entire empire's targets — every strike now has to be cleared against the possibility of killing Marcus.
 
 **He goes further still.** II'red'uss has correctly assessed that the sky-people can not only build and use nuclear weapons, but are rapidly standing up real conventional strategic bombing capability against the lizardman empire itself. In the same publication, he details the actual extent of Marcus's resistance network to deter that campaign specifically: most lizardman strongholds and palaces across the empire conceal secretly excavated caves where his network of escaped human slaves has spread and hidden over centuries, and any bombing run against the empire risks crushing one of those cells in a cave-in — killing the very heroes the colonists would presumably want to protect, by their own hand, without ever knowing it. This is the same bet at civilizational scale: not "don't kill my one hostage," but "every bomb you drop on us might kill your own people instead."
+
+**Network map source (locked — 2026-09-15).** That published extent is not guesswork: he learned where most resistance cells are through the chair-trap informant pattern (see § The chair as informant) — Marcus watching silent/still while II'red'uss monologues location choices, then helping pick which ironic punishment lands. The book weaponizes a map Marcus never knew he was drawing.
 
 **His own reasoning for believing this is safe:** the tracking only functions within a bounded geographic region; nobody outside his own household knows which palace is his; and even with a location, an extraction that deep into hostile territory carries a steep asymmetric cost he doesn't believe they'll pay. Each premise is individually true. The conclusion is wrong — he has priced the colonists as a "class of toy," the same error as the resistance nest he let grow under his own floor for the amusement of watching rival houses fail, recurring at a larger scale.
 
@@ -209,7 +225,7 @@ Moved to scene → [[05-52 II'red'uss's Death]]
 - Contrast to [[Kyouka]] (hid the question) and [[Narcissah]] (molded in; looks back when the lie is named)
 - One of the two vampire bats. Phylactery gone. Hatch can be final.
 - Contrast to the head lich-general’s competent, boring professionalism
-- **Scale and mode (locked — 2026-09-13):** he is the evil wizard cackling in his tower, calling mighty curses on his foes — overt, individual, theatrical, a single legible point of menace. [[Narcissah]] is the opposite mode entirely: the seductive whisper at court that lets one woman rot an institution from the inside. Same lineage, same craftsman's pride, completely different footprint on the page.
+- **Scale and mode (locked — 2026-09-13; triad note locked — 2026-09-15):** he is the evil wizard cackling in his tower, calling mighty curses on his foes — overt, individual, theatrical, a single legible point of menace; master of long-distance disaster projection. [[Narcissah]] is the opposite mode entirely: the seductive whisper at court that lets one woman rot an institution from the inside. The old flame (adoptive mother) is the third of the family triad: cackling witch; master of necromantic plaguecraft. Same lineage, same craftsman's pride, completely different footprint on the page.
 
 ## Open
 - Exact rank relative to the head lich-general

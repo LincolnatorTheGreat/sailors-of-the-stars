@@ -9,21 +9,21 @@ nickname: "Nar'ciss'ah, Narcissah"
 tagline: role
 occupation: "Human lich; only human ever granted full lichdom among the lizardmen"
 role: "Major antagonist; protege and \"daughter\" of II'red'uss; biological daughter of Marcus Aurelian; seductive whisper at court"
-family: "Biological daughter of Marcus Aurelian; raised as daughter/protege by II'red'uss (incapable of love)."
+family: "Biological daughter of Marcus Aurelian; raised as daughter/protege by II'red'uss (incapable of love); adoptive mother is II'red'uss's old flame (cackling witch; married-couple performance — love is performance on both sides)."
 appearance: "Lichdom young enough that she is still in the prime of her beauty when made immortal. Gorgeous human seductress for centuries; does not wear II'red'uss's undead style. Can appear truly lifelike — beating heart, warm blood, body heat — only while she has willingly given living blood to drink; without it the living warmth fails. Deeply forked tongue from the arrow-catch trial. Obsidian tongue piercing fully and permanently embedded in the base of the tongue (Smoking Scheme reflection, hidden) — almost never visible; only [[IIreduss|II'red'uss]] knows it is there."
 distinguishingFeatures: "Deeply forked tongue from the lichdom arrow trial; final catch read as matching Xol's fist-feat — piercing caught arrowhead, fist was sleight (greatest knife-tongue lie); piercing permanently embedded at tongue base, hidden (only II'red'uss knows); near-peak human archer (keyhole down the street; three coins in the air) raised from childhood with a bow; extensive knife, knife-throwing, and knapped-obsidian shuriken practice; lifelike warmth (beating heart / warm blood / body heat) only while fed willingly given living blood from devotee bites; inverted-basilisk / known-betrayal sculpture test (open mockery then praise for passing; greatest glaring lie; honest truth actively refused); piercing cult-claim cuts palate less on pleasing lies, more on truth."
-externalMotivation: "Declared she would become the archetype every future villainous seductress is cut from. After Constantine's inversion she sees what she always wanted: a genuinely worthy rival to scheme against — and targets his worthiness because it is real."
+externalMotivation: "Declared she would become the archetype every future villainous seductress is cut from. After Constantine's inversion she sees what she always wanted: a genuinely worthy rival to scheme against — and targets his worthiness because it is real. Ultimate dream: surpass both parents, and give her father his perfect laugh — then he would love her for real."
 strengths: "Learns from failure without ego — actively hunts where she could improve ahead of the next failure (why she surpassed her father). Near-peak human archer — raised from childhood with a bow; can reliably put an arrow through a keyhole from down the street, and hit three coins thrown in the air before they land. Extensive practice with knives, knife throwing, and throwing knapped obsidian shuriken. Signature devotion-sculpture art (known-betrayal test: choose sculpture knowing betrayal; open mockery then praise to living for 'passing'; willing neck and all blood); lifelike only on willingly given living blood; inverted basilisk — wants the fail; gleeful on fail and on pass so she can break them again; greatest glaring lie still believed (honest truth actively refused). Institutional rot from inside (Wood-Elf Queendom completed execution)."
-flaws: "Hunger for love never satisfied — redirected into manufacturing adoring devotees at industrial scale. Collapse of the love-lie has to come from outside (the recording)."
+flaws: "Hunger for love never satisfied — redirected into manufacturing adoring devotees at industrial scale. Collapse of the love-lie has to come from outside (the recording). Cannot surpass mother at plaguecraft; cannot surpass father at long-distance disaster projection (not personal enough) — these keep her from fully surpassing both."
 fears: "The question she was too afraid to ask: whether he loved her; what she was being shaped into, and why."
 misbelief: "Believed II'red'uss's craftsman's pride was love. Fear of asking whether a father who raised her as a weapon actually loved her let the lie hold for centuries."
 formativeMemories: "Daughter of Marcus Aurelian and his wife (who died in an early choice-trap). Kept as slave of a cruel son, then \"saved\" and molded by II'red'uss as the blade to pierce Marcus's heart — raised from childhood with a bow in her hands. Does not know rocking-chair Uncle Marcus is her biological father."
-accomplishments: "Co-author The Grandeur of Villainy; solo sequel The Herald of Sacrifice; forked-tongue lichdom trial (three catches; final read as Xol fist-feat, actually piercing+sleight; priest dies on tie); near-peak human archery (childhood bow; keyhole / three-coin benchmarks); extensive knives / knife-throwing / knapped-obsidian shuriken; willing-blood lifelikeness (devotee bites; full drain at sculpture); known-betrayal sculpture test (open mockery / praise-to-living; glaring lie refused when told truth); bat-plague concept; synthesis ceiling of villainous-seductress type."
+accomplishments: "Co-author The Grandeur of Villainy; solo sequel The Herald of Sacrifice; author of The Apotheosis of Bliss (atonement after realizing depths of her evil); forked-tongue lichdom trial (three catches; final read as Xol fist-feat, actually piercing+sleight; priest dies on tie); near-peak human archery (childhood bow; keyhole / three-coin benchmarks); extensive knives / knife-throwing / knapped-obsidian shuriken; willing-blood lifelikeness (devotee bites; full drain at sculpture); known-betrayal sculpture test (open mockery / praise-to-living; glaring lie refused when told truth); bats — form and function her craft (plaguecraft completed by adoptive mother); airborne necromantic plague masterpiece; synthesis ceiling of villainous-seductress type."
 secrets: "Does not know Uncle Marcus is her father (and he does not know until the hatch). First-sculpture devotee's withheld truth orbits the same secret. Final tongue-catch: piercing caught the arrowhead; fist-on-shaft was sleight recreating Xol's feat — greatest knife-tongue lie, sheltered by Smoking Scheme. Permanent base-of-tongue obsidian embed known only to II'red'uss."
 startingPoint: "Authentic monster for centuries — gleefully filled the mold; molded in, not a secret good girl. Inverted basilisk: wants you to fail; sculpture betrayal is a known test; open mockery then praise for passing; some pass and she breaks them again; greatest glaring lie — honest truth actively refused."
-expectedChange: "Third pole of the Basilisk-dive: looks back when the love-lie collapses. Holy Light ordeal — Constantine teaches her real selfless love and succeeds, but accidental already-forgiven harm in the same breakthrough blocks the Light."
+expectedChange: "Third pole of the Basilisk-dive: looks back when the love-lie collapses. Holy Light ladder (A9): father's love fails; Constantine's love fails; mother's love comes an inch from working; replaying happiest moment with mother, the 'rocking back and forth' line hits and destroys her again. Constantine betrayal deliberate (not accidental): wanted to repent from seeing her own pain in his eyes; he goes to forgive; she flashes holy light and turns to ash (Apotheosis filming)."
 created: 2026-09-12
-modified: '2026-09-16'
+modified: '2026-09-15'
 tags:
 - sailors-of-the-stars/Book/Endgame
 - sailors-of-the-stars/Canon/Locked
@@ -56,7 +56,8 @@ Lichdom young enough that she is still in the prime of her beauty when made immo
 - II'red'uss is not capable of love. His "doting" is craftsman's pride in his greatest masterpiece. She believed this was love.
 - She loves him as the father she was denied at birth.
 - She gleefully filled the mold. Authentic monster for centuries, not a secret good girl.
-- As a priest in her own right, she has met her father's old flame before, through the same centennial ghost-communion, prior to the current story's events — see [[Lizardmen#The old flame (locked — 2026-09-13)|Lizardmen § The old flame]]. Her own enthusiasm for [[Sasha Veld]]'s public WMD lectures reminds her of the old flame, sparking the bat-plague concept she conceives and II'red'uss later supplies the means for.
+- **Adoptive mother — the old flame (locked — 2026-09-15; supersedes prior "old flame as acquaintance / bat inspiration" framing in this bullet).** The old flame is Narcissah's adoptive mother (married-couple bit with [[IIreduss|II'red'uss]]); cackling witch; master of necromantic plaguecraft. Love is performance on both sides — mother's sacrifice later is performance too (married-couple bit to death). As a priest in her own right, Narcissah had met her through the centennial ghost-communion before the current story's events — see [[Lizardmen#The old flame (locked — 2026-09-13)|Lizardmen § The old flame]].
+- **Bats and plague division of labor (locked — 2026-09-15; supersedes "she conceives / II'red'uss supplies the means").** Bats = Narcissah's idea; form and function = her craft. Plaguecraft required the adoptive mother to come to the new world to complete the bats' plague functions. Mother designed the mosquito plague. Narcissah's enthusiasm for [[Sasha Veld]]'s public WMD lectures still sparks the bat *idea*; the craft split above is the locked means.
 
 ## Basilisk test (locked — 2026-09-11)
 
@@ -170,16 +171,57 @@ Moved to scene → [[05-47 Vampire-Bat Opera]]
 
 Moved to scene → [[05-49 The Public Square]]
 
-## Holy Light ordeal (locked — 2026-09-11; Constantine's role added 2026-09-13)
+## Holy Light ordeal (locked — 2026-09-11; Constantine's role added 2026-09-13; catalyst supersession locked — 2026-09-15)
 
-Moved to scene → [[05-50 The Holy Light Ordeal]]. [[Constantine Aurelian]] is the actual catalyst — he teaches her real selfless love and succeeds, but an accidental, already-forgiven harm inside that same breakthrough is enough to block the Holy Light. The spinning-meditation path is what she falls back to. His own fall and recovery from this scene is its own arc: [[Constantine Aurelian#The fall answered (locked — 2026-09-13)|Constantine Aurelian § The fall answered]].
+Moved to scene → [[05-50 The Holy Light Ordeal]].
+
+**Supersedes the 2026-09-13 "accidental, already-forgiven harm blocks the Light" framing.** The catalyst is deliberate betrayal of Constantine's familial love, not accident (see § Family triad and Narcissah's limits; § Mother's last joke; § The Apotheosis of Bliss). She wanted to repent from seeing her own pain in his eyes; Constantine, even in anguish, sees her dawning horror and with great courage goes to forgive her; he arrives, sees her spinning briefly, then she flashes holy light and turns to ash. The spinning-meditation path is the filmed atonement for *The Apotheosis of Bliss*, not a fallback after accidental block. His own fall and recovery: [[Constantine Aurelian#The fall answered (locked — 2026-09-13)|Constantine Aurelian § The fall answered]] (that section itself is scheduled for A10 supersession on his sheet).
+
+
+## Family triad and Narcissah's limits (locked — 2026-09-15)
+
+- [[IIreduss|II'red'uss]] = cackling evil wizard in the tower; master of long-distance disaster projection (pyramid-ritual storms/earthquakes).
+- The old flame = Narcissah's adoptive mother (married-couple bit); cackling witch; master of necromantic plaguecraft.
+- Narcissah = seductive whisper at court.
+- **Limits:** she cannot surpass mother at plaguecraft; she cannot surpass father at long-distance disaster projection (not personal enough). These keep her from fully surpassing both.
+
+## The perfect-laugh dream (locked — 2026-09-15)
+
+Ultimate dream: surpass both parents, and give her father his perfect laugh — then he would love her for real. The sculpture-night laugh was the near miss (see § First sculpture); the perfect laugh waits for the chair. She never gets the love she thinks the laugh would buy — both parents' love is performance (see § Mother's last joke).
+
+## Crossing mirror and the plague workshop (locked — 2026-09-15)
+
+**Crossing mirror.** Mirror of [[IIreduss|II'red'uss]] slinging Richter's head under himself on flight: Narcissah flies with her mother's head slung under her as conversation partner; mother's phylactery sits in Narcissah's headdress.
+
+**Workshop on arrival.** Narcissah sets up a plague workshop. Greatest masterpiece = airborne necromantic plague. She was previously barred from developing it (**who barred = OPEN — do not invent**). The airborne plague is the final plague the podium monologue announces in [[05-49 The Public Square]]. Mother sacrifices herself and phylactery to empower the plague. Existing bat plague stays blood/saliva/waterborne; airborne is a separate later creation.
+
+## Anchoring (locked — 2026-09-15)
+
+Both plagues are anchored through Narcissah: thrall connection bound/maintained mosquitoes and breeding-pit herding; airborne also bound through her (father unavailable for anchoring).
+
+- **Death echo:** Narcissah's death through the connection empowers the plague → self-sustaining. She expected the heroes to kill her after the monologue.
+- **Holy-light echo:** holy light through the same connection burns away plague microbes (contrast to the death echo).
+
+## Mother's last joke (locked — 2026-09-15)
+
+Performance both sides; mother's sacrifice is performance too (married-couple bit to death).
+
+Mother's last words (complimenting Narcissah): her biological father would be rocking back and forth in horror to see where she is now; wipes a tear of "motherly pride." Narcissah takes it as about the unnamed presumed-dead slave father; in hindsight the joke is obvious; later she realizes mother knew [[Marcus Aurelian]] was her father the whole time.
+
+## The Apotheosis of Bliss — authored by Narcissah (locked — 2026-09-15)
+
+After realizing the depths of her evil, she writes *The Apotheosis of Bliss* herself as atonement for *The Herald of Sacrifice* and *The Grandeur of Villainy*. Proposes the opposite of a pain god. Films herself doing spinning meditation to show even she can be saved. Misses the mark on love; the book inadvertently creates and warns of a threat greater than pain maximizers.
+
+One spin; the video catches her glowing with holy light and turning to ash. [[Constantine Aurelian]] is in the footage; the cult connects his forgiveness of the most horrific betrayal to the blessing of bliss; willingness to forgive again is cited as improving everyone around you.
+
+Inscribed copy for Constantine signed as his repenting older sister; left in his chambers with a will dedicating the book to the public domain. Constantine read the inscription on the cover; it is the one book he cannot read.
 
 ## Narrative Function
 - Personalizes the plague.
 - Third pole of the Basilisk-dive: molded in; looks back when the love-lie collapses.
 - Forces colonial mercy as the only door.
 - Tests Constantine's worth-wound at civilizational scale. The square is the second betrayal, not the first collision.
-- **Scale and mode (locked — 2026-09-13):** where [[IIreduss|II'red'uss]] is the wizard in the tower, overt and theatrical, she is the seductive whisper at court — institutional rot from the inside rather than a monster at the gate. Dramatic archetype, not usually a single literal target — except once: the [[Wood Elves|Wood-Elf Queendom]] is her actual completed execution of it. Already locked elsewhere: [[Wood Elves#Political structure (locked — 2026-09-12)|Wood Elves § Political structure]] ("Bat-Narcissah later puppets this queen") and the full mechanism in [[05-38 Willow at the Wood-Elf Court]] — the court is already hers before Willow and Nao arrive, the isolationist hatred of kitsune already in the court is her reused pretext, and she privately plans to let Willow's capture run out the clock on the forest-salting.
+- **Scale and mode (locked — 2026-09-13; triad note locked — 2026-09-15):** where [[IIreduss|II'red'uss]] is the wizard in the tower, overt and theatrical, she is the seductive whisper at court — institutional rot from the inside rather than a monster at the gate. The adoptive mother (old flame) is the third of the family triad: cackling witch; master of necromantic plaguecraft (see § Family triad and Narcissah's limits). Dramatic archetype, not usually a single literal target — except once: the [[Wood Elves|Wood-Elf Queendom]] is her actual completed execution of it. Already locked elsewhere: [[Wood Elves#Political structure (locked — 2026-09-12)|Wood Elves § Political structure]] ("Bat-Narcissah later puppets this queen") and the full mechanism in [[05-38 Willow at the Wood-Elf Court]] — the court is already hers before Willow and Nao arrive, the isolationist hatred of kitsune already in the court is her reused pretext, and she privately plans to let Willow's capture run out the clock on the forest-salting.
 - **The archetype seductress (locked — 2026-09-13):** the setting is not short on villainous seductresses. She is the synthesis and the ceiling of the type — [[Kyouka]]'s bedroom skill, [[Tullia]]'s hidden backstage-court-politician influence (already her own locked role), and [[The Satyr]]'s self-constructed personality cult (already locked: "hides her ego and vanity behind a personality-cult mask"), combined in one person and turned up past what any of the three do alone. The Wood-Elf Queendom is what that combination looks like completed.
 
 ## The forked tongue (locked — 2026-09-13; anatomy corrected 2026-09-13; final-arrow inside-mouth catch locked — 2026-09-16)
@@ -229,6 +271,7 @@ The count came out tied — and on a tie, it is the priest who dies, not the pet
 - Name of the first sculpture
 - Snow-elf princess name
 - Willow first-kill fork (house vs cell)
+- Who barred Narcissah from developing the airborne plague (do not invent)
 
 ## Related
 - [[The Shattering of the Empire]] · [[IIreduss]] · [[Marcus Aurelian]] · [[Jack Harlan]] · [[Constantine Aurelian]] · [[Sasha Veld]] · [[Daisy]] · [[Vespera]] · [[Willow]] · [[Inari Nao]] · [[Kyouka]] · [[Smoking Scheme]] · [[Xolvashtor|Xol'vash'tor]] · [[Techno-Puritanism]] · [[Magic Systems]] · [[Lizardmen]] · [[Plot Outline]] · [[Endgame Locks]]

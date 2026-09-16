@@ -8,7 +8,7 @@ aliases:
   - the rocking chair
   - the philosopher-chair
 created: 2026-09-12
-modified: 2026-09-12
+modified: 2026-09-15
 tags:
   - sailors-of-the-stars/Book/Endgame
   - sailors-of-the-stars/Canon/Locked
@@ -69,13 +69,19 @@ He brings one flaw: who is II'red'uss to presume the grandeur he imagines for hi
 
 He still debates. He has come to enjoy matching wits with that mind over the centuries. That is not friendship and not hope. Hope now lives in the resistance network, which already existed. The tracts-night does not found it. It is the night he stops splitting hope between talk and caves.
 
-## The network he thinks is secret (locked — 2026-09-09)
+## The network he thinks is secret (locked — 2026-09-09; chair-trap informant pattern locked — 2026-09-15)
 
 [[IIreduss|II'red'uss]] knows. He has allowed the estate caves for centuries because other lizardman houses tearing the continent apart looking for the base amuses him, and because a chair that believes it has a secret stays a worthy interlocutor.
 
 Marcus is essentially the only man who understands him. That is why he is the favorite chair. Understanding is not the same as being allowed to win.
 
 Marcus does not know he is permitted. After the tracts-night his hope lives here anyway. The work is still his: the signaling, the educated slave, the Morse to an aircraft, the hunters walking in with the chair. II'red'uss mistook colonial contact for another rival-house farce. That arrogance is how the chair reaches the heroes. Detail: [[IIreduss|II'red'uss]].
+
+### The chair traps — how the map is taken (locked — 2026-09-15)
+
+II'red'uss monologues at lizardman victims from the rocking chair. Marcus must watch silent/still about which location may hold a resistance base.
+
+Marcus does **not** know that II'red'uss knows the extent of the network Marcus manages — this is how II'red'uss learns where most resistance cells are. He deliberately lets known cells die; the network is art / a garden of weeds on others' estates (own-estate garden kept for amusement). Pattern: destroys cells in rivals' estates Marcus is least nervous of losing (does not refrain). Usually both options hit a cell. Asks Marcus which is more ironic punishment (e.g. stables vs captive barracks) — Marcus helps choose who dies. See [[IIreduss#The chair as informant (locked — 2026-09-15)|II'red'uss § The chair as informant]].
 
 ## Current State
 - Body has been reshaped into a rocking chair.
