@@ -3,7 +3,7 @@ type: research
 title: Appendix A
 researchType: worldbuilding
 created: 2026-09-12
-modified: 2026-09-15
+modified: '2026-09-16'
 tags:
   - sailors-of-the-stars/Book/I
   - sailors-of-the-stars/Book/II
@@ -45,7 +45,12 @@ it locked, move the row to [[Name Roster]], delete it here.
 | Constantine's two full sisters | [[Felix Aurelian]] · [[Faustina Aurelian]] |
 | Constantine's son (epilogue champion; takes inscribed *Apotheosis* copy to the podium) | [[The Apotheosis of Bliss]] § Epilogue — the replacement debate · [[Constantine Aurelian]] — **unnamed; do not invent** |
 | The Satyr's daughter (epilogue opponent; argues bliss overwrite of tracts; inherited mother's beauty and deer-cock) | [[The Satyr]] § The Satyr's daughter · [[The Apotheosis of Bliss]] § Epilogue — the replacement debate · [[Constantine Aurelian]] — **unnamed; do not invent** |
-| Historical Empress (Caesar Aurelian's wife) | [[Caesar Aurelian#The Empress (Unnamed — Open)\|Caesar Aurelian § The Empress]] (Unnamed — Open) |
+| Historical Empress (Caesar Aurelian's wife) | [[Caesar Aurelian#The Empress (Unnamed — Open)\|Caesar Aurelian § The Empress]] (Unnamed — Open). *Distinct OPEN from "previous Christian empress" of Faustina's planted copy unless later locked as the same person.* |
+| Constantine's childhood tutors (Euclid tutor; Scripture/replacement tutor; tutor who witnessed the lightning cast — abstract only) | [[Constantine Aurelian]] § The Performance · [[Book I Contact]] § Still open · [[01-01 The Tutor's Proof]] — **do not invent** |
+| IX Legion legate (bibliophile; first Aurelian emperor; married the rabbi's red-headed daughter) | [[Aurelian Secret Society]] § The legate — **unnamed; do not invent** |
+| Christian legionary (photographic memory; wrote the Society's NT reconstruction from memory) | [[Aurelian Secret Society]] § Society text origin / The original manuscript — **unnamed; do not invent** |
+| Jewish camp follower / rabbi (carried the Tanakh; daughter married the legate) | [[Aurelian Secret Society]] § Society text origin — **unnamed; do not invent** |
+| Previous Christian empress (left the hidden Scripture copy Faustina found in her chambers) | [[Faustina Aurelian]] § Planted-copy provenance — **which empress OPEN**; do not invent; do not lock as Caesar's wife without a further lock |
 | **The nameless girl** (Kyouka × Felix) | [[Book II]] §5 — she is named *on the page* at the adoption. That naming is the beat. Do not name her in the bible first. |
 
 ## Open place, polity and vessel names

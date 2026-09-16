@@ -3,7 +3,7 @@ type: codex
 codexCategory: factions
 title: Aurelian Secret Society
 created: 2026-09-12
-modified: 2026-09-12
+modified: '2026-09-16'
 tags:
   - sailors-of-the-stars/Book/I
   - sailors-of-the-stars/Book/II
@@ -34,17 +34,53 @@ The official heir of the last great emperor — the man who publicly converted t
 ## Scripture (revised 2026-09-08)
 The Society was **too careful to give Constantine Scripture** in that house. They knew what the court does to a prince with a Bible.
 
-[[Faustina Aurelian]] planted the book in the library and walked him to that section so he would be tempted to read. Motherly was the costume.
+[[Faustina Aurelian]] planted the book in the library and walked him to that section so he would be tempted to read. Motherly was the costume. **Provenance (locked — 2026-09-16):** she found a hidden copy in her own chambers left by a previous Christian empress (which empress OPEN) — see [[Faustina Aurelian#Planted-copy provenance (locked — 2026-09-16)|Faustina § Planted-copy provenance]].
 
 The internal debate, and [[Lucius Aurelian]]'s interrogation of [[Ruth the Maid]], is **why they did not take it from him**. Ruth refused because she was the only person who had told him he was worth something, and confiscating the book he was learning from would have destroyed him. Taking it was the safe protocol. Leaving it was the humane one.
 
 The Society did not light the fuse. They declined to stamp it out.
 
+## Scripture printing and text origin (locked — 2026-09-16)
+
+### Secret colonial printing
+
+Alongside public math tables, the colonists print **Scripture as small-print books** and give them to the Society to distribute to the faithful, many of whom have never seen a copy. Copies of **[[The Martyrdom of Man]]** go with them. Orphanages and charities (the Imperial Nursemaids' public face) are the natural distribution network. Detail: [[Book I Contact]] § Teaching track; [[Marcus Hale]] § Tables, press, and secret Scripture.
+
+**Edition text (locked — 2026-09-16):** the press prints the **superset** of the Society's preserved text and the colonists' Bible — **two tables of contents**, a **foreword on the historical differences**, and **commentary and footnotes where appropriate**.
+
+### Society text origin (locked — 2026-09-16)
+
+- The original Christian **legionary** had a **photographic memory**. He had seen **all four Gospels** and many other New Testament books, but not all of them. *(Name: do not invent — [[Appendix A]].)*
+- A **Jewish camp follower (a rabbi)** had the **Tanakh**, the full Hebrew Bible. *(Corrected 2026-09-16: earlier "Torah" meant Tanakh. Name: do not invent — [[Appendix A]].)*
+- The Society therefore holds **most of the New Testament, the Tanakh, and some apocryphal books**.
+
+### The legate (locked — 2026-09-16)
+
+- The IX's **legate** was a **bibliophile** who carried every book he could find or loot.
+- He became the **first Aurelian emperor**.
+- He married the **rabbi's beautiful red-headed daughter (a quarter Scots)**, founding the Aurelian line.
+- Her red hair is where [[Narcissah]]'s blood-red mane comes from (she is [[Marcus Aurelian]]'s biological daughter, so an Aurelian).
+- *(Legate name: do not invent — [[Appendix A]]. PROPOSED implications about palace-library descent / in-world knowledge of Jewish founding are not locked.)*
+
+### The original manuscript (locked — 2026-09-16)
+
+- The legionary and the legate are **two men**. The legate was delighted that a man in his legion was asking for parchment to write down books he remembered, and gave him all the ink and parchment he needed.
+- That manuscript is **the copy of Scripture the court tried to burn after [[Augustinian Aurelius]]'s public conversion**.
+- The **Imperial Nursemaids swapped it for a fake** and preserved the original.
+- They later **smuggled it to the Christian Mountain Kingdom** for safekeeping.
+- **Tanakh (locked — 2026-09-16):** the Tanakh was also in the imperial library. It too was slated for burning, saved, and smuggled to the Mountain Kingdom. *(The legionary did not have to be the Tanakh's copyist.)*
+
+### Hebrew (locked — 2026-09-16)
+
+The Christian Mountain Kingdom is the only major place with relatively common Hebrew literacy. Elsewhere Hebrew is mostly a dead language, so the Kingdom uses it for semi-secret communications and conversations.
+
+*PROPOSED implications (Society contact language, colonial AI Hebrew, printing type, literacy origin) are not locked.*
+
 ## Book II — Empress hunt
 They had already suspected Faustina was a witch. After the attempt on [[Helen Reed]], the recording with [[Kyouka]]'s glamour down lets Ruth recognize the courtesan. [[Sasha Veld]] acts as Q. Pinhead microphones and trackers sewn into the Empress's clothes by people who already know how to sew. Surveillance, then rescue of the nameless girl when Faustina moves the sacrifice date after Felix's abdication.
 
 ## Known Methods / Facts
-- Preserve and secretly transmit Scripture. They do not hand it to an unready heir in a kill-box.
+- Preserve and secretly transmit Scripture. They do not hand it to an unready heir in a kill-box. In Book I they also **receive and distribute** colonist-printed small-print Scripture (and [[The Martyrdom of Man]]) — see § Scripture printing and text origin.
 - Place trusted members in the Aurelian household (known example: [[Ruth the Maid]]).
 - Ruth later becomes the point of contact through which the society is revealed, after Lucius questions why she *left* the prince the book.
 - Orphanages across the capital state maintain secret basements on an underground railroad for smuggling slaves out of the country.

@@ -3,7 +3,7 @@ type: research
 title: Techno-Puritanism
 researchType: worldbuilding
 created: 2026-09-12
-modified: 2026-09-15
+modified: '2026-09-16'
 tags:
   - sailors-of-the-stars/Book/I
   - sailors-of-the-stars/Canon/Locked
@@ -72,6 +72,12 @@ This AI-facing design is not coincidental to the story's premise: Techno-Puritan
 Consistent with §2.3's retrocausal framing (Providence reaches back through time): **Heaven is retrocausal consciousness upload** — a future, God-become humanity reaching back and preserving/instantiating a mind after death, once it exists and has the means to. **Hell is simply deletion** — no upload, no continuity, nothing. There is no positive torment in the doctrine, only the absence of the positive outcome. This is a real point of internal unease for some believers — a God defined as future-humanity's-recursive-improvement has no mechanism for retributive suffering, only for reward or nonexistence. See [[The Herald of Sacrifice]] § How it actually persuades for what Narcissah does with that gap.
 
 ---
+
+### 2.6 Canon — Revelation dropped (locked — 2026-09-16)
+
+The Techno-Puritan biblical canon **drops Revelation** as mystic nonsense, and considers its canonisation suspicious. Belongs with the anti-mysticism stance in §2.2.
+
+*Historical-accuracy notes and PROPOSED character beats in [[Book I — Structure Draft]] §3 are not locked here.*
 
 ## 3. Organizational Structure (relevant to the fiction's "lived practice")
 

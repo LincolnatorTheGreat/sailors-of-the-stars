@@ -6,7 +6,7 @@ aliases:
   - Court Spymaster
   - the spymaster
 created: 2026-09-12
-modified: 2026-09-12
+modified: '2026-09-16'
 tags:
   - sailors-of-the-stars/Book/I
   - sailors-of-the-stars/Canon/Locked
@@ -19,7 +19,7 @@ tags:
 
 **Role:** Spymaster and senior operative of the Capital State court apparatus
 **Affiliation:** The figurehead emperor’s household / court apparatus — not loyal to [[Constantine Aurelian]]; loyal to the court’s self-preservation
-**Status:** Active; survives the early plot; remains a persistent court presence
+**Status:** Dead at end of Book I — dies horribly in [[01-24 The Crown of Thorns]] (RULED 2026-09-16). Supersedes earlier “survives / persistent court presence” lines on this sheet.
 **Personal name:** Still open (user: ask before locking)
 
 ## Overview
@@ -59,6 +59,14 @@ He is a petty, arrogant man with a deep inferiority complex. Every member of the
 
 Even Felix is a master at chess. The spymaster is not. Felix only loses when he lets someone win. The spymaster knows the losses are intentional. That knowledge eats at him.
 
+## Magic books removed; border war; doctrine of the knife (locked — 2026-09-16)
+
+Additive to existing suppression material; coordinate with other Book I Structure Draft propagations.
+
+- **Removed every book on magic from the palace library.** He already hated that [[Lucius Aurelian]] existed outside his grasp and wanted no second genius mage to challenge him. After Constantine's lightning cast (age 11–12), under his coercion [[Felix Aurelian]] berates the boy and **bans him from magic** (see [[Constantine Aurelian#The Performance — lightning berating (locked — 2026-09-16)|Constantine § The Performance]]; [[Felix Aurelian]] § The Performance berating trigger).
+- **The border war.** He sent Lucius to a pointless border war hoping he would die. Lucius came back the conquering general (see [[Lucius Aurelian#Border war and the spymaster (locked — 2026-09-16)|Lucius § Border war]]).
+- **Doctrine.** He despises open military strength as weak next to a knife in the dark.
+
 ## Validation compulsion (locked — 2026-09-11)
 
 Moved to scene → [[01-07 The Spymaster's Validation]]
@@ -66,9 +74,9 @@ Moved to scene → [[01-07 The Spymaster's Validation]]
 ## Character Arc
 - **The suppressor of heirs:** tutor campaign against Constantine’s self-worth.
 - **The killer of a sitting emperor:** Dominicus, one month on the throne.
-- **Two attempts on Constantine:** palace closet (fails: cart, bedsheets, dead-drop); forest search party (fails: away team, guns, Taillights). He survives court protection. Full blocking: [[Book I Contact]].
-- **The chess humiliation (ongoing).**
-- **The resent survivor:** after abdication he remains useful and bitter.
+- **Two attempts on Constantine:** palace closet (fails: cart, bedsheets, dead-drop); forest search party (fails: away team, guns, Taillights). Full blocking: [[Book I Contact]].
+- **The chess humiliation (ongoing through Book I).**
+- **Dies at the end of Book I (RULED — 2026-09-16):** executed in [[01-24 The Crown of Thorns]]. Supersedes the old “resent survivor / remains useful after abdication” arc — he does not survive Book I.
 
 ## Personality & Manner
 - Petty, arrogant, inferiority complex, hamfisted because the court has never required subtlety, compulsive need to have power confirmed out loud.
@@ -76,12 +84,13 @@ Moved to scene → [[01-07 The Spymaster's Validation]]
 ## Political Function
 - Proximate cause of Constantine’s flight.
 - Structural antagonist for the figurehead arrangement.
-- Persistent internal problem; not solved by removing him but by changing the rules.
+- Removed at the end of Book I ([[01-24 The Crown of Thorns]]); his death does not by itself remake the court — abdication and restoration still change the rules. Supersedes “persistent internal problem; not solved by removing him.”
 
 ## Key Events (Locked Timeline)
 - **Pre-story:** Tutor suppression. Dominicus crowned ~one month, then murdered. Felix cooperative through demonstrated violence.
 - **Opening:** Tutor one reports Euclid broken; spymaster threatens and name-drops the last emperor. Tutor vanishes. Tutor two funded, then bolts after Scripture is quoted. Palace attempt. Road hunt.
-- **Mid/late:** survives; court machinery broken by abdication without removing him personally.
+- **After forest:** Assassin leader reports the abduction immediately; spymaster keeps Constantine publicly *missing*; weeks later a household spy at [[Lucius Aurelian]]’s manor reports the sky-people with Constantine (see [[Book I]] §3b–4).
+- **End of Book I (RULED — 2026-09-16):** Dies horribly in [[01-24 The Crown of Thorns]]. Supersedes “survives; court machinery broken by abdication without removing him personally.”
 
 ## Related
 - [[Constantine Aurelian]] · [[Felix Aurelian]] · [[Dominicus Aurelian]] · [[Lucius Aurelian]] · [[Ruth the Maid]] · [[Book I Contact]]

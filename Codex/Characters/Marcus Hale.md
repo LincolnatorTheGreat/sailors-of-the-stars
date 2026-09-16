@@ -25,7 +25,7 @@ startingPoint: Sent as the expedition's designated historian to create the offic
 goal: Found a university teaching a combined course of history and science woven together.
 expectedChange: "The chronicler becomes a participant: mentor to Constantine, teaches Lucius experimental science, explains mechanism to Haruka. Detachment erodes as the people he studies become people he loves."
 created: 2026-09-12
-modified: 2026-09-15
+modified: '2026-09-16'
 tags:
   - sailors-of-the-stars/Arc/Lucius_Realization
   - sailors-of-the-stars/Book/I
@@ -78,6 +78,28 @@ The same pride has a sharper edge with [[Lucius Aurelian]]. Marcus is so delight
 *Locked — 2026-09-12.* he has wanted, for years, to found his own university teaching a combined course of history and science woven together — he had been privately developing the curriculum long before the mission. Volunteering as official chronicler was never only professional duty; the post gave him the influence to found it. Discovering an entire world of potential students standing in front of him is one of his private dreams coming fully, overwhelmingly true.
 
 **Correction, 2026-09-13 — partially reverses the prior retraction.** The entanglement-swap insight still does not trace back to Marcus — that one is stolen from a minor, unnamed colonist figure, unchanged. But the RKKV does connect to him after all, through a different channel than a lesson: **his own general relativity textbook**, written and specifically rewritten to be understandable by locals. [[K'Har'Inn]] learns relativity from that book, not from attending anything — reading, not lecture, but Marcus's teaching all the same. See § A third blind spot, below, and [[K'Har'Inn]] § The RKKV, his idea.
+
+## Tables, press, and secret Scripture (locked — 2026-09-16)
+
+From [[Book I — Structure Draft]] §§3, 11 (LOCKED only):
+
+- **Computer-generated log and trig tables**, plus **accurate printing screens for the log scales on slide rules**, change how engineering is done.
+- Marcus teaches the historical importance of log tables to calculating Kepler's orbital laws. He then realizes how useful a **mass-printed set of mathematical tables** would be for this world.
+- **Printing (locked — 2026-09-16).** Marcus introduces the Gutenberg press **early**.
+- **Public output:** math tables. **At the same time, in secret (locked — 2026-09-16):** the colonists print **Scripture as small-print books** and give them to the [[Aurelian Secret Society]] to distribute to the faithful, many of whom have never seen a copy. Copies of **[[The Martyrdom of Man]]** go with them.
+- **Text of the printed Scripture (locked — 2026-09-16):** the press prints the **superset** of the Society's preserved text and the colonists' Bible — **two tables of contents**, a **foreword on the historical differences**, and **commentary and footnotes where appropriate**.
+- **Kepler and Newton (locked — 2026-09-16):** moved earlier — the months-long curriculum starts as soon as the math is understood, because Marcus is so eager to teach its beauty. It runs **alongside** the teaching-track steps rather than after them.
+
+See [[Book I Contact]] § Teaching track order; [[Aurelian Secret Society]] § Scripture printing and text origin.
+
+## Tabletop wargaming (locked — 2026-09-16)
+
+- Marcus introduces **tabletop wargaming** as a tactical exercise for officers and legionaries.
+- **Legionaries** scream at dice rolls that show them, viscerally, what a morale failure on the flank does to a battle. They internalise what *not breaking discipline* means at battle scale.
+- **Officers** get a whetstone to sharpen themselves on.
+- **Kit:** a terrain map, a rulebook, a tape measure, cardboard cut-out pieces, and dice.
+
+*PROPOSED implications in [[Book I — Structure Draft]] §12 (Kriegsspiel citation, who runs the games, etc.) are not locked here.*
 
 ## A third blind spot: the textbook (locked — 2026-09-13)
 

@@ -3,7 +3,7 @@ type: research
 title: Sanctuary Theology
 researchType: worldbuilding
 created: 2026-09-12
-modified: 2026-09-12
+modified: '2026-09-16'
 tags:
   - sailors-of-the-stars/Book/I
   - sailors-of-the-stars/Canon/Locked
@@ -34,6 +34,10 @@ After the later sitting, not instead of it. Marcus drives man-becomes-God. Two c
 Alien to Lucius as *grammar*, not only as content. He has boxes for authority, revelation, and first cause. He does not have a box for acting on a claim's consequences independent of its proven truth-value. Name that gap on the page. Do not have Marcus win the argument by explaining decision theory. Lucius can grant the surface and still not have a fourth box.
 
 Houses vary. This is Marcus's House, shaken and honest, not ship catechism.
+
+## Teaching-track pointer (locked — 2026-09-16)
+
+Load-bearing sanctuary theology nights (bolt, later sitting, conceit) stay as locked above. The **ordered industrial/teaching curriculum** and **secret Scripture printing** for Movement Two live on [[Book I Contact#Teaching track — order (locked — 2026-09-16)|Book I Contact § Teaching track]] and [[Notes/Book I]] §4d — not restated here.
 
 ## Related
 
