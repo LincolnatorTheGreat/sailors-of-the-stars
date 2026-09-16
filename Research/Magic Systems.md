@@ -3,7 +3,7 @@ type: research
 title: Magic Systems
 researchType: worldbuilding
 created: 2026-09-12
-modified: 2026-09-12
+modified: 2026-09-15
 tags:
   - sailors-of-the-stars/Arc/Willow
   - sailors-of-the-stars/Book/I
@@ -69,7 +69,7 @@ Faith and will; observable moral calibration; paladin vigor / Scripture-forged a
 
 ## 5. Lizardmen Magic (stub — full rules in [[Necromancers]])
 
-Blood-ritual; zombie labor; lich phylacteries; vampire-bat plague (non-airborne); intercontinental ritual pyramids. Holy magic = disproportionate counter.
+Blood-ritual; zombie labor; lich phylacteries; vampire-bat plague (**non-airborne kept**); distinct later **airborne** necromantic plague (Narcissah masterpiece, A6); intercontinental ritual pyramids ([[IIreduss|II'red'uss]] master of disaster projection). Holy magic = disproportionate counter.
 
 ---
 

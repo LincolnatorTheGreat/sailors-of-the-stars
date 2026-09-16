@@ -3,7 +3,7 @@ type: research
 title: Necromancers
 researchType: worldbuilding
 created: 2026-09-12
-modified: 2026-09-12
+modified: 2026-09-15
 tags:
   - sailors-of-the-stars/Canon/Locked
   - sailors-of-the-stars/Race/Lizardman
@@ -14,7 +14,7 @@ tags:
 
 **Full rules:** [[Magic Systems]].
 
-Lizardman blood-ritual; zombie labor; lich phylacteries; bat-lich swarm with contagious (non-airborne) zombie plague; underground pyramid networks resist bombing. Final annihilation requires crushing skulls after phylactery sacrifice.
+Lizardman blood-ritual; zombie labor; lich phylacteries; bat-lich swarm with contagious (**non-airborne**) zombie plague — bat vector kept non-airborne; distinct later **airborne** necromantic plague (Narcissah's masterpiece; mother-sacrifice empower — locked — 2026-09-15); underground pyramid networks resist bombing; [[IIreduss|II'red'uss]] master of long-distance earthquake/storm projection (fief-trap craft). Final annihilation requires crushing skulls after phylactery sacrifice.
 
 ## Related
 - [[Magic Systems]] · [[World Bible]] · [[Authorial intent]]
@@ -23,7 +23,15 @@ Lizardman blood-ritual; zombie labor; lich phylacteries; bat-lich swarm with con
 # Detailed Rules (from [[Magic Systems]])
 
 
-Full detail: [[Lizardmen]]. Blood-ritual, zombies, lich phylacteries, later bat-lich blood/saliva/waterborne plague, intercontinental pyramids, II'red'uss pain-art, Narcissah mosquito swarm and holy-light end. Holy magic is the disproportionate counter.
+Full detail: [[Lizardmen]]. Blood-ritual, zombies, lich phylacteries, later bat-lich blood/saliva/waterborne plague (**non-airborne kept**), distinct airborne final plague (A6), intercontinental pyramids — [[IIreduss|II'red'uss]] master of disaster projection (A2), II'red'uss pain-art, Narcissah mosquito swarm (mother-designed) and holy-light end. Holy magic is the disproportionate counter.
+
+## II'red'uss — disaster projection master (locked — 2026-09-15)
+
+[[IIreduss|II'red'uss]] is master of long-distance pyramid-ritual storm/earthquake projection. Ordinary lizardmen don't care about spouses like humans; therefore he connects disaster rituals to saw-trap choices (victim chooses which part of fief **and** which part of clan house is destroyed). Full: [[IIreduss|II'red'uss]] § Disaster projection as trap craft · [[Lizardmen]] § Ritual Power Projection.
+
+## Bat plague non-airborne; distinct airborne A6 (locked — 2026-09-15)
+
+Bat-lich contagious plague remains blood/saliva/waterborne — **not airborne** (kept). Narcissah's later masterpiece is a **separate airborne** necromantic plague; adoptive mother (old flame) sacrifices herself and phylactery to empower it. Do not collapse the two vectors. [[Lizardmen]] § Final plague airborne · [[Narcissah]] § Crossing mirror and the plague workshop.
 
 ## Phylactery / skull
 
@@ -50,4 +58,4 @@ Precise costs and ranges; full sigil list; training pipelines; first colonial me
 ---
 # Overview (from [[Magic Systems Overview]])
 
-**Lizardmen / Necromancy** — Blood-ritual and necromantic traditions. Phylactery lichdom; zombie armies; intercontinental earthquake/storm projection; final-form vampire bats with contagious (non-airborne) plague. Full detail: [[Lizardmen]].
+**Lizardmen / Necromancy** — Blood-ritual and necromantic traditions. Phylactery lichdom; zombie armies; intercontinental earthquake/storm projection ([[IIreduss|II'red'uss]] master — locked — 2026-09-15); final-form vampire bats with contagious (**non-airborne**) plague; distinct later airborne necromantic plague (Narcissah). Full detail: [[Lizardmen]].

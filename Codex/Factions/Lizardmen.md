@@ -79,13 +79,13 @@ The lizardmen are not native in isolation — they remain in ritual contact with
 
 **The mechanism he discovers is not new magic — it is a deeper application of a ritual he has personally attended for a thousand years.** There is exactly one paired pyramid set, on both worlds. Once every century, priests from both worlds converge on the ritual simultaneously, and participants from the other world appear to those present as ghosts — real, interactive spectral presence for the ritual's duration, not abstract message-passing. This has been the actual mechanism behind all contact between the two worlds. II'red'uss, applying his misapplied entanglement frame, realizes this ghost-communion can be pushed into achieving actual physical exchange — a **swap**, not a message and not a walk-through. **This is also the last time the ritual is ever used** — immediately after, both ends are destroyed on purpose.
 
-**The sequence, in full.** II'red'uss swaps himself in first to obtain someone very specific: an old flame (see § The old flame, below) who holds knowledge of necromantic plaguecraft — this is the actual origin of the bat-plague weapon, and he did not go to deliver a prophecy, he went shopping, and delivered a prophecy incidentally. He lays *The Grandeur of Villainy* and the colonists' full science and engineering corpus at the head emperor-priest's feet in person — the proof no herald before him ever produced, a herald who walks through rather than merely speaks into the ritual. He proclaims the day has come. The homeworld receives it eagerly. He then swaps [[K'Har'Inn]] out to the homeworld, sending him to become the first RKKV rider (see [[K'Har'Inn]] § The RKKV, his idea). **Both II'red'uss and the old flame end up reunited, physically and permanently, on the colonists' world** — the same visit that finally unites them in person is also what destroys the mechanism that sustained their relationship for the likely majority of a millennium.
+**The sequence, in full.** II'red'uss swaps himself in first to obtain someone very specific: an old flame (see § The old flame, below) — Narcissah's adoptive mother; master of necromantic plaguecraft — required to come to the new world to **complete the bats' plague functions** (bats' form and function are Narcissah's craft; mother designed the mosquito plague — see A4 lock below). **Supersedes the earlier "this is the actual origin of the bat-plague weapon" framing.** He did not go to deliver a prophecy, he went shopping, and delivered a prophecy incidentally. He lays *The Grandeur of Villainy* and the colonists' full science and engineering corpus at the head emperor-priest's feet in person — the proof no herald before him ever produced, a herald who walks through rather than merely speaks into the ritual. He proclaims the day has come. The homeworld receives it eagerly. He then swaps [[K'Har'Inn]] out to the homeworld, sending him to become the first RKKV rider (see [[K'Har'Inn]] § The RKKV, his idea). **Both II'red'uss and the old flame end up reunited, physically and permanently, on the colonists' world** — the same visit that finally unites them in person is also what destroys the mechanism that sustained their relationship for the likely majority of a millennium.
 
 **Craft discipline, absolute, not a soft recommendation: the homeworld is never shown again after this scene, for the rest of the series.** This is the one and only appearance. The book series ends before the lizardmen from the homeworld are ever met — K'Har'Inn's actual arrival and reception there, his tenure as the first rider, any subsequent centennial communion, the Dyson swarm's construction, any future launch — all of it happens permanently off-page. The homeworld lizardmen remain a nebulous cosmic threat by design: one of the great evils Constantine's declaration promises the species will rise through the generations to vanquish, never resolved within these books, never dramatized as a place with scenes and characters of its own. Do not write a homeworld scene later to "pay off" anything above — the lack of payoff within this series is the intended shape, not an oversight to eventually correct.
 
-## The old flame (locked — 2026-09-13)
+## The old flame (locked — 2026-09-13; adoptive mother / A4–A8 locks — 2026-09-15)
 
-The person II'red'uss swaps in during the final communion is not selected for her expertise alone — she is someone from his own past, singled out deliberately. She independently arrived at a technique parallel to his own foundational discovery: sincere, deliberate kindness toward people who despise you infuriates them more than any insult. She did not observe this in him. She has genuine, separately-earned expertise in the exact discipline that made him — a peer relationship, a category he has nowhere else (craftsman's pride toward [[Narcissah]]; fascinated audience toward [[Marcus Aurelian]], who understands his arguments, not him; amused tolerance toward [[K'Har'Inn]]'s honor-games).
+The person II'red'uss swaps in during the final communion is not selected for her expertise alone — she is someone from his own past, singled out deliberately. She is also Narcissah's **adoptive mother** (love is performance on both sides — see locks below). She independently arrived at a technique parallel to his own foundational discovery: sincere, deliberate kindness toward people who despise you infuriates them more than any insult. She did not observe this in him. She has genuine, separately-earned expertise in the exact discipline that made him — a peer relationship, a category he has nowhere else (craftsman's pride toward [[Narcissah]]; fascinated audience toward [[Marcus Aurelian]], who understands his arguments, not him; amused tolerance toward [[K'Har'Inn]]'s honor-games).
 
 **She is the only lizardman who comes close to actually understanding II'red'uss as a person.** The rare thing about her, from his side, is not love — he remains incapable of it — it is that she achieved genuine mutual understanding without subsequently becoming boring to him, which by his own established psychology (anyone who sees through the performance should logically stop being interesting) should be nearly impossible. She is the one person who managed it.
 
@@ -95,9 +95,36 @@ The fatherhood bit: at the first centennial communion after adopting Narcissah �
 
 **The punchline confirming the bit's true duration.** The rest of lizardman society was genuinely relieved when II'red'uss crossed through the portal, believing the married-couple bit had finally ended with him gone to another world. At the very next centennial communion, his ghost showed up anyway and resumed bickering fondly with her exactly as always — to the homeworld's collective shock and despair, and her joyous laughter. The ghost mechanism doesn't care which world he's physically standing on, only that he shows up to his own side of the ritual — meaning this connection has been continuously, faithfully maintained, once a century, for the entire span since his crossing, the longest-running and most consistently maintained relationship either of them has.
 
-[[Narcissah]] — a priest herself, in addition to her lichdom — has met the old flame before, through this same ghost-mechanism, prior to the current story's events. [[Sasha Veld]]'s established public enthusiasm for describing weapons of mass destruction reminds Narcissah of the old flame, sparking the idea for the bat-plague; Narcissah conceives the concept, II'red'uss later supplies the technical means via the swap — a second collaboration mirroring the co-written book (his mechanism, her naming).
+[[Narcissah]] — a priest herself, in addition to her lichdom — has met the old flame before, through this same ghost-mechanism, prior to the current story's events. The old flame is also Narcissah's **adoptive mother** (see below).
 
-**Open:** what physical window, if any, II'red'uss and the old flame get together in person during the final visit, before or between the two swaps — a real, brief, first-ever physical reunion spent on business, or no real reunion moment at all. Both are consistent with what's established; needs a direct decision.
+### Adoptive mother; love is performance (locked — 2026-09-15)
+
+**Supersedes** treating the old flame solely as II'red'uss's peer / married-couple-bit partner without adoptive-mother status, and supersedes the prior closing framing that Narcissah conceives the bat-plague and II'red'uss supplies the technical means via the swap.
+
+The old flame is Narcissah's adoptive mother (married-couple bit with II'red'uss). Love is **performance on both sides** — mother's later sacrifice is performance too (married-couple bit to death). Full family-triad and limits: [[Narcissah]] § Family triad and Narcissah's limits.
+
+### Bats and plague division of labor (locked — 2026-09-15)
+
+- **Bats** = Narcissah's idea; form and function = her craft.
+- **Plaguecraft** required the adoptive mother to come to the new world to complete the bats' plague functions.
+- Mother designed the **mosquito plague**.
+- [[Sasha Veld]]'s public WMD enthusiasm still sparks Narcissah's bat *idea*; the craft split above is the locked means (not "II'red'uss supplies the technical means" as the bat origin).
+
+### Crossing mirror (locked — 2026-09-15)
+
+Mirror of II'red'uss slinging [[Richter]]'s head under himself on flight: Narcissah flies with mother's head slung under her as conversation partner; mother's phylactery in Narcissah's headdress. Scene note: [[05-48]].
+
+### Final plague airborne; mother's fate resolved (locked — 2026-09-15)
+
+On arrival Narcissah sets up a plague workshop; greatest masterpiece = **airborne necromantic plague**. Previously barred from developing it (**who barred = OPEN — do not invent**). Airborne plague = the final plague the podium monologue announces in [[05-49 The Public Square]]. Mother sacrifices herself and phylactery to empower the plague. **Existing bat plague stays blood/saliva/waterborne.** Airborne is a separate later creation.
+
+Both plagues are anchored through Narcissah (thrall connection for mosquitoes / breeding-pit herding; airborne also bound through her — father unavailable for anchoring). Death echo / holy-light echo: [[Narcissah]] § Anchoring.
+
+### Mother's last joke (locked — 2026-09-15)
+
+Mother's last words (complimenting Narcissah): biological father would be rocking back and forth in horror to see where she is now; wipes tear of "motherly pride"; Narcissah takes it as about the unnamed presumed-dead slave father; in hindsight the joke is obvious; later realizes mother knew [[Marcus Aurelian]] was her father the whole time. Full beat: [[Narcissah]] § Mother's last joke.
+
+**Open (reunion still open):** what physical window, if any, II'red'uss and the old flame get together in person during the final visit, before or between the two swaps — a real, brief, first-ever physical reunion spent on business, or no real reunion moment at all. Both remain consistent; needs a direct decision. Fate after arrival is resolved above (sacrifice / phylactery to empower airborne plague); the reunion window itself is not.
 
 ### Why the severing was always mandated, and why no one understood it until now
 
@@ -183,7 +210,7 @@ An RKKV rider's diversion attempt maps onto this same act, and its actual target
 
 The RKKV/duel system above is the visible, secondary layer of the threat — a relief valve, an expansion accelerant, and a new event in the empire's honor-culture "horror olympics" for the warrior caste. It is not the real danger, and II'red'uss never corrects K'Har'Inn's belief that it is (see [[K'Har'Inn#Two goals, one vehicle, never corrected (locked — 2026-09-13)|K'Har'Inn § Two goals]], one vehicle, never corrected).
 
-**The real danger is a literal Dyson swarm**, under construction around the homeworld's star using the same stolen colonist engineering knowledge, capturing the star's full output as fuel for the retrocausal-torment project — the literal referent behind "paperclip maximizers of pain and suffering," and the technological half of the second mirror to [[The Martyrdom of Man|*The Martyrdom of Man*]] (see [[The Grandeur of Villainy]] § The technological predictions). This is a confirmable, literal recursive self-improvement loop: captured power funds greater dream-projection reach, greater reach converts/founds more vassal worlds, more worlds fund more industrial capacity, more capacity grows the swarm faster. Mechanically identical in structure to the recursive-improvement God and the eventual bliss-maximizer (see [[Core Premise]] § "A third endpoint, epilogue-seed" — same convergent-optimization structure, differing only in value pursued) — not merely resembling them thematically, but confirmable as the same shape, while what the shape ultimately *means* theologically stays exactly as unconfirmed as everything else in this cosmology.
+**The real danger is a literal Dyson swarm**, under construction around the homeworld's star using the same stolen colonist engineering knowledge, capturing the star's full output as fuel for the retrocausal-torment project — the literal referent behind "paperclip maximizers of pain and suffering," and the technological half of the second mirror to [[The Martyrdom of Man|*The Martyrdom of Man*]] (see [[The Grandeur of Villainy]] § The technological predictions). This is a confirmable, literal recursive self-improvement loop: captured power funds greater dream-projection reach, greater reach converts/founds more vassal worlds, more worlds fund more industrial capacity, more capacity grows the swarm faster. Mechanically identical in structure to the recursive-improvement God and the eventual bliss-maximizer (see [[Core Premise]] § "A third endpoint — Narcissah's atonement" — same convergent-optimization structure, differing only in value pursued) — not merely resembling them thematically, but confirmable as the same shape, while what the shape ultimately *means* theologically stays exactly as unconfirmed as everything else in this cosmology.
 
 **Series-level consequence.** Because the swarm counts captured stellar output, not conquered worlds or won duels, victory on this planet — defeating K'Har'Inn, killing II'red'uss, ending the invasion, saving Constantine's empire — does not touch the real threat at all. This is what finally gives the already-locked line "this planet's entire conflict is a prelude, not the whole war" ([[Core Premise]]) its mechanical justification. Local victory and cosmic stakes are not the same axis: the series can deliver a complete local ending while being honest that the real race — the colonists' recursive-improvement doctrine against the swarm's compounding growth toward apotheosis — remains genuinely undecided when this arc closes. This is the concrete stakes underneath Constantine's "may not even manifest at all... we will rise through the generations" line (see [[Constantine Aurelian#The claim stated in its sharpest, most specific form|Constantine Aurelian § The claim stated in its sharpest]], most specific form) — not rhetoric, a real claim about which recursive process wins a race nowhere near finished.
 
@@ -198,6 +225,10 @@ Grand sacrificial rituals, performed on carefully built **stepped pyramids** wit
 - Purpose-built surface pyramids (constructed before the pioneers arrived; strategic bombing was not a design constraint)
 - Large numbers of sacrifices
 - Specialized ritual knowledge
+
+### II'red'uss — master of long-distance disaster projection (locked — 2026-09-15)
+
+[[IIreduss|II'red'uss]] is the master of pyramid-ritual storm/earthquake projection (long-distance disaster projection). Ordinary lizardmen don't care about spouses like humans; torturing a lizardman's wife isn't important — therefore he connects disaster rituals to saw-trap choices: the victim chooses which part of the fief **and** which part of the clan house is destroyed. Full craft: [[IIreduss|II'red'uss]] § Disaster projection as trap craft.
 
 After colonial bombing campaigns begin, the lizardmen frantically build **underground pyramids**. These are smaller, less powerful, and only come online later.
 
@@ -230,10 +261,11 @@ This has produced a **deep network of subterranean bunkers** into which producti
 ### Phase 3 — Final gambit: vampire-bat liches
 - Lich-generals sacrifice their phylacteries, pouring themselves into the forms of **necromantic vampire bats**
 - No phylactery remains: their deaths are final
-- They carry a **necromantic contagious zombie plague** spread by blood and saliva (not airborne; waterborne and bloodborne only)
+- They carry a **necromantic contagious zombie plague** spread by blood and saliva (not airborne; waterborne and bloodborne only) — **bat plague remains non-airborne** (locked)
 - Small flying forms can cross to the human continent without detection
 - They bite sleeping animals and humans, creating contagious zombies with an instinct to bite the living and spread the plague, and their urine contains the waterborne strain of the plague that is used to poison wells.  They need to drink blood to make more urine, however, much like real vampire bats, and they produce more urine similarly quickly.
 - So long as intelligent, ageless, tireless vampire bats can create new patient zeros and slip away, the zombies keep returning and cities keep requiring quarantine
+- **Distinct later creation (locked — 2026-09-15):** Narcissah's greatest masterpiece after arrival is a separate **airborne** necromantic plague (podium monologue in [[05-49 The Public Square]]); mother sacrifices herself and phylactery to empower it. Not a retcon of the bat vector — a second plague. See § The old flame · Final plague airborne; [[Narcissah]] § Crossing mirror and the plague workshop.
 
 ### Phase 4 — Final conflict character
 - Not a problem that can be nuked out of existence
@@ -244,8 +276,9 @@ This has produced a **deep network of subterranean bunkers** into which producti
 ## Magic Summary
 - Blood-ritual power is real and meaningful in this world
 - Necromancy: zombies (bullet-resilient, tireless, drowning-immune), lichdom with phylacteries, later bat-form without phylactery
-- Intercontinental ritual projection via surface (later underground) pyramids: earthquakes, storms
-- Zombie plague: contagious via blood/saliva/water; not airborne
+- Intercontinental ritual projection via surface (later underground) pyramids: earthquakes, storms — [[IIreduss|II'red'uss]] master of long-distance disaster projection (fief-trap craft)
+- Bat zombie plague: contagious via blood/saliva/water; **not airborne** (kept)
+- **Separate later airborne necromantic plague** (Narcissah's masterpiece; mother-sacrifice empower) — distinct from the bat vector (locked — 2026-09-15)
 
 ## Narrative Role
 Distant endgame antagonist. Early story only needs them as background pressure and eventual justification for nuclear use and main-fleet arrival stakes. Full detail unlocks when the plot reaches intercontinental war.

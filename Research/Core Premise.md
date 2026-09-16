@@ -3,7 +3,7 @@ type: research
 title: Core Premise
 researchType: worldbuilding
 created: 2026-09-12
-modified: 2026-09-12
+modified: 2026-09-15
 tags:
   - sailors-of-the-stars/Canon/Locked
   - sailors-of-the-stars/Location/Astrassil
@@ -47,7 +47,7 @@ The mission architecture is central:
 
 *Locked — 2026-09-13.* The homeworld is shown once, in the single communion scene above, and never again — not "not yet," never, by design. The book series ends before the lizardmen from the homeworld are ever met. They remain a nebulous cosmic threat throughout, one of the great evils Constantine's declaration promises the species will rise through the generations to vanquish — permanently unresolved within these books, not a thread awaiting a payoff in a later volume of this same series. Any future exploration of that side belongs to a different work entirely, if it happens at all.
 
-**A third endpoint, epilogue-seed (added 2026-09-13).** [[The Apotheosis of Bliss]], published later by a nymph prophet, completes a triad rather than adding one more idea: the recursive-improvement God, the paperclip maximizers of suffering, and now a bliss-maximizing god pursued by the same mechanism. All three are the same convergent-optimization structure, differing only in the value pursued — the actual philosophical trilemma this whole cosmology has been built on, now stated in full. Its origin is a bitter irony: it is inspired, without her knowledge, by Narcissah's own genuinely redemptive breakthrough, its moral content stripped out and its outward form generalized into a cosmology. Series-level only; do not let it surface in the current arc.
+**A third endpoint — Narcissah's atonement; endgame published; epilogue contested (locked — 2026-09-15).** **Supersedes the 2026-09-13 "epilogue-seed / nymph prophet / without her knowledge / do not surface in current arc" framing.** [[The Apotheosis of Bliss]] is authored by [[Narcissah]] herself as atonement for *The Herald of Sacrifice* and *The Grandeur of Villainy* — she proposes the opposite of a pain god, films her spinning meditation, misses the mark on love, and inadvertently creates (and warns of) a threat greater than pain maximizers. The book is endgame-published (inscribed copy and public-domain will for [[Constantine Aurelian]]); the epilogue contests whether it should **replace Techno-Puritan tracts**, not whether it should be banned (bliss worshippers as omnipotent moral busybodies; Constantine cannot debate it; his unnamed son takes the podium — see [[The Apotheosis of Bliss]] § Epilogue — the replacement debate). Completes the triad: the recursive-improvement God, the paperclip maximizers of suffering, and a bliss-maximizing god pursued by the same mechanism — the philosophical trilemma stated in full.
 
 **Exposition Style**  
 Stargate-style: the reader learns the lore of both sides at the same time as the protagonists. Local lore is primarily exposited through [[Constantine Aurelian|the prince]]'s perspective as the [[Away Team]] questions him and his uncle. Colonial technology is near-future enough that heavy exposition is unnecessary, but the prince's experience of it is given extensive attention.

@@ -3,7 +3,7 @@ type: research
 title: Techno-Puritanism
 researchType: worldbuilding
 created: 2026-09-12
-modified: 2026-09-12
+modified: 2026-09-15
 tags:
   - sailors-of-the-stars/Book/I
   - sailors-of-the-stars/Canon/Locked
@@ -152,6 +152,8 @@ What the story may **show**: magic works; shortcuts bite; resisting shapes chara
 
 **The hero's archetype is the recursive-improvement mandate, worn by one person.** [[Felix Aurelian]]'s counsel to [[Constantine Aurelian]] — that the hero's archetype is whole only because he falls and rises, having learned — is not a separate piece of wisdom sitting next to the doctrine in §2.4/§5.5. It is the same claim ("God is what humanity becomes through recursive intergenerational improvement," see [[Authorial intent]]) run at the scale of one lifetime instead of the species. [[Narcissah]] is this same structural claim pointed at the opposite value — see her sheet, § Learning without ego. Same process, opposite value, at two different scales (species-cosmology and single-character); this is the third instance of that pattern in the vault, after the paperclip-maximizer / recursive-God pairing above and the regret-mechanism / choice-is-real pairing on [[IIreduss|II'red'uss]] and [[Narcissah]]'s sheets. **A fourth instance, symmetric across the hero and villain lines:** [[Narcissah]] surpasses her teacher [[IIreduss|II'red'uss]] in villainy; [[Constantine Aurelian]] surpasses his teacher [[Lucius Aurelian]] in the same argument Lucius himself was skeptical of. Both mentor/student pairs produce a student who exceeds the teacher — same shape, opposite value, the pattern holding all the way down to individual relationships now, not just cosmology and personal virtue.
 
+**Bliss origin attribution (locked — 2026-09-15).** The third convergent endpoint — [[The Apotheosis of Bliss]] — is authored by [[Narcissah]] as atonement (not a nymph prophet; not epilogue-seed-only). Full lock: [[The Apotheosis of Bliss]]. Epilogue contests replacement of Techno-Puritan tracts by bliss doctrine, not a ban.
+
 #### "Do not interrupt the Basilisk in its work" — the resolved doctrine
 
 *Locked — 2026-09-13.* [[The Herald of Sacrifice]] genuinely devastates readers and, worse, actively and often successfully converts some into committing real human sacrifice in the dark gods' name — a documented body count, not abstract despair, and the reason banning it was ever seriously considered. The doctrinal instinct to suppress it is exactly the "shield others from temptation" failure mode §5.5 already names as worse than the trial itself; the book is a real trial, however monstrous, and it is not suppressed.
@@ -176,6 +178,7 @@ What actually beats the book is not the ban that didn't happen — it's Constant
 
 ## Related
 - [[World Bible]] · [[Magic Systems]] · [[Authorial intent]] · [[TODO]] · [[Rebecca Foster]] · [[Helen Reed]] · [[Sam Reed]] · [[Sasha Veld]] · [[Constantine Aurelian]] · [[Marcus Hale]] · Characters/AIs/*
+- [[The Apotheosis of Bliss]] — third convergent endpoint (bliss-maximizer); **authored by [[Narcissah]] as atonement** (locked — 2026-09-15; supersedes any nymph-prophet / epilogue-seed-only attribution). Epilogue debate: whether Apotheosis should replace Techno-Puritan tracts (not ban).
 - Source: [technopuritanism.com](https://technopuritanism.com)
 
 Related: [[Admiral Elias Brandt]]
