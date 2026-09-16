@@ -1,7 +1,7 @@
 ---
 type: scene
 title: The Peace Offering
-sequence: 2
+sequence: 6
 act: 1
 chapter: 1
 status: idea

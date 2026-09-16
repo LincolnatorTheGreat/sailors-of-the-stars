@@ -1,7 +1,7 @@
 ---
 type: scene
 title: The Tutor's Proof
-sequence: 1
+sequence: 2
 act: 1
 chapter: 1
 status: idea

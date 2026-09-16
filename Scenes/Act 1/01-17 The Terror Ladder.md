@@ -1,7 +1,7 @@
 ---
 type: scene
 title: The Terror Ladder
-sequence: 17
+sequence: 19
 act: 1
 chapter: 1
 status: idea

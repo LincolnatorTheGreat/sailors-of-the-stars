@@ -1,7 +1,7 @@
 ---
 type: scene
 title: The Crown of Thorns
-sequence: 24
+sequence: 21
 act: 1
 chapter: 1
 status: idea
@@ -14,7 +14,7 @@ characters:
 location: ""
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Crown of Thorns - Notes.md
 created: 2026-09-13
-modified: 2026-09-15
+modified: 2026-09-16
 sourceNote: "[[Court Spymaster]]"
 wordcount: 421
 ---

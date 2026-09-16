@@ -1,7 +1,7 @@
 ---
 type: scene
 title: The Jericho Demonstration
-sequence: 16
+sequence: 18
 act: 1
 chapter: 1
 status: idea
@@ -14,7 +14,7 @@ characters:
 location: ""
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Jericho Demonstration - Notes.md
 created: 2026-09-12
-modified: 2026-09-15
+modified: 2026-09-16
 sourceNote: "[[Sasha Veld]]"
 wordcount: 293
 ---

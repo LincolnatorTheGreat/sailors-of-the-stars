@@ -1,7 +1,7 @@
 ---
 type: scene
 title: Metrology Before Machines
-sequence: 11
+sequence: 17
 act: 1
 chapter: 1
 status: idea
@@ -12,7 +12,7 @@ characters:
 location: ""
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/Metrology Before Machines - Notes.md
 created: 2026-09-12
-modified: 2026-09-15
+modified: 2026-09-16
 sourceNote: "[[Sasha Veld]]"
 wordcount: 242
 ---

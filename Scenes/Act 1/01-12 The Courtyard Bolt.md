@@ -1,7 +1,7 @@
 ---
 type: scene
 title: The Courtyard Bolt
-sequence: 12
+sequence: 11
 act: 1
 chapter: 1
 status: idea
@@ -16,7 +16,7 @@ characters:
 location: ""
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Courtyard Bolt - Notes.md
 created: 2026-09-12
-modified: 2026-09-15
+modified: 2026-09-16
 sourceNote: "[[Courtyard Bolt]]"
 wordcount: 404
 ---

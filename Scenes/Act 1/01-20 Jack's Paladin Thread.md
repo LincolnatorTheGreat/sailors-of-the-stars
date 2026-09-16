@@ -1,7 +1,7 @@
 ---
 type: scene
 title: Jack's Paladin Thread
-sequence: 20
+sequence: 25
 act: 1
 chapter: 1
 status: idea
@@ -14,7 +14,7 @@ characters:
 location: ""
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/Jack's Paladin Thread - Notes.md
 created: 2026-09-12
-modified: 2026-09-15
+modified: 2026-09-16
 sourceNote: "[[Jack Harlan]]"
 wordcount: 248
 ---

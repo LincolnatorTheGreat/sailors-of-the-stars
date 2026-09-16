@@ -1,7 +1,7 @@
 ---
 type: scene
 title: Marcus and the Bolt
-sequence: 13
+sequence: 12
 act: 1
 chapter: 1
 status: idea
@@ -13,7 +13,7 @@ characters:
 location: ""
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/Marcus and the Bolt - Notes.md
 created: 2026-09-12
-modified: 2026-09-15
+modified: 2026-09-16
 sourceNote: "[[Marcus Hale]]"
 wordcount: 253
 ---

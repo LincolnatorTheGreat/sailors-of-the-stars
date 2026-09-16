@@ -1,7 +1,7 @@
 ---
 type: scene
 title: Same Night — the Satan Line
-sequence: 14
+sequence: 13
 act: 1
 chapter: 1
 status: idea
@@ -11,7 +11,7 @@ characters:
 location: ""
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/Same Night — the Satan Line - Notes.md
 created: 2026-09-12
-modified: 2026-09-15
+modified: 2026-09-16
 sourceNote: "[[Sanctuary Theology]]"
 wordcount: 53
 ---

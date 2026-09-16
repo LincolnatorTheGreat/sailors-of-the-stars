@@ -1,7 +1,7 @@
 ---
 type: scene
 title: Ruth Refuses the Confiscation
-sequence: 4
+sequence: 5
 act: 1
 chapter: 1
 status: idea
@@ -15,7 +15,7 @@ characters:
 location: ""
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/Ruth Refuses the Confiscation - Notes.md
 created: 2026-09-12
-modified: 2026-09-15
+modified: 2026-09-16
 sourceNote: "[[Ruth the Maid]]"
 wordcount: 242
 ---

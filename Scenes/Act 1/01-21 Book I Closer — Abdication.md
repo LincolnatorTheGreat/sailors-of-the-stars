@@ -1,7 +1,7 @@
 ---
 type: scene
 title: Book I Closer — Abdication
-sequence: 21
+sequence: 20
 act: 1
 chapter: 1
 status: idea

@@ -1,7 +1,7 @@
 ---
 type: scene
 title: Book I Forest — Sasha
-sequence: 18
+sequence: 7
 act: 1
 chapter: 1
 status: idea
@@ -14,7 +14,7 @@ characters:
 location: ""
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/Book I Forest — Sasha - Notes.md
 created: 2026-09-12
-modified: 2026-09-15
+modified: 2026-09-16
 sourceNote: "[[Sasha Veld]]"
 wordcount: 117
 ---

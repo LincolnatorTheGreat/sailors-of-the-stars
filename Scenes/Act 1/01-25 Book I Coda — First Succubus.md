@@ -1,7 +1,7 @@
 ---
 type: scene
 title: Book I Coda — First Succubus
-sequence: 25
+sequence: 24
 act: 1
 chapter: 1
 status: idea

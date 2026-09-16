@@ -1,7 +1,7 @@
 ---
 type: scene
 title: The Spymaster's Validation
-sequence: 7
+sequence: 3
 act: 1
 chapter: 1
 status: idea
@@ -12,7 +12,7 @@ characters:
 location: ""
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Spymaster's Validation - Notes.md
 created: 2026-09-12
-modified: 2026-09-15
+modified: 2026-09-16
 sourceNote: "[[Court Spymaster]]"
 wordcount: 198
 ---
