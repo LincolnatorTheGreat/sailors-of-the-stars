@@ -41,6 +41,13 @@ Likewise, **claiming his honor — or any honor under his eye — without having
 **Ritual manifestation:** in the tongue-catch, that payment often arrives as arrows **blown off course into the audience**, killing spectators. The god collects from the liar’s luck-pool by spending it as lethal wind on whoever stands near enough to be paid with.
 
 
+
+## Great feat — fist on the shaft (locked — 2026-09-16)
+
+[[Xolvashtor|Xol'vash'tor]]'s own great tongue-catch feat: the arrow went **down his throat**, cutting his tongue **fully in half**, and he **caught the shaft in his fist** at the moment the cut finished — stopping the kill with his hand after the fork was already done. That is the daylight god’s honest ultimate: honor earned in the open, luck and nerve spent in public, no smoke.
+
+Mortals who claim to have matched it without having done so are claiming **his** honor. See [[Narcissah]] § The final arrow — inside the mouth for the greatest knife-tongued recreation ever believed.
+
 ## Cosmic scale — riderless vessel (locked — 2026-09-13)
 
 At RKKV scale, the same theology names the too-close band: total ritual success erased at random when the emptied, blind vessel still strikes the world just claimed. Riders who attempt conquest rather than mere annihilation knowingly gamble against him by name.
