@@ -16,7 +16,7 @@ characters:
 location: ""
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Public Square - Notes.md
 created: 2026-09-12
-modified: 2026-09-15
+modified: 2026-09-16
 sourceNote: "[[Narcissah]]"
 wordcount: 1016
 ---
@@ -60,6 +60,15 @@ She wants the mob to tear the royal couple apart, not to kill them herself. She 
 
 **Corrected, 2026-09-13 — this is not a thrown tablet, it is Daisy's deliberate counter.** The crowd toward the back was set up to watch Constantine's victory speech on the jumbotron; Daisy plays the hatch's helmet-cam footage on that same screen instead, with a second camera on Narcissah's own face in the corner so the whole crowd watches her reaction live alongside the footage. Daisy delivers one acerbic line — something dismissive about watching her daddy die — and that is the whole counter. It works precisely because Narcissah went indirect: a direct attack on Daisy might have stopped her from acting at all; an attack on Constantine leaves her free to. At first Narcissah is delighted — Uncle Marcus the chair, the irony, Daddy would have loved that exit. She anticipates the last words. She recognizes the perfect laugh in the back of her mind. It is irrelevant to the screaming incoherent rage. She idly savors the artistry of the chair's broken laugh as her psyche tears itself apart.
 
+### Last scheme — make Father proud once more (locked — 2026-09-16)
+
+**While she is screaming at her betrayal, she appreciates the artistry of it.** She decides to make her father proud **one last time** and set **one more** devious scheme of betrayal:
+
+1. Have [[Constantine Aurelian]] **forgive her from the goodness of his heart** in order to **save the world** —
+2. **Then laugh in his face** for falling for the act.
+
+This is her **foulest betrayal of all** of him — planned here; paid out in [[05-50 The Holy Light Ordeal]]. The beg that follows (holy light / don't kill her) is the setup that can make that forgiveness look necessary to save the world. **Exact beg/warning phrasing still OPEN** — do not invent.
+
 This replaces the old "special-forces team corners her privately" staging. Update any stray line that still says otherwise.
 
 Empathy is recognition, not innocence: she is the stolen spouse *and* the woman who says the whisper. She has to hate the art *and* admit it was hers.
@@ -78,6 +87,10 @@ On arrival [[Narcissah]] sets up a plague workshop. Her greatest masterpiece is 
 Self-breeding mosquitoes already seeded (earlier lock) stay the mosquito line; airborne is the final announced masterpiece on top.
 
 ## Open
+
+- Last-scheme (forgive-then-laugh) **locked — 2026-09-16**; payoff in [[05-50 The Holy Light Ordeal]].
+- Exact beg/warning phrasing after recording flips her — still OPEN.
+
 
 - **Who barred** Narcissah from developing the airborne plague earlier? Do not invent.
 - **Beg / warning phrasing** after the shield dies ("beg them not to kill her… she can stop the mosquitoes… learn holy light"). Exact wording and whether it is beg, warning, bargain, or spite — ask the author. Do not invent phrasing beyond the existing beat note.

@@ -6,7 +6,7 @@ act: 5
 chapter: 5
 status: idea
 pov: ""
-synopsis: "Major supersession 2026-09-15 (A9+A10+A11): Holy Light ladder; deliberate betrayal of Constantine's familial love; Narcissah authors and films Apotheosis of Bliss; one spin to ash with Constantine in footage; holy-light echo burns plague. Rung-2 failure OPEN."
+synopsis: "A9+A10+A11: Holy Light ladder; square-born forgive-then-laugh scheme broken into real repentance when she sees herself in his eyes; Apotheosis filmed; one spin to ash; holy-light echo burns plague. Rung-2 ordeal mechanics OPEN."
 characters:
   - "[[Narcissah]]"
   - "[[Constantine Aurelian]]"
@@ -17,7 +17,7 @@ characters:
 location: ""
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Holy Light Ordeal - Notes.md
 created: 2026-09-12
-modified: 2026-09-15
+modified: 2026-09-16
 sourceNote: "[[Narcissah]]"
 wordcount: 1116
 ---
@@ -39,16 +39,19 @@ Order of attempts to reach the love required for holy light (A9):
 3. **Mother's love** — comes an inch from working.
 4. Replaying the happiest moment with mother; the "rocking back and forth" line hits — destroyed again.
 
-## Constantine betrayal — deliberate (locked — 2026-09-15)
+## Constantine betrayal — deliberate (locked — 2026-09-15; scheme locked — 2026-09-16)
 
-**Supersedes** the 2026-09-13 accidental-misunderstanding / joyful-laugh-misread / "taint" / Richter-unflappability self-blame / Felix's-two-attempts catalyst for Constantine's fall (see also [[Constantine Aurelian#The fall answered (locked — 2026-09-13)|Constantine Aurelian § The fall answered]] — to be rewritten on that sheet).
+**Supersedes** the 2026-09-13 accidental-misunderstanding / joyful-laugh-misread / "taint" / Richter-unflappability self-blame / Felix's-two-attempts catalyst for Constantine's fall, **and** the earlier A10 summary that named "deliberate" without the scheme (see [[Constantine Aurelian#The fall answered (locked — 2026-09-15)|Constantine Aurelian § The fall answered]]).
 
 - Betrayal of Constantine's familial love was **deliberate**, not accidental.
-- She wanted to repent from seeing her own pain in his eyes.
-- Constantine, even in anguish, sees her dawning horror; with great courage he goes to forgive her.
+- **The scheme (conceived in [[05-49 The Public Square]]):** while screaming at her betrayal she still **appreciates the artistry**; she decides to make her father proud one last time — have Constantine **forgive her from the goodness of his heart to save the world**, **before she laughs in his face** for falling for the act. Her foulest betrayal of all.
+- **When he does forgive her that way**, she **sees herself in his eyes** and realizes the **enormity** of what being such a monster means. **Then** she begins to **actually** repent — **not as an act**.
+- Constantine, even in anguish, sees her dawning horror; with great courage he goes to forgive her (exactly the move the scheme required — and what breaks it into real repentance).
 - He arrives, sees her spinning briefly, then she flashes holy light and turns to ash.
 - **His fall:** he thinks he did not forgive fast enough to prevent [[The Apotheosis of Bliss]]; he believes his cowardice caused the birth of a second cosmic horror.
 - What finally reaches him after that fall: **OPEN** on [[Felix Aurelian]] (replacement for the superseded two-attempts counsel). Do not invent here.
+
+**Note on rung 2:** the ladder still has Constantine's love failing as a holy-light rung (A9). How that maps onto the scheme / actual-repentance beat remains **OPEN** for exact ordeal mechanics — do not invent beyond this lock.
 
 ## Apotheosis of Bliss — authored and filmed (locked — 2026-09-15)
 

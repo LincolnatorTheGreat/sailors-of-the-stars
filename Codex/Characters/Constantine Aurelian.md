@@ -22,7 +22,7 @@ misbelief: Told he was unworthy as a child and believed it. Court Spymaster orde
 formativeMemories: "Childhood: tutors replaced and told the old ones left because he wasn't good enough; father forced to berate him. Mechanism on page one: notices a book that was not in the library yesterday and talks himself out of trusting his own correct perception. Relentless self-study in the imperial library."
 startingPoint: On the run after being discovered with Scripture; hidden brilliance the court failed to finish smothering.
 goal: "To be worthy — later declared publicly: to become the archetype every future brave, wise, and great leader and hero will be cut from."
-expectedChange: "Hidden brilliance → sanctuary → conversion → marriage in-faith to Sasha → abdication coda → restorer who still asks if he is worthy → the Inversion speech → fall after deliberate betrayal and Apotheosis (A10/A11: believes he forgave too late) → rise OPEN (Felix answer superseded; replacement OPEN) → epilogue: son takes the podium against the Satyr's daughter in the Apotheosis-vs-tracts replacement debate (A12)."
+expectedChange: "Hidden brilliance → sanctuary → conversion → marriage in-faith to Sasha → abdication coda → restorer who still asks if he is worthy → the Inversion speech → fall after Narcissah's forgive-then-laugh scheme and Apotheosis (A10/A11: believes he forgave too late) → rise OPEN (Felix answer superseded; replacement OPEN) → epilogue: son takes the podium against the Satyr's daughter in the Apotheosis-vs-tracts replacement debate (A12)."
 created: 2026-09-12
 modified: '2026-09-15'
 tags:
@@ -168,9 +168,18 @@ Full scene: [[05-50 The Holy Light Ordeal]].
 
 Plan lock only (full ladder lives on [[Narcissah]]'s Holy Light ordeal): (1) Father's love — fails; (2) **Constantine's love — fails**; (3) Mother's love — comes an inch from working; (4) replaying happiest moment with mother, "rocking back and forth" line hits — destroyed again. This sheet's fall (A10) is the deliberate-betrayal expression of rung 2 failing — not accidental teaching-harm.
 
-### Deliberate betrayal, then the attempt to forgive (A10)
+### Deliberate betrayal, then the attempt to forgive (A10; scheme locked — 2026-09-16)
 
-[[Narcissah]]'s betrayal of Constantine's familial love was **deliberate**, not accidental. Afterward she wanted to repent — she saw her own pain in his eyes. Constantine, even in anguish, sees her dawning horror; with great courage he goes to forgive her. He arrives, sees her spinning briefly, then she flashes holy light and turns to ash.
+**Supersedes** the earlier A10 summary that stopped at "deliberate betrayal" + "saw her own pain in his eyes" without naming the scheme.
+
+[[Narcissah]]'s betrayal of Constantine's familial love was **deliberate**, not accidental. **Conceived in [[05-49 The Public Square]]:** while she is screaming at her own unmaking (the recording / hatch betrayal), she still **appreciates the artistry of it**. She decides to make her father proud **one last time** and set **one more** devious scheme of betrayal:
+
+- Have Constantine **forgive her from the goodness of his heart** in order to **save the world** —
+- **before she laughs in his face** for falling for the act.
+
+That is her **foulest betrayal of all** — weaponizing his goodness and the world's need. **When it lands** — when he does forgive her that way — she **sees herself in his eyes**, and comes to realize the **enormity** of what her being such a monster actually means. **Only then** does she begin to **actually** repent — **not as an act**.
+
+Constantine, even in anguish, sees her dawning horror; with great courage he goes to forgive her (the very move her scheme required — and what breaks it). He arrives, sees her spinning briefly, then she flashes holy light and turns to ash. Full beat detail: [[05-49 The Public Square]] · [[05-50 The Holy Light Ordeal]] · [[Narcissah]].
 
 ### His fall
 
@@ -249,7 +258,7 @@ Moved to scene → [[05-44 Pre-bat — Constantine]]
 
 ## Character Arc
 - Hidden brilliance → tutor siege → book that was not there → two flights → hand on Ruth's pulse → sanctuary → Sasha over ~2 years → conversion → marriage in-faith at ~19 → abdication coda → restorer who still asks if he is worthy → election audience and the head that goes back on → the square almost takes the answer away.
-- **Forgiveness and Apotheosis (locked — 2026-09-15, A10/A11):** deliberate betrayal by [[Narcissah]]; he goes to forgive; arrives as she spins, flashes holy light, and turns to ash; fall = believes he forgave too late and midwifed [[The Apotheosis of Bliss]]. Inscribed copy as repenting older sister — the one book he cannot read. How he rises after: OPEN (Felix answer superseded).
+- **Forgiveness and Apotheosis (locked — 2026-09-15, A10/A11; scheme — 2026-09-16):** [[Narcissah]]'s foulest scheme (forgive-to-save-the-world, then laugh); he goes to forgive; she sees herself in his eyes and actually repents; arrives as she spins, flashes holy light, and turns to ash; fall = believes he forgave too late and midwifed [[The Apotheosis of Bliss]]. Inscribed copy as repenting older sister — the one book he cannot read. How he rises after: OPEN (Felix answer superseded).
 - **Epilogue (locked — 2026-09-15, A12; opponent locked — 2026-09-16):** replacement debate (Apotheosis vs Techno-Puritan tracts, not a ban); [[The Satyr]]'s daughter argues for overwrite; he cannot go; unnamed son takes the podium. Distinct from the Herald open-court ban / Tutor's Proof mirror arc.
 
 ## Personality
@@ -269,7 +278,7 @@ Moved to scene → [[05-44 Pre-bat — Constantine]]
 - **[[Court Spymaster]]**: Executes him personally, at the end of Book I, with a thermal-expansion crown of thorns built from materials science learned from the colonists. See [[01-24 The Crown of Thorns]].
 - **[[Sasha Veld]]**: Mentor → wife after conversion. Impromptu beheading after the election audience. Faustina's "blacksmith barbarian from the sky."
 - **[[Daisy]]**: AR agent. Aggressive shipper. The voice that IDs Narcissah at the labor-firm audience.
-- **[[Narcissah]]**: Received at court. Almost claimed as family (leave that beat alone — Public Square / almost-claimed material unchanged). The voice that later tells him winning was the apocalypse and that the shield is his mother. **Locked 2026-09-15 (A10/A11):** deliberate betrayal of his familial love; he went to forgive her; she dies in holy light as he arrives. Signs the inscribed [[The Apotheosis of Bliss]] as his **repenting older sister**. See § The fall answered, § The inscribed copy.
+- **[[Narcissah]]**: Received at court. Almost claimed as family (leave that beat alone — Public Square / almost-claimed material unchanged). The voice that later tells him winning was the apocalypse and that the shield is his mother. **Locked 2026-09-15 (A10/A11; scheme — 2026-09-16):** square-born scheme — extract his world-saving forgiveness then laugh in his face; when he forgives she sees herself in his eyes and actually repents (not an act); she dies in holy light as he arrives. Signs the inscribed [[The Apotheosis of Bliss]] as his **repenting older sister**. See § The fall answered, § The inscribed copy.
 - **[[Away Team]]**: Rescued him and saved the Maid.
 
 ## Notes

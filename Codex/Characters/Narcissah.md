@@ -19,9 +19,9 @@ fears: "The question she was too afraid to ask: whether he loved her; what she w
 misbelief: "Believed II'red'uss's craftsman's pride was love. Fear of asking whether a father who raised her as a weapon actually loved her let the lie hold for centuries."
 formativeMemories: "Daughter of Marcus Aurelian and his wife (who died in an early choice-trap). Kept as slave of a cruel son, then \"saved\" and molded by II'red'uss as the blade to pierce Marcus's heart — raised from childhood with a bow in her hands. Does not know rocking-chair Uncle Marcus is her biological father."
 accomplishments: "Co-author The Grandeur of Villainy; solo sequel The Herald of Sacrifice; author of The Apotheosis of Bliss (atonement after realizing depths of her evil); forked-tongue lichdom trial (three catches; final read as Xol fist-feat, actually piercing+sleight; priest dies on tie); near-peak human archery (childhood bow; keyhole / three-coin benchmarks); extensive knives / knife-throwing / knapped-obsidian shuriken; willing-blood lifelikeness (devotee bites; full drain at sculpture); known-betrayal sculpture test (open mockery / praise-to-living; glaring lie refused when told truth); bats — form and function her craft (plaguecraft completed by adoptive mother); airborne necromantic plague masterpiece; synthesis ceiling of villainous-seductress type."
-secrets: "Does not know Uncle Marcus is her father (and he does not know until the hatch). First-sculpture devotee's withheld truth orbits the same secret. Final tongue-catch: piercing caught the arrowhead; fist-on-shaft was sleight recreating Xol's feat — greatest knife-tongue lie, sheltered by Smoking Scheme. Permanent base-of-tongue obsidian embed known only to II'red'uss."
+secrets: "Does not know Uncle Marcus is her father (and he does not know until the hatch). First-sculpture devotee's withheld truth orbits the same secret. Final tongue-catch: piercing caught the arrowhead; fist-on-shaft was sleight recreating Xol's feat — greatest knife-tongue lie, sheltered by Smoking Scheme. Permanent base-of-tongue obsidian embed known only to II'red'uss. Square scheme: extract his forgiveness to save the world, then laugh in his face — broken when she sees herself in his eyes and actually repents."
 startingPoint: "Authentic monster for centuries — gleefully filled the mold; molded in, not a secret good girl. Inverted basilisk: wants you to fail; sculpture betrayal is a known test; open mockery then praise for passing; some pass and she breaks them again; greatest glaring lie — honest truth actively refused."
-expectedChange: "Third pole of the Basilisk-dive: looks back when the love-lie collapses. Holy Light ladder (A9): father's love fails; Constantine's love fails; mother's love comes an inch from working; replaying happiest moment with mother, the 'rocking back and forth' line hits and destroys her again. Constantine betrayal deliberate (not accidental): wanted to repent from seeing her own pain in his eyes; he goes to forgive; she flashes holy light and turns to ash (Apotheosis filming)."
+expectedChange: "Third pole of the Basilisk-dive: looks back when the love-lie collapses. Square: appreciates artistry while screaming; one last scheme — extract Constantine's world-saving forgiveness, then laugh in his face. When he forgives, sees herself in his eyes; actual repentance (not an act). Holy Light ladder (A9); ash / Apotheosis filming."
 created: 2026-09-12
 modified: '2026-09-15'
 tags:
@@ -167,15 +167,19 @@ Do not linger on ordinary shopkeepers as *normal commerce* buying penny-slaves. 
 
 Moved to scene → [[05-47 Vampire-Bat Opera]]
 
-## Public square (replaces private hunter-corner — locked 2026-09-11)
+## Public square (replaces private hunter-corner — locked 2026-09-11; last-scheme beat locked — 2026-09-16)
 
-Moved to scene → [[05-49 The Public Square]]
+Moved to scene → [[05-49 The Public Square]].
+
+**While screaming at the recording-betrayal, she still appreciates the artistry.** She decides to make her father proud one last time: one more scheme — Constantine's genuine forgiveness to save the world, then laugh in his face for the act. That scheme is her foulest betrayal of him; its collapse into real repentance belongs to [[05-50 The Holy Light Ordeal]].
 
 ## Holy Light ordeal (locked — 2026-09-11; Constantine's role added 2026-09-13; catalyst supersession locked — 2026-09-15)
 
 Moved to scene → [[05-50 The Holy Light Ordeal]].
 
-**Supersedes the 2026-09-13 "accidental, already-forgiven harm blocks the Light" framing.** The catalyst is deliberate betrayal of Constantine's familial love, not accident (see § Family triad and Narcissah's limits; § Mother's last joke; § The Apotheosis of Bliss). She wanted to repent from seeing her own pain in his eyes; Constantine, even in anguish, sees her dawning horror and with great courage goes to forgive her; he arrives, sees her spinning briefly, then she flashes holy light and turns to ash. The spinning-meditation path is the filmed atonement for *The Apotheosis of Bliss*, not a fallback after accidental block. His own fall and recovery: [[Constantine Aurelian#The fall answered (locked — 2026-09-13)|Constantine Aurelian § The fall answered]] (that section itself is scheduled for A10 supersession on his sheet).
+**Supersedes the 2026-09-13 "accidental, already-forgiven harm blocks the Light" framing.** The catalyst is deliberate betrayal of Constantine's familial love, not accident.
+
+**The scheme (locked — 2026-09-16; supersedes vague A10 "deliberate" without naming it).** In [[05-49 The Public Square]], while screaming at her betrayal (the recording), she still **appreciates the artistry of it**. She decides to make her father proud **one last time** and set **one more** betrayal: have [[Constantine Aurelian]] **forgive her from the goodness of his heart to save the world**, **before she laughs in his face** for falling for the act. That is her foulest betrayal. When he does forgive her that way, she **sees herself in his eyes** and realizes the **enormity** of being such a monster — and **only then** begins to **actually** repent, **not as an act**. He arrives as she spins; she flashes holy light and turns to ash. The spinning-meditation path is the filmed atonement for *The Apotheosis of Bliss*. His fall and recovery: [[Constantine Aurelian#The fall answered (locked — 2026-09-15)|Constantine Aurelian § The fall answered]]. Scene locks: [[05-49 The Public Square]] · [[05-50 The Holy Light Ordeal]].
 
 
 ## Family triad and Narcissah's limits (locked — 2026-09-15)
