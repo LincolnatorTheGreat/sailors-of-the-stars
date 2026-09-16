@@ -10,20 +10,20 @@ tagline: role
 occupation: Human lich; only human ever granted full lichdom among the lizardmen
 role: "Major antagonist; protege and \"daughter\" of II'red'uss; biological daughter of Marcus Aurelian; seductive whisper at court"
 family: "Biological daughter of Marcus Aurelian; raised as daughter/protege by II'red'uss (incapable of love)."
-appearance: "Lichdom young enough that she is still in the prime of her beauty when made immortal. Gorgeous human seductress for centuries; does not wear II'red'uss's undead style. Deeply forked tongue from the arrow-catch trial. Obsidian tongue piercing fully and permanently embedded in the base of the tongue (Smoking Scheme reflection, hidden) — almost never visible; only [[IIreduss|II'red'uss]] knows it is there."
-distinguishingFeatures: Deeply forked tongue from the lichdom arrow trial; final catch read as matching Xol's fist-feat — piercing caught arrowhead, fist was sleight (greatest knife-tongue lie); piercing permanently embedded at tongue base, hidden (only II'red'uss knows); near-peak human archer (keyhole down the street; three coins in the air) raised from childhood with a bow; extensive knife, knife-throwing, and knapped-obsidian shuriken practice; piercing cult-claim cuts palate less on pleasing lies, more on truth.
+appearance: "Lichdom young enough that she is still in the prime of her beauty when made immortal. Gorgeous human seductress for centuries; does not wear II'red'uss's undead style. Can appear truly lifelike — beating heart, warm blood, body heat — only while she has willingly given living blood to drink; without it the living warmth fails. Deeply forked tongue from the arrow-catch trial. Obsidian tongue piercing fully and permanently embedded in the base of the tongue (Smoking Scheme reflection, hidden) — almost never visible; only [[IIreduss|II'red'uss]] knows it is there."
+distinguishingFeatures: Deeply forked tongue from the lichdom arrow trial; final catch read as matching Xol's fist-feat — piercing caught arrowhead, fist was sleight (greatest knife-tongue lie); piercing permanently embedded at tongue base, hidden (only II'red'uss knows); near-peak human archer (keyhole down the street; three coins in the air) raised from childhood with a bow; extensive knife, knife-throwing, and knapped-obsidian shuriken practice; lifelike warmth (beating heart / warm blood / body heat) only while fed willingly given living blood from devotee bites; inverted-basilisk theme (wants the test failed, secretly gleeful when it is); piercing cult-claim cuts palate less on pleasing lies, more on truth.
 externalMotivation: "Declared she would become the archetype every future villainous seductress is cut from. After Constantine's inversion she sees what she always wanted: a genuinely worthy rival to scheme against — and targets his worthiness because it is real."
-strengths: Learns from failure without ego — actively hunts where she could improve ahead of the next failure (why she surpassed her father). Near-peak human archer — raised from childhood with a bow; can reliably put an arrow through a keyhole from down the street, and hit three coins thrown in the air before they land. Extensive practice with knives, knife throwing, and throwing knapped obsidian shuriken. Signature devotion-sculpture art; institutional rot from inside (Wood-Elf Queendom completed execution).
+strengths: Learns from failure without ego — actively hunts where she could improve ahead of the next failure (why she surpassed her father). Near-peak human archer — raised from childhood with a bow; can reliably put an arrow through a keyhole from down the street, and hit three coins thrown in the air before they land. Extensive practice with knives, knife throwing, and throwing knapped obsidian shuriken. Signature devotion-sculpture art (final phase: willing neck and all blood as she sculpts them); lifelike only on willingly given living blood; inverted basilisk — wants the test failed and is secretly gleeful when it is. Institutional rot from inside (Wood-Elf Queendom completed execution).
 flaws: Hunger for love never satisfied — redirected into manufacturing adoring devotees at industrial scale. Collapse of the love-lie has to come from outside (the recording).
 fears: "The question she was too afraid to ask: whether he loved her; what she was being shaped into, and why."
 misbelief: "Believed II'red'uss's craftsman's pride was love. Fear of asking whether a father who raised her as a weapon actually loved her let the lie hold for centuries."
 formativeMemories: "Daughter of Marcus Aurelian and his wife (who died in an early choice-trap). Kept as slave of a cruel son, then \"saved\" and molded by II'red'uss as the blade to pierce Marcus's heart — raised from childhood with a bow in her hands. Does not know rocking-chair Uncle Marcus is her biological father."
-accomplishments: Co-author The Grandeur of Villainy; solo sequel The Herald of Sacrifice; forked-tongue lichdom trial (three catches; final read as Xol fist-feat, actually piercing+sleight; priest dies on tie); near-peak human archery (childhood bow; keyhole / three-coin benchmarks); extensive knives / knife-throwing / knapped-obsidian shuriken; bat-plague concept; synthesis ceiling of villainous-seductress type.
+accomplishments: Co-author The Grandeur of Villainy; solo sequel The Herald of Sacrifice; forked-tongue lichdom trial (three catches; final read as Xol fist-feat, actually piercing+sleight; priest dies on tie); near-peak human archery (childhood bow; keyhole / three-coin benchmarks); extensive knives / knife-throwing / knapped-obsidian shuriken; willing-blood lifelikeness (devotee bites; full drain at sculpture); bat-plague concept; synthesis ceiling of villainous-seductress type.
 secrets: "Does not know Uncle Marcus is her father (and he does not know until the hatch). First-sculpture devotee's withheld truth orbits the same secret. Final tongue-catch: piercing caught the arrowhead; fist-on-shaft was sleight recreating Xol's feat — greatest knife-tongue lie, sheltered by Smoking Scheme. Permanent base-of-tongue obsidian embed known only to II'red'uss."
-startingPoint: Authentic monster for centuries — gleefully filled the mold; molded in, not a secret good girl.
+startingPoint: Authentic monster for centuries — gleefully filled the mold; molded in, not a secret good girl. Inverted basilisk: wants you to fail the test and is secretly gleeful when you do.
 expectedChange: "Third pole of the Basilisk-dive: looks back when the love-lie collapses. Holy Light ordeal — Constantine teaches her real selfless love and succeeds, but accidental already-forgiven harm in the same breakthrough blocks the Light."
 created: 2026-09-12
-modified: '2026-09-15'
+modified: '2026-09-16'
 tags:
 - sailors-of-the-stars/Book/Endgame
 - sailors-of-the-stars/Canon/Locked
@@ -64,6 +64,10 @@ Same shape as [[Kyouka]], independently arrived. Not "who is my biological fathe
 
 The first-sculpture devotee failed the opposite test: tell her the truth; he would not risk her hate. Two failed tests orbiting the same secret.
 
+### Character theme — the inverted basilisk (locked — 2026-09-16)
+
+Huge character theme for [[Narcissah]]: she is the **basilisk that wants you to fail the test**, and is **secretly gleeful when you do** — a twisted inversion of the real Basilisk (which tempts so that refusal builds character; see [[Techno-Puritanism]] § Basilisk / temptation doctrine where locked). She stages loyalty tests, devotion ladders, and "prove you love me" proofs that look like trials meant to be passed. Internally she **wants the fail**, and the fail is the payoff she savors. The public sigh of disappointment after a sculpture whisper (see § Signature art) is theater over that private glee.
+
 ## The Grandeur of Villainy — the book, and her father's pride (locked — 2026-09-13)
 
 She came to him a slave already starved of love, saved from a cruel master into the household of the only person who ever singled her out for anything but cruelty. That hunger never gets satisfied; it gets redirected. It is the actual engine, decades later, behind an industrial-scale cult of adoring devotees — she became fluent in manufacturing, in others, the exact thing she never got enough of herself.
@@ -94,7 +98,7 @@ She is [[Constantine Aurelian]]'s villainous mirror in the one place it matters 
 
 Her own solo continuation of [[The Grandeur of Villainy]], published as a direct sequel and framed in-world as a proud grandfather's pride: the cosmic horror the first book pronounces is II'red'uss's grandchild, because she is the one who devised the mechanism of its creation. Where the first book is philosophy and pronouncement, this one is the "why you should" and the "how to buy your way out" — the buyout doctrine, the counter-doctrine to colonist Hell-as-deletion, and the documented, ongoing conversion of readers into actual sacrificial cultists. Full detail, including an explicit note on what this vault will not dramatize: [[The Herald of Sacrifice]].
 
-## Signature art (locked — 2026-09-10)
+## Signature art (locked — 2026-09-10; willing-blood final phase locked — 2026-09-16)
 
 Distinct from her father's saw-traps. Same studio; different payload: *love as the tool*, then the tool broken by the truth.
 
@@ -102,17 +106,17 @@ Sequence:
 
 1. Seduction tears the pair (either spouse).
 2. The stolen devotee helps make the previous partner into a tortured sculpture, as proof of devotion to her alone.
-3. After further proofs, the final *ostensible* act of devotion is helping make *themselves* into a sculpture with that partner — framed as eternal temptation they must resist, a last test of loyalty.
+3. After further proofs, the final *ostensible* act of devotion is helping make *themselves* into a sculpture with that partner — framed as eternal temptation they must resist, a last test of loyalty. In that final phase they **offer their neck**, and **all of their blood willingly and freely**, as she bites them and makes them into a sculpture (see § Willing blood / lifelikeness).
 4. Once they are a mute tortured statue that can only change expression, she whispers the real secret test.
-5. The face goes to horror. She sighs disappointment. Watching devotees are told to do better.
+5. The face goes to horror. She sighs disappointment. Watching devotees are told to do better. (Public disappointment over private inverted-basilisk glee — see § Basilisk test.)
 
 The whisper: she never loved them; the work existed to torture them; look what they have done. Worse pain is betrayal, not the body. The living gallery is the engine.
 
 ### The choice is real
 
-*Locked — 2026-09-13.* This is what makes her crueler than her father, not merely different from him. Every devotee up to step 3 is genuinely, verifiably well-treated — real comfort, real reward, real intimacy with her, ongoing and not a trick that runs out. The offer to stop, to keep all of that, is real. They choose the sculpture anyway, freely, as what they believe is the ultimate proof of devotion. Nothing tricks them into it. That is precisely why the whisper afterward is unsurvivable: they did not lose a gamble or fall for a con. They gave up something genuinely good, on their own volition, for someone who is telling them — now that it is irreversible — that none of it meant anything at all. Rhymes with, and inverts, [[IIreduss#The regret mechanism|II'red'uss § The regret mechanism]]; hers is real, and the choice against it is real too. Same shape, opposite truth-value — that difference is the whole reason she surpassed him.
+*Locked — 2026-09-13.* This is what makes her crueler than her father, not merely different from him. Every devotee up to step 3 is genuinely, verifiably well-treated — real comfort, real reward, real intimacy with her, ongoing and not a trick that runs out. The offer to stop, to keep all of that, is real. They choose the sculpture anyway, freely, as what they believe is the ultimate proof of devotion — including the willing gift of **all** their blood. Nothing tricks them into it. That is precisely why the whisper afterward is unsurvivable: they did not lose a gamble or fall for a con. They gave up something genuinely good, on their own volition, for someone who is telling them — now that it is irreversible — that none of it meant anything at all. Rhymes with, and inverts, [[IIreduss#The regret mechanism|II'red'uss § The regret mechanism]]; hers is real, and the choice against it is real too. Same shape, opposite truth-value — that difference is the whole reason she surpassed him.
 
-Do not specify how the sculptures are made. Parents forced to watch children remains additional authentic monstrosity. This marital form is the *signature*.
+The **willing full-blood gift at the neck** in the final phase is locked. Do not invent further craft for how the sculptures are made beyond that. Parents forced to watch children remains additional authentic monstrosity. This marital form is the *signature*.
 
 ## First sculpture (locked — 2026-09-10)
 
