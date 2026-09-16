@@ -14,7 +14,7 @@ characters:
 location: ""
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Tutor's Proof - Notes.md
 created: 2026-09-12
-modified: 2026-09-15
+modified: 2026-09-16
 sourceNote: "[[Constantine Aurelian]]"
 wordcount: 359
 ---
@@ -31,6 +31,7 @@ Full blocking: [[Book I Contact]].
 - [[Faustina Aurelian]] overhears, comforts him, walks him to the planted book. Reader must see a warm mother in this scene. He discards the thought that the book was never there.
 - Math is the one place tutors cannot lie. Second tutor's last redoubt: the theory resembles Christian scholars. Question: *if the math isn't wrong, are the Christians actually right?* Secondary sources first, then Scripture.
 - He quotes the book in a private debate while telling himself he is not converting like the ancestor. Looks up into primal terror. Tutor bolts.
+- **Endgame mirror (locked — 2026-09-16):** this private Scripture-to-tutor proof that the good book is right is the direct structural inverse of [[Constantine Aurelian#Direct mirror of the Tutor's Proof (locked — 2026-09-16)|Constantine Aurelian § Direct mirror of the Tutor's Proof]] — the later live reading/commentary of the villains' book to the world, proving the book of evil wrong.
 - **Incident one — palace:** meal cart jams the closet; whistle; barred door; bedsheet rope; dead-drop to the Ladies of Our Martyr; heading to Lucius. No blood.
 - **Incident two — forest:** search party confused by the away team on a botany walk; guns; Jack's second blade-catch; Sasha/Vespera; Kyouka-PTSD hesitation; Taillights donut to Valkyries; Ruth's throat; his hand on her pulse is the missing monitor; defibrillation he has no category for.
 
