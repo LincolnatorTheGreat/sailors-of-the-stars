@@ -2,7 +2,7 @@
 type: note
 title: Key Early Plot Beats
 created: 2026-09-12
-modified: 2026-09-12
+modified: 2026-09-16
 tags:
   - sailors-of-the-stars/Book/I
   - sailors-of-the-stars/Flow/Outline
@@ -16,7 +16,7 @@ tags:
 2. [[Away Team]] keeps the cherry-red Iron-Cross VTOL hidden.
 3. [[Constantine Aurelian]] and his maid flee after the Scripture is discovered by the spymaster, who attempts to assassinate Constantine before this can become widely known; false-flag assassination attempt is foiled by the maid.
 4. They are making for the uncle's lands when the remaining assassins catch up. Away team stumbles into the fight, kills the assassins (bullet holes through armor), and performs emergency surgery that saves the maid.
-5. Team flies Constantine directly to the uncle, causing the tracking spies to believe him dead. Bodies are found weeks later; the court realizes he lives.
+5. Medevac to orbit for surgery, then “Heaven,” then to the uncle’s manor ([[Book I]] §3b–3c–4) — **not** a direct flight to the uncle. **Publicly** Constantine is *missing*; the [[Court Spymaster]] knows of the abduction immediately from the assassin leader’s report. **Weeks later**, a spy in [[Lucius Aurelian]]’s household reports the sky-people at the manor with Constantine (RULED 2026-09-16). Supersedes “flies Constantine directly to the uncle / tracking spies believe him dead / bodies found weeks later.” **Open (TO CONFIRM):** whether any bodies-found beat survives as something else — leave unresolved; do not invent.
 6. Peaceful contact with a nominally friendly scholar-noble (the uncle). Temporary safe haven in his manor. Mapping, cultural exchange, and the beginning of real political calculation begin here.
 7. Prince receives AR glasses; [[Daisy]] begins her shipping campaign and running commentary. He is exposed to meme culture via the group chat and DMs; most of it remains incomprehensible, but he slowly acquires partial literacy with Daisy's help.
 8. Long-term: land negotiation under the ticking clock of the main colony ship's arrival; gradual unification project with Constantine as the legitimate restorer; industrial and military technical assistance; slavery and Christian questions; eventual larger threats.
