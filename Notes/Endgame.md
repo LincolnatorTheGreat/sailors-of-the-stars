@@ -2,7 +2,7 @@
 type: note
 title: Endgame
 created: 2026-09-12
-modified: 2026-09-12
+modified: 2026-09-15
 tags:
   - sailors-of-the-stars/Arc/Kyoukas_Hunt
   - sailors-of-the-stars/Book/Endgame
@@ -47,16 +47,24 @@ Detail and beat order: [[Kyouka]] · [[Tullia]] · [[Richter]].
 
 ## Final Gambit — Plague Swarm
 
-- Lich-generals sacrifice their phylacteries and become necromantic **vampire bats** carrying a blood/saliva/waterborne contagious zombie plague (not airborne).
+- Lich-generals sacrifice their phylacteries and become necromantic **vampire bats** carrying a blood/saliva/waterborne contagious zombie plague (not airborne). Bats = [[Narcissah]]'s form/function (A4); mother completes plague functions — see [[05-47 Vampire-Bat Opera]].
 - They cross undetected, create patient zeros by biting the sleeping, and have no phylactery left — death is final for them, but so long as any remain free the plague can restart.
+- **Crossing mirror (A5, locked — 2026-09-15):** II'red'uss slings [[Richter]]'s head; Narcissah slings the mother's head (phylactery in headdress). Pointer: [[05-48 Bat Crossing]].
+- **Airborne final plague (A6, locked — 2026-09-15):** separate later masterpiece Narcissah develops on arrival; announced in the square monologue; mother sacrifices self + phylactery to empower it. Bat plague stays non-airborne. Pointer: [[05-49 The Public Square]].
+- **Anchoring (A7, locked — 2026-09-15):** both plagues bound through Narcissah; death echo empowers / self-sustains; holy-light echo burns microbes. Pointer: [[05-49 The Public Square]] · [[05-50 The Holy Light Ordeal]].
 - **Final conflict:** Continent-wide medical mobilization and hunt. An enemy that cannot be nuked out of existence while intelligent, tireless plague-carriers hide among the living. Holy magic, quarantine, colonial medicine, the laser campaign, and the Kyouka-hunt net share the load.
 - **[[Richter]]** in the SF spaceplane retrieves [[Marcus Aurelian|Marcus the chair]].
 
 ---
 
-## Narcissah's Final Turn (Locked — 2026-09-13; supersedes streetlamp/tablet staging)
+## Narcissah's Final Turn (Locked — 2026-09-13; supersedes streetlamp/tablet staging; A5–A7 / A10–A11 pointers 2026-09-15)
 
-**Corrected staging:** she lands on the podium itself, not a streetlamp, at the very end of the victory parade, and hijacks Constantine's own microphone. The interruption is Daisy's deliberate jumbotron counter — the hatch's helmet-cam footage played on the same screen the crowd was set up to watch Constantine's speech on, not a tablet thrown from the crowd. She is the mosquito conduit. Holy-light weeks after the vision. Full lock: [[Narcissah]] · [[05-49 The Public Square]] · [[Endgame Locks]].
+**Corrected staging:** she lands on the podium itself, not a streetlamp, at the very end of the victory parade, and hijacks Constantine's own microphone. The interruption is Daisy's deliberate jumbotron counter — the hatch's helmet-cam footage played on the same screen the crowd was set up to watch Constantine's speech on, not a tablet thrown from the crowd. She is the mosquito conduit **and** plague anchor (A7). Square announces the airborne masterpiece (A6). Holy-light ordeal follows — ladder A9; deliberate Constantine betrayal A10; she authors/films [[The Apotheosis of Bliss]] (A11); holy-light echo burns microbes. Full lock: [[Narcissah]] · [[05-49 The Public Square]] · [[05-50 The Holy Light Ordeal]] · [[Endgame Locks]].
+
+### Constantine betrayal and Apotheosis (pointers — locked 2026-09-15)
+
+- **A10:** deliberate betrayal of Constantine's familial love; he goes to forgive; arrives mid-spin; she flashes holy light to ash; his fall is believing he was too slow and birthed a second cosmic horror. Detail: [[05-50 The Holy Light Ordeal]] · [[Constantine Aurelian]].
+- **A11:** Narcissah authors Apotheosis as atonement; films one spin; Constantine in footage; inscribed copy as repenting older sister. Detail: [[05-50 The Holy Light Ordeal]] · [[The Apotheosis of Bliss]].
 
 ### Substrate
 

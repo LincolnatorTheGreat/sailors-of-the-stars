@@ -31,6 +31,16 @@ That is how the heroes learn a vampire-bat II'red'uss is inbound with a zombie p
 
 Conceit over safety: a sewn mouth would have ruined the conversation. Same shape as the chair.
 
+## Crossing mirror (locked — 2026-09-15)
+
+Mirror of the II'red'uss / Richter-head flight. [[Narcissah]] flies as the other bat with her adoptive mother's head slung under her as conversation partner; the mother's phylactery is in Narcissah's headdress. Same rope-and-talk shape as the Richter crossing — two bats, two conversation partners. Detail: [[Narcissah]] · [[Lizardmen]] (old flame).
+
+Do not draft the mother's dialogue here; plan only.
+
+## Open
+
+- Does [[Richter]] perceive the second head (the mother's) during the crossing — sight, sound, or not at all? Ask the author. Do not invent.
+
 ---
 
 ## Draft

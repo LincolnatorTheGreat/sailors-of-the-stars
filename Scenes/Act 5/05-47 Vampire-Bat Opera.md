@@ -45,6 +45,23 @@ Nao is monologued at before the thrall rite. Colonists get the whole plan from h
 
 II'red'uss, still alive then, credits "his lovely daughter's work" and implies she sacrificed herself with the generals — bald-faced, since she is already undead. He is delighted by the safe haven in the forests.
 
+## Bats and plague division of labor (locked — 2026-09-15)
+
+**Supersedes** any older framing that treats bat form/function or the mosquito plague as primarily II'red'uss's craft.
+
+- **Bats** = [[Narcissah]]'s idea; form and function = her craft.
+- **Plaguecraft on the bats** required the old flame (Narcissah's adoptive mother) to come to the new world to complete the bats' plague functions.
+- **Mosquito plague** = the mother's design.
+- Existing bat plague stays blood/saliva/waterborne (not airborne). The later airborne masterpiece is a separate creation — see [[05-49 The Public Square]] · A6.
+
+## Mosquito thrall anchoring (locked — 2026-09-15)
+
+Per A7: both plagues are anchored through [[Narcissah]]. The mosquito swarm's thrall connection is bound/maintained through her (breeding-pit herding included). Full anchor + death/holy-light echoes: [[05-49 The Public Square]] · [[Narcissah]].
+
+## Open
+
+- **Snow-elf omission attribution.** Mosquitoes are coded to avoid wood-elf life-spirit signatures; snow elves were forgotten. Who omitted them — Narcissah, the mother, both, or someone else? Ask the author. Do not invent.
+
 ---
 
 ## Draft

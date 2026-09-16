@@ -6,7 +6,7 @@ act: 5
 chapter: 5
 status: idea
 pov: ""
-synopsis: At the end of the victory parade, Narcissah lands on the podium and hijacks Constantine's own microphone for a final monologue — now escalated by the already-published Herald of Sacrifice, and secretly aimed at breaking Daisy by breaking Constantine. Daisy's indirect targeting gives her room to counter with the jumbotron.
+synopsis: "At the end of the victory parade, Narcissah lands on the podium and hijacks Constantine's own microphone for a final monologue — airborne plague announced (A6), conduit/anchor (A7), Herald of Sacrifice already published; secretly aimed at breaking Daisy by breaking Constantine. Daisy's jumbotron counter."
 characters:
   - "[[Narcissah]]"
   - "[[Constantine Aurelian]]"
@@ -31,7 +31,16 @@ This is not a first meeting. He received her at court, praised the work, almost 
 
 Single-use enchanted **air-shield talisman** — Roman platonic magic (nested solids / enchantment matrix in conductive metal). Fuel: souls of her thrall network. Immobile inviolable sphere. About five minutes. She *will* finish the monologue. She does not choose to drop the shield. The last thrall's soul is consumed while she is still screaming and the shield dies under her.
 
-**She is the conduit, not the shield.** Personally connected to the mosquitoes. The shield is stage only. Building the charm, she notices that if she were used as an anchor, holy light could destroy the swarm — but it would have to come *willingly from her*. She thinks she closed the loophole. She opened the only door. Mercy is not optional; it is the only victory available.
+**She is the conduit, not the shield.** Personally connected to the mosquitoes. The shield is stage only.
+
+### Anchoring and echoes (locked — 2026-09-15)
+
+**Supersedes** the earlier "holy-light loophole she thinks she closed" framing as a soft aside; the mechanism is now locked under A7.
+
+- Both plagues are **anchored through [[Narcissah]]**: thrall connection bound/maintained the mosquitoes + breeding-pit herding; the later airborne plague is also bound through her ([[IIreduss|II'red'uss]] unavailable for anchoring).
+- **Death echo:** her death through that connection empowers the plague → self-sustaining. She expected the heroes to kill her after the monologue (already won).
+- **Holy-light echo:** holy light through the same connection burns away plague microbes (contrast to the death echo). Mercy is not optional; it is the only victory available. She opened the only door — willingly channeled holy light through herself as anchor.
+- Building the charm, she can still notice the shape of the door; do not invent additional loophole mechanics beyond this lock.
 
 Monologue frame: the heroes tell you it is better to die on your feet than live on your knees. The invasion meant slavery — some dead, most alive. Now, because the heroes rebuked them so thoroughly, everyone dies. Congratulations. You will all die for the heroes' principles.
 
@@ -56,6 +65,22 @@ This replaces the old "special-forces team corners her privately" staging. Updat
 Empathy is recognition, not innocence: she is the stolen spouse *and* the woman who says the whisper. She has to hate the art *and* admit it was hers.
 
 She screams until the shield dies. That breaks the reverie. Best spite left: beg them not to kill her. She can stop the mosquitoes. She just has to learn holy light.
+
+## Final plague — airborne (locked — 2026-09-15)
+
+On arrival [[Narcissah]] sets up a plague workshop. Her greatest masterpiece is an **airborne necromantic plague** — separate from and later than the bat blood/saliva/waterborne plague (which stays non-airborne).
+
+- Previously barred from developing the airborne work (**who barred her = OPEN** — do not invent).
+- The airborne plague is what the final podium monologue in this scene announces.
+- The mother (old flame) sacrifices herself and her phylactery to empower that plague.
+- Existing bat plague remains blood/saliva/waterborne. Do not collapse the two into one payload.
+
+Self-breeding mosquitoes already seeded (earlier lock) stay the mosquito line; airborne is the final announced masterpiece on top.
+
+## Open
+
+- **Who barred** Narcissah from developing the airborne plague earlier? Do not invent.
+- **Beg / warning phrasing** after the shield dies ("beg them not to kill her… she can stop the mosquitoes… learn holy light"). Exact wording and whether it is beg, warning, bargain, or spite — ask the author. Do not invent phrasing beyond the existing beat note.
 
 ---
 

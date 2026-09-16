@@ -2,7 +2,7 @@
 type: note
 title: Endgame Locks
 created: 2026-09-12
-modified: 2026-09-12
+modified: 2026-09-15
 tags:
   - sailors-of-the-stars/Arc/Salting_Clock
   - sailors-of-the-stars/Book/Endgame
@@ -46,6 +46,8 @@ Separately, [[Narcissah]] recovers what can be raised, incognito in the empire. 
 
 **Crossing:** II'red'uss slings the head under himself for the flight to the continent. Conversation partner. Richter is not told Narcissah is the other bat. Chirp is a signed text through field bird-recorders. Heroes know who and what. They do not find the cave before the last-book epilogue.
 
+**Crossing mirror (A5, locked — 2026-09-15):** Narcissah flies with the adoptive mother's head slung under her as conversation partner; mother's phylactery in Narcissah's headdress. Mirror of the Richter sling. Whether Richter perceives the second head = OPEN on [[05-48 Bat Crossing]].
+
 **Dead-man's doves:** nod-capable neck on a bat-sized rocking chair. He rocks onto the cage and holds it shut. Still holding when found.
 
 **Epilogue line:**
@@ -67,6 +69,14 @@ internal monologue. He imagines the infinite terrible grandeur of future villain
 
 ## Two bats
 The bat-creation ritual consumes the lich-generals to make two vampire bats. The pragmatic general picks II'red'uss and Narcissah as the artists of last cruelty. He is one of the two. Close the old "whether he participates" open item: he does. Phylacteries are sacrificed in the ritual. After that, a crushed skull is annihilation.
+
+### Bats / plague craft and airborne (A4 / A6 / A7 — locked 2026-09-15)
+
+Pointers only — detail on the scene files:
+
+- **A4:** bats = Narcissah's idea (form/function); mother completes bats' plague functions; mother designed the mosquito plague. [[05-47 Vampire-Bat Opera]].
+- **A6:** later airborne necromantic plague = Narcissah's masterpiece announced in the square; mother sacrifices self + phylactery; bat plague stays blood/saliva/waterborne. [[05-49 The Public Square]].
+- **A7:** both plagues anchored through Narcissah; death echo empowers; holy-light echo burns microbes. [[05-49 The Public Square]] · [[05-50 The Holy Light Ordeal]].
 
 ## Snow-elf princess (locked — 2026-09-12)
 
@@ -95,10 +105,15 @@ Translator: the glacier knight. Locked. Names of princess and knight still open.
 
 Kyouka is dead for years before the bats. Do not restage her into the puppet court.
 
-## Public square (replaces private corner; staging corrected 2026-09-13)
-[[Narcissah]] lands on the podium at the end of the victory parade, not a streetlamp, and hijacks Constantine's own microphone. Shield for the monologue only; she is the mosquito conduit. Daisy's deliberate jumbotron counter interrupts — the hatch's helmet-cam footage played on the same screen the crowd was set up to watch Constantine's speech on — not a tablet from the crowd, and not a hunter interrogation room. Constantine nearly broken by "your worth caused this" and, in the same speech, that the shield is draining [[Faustina Aurelian]] into a husk as she speaks. He does not get a later private reveal of the same fact.
+## Public square (replaces private corner; staging corrected 2026-09-13; A6/A7 pointers 2026-09-15)
+[[Narcissah]] lands on the podium at the end of the victory parade, not a streetlamp, and hijacks Constantine's own microphone. Shield for the monologue only; she is the mosquito conduit **and** plague anchor (A7). Monologue announces the airborne final plague (A6). Daisy's deliberate jumbotron counter interrupts — the hatch's helmet-cam footage played on the same screen the crowd was set up to watch Constantine's speech on — not a tablet from the crowd, and not a hunter interrogation room. Constantine nearly broken by "your worth caused this" and, in the same speech, that the shield is draining [[Faustina Aurelian]] into a husk as she speaks. He does not get a later private reveal of the same fact.
 
 This is not a first meeting. He received her at court, praised the work, almost claimed her, and watched the head go back on. Full sequence: [[Narcissah]] · [[05-49 The Public Square]].
+
+## Holy Light ordeal / Apotheosis (A10–A11 pointers — locked 2026-09-15)
+
+- **A10:** deliberate betrayal of Constantine's familial love (supersedes accidental taint / Felix-two-attempts fall). He goes to forgive; arrives mid-spin; she turns to ash in holy light; his fall is believing slow forgiveness birthed a second cosmic horror. [[05-50 The Holy Light Ordeal]] · [[Constantine Aurelian]].
+- **A11:** Narcissah authors and films [[The Apotheosis of Bliss]]; one spin; Constantine in footage; inscribed copy as repenting older sister. Supersedes "without her knowledge" / nymph-prophet accident on the ordeal scene. [[05-50 The Holy Light Ordeal]] · [[The Apotheosis of Bliss]].
 
 ## Faustina fuel (locked — 2026-09-11)
 
@@ -112,3 +127,7 @@ Detail: [[Faustina Aurelian]].
 - Snow-elf princess name.
 - Glacier knight name.
 - First-sculpture name.
+- Whether [[Richter]] perceives the mother's head on the crossing (see [[05-48 Bat Crossing]]).
+- Snow-elf mosquito-omission attribution (see [[05-47 Vampire-Bat Opera]]).
+- Who barred Narcissah from airborne plague development; beg/warning phrasing in the square (see [[05-49 The Public Square]]).
+- Holy Light ladder rung-2 failure beat; what finally reaches Constantine after A10 fall (see [[05-50 The Holy Light Ordeal]] · [[Felix Aurelian]]).

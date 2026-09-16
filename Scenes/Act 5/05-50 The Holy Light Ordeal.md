@@ -6,7 +6,7 @@ act: 5
 chapter: 5
 status: idea
 pov: ""
-synopsis: Constantine teaches Narcissah selfless love and succeeds; a genuine misunderstanding and its accidental harm taints the breakthrough and blocks the Holy Light; Felix's counsel is what finally gets Constantine back on his feet.
+synopsis: "Major supersession 2026-09-15 (A9+A10+A11): Holy Light ladder; deliberate betrayal of Constantine's familial love; Narcissah authors and films Apotheosis of Bliss; one spin to ash with Constantine in footage; holy-light echo burns plague. Rung-2 failure OPEN."
 characters:
   - "[[Narcissah]]"
   - "[[Constantine Aurelian]]"
@@ -28,33 +28,65 @@ wordcount: 1116
 
 Weeks, not a montage. Study with clergy in the Christian Mountain Kingdom. It will never work if she is doing it to spite her father. She has to do it out of love for the people she will save. In order to spite him she must learn how to selflessly love strangers enough to die for them — the hardest thing she has ever done.
 
-**Revised 2026-09-13 — Constantine's visit is the actual catalyst, not solitary study alone.** Her only template for love-shaped anything was the corrupted pride of the man she despises; she cannot get there from study with clergy alone. [[Constantine Aurelian]] comes to her, fully aware of the risk that this could be her final, worst betrayal, and teaches her — patiently, without a hidden agenda — what brotherly, selfless love actually is. He succeeds. She laughs, in genuine joy and finally understanding, and congratulates him for defeating his greatest villainous rival, playing their entire relationship's vocabulary straight even in the moment of real transformation.
+**Supersession notice (2026-09-15):** the 2026-09-13 Constantine-catalyst / accidental-taint / Felix-counsel / without-her-knowledge Apotheosis blocks below those dates are superseded by A9+A10+A11. Use the locked sections that follow.
 
-Constantine's own wound — told he was unworthy as a child, believed it, every later doubt asking the same question — reads her joyful laughter as the deepest possible betrayal: that it was all an act, that she is laughing *at* him. He collapses, sobbing. She is horrified, explains the misunderstanding immediately; he understands, forgives her happily and tearfully, and laughs with her about it. It resolves — for a moment.
+## Holy Light ladder (locked — 2026-09-15)
 
-**The taint.** Narcissah's breakthrough into true selfless love is real, and it happens in the same minutes as an accidental, genuine infliction of pain on the one person who has ever given her selfless love without condition — however briefly, however already forgiven. That is enough. The system reads intention, not performance, same rule as [[Jack Harlan]]'s: it does not care that the harm was accidental and resolved, only that it happened inside the moment meant to be pure. She cannot summon the Holy Light. The rage-and-spite failure mode from solitary study without him is no longer the mechanism — this is a harder, crueler one: she gets the love right, genuinely, and the Light still will not come, because of what she did to get there.
+Order of attempts to reach the love required for holy light (A9):
 
-**Constantine's self-blame.** He decides he failed — not because the love-teaching failed, but because he did not meet the betrayal-moment with [[Richter]]'s absolute, machine unflappability. If he had taken it the way Richter would have — no collapse, immediate calm, playful correction — she would never have had the moment of hurting him at all, and the Light would have come. He cannot be shown that this was Narcissah's limitation, not his; that holding himself to an unfeeling machine's standard for a wholly human, understandable moment of pain is itself the error. He measures his own humanity against Richter's absence of it and finds himself wanting.
+1. **Father's love** — fails.
+2. **[[Constantine Aurelian]]'s love** — fails. (**Rung-2 failure beat — OPEN:** exact ordeal mechanics of this failure beyond the deliberate-betrayal frame in A10; ask the author. Do not invent.)
+3. **Mother's love** — comes an inch from working.
+4. Replaying the happiest moment with mother; the "rocking back and forth" line hits — destroyed again.
 
-**Felix's two attempts.** His father tells him first that his worth is in the fact that he tried at all — that he summoned a bravery no one in all of history before him managed to summon, just by attempting it. This almost reaches him. What actually gets through: Felix explains that part of what makes the hero's archetype whole is that he stumbles and falls, and *gets back up and faces the darkness again, having learned from the fall.* Constantine was incomplete as the archetype he is trying to become without this exact failure in it. If he still wants to be what he declared himself, standing back up is not optional — it is the next and necessary part of the same vocation. This is what reaches him. See [[Constantine Aurelian#The fall answered (locked — 2026-09-13)|Constantine Aurelian § The fall answered]], [[Felix Aurelian#What finally reaches his son (locked — 2026-09-13)|Felix Aurelian § What finally reaches his son]].
+## Constantine betrayal — deliberate (locked — 2026-09-15)
 
-Same holy-magic rule as [[Jack Harlan]]: the system reads intention, not performance. For Jack, the substitution it catches is fury standing in for calm. For Narcissah here, it is not a substitution at all — the love was genuine — but a real, if accidental and already-forgiven, harm sitting inside the same minutes as the breakthrough. The system does not grade on remorse or resolution, only on what actually happened.
+**Supersedes** the 2026-09-13 accidental-misunderstanding / joyful-laugh-misread / "taint" / Richter-unflappability self-blame / Felix's-two-attempts catalyst for Constantine's fall (see also [[Constantine Aurelian#The fall answered (locked — 2026-09-13)|Constantine Aurelian § The fall answered]] — to be rewritten on that sheet).
 
-**Breakthrough:** delirious spinning meditation. Drugs do not work on the undead; spinning is a known way to induce a psychedelic spiritual experience — the example colonists cite as *useless mysticism*. Vision of Christ giving her a hug and forgiving her sins: the first person she has ever felt true unconditional love from — that is the model she needed, alongside what she just learned from Constantine and could not use because of the taint.
+- Betrayal of Constantine's familial love was **deliberate**, not accidental.
+- She wanted to repent from seeing her own pain in his eyes.
+- Constantine, even in anguish, sees her dawning horror; with great courage he goes to forgive her.
+- He arrives, sees her spinning briefly, then she flashes holy light and turns to ash.
+- **His fall:** he thinks he did not forgive fast enough to prevent [[The Apotheosis of Bliss]]; he believes his cowardice caused the birth of a second cosmic horror.
+- What finally reaches him after that fall: **OPEN** on [[Felix Aurelian]] (replacement for the superseded two-attempts counsel). Do not invent here.
 
-### Where this goes later, entirely without her knowledge
+## Apotheosis of Bliss — authored and filmed (locked — 2026-09-15)
 
-*Locked — 2026-09-13.* Someone connected to the nymph circles witnesses or learns of this breakthrough's outward form — the ecstatic ritual state — without understanding what actually made it work: genuine selfless love, at real cost, not the spinning itself. Generalized and stripped of the moral content that was the entire point, it becomes the founding inspiration for [[The Apotheosis of Bliss]], a bliss-maximizing cosmic-engineering cult published as an epilogue-seed, structurally identical to her own father's book but pointed at hedonism instead of cruelty. Her one unambiguously good act accidentally seeds more villainy anyway. [[IIreduss|II'red'uss]] would have loved the joke; he is never in a position to hear it.
+**Supersedes** "### Where this goes later, entirely without her knowledge" (locked — 2026-09-13) and the nymph-witness / accidental-seed framing.
 
-### One more surpassing, structural this time
+- After realizing the depths of her evil, [[Narcissah]] writes [[The Apotheosis of Bliss]] herself as atonement for [[The Herald of Sacrifice]] and [[The Grandeur of Villainy]].
+- Proposes the opposite of a pain god.
+- **Films herself** doing the spinning meditation to show even she can be saved.
+- Misses the mark on love; the book inadvertently creates and warns of a threat greater than pain maximizers.
+- **One spin;** the video catches her glowing with holy light and turning to ash.
+- [[Constantine Aurelian]] is in the footage; the later cult connects his forgiveness of the most horrific betrayal to a blessing of bliss.
+- Inscribed copy for Constantine signed as his repenting older sister; left in chambers with a will dedicating the book to the public domain — detail on his sheet / [[The Apotheosis of Bliss]].
 
-*Locked — 2026-09-13.* His threat announces itself; anyone with sense destroys a torment-god cult on sight. Hers does not — its proponents genuinely believe they offer paradise, and nothing about encountering it triggers the reflex that meets overt cruelty. See [[The Apotheosis of Bliss#The surpassing, one more time (locked — 2026-09-13)|The Apotheosis of Bliss § The surpassing]], one more time. She keeps surpassing him without trying to; this time the thing that makes hers worse is precisely that it is harder to recognize as an enemy at all.
+### Surpassing attribution (locked — 2026-09-15)
 
-**Narration stays inside her skull.** Do not confirm the metaphysics. Dead mosquitoes are public, physical, substrate-confirmed. Whether Christ was present stays permanently unresolved. Mystics will make a messiah of her and go blind to centuries of atrocity. Theologians will call it category error: she had already done the sanctioned moral work and hit a wall; the spin is what her body was doing when something answered a trial she had earned. The text does not adjudicate. Flag in [[Techno-Puritanism]].
+**Supersedes** the 2026-09-13 "surpasses him entirely without meaning to / accidental threat" pointer in this file.
 
-She applies the mechanism she studied for years. Channeling holy light through the cursed necromantic body destroys it. Informed self-sacrifice. Swarm and self to ash. Near-death vision: Christ accepting her — same ambiguity rule.
+She authors the book herself; the surpassing is no longer "without her knowledge." The structural claim that a bliss-shaped threat is harder to recognize than overt cruelty still stands — see [[The Apotheosis of Bliss]] — but origin and intention follow A11, not the nymph-prophet accident.
 
-This is also the "first crack" payoff: a great deal of holy light gathered and flowed without a directed combat effect, isolation from background that lets [[Inari Haruka]] / [[Marcus Hale]] treat the substrate as a physical phenomenon. She is the conduit. The shield was never the meter.
+## Self-sacrifice and holy-light echo (locked — 2026-09-15)
+
+She applies the mechanism she studied for years. Channeling holy light through the cursed necromantic body destroys it — informed self-sacrifice.
+
+**Holy-light echo (A7):** holy light through the same thrall/anchor connection that bound the plagues **burns away plague microbes** (contrast to the death echo, which would have empowered and self-sustained the plague). Swarm and self to ash via that echo — not via an unrelated side effect.
+
+Near-death vision: Christ accepting her — same ambiguity rule as before. Narration stays inside her skull. Do not confirm the metaphysics. Dead microbes/mosquitoes are public, physical, substrate-confirmed. Whether Christ was present stays permanently unresolved. Mystics will make a messiah of her and go blind to centuries of atrocity. Theologians will call it category error. The text does not adjudicate. Flag in [[Techno-Puritanism]].
+
+This remains the "first crack" payoff: a great deal of holy light gathered and flowed without a directed combat effect — isolation from background that lets [[Inari Haruka]] / [[Marcus Hale]] treat the substrate as a physical phenomenon. She is the conduit. The shield was never the meter.
+
+## Superseded — keep for audit, do not use
+
+The following 2026-09-13 blocks are **superseded** by A9+A10+A11 above; left named so drift is traceable:
+
+- Accidental taint inside the breakthrough minutes; system reads accidental harm as blocking Light.
+- Constantine self-blame vs [[Richter]]'s unflappability.
+- Felix's two attempts as what reaches Constantine.
+- "Where this goes later, entirely without her knowledge" / nymph-circle witness founding Apotheosis.
+- "One more surpassing, structural this time" as *accidental* surpassing without her knowledge.
 
 ---
 
