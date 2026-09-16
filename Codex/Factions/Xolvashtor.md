@@ -46,7 +46,9 @@ Likewise, **claiming his honor — or any honor under his eye — without having
 
 [[Xolvashtor|Xol'vash'tor]]'s own great tongue-catch feat: the arrow went **down his throat**, cutting his tongue **fully in half**, and he **caught the shaft in his fist** at the moment the cut finished — stopping the kill with his hand after the fork was already done. That is the daylight god’s honest ultimate: honor earned in the open, luck and nerve spent in public, no smoke.
 
-Mortals who claim to have matched it without having done so are claiming **his** honor. See [[Narcissah]] § The final arrow — inside the mouth for the greatest knife-tongued recreation ever believed.
+**Every lizardman who has tried to recreate it has died.** Side-facing eyes give them poorer depth perception and worse tracking of a fast object closing along the **z-axis** when the head is tilted up to watch the shaft come in — they cannot time the fist the way he did. See [[Narcissah]] § The final arrow — inside the mouth for why a human devotee of [[Smoking Scheme]] could stage a believed match without doing the feat.
+
+Mortals who claim to have matched it without having done so are claiming **his** honor.
 
 ## Cosmic scale — riderless vessel (locked — 2026-09-13)
 

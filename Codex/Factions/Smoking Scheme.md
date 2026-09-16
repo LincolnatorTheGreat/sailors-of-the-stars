@@ -33,7 +33,7 @@ Where her brother is the **schemer of the day** — openly visible luck, dayligh
 
 She has a **deeply forked tongue** as well — but not by arrow. The **obsidian knife** she used to split it is **jammed and stuck** in the fork, held there by a **curse from her brother** [[Xolvashtor|Xol'vash'tor]]. Knife-tongue given form is literal: the lying split, and the blade that made it, fused into her mouth as his daylight answer to what she is.
 
-Her devotee [[Narcissah]] seats an obsidian tongue piercing as far back as anatomy allows — cult speech-cut lore, and the tool of **the greatest knife-tongued lie ever made**: on the final trial arrow the piercing caught the arrowhead while her fist grabbed the shaft in the same moment, so the crowd read [[Xolvashtor|Xol'vash'tor]]'s honest throat-and-fist feat (see [[Narcissah]] § The final arrow — inside the mouth). Outlandish, believed, sheltered.
+Her devotee [[Narcissah]] seats an obsidian tongue piercing as far back as anatomy allows — cult speech-cut lore, and the tool of **the greatest knife-tongued lie ever made**: on the final trial arrow the piercing caught the arrowhead while her fist grabbed the shaft in the same moment, so the crowd read [[Xolvashtor|Xol'vash'tor]]'s honest throat-and-fist feat (see [[Narcissah]] § The final arrow — inside the mouth). The impact **permanently embedded** the piercing in the tongue base — goddess stuck-knife reflected, but hidden; **only [[IIreduss|II'red'uss]] knows** it is there. Outlandish, believed, sheltered.
 
 She is **knife-tongue given form** — the lying, grasping schemer as a seat of the pantheon, not only a mortal insult (see [[Lizardmen]] § The RKKV System for the cultural slur).
 
