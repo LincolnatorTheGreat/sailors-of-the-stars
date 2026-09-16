@@ -33,6 +33,8 @@ Where her brother is the **schemer of the day** — openly visible luck, dayligh
 
 She has a **deeply forked tongue** as well — but not by arrow. The **obsidian knife** she used to split it is **jammed and stuck** in the fork, held there by a **curse from her brother** [[Xolvashtor|Xol'vash'tor]]. Knife-tongue given form is literal: the lying split, and the blade that made it, fused into her mouth as his daylight answer to what she is.
 
+Her devotee [[Narcissah]] seats an obsidian tongue piercing as far back as anatomy allows — cult speech-cut lore, and the stop that let her survive catching the final trial arrow **inside her mouth** (see [[Narcissah]] § The final arrow — inside the mouth).
+
 She is **knife-tongue given form** — the lying, grasping schemer as a seat of the pantheon, not only a mortal insult (see [[Lizardmen]] § The RKKV System for the cultural slur).
 
 **Shelter from her brother:** [[Xolvashtor|Xol'vash'tor]] strips luck from unearned-honor lies. [[Smoking Scheme]] can **protect liars from his wrath** if they pay her price:
