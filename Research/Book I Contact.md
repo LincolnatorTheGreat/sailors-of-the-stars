@@ -22,6 +22,11 @@ tags:
 
 Nearly the first full book is the sanctuary period with [[Lucius Aurelian]]. That is the thesis-bearing portion of the novel, not a transitional chapter. Protect the early Constantine/Ruth sequence and then *stay* at the manor long enough for the model of reality to break and be rebuilt.
 
+
+## Forest bodies → first ally (locked — 2026-09-16)
+
+After the forest ambush, bodies are **discovered by other parties** (not as a court reveal that Constantine lives). A **huntsman** of the **local noble** finds them; guards recover a body and **pierced armor**. The noble — Lucius’s scholarly friend — brings the armor to the manor out of curiosity, meets the away team, and becomes the **first political ally outside [[Lucius Aurelian]]**. Constantine remains publicly *missing*; the [[Court Spymaster]] keeps the sky-people secret. Detail: [[Book I]] · [[Lucius Aurelian]] § First ally.
+
 ## Opening — Constantine's want (locked — 2026-09-11)
 
 **Want:** to be worthy. Trauma: he was told he was unworthy as a child and believed it. Impostor syndrome survives restoration, Caesar-hail, and teachers he trusts. All later doubts ask the same question.

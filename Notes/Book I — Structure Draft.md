@@ -33,8 +33,8 @@ Book I has a fully blocked opening (tutor siege → palace escape → forest amb
 These are real conflicts between locked or current files, not style issues.
 
 1. **Does the court think Constantine is dead? — RULED (2026-09-16).** The assassin leader reports to the spymaster immediately, so the spymaster knows at once what happened. He keeps it quiet, and publicly Constantine is still *missing*. From the spymaster's frame, Constantine was **abducted** by strange people with flying machines that play deafening alien music, impossibly fast horseless carriages, and rapid-shooting crossbows that throw tiny slingstones at impossible speed. He does not know where they took him. **Weeks later**, a spy in [[Lucius Aurelian]]'s household (unnamed) sends a panicked report: the sky-people are *at the manor with Constantine*, allying with Lucius, and teaching him their powerful magic.
-   - Stale lines to fix: [[Book I]] §3b ("tracking spies believe the prince is dead"); [[Book I]] §4 and [[Key Early Plot Beats]] #5 ("bodies found weeks later; the court realizes he lives").
-   - **Still to confirm:** is the bodies-found beat cut entirely, or does it survive as something else?
+   - Stale lines to fix: [[Book I]] §3b ("tracking spies believe the prince is dead"); [[Book I]] §4 and [[Key Early Plot Beats]] #5 ("bodies found weeks later; the court realizes he lives") — **repaired / superseded**.
+   - **Bodies discovered — LOCKED (2026-09-16):** not a court reveal that Constantine lives. Forest bodies found by a **local noble's huntsman**; guards recover body + **pierced armor**; noble (Lucius's scholarly friend) brings armor to Lucius, meets the away team, **first political ally outside Lucius**. Spymaster still keeps sky-people secret; Constantine still publicly *missing*.
 2. **Does the spymaster survive Book I? — RULED (2026-09-16).** No. He dies horribly at the end of Book I ([[01-24 The Crown of Thorns]]). Stale lines to fix: [[Court Spymaster]] header *Status*, § Character Arc ("resent survivor"), § Key Events ("survives…"); [[Book I]] §5 "Spymaster survival."
 3. **Two Catches placement.** [[01-10 Two Catches Only]] opens "Same sitting, after the courtyard bolt." [[Sanctuary Theology]] makes it step 3, after the Later Sitting, which is itself after both men have slept on the bolt. Sanctuary Theology is the more specific lock. **DECIDE:** confirm and fix the scene file.
 4. **Key Early Plot Beats #5** says the team "flies Constantine directly to the uncle." [[Book I]] §3b–3c: medevac to orbit, surgery, Heaven, then to the manor. Stale line.
@@ -103,6 +103,7 @@ The thesis-bearing body. Locked rule: interleave, never stack classrooms. PROPOS
 **Season 1 — arrival (first weeks)**
 - **NEW** Manor arrival: Lucius tells him he was worthy of tutelage and was robbed of it.
 - **NEW** Court side, weeks in: the household spy's panicked report — sky-people at the manor, allied with Lucius, teaching him magic. The replacement assassin now has a target. (PROPOSED: this is the pressure line under Movement Two.)
+- **NEW (LOCKED 2026-09-16):** Local noble's huntsman finds forest bodies; pierced armor to Lucius; noble meets away team → first ally outside Lucius. Cover story unchanged (prince missing; sky-people secret).
 - **NEW** Maps as rent; whole-world-in-a-month terror; mission architecture and the trailing fleet disclosed.
 - **NEW** Lucius interrogates Ruth about leaving the book → the [[Aurelian Secret Society]] reveal.
 - **NEW** Rifle and range demos; translation pile-up on *magic*.

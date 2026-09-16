@@ -135,6 +135,19 @@ The paperclip-maximizer threat (see [[The Grandeur of Villainy]], its sequel [[T
 
 *Locked — 2026-09-13.* This is not their first real exchange. When Constantine first arrives at the manor, fleeing court, Lucius is the first person to tell him directly that he is worthy of his tutelage, and that the spymaster had robbed him of it. True, and not sufficient on its own — see [[Constantine Aurelian]] § Want: impostor syndrome survives being told he's worthy by teachers he admires. It takes the full weight of everything since to actually answer what one honest sentence at the manor gate could not.
 
+
+## First ally — the local noble (locked — 2026-09-16)
+
+The old “bodies found → court learns Constantine lives” beat is **repurposed**. Forest dead are discovered by **other parties** while Constantine stays publicly *missing* and the [[Court Spymaster]] keeps the sky-people secret.
+
+- A **huntsman** of the **local noble** (both unnamed) finds the bodies in the forest.
+- The noble’s **guards** recover a body and the **pierced armor**.
+- The noble is Lucius’s **scholarly friend**. Curious what the armor is, he brings it to Lucius at the manor — and **meets the away team**.
+- He becomes the **first political ally outside Lucius**.
+
+See [[Book I]] § manor / weeks-later; [[Appendix A]].
+
+
 ## Relationships
 - **[[Constantine Aurelian]]**: Brother’s son; the child who showed promise the court wanted to smother. Destination of the flight. Will resume, in earnest, the education the courtiers stole. In the Bravo room he is the one who may have to explain deterrence to the boy after he understands it himself.
 - **[[Ruth the Maid]]**: Will sternly question her about giving Constantine Scripture; that interrogation is the intended reveal of the [[Aurelian Secret Society]].
@@ -142,7 +155,7 @@ The paperclip-maximizer threat (see [[The Grandeur of Villainy]], its sequel [[T
 - **[[Marcus Hale]]**: Peer. Physics, conceit, terror ladder.
 - **[[Gregorius]]**: Articles, practices, the library index.
 - **[[Aelindoriel]]**: First visit; the manufactured minor god.
-- **[[Away Team]]**: Grateful host; first nominally friendly noble contact after disastrous first contacts elsewhere.
+- **[[Away Team]]**: Grateful host; first nominally friendly noble contact after disastrous first contacts elsewhere. The **local noble** (unnamed) who brings pierced forest armor becomes the first *political* ally outside him (locked — 2026-09-16).
 
 ## Notes
 His political usefulness is that he already believes the two chains on the empire are (1) the unjust war on Christianity and (2) slavery — *before* the colonists arrive to make those conclusions world-historically obvious. The court that frustrated him is the same court that will later try to seduce Constantine away from [[Sasha Veld]] and keep him a figurehead.

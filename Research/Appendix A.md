@@ -36,6 +36,8 @@ it locked, move the row to [[Name Roster]], delete it here.
 | Kyouka's foster-mother / governess (the general's wife) | [[Kyouka#What she is\|Kyouka § What she is]], § Childhood ladder |
 | The hag (the only hag on-page) | [[Hags]] · [[Kyouka]] § Childhood ladder |
 | The Satyr | [[Willow]] § Hippie-nymphs · [[Witches]] |
+| Local noble (Lucius's scholarly friend; brings pierced forest armor; first political ally outside Lucius) | [[Book I]] · [[Lucius Aurelian#First ally — the local noble\|Lucius Aurelian § First ally]] — **unnamed; do not invent** |
+| Local noble's huntsman (finds forest bodies after the ambush) | [[Book I]] · [[Lucius Aurelian]] § First ally — **unnamed; do not invent** |
 | The assassin leader (Kyouka's eye, later liquidated by the spymaster) | [[Court Spymaster]] § The two assassins |
 | His replacement (the sloppy serial-killer assassin) | [[Court Spymaster]] § The two assassins |
 | The nymph prophet (formerly listed as author of [[The Apotheosis of Bliss]]) | [[The Apotheosis of Bliss]] · [[Nymphs]] — **AUTHOR ASK (2026-09-15): do NOT remove this row yet.** Apotheosis authorship is now locked to [[Narcissah]] (supersedes nymph-prophet author). Confirm whether this role should be retired, reassigned, or kept for a different unnamed nymph figure. |
