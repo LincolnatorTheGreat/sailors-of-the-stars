@@ -5,7 +5,7 @@ sequence: 5
 act: 1
 chapter: 1
 status: idea
-pov: ""
+pov: "[[Constantine Aurelian]]"
 synopsis: Palace — no blood. Meal cart trips, jams the closet the assassins are in; whistle; door barred; she holds the cart while he knots bedsheets; they clim…
 characters:
   - "[[Ruth the Maid]]"
@@ -23,6 +23,14 @@ wordcount: 242
 > [!NOTE] Beat notes — moved here from [[Ruth the Maid#Two incidents (locked — 2026-09-11)|Ruth the Maid § Two incidents]] (locked — 2026-09-11)
 > This is locked canon, not prose. Draft the scene below the rule; keep
 > the locks intact or update the codex entry to match.
+
+
+## Surrounding chapters (locked — 2026-09-16)
+
+Constantine's escape night is his POV in this file's palace half. Immediately around it (Movement One chapter list):
+1. **The guard** (unnamed) bursts through Constantine's door after the escape — false-flag script; finds assassins trapped in the closet and bedsheets out the window. [[Appendix A]].
+2. **Faustina's maid** (unnamed Nursemaid) — interrogation cover story / abortifacient lie; maid's POV; then Faustina's screams hit [[Felix Aurelian]] at the door → [[01-02 The Peace Offering]].
+3. Do not invent names for the guard or the maid.
 
 **Palace — no blood.** Meal cart trips, jams the closet the assassins are in; whistle; door barred; she holds the cart while he knots bedsheets; they climb out. Dead-drop in charcoal to the Ladies of Our Martyr: what happened; heading to [[Lucius Aurelian]]'s estate. She begins the Shattering from the Society's side because he asks what the drop is.
 

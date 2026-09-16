@@ -53,7 +53,7 @@ To be worthy. Trauma: told he was unworthy as a child and believed it. Impostor 
 
 ### The mechanism, on his father's side
 
-*Locked — 2026-09-13.* the [[Court Spymaster]] ordered his tutors to call him inadequate, and separately forced [[Felix Aurelian]] himself, under threat of death, to personally berate him as a failure — the single most credible possible source for the lie, since a child has no framework for suspecting his own father is lying under duress. See [[Felix Aurelian#Want and Wound (locked — 2026-09-13)|Felix Aurelian § Want and Wound]]. **Resolved 2026-09-13: he does learn this, publicly, at the abdication** (see [[01-21 Book I Closer — Abdication#The public denouncement|01-17 Book I Closer — Abdication § The public denouncement]] — Felix declares the spymaster's crimes in open court and tells him directly he knew he was worthy all along. This means Book I ends with the relationship already repaired at the root; the two Endgame father-scenes are its continuation and deepening, not its origin.
+*Locked — 2026-09-13.* the [[Court Spymaster]] ordered his tutors to call him inadequate, and separately forced [[Felix Aurelian]] himself, under threat of death, to personally berate him as a failure — the single most credible possible source for the lie, since a child has no framework for suspecting his own father is lying under duress. See [[Felix Aurelian#Want and Wound (locked — 2026-09-13)|Felix Aurelian § Want and Wound]]. **Resolved 2026-09-13: he does learn this, publicly, at the abdication** (see [[01-21 Book I Closer — Abdication#The public denouncement|01-21 Book I Closer — Abdication § The public denouncement]] — Felix declares the spymaster's crimes in open court and tells him directly he knew he was worthy all along. This means Book I ends with the relationship already repaired at the root; the two Endgame father-scenes are its continuation and deepening, not its origin.
 
 The mechanism of the wound on page one: he notices a book that was not in the library yesterday and talks himself out of trusting his own correct perception.
 
@@ -281,10 +281,16 @@ Constantine is the exception the court failed to finish smothering:
 - In Taillights, lightning restarts [[Ruth the Maid]]'s stopped heart (see [[Book I Contact]] § Ruth's pulse).
 - Later he learns a defibrillator is a controlled lightning-pulse generator and connects it to the spell's danger.
 - **Defibrillation shows no visible arc.** He does **not** recognise it as lightning until someone explains it later. The [[Book I Contact]] "no category" line stands as written.
-- At the manor he could demonstrate the spell and will not, because he refuses to be that careless again. That is why [[Lucius Aurelian]] is the one who shows the crew ([[01-12 The Courtyard Bolt]]).
+- At the manor he could demonstrate the spell and will not, because he refuses to be that careless again. **Visible silence beat** before Lucius casts: [[01-12 The Courtyard Bolt#Constantine's silence (locked — 2026-09-16)|01-12 § Constantine's silence]]. That is why [[Lucius Aurelian]] is the one who shows the crew. See also § The block.
 - Result: a trauma-fueled fear of miscasting dangerous magic. He must overcome it to become the great war mage he has the talent to be.
 
 **The tutor who saw the cast** stays unnamed and appears only in the abstract, inside Felix's berating. Do not invent a name (see [[Appendix A]]).
+
+## The block (locked — 2026-09-16)
+
+His father's scream — the coerced berating after the lightning cast ([[01-05 The Performance]]) — is the wound that **blocks** him from casting dangerous magic at the manor. The ban is the formal shape; the scream is what he carries. Visible payoff: [[01-12 The Courtyard Bolt#Constantine's silence (locked — 2026-09-16)|01-12 § Constantine's silence]].
+
+The ban dies with [[Felix Aurelian]]'s abdication; the fear begins to turn when Constantine finally asks [[Lucius Aurelian]] to teach him magic ([[Book I#The last beat (locked — 2026-09-16)|Book I § The last beat]]; [[Lucius Aurelian#At the door (locked — 2026-09-16)|Lucius § At the door]]).
 
 ## Pre-bat humiliation (locked — 2026-09-11)
 

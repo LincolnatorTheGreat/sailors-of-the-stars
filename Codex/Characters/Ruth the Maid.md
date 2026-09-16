@@ -8,7 +8,7 @@ aliases:
   - Ruth
   - the prince's maid
 created: 2026-09-12
-modified: 2026-09-12
+modified: 2026-09-16
 tags:
   - sailors-of-the-stars/Book/I
   - sailors-of-the-stars/Canon/Locked
@@ -51,6 +51,12 @@ She is the only person who told him he was worth something. That is why she did 
 - Comfort habit: she lets him hold her hand and feel her heartbeat.
 - Smut tease when he is nervous about the hidden "historical treatise."
 - Opening blocking: [[Book I Contact]].
+
+## Book I — the night she did not take it (locked — 2026-09-16)
+
+**Society meeting** with Ruth is told from the **head nurse's POV** (unnamed; [[Appendix A]]): she connects the planted book to an earlier report that the Empress went to the library just before Constantine arrived after his lesson.
+
+**That night** Ruth debates taking the book and **puts it off until the next day**, while Constantine will be with his tutor. Events then overtake her (the escape). *Reconciles with* the older "refused to confiscate" lock: the postponement *is* her heart refusing — she cannot do it while he is awake and happy; when [[Lucius Aurelian]] interrogates her later, she admits she never could have. See [[Aurelian Secret Society]]; [[Book I — Structure Draft]] §22.
 
 ## Two incidents (locked — 2026-09-11)
 

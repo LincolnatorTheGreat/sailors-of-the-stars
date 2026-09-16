@@ -6,7 +6,7 @@ act: 1
 chapter: 1
 status: idea
 pov: ""
-synopsis: Same sitting, after the courtyard bolt and the Basilisk/mysticism wound. Marcus drives man-becomes-God and the arguments for it. Slavery and the full…
+synopsis: After the Later Sitting (Sanctuary Theology step 3; both men have slept on the bolt) — not the same sitting as the courtyard bolt. ~~Same sitting, after the courtyard bolt~~ superseded 2026-09-16. Marcus drives man-becomes-God and the arguments for it. Slavery and the full…
 characters:
   - "[[Lucius Aurelian]]"
 location: ""
@@ -21,7 +21,7 @@ wordcount: 350
 > This is locked canon, not prose. Draft the scene below the rule; keep
 > the locks intact or update the codex entry to match.
 
-Same sitting, after the courtyard bolt and the Basilisk/mysticism wound. Marcus drives man-becomes-God and the arguments for it. Slavery and the full abortion/infanticide brief are later. When witchcraft is described he names abortion and infanticide as a terrible sin, then parks them: the rest follows from the premise; ask later.
+**Placement — RULED (2026-09-16):** after the Later Sitting ([[01-15 The Later Sitting]]; [[Sanctuary Theology]] step 3), itself after both men have slept on the bolt — **not** the same sitting as the courtyard bolt. ~~Same sitting, after the courtyard bolt~~ *Superseded 2026-09-16.* Basilisk/mysticism wound already landed. Marcus drives man-becomes-God and the arguments for it. Slavery and the full abortion/infanticide brief are later. When witchcraft is described he names abortion and infanticide as a terrible sin, then parks them: the rest follows from the premise; ask later.
 
 Only two holes Lucius is allowed in this talk:
 

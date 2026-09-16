@@ -44,7 +44,7 @@ He confronts [[Marcus Hale]]. Marcus is reluctant because Lucius has just demons
 
 Yes. Not the trailing fleet. **Aboard *Astrassil*. Over their heads. Hundreds** of pulse units at 30kt and **dozens** at 5–10 Mt. The ship is not just a machine built to survive repeated nuclear explosions, but built to ride the fury of bottled suns as wind upon its sail to travel between stars. The bottled suns are the engine (Orion + laser-sail boost) and were packed as dual-use civil-engineering charges for a world that was supposed to be empty rock. PAL and sanity checks. No colonial first-contact nuclear doctrine. War delivery is a jury-rigged cargo ejection rack on [[Brünnhild]].
 
-> **Supersession note (2026-09-16):** arsenal presence and Orion dual-use remain. The *drive reveal on the page* is now Constantine's plate/pistons deduction + Marcus confirm, with Lucius fleeing when he grasps they *have* the arsenal; detailed yields/effects that night per § Drive reveal above. See [[Book I Contact]].
+> **Supersession note (2026-09-16):** arsenal presence and Orion dual-use remain. The *drive reveal on the page* is now Constantine's plate/pistons deduction + Marcus confirm, with Lucius fleeing when he grasps they *have* the arsenal; detailed yields/effects that night per § Drive reveal above. Full path: [[Book I Contact#The drive stays hidden from the reader (locked — 2026-09-16)|Book I Contact § The drive stays hidden from the reader]].
 
 ### Drive reveal and yield brief (locked — 2026-09-10; path updated — 2026-09-16)
 

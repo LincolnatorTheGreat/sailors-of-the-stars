@@ -2,7 +2,7 @@
 type: note
 title: Plot Outline
 created: 2026-09-12
-modified: 2026-09-12
+modified: 2026-09-16
 tags:
   - sailors-of-the-stars/Arc/Lucius_Realization
   - sailors-of-the-stars/Book/Endgame
@@ -19,7 +19,7 @@ The plot outline has been reorganized into its own folder (`Plot Outline/`) with
 
 - [[Overview]] — high-level arc, book gates, tone
 - [[Book I]] — arrival → sanctuary → industry → terror ladder
-- [[Book II]] — Kitsune ambassador, Kyouka/Helen arc, Felix abdication
+- [[Book II]] — Kitsune ambassador, Kyouka/Helen arc, naval lead-in (coastal houses / wingships); Felix abdication is **Book I closer**, not Book II
 - [[Books 3-4]] — Tamamo in person; Brandt romance; redemption
 - [[Endgame]] — reunification, lizardmen invasion, nuclear reveal, laser campaign, final plague/swarm conflict
 - [[Open Questions]] — tracked gaps; master checklist remains [[TODO]]

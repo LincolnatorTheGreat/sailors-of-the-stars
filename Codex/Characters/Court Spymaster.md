@@ -6,7 +6,7 @@ aliases:
   - Court Spymaster
   - the spymaster
 created: 2026-09-12
-modified: '2026-09-16'
+modified: 2026-09-16
 tags:
   - sailors-of-the-stars/Book/I
   - sailors-of-the-stars/Canon/Locked
@@ -49,9 +49,9 @@ Years later, he attempted to assassinate Constantine when a tutor reported the h
 
 The assassin leader — the same man Kyouka maimed, and the same man promoted rather than liquidated after § The office — had become, without either of them ever discussing why, the spymaster's only trusted voice of reason and caution. Neither had told the other what actually happened to him; both had separately experienced the same helpless terror at the same woman's hands, and something in that shared, unspoken weight made the spymaster actually listen to him where he listened to no one else.
 
-After the forest ambush fails and Constantine's escape party gets away — his PTSD-hesitation the direct cause, see [[Book I Contact]] § forest ambush — the spymaster has him liquidated in a fit of rage. He regrets it almost immediately: he now has no one left he actually trusts to run anything that matters.
+After the forest ambush fails and Constantine's escape party gets away — his PTSD-hesitation the direct cause, see [[Book I Contact]] § forest ambush — the spymaster has him liquidated in a fit of rage. He regrets it almost immediately: he now has no one left he actually trusts to run anything that matters. **In his own head he calls himself a fool.** Then he thinks of **another assassin he could hire — one known to *never* fail to kill his target.**
 
-**The replacement.** A sloppy, hamhanded serial killer who genuinely enjoys the work — the opposite temperament from the man he replaces. His employers have always hated the collateral damage he leaves behind. He has never once failed to kill the actual mark. That single fact is the only qualification the spymaster still cares about, and it makes him the new right hand in trying to solve the problem of Constantine's disappearance with people who command flying machines, horseless carriages, and crossbow-like slingstone throwers that punch through steel plate with ease — and, reportedly, a towering black-skinned warrior woman said to be the deadliest swordsman anyone at court has ever heard of. This is [[Sasha Veld]], described exactly as she would look to someone who has never seen her and has no name for her yet.
+**The replacement.** A sloppy, hamhanded serial killer who genuinely enjoys the work — the opposite temperament from the man he replaces. His employers have always hated the collateral damage he leaves behind. He has never once failed to kill the actual mark. That single fact is the only qualification the spymaster still cares about, and it makes him the new right hand in trying to solve the problem of Constantine's disappearance with people who command flying machines, horseless carriages, and crossbow-like slingstone throwers that punch through steel plate with ease — and, reportedly, a towering black-skinned warrior woman said to be the deadliest swordsman anyone at court has ever heard of. This is [[Sasha Veld]], described exactly as she would look to someone who has never seen her and has no name for her yet. **Signature desecration:** victims chopped into fist-sized pieces and arranged back into place like a bodily puzzle. **Death (locked — 2026-09-16):** [[Jack Harlan]] flies the rage-built V-1 analogue into him on a balcony; lead-weighted razor-wire mesh deploys on the terminal dive and minces him — ironic justice for that signature. See [[Book I#V-1 drone / replacement killer (locked — 2026-09-16)|Book I § V-1 drone]].
 
 Both assassins remain personally unnamed — see [[Appendix A]].
 

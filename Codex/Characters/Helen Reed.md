@@ -29,7 +29,7 @@ startingPoint: Optimistic Techno-Puritan convert who understands evil in the abs
 goal: Help people be healthy and grow good food; practice medicine and nutrition.
 expectedChange: Optimism cracks as atrocity becomes concrete; growth into competence with horror without losing the caring core. Freeze breaks at the wreck because someone else was on the altar — other-directed courage, not self-rescue.
 created: 2026-09-12
-modified: '2026-09-15'
+modified: 2026-09-16
 tags:
 - sailors-of-the-stars/Book/I
 - sailors-of-the-stars/Book/II
@@ -125,6 +125,10 @@ She is proudest of her body for being **all-natural** — no cosmetic surgery, e
 
 ## Local AR Agent
 **[[Montague Hargreaves]]** – White python wearing a pith helmet and pince-nez. Victorian British naturalist / explorer personality.
+
+## Poisoning save (locked — 2026-09-16)
+
+During Movement Two Phase 2 (assassins), [[Helen Reed]] saves [[Constantine Aurelian]] from poison with **improvised activated carbon from ground charcoal** and an **improvised stomach pump that [[Sasha Veld]] assembles on the spot**. Plain ground charcoal is weaker than true activated carbon; activation takes steam or chemicals at high temperature for hours — the improvisation is what they have. See [[Book I]] § War track Phase 2.
 
 ## Notes
 Helen’s combination of extreme conventional beauty, open-but-practical summer field dress, and historical under-preparation creates recurring social friction with local men and cultural expectations. Display is not sex work on this sheet. The planned eighteen-year-old tape is vault background only; it is not a first-conversation fact for Constantine.

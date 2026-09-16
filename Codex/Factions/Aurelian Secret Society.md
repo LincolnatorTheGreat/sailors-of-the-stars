@@ -3,7 +3,7 @@ type: codex
 codexCategory: factions
 title: Aurelian Secret Society
 created: 2026-09-12
-modified: '2026-09-16'
+modified: 2026-09-16
 tags:
   - sailors-of-the-stars/Book/I
   - sailors-of-the-stars/Book/II
@@ -76,8 +76,18 @@ The Christian Mountain Kingdom is the only major place with relatively common He
 
 *PROPOSED implications (Society contact language, colonial AI Hebrew, printing type, literacy origin) are not locked.*
 
+### Revelation — both traditions lack it (locked — 2026-09-16)
+
+The Society's reconstructed New Testament **lacks Revelation** (the legionary never saw it; written c. 95 AD on the far side of the Empire from the IX). The Techno-Puritan canon **drops Revelation** as mystic nonsense ([[Techno-Puritanism]] §2.6). **Both traditions lack it.** *Supersedes* earlier open question whether the Society text contains Revelation.
+
 ## Book II — Empress hunt
 They had already suspected Faustina was a witch. After the attempt on [[Helen Reed]], the recording with [[Kyouka]]'s glamour down lets Ruth recognize the courtesan. [[Sasha Veld]] acts as Q. Pinhead microphones and trackers sewn into the Empress's clothes by people who already know how to sew. Surveillance, then rescue of the nameless girl when Faustina moves the sacrifice date after Felix's abdication.
+
+
+### Book II Open (flag — 2026-09-16)
+
+Formal Society name (if any), full hierarchy, and other cells beyond Ladies of Our Martyr remain **OPEN** — do not invent. Head nurse stays unnamed ([[Appendix A]]).
+
 
 ## Known Methods / Facts
 - Preserve and secretly transmit Scripture. They do not hand it to an unready heir in a kill-box. In Book I they also **receive and distribute** colonist-printed small-print Scripture (and [[The Martyrdom of Man]]) — see § Scripture printing and text origin.

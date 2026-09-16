@@ -3,7 +3,7 @@ type: research
 title: Book I Contact
 researchType: worldbuilding
 created: 2026-09-12
-modified: '2026-09-16'
+modified: 2026-09-16
 tags:
   - sailors-of-the-stars/Arc/Lucius_Realization
   - sailors-of-the-stars/Book/Endgame
@@ -131,6 +131,8 @@ Source: [[Book I — Structure Draft]] §20.
 ### Sasha's VR-colosseum arrival (locked — 2026-09-16)
 Flashback **inside Marcus's telling** of how they came to this world.
 
+- **Courtyard bolt lead-up (locked — 2026-09-16):** Constantine's refusal/silence before Lucius casts — [[01-12 The Courtyard Bolt#Constantine's silence (locked — 2026-09-16)|01-12 § Constantine's silence]]; palace-gate ejection vs manor open gate — [[Lucius Aurelian#At the door (locked — 2026-09-16)|Lucius § At the door]].
+
 ## What the awe is of
 A sufficiently intelligent ancient man can understand a rifle. The revelation is **where the rifle came from**: mines, furnaces, gauges, schools, law, capital, millions of strangers who made parts of a thing they never saw assembled. The rifle is an unremarkable mass-produced object. That is the mind-breaking part.
 
@@ -179,7 +181,7 @@ Existing locked scenes (Teaching split, plates/bins, relay, microdot, terror lad
 
 ## Core conceit talk (locked — 2026-09-10)
 
-After the courtyard bolt. Marcus drives man-becomes-God. Not the catechism. Slavery and the full abortion/infanticide brief are later. Witchcraft in this talk: enough concrete for Marcus's stomach, plus one sentence that abortion and infanticide are a grave sin, then the park.
+After the Later Sitting ([[Sanctuary Theology]] step 3; both men have slept on the bolt) — **not** the same sitting as the courtyard bolt. ~~After the courtyard bolt~~ *as same-sitting shorthand superseded 2026-09-16.* Marcus drives man-becomes-God. Not the catechism. Slavery and the full abortion/infanticide brief are later. Witchcraft in this talk: enough concrete for Marcus's stomach, plus one sentence that abortion and infanticide are a grave sin, then the park.
 
 Two catches only:
 

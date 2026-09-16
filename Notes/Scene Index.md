@@ -13,6 +13,7 @@ tags:
   - sailors-of-the-stars/Theme/Pride
   - sailors-of-the-stars/Theme/Sanctuary
   - sailors-of-the-stars/Theme/Validation
+modified: 2026-09-16
 ---
 
 # Scene Index
@@ -33,7 +34,7 @@ the live version of this; the table is for reading order at a glance.
 > | [[01-18 Book I Forest — Sasha]], [[01-19 Book I Forest — Vespera]] | 14–15 (after the terror ladder) | The opening forest ambush |
 > | [[01-20 Jack's Paladin Thread]] | 16 | Endgame material (water tower); **not a Book I scene** |
 >
-> **Two Catches vs [[Sanctuary Theology]] — DECIDE (still needs author confirm):** [[01-10 Two Catches Only]] opens “Same sitting, after the courtyard bolt.” Sanctuary Theology makes it **step 3**, after the Later Sitting (itself after both men have slept on the bolt). **Prefer Sanctuary Theology placement** for planning until Lincoln confirms; do not lock the scene-file’s “same sitting” wording over Sanctuary Theology.
+> **Two Catches vs [[Sanctuary Theology]] — RULED (2026-09-16):** Sanctuary Theology **step 3** stands. [[01-10 Two Catches Only]] is **after the Later Sitting** (itself after both men have slept on the bolt), **not** the same sitting as the courtyard bolt. Scene-file “Same sitting…” wording is ~~struck / superseded~~ — see the scene file.
 >
 > **End-of-Book-I order — RULED (2026-09-16):** proposal → acceptance → Faustina tears exit → [[01-24 The Crown of Thorns]] → Faustina’s reveal ([[01-22]] / [[01-25]]). Index rows below put Crown before Mask Off / Coda.
 
@@ -57,7 +58,7 @@ the live version of this; the table is for reading order at a glance.
 | 7 | 1 | [[01-13 Marcus and the Bolt]] | [[Marcus Hale#Courtyard bolt (locked — 2026-09-11 / theology 2026-09-12)\|Marcus Hale § Courtyard bolt]] (locked — 2026-09-11 / theology 2026-09-12) |
 | 8 | 1 | [[01-14 Same Night — the Satan Line]] | [[Sanctuary Theology]] § 1. Same night as the bolt |
 | 9 | 1 | [[01-15 The Later Sitting]] | [[Sanctuary Theology]] § 2. Later sitting (locked — 2026-09-12) |
-| 10 | 1 | [[01-10 Two Catches Only]] | [[Lucius Aurelian#Core conceit — two catches only (locked — 2026-09-10)\|Lucius Aurelian § Core conceit]] — [[Sanctuary Theology]] step 3 (locked — 2026-09-16); Storyline sequence 15 |
+| 10 | 1 | [[01-10 Two Catches Only]] | [[Lucius Aurelian#Core conceit — two catches only (locked — 2026-09-10)\|Lucius Aurelian § Core conceit]] — [[Sanctuary Theology]] step 3 **RULED (2026-09-16)**; after Later Sitting, not same sitting; Storyline sequence 15 |
 | 11 | 1 | [[01-09 First Astrassil]] | [[Lucius Aurelian#First *Astrassil* (locked — 2026-09-10)\|Lucius Aurelian § First *Astrassil*]] (locked — 2026-09-10) — was broken link `01-07 First Astrassil` |
 | 12 | 1 | [[01-11 Metrology Before Machines]] | [[Sasha Veld#Book I teaching (locked — 2026-09-07)\|Sasha Veld § Book I teaching]] (locked — 2026-09-07) — after bolt |
 | 13 | 1 | [[01-16 The Jericho Demonstration]] | [[Sasha Veld#Current pride and blind spot (locked — 2026-09-12)\|Sasha Veld § Current pride and blind spot]] (locked — 2026-09-12) |

@@ -20,7 +20,7 @@ formativeMemories: "Young Constantine (age 11–12) impressed him at a birthday 
 startingPoint: Stoic scholar-lord on extra-capital estates after the court blocked his attempt to interrupt the figurehead system.
 expectedChange: "Book I: reconstructs what industrial civilization is and why his world sat in the bucket. Endgame: learns the paperclip-maximizer threat; tells Constantine he has completed the philosophical argument from Two Catches Only and that the student has finally surpassed the teacher."
 created: 2026-09-12
-modified: '2026-09-16'
+modified: 2026-09-16
 tags:
 - sailors-of-the-stars/Arc/Felix
 - sailors-of-the-stars/Arc/Lucius_Realization
@@ -43,7 +43,7 @@ tags:
 **Local AR agent:** [[Gregorius]] — capuchin monastic sage (locked 2026-09-10)
 
 ## Origin
-Lucius was born in the old capital as a member of [[House Aurelian]]. The throne passed to his elder brother (Constantine’s father), who was raised — like most Aurelian heirs — as a manageable figurehead. Lucius took the other path the house still allows a younger son: arms, command, and letters.
+Lucius was born in the old capital as a member of [[House Aurelian]]. The throne passed first to his elder brother [[Dominicus Aurelian]] (crowned about a month before an "unfortunate accident" arranged by the [[Court Spymaster]]), then to [[Felix Aurelian]] (Constantine's father), who was raised — like most Aurelian heirs — as a manageable figurehead. *Supersedes* the shorter Origin line that skipped Dominicus's month. Lucius took the other path the house still allows a younger son: arms, command, and letters.
 
 He made his name as a **war mage and general** on the border wars against beast-kingdoms and rival successors — including the pointless border war the [[Court Spymaster]] sent him to hoping he would die, from which he returned the conquering general (locked — 2026-09-16) — then inherited the family’s extra-capital estates — the rural seat historically used when the clan wanted distance from the palace. After the court blocked his attempt to tutor Constantine, he withdrew to those lands in frustration and lived as a stoic scholar-lord until his nephew arrived on the run.
 
@@ -110,7 +110,7 @@ Moved to scene → [[01-10 Two Catches Only]]
 
 ## First *Astrassil* (locked — 2026-09-10)
 
-Moved to scene → [[01-07 First Astrassil]]
+Moved to scene → [[01-09 First Astrassil]]
 
 ## Realization — Terror ladder (locked — 2026-09-07)
 
@@ -123,7 +123,7 @@ Source: [[Book I — Structure Draft]] §13 / §14 / §16.
 
 - **Phase 1 runaround:** after Constantine arrives, the [[Court Spymaster]] demands his return under edicts in [[Felix Aurelian]]'s name. Lucius gives the **political runaround** while [[Sasha Veld]] trains smiths and tools up **Lucius's personal legion** (the legion Constantine later commands).
 - **Horn → KKV spark:** the **Horn of Jacob** prototype comes **after** Jericho. It shows Lucius that telegraph relays can guide a weapon accurately. **Refinement, not supersession,** of deriving KKV from Newton ([[Book I Contact]]): the Horn is the spark.
-- **Last beat:** Book I ends with Constantine finally asking Lucius to **teach him magic**. (Final-scene order vs Faustina mask-off still OPEN.)
+- **Last beat:** Book I ends with Constantine finally asking Lucius to **teach him magic**. (Final-scene order vs Faustina mask-off still OPEN.) **Addendum (locked — 2026-09-16):** bookend with § At the door — the boy denied when Lucius was **ejected** at the palace gate now asks openly to be taught; Constantine's magic **block** (father's scream / Performance) begins to turn. See [[Constantine Aurelian#The block (locked — 2026-09-16)|Constantine § The block]].
 
 ## The argument completed (locked — 2026-09-13; resolved — he does learn)
 
@@ -135,6 +135,14 @@ The paperclip-maximizer threat (see [[The Grandeur of Villainy]], its sequel [[T
 
 *Locked — 2026-09-13.* This is not their first real exchange. When Constantine first arrives at the manor, fleeing court, Lucius is the first person to tell him directly that he is worthy of his tutelage, and that the spymaster had robbed him of it. True, and not sufficient on its own — see [[Constantine Aurelian]] § Want: impostor syndrome survives being told he's worthy by teachers he admires. It takes the full weight of everything since to actually answer what one honest sentence at the manor gate could not.
 
+
+## At the door (locked — 2026-09-16)
+
+**Open gate vs ejected.** When Lucius heard of Constantine's lightning cast, he came to tutor the boy and was **refused entry at the palace gate** — he nearly used war magic on the guards (see § Tutorship History / § Border war). That is the **ejected** beat.
+
+When Constantine arrives at the manor fleeing court, Lucius **opens the gate**. The manor-arrival sentence already locked below stands: he is the first to tell Constantine he was worthy of tutelage and that the spymaster had robbed him of it. True, and not enough alone — see [[Constantine Aurelian]] § Want.
+
+**Bookend:** Book I ends with Constantine asking Lucius to teach him magic (§ Last beat) — the pupil once denied at the palace door asking at an open one.
 
 ## First ally — the local noble (locked — 2026-09-16)
 

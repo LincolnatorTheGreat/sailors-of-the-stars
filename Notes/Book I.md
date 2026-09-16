@@ -2,7 +2,7 @@
 type: note
 title: Book I
 created: 2026-09-12
-modified: '2026-09-16'
+modified: 2026-09-16
 tags:
   - sailors-of-the-stars/Arc/Lucius_Realization
   - sailors-of-the-stars/Book/I
@@ -139,8 +139,6 @@ Also: [[Lucius Aurelian]]'s public anti-slavery declaration at end of Book I (af
 
 ---
 
----
-
 ## War track — Movement Two phases (locked — 2026-09-16)
 
 Source: [[Book I — Structure Draft]] §13. Interleave with teaching; never stack classrooms.
@@ -222,7 +220,7 @@ Source: [[Book I — Structure Draft]] §8.
 - Replacement killer's attempts drag on over **several seasons**. Ends when [[Jack Harlan]] has had enough and personally flies a **kamikaze drone** into the killer while he is having lunch on a balcony.
 - **Theme:** cautious restraint is a civilizational technology, and it must be **tempered by decisiveness**. Proportionate means (drone, little to no collateral — not nuking the mountain).
 - **Drone decision:** Jack gets **sign-off**. The restraint argument is about **fear among neutral potential allies** (death from the sky with no frame for a power that refuses to threaten a tenuous ally that way) — a **microcosm of the future nuclear release**. Earlier weapons broke *armies*; this reaches a man in private gardens, **300 miles away**.
-- **Sasha's fury:** weapons are catharsis when she or people she cares about are genuinely threatened; she builds weapons of spectacular destructive power. **She was never going to launch** without approval. Her rage-built **pulse-detonation-engine V-1 analogue**, fitted with remote video link and remote control, *is* the drone Jack flies. *(Supersedes earlier framing that the drone pre-empted an unauthorized Sasha launch.)*
+- **Sasha's fury:** weapons are catharsis when she or people she cares about are genuinely threatened; she builds weapons of spectacular destructive power. **She was never going to launch** without approval. Her rage-built **pulse-detonation-engine V-1 analogue** (historically a *Vergeltungswaffe* — vengeance weapon; Marcus notes the irony of repurposing it as a scalpel), fitted with remote video link and remote control, *is* the drone Jack flies. *(Supersedes earlier framing that the drone pre-empted an unauthorized Sasha launch.)*
 - **Warhead (LOCKED):** same mass as the historical V-1's; payload is a **lead-weighted razor-wire mesh** that deploys moments before impact (ironic justice for the killer's signature desecration).
 - **Why/when:** the killer never stops once paid; the debate happens as they **close on the capital with Constantine's legion** — if the city falls he will flee *and keep coming*; right now he is on a predictable schedule/location.
 - **Wall-buster:** Sasha's rocket — sideways, self-propelled inversion of a bunker-buster; **wire-guided (MCLOS)**; needs only to embed in a city wall, then explode.

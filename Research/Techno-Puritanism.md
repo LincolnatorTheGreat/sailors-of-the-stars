@@ -3,7 +3,7 @@ type: research
 title: Techno-Puritanism
 researchType: worldbuilding
 created: 2026-09-12
-modified: '2026-09-16'
+modified: 2026-09-16
 tags:
   - sailors-of-the-stars/Book/I
   - sailors-of-the-stars/Canon/Locked
@@ -75,7 +75,7 @@ Consistent with §2.3's retrocausal framing (Providence reaches back through tim
 
 ### 2.6 Canon — Revelation dropped (locked — 2026-09-16)
 
-The Techno-Puritan biblical canon **drops Revelation** as mystic nonsense, and considers its canonisation suspicious. Belongs with the anti-mysticism stance in §2.2.
+The Techno-Puritan biblical canon **drops Revelation** as mystic nonsense, and considers its canonisation suspicious. Belongs with the anti-mysticism stance in §2.2. **Both traditions lack it:** the [[Aurelian Secret Society]]'s reconstructed NT also lacks Revelation (legionary never saw it). See [[Aurelian Secret Society#Revelation — both traditions lack it (locked — 2026-09-16)|Aurelian Secret Society § Revelation]].
 
 *Historical-accuracy notes and PROPOSED character beats in [[Book I — Structure Draft]] §3 are not locked here.*
 

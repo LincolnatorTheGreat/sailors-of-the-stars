@@ -67,8 +67,6 @@ Abdication is **not** in this list. It already happened at the end of Book I.
 
 ---
 
----
-
 ## Naval lead-in (locked — 2026-09-16)
 
 Source: [[Book I — Structure Draft]] §19. Book II opens with the lead-in to the next wartime plot.

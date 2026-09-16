@@ -31,7 +31,20 @@ First colonial witness of working magic. Week one or two of the sanctuary period
 
 Translation pile-up on the word *magic*. Automatic rifle already demonstrated in the yard. Range demos already done. [[Lucius Aurelian]] already has *Astrassil* dimensions and mass, photographs of the VTOL and spaceplane, and trusts that [[Constantine Aurelian]] rode in one. He has already gotten over disbelief in their military claims. He stops failing to explain and shows them.
 
+**Lead-up (locked — 2026-09-16):**
+1. [[Lucius Aurelian]] was once **ejected** at the palace gate when he came to tutor the boy after hearing of the lightning cast — see [[Lucius Aurelian#At the door (locked — 2026-09-16)|Lucius Aurelian § At the door]].
+2. At the manor [[Constantine Aurelian]] **could** cast the bolt and **will not** — he refuses to be that careless again after the only time his father was ever angry with him. Visible beat: see § Constantine's silence below.
+3. That is why Lucius is the one who shows the crew.
+
+Pointer: [[Book I Contact#Movement One POV structure (locked — 2026-09-16)|Book I Contact § Movement One POV]].
+
 Training courtyard. Bolt from his fingers.
+
+## Constantine's silence (locked — 2026-09-16)
+
+[[Constantine Aurelian]] is present (with [[Ruth the Maid]]). He could demonstrate the lightning-bolt spell and **will not** — he refuses to be that careless again after the first and only time his father was ever angry with him ([[01-05 The Performance]]; [[Constantine Aurelian#The block (locked — 2026-09-16)|Constantine Aurelian § The block]]). The refusal is a **visible beat** before Lucius casts.
+
+*Note on witnesses:* [[Marcus Hale]] remains the only **live colonial** witness of the cast itself (glasses footage to the crew). Constantine's silence does not make him a second caster; it explains why Lucius, not Constantine, throws the bolt.
 
 **[[Marcus Hale]] is the only live witness.** Glasses footage goes to the crew immediately. They do not share the room.
 

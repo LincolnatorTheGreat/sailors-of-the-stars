@@ -23,7 +23,7 @@ secrets: "Does not know Uncle Marcus is her father (and he does not know until t
 startingPoint: "Authentic monster for centuries — gleefully filled the mold; molded in, not a secret good girl. Inverted basilisk: wants you to fail; sculpture betrayal is a known test; open mockery then praise for passing; some pass and she breaks them again; greatest glaring lie — honest truth actively refused."
 expectedChange: "Third pole of the Basilisk-dive: looks back when the love-lie collapses. Square: appreciates artistry while screaming; one last scheme — extract Constantine's world-saving forgiveness, then laugh in his face. When he forgives, sees herself in his eyes; actual repentance (not an act). Holy Light ladder (A9); ash / Apotheosis filming."
 created: 2026-09-12
-modified: '2026-09-15'
+modified: 2026-09-16
 tags:
 - sailors-of-the-stars/Book/Endgame
 - sailors-of-the-stars/Canon/Locked
@@ -51,6 +51,11 @@ She does not know that the rocking-chair “Uncle Marcus” is her biological fa
 ## Appearance (locked — 2026-09-10)
 
 Lichdom young enough that she is still in the prime of her beauty when made immortal. Gorgeous human seductress for centuries. She does not wear his undead style. Bisexual.
+
+
+## Blood-red mane (locked — 2026-09-16)
+
+Her **blood-red mane** traces to [[House Aurelian]] founding: the IX's legate (first Aurelian emperor) married the rabbi's beautiful red-headed daughter (a quarter Scots); that red hair is where Narcissah's mane comes from — she is [[Marcus Aurelian]]'s biological daughter, so an Aurelian. Detail: [[Aurelian Secret Society#The legate (locked — 2026-09-16)|Aurelian Secret Society § The legate]]. Do not invent the legate's or the daughter's names ([[Appendix A]]).
 
 ## Relationship with II'red'uss
 - II'red'uss is not capable of love. His "doting" is craftsman's pride in his greatest masterpiece. She believed this was love.

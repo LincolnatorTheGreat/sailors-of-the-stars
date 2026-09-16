@@ -36,7 +36,7 @@ These are real conflicts between locked or current files, not style issues.
    - Stale lines to fix: [[Book I]] §3b ("tracking spies believe the prince is dead"); [[Book I]] §4 and [[Key Early Plot Beats]] #5 ("bodies found weeks later; the court realizes he lives") — **repaired / superseded**.
    - **Bodies discovered — LOCKED (2026-09-16):** not a court reveal that Constantine lives. Forest bodies found by a **local noble's huntsman**; guards recover body + **pierced armor**; noble (Lucius's scholarly friend) brings armor to Lucius, meets the away team, **first political ally outside Lucius**. Spymaster still keeps sky-people secret; Constantine still publicly *missing*.
 2. **Does the spymaster survive Book I? — RULED (2026-09-16).** No. He dies horribly at the end of Book I ([[01-24 The Crown of Thorns]]). Stale lines to fix: [[Court Spymaster]] header *Status*, § Character Arc ("resent survivor"), § Key Events ("survives…"); [[Book I]] §5 "Spymaster survival."
-3. **Two Catches placement.** [[01-10 Two Catches Only]] opens "Same sitting, after the courtyard bolt." [[Sanctuary Theology]] makes it step 3, after the Later Sitting, which is itself after both men have slept on the bolt. Sanctuary Theology is the more specific lock. **DECIDE:** confirm and fix the scene file.
+3. **Two Catches placement. — RULED (2026-09-16).** [[Sanctuary Theology]] step 3 stands: after the Later Sitting (itself after both men have slept on the bolt), **not** the same sitting as the courtyard bolt. Scene file and Scene Index updated; ~~"Same sitting, after the courtyard bolt"~~ superseded.
 4. **Key Early Plot Beats #5** says the team "flies Constantine directly to the uncle." [[Book I]] §3b–3c: medevac to orbit, surgery, Heaven, then to the manor. Stale line.
 5. **[[01-02 The Peace Offering]] timeline — RULED (2026-09-16).** [[Felix Aurelian]] § The peace offering stands.
    - **Present (after the escape):** Faustina's rage is the failed Felix-death plan.
@@ -101,7 +101,7 @@ Days to weeks. Tight, fast, the book's hook.
 The thesis-bearing body. Locked rule: interleave, never stack classrooms. PROPOSED shape is **seasons**, each carrying one intellectual beat, one Constantine-growth beat, and one outside-pressure beat.
 
 **Season 1 — arrival (first weeks)**
-- **NEW** Manor arrival: Lucius tells him he was worthy of tutelage and was robbed of it.
+- **NEW** Manor arrival (**At the door — locked 2026-09-16**): Lucius **opens the gate** (contrast: he was **ejected** at the palace gate when he tried to tutor the boy). He tells Constantine he was worthy of tutelage and was robbed of it. See [[Lucius Aurelian#At the door (locked — 2026-09-16)|Lucius § At the door]].
 - **NEW** Court side, weeks in: the household spy's panicked report — sky-people at the manor, allied with Lucius, teaching him magic. The replacement assassin now has a target. (PROPOSED: this is the pressure line under Movement Two.)
 - **NEW (LOCKED 2026-09-16):** Local noble's huntsman finds forest bodies; pierced armor to Lucius; noble meets away team → first ally outside Lucius. Cover story unchanged (prince missing; sky-people secret).
 - **NEW** Maps as rent; whole-world-in-a-month terror; mission architecture and the trailing fleet disclosed.
@@ -262,7 +262,7 @@ Consequences (PROPOSED unless noted):
 
 *(Original note:)* **C. POV plan.** Every Act 1 scene has `pov: ""`. The locks already imply at least Constantine, Felix, Lucius, Marcus, and the spymaster. Decide which are recurring POVs and which get single chapters.
 
-**D. The remaining contradictions in §1 (#1, #2, #5, #6 ruled 2026-09-16; #3, #4 assumed per Sanctuary Theology and the medevac route).**
+**D. The remaining contradictions in §1 (#1, #2, #3, #5, #6 ruled 2026-09-16; #4 assumed per the medevac route — Two Catches placement now RULED to Sanctuary Theology step 3).**
 
 **E. The household spy (PROPOSED questions, not locks).** Is the spy ever discovered, and by whom? And why don't the colonists' AR agents catch them early? Book II has an AI panopticon frustrating spies, so the answer might be as simple as only a few pairs of glasses existing in Season 1.
 

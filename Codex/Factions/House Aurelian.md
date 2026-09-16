@@ -3,7 +3,7 @@ type: codex
 codexCategory: factions
 title: House Aurelian
 created: 2026-09-12
-modified: 2026-09-12
+modified: 2026-09-16
 tags:
   - sailors-of-the-stars/Race/Human
 ---
@@ -13,6 +13,10 @@ tags:
 **Realm:** The Capital State — smallest successor state, still holds the old imperial capital  
 **Current heir:** [[Constantine Aurelian]]  
 **Claim:** Direct descent from the last great emperor’s **official, legitimate heir** — the man whose public conversion to Christianity triggered the civil war that split the empire
+
+## Founding (locked — 2026-09-16)
+
+The IX's **legate** (bibliophile; unnamed — [[Appendix A]]) became the **first Aurelian emperor**. He married the **rabbi's beautiful red-headed daughter (a quarter Scots)**, founding the Aurelian line. Her red hair is the source of [[Narcissah]]'s blood-red mane. The legate and the Christian legionary (photographic memory) are **two men**; the original manuscript the court later tried to burn was written with the legate's ink and parchment. Full lock: [[Aurelian Secret Society#The legate (locked — 2026-09-16)|Aurelian Secret Society § The legate]].
 
 ## Historical Core
 - The last great emperor’s official heir read Scripture and publicly converted after his father’s death.

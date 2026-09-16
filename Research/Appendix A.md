@@ -3,7 +3,7 @@ type: research
 title: Appendix A
 researchType: worldbuilding
 created: 2026-09-12
-modified: '2026-09-16'
+modified: 2026-09-16
 tags:
   - sailors-of-the-stars/Book/I
   - sailors-of-the-stars/Book/II
@@ -52,6 +52,9 @@ it locked, move the row to [[Name Roster]], delete it here.
 | IX Legion legate (bibliophile; first Aurelian emperor; married the rabbi's red-headed daughter) | [[Aurelian Secret Society]] § The legate — **unnamed; do not invent** |
 | Christian legionary (photographic memory; wrote the Society's NT reconstruction from memory) | [[Aurelian Secret Society]] § Society text origin / The original manuscript — **unnamed; do not invent** |
 | Jewish camp follower / rabbi (carried the Tanakh; daughter married the legate) | [[Aurelian Secret Society]] § Society text origin — **unnamed; do not invent** |
+| Palace guard (false-flag night; finds closet assassins + bedsheets) | [[01-04 Ruth Refuses the Confiscation]] § Surrounding chapters · [[Book I — Structure Draft]] §22 — **unnamed; do not invent** |
+| Faustina's maid (Nursemaid; interrogation POV; Bible-drop later) | [[Faustina Aurelian]] · [[Book I — Structure Draft]] §21 — **unnamed; do not invent** |
+| Head nurse (Society meeting POV; connects Empress library visit to the planted book) | [[Ruth the Maid]] · [[Aurelian Secret Society]] · [[Book I — Structure Draft]] §22 — **unnamed; do not invent** |
 | Previous Christian empress (left the hidden Scripture copy Faustina found in her chambers) | [[Faustina Aurelian]] § Planted-copy provenance — **which empress OPEN**; do not invent; do not lock as Caesar's wife without a further lock |
 | **The nameless girl** (Kyouka × Felix) | [[Book II]] §5 — she is named *on the page* at the adoption. That naming is the beat. Do not name her in the bible first. |
 
