@@ -67,7 +67,7 @@ Abdication is **not** in this list. It already happened at the end of Book I.
 
 ---
 
-## Naval lead-in (locked — 2026-09-16)
+## Naval lead-in (locked — 2026-09-16; hull/armament 2026-09-17)
 
 Source: [[Book I — Structure Draft]] §19. Book II opens with the lead-in to the next wartime plot.
 
@@ -76,16 +76,58 @@ Source: [[Book I — Structure Draft]] §19. Book II opens with the lead-in to t
 - **No navy.** [[Constantine Aurelian]] is left without one, and other powers begin to **raid his coastline**.
 - **This drives the naval battle arcs.**
 
-### Wingships (locked — 2026-09-16)
-Local shipbuilding meets modern ideas: **hydrofoil catamaran sailboats**.
-- Sail at **20–25 knots**; extremely manoeuvrable; very stable firing platforms.
-- Carry **direct-fire thermobaric rocket barrages** for close-range drive-bys that **punch through hulls and wreck the inside** of enemy ships.
+### Wingships (locked — 2026-09-16; trimaran / foils 2026-09-17)
+
+Local shipbuilding meets modern ideas. *Supersedes* "hydrofoil catamaran" (2026-09-16).
+
+- **Trimarans** with a **narrow central hull / keel** and two outriggers — not catamarans. Better stability as a gun platform.
+- **Four independently AoA-controlled foils**, each supported at **both ends** by an outrigger and the central hull. Each foil has its **own wand** for height, pitch, and roll. In sea states low enough to foil over, this is a **very stable firing platform**.
+- Sail at **20–25 knots**, including **against the wind**. Extremely manoeuvrable. To a contemporary galley this is an alien animal: it circles them at three times their sprint and does not care about weather.
 - Practical upper size limit; right tool to stop coastal raiding while colonists upgrade shipyards for **steamships and ironclads**.
 - **Blast deflectors**; growing **vinylon** textile industry (more fire- and rot-resistant than pitch-covered rope and oiled canvas).
 - Hull sealed with pitch and **copper-coated**.
 - **Foils:** not steel — **copper-clad** over an internal structure of **treated, engineered wood** (weight trade-off accepted to keep production **fully local**). Fastenings should still be copper-alloy.
 
+Cadre and skipper: [[Saxton Hale]] § Book II — seaman and first wingship.
+
+### Ram's Horn — what the wall round is (locked — 2026-09-17)
+
+The **[[Name Roster|Ram's Horn]]** is **not an ATGM** and **not a bunker-buster that kills what is behind the wall**. It is a **castle-wall buster**: the object is to turn a **thick stone-and-earth city wall to rubble**. Deployed like a wire-guided **MCLOS** ATGM (same fly-and-steer method as the later ship missiles).
+
+- Warhead: **high explosive**, **likely nitrostarch**, sized to collapse a **significant section** of that curtain (~6–8 m slump as a practicable breach).
+- Point design: **~200 kg nitrostarch** fill if the charge **embeds** then detonates (tamped). Face-slap without embed roughly doubles the fill. All-up round on the order of **450–600 kg**, ~3 m, ~350–400 mm, pitch + ammonium perchlorate motor, **~1 mile** range.
+- An **inert kinetic / back-face spall** payload remains a mentioned **alternate store** — that remark is what gives [[Lucius Aurelian]] the KKV. It is **not** what the Horn is *for*.
+- **Full Ram's Horn launch capability sits on the first ironclads, not the wingships.**
+
+### Sea Horn (locked — 2026-09-17)
+
+First anti-ship missiles are **modified, partial-scale** Horns named **Sea Horns**. A full Horn is too big and unwieldy for a first-gen foiler.
+
+- **~50 kg thermobaric** warhead (~quarter of the wall charge).
+- **Wire-guided MCLOS**, same control idea as the Horn.
+- **Delay fuse:** kinetically penetrate the hull, then bloom **inside**.
+- Inside a wooden warship the charge is still **hilarious overkill**. A functioning interior detonation on a trireme or quinquereme is a **structural kill** (shell blows outward; the long hull hog-breaks). A *full* 200 kg Horn-class thermobaric inside a 47 t trireme would **erase the ship**; that is why the Sea Horn is the quarter-scale cousin.
+- First-gen wingships can carry a **real magazine** of Sea Horns.
+- A Sea Horn **port raid** can still do horrific damage to **wharves, sheds, packed hulls, and ordinary gatehouses** — not a 3.5 m earth-and-stone curtain, which is the ironclad Horn's job.
+- After [[Saxton Hale]] reports how comically oversized even 50 kg is against galleys, the smaller **[[Spearfish]]** is designed.
+
+### Spearfish (locked — 2026-09-17)
+
+Second-generation anti-ship missile. **Better magazine depth.**
+
+- **20 kg thermobaric** warhead. Built a little fat on purpose: primitive manufacture, future-proofing, **guaranteed one-hit wreck** on wooden warships without Sea Horn overkill.
+- Same delay-fuse / MCLOS family.
+
+### Satcom before ground radio (locked — 2026-09-17)
+
+Inversion of Earth's order: **satellite repeaters exist before any local wireless net.** A set that can reach orbit is on the same net as every other set.
+
+- **No spark-gap / Marconi radios at all.** Spark-gap jams the band; that is why Earth banned them. Do not demonstrate a spark transmitter in a successor workshop — it would hash the uplinks and teach every enemy that a coil and a gap can blind the sky-people.
+- First sets are **basic transistor radios**, or **vacuum tubes**. They are **colonial-made**, not a cottage industry: transistors from *Astrassil* or [[Jīnshū]] semiconductor fabs. [[Jīnshū]] is on the Moon and can make tubes and send them down by **orbital drop pod**.
+- Few sets change the war. **One radio per ship** is affordable.
+- Locals have **no EW** unless someone hands them the spark-gap idea. The sets stay simple.
+
 ### Reconciliation with existing Book II opening — TO CONFIRM (dual-track)
 Existing lock above: Book II *opens* with witchery on the page and [[Faustina Aurelian]] clawing the court back. This naval lead-in is also locked as the Book II wartime opening. **Presumably both run together** (external naval crisis + internal court plot); Faustina exploiting the crisis is a natural link. **TO CONFIRM** — do not delete either lock until confirmed.
 
-Related: [[Overview]] · [[Book I]] · [[Books 3-4]] · [[Endgame]] · [[Plot Outline Book II Locks]] · [[Book I — Structure Draft]] · [[TODO]] · [[Faustina Aurelian]]
+Related: [[Overview]] · [[Book I]] · [[Books 3-4]] · [[Endgame]] · [[Plot Outline Book II Locks]] · [[Book I — Structure Draft]] · [[TODO]] · [[Faustina Aurelian]] · [[Saxton Hale]] · [[Jīnshū]]

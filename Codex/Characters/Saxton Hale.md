@@ -5,18 +5,19 @@ group: Pioneer Ship crew
 aliases:
   - Saxton
 nickname: Saxton
-occupation: Veterinarian / Animal Husbandry / Ornithologist / Quantum Physicist / Gentleman Explorer
-role: Major side-character to the Away Team (not a member; regular visitor, often on his own); Marcus Hale's older brother
+occupation: Veterinarian / Animal Husbandry / Ornithologist / Quantum Physicist / Gentleman Explorer / Seaman
+role: Major side-character to the Away Team (not a member; regular visitor, often on his own); Marcus Hale's older brother; Book II first wingship skipper
 appearance: "Heavily biomodded bodybuilder physique, tall and broad; dresses and acts like the cartoon Saxton Hale (a deliberate impersonation to tease his brother). Masculine square jaw, not the cartoon's exaggerated chin. Neatly groomed Australia-shaped patch of chest hair."
 distinguishingFeatures: Australia-shaped chest hair; Aussie accent; Saxton Hale costume and manner; carries an Australium frying pan everywhere.
 personality: "Steve Irwin in personality and ambition. Boisterous gentleman adventurer and explorer; loves teaching children to be responsible gardeners of the world around them. Gracious, loving older brother who needles and teases Marcus."
 quirks: Has no idea what to do with female attention (running gag shared with Marcus). The only non-agent who understands [[Bommie]]'s roars.
-strengths: "Astartes-level biomods (safe bear-wrestling strength); beats Sasha barehanded; better than her at throwing knives and axes; extremely good with a blowgun; veterinarian and animal husbandry; ornithologist; quantum physicist."
+strengths: "Astartes-level biomods (safe bear-wrestling strength); beats Sasha barehanded; better than her at throwing knives and axes; extremely good with a blowgun; veterinarian and animal husbandry; ornithologist; quantum physicist; experienced foiling seaman."
 flaws: ""
 created: 2026-09-16
-modified: 2026-09-16
+modified: 2026-09-17
 tags:
   - sailors-of-the-stars/Book/Endgame
+  - sailors-of-the-stars/Book/II
   - sailors-of-the-stars/Canon/Locked
   - sailors-of-the-stars/Canon/Open
   - sailors-of-the-stars/Race/Human
@@ -25,7 +26,7 @@ caseSensitive: false
 
 # Saxton Hale
 
-**Role:** Veterinarian / animal husbandry / ornithologist / quantum physicist / gentleman explorer
+**Role:** Veterinarian / animal husbandry / ornithologist / quantum physicist / gentleman explorer / seaman
 **Affiliation:** First Pioneer Ship. **Not on** the [[Away Team]], but a **regular visitor** (locked — 2026-09-16)
 **Status:** Active
 
@@ -183,6 +184,17 @@ Saxton eventually becomes a **wyvern rider**, with his **old pal** [[Cloudrunner
 - A **chibi, Pixar-style yeti** that talks only in **Wookiee-style roars**.
 - **Saxton is the only non-agent who understands him.** (Other AR agents can understand him.)
 
+## Book II — seaman and first wingship (locked — 2026-09-17)
+
+Moved to plot → [[Book II#Wingships (locked — 2026-09-16; trimaran / foils 2026-09-17)|Book II § Wingships]] / [[Book II#Sea Horn (locked — 2026-09-17)|Book II § Sea Horn]].
+
+- Experienced seaman with **modern foiling sailboats**. Once **sailed around the world** on a **small foiling sailboat of his own design**.
+- **Skippers the first wingship** to train a cadre that can then train other crews.
+- Navigation syllabus on that cruise: **marine chronometers**, **sextants**, **spirit compasses**, and colonial **satellite-mapped sea charts**.
+- Same training exercise **maps the seafloor** with sonar on **depth-glider UGVs**.
+- After the first fights he reports that even a **Sea Horn** (~50 kg thermobaric) is comically oversized against galleys. That report authorizes **[[Spearfish]]** (20 kg; magazine depth).
+- One colonial **transistor or tube radio per ship**, talking to **orbit repeaters**. No spark-gap. See [[Book II#Satcom before ground radio (locked — 2026-09-17)|Book II § Satcom]].
+
 ## Open
 
 - Age (older than Marcus, who reads mid-to-late 30s / early 40s).
@@ -196,9 +208,9 @@ Saxton eventually becomes a **wyvern rider**, with his **old pal** [[Cloudrunner
 - **[[Bommie]]**: local AR agent (chibi yeti; roars).
 - **[[Marcus Hale]]**: younger brother; loving rivalry. First-appearance shock: mountain of a man, but the faces make the brotherhood obvious (locked — 2026-09-16).
 - **[[Richter]]**: fast friend; gentleman explorer and gentleman knight.
-- **[[Sasha Veld]]**: he wins barehanded; she wins with knives and with the sword. His frying pan gives her a good sparring workout.
+- **[[Sasha Veld]]**: he wins barehanded; she wins with knives and with the sword. His frying pan gives her a good sparring workout. She builds the Horn family; he skippers the first boat that fires Sea Horns.
 - **[[Helen Reed]]**: animal-side counterpart to her botany and farming; first appearance includes botanical samples for her (locked — 2026-09-16).
-- **[[Constantine Aurelian]]**: riding teacher; gave him [[Bucephalus]]; gave him the childhood TF2 comics while he was learning English, bringing him in on the impersonation joke (locked — 2026-09-16).
+- **[[Constantine Aurelian]]**: riding teacher; gave him [[Bucephalus]]; gave him the childhood TF2 comics while he was learning English, bringing him in on the impersonation joke (locked — 2026-09-16). Book II: trains the first wingship cadre for Constantine's navy.
 - **[[Cloudrunner]]**: the albino wyvern — quarry, rival, rescuer, and eventually mount (name locked — 2026-09-16).
 - **[[Tetsuyama Kurenai]]**: rescued Haruka with her; gave her the Australium kanabo.
 - **[[Inari Haruka]]**: carried her to safety over his shoulder in Kyouka's first attempt.

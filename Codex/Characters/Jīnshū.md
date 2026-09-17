@@ -11,10 +11,12 @@ aliases:
   - Jinshu
   - Chang'e
 created: 2026-09-12
-modified: 2026-09-12
+modified: 2026-09-17
 tags:
   - sailors-of-the-stars/AI/Base
   - sailors-of-the-stars/AI/Industrial
+  - sailors-of-the-stars/Book/II
+  - sailors-of-the-stars/Canon/Locked
 ---
 
 # Jīnshū (金淑) — Confucian Industrial AI
@@ -23,7 +25,7 @@ tags:
 **Affiliation:** Pioneer / colony industrial infrastructure  
 **Presentation Style:** Disney *Mulan* (1998) cartoon style — classical Chinese court official  
 **Personal name:** **Jīnshū** (金淑) — “metal/gold + virtuous”  
-**Pet name used by the Mimir:** **Chang’e** (嫦娥)
+**Pet name used by the Mimir:** **Chang’e** (嫘娥)
 
 ## Overview
 Prim, proper, long-suffering classical Confucian court official rendered in the clean, expressive line style of the original Disney *Mulan*. She runs schedules, production, and industrial order with Confucian seriousness — and loses composure in highly specific, industrial ways when those schedules are disrupted.
@@ -49,6 +51,14 @@ Her first projection into the presence of [[Constantine Aurelian]] is his first 
 - Long-suffering straight man to the ship AIs’ chaos
 - Genuinely competent industrial manager
 - Flustered (against her will) by the Mimir’s flirtation; affection is not entirely one-sided but she will never admit it
+
+## Radios and fabs (locked — 2026-09-17)
+
+Moved to plot → [[Book II#Satcom before ground radio (locked — 2026-09-17)|Book II § Satcom]].
+
+- Semiconductor fabs here or on *Astrassil* supply the **transistor radios** that talk to orbit repeaters.
+- Vacuum tubes are easy for a moon industrial base. She can ship tubes down by **orbital drop pod**.
+- **No spark-gap transmitters** as a colonial gift. See Book II.
 
 ## Relationships
 - **[[Mimir]]**: Constant target of his rough, charming flirtation. He calls her **Chang’e** — “beautiful goddess of the moon” — as a deliberate, affectionate pet name. She protests; the rabbit agents egg him on and refuse to help her shut it down.
