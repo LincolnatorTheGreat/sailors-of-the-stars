@@ -23,7 +23,7 @@ wordcount: 215
 
 After the bat ritual, II'red'uss slings the head under himself with ropes for the flight to the continent. Conversation partner. Richter is not told Narcissah is the other bat. Same ignorance as the heroes.
 
-Richter starts chirping as loud as he can. II'red'uss asks what he is doing. Richter: he once helped ornithologists; he is trying a mating call; perhaps birds will sexually assault a flying lich. II'red'uss thinks that is hilarious and lets him continue.
+Richter starts chirping as loud as he can. II'red'uss asks what he is doing. Richter: he once helped ornithologists; he is trying a mating call; perhaps birds will sexually assault a flying lich. *(The ornithologist is [[Saxton Hale]] — locked 2026-09-16.)* II'red'uss thinks that is hilarious and lets him continue.
 
 The chirp is a below-noise-floor audio modem into bird-call recorders already in the field. Same frequency-shifting trick as a LoRA radio. Do not write the engineering as a tutorial. The payload is a **signed text**: who he is, and what was done to him.
 

@@ -19,6 +19,8 @@ Open personal names are **not** listed here. See [[Appendix A]] and [[TODO]].
 | Role | Name | Detailed Note |
 |------|------|---------------|
 | Historian | Marcus Hale | [[Marcus Hale]] |
+| Veterinarian / ornithologist / quantum physicist (Marcus's older brother) | Saxton Hale | [[Saxton Hale]] |
+| Constantine's horse (gift from Saxton) | Bucephalus | [[Bucephalus]] |
 | Historian's agent | Minerva Quill | [[Minerva Quill]] |
 | Security veteran | Jack Harlan | [[Jack Harlan]] |
 | Veteran's agent | Vito Costa | [[Vito_Costa]] |

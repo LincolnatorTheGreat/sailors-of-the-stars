@@ -103,6 +103,8 @@ Local, made by master smiths under her teaching and by Sasha herself; mechanical
 Chainmail-making machine using an **electric spot welder**; waterwheel-powered; local smiths build it after months of work. Surplus **galvanised** mail sold cheaply in Lucius's lands. See [[Book I]] § The mail machine.
 
 ### V-1 / fury / wall-busters
+
+- **Trigger (locked — 2026-09-16):** her fury at [[Saxton Hale]]'s near-dismemberment by the replacement assassin is what makes her start building the cruise missiles (the V-1 analogues).
 - Weapons are **catharsis** when she or people she cares about are genuinely threatened; she builds spectacular destructive power. Everyday frustration is milder (dojo/VR).
 - **She was never going to launch** without approval. Her rage-built **pulse-detonation-engine V-1 analogue** (remote video + control) becomes the scalpel Jack flies. **Warhead:** lead-weighted razor-wire mesh. *(Supersedes "drone pre-empts unauthorized Sasha launch.")*
 - **Horn of Jacob:** sideways self-propelled bunker-buster inversion; **wire-guided (MCLOS)**. Prototype **after** Jericho. Engineering vehicles with dozer blades build the capital **mole** in hours.
@@ -147,6 +149,7 @@ By the square she and Constantine (and Daisy and Vespera) are beloved public fig
 - Smaller pieces include a celestial dagger (crescent moon + Milky Way) and a vulgar “bollocks” dagger with swordfighting-penises pattern and bulbous mushroom profile.
 
 ## Relationships
+- **[[Saxton Hale]]**: beats her barehanded; she is the better knife fighter; he is better at throwing knives and axes (locked — 2026-09-16).
 - **[[Constantine Aurelian]]**: mentor → fiancée at Book I end after his late conversion (wedding TO CONFIRM). [[Daisy]] ships them.
 - **[[Vespera]]**: local AR agent; arrow overlay; the personality-surgery refusal.
 - Works closely with the rest of the [[Away Team]].

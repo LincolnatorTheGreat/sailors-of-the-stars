@@ -322,6 +322,7 @@ Moved to scene → [[05-44 Pre-bat — Constantine]]
 - Absorbs fieldcraft from [[Jack Harlan]], swordsmanship and engineering from Sasha, history and moral framing from [[Marcus Hale]]
 
 ## Relationships
+- **[[Saxton Hale]]**: taught him to ride; gave him [[Bucephalus]], a genetically modified "Astartes" horse, as his kingly steed (locked — 2026-09-16).
 - **[[Felix Aurelian]]**: Father — the figurehead emperor. Fond but distant. Abdication is Felix's one great act.
 - **[[Faustina Aurelian]]**: Mother. In Book I he leaves believing she comforted him and found him a book. The costume is real warmth and a trap at once. Do not brief him in Book I. He learns she was still alive as fuel on the square, not before.
 - **[[Ruth the Maid]]**: Wet nurse and lifelong caregiver; she loves him as a son and nearly died saving him. Pulse habit. Member of the Christian [[Aurelian Secret Society]].

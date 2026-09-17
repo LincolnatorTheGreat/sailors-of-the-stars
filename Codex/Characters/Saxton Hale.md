@@ -1,0 +1,142 @@
+---
+type: character
+name: Saxton Hale
+group: Pioneer Ship crew
+aliases:
+  - Saxton
+nickname: Saxton
+occupation: Veterinarian / Animal Husbandry / Ornithologist / Quantum Physicist / Gentleman Explorer
+role: Major side-character to the Away Team (not a member; regular visitor, often on his own); Marcus Hale's older brother
+appearance: "Heavily biomodded bodybuilder physique, tall and broad; dresses and acts like the cartoon Saxton Hale (a deliberate impersonation to tease his brother). Masculine square jaw, not the cartoon's exaggerated chin. Neatly groomed Australia-shaped patch of chest hair."
+distinguishingFeatures: Australia-shaped chest hair; Aussie accent; Saxton Hale costume and manner.
+personality: "Steve Irwin in personality and ambition. Boisterous gentleman adventurer and explorer; loves teaching children to be responsible gardeners of the world around them. Gracious, loving older brother who needles and teases Marcus."
+quirks: Has no idea what to do with female attention (running gag shared with Marcus). The only non-agent who understands his AR agent's roars.
+strengths: "Astartes-level biomods (safe bear-wrestling strength); beats Sasha barehanded; better than her at throwing knives and axes; extremely good with a blowgun; veterinarian and animal husbandry; ornithologist; quantum physicist."
+flaws: ""
+created: 2026-09-16
+modified: 2026-09-16
+tags:
+  - sailors-of-the-stars/Book/Endgame
+  - sailors-of-the-stars/Canon/Locked
+  - sailors-of-the-stars/Canon/Open
+  - sailors-of-the-stars/Race/Human
+caseSensitive: false
+---
+
+# Saxton Hale
+
+**Role:** Veterinarian / animal husbandry / ornithologist / quantum physicist / gentleman explorer
+**Affiliation:** First Pioneer Ship. **Not on** the [[Away Team]], but a **regular visitor** (locked — 2026-09-16)
+**Status:** Active
+
+## Name and family (locked — 2026-09-16)
+
+- Older brother (firstborn) of [[Marcus Hale]].
+- Their **father was Australian**, so **both brothers have Aussie accents**.
+- The father loved *Team Fortress 2* and "classic" (modern-era) games. Knowing his surname, he could not resist naming his firstborn **Saxton**, after the TF2 character.
+
+## The impersonator (locked — 2026-09-16)
+
+- He is **not** the TF2 character. He is a **Saxton Hale impersonator**: a bodybuilder who has *chosen* to dress and act like the cartoon, **in order to tease his brother**.
+- He has a **masculine, square jaw**, but not the cartoon's comically masculine chin.
+- He has a neatly groomed **Australia-shaped patch of chest hair**.
+
+## Biomods and combat (locked — 2026-09-16)
+
+- He has received **extensive biomods** that give him his physique and let him **actually wrestle bears safely**. He is basically an **Astartes**.
+- **Barehanded, he can beat [[Sasha Veld]].** She is the more skilled knife fighter.
+- He **throws his bowie knife and throwing axes better** than she does.
+- He is **extremely good with a blowgun**.
+
+## Personality and teaching (locked — 2026-09-16)
+
+- Essentially **Steve Irwin in personality and ambition**. Far more adventurous than Marcus.
+- A **boisterous gentleman adventurer** — the **gentleman explorer** to [[Richter]]'s **gentleman knight**. They are **fast friends**.
+- **Teaching split between the brothers:**
+  - [[Marcus Hale]] loves teaching **young adults and adults** sophisticated topics.
+  - Saxton loves teaching **children** to be **responsible gardeners of the world around them**.
+- **Crew role:** the **veterinarian and animal-husbandry** counterpart to [[Helen Reed]]'s botany and farming.
+
+## The brothers (locked — 2026-09-16)
+
+- **Games.** Saxton was better than Marcus at most video games, and **much** better at TF2. Marcus was better at 4X / Civilization / Hearts of Iron–style strategy games.
+- **Teasing.** A gracious and loving older brother who **needles and teases** Marcus with his presence.
+- **Physics.** He became a **quantum physics professor** specifically to pierce Marcus's ego about being "the smart one."
+- **Running gag.** Both are **heartthrobs with no idea what to do with female attention**. Marcus is the sensitive, gentle scholar and **poet**; Saxton is the loud, buff crocodile wrestler who teaches children about animals.
+
+## Ornithology and Richter (locked — 2026-09-16)
+
+Saxton is **the ornithologist [[Richter]] helped deploy the bird recorders**. These are the field bird-call recorders that Richter's chirp modem later uses; see [[05-48 Bat Crossing]] and [[Endgame Locks]].
+
+## The entanglement theft (locked — 2026-09-16)
+
+- Saxton is **the quantum physicist** from whom [[IIreduss|II'red'uss]] steals the misapplied entanglement frame behind the swap mechanism.
+- *Supersedes* "a minor, unnamed colonist figure" on [[IIreduss]], [[Lizardmen]], and [[Marcus Hale]].
+- The frame remains **quantum entanglement misapplied as a concept, not real physics**; that part of the 2026-09-13 lock is unchanged.
+- **Open:** how II'red'uss obtains it (lecture, children's teaching, text, recording).
+
+## Posting (locked — 2026-09-16)
+
+- Saxton is **not on the away team**, but he is a **regular visitor**.
+- He is **often on his own**, since he is physically capable of taking care of himself.
+
+## The albino wyvern — running gag (locked — 2026-09-16)
+
+- An **occasional**, continuous background narrative: Saxton keeps trying, and comically failing, to **capture a particularly clever wild albino wyvern for study**.
+- A **comical nod to *Moby-Dick***, but the dynamic is **Road Runner and Wile E. Coyote**.
+- **One or two interludes** are told from **Saxton's or the wyvern's perspective**.
+- Wyvern name (if any): **OPEN**. Do not invent.
+
+### The killer's trap (locked — 2026-09-16)
+
+1. The replacement assassin ([[Court Spymaster]] § The replacement) learns that **Marcus's brother is on his own in the wilderness most of the time**, and tries to **trap and kill him**.
+2. **Saxton plays the Road Runner** in this chase, but he is **eventually trapped**.
+3. This happens **at the same moment he finally traps the wyvern**, the two of them **in view of each other**.
+4. As the assassin **starts trying to cut his body apart with a saw**, Saxton **remotely releases the trap** and lets the wyvern go.
+5. **The wyvern saves Saxton**, so he can keep playing their game of cat and mouse.
+6. **The wyvern drives off and wounds the assassin**, but is **injured by the assassin**.
+7. **Saxton gets himself out of the trap** and **nurses the wyvern back to health**.
+8. **Consequence:** Sasha's fury at Saxton's near-dismemberment is what makes her **start building cruise missiles**, the pulse-detonation-engine V-1 analogues, one of which becomes Jack's drone.
+
+The assassin survives, wounded, and dies later by the V-1 drone.
+
+**Open:** placement within the Movement Two seasons.
+
+### Later books (locked — 2026-09-16)
+
+Saxton eventually becomes a **wyvern rider**, with his **old pal**.
+
+## With the team (locked — 2026-09-16)
+
+- He often returns to the team to **drop off samples** (**botanical, geological, and animal**) for review.
+- He greets his brother with **crushing bear hugs** and a **booming laugh**.
+
+## Bucephalus (locked — 2026-09-16)
+
+- Saxton **teaches [[Constantine Aurelian]] to ride**.
+- He made a **genetically modified "Astartes" horse named [[Bucephalus]]** and **gave it to Constantine** as his noble, kingly steed.
+- **Timing (locked — 2026-09-16):** Bucephalus **appears in Book I**, but is **only rideable in Book II**. Constantine does not ride him in the Book I mercy battle.
+- **Open:** exactly when in Book I Bucephalus appears (as a foal?).
+
+## Local AR agent (locked — 2026-09-16)
+
+- A **chibi, Pixar-style yeti** that talks only in **Wookiee-style roars**.
+- **Saxton is the only non-agent who understands him.** (Other AR agents can understand him.)
+- Name: **OPEN**. Do not invent.
+
+## Open
+
+- First on-page appearance.
+- Age (older than Marcus, who reads mid-to-late 30s / early 40s).
+- Faith / Techno-Puritan standing, and marital prospects.
+- Hair and face beyond the jaw.
+- How II'red'uss obtains the entanglement frame.
+
+## Relationships
+
+- **[[Marcus Hale]]**: younger brother; loving rivalry.
+- **[[Richter]]**: fast friend; gentleman explorer and gentleman knight.
+- **[[Sasha Veld]]**: he wins barehanded; she wins with knives.
+- **[[Helen Reed]]**: animal-side counterpart to her botany and farming.
+- **[[Constantine Aurelian]]**: riding teacher; gave him [[Bucephalus]].
+- **The albino wyvern**: quarry, rival, rescuer, and eventually mount.

@@ -23,3 +23,7 @@ tags:
 - **Second Pioneer Admiral**: Industrial / systems architect type. (Still lightly sketched.)
 
 Related: [[World Bible]] · [[Away Team]]
+
+## Frequent visitors (locked — 2026-09-16)
+
+[[Saxton Hale]] is **not** on the Away Team roster, but is a **regular visitor**, often on his own (capable of taking care of himself). See [[Saxton Hale]] § Posting.

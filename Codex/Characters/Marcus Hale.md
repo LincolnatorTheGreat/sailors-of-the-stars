@@ -77,7 +77,7 @@ The same pride has a sharper edge with [[Lucius Aurelian]]. Marcus is so delight
 
 *Locked — 2026-09-12.* he has wanted, for years, to found his own university teaching a combined course of history and science woven together — he had been privately developing the curriculum long before the mission. Volunteering as official chronicler was never only professional duty; the post gave him the influence to found it. Discovering an entire world of potential students standing in front of him is one of his private dreams coming fully, overwhelmingly true.
 
-**Correction, 2026-09-13 — partially reverses the prior retraction.** The entanglement-swap insight still does not trace back to Marcus — that one is stolen from a minor, unnamed colonist figure, unchanged. But the RKKV does connect to him after all, through a different channel than a lesson: **his own general relativity textbook**, written and specifically rewritten to be understandable by locals. [[K'Har'Inn]] learns relativity from that book, not from attending anything — reading, not lecture, but Marcus's teaching all the same. See § A third blind spot, below, and [[K'Har'Inn]] § The RKKV, his idea.
+**Correction, 2026-09-13 — partially reverses the prior retraction.** The entanglement-swap insight still does not trace back to Marcus — it is stolen from his older brother, [[Saxton Hale]] (locked — 2026-09-16; supersedes "a minor, unnamed colonist figure"). But the RKKV does connect to him after all, through a different channel than a lesson: **his own general relativity textbook**, written and specifically rewritten to be understandable by locals. [[K'Har'Inn]] learns relativity from that book, not from attending anything — reading, not lecture, but Marcus's teaching all the same. See § A third blind spot, below, and [[K'Har'Inn]] § The RKKV, his idea.
 
 ## Tables, press, and secret Scripture (locked — 2026-09-16)
 
@@ -120,7 +120,18 @@ Much earlier in his mentorship of [[Constantine Aurelian]] — well before any o
 - Official chronicler of first-contact events
 - Effective mentor
 
+## Family and the brothers (locked — 2026-09-16)
+
+- Younger brother of [[Saxton Hale]]. Their **father was Australian**; Marcus has an **Aussie accent**. The father loved *Team Fortress 2* and named his firstborn after its character.
+- Marcus was **better than Saxton at 4X / Civilization / Hearts of Iron–style strategy games**, worse at most other games (consistent with his locked strength at high-level political strategy).
+- **Teaching split:** Marcus loves teaching **young adults and adults** sophisticated topics; Saxton teaches **children** to be responsible gardeners of the world.
+- **Running gag:** both brothers are heartthrobs with no idea what to do with female attention. Marcus is the **sensitive, gentle scholar and poet**.
+- Saxton dresses and acts as a Saxton Hale impersonator, and became a quantum physics professor, specifically to tease Marcus about being "the smart one."
+- **Two brothers, two stolen lessons:** Marcus's relativity textbook reaches [[K'Har'Inn]]; Saxton's entanglement frame reaches [[IIreduss|II'red'uss]] (both locked).
+- **Open:** the frontmatter alias `Hale` is now ambiguous between the brothers.
+
 ## Relationships
+- **[[Saxton Hale]]**: older brother. Loving rivalry; see [[Saxton Hale#The brothers (locked — 2026-09-16)|Saxton Hale § The brothers]].
 - **[[Constantine Aurelian]]**: Becomes mentor and father-figure. Provides historical perspective, moral guidance, and intellectual framing.
 - **[[Lucius Aurelian]]**: Peer. Courtyard bolt. Same-night basics. Later sitting. Conceit talk. Terror ladder.
 - **[[Inari Haruka]]**: Scientific counterpart. The bolt is why he is standing next to her when the first meter arrives.

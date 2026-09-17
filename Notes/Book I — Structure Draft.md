@@ -295,7 +295,7 @@ Consequences (PROPOSED unless noted):
 - **Abdication payoff.** Felix's denouncement could name this exact incident.
 - **Road back to casting.** Constantine's electromagnetism / vector-field track is the likely route.
 - **Fear resolution.** Where the fear of miscasting resolves is open (presumably after Book I).
-- **Hygiene.** [[Platonic_Mages]] lists "Lucius and Marcus Hale" as practitioners; probably Marcus Aurelian.
+- **Hygiene.** [[Platonic_Mages]] lists "Lucius and Marcus Hale" as practitioners; ~~probably Marcus Aurelian?~~ Retracted 2026-09-16: [[Marcus Hale]] is tagged Platonic_Mages; confirm with Lincoln whether he becomes a practitioner.
 
 ## 7. Lucius and the spymaster — new backstory (LOCKED 2026-09-16)
 
@@ -354,7 +354,7 @@ Consequences (PROPOSED unless noted):
   - Sasha (open, spectacular force) set against Faustina (the knife in the dark, witchcraft) mirrors Lucius set against the spymaster.
   - Constantine's fear of war magic sharpens the contrast until he overcomes it.
 - **Open:**
-  - Which attack triggers her, and who is hurt?
+  - ~~Which attack triggers her?~~ **Answered (LOCKED 2026-09-16):** Saxton Hale's near-dismemberment.
   - Do outsiders ever learn the machine was hers? That would seed her reputation in Book I.
   - Who at the manor sees her building?
 
