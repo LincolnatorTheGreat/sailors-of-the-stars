@@ -1,0 +1,121 @@
+---
+type: note
+title: Missile Design
+created: 2026-09-17
+modified: 2026-09-17
+tags:
+  - sailors-of-the-stars/Book/II
+  - sailors-of-the-stars/Canon/Locked
+  - sailors-of-the-stars/Flow/Outline
+---
+
+# Missile Design — Horn family
+
+Worksheet behind the locked loads on [[Book II]]. Point designs and names live there. This page keeps the arithmetic and the morale effect so the plot page stays thin.
+
+Related plot: [[Book II#Ram's Horn — what the wall round is (locked — 2026-09-17)|Book II § Ram's Horn]] · [[Book II#Sea Horn (locked — 2026-09-17)|Book II § Sea Horn]] · [[Book II#Spearfish (locked — 2026-09-17)|Book II § Spearfish]] · [[Saxton Hale#Book II — seaman and first wingship (locked — 2026-09-17)|Saxton § First wingship]]
+
+---
+
+## Family (locked — 2026-09-17)
+
+| Round | Job | Fill | Who carries it |
+|---|---|---|---|
+| **Ram's Horn** | Collapse a significant section of thick stone-and-earth city wall | ~200 kg nitrostarch HE | First **ironclads** |
+| **Sea Horn** | First-gen anti-ship; port raids | ~50 kg thermobaric | First-gen **wingships** |
+| **Spearfish** | Second-gen anti-ship; magazine depth | 20 kg thermobaric | Later wingships / navy |
+
+All three are **wire-guided MCLOS**, flown like an ATGM. The Horn is **not** an ATGM and **not** a bunker-buster whose object is what sits behind the wall. The object of the Horn **is the wall**.
+
+Guidance cousinhood is why a foiling trimaran can steer a Sea Horn onto a hull: four independently wand-controlled foils make a stable sight picture in foilable sea states.
+
+Motors for the sizing below: **pitch binder + ammonium perchlorate**, dirty early composite, sea-level Isp about 180 s. Range assumption **~1 mile**.
+
+---
+
+## Ram's Horn — wall arithmetic
+
+Assumption curtain: successor-state capital wall in the Aurelian class — about **3.5 m** thick, **8–16 m** high, stone or brick faces over a rubble/earth core. "Significant section" = a practicable assault breach, roughly **6–8 m** of curtain slumping.
+
+US Army breaching formula: P = R^3 K C
+
+- P = pounds of TNT
+- R = breaching radius in feet = wall thickness for a contact or embedded charge
+- K = material factor (~0.27–0.32 for thick good masonry / earth-filled masonry)
+- C = tamping factor (~1.0 embedded; ~1.8 face-slap in air)
+
+Embed then burst (C ≈ 1): R = 3.5 m = 11.5 ft, R^3 ≈ 1520. P ≈ 1520 × 0.27 × 1.0 ≈ 410 lb TNT ≈ 185 kg. One such charge opens on the order of 2R ≈ 7 m of curtain.
+
+Face-slap without embed: ~330 kg TNT. If the Horn is a wall-wrecker it should **bury the charge**.
+
+Nitrostarch RE vs TNT for this purpose: ~0.9–1.0. Treat fill mass ≈ TNT mass.
+
+**Point design:** ~200 kg nitrostarch fill. All-up, pitch/AP, one-mile MCLOS: **~450–600 kg, ~3 m, ~350–400 mm.** Point write-up: **~500 kg, ~3 m, ~380 mm.**
+
+Fatter earth rampart (5–6 m mixed fill, still embedded) climbs toward ~500 kg TNT — a different missile or a two-round volley. Do not use that as the default Horn unless the Capital curtain is specified that thick.
+
+Inert kinetic / back-face spall remains an **alternate store**. That remark is what gives [[Lucius Aurelian]] the KKV. It is not the Horn's job.
+
+---
+
+## Sea Horn and Spearfish — ship arithmetic
+
+A reconstructed Athenian trireme (Olympias class): **~47 t** loaded, **~37 m × 5.5 m**, **1.25 m** draught. Light mortise-and-tenon shell, held in tension by hypozomata. A quinquereme on the usual reconstruction: **~45 m**, **~100 t**, still a long wooden girder with oar-ports.
+
+Oar-ports **vent** blast. A galley is not a sealed bunker. Talk in mission kill vs structural kill.
+
+A 2.1 kg RPO-A-class thermobaric already wrecks rooms. Delay-fuse (punch the hull, bloom **inside**) is the whole point.
+
+| Target | Crew / mission kill | Blow sides out | Oak keel baulk itself snapped |
+|---|---|---|---|
+| Light galley / trireme (~45 t) | A couple of kilograms | ~2–5 kg fill plausible | Not guaranteed at the low end; ~5–8 kg makes hog-break likely |
+| Decked five / quinquereme (~100 t) | Still easy | ~5–10 kg | ~8–15 kg for a reliable one-hit structural kill after venting |
+
+"Wreck the keel" is the right *operational* sentence even when the keel baulk does not crack like a matchstick. These hulls already live near hogging failure. Destroy the midship shell, frames, and hypozoma and the backbone has nothing left to carry. Fire (pitch, dry fir, oil, fuel-rich fireball) is a second kill.
+
+**Sea Horn ~50 kg TB** is still hilarious overkill on a trireme or a five. One functioning interior detonation is a structural kill. First-gen wingships can carry a real magazine. A Sea Horn port raid still wrecks wooden quays, packed slips, warehouses, mast-forests, and ordinary gates. It is not the 3.5 m earth-and-stone curtain; that is the ironclad Horn.
+
+**Spearfish 20 kg TB** is built a little fat on purpose (primitive manufacture, future-proofing) and is still a guaranteed one-hit wreck on wooden warships. Magazine depth is the point.
+
+**A full 200 kg thermobaric inside a 47 t trireme erases the ship.** That is why the Sea Horn is the quarter-scale cousin and why the full Horn stays off the foiler. Cube-root scaling on a 200 kg TNT-class bloom *inside* a wooden boat: the next ship in a tight line (20–40 m) takes broken oars, stove planking, mass casualties; a loose formation (80–100 m) takes concussion and possible fire; beyond that, a flash.
+
+Sea Horn all-up, same chemistry and one-mile shot: **~120–180 kg, around 2 m.** Spearfish all-up, same chemistry: **~40–80 kg.**
+
+Saxton's after-action (even 50 kg is comic against galleys) is what authorizes Spearfish.
+
+---
+
+## Morale — watching a ship disappear
+
+For a contemporary galley crew the horror is not the bang. It is that **the fight they trained for has already ended** and they are still sitting in it.
+
+They know one kind of sea fight. Close. Ram or board. Speed is a sprint of men. Wind is a constraint. A ship that dies does it slowly: oars smash, water comes in, men jump, the hull is still *there*. Even a fire leaves a wreck. That is a death they have a category for.
+
+A Sea Horn does not leave a category. One ship is a hull with two hundred men in it. Then it is a cloud and timber and a hole in the water. No wrestle. No last ram. No time to pick up survivors. The next crew is close enough to get wet and to hear the air go out of the first. They are packed on benches, facing the same way, and they all see the same thing at once. Panic on a galley is contagious in a way it is not on a decked sailing ship. If the stroke breaks, the ship is already dead.
+
+The launching vessel makes it worse, because it refuses every rule they use to judge a threat.
+
+- **Twenty-five knots** is not "fast." A trireme's heroic sprint is nine. They cannot catch it. They cannot choose the contact.
+- **Against the wind, still flying.** That is not a better sail. That is a thing that has opted out of weather.
+- **Circling.** Their ram is a stick and their arrows are a nuisance, and the foiler *plays*. That reads as contempt even when it is just foil geometry.
+- **The shape.** Narrow hull, outriggers, no rowers, no ram worth mentioning, flying above the water. It does not look like a warship. It looks like a mistake that works.
+
+The morale effect is theological before it is tactical. Not "we are outgunned." "The sea has a new kind of animal, and we are food." Crews that will row into a ram because that is honor will not row into a disappearance.
+
+What you get, in order, if they are contemporary and not yet briefed:
+
+1. Silence on the benches. The stroke stutters.
+2. Eyes off the enemy ship and onto the water where the first one was.
+3. Someone names a god or a curse. That is the first explanation that fits.
+4. The line bunches or breaks. Closing becomes refusal. Flight becomes the only action that feels like agency, and they cannot flee upwind.
+5. After one engagement, rumor does more than the next missile. That story reaches the next harbor before the wingship does.
+
+A few men will still want to close. Ram culture produces those. They die first or they die stupid, and that does not stiffen the rest.
+
+What it does **not** do, the first time: teach them to fight it. There is no counter they can invent on the bench. After they have *seen* it, the next fleet either stays in port, hugs forts (which is why ironclads still throw Horns at walls), or tries to swamp the thing in a night mass — and night is exactly when a foiler with charts, a spirit compass, and a satcom set is still the adult.
+
+Political payload is the same shape as Jericho: you do not have to sink the whole navy. You sink **one** in front of the others and let the idea finish the rest. The alien boat is half the weapon. The empty patch of water is the other half.
+
+---
+
+Related: [[Book II]] · [[Saxton Hale]] · [[Sasha Veld]] · [[Name Roster]]
