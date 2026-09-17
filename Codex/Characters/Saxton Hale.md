@@ -34,6 +34,7 @@ caseSensitive: false
 - Older brother (firstborn) of [[Marcus Hale]].
 - Their **father was Australian**, so **both brothers have Aussie accents**.
 - The father loved *Team Fortress 2* and "classic" (modern-era) games. Knowing his surname, he could not resist naming his firstborn **Saxton**, after the TF2 character.
+- As a child, for Saxton's birthday, his father also gave him the ***Team Fortress 2* comics**. Saxton keeps them and later passes that gift on (see § TF2 comics below).
 
 - **Father Hale was a metallurgist.** He developed a **high-strength, extremely corrosion-resistant alloy** with a distinctly **golden colour**, and named it **Australium**. Father's personal name: **OPEN**; do not invent. Whether he is still living: **OPEN**.
 
@@ -170,6 +171,12 @@ Saxton eventually becomes a **wyvern rider**, with his **old pal**.
 - **Timing (locked — 2026-09-16):** Bucephalus **appears in Book I**, but is **only rideable in Book II**. Constantine does not ride him in the Book I mercy battle.
 - **Open:** exactly when in Book I Bucephalus appears (as a foal?).
 
+## TF2 comics — gift to Constantine (locked — 2026-09-16)
+
+- While [[Constantine Aurelian]] is **learning English**, Saxton gives him the ***Team Fortress 2* comics** his father gave Saxton as a child for his birthday.
+- The comics are a **good read**, and **very entertaining**.
+- They also **bring Constantine in on the joke** — the Saxton Hale impersonation and why Saxton dresses and acts the way he does.
+
 ## Local AR agent — [[Bommie]] (locked — 2026-09-16; name locked — 2026-09-16)
 
 - Named **[[Bommie]]**.
@@ -191,7 +198,7 @@ Saxton eventually becomes a **wyvern rider**, with his **old pal**.
 - **[[Richter]]**: fast friend; gentleman explorer and gentleman knight.
 - **[[Sasha Veld]]**: he wins barehanded; she wins with knives and with the sword. His frying pan gives her a good sparring workout.
 - **[[Helen Reed]]**: animal-side counterpart to her botany and farming; first appearance includes botanical samples for her (locked — 2026-09-16).
-- **[[Constantine Aurelian]]**: riding teacher; gave him [[Bucephalus]].
+- **[[Constantine Aurelian]]**: riding teacher; gave him [[Bucephalus]]; gave him the childhood TF2 comics while he was learning English, bringing him in on the impersonation joke (locked — 2026-09-16).
 - **The albino wyvern**: quarry, rival, rescuer, and eventually mount.
 - **[[Tetsuyama Kurenai]]**: rescued Haruka with her; gave her the Australium kanabo.
 - **[[Inari Haruka]]**: carried her to safety over his shoulder in Kyouka's first attempt.
