@@ -11,7 +11,7 @@ nickname: Faustina, the Empress, Faustina Aurelian, the Dowager
 tagline: occupation
 occupation: Empress of the Capital State until the Book I abdication
 role: Court antagonist; witch; wife of Felix; mother of Constantine
-family: High noble of a neighboring successor state (name open). Wife of Felix; mother of Constantine and two full sisters (names open).
+family: High noble of [[Occidens]] (birth state locked 2026-09-16). Peace-treaty bride after [[Lucius Aurelian|Lucius]]'s war with Occidens; wife of Felix; mother of Constantine and two full sisters (names open). Colludes with [[Tullia]] on coastal slave raids destabilising [[Aurelia]].
 externalMotivation: Wants to become a succubus and an immortal god-empress. Wants years, beauty, and a throne that would not need a husband.
 formativeMemories: "Mother was frequent lover and witch-student of Kyouka in Tullia's coven. Faustina remembers Kyouka as favorite auntie and her mother's close friend; witchcraft taught as a favor. Sexual relationship with Kyouka begins only after she marries Felix."
 secrets: "Long game: nameless girl for sacrifice fuel; Scripture planted so the court would treat the only son as treason — planted copy found hidden in her chambers, left by a previous Christian empress (which empress OPEN); finding it is when the untraceable-assassination plan took shape. After Constantine's escape, engineers circumstances expecting Felix to die declaring his son's worth to the spymaster — rage in The Peace Offering is that plan failing, not grief over her son."
@@ -19,7 +19,7 @@ startingPoint: Current Empress; witch; occasional lover of Kyouka after marriage
 goal: Life-extension from a sacrificed child (the nameless girl); drain Felix and take his graft; found her own coven as immortal god-empress of the Capital State. Bait the court into treating Constantine as treason via planted Scripture.
 expectedChange: Fails. Dies as fuel (square).
 created: 2026-09-12
-modified: '2026-09-16'
+modified: 2026-09-17
 tags:
 - sailors-of-the-stars/Book/Endgame
 - sailors-of-the-stars/Book/I
@@ -34,9 +34,17 @@ tags:
 # Faustina Aurelian
 
 **Role:** Current Empress of the Capital State until the Book I abdication; wife of [[Felix Aurelian]]; mother of [[Constantine Aurelian]] and two full sisters (names **open**)
-**Birth house:** High noble of a neighboring successor state (state name **open**)
+**Birth house / state:** High noble of **[[Occidens]]** (~~neighbouring successor state (name open)~~ — superseded 2026-09-16). Peace-treaty bride after Lucius's war with Occidens; marriage to [[Felix Aurelian]] sealed that peace.
 **Status:** Witch. Occasional lover of the nameless courtesan ([[Kyouka]]) *after* her marriage. Wants to become a succubus and an immortal god-empress. Fails. Dies as fuel.
 **Name lock:** Faustina. Locals hear fortune. Crew who know Earth folklore may hear Faust. Do not wink on the page.
+
+
+## Origin / family (Batch 7 locks — 2026-09-16)
+
+- **Birth state (locked — 2026-09-16):** **[[Occidens]]**.
+- **Peace-treaty bride (locked — 2026-09-16):** her marriage to [[Felix Aurelian]] was part of the peace after [[Lucius Aurelian|Lucius]]'s border war with Occidens.
+  - *Timeline consequences (not locked):* the war ended at least ~17 years before Book I opens (Constantine is 16–17); Lucius's slave control groups have run for well over a decade; the spymaster's scheme to get Lucius killed produced both a conquering general and an Occidens-born witch inside the palace.
+- **Coastal raids (locked — 2026-09-16):** she is **colluding with [[Tullia]]** to **destabilise [[Aurelia]] with coastal slave raids**. Connects to [[Book II]] § Naval lead-in.
 
 ## Origin
 Her mother was a frequent lover and witch-student of Kyouka, sitting in [[Tullia]]'s coven. Faustina remembers Kyouka as favorite auntie and her mother's close friend. Witchcraft was taught as a favor to that mother. The sexual relationship with Kyouka begins **only after** she marries Felix. Childhood is auntie and lessons. Do not collapse those.
@@ -123,4 +131,5 @@ Moved to scene → [[02-28 The Forgotten Cell]]
 Moved to scene → [[05-45 Square Fuel]]
 
 ## Related
+- [[Occidens]] · [[Successor States]] · [[Tullia]] (coastal raids)
 - [[Felix Aurelian]] · [[Constantine Aurelian]] · [[Ruth the Maid]] · [[Kyouka]] · [[Tullia]] · [[Narcissah]] · [[Sasha Veld]] · [[Aurelian Secret Society]] · [[Book I Contact]] · [[Endgame Locks]] · [[Plot Outline]]

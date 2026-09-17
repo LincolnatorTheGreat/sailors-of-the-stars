@@ -20,7 +20,7 @@ formativeMemories: "Young Constantine (age 11–12) impressed him at a birthday 
 startingPoint: Stoic scholar-lord on extra-capital estates after the court blocked his attempt to interrupt the figurehead system.
 expectedChange: "Book I: reconstructs what industrial civilization is and why his world sat in the bucket. Endgame: learns the paperclip-maximizer threat; tells Constantine he has completed the philosophical argument from Two Catches Only and that the student has finally surpassed the teacher."
 created: 2026-09-12
-modified: 2026-09-16
+modified: 2026-09-17
 tags:
 - sailors-of-the-stars/Arc/Felix
 - sailors-of-the-stars/Arc/Lucius_Realization
@@ -45,7 +45,7 @@ tags:
 ## Origin
 Lucius was born in the old capital as a member of [[House Aurelian]]. The throne passed first to his elder brother [[Dominicus Aurelian]] (crowned about a month before an "unfortunate accident" arranged by the [[Court Spymaster]]), then to [[Felix Aurelian]] (Constantine's father), who was raised — like most Aurelian heirs — as a manageable figurehead. *Supersedes* the shorter Origin line that skipped Dominicus's month. Lucius took the other path the house still allows a younger son: arms, command, and letters.
 
-He made his name as a **war mage and general** on the border wars against beast-kingdoms and rival successors — including the pointless border war the [[Court Spymaster]] sent him to hoping he would die, from which he returned the conquering general (locked — 2026-09-16) — then inherited the family’s extra-capital estates — the rural seat historically used when the clan wanted distance from the palace. After the court blocked his attempt to tutor Constantine, he withdrew to those lands in frustration and lived as a stoic scholar-lord until his nephew arrived on the run.
+He made his name as a **war mage and general** on the border wars against beast-kingdoms and rival successors — including the pointless border war against **[[Occidens]]** the [[Court Spymaster]] sent him to hoping he would die, from which he returned the conquering general (locked — 2026-09-16; opponent locked Batch 7) — then inherited the family’s extra-capital estates — the rural seat historically used when the clan wanted distance from the palace. After the court blocked his attempt to tutor Constantine, he withdrew to those lands in frustration and lived as a stoic scholar-lord until his nephew arrived on the run.
 
 He is therefore both *of the capital* and *not of the court*: Aurelian blood, Roman education, independent territorial power, and no patience left for palace manners.
 
@@ -74,6 +74,7 @@ Lucius saw through this and tried to interrupt it.
 ## Border war and the spymaster (locked — 2026-09-16)
 
 - **The border war.** The [[Court Spymaster]] sent Lucius to a pointless border war hoping he would die. Lucius came back the conquering general.
+- **Against [[Occidens]] (locked — 2026-09-16).** The war was fought against **[[Occidens]]**. Peace afterward included [[Faustina Aurelian]]'s marriage to [[Felix Aurelian]] as a **peace-treaty bride** (see [[Faustina Aurelian]] § Origin / family).
 - **Nearly war-magic at the gate (locked — 2026-09-16).** Lucius heard about Constantine's lightning cast at the birthday party. Refused entry at the palace gate when he came to tutor the boy, he nearly used war magic on the guards. This **escalates** the "scheduling sabotage" version already on this sheet (§ Tutorship History) — the blockade was not only calendar tricks.
 - **Years of patient opposition.** Lucius has been eroding the spymaster's support for years, with slow but steady progress.
 

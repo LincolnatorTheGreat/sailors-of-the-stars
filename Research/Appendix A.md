@@ -68,9 +68,9 @@ it locked, move the row to [[Name Roster]], delete it here.
 
 | Thing | Where |
 |---|---|
-| Faustina's birth successor state | [[Faustina Aurelian]] — "high noble of a neighboring successor state (state name **open**)" |
+| ~~Faustina's birth successor state~~ | **Resolved — [[Occidens]]** (locked 2026-09-16). See [[Faustina Aurelian]] § Origin / family; [[Successor States]]. |
 | Formal Kitsune imperial capital | [[Kitsune Empire]] |
-| Named successor states and map labels | [[Geography]] · [[TODO]] |
+| ~~Named successor states and map labels~~ | **Resolved — all six named** (locked 2026-09-16): [[Aurelia]], [[Severiana]], [[Scaevolana]], [[Oriens]], [[Mediterranea]], [[Occidens]]. See [[Successor States]] · [[Name Roster]]. Leaders, strength, and seat placement remain open ([[TODO]] §2.1). |
 | Trailing main-colony ship names | [[TODO]] — *Astrassil* and *Yumebari* are locked |
 
 ## Deliberately unnamed — not open items
@@ -92,6 +92,9 @@ These have no name **by design**. Do not add them above, do not name them.
 - The Uncle — [[Lucius Aurelian]]
 - Figurehead emperor — [[Felix Aurelian]]
 - Main pioneer ship *Astrassil*; system runabout *Yumebari*
+- Six successor states — Aurelia, Severiana, Scaevolana, Oriens, Mediterranea, Occidens ([[Successor States]])
+- Faustina's birth state — Occidens
+- Mountain Kingdom formal / Gospel place names — Regnum Crucis, Jerusalem, Jericho, Capernaum, Galilee ([[The Mountain Kingdom]])
 
 ## What changed 2026-09-12
 

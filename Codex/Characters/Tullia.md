@@ -6,7 +6,7 @@ aliases:
   - Tullia
   - the stallion
 created: 2026-09-12
-modified: 2026-09-12
+modified: 2026-09-17
 tags:
   - sailors-of-the-stars/Book/Endgame
   - sailors-of-the-stars/Book/I
@@ -89,7 +89,13 @@ Her open backing of Kyouka is also what finally produces the outrage that hunts 
 
 She is smart enough, before the elves, to see that colonial weapons will keep scaling and that there will be no going back. She tries to stop that campaign. Kyouka jumps anyway.
 
+
+## Coastal raids with Faustina (locked — 2026-09-16)
+
+Pointer: [[Faustina Aurelian]] (birth state **[[Occidens]]**) is **colluding with Tullia** on **coastal slave raids** meant to destabilise [[Aurelia]]. See [[Faustina Aurelian]] § Origin / family; [[Successor States]]; [[Book II]] § Naval lead-in.
+
 ## Related
 - [[Narcissah]] — her backstage-court-politician role is one of three things Narcissah's synthesis-seductress archetype combines and exceeds (locked — 2026-09-13; see [[Narcissah]] § The archetype seductress)
 
+- [[Occidens]] · [[Aurelia]] · [[Successor States]]
 - [[Kyouka]] · [[Faustina Aurelian]] · [[Inari Tamamo]] · [[Magic Systems]] §8 · [[Richter]] · [[Endgame]]

@@ -2,7 +2,7 @@
 type: note
 title: Book II
 created: 2026-09-12
-modified: 2026-09-16
+modified: 2026-09-17
 tags:
   - sailors-of-the-stars/Arc/Kyouka_Helen_Faustina
   - sailors-of-the-stars/Book/II
@@ -72,6 +72,7 @@ Abdication is **not** in this list. It already happened at the end of Book I.
 Source: [[Book I — Structure Draft]] §19. Book II opens with the lead-in to the next wartime plot.
 
 - **The coastal houses flee.** The rich, slave-owning coastal houses that ruled the ports (the same houses that sent legions and were humiliated by mercy) **burn the ports and every ship they do not take**, load the rest with slaves, and **sack their own city** before leaving, rather than give up their slaves.
+- **Destination (locked — 2026-09-16):** they flee to **[[Occidens]]** (see [[Successor States]]; Faustina's birth state and the west-coast slave ports).
 - **No navy.** [[Constantine Aurelian]] is left without one, and other powers begin to **raid his coastline**.
 - **This drives the naval battle arcs.**
 

@@ -2,7 +2,7 @@
 type: note
 title: TODO
 created: 2026-09-12
-modified: 2026-09-16
+modified: 2026-09-17
 tags:
   - sailors-of-the-stars/Arc/Kitsune_First_Contact
   - sailors-of-the-stars/Arc/Lucius_Realization
@@ -69,8 +69,9 @@ Runabout (*Yumebari*) name locked; trailing main-colony ship names. Formal name 
 
 ### 2.1 Geography & Political Map of the Human Continent
 - **Locked (2026-09):** Skeleton map — six wedge regions, capital-corners, the beastman steppe, the Christian Mountain Kingdom pass position, snow-elf hub → [[Geography]].
-- Still open: **named** successor states with borders, leaders, and strength (only [[House Aurelian]] exists as a faction note); location of [[Lucius Aurelian]]’s country seat on the map; exact military and economic strength of the Capital State and of Lucius’s holdings.
-- Without the named states the Away Team cannot intelligently choose land or conduct politics.
+- **Locked (2026-09-16 / Batch 7):** all six successor **names**, compass grid, naming pattern, philosophical-school locks, and hooks → [[Successor States]]. Formal Capital State name **[[Aurelia]]**. Mercenaries from **[[Severiana]]**; Faustina / Lucius war / Book II slavers → **[[Occidens]]**. Mountain Kingdom formal name **Regnum Crucis** → [[The Mountain Kingdom]].
+- Still open: **borders detail, leaders, and strength** (only [[House Aurelian]] exists as a faction note); location of [[Lucius Aurelian]]’s country seat on the map; exact military and economic strength of Aurelia and of Lucius’s holdings. Philosopher names remain OPEN.
+- Without leaders and strength the Away Team still cannot fully choose land or conduct politics — but the six names are no longer the blocker.
 
 ### 2.2 Sequence of Failed First Contacts
 - Plot states early contacts went poorly (partly due to iron-cross / crucifix display).
@@ -153,7 +154,7 @@ Tutor siege, Euclid proof, Faustina-planted Scripture, two assassination inciden
 ### 4.1 Dedicated Faction Notes Still Missing
 Faction notes now include [[House Aurelian]], [[Aurelian Secret Society]], [[Lizardmen]], [[Kitsune Empire]], [[Suzuya]]. Consider creating:
 - Christian Mountain Kingdom
-- Major named successor states (once named)
+- ~~Major named successor states (once named)~~ → done; see [[Successor States]]
 - Independent beast-people kingdoms / tribes (high-level)
 - Elven domains / spirit-pact structure (high-level)
 
@@ -237,7 +238,7 @@ All portraits live in `Images/` and are embedded as `![[filename.jpg]]`.
 ## 8. Suggested Next Work Order (when ready)
 
 1. Decide Willow first-kill fork (house-break stays default).
-2. Sketch named successor states onto the locked geography skeleton.
+2. ~~Sketch named successor states onto the locked geography skeleton.~~ → [[Successor States]] (Batch 7).
 3. Write the failed-first-contacts sequence (keep Jack's first blade-catch there).
 4. Expand [[Aurelian Secret Society]] structure around the Ladies of Our Martyr drop.
 5. Commission or generate the high-priority missing portraits (Constantine, Lucius, Maid).

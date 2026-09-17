@@ -1,13 +1,31 @@
 ---
 type: location
 name: The Mountain Kingdom
+aliases:
+  - Regnum Crucis
+  - Kingdom of the Cross
 created: 2026-09-12
-modified: 2026-09-16
+modified: 2026-09-17
+tags:
+  - sailors-of-the-stars/Canon/Locked
+  - sailors-of-the-stars/Location/Mountain_Kingdom
 ---
 
 # The Mountain Kingdom
 
-Christian successor state; hub-and-spoke geography. See [[Geography]].
+Christian successor state; hub-and-spoke geography. See [[Geography]] · [[Successor States]].
+
+## Geography and naming (locked — 2026-09-16)
+
+- **Name (locked — 2026-09-16):** **Regnum Crucis**, "the Kingdom of the Cross", named for its cross-shaped valley and its faith. Keep the file path `The Mountain Kingdom.md` for now (renaming breaks links); add `Regnum Crucis` and `Kingdom of the Cross` as frontmatter aliases. A rename, done in Obsidian, is a director decision.
+- **Port:** the kingdom's cross-shaped valley connects to a **fjord in [[Mediterranea]]**, giving it a port.
+- **Naming:** places in the kingdom are named for **places in the Gospels**, with **biblically themed** names for locations.
+  - The **capital is [[Jerusalem]]**.
+- **The pass fortress is [[Jericho]] (locked — 2026-09-16).** The name is a **conscious check on their faith**: *be faithful and just, or the walls will fall.* Jericho's walls fell by God's power, and the garrison remembers that the same power is not bound to protect the unjust.
+  - *Note (not locked):* the colonists' wall-busters are the **Ram's Horns**, a pointed resonance for a kingdom whose gate-fortress is Jericho.
+- **The inland sea:** Christians call Mediterranea's inland sea **"[[Galilee]]"** (locked — 2026-09-16).
+- **The fjord port is [[Capernaum]] (locked — 2026-09-16).**
+  - *Notes (not locked):* in the Gospels, Capernaum is Jesus's Galilean base (Peter's house; the Roman centurion whose faith Jesus praised; the paralytic through the roof; Matthew's calling) and a town warned for unbelief (Matthew 11:23). That is apt for a Roman-descended Christian port, and it pairs with Jericho as another conditional-blessing name.
 
 ## Book I locks (locked — 2026-09-16)
 

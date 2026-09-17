@@ -38,7 +38,7 @@ These chains force the order of the middle of the book. Their order is locked; o
    7. **Saxton's trap** and **Cloudrunner's wound**.
    8. **Sasha's fury** and the **V-1 builds**.
    9. **The drone**, on the march to the capital.
-2. **The legion chain.** Legions summoned → **Jericho** (with the arrow) → the houses withhold → mercenaries bought.
+2. **The legion chain.** Legions summoned → **Jericho** (with the arrow) → the houses withhold → mercenaries bought (from **[[Severiana]]**).
    - **The Ram's Horn prototype** comes after Jericho, and gives Lucius the **KKV**.
    - Mercenaries destroyed and **the mercy battle** follow.
    - **The terror ladder** is the hinge, and **the offensive** follows it.
@@ -103,7 +103,7 @@ Unchanged from the locked chapter list (Structure Draft §22), plus one proposed
     - **[Marcus]** The full man-becomes-God argument with its two catches; Lucius laughs at the presumption and does not kneel.
     - **[Lucius]** Then Lucius's first ascent: Brünnhild, Richter, Aelindoriel (the "minor god"); the plate on stilts (drive clue 2).
 30. **Court:** the household spy's report; edicts in Felix's name; **Lucius's runaround begins** [Spymaster]
-31. **The press and the tables;** the secret Scripture handed to the Society; Ruth receives her own copy [Ruth] (POV locked 2026-09-16)
+31. **The press and the tables;** **paper and ink making;** the secret Scripture handed to the Society; Ruth receives her own copy [Ruth] (POV locked 2026-09-16)
 32. **Weeks later: the local noble** brings the pierced armour and becomes the first ally [Constantine] (POV locked 2026-09-16)
 33. **Furnaces** (own chapter, locked 2026-09-16): Sasha helps the local smiths build **blast furnaces** and **puddling furnaces** for **cheap bulk steel** [the same local smith as ch. 34] (POV locked 2026-09-16)
 
@@ -140,7 +140,7 @@ Unchanged from the locked chapter list (Structure Draft §22), plus one proposed
 
 ### Season 5: Jericho and the defensive war (months 21–26)
 
-53. **The Jericho demonstration:** neutral nobles; Sasha's laughter; the poisoned arrow deflected by the "bollocks" dagger; the houses withhold; the mercenaries are bought ✱01-16 [the local smith who built it] (POV locked 2026-09-16; **the same smith** as ch. 33, 34 and 45)
+53. **The Jericho demonstration:** neutral nobles; Sasha's laughter; the poisoned arrow deflected by the "bollocks" dagger; the houses withhold; the mercenaries are bought (from **[[Severiana]]**) ✱01-16 [the local smith who built it] (POV locked 2026-09-16; **the same smith** as ch. 33, 34 and 45)
 54. **Interlude — ploughshares** (placement locked 2026-09-16: right after Jericho): Sasha and the smiths build **mechanical farming equipment**; industry is not only for implements of destruction [the smith] (POV locked 2026-09-16)
 55. **The Ram's Horn prototype:** relay guidance; the inert-kinetic remark → **the KKV** [Lucius]
 56. **Mercenaries destroyed:** artillery, thermobaric clusters, gunships on the march [Constantine] (POV locked 2026-09-16)

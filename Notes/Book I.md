@@ -2,7 +2,7 @@
 type: note
 title: Book I
 created: 2026-09-12
-modified: 2026-09-16
+modified: 2026-09-17
 tags:
   - sailors-of-the-stars/Arc/Lucius_Realization
   - sailors-of-the-stars/Book/I
@@ -175,6 +175,7 @@ Source: [[Book I — Structure Draft]] §13. Interleave with teaching; never sta
 Source: [[Book I — Structure Draft]] §8 / §13.
 - Staged for a crowd of **neutral observers**. Purpose: convince them to withhold their house legions *without killing good Romans*.
 - It works, which **forces the spymaster to buy mercenaries**.
+- **Source (locked — 2026-09-16):** both mercenary waves are bought from **[[Severiana]]**, the martial cousin-claimant with the largest army, which sells its surplus soldiers (see [[Successor States]]).
 - **The spymaster drains the treasury** paying for them.
 - Full scene file: [[01-16 The Jericho Demonstration]].
 
@@ -235,7 +236,7 @@ Source: [[Book I — Structure Draft]] §8.
 ## Siege of the capital (locked — 2026-09-16)
 
 Source: [[Book I — Structure Draft]] §8.
-- **Mercenary defenders (locked — 2026-09-16):** mercenary legions defend the capital and are met with flails, flamethrowers and rocket-laid barbed wire (Crabs and Bobbins open lanes). See [[Engineering Vehicle Powertrain]] § Attachments.
+- **Mercenary defenders (locked — 2026-09-16):** mercenary legions from **[[Severiana]]** defend the capital and are met with flails, flamethrowers and rocket-laid barbed wire (Crabs and Bobbins open lanes). See [[Engineering Vehicle Powertrain]] § Attachments; [[Successor States]].
 - **The mole.** Defenders watch one of Sasha's engineering armoured vehicles (dozer blades; immune to arrows and catapults) build a **mole** (earthen siege ramp) in **hours**.
 - **The breach.** One of the **"Ram's Horns"** collapses a section of wall.
 - **The demand.** [[Richter]] flies over with **megaphones** to demand surrender.

@@ -3,7 +3,7 @@ type: research
 title: Geography
 researchType: worldbuilding
 created: 2026-09-12
-modified: 2026-09-12
+modified: 2026-09-17
 tags:
   - sailors-of-the-stars/Location/Beastman_Steppe
   - sailors-of-the-stars/Location/Coastal_Regions
@@ -25,6 +25,12 @@ Similar in breadth to Africa, but with far more dense and extensive river system
 - Near the northern hub, each wedge has a defensible **"corner"** where capitals are built. These corners have at least one significant lake connected to a wide river.
 - The headwaters of most great rivers are near the hub, with abundant lumber. Riverine logistics from the capital-corners dominate internal movement; coastal invasion is temporarily possible but hard to hold without river access.
 - This creates **constant border wars**: coastal plains are easy to invade temporarily, but the capital-corner's river ships make coastal occupation unsustainable by a different wedge's capital.
+
+
+## Named successors (locked — 2026-09-16)
+
+Compass grid and full six-state skeleton: [[Successor States]].
+**Aurelia** (W, between Occidens and Severiana) · **Occidens** (NW) · **Severiana** (SW) · **Scaevolana** (S basin with Severiana) · **Mediterranea** (inland-sea wedge) · **Oriens** (east coast). Mountain Kingdom formal name: **Regnum Crucis** ([[The Mountain Kingdom]]).
 
 ## Major Regions (Locked)
 

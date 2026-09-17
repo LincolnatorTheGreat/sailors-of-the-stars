@@ -3,7 +3,7 @@ type: research
 title: Name Roster
 researchType: worldbuilding
 created: 2026-09-12
-modified: 2026-09-12
+modified: 2026-09-17
 tags:
   - sailors-of-the-stars/Canon/Locked
   - sailors-of-the-stars/Canon/Open
@@ -49,4 +49,21 @@ Open personal names are **not** listed here. See [[Appendix A]] and [[TODO]].
 | VTOL AI | Richter | [[Richter]] |
 | Taillights | Stig-successor | [[Taillights]] |
 
-Related: [[World Bible]] · [[AI Roster]]
+
+## Place and polity names (locked — Batch 7, 2026-09-16)
+
+| Role | Name | Detailed Note |
+|------|------|---------------|
+| Capital State (formal Latin) | Aurelia | [[Successor States]] · [[House Aurelian]] · [[Local World]] |
+| Cousin-claimant (elder, martial); House of Severus | Severiana | [[Successor States]] · [[Book I]] (mercenary source) |
+| Cousin-claimant (younger, legalist); House of Scaevola | Scaevolana | [[Successor States]] |
+| Sister-marriage, east coast | Oriens | [[Successor States]] |
+| Sister-marriage, inland-sea wedge | Mediterranea | [[Successor States]] · [[The Mountain Kingdom]] |
+| Sister-marriage, NW / west coast (Faustina birth state) | Occidens | [[Successor States]] · [[Faustina Aurelian]] · [[Lucius Aurelian]] · [[Book II]] |
+| Christian Mountain Kingdom (formal) | Regnum Crucis / Kingdom of the Cross | [[The Mountain Kingdom]] |
+| Mountain Kingdom capital | Jerusalem | [[The Mountain Kingdom]] |
+| Mountain Kingdom pass fortress | Jericho | [[The Mountain Kingdom]] |
+| Mountain Kingdom fjord port | Capernaum | [[The Mountain Kingdom]] |
+| Inland sea (Christian name) | Galilee | [[The Mountain Kingdom]] · [[Mediterranea]] |
+
+Related: [[World Bible]] · [[AI Roster]] · [[Successor States]] · [[Appendix A]]
