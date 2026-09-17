@@ -22,6 +22,7 @@ Generated at migration. Storyline's Storyline / Corkboard / Timeline views are
 the live version of this; the table is for reading order at a glance.
 
 > [!WARNING] Book I reading-order errors (from [[Book I — Structure Draft]] §2) — noted 2026-09-16
+> **Working chapter layout:** [[Book I Outline]] (locked structure — 2026-09-16).
 > Index `#` values below are a **corrected reading-order sketch**. **File numbers (`01-NN`) are not renumbered.** Do not treat old index slots as canon.
 >
 > | Scene | Old index slot | Where its own locks put it |

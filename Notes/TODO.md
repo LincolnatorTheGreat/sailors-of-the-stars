@@ -2,7 +2,7 @@
 type: note
 title: TODO
 created: 2026-09-12
-modified: 2026-09-12
+modified: 2026-09-16
 tags:
   - sailors-of-the-stars/Arc/Kitsune_First_Contact
   - sailors-of-the-stars/Arc/Lucius_Realization
@@ -77,6 +77,11 @@ Runabout (*Yumebari*) name locked; trailing main-colony ship names. Formal name 
 - Exact sequence, locations, which polities, and what was learned (or burned) before the Constantine encounter is still undefined.
 - Needed for continuity and for explaining why the team is operating cautiously in wilderness when they meet the prince.
 - **Jack two-beat blade-catch locked (2026-09-11):** first beat is that failed first-contact de-escalation (before guns). Second beat is the forest ambush. Motif, not a collapse of the two incidents.
+
+### 2.2b Book I vault ops (Batch 4 — 2026-09-16)
+- [ ] **Approved scene merges (do not rename/merge yet — Storyline pass):** [[01-12 The Courtyard Bolt]] / [[01-13 Marcus and the Bolt]] / [[01-14 Same Night — the Satan Line]]; [[01-15 The Later Sitting]] / [[01-10 Two Catches Only]] / [[01-09 First Astrassil]]; [[01-22 Faustina's Mask Off]] / [[01-25 Book I Coda — First Succubus]]. See [[Book I Outline]].
+- [ ] **Rename pending Lincoln's approval:** [[01-04 Ruth Refuses the Confiscation]] title is stale (Ruth postponed, not refused). Rename only inside Obsidian so links update.
+
 
 ### 2.3 Revelation Timing — Nukes & Main Ships
 - **Locked (public):** Main colony ships described openly and honestly to Constantine/Lucius shortly after peaceful sanctuary contact. Light-year command lag and pioneer authority explained with it.

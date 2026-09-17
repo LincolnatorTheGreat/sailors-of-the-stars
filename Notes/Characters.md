@@ -54,7 +54,7 @@ Master index of all character notes. Obsidian wikilinks throughout.
 - [[Augustinian Aurelius]] — Historical figure; brother whose conversion shattered the empire
 - [[Marcus Aurelian]] — Younger brother of the converting heir; eternal captive “rocking chair” of [[IIreduss|II'red'uss]]; father of [[Narcissah]]
 - [[Caesar Aurelian]] — Supporting figure of the line
-- [[Ruth the Maid]] — Wet nurse; [[Aurelian Secret Society]] operative; refused to confiscate the planted book (locked: Ruth)
+- [[Ruth the Maid]] — Wet nurse; [[Aurelian Secret Society]] operative; meant to confiscate the planted book quietly; a day too late (corrected 2026-09-16)
 - Constantine's two full sisters — names open
 - Nameless girl — Kyouka × Felix; never named; ~7–8 at rescue; adopted by Felix and Ruth
 - [[Court Spymaster]] — Ordered the assassination (name open)

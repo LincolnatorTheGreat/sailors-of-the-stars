@@ -622,6 +622,8 @@ Consequences (PROPOSED unless noted):
 
 ## 14. PROPOSED season layout (second pass)
 
+*Superseded as a working layout by [[Book I Outline]] (2026-09-16).*
+
 | Season (approx.) | Teaching track | War track | Character threads |
 |---|---|---|---|
 | **S1: arrival** | Manor arrival; maps; bolt; later sitting; two catches; first *Astrassil*; **press**; **tables** (secret Scripture) | **Phase 1** runaround; spy report | Society reveal; Ruth's copy; Helen crush; training begins |
@@ -700,15 +702,15 @@ Consequences (PROPOSED unless noted):
 
 ## 16. The last beat (LOCKED 2026-09-16)
 
-**Book I ends with Constantine finally asking Lucius to teach him magic.**
+~~**Book I ends with Constantine finally asking Lucius to teach him magic.**~~ **Superseded 2026-09-16:** Constantine's request to learn magic is the **penultimate** beat; Faustina's reveal is the final scene.
 
 *PROPOSED notes:*
-- **Bookend.** The book opens with a tutor fleeing from the boy's gift and ends with the boy asking for the teacher he was denied at the palace gate.
+- **Bookend.** The book opens with a tutor fleeing from the boy's gift and ends with the boy asking for the teacher he was denied at the palace gate. *(Adjusted: the request is penultimate; Faustina's reveal closes the book.)*
 - **The ban.** Felix's coerced ban on magic dies with the abdication, and the fear begins to turn.
 - **Lucius's "ideal, worthy pupil" payoff.**
-- **Must resolve: the order of the final scenes.** [[Book I Coda]] and [[01-25 Book I Coda — First Succubus]] make Faustina's mask-off the coda. Either:
-  - the mask-off becomes a villain tag *before* the final Constantine–Lucius scene, or
-  - the request comes before the mask-off and the tag closes the book.
+- ~~**Must resolve: the order of the final scenes.**~~ **Resolved 2026-09-16:** request first, then Faustina's reveal as final scene. [[Book I Coda]] / [[01-25 Book I Coda — First Succubus]] close the book (merge with [[01-22 Faustina's Mask Off]] pending).
+
+**RULED (2026-09-16):** request to learn magic, then Faustina's reveal as the final scene. Position of the request relative to the crown of thorns: OPEN.
 
 ## 17. Confirmed assumptions (2026-09-16)
 
@@ -945,8 +947,7 @@ Lincoln confirmed "the other suppositions." Recorded as confirmed:
 *PROPOSED:* the guard is a nameless, one-chapter POV. His chapter tells the reader the plot's intent through the plot's failure, and the tone can be grimly comic. The guard's reaction also sets up the palace's embarrassment and the "missing, not dead" official story.
 
 **Flags:**
-- **"Refused" versus "postponed."** Existing locks ([[Book I]], [[Ruth the Maid]], [[Aurelian Secret Society]], [[01-04 Ruth Refuses the Confiscation]]) say Ruth *refused* to confiscate, because taking the book would destroy him. The new version has her postpone, and events then overtake her.
-  - *Proposed reconciliation:* the postponement *is* her heart refusing. She cannot do it while he is awake and happy. When Lucius interrogates her later, she admits she never could have. TO CONFIRM, and update those files.
+- **Resolved (2026-09-16):** Ruth intended to take the book quietly while it was out of sight; late, not refused. All "refused" lines superseded.
 - **Reader knowledge.** [[Book I]] lists the Scripture truth as "hidden in Book I." Scenes 6 and 11 now show the reader that Faustina planted the book, while the maid accepts her *accidental* explanation.
   - *Proposed reading:* the planting is known to the reader; the **intent** (bait) stays hidden until the mask-off. Constantine still never learns in Book I (per [[Book II]] notes). TO CONFIRM.
 - **Order of 13–15.** The interludes can shift around the road chapters.

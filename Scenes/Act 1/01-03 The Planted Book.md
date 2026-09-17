@@ -28,7 +28,7 @@ She placed the book in the library and took Constantine on a motherly walk throu
 
 On the page this is a warm mother. Tears are the pain of not warning him after the spymaster has just admitted he has killed an emperor. Do not wink the long game in the opening. He leaves believing he found a book. The recording of Kyouka and Ruth's arithmetic are a Book II knife.
 
-The [[Aurelian Secret Society]] was too careful to give him Scripture in that house. Their debate, and [[Lucius Aurelian]]'s interrogation of [[Ruth the Maid]], is about *not taking it from him*. Ruth refused because she was the only person who had told him he was worth something.
+The [[Aurelian Secret Society]] was too careful to give him Scripture in that house. Ruth intended to take it quietly, out of his sight, and put it off a day; the escape overtook her. [[Lucius Aurelian]]'s interrogation of [[Ruth the Maid]] (Lucius POV) reveals the Society. (Corrected 2026-09-16.)
 
 ---
 

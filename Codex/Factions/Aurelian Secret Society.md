@@ -39,9 +39,9 @@ The Society was **too careful to give Constantine Scripture** in that house. The
 
 [[Faustina Aurelian]] planted the book in the library and walked him to that section so he would be tempted to read. Motherly was the costume. **Provenance (locked — 2026-09-16):** she found a hidden copy in her own chambers left by a previous Christian empress (which empress OPEN) — see [[Faustina Aurelian#Planted-copy provenance (locked — 2026-09-16)|Faustina § Planted-copy provenance]].
 
-The internal debate, and [[Lucius Aurelian]]'s interrogation of [[Ruth the Maid]], is **why they did not take it from him**. Ruth refused because she was the only person who had told him he was worth something, and confiscating the book he was learning from would have destroyed him. Taking it was the safe protocol. Leaving it was the humane one.
+~~The internal debate, and [[Lucius Aurelian]]'s interrogation of [[Ruth the Maid]], is **why they did not take it from him**. Ruth refused because she was the only person who had told him he was worth something, and confiscating the book he was learning from would have destroyed him. Taking it was the safe protocol. Leaving it was the humane one.~~ **Corrected 2026-09-16:** the Society's protocol was to take it, and Ruth **meant to** — quietly, while it was out of his sight — but put it off until the next day; the escape overtook her. Late, not refused. [[Lucius Aurelian]]'s interrogation of [[Ruth the Maid]] (Lucius POV) is the Society reveal.
 
-The Society did not light the fuse. They declined to stamp it out.
+The Society did not light the fuse. They meant to stamp it out, and were a day too late.
 
 ## Scripture printing and text origin (locked — 2026-09-16)
 
@@ -95,7 +95,7 @@ Formal Society name (if any), full hierarchy, and other cells beyond Ladies of O
 ## Known Methods / Facts
 - Preserve and secretly transmit Scripture. They do not hand it to an unready heir in a kill-box. In Book I they also **receive and distribute** colonist-printed small-print Scripture (and [[The Martyrdom of Man]]) — see § Scripture printing and text origin.
 - Place trusted members in the Aurelian household (known example: [[Ruth the Maid]]).
-- Ruth later becomes the point of contact through which the society is revealed, after Lucius questions why she *left* the prince the book.
+- Ruth later becomes the point of contact through which the society is revealed, after Lucius questions her about the prince and the book (Lucius POV).
 - Orphanages across the capital state maintain secret basements on an underground railroad for smuggling slaves out of the country.
 - Occasional contact with agents of the Christian Mountain Kingdom. Christian nature hidden from imperial oversight.
 

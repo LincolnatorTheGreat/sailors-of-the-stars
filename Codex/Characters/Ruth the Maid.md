@@ -29,7 +29,7 @@ tags:
 ## Overview
 Ruth has cared for [[Constantine Aurelian]] his entire life and loves him as the son she never had. That personal devotion is inseparable from her second mission: she is a member of the Christian secret society that has protected the Aurelian line from the shadows for generations because they regard it as the legitimate imperial succession of the converted heir.
 
-She is the only person who told him he was worth something. That is why she did not take the book.
+She is the only person who told him he was worth something. ~~That is why she did not take the book.~~ **Corrected 2026-09-16:** she **meant to take it** quietly and was a day too late — late, not refused.
 
 ## Background
 - Daughter of a modest noble house with minor lands outside the capital.
@@ -47,16 +47,16 @@ She is the only person who told him he was worth something. That is why she did 
 ## Key Facts (Locked)
 - Wet nurse and lifelong attendant. Protected by Imperial Nursemaid status.
 - Secret Christian; Society operative — Ladies of Our Martyr / Imperial Nursemaids.
-- **Scripture (revised 2026-09-08):** She did **not** give him the book. [[Faustina Aurelian]] planted it and walked him to that shelf. The Society was too careful to hand an heir Scripture in that house. Ruth refused to confiscate it because taking the book he was learning from, when she was the only adult who had told him he was worth something, would have destroyed him. Lucius interrogates her about *leaving* it.
+- **Scripture (revised 2026-09-08):** She did **not** give him the book. [[Faustina Aurelian]] planted it and walked him to that shelf. The Society was too careful to hand an heir Scripture in that house. ~~Ruth refused to confiscate it because taking the book he was learning from, when she was the only adult who had told him he was worth something, would have destroyed him. Lucius interrogates her about *leaving* it.~~ **Corrected 2026-09-16:** Ruth **intended to take it** — quietly, while it was out of his sight — and **put it off** a day; events overtook her. The confiscation was **late, not refused**. Lucius interrogates her about how the prince came to have it (Lucius POV).
 - Comfort habit: she lets him hold her hand and feel her heartbeat.
 - Smut tease when he is nervous about the hidden "historical treatise."
 - Opening blocking: [[Book I Contact]].
 
-## Book I — the night she did not take it (locked — 2026-09-16)
+## Book I — the night she meant to take it (locked — 2026-09-16; corrected)
 
 **Society meeting** with Ruth is told from the **head nurse's POV** (unnamed; [[Appendix A]]): she connects the planted book to an earlier report that the Empress went to the library just before Constantine arrived after his lesson.
 
-**That night** Ruth debates taking the book and **puts it off until the next day**, while Constantine will be with his tutor. Events then overtake her (the escape). **Open (not confirmed):** the older lock says she *refused* to confiscate. The new blocking has her *postpone* and be overtaken by events. A proposed reconciliation (the postponement is her heart refusing, which she admits to Lucius later) has **not** been confirmed by Lincoln.
+**That night** Ruth **intends to take the book** and **puts it off until the next day**, while Constantine will be at his lesson with his tutor — quietly, out of his sight. Events then overtake her (the escape). ~~**Open (not confirmed):** the older lock says she *refused* to confiscate…~~ **Resolved 2026-09-16:** late, not refused — she meant to take it the next day and was overtaken.
 
 ## Two incidents (locked — 2026-09-11)
 

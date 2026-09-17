@@ -35,7 +35,7 @@ Full blocking: [[Book I Contact]].
 - **Incident one — palace:** meal cart jams the closet; whistle; barred door; bedsheet rope; dead-drop to the Ladies of Our Martyr; heading to Lucius. No blood.
 - **Incident two — forest:** search party confused by the away team on a botany walk; guns; Jack's second blade-catch; Sasha/Vespera; Kyouka-PTSD hesitation; Taillights donut to Valkyries; Ruth's throat; his hand on her pulse is the missing monitor; defibrillation he has no category for.
 
-The copy of Scripture was planted by Faustina, not handed by Ruth. Ruth refused to take it because she was the only adult who had told him he was worth something. The [[Court Spymaster]] panics when the tutor reports the heir quoting it and orders the palace attempt, then the road hunt.
+The copy of Scripture was planted by Faustina, not handed by Ruth. Ruth meant to take it quietly, out of his sight, and was a day too late (corrected 2026-09-16). The [[Court Spymaster]] panics when the tutor reports the heir quoting it and orders the palace attempt, then the road hunt.
 
 **Why he read Scripture:** the tutors' sabotage made him doubt everything they taught. Scripture was the source they all declared evil. If even that contained truth, nothing they had said was safe. Finding truth there confirmed the lie and explained it.
 

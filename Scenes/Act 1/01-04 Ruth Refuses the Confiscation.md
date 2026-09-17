@@ -24,6 +24,8 @@ wordcount: 242
 > This is locked canon, not prose. Draft the scene below the rule; keep
 > the locks intact or update the codex entry to match.
 
+> [!WARNING] Title stale (2026-09-16): Ruth did not refuse; she postponed and was overtaken. Rename pending Lincoln's approval.
+
 
 ## Surrounding chapters (locked — 2026-09-16)
 

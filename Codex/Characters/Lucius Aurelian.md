@@ -123,7 +123,7 @@ Source: [[Book I — Structure Draft]] §13 / §14 / §16.
 
 - **Phase 1 runaround:** after Constantine arrives, the [[Court Spymaster]] demands his return under edicts in [[Felix Aurelian]]'s name. Lucius gives the **political runaround** while [[Sasha Veld]] trains smiths and tools up **Lucius's personal legion** (the legion Constantine later commands).
 - **Horn → KKV spark:** the **Horn of Jacob** prototype comes **after** Jericho. It shows Lucius that telegraph relays can guide a weapon accurately. **Refinement, not supersession,** of deriving KKV from Newton ([[Book I Contact]]): the Horn is the spark.
-- **Last beat:** Book I ends with Constantine finally asking Lucius to **teach him magic**. (Final-scene order vs Faustina mask-off still OPEN.)
+- **Last beat:** Near the end of Book I (penultimate beat; the final scene is Faustina's reveal), Constantine asks Lucius to **teach him magic**. **Open:** whether the request comes before or after [[01-24 The Crown of Thorns]].
 - **The teaching problem (locked — 2026-09-16):** Platonic magic needs precise visualization of geometric solids; when Constantine tries, all he sees is his father screaming at him. See [[Constantine Aurelian#The block — his father's scream (locked — 2026-09-16)|Constantine Aurelian § The block]].
 
 ## The argument completed (locked — 2026-09-13; resolved — he does learn)
@@ -160,7 +160,7 @@ See [[Book I]] § manor / weeks-later; [[Appendix A]].
 ## Relationships
 - **[[Saxton Hale]]**: first appearance is an uninvited manor visit — wyvern news, samples for Helen, shock at the brotherhood (locked — 2026-09-16).
 - **[[Constantine Aurelian]]**: Brother’s son; the child who showed promise the court wanted to smother. Destination of the flight. Will resume, in earnest, the education the courtiers stole. In the Bravo room he is the one who may have to explain deterrence to the boy after he understands it himself.
-- **[[Ruth the Maid]]**: Will sternly question her about giving Constantine Scripture; that interrogation is the intended reveal of the [[Aurelian Secret Society]].
+- **[[Ruth the Maid]]**: Sternly questions her about Constantine and the Scripture; that interrogation — **told from Lucius's POV** (locked — 2026-09-16) — is the reveal of the [[Aurelian Secret Society]].
 - **[[Sasha Veld]]**: The person who will make the industrial difference tactile (plates, bins, relays, microdot). Not a courtier. Worse: a craftsman who thinks like a civilization.
 - **[[Marcus Hale]]**: Peer. Physics, conceit, terror ladder.
 - **[[Gregorius]]**: Articles, practices, the library index.

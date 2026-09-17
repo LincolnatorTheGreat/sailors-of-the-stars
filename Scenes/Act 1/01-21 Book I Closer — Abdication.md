@@ -6,7 +6,7 @@ act: 1
 chapter: 1
 status: idea
 pov: ""
-synopsis: "Spymaster overthrown; Felix abdicates. Conversion already late Book I. After this movement: proposal→acceptance→Faustina tears→Crown of Thorns→mask-off (RULED)."
+synopsis: "Spymaster overthrown; Felix abdicates. Conversion already late Book I. After this movement: proposal→acceptance→Faustina tears→Crown of Thorns ⇄ magic request (OPEN relative)→mask-off FINAL (RULED)."
 characters:
   - "[[Constantine Aurelian]]"
   - "[[Felix Aurelian]]"
@@ -28,7 +28,7 @@ Spymaster overthrown. [[Felix Aurelian]] abdicates to him. Constantine has alrea
 
 ### End-of-book order — RULED (2026-09-16)
 
-**proposal → acceptance → Faustina leaves in tears → [[01-24 The Crown of Thorns]] → Faustina’s reveal** ([[01-22 Faustina's Mask Off]] / [[01-25 Book I Coda — First Succubus]]). Wedding itself **TO CONFIRM** (presumably after Book I). **Open:** whether the conversion is public before the abdication.
+**proposal → acceptance → Faustina leaves in tears → [[01-24 The Crown of Thorns]] ⇄ Constantine asks Lucius to teach him magic (OPEN: before or after the crown) → Faustina’s reveal (FINAL SCENE)** ([[01-22 Faustina's Mask Off]] / [[01-25 Book I Coda — First Succubus]], to be merged). Wedding itself **TO CONFIRM** (presumably after Book I). **Open:** whether the conversion is public before the abdication. **Open:** request vs crown of thorns.
 
 
 ### Ultimatum context (locked — 2026-09-16)

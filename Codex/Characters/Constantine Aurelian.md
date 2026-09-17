@@ -233,7 +233,7 @@ Source: [[Book I — Structure Draft]] §8 / §10 / §16.
 - Commands **[[Lucius Aurelian]]'s personal legion** in the mercy battle: full-body steel plate (transparent visors), basalt-fibre-reinforced plywood shields with transparent eye windows.
 - **Kit from [[Sasha Veld]]:** minimap in visor (AI-assisted awareness); armour she personally forged; sword and halberd she trained him with; mostly uses the **billhook to capture men and pull shields down**.
 - **Jack's "shoot the baby" lesson** (pre-ultimatum planning): he sees the logic, and **hates that it is correct**.
-- **Last beat:** Book I ends with him finally asking Lucius to **teach him magic**.
+- **Last beat:** Near the end of Book I (penultimate beat; the final scene is Faustina's reveal), he asks Lucius to **teach him magic**. **Open:** whether the request comes before or after [[01-24 The Crown of Thorns]].
 
 ### Movement One POV (pointer)
 Constantine POV from the room assassination attempt through the rescue; interludes and Heaven/colonist flashback rules on [[Book I Contact#Movement One POV structure (locked — 2026-09-16)|Book I Contact § Movement One POV]].
@@ -290,7 +290,7 @@ Constantine is the exception the court failed to finish smothering:
 
 - Platonic magic relies on **precise visualization of geometric solids** ([[Platonic_Mages]]).
 - When Constantine tries to do magic, **all he can see in his mind is his father screaming at him** ([[01-05 The Performance]]).
-- This is the problem **later**, when [[Lucius Aurelian]] tries to teach him, after Book I ends with Constantine asking to be taught.
+- This is the problem **later**, when [[Lucius Aurelian]] tries to teach him, after Constantine asks near the end of Book I (penultimate beat; the final scene is Faustina's reveal).
 - How it resolves: **OPEN.** Do not invent.
 
 
