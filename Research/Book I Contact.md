@@ -242,6 +242,14 @@ Restraint after first contact is **improvised**. There is no Prime Directive in 
 
 Afterward: ordinary breakfast. Same Sasha, same pump repair. Heirs of a species that manufactured artificial suns, who treat not using them as default.
 
+### Lucius derives the lack of defence himself (locked — 2026-09-16)
+
+- From [[Sasha Veld]]'s demonstration of an **electromechanical (relay) computer**, Lucius sees **how primitive the guidance for an ICBM can be**. It only needs to **hit a city**.
+- Sasha has been **categorising technological paradigms by year** ("1830s tech," "1960s tech," "1980s tech"), so Lucius carries a **timeline** of the level of sophistication at which the first ICBMs appeared.
+- While watching *Trinity and Beyond*, he **realises the lack of meaningful defence himself**.
+
+This refines the existing "Lucius takes the system…" / chronology line; it does not replace it.
+
 ## Endgame square — Constantine (locked — 2026-09-11)
 
 After elven resistance collapses and the pits burn, a morale parade. Constantine thinks the war is won. The cheering people have finally made him worthy.

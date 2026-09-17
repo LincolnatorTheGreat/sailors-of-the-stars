@@ -21,7 +21,7 @@ Related plot: [[Book II#Ram's Horn — what the wall round is (locked — 2026-0
 
 | Round | Job | Fill | Who carries it |
 |---|---|---|---|
-| **Ram's Horn** | Collapse a significant section of thick stone-and-earth city wall | ~200 kg nitrostarch HE | First **ironclads** |
+| **Ram's Horn** | Collapse a significant section of thick stone-and-earth city wall | ~200 kg nitrostarch HE | Heavy carts / launch vehicles (land); first ironclads (sea) |
 | **Sea Horn** | First-gen anti-ship; port raids | ~50 kg thermobaric | First-gen **wingships** |
 | **Spearfish** | Second-gen anti-ship; magazine depth | 20 kg thermobaric | Later wingships / navy |
 
@@ -52,6 +52,18 @@ Nitrostarch RE vs TNT for this purpose: ~0.9–1.0. Treat fill mass ≈ TNT mass
 
 **Point design:** ~200 kg nitrostarch fill. All-up, pitch/AP, one-mile MCLOS: **~450–600 kg, ~3 m, ~350–400 mm.** Point write-up: **~500 kg, ~3 m, ~380 mm.**
 
+**Launch (locked — 2026-09-17):** on land, from a **heavy cart or dedicated launch vehicle** (Book I siege). **At sea**, only the **first ironclads** carry the full Ram's Horn; the wingships do not.
+
+**Penetration and fusing (locked — 2026-09-17):** the Horn **kinetically penetrates** the wall before exploding.
+- **Primary fuse:** a **contact fuse on the rear control fins**. It fires when the fins reach the wall face, i.e. once the body is buried. It is not a timed delay.
+- **Time fuse:** a **self-destruct**, in case the round goes completely off course.
+
+*Engineering note (not locked):*
+- Penetration depth depends heavily on impact speed and on the wall's face versus its rubble core.
+- If the body stops before the fins reach the face, the fin fuse never fires. An **inertial "stopped short" backup** (fire on deceleration without fin contact) would cover that case.
+- A terminal boost, or a hardened nose, helps a slow wire-guided round get its body in.
+
+
 Fatter earth rampart (5–6 m mixed fill, still embedded) climbs toward ~500 kg TNT — a different missile or a two-round volley. Do not use that as the default Horn unless the Capital curtain is specified that thick.
 
 Inert kinetic / back-face spall remains an **alternate store**. That remark is what gives [[Lucius Aurelian]] the KKV. It is not the Horn's job.
@@ -73,9 +85,9 @@ A 2.1 kg RPO-A-class thermobaric already wrecks rooms. Delay-fuse (punch the hul
 
 "Wreck the keel" is the right *operational* sentence even when the keel baulk does not crack like a matchstick. These hulls already live near hogging failure. Destroy the midship shell, frames, and hypozoma and the backbone has nothing left to carry. Fire (pitch, dry fir, oil, fuel-rich fireball) is a second kill.
 
-**Sea Horn ~50 kg TB** is still hilarious overkill on a trireme or a five. One functioning interior detonation is a structural kill. First-gen wingships can carry a real magazine. A Sea Horn port raid still wrecks wooden quays, packed slips, warehouses, mast-forests, and ordinary gates. It is not the 3.5 m earth-and-stone curtain; that is the ironclad Horn.
+**Sea Horn ~50 kg TB** is still hilarious overkill on a trireme or a five. One functioning interior detonation is a structural kill. A first-gen wingship carries **4–6 Sea Horns** (locked — 2026-09-17). A Sea Horn port raid still wrecks wooden quays, packed slips, warehouses, mast-forests, and ordinary gates. It is not the 3.5 m earth-and-stone curtain; that is the ironclad Horn.
 
-**Spearfish 20 kg TB** is built a little fat on purpose (primitive manufacture, future-proofing) and is still a guaranteed one-hit wreck on wooden warships. Magazine depth is the point.
+**Spearfish 20 kg TB** is built a little fat on purpose (primitive manufacture, future-proofing) and is still a guaranteed one-hit wreck on wooden warships. Later wingships carry **a couple dozen Spearfish** (locked — 2026-09-17).
 
 **A full 200 kg thermobaric inside a 47 t trireme erases the ship.** That is why the Sea Horn is the quarter-scale cousin and why the full Horn stays off the foiler. Cube-root scaling on a 200 kg TNT-class bloom *inside* a wooden boat: the next ship in a tight line (20–40 m) takes broken oars, stove planking, mass casualties; a loose formation (80–100 m) takes concussion and possible fire; beyond that, a flash.
 
@@ -86,6 +98,8 @@ Saxton's after-action (even 50 kg is comic against galleys) is what authorizes S
 ---
 
 ## Morale — watching a ship disappear
+
+*(POV: a raider captain; "three times our sprint" is his exaggeration — real ratio ~2–2½×.)*
 
 For a contemporary galley crew the horror is not the bang. It is that **the fight they trained for has already ended** and they are still sitting in it.
 

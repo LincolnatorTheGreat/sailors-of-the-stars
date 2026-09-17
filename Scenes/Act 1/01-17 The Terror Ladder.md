@@ -49,6 +49,14 @@ Yes. Not the trailing fleet. **Aboard *Astrassil*. Over their heads. Hundreds** 
 
 > **Supersession note (2026-09-16):** arsenal presence and Orion dual-use remain. The *drive reveal on the page* is now Constantine's plate/pistons deduction + Marcus confirm, with Lucius fleeing when he grasps they *have* the arsenal; detailed yields/effects that night per § Drive reveal and yield brief below. Full path: [[Book I Contact#The drive stays hidden from the reader (locked — 2026-09-16)|Book I Contact § The drive stays hidden from the reader]].
 
+### Lucius derives the lack of defence himself (locked — 2026-09-16)
+
+- From [[Sasha Veld]]'s demonstration of an **electromechanical (relay) computer**, Lucius sees **how primitive the guidance for an ICBM can be**. It only needs to **hit a city**.
+- Sasha has been **categorising technological paradigms by year** ("1830s tech," "1960s tech," "1980s tech"), so Lucius carries a **timeline** of the level of sophistication at which the first ICBMs appeared.
+- While watching *Trinity and Beyond*, he **realises the lack of meaningful defence himself**.
+
+This refines the existing "Lucius takes the system…" line; it does not replace it.
+
 ### Drive reveal and yield brief (locked — 2026-09-10; path updated — 2026-09-16)
 
 Source: [[Book I — Structure Draft]] §23 · [[Book I Contact#The drive stays hidden from the reader (locked — 2026-09-16)|Book I Contact § The drive stays hidden]].

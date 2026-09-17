@@ -73,6 +73,7 @@ The pride beat is load-bearing. It is why a convert this competent was still unm
 Moved to scene → [[01-11 Metrology Before Machines]]
 
 - **Bulk steel (locked — 2026-09-16):** before the metrology lessons, Sasha helps the local smiths and demonstrates how to build **blast furnaces** and **puddling furnaces**, to make **cheap bulk steel**. Placement: **its own chapter in Season 1** ([[Book I Outline]] ch. 33; locked 2026-09-16).
+- **Era labels (locked — 2026-09-16):** she habitually categorises technological paradigms by year ("1830s tech," "1960s tech," "1980s tech"), which gives Lucius a working timeline.
 
 ## Current pride and blind spot (locked — 2026-09-12)
 The youth pride above (fame, hogging credit) is resolved — that is what the conversion cost her. What she has never had reason to examine is a different pride, active now: pride in engineering and craftsmanship first, strength and physique and traditional-weapons skill second. She hates playing politics and would rather win a problem through technological power or raw might than through subtlety. It is not the same flaw as the YouTube-era one; it is the temperament the humbled version of her still has. In modern weapons development she pushes for bigger effect ("more biggatons"); [[Jack Harlan]] is the one who correctly argues for sharper, smaller tools over bigger hammers, from practical military experience she does not have. She also reads local combat capability worse than he'd expect from her — except she actually understands *how the locals fight*, historically and technically, far better than Jack does; he underestimates her on that specifically because he assumes his modern-war experience generalizes downward, and it does not.
@@ -103,6 +104,7 @@ Local, made by master smiths under her teaching and by Sasha herself; mechanical
 
 ### Mail machine
 Chainmail-making machine using an **electric spot welder**; waterwheel-powered; local smiths build it after months of work. Surplus **galvanised** mail sold cheaply in Lucius's lands. See [[Book I]] § The mail machine.
+- **Saber (locked — 2026-09-16):** a saber of her design is sold alongside the cheap galvanised mail; the chain-shirt man uses one to foil the replacement assassin.
 
 ### V-1 / fury / wall-busters
 

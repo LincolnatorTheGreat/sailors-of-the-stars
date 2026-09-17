@@ -762,7 +762,7 @@ Lincoln confirmed "the other suppositions." Recorded as confirmed:
 
 **Wingships.** Local shipbuilding meets modern ideas: **hydrofoil catamaran sailboats**.
 - They sail at **20–25 knots**, are **extremely manoeuvrable**, and are **very stable firing platforms**.
-- They carry **direct-fire thermobaric rocket barrages** for close-range drive-bys that **punch through hulls and wreck the inside** of enemy ships.
+- ~~They carry **direct-fire thermobaric rocket barrages** for close-range drive-bys that **punch through hulls and wreck the inside** of enemy ships.~~ **Superseded 2026-09-17** (see [[Book II#Wingships (locked — 2026-09-16; trimaran / foils 2026-09-17)|Book II § Wingships]]): replaced by guided missiles (Sea Horn → Spearfish).
 - They have a **practical upper size limit**, but are the right tool to stop coastal raiding while the colonists upgrade the shipyards for **steamships and ironclads**.
 
 *PROPOSED notes:*

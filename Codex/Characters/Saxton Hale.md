@@ -188,10 +188,10 @@ Saxton eventually becomes a **wyvern rider**, with his **old pal** [[Cloudrunner
 
 Moved to plot → [[Book II#Wingships (locked — 2026-09-16; trimaran / foils 2026-09-17)|Book II § Wingships]] / [[Book II#Sea Horn (locked — 2026-09-17)|Book II § Sea Horn]].
 
-- Experienced seaman with **modern foiling sailboats**. Once **sailed around the world** on a **small foiling sailboat of his own design**.
+- Experienced seaman with **modern foiling sailboats**. Once **sailed solo around the world** (Earth) on a **small foiling sailboat of his own design** (locked — 2026-09-16).
 - **Skippers the first wingship** to train a cadre that can then train other crews.
 - Navigation syllabus on that cruise: **marine chronometers**, **sextants**, **spirit compasses**, and colonial **satellite-mapped sea charts**.
-- Same training exercise **maps the seafloor** with sonar on **depth-glider UGVs**.
+- Same training exercise **maps the seafloor** with sonar on **underwater gliders (UUVs)**.
 - After the first fights he reports that even a **Sea Horn** (~50 kg thermobaric) is comically oversized against galleys. That report authorizes **[[Spearfish]]** (20 kg; magazine depth).
 - One colonial **transistor or tube radio per ship**, talking to **orbit repeaters**. No spark-gap. See [[Book II#Satcom before ground radio (locked — 2026-09-17)|Book II § Satcom]].
 

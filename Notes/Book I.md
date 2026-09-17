@@ -194,6 +194,9 @@ Source: [[Book I — Structure Draft]] §8 / §10.
 - **Armour (Sasha's insight):** modern CAD designs adjustable full-body plate that does not need to be bespoke; local smiths hammer plates from her blueprints. See [[Sasha Veld]].
 - **Industrial rule:** modern technology is not forbidden; the *number of modern precision-manufactured parts is limited in scale*.
 - **Command and control:** Constantine's legion gets **officer radios** and **accurate watches**.
+  - **Legion radios (locked — 2026-09-17):**
+    - **Centurions** carry **passive rectifier receivers** (crystal-set-style): receive-only, cheap, simple, easy to make.
+    - **Only the legate** carries a **transmitter**.
 - **Constantine's kit:** minimap in visor (AI-assisted awareness); armour personally forged by Sasha; sword and halberd she trained him with; mostly uses the **billhook to capture men and pull shields down**. See [[Constantine Aurelian]].
 
 ---

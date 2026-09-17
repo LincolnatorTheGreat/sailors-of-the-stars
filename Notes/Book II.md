@@ -92,6 +92,8 @@ Local shipbuilding meets modern ideas. *Supersedes* "hydrofoil catamaran" (2026-
 
 Cadre and skipper: [[Saxton Hale]] § Book II — seaman and first wingship.
 
+- ~~Direct-fire thermobaric rocket barrages for close-range drive-bys that punch through hulls and wreck the inside of enemy ships.~~ **Superseded 2026-09-17:** replaced by guided missiles (Sea Horn → Spearfish) to **increase magazine depth**, since the guidance model was **already in production** for the Ram's Horn.
+
 ### Ram's Horn — what the wall round is (locked — 2026-09-17)
 
 The **[[Name Roster|Ram's Horn]]** is **not an ATGM** and **not a bunker-buster that kills what is behind the wall**. It is a **castle-wall buster**: the object is to turn a **thick stone-and-earth city wall to rubble**. Deployed like a wire-guided **MCLOS** ATGM (same fly-and-steer method as the later ship missiles).
@@ -99,7 +101,15 @@ The **[[Name Roster|Ram's Horn]]** is **not an ATGM** and **not a bunker-buster 
 - Warhead: **high explosive**, **likely nitrostarch**, sized to collapse a **significant section** of that curtain (~6–8 m slump as a practicable breach).
 - Point design: **~200 kg nitrostarch** fill if the charge **embeds** then detonates (tamped). Face-slap without embed roughly doubles the fill. All-up round on the order of **450–600 kg**, ~3 m, ~350–400 mm, pitch + ammonium perchlorate motor, **~1 mile** range.
 - An **inert kinetic / back-face spall** payload remains a mentioned **alternate store** — that remark is what gives [[Lucius Aurelian]] the KKV. It is **not** what the Horn is *for*.
-- **Full Ram's Horn launch capability sits on the first ironclads, not the wingships.**
+- **Launch:** on land, from a **heavy cart or dedicated launch vehicle** (Book I siege). **At sea**, only the **first ironclads** carry the full Ram's Horn; the wingships do not (locked — 2026-09-17).
+- **Penetration and fusing (locked — 2026-09-17):** the Horn **kinetically penetrates** the wall before exploding.
+  - **Primary fuse:** a **contact fuse on the rear control fins**. It fires when the fins reach the wall face, i.e. once the body is buried. It is not a timed delay.
+  - **Time fuse:** a **self-destruct**, in case the round goes completely off course.
+- *Engineering note (not locked):*
+  - Penetration depth depends heavily on impact speed and on the wall's face versus its rubble core.
+  - If the body stops before the fins reach the face, the fin fuse never fires. An **inertial "stopped short" backup** (fire on deceleration without fin contact) would cover that case.
+  - A terminal boost, or a hardened nose, helps a slow wire-guided round get its body in.
+
 
 Arithmetic: [[Missile Design]].
 
@@ -111,7 +121,7 @@ First anti-ship missiles are **modified, partial-scale** Horns named **Sea Horns
 - **Wire-guided MCLOS**, same control idea as the Horn.
 - **Delay fuse:** kinetically penetrate the hull, then bloom **inside**.
 - Inside a wooden warship the charge is still **hilarious overkill**. A functioning interior detonation on a trireme or quinquereme is a **structural kill** (shell blows outward; the long hull hog-breaks). A *full* 200 kg Horn-class thermobaric inside a 47 t trireme would **erase the ship**; that is why the Sea Horn is the quarter-scale cousin.
-- First-gen wingships can carry a **real magazine** of Sea Horns.
+- A first-gen wingship carries **4–6 Sea Horns** (locked — 2026-09-17).
 - A Sea Horn **port raid** can still do horrific damage to **wharves, sheds, packed hulls, and ordinary gatehouses** — not a 3.5 m earth-and-stone curtain, which is the ironclad Horn's job.
 - After [[Saxton Hale]] reports how comically oversized even 50 kg is against galleys, the smaller **[[Spearfish]]** is designed.
 
@@ -120,16 +130,21 @@ First anti-ship missiles are **modified, partial-scale** Horns named **Sea Horns
 Second-generation anti-ship missile. **Better magazine depth.**
 
 - **20 kg thermobaric** warhead. Built a little fat on purpose: primitive manufacture, future-proofing, **guaranteed one-hit wreck** on wooden warships without Sea Horn overkill.
+- Later wingships carry **a couple dozen Spearfish** (locked — 2026-09-17).
 - Same delay-fuse / MCLOS family.
 
 ### Satcom before ground radio (locked — 2026-09-17)
 
 Inversion of Earth's order: **satellite repeaters exist before any local wireless net.** A set that can reach orbit is on the same net as every other set.
 
-- **No spark-gap / Marconi radios at all.** Spark-gap jams the band; that is why Earth banned them. Do not demonstrate a spark transmitter in a successor workshop — it would hash the uplinks and teach every enemy that a coil and a gap can blind the sky-people.
+- **No spark-gap / Marconi radios at all.** Spark-gap jams the band; that is why Earth banned them. Spark-gap transmitters are withheld as a local technology (Earth bans them for interference). **Exception (locked — 2026-09-17):** a **private demo for [[Lucius Aurelian]]**, right after the telegraph demo, so he sees a **wireless telegraph**. It is not repeated for the smiths.
 - First sets are **basic transistor radios**, or **vacuum tubes**. They are **colonial-made**, not a cottage industry: transistors from *Astrassil* or [[Jīnshū]] semiconductor fabs. [[Jīnshū]] is on the Moon and can make tubes and send them down by **orbital drop pod**.
 - Few sets change the war. **One radio per ship** is affordable.
 - Locals have **no EW** unless someone hands them the spark-gap idea. The sets stay simple.
+
+- **Open (flag for Lincoln):** § Satcom says "satellite repeaters exist before any local wireless net." Book I's legate transmitter broadcasting to the centurions' receivers is a **local** wireless link.
+  - *Suggested wording:* "no **locally made transmitters** and no spark sets; the only local transmitters are colonial-made (e.g. the legate's)."
+  - *Security note:* any captured receive-only set can overhear the legate's broadcasts.
 
 ### Reconciliation with existing Book II opening — TO CONFIRM (dual-track)
 Existing lock above: Book II *opens* with witchery on the page and [[Faustina Aurelian]] clawing the court back. This naval lead-in is also locked as the Book II wartime opening. **Presumably both run together** (external naval crisis + internal court plot); Faustina exploiting the crisis is a natural link. **TO CONFIRM** — do not delete either lock until confirmed.

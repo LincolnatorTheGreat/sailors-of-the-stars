@@ -236,6 +236,9 @@ Moved to scene → [[01-01 The Tutor's Proof]]
 Source: [[Book I — Structure Draft]] §8 / §10 / §16.
 
 - Commands **[[Lucius Aurelian]]'s personal legion** in the mercy battle: full-body steel plate (transparent visors), basalt-fibre-reinforced plywood shields with transparent eye windows.
+- **Command and control / legion radios (locked — 2026-09-17):**
+  - **Centurions** carry **passive rectifier receivers** (crystal-set-style): receive-only, cheap, simple, easy to make.
+  - **Only the legate** carries a **transmitter**.
 - **Kit from [[Sasha Veld]]:** minimap in visor (AI-assisted awareness); armour she personally forged; sword and halberd she trained him with; mostly uses the **billhook to capture men and pull shields down**.
 - **Jack's "shoot the baby" lesson** (pre-ultimatum planning): he sees the logic, and **hates that it is correct**.
 - **Last beat (locked — 2026-09-16):** Near the end of Book I (penultimate beat; the final scene is Faustina's reveal), he asks Lucius to **teach him magic**. ~~**Open:** whether the request comes before or after [[01-24 The Crown of Thorns]].~~ **Locked 2026-09-16:** after [[01-24 The Crown of Thorns]] → magic request → Faustina reveal **FINAL** ([[Book I Outline]] ch. 67).

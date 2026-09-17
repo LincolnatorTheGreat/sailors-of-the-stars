@@ -112,8 +112,12 @@ Unchanged from the locked chapter list (Structure Draft §22), plus one proposed
 34. **Metrology and bins** ✱01-11 [a local smith (unnamed)] (POV locked 2026-09-16): Sasha begins training the smiths in precision measurement (surface plates; the interchangeable-parts bins).
 35. ⇄ **Saxton's first visit:** bear hugs, samples, the frying-pan sparring match with Sasha, riding lessons begin; ⇄ Bucephalus arrives as a foal [Constantine]
 36. **Circuits, the telegraph (Morse) and the heliograph** (heliograph placement locked 2026-09-16); Lucius sees letters crossing a continent [Constantine] (POV locked 2026-09-16; Constantine immediately compares it to **Polybius squares**)
+    - **Private demo (locked 2026-09-17):** after the telegraph, the colonists show Lucius alone a spark-gap **wireless telegraph**.
 37. ⇄ **The legion forms:** CAD plate, officer drills, **wargaming begins**. Constantine takes on active command training, moved earlier to give him agency. [Constantine]
     - **Jack is the mentor in soldier-training sections (locked 2026-09-16).** They detail new gear designs drawn from his experience: **pack harnesses, rations, cookware**.
+    - **Legion radios (locked — 2026-09-17):**
+      - **Centurions** carry **passive rectifier receivers** (crystal-set-style): receive-only, cheap, simple, easy to make.
+      - **Only the legate** carries a **transmitter**.
 38. **The slavery track opens:** control groups; Marcus and Lucius argue; Lucius's growing burden → **salaries** [one of Lucius's slaves (unnamed) — **the same man who later buys the chain shirt** (ch. 47)] (POV locked 2026-09-16)
 39. ⇄ **Interlude:** Cloudrunner's first escape [Saxton] (POV locked 2026-09-16)
 

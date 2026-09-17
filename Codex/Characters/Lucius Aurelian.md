@@ -100,7 +100,7 @@ See [[Constantine Aurelian#The Performance — lightning berating (locked — 20
 
 1. **Burden.** Lucius comes to see his slaves more and more as a moral burden on himself, and lets them have freedom.
 2. **Slaves in name only.** He avoids the politically dangerous step of freeing them publicly. Instead he pays them a salary and lets them live essentially as free men. *(The control-group experiment effectively ends here.)*
-3. **The chain shirt.** He sees that one of his slaves has **bought a chain shirt and still comes to work in the morning**. That is when he fully accepts the moral argument and begins **freeing his slaves quietly**.
+3. **The chain shirt.** He sees that one of his slaves has **bought a chain shirt and still comes to work in the morning**. That is when he fully accepts the moral argument and begins **freeing his slaves quietly**. **That evening, on his way home from work**, the same man **foils the replacement assassin** with his galvanised mail and a Sasha-design saber (locked — 2026-09-16).
 4. **Public declaration (locked — 2026-09-16): at the end of Book I.**
    - Lucius watches [[Felix Aurelian]] show more public courage than he has: Felix not only denounces the spymaster, he **abdicates to his son**.
    - Lucius is **privately embarrassed** that his cowardly brother has out-braved him, and summons the courage to make his own declaration.
