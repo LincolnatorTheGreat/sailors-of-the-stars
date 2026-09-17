@@ -234,6 +234,7 @@ Source: [[Book I — Structure Draft]] §8.
 ## Siege of the capital (locked — 2026-09-16)
 
 Source: [[Book I — Structure Draft]] §8.
+- **Mercenary defenders (locked — 2026-09-16):** mercenary legions defend the capital and are met with flails, flamethrowers and rocket-laid barbed wire (Crabs and Bobbins open lanes). See [[Engineering Vehicle Powertrain]] § Attachments.
 - **The mole.** Defenders watch one of Sasha's engineering armoured vehicles (dozer blades; immune to arrows and catapults) build a **mole** (earthen siege ramp) in **hours**.
 - **The breach.** One of the **"Ram's Horns"** collapses a section of wall.
 - **The demand.** [[Richter]] flies over with **megaphones** to demand surrender.
@@ -265,8 +266,8 @@ Source: [[Book I — Structure Draft]] §8.
 
 Source: [[Book I — Structure Draft]] §16.
 - ~~Book I ends with Constantine finally asking Lucius to teach him magic.~~ **Superseded 2026-09-16:** Constantine's request to learn magic is the **penultimate** beat.
-- **Final scene (locked — 2026-09-16):** Faustina's reveal — [[01-22 Faustina's Mask Off]] / [[01-25 Book I Coda — First Succubus]] (to be merged).
-- **Open:** whether the request comes before or after [[01-24 The Crown of Thorns]].
+- ~~**Open:** whether the request comes before or after [[01-24 The Crown of Thorns]].~~ **Locked 2026-09-16:** crown of thorns → magic request → Faustina reveal **FINAL** (no longer OPEN relative to the crown).
+- **Order (locked — 2026-09-16):** [[01-24 The Crown of Thorns]] → Constantine asks Lucius to teach him magic ([[Book I Outline]] ch. 65) → Faustina's reveal — [[01-22 Faustina's Mask Off]] / [[01-25 Book I Coda — First Succubus]] (to be merged) as the **final scene**.
 
 
 Related: [[Overview]] · [[Book II]] · [[Books 3-4]] · [[Endgame]] · [[Book I Contact]] · [[Book I — Structure Draft]] · [[TODO]]

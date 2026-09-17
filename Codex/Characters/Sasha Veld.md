@@ -109,8 +109,8 @@ Chainmail-making machine using an **electric spot welder**; waterwheel-powered; 
 - **Trigger (locked — 2026-09-16):** her fury at [[Saxton Hale]]'s near-dismemberment by the replacement assassin is what makes her start building the cruise missiles (the V-1 analogues).
 - Weapons are **catharsis** when she or people she cares about are genuinely threatened; she builds spectacular destructive power. Everyday frustration is milder (dojo/VR).
 - **She was never going to launch** without approval. Her rage-built **pulse-detonation-engine V-1 analogue** (remote video + control) becomes the scalpel Jack flies. **Warhead:** lead-weighted razor-wire mesh. *(Supersedes "drone pre-empts unauthorized Sasha launch.")*
-- **Ram's Horn** (plural **Ram's Horns**; ~~Horn of Jacob~~ renamed 2026-09-16): sideways self-propelled bunker-buster inversion; **wire-guided (MCLOS)**. Name = battering-ram replacement + nod to Joshua's rams' horns at Jericho (Joshua 6), not Jacob. Prototype **after** Jericho. Engineering vehicles with dozer blades build the capital **mole** in hours.
-- First locally produced armoured vehicles: high-pressure **water cannons** / **flamethrowers** for the mercy battle.
+- **Ram's Horn** (plural **Ram's Horns**; ~~Horn of Jacob~~ renamed 2026-09-16): sideways self-propelled bunker-buster inversion; **wire-guided (MCLOS)**. Name = battering-ram replacement + nod to Joshua's rams' horns at Jericho (Joshua 6), not Jacob. Prototype **after** Jericho. Engineering vehicles with dozer blades build the capital **mole** in hours. Powertrain and Hobart-style attachments: [[Engineering Vehicle Powertrain]] (locked 2026-09-16).
+- First locally produced armoured vehicles: high-pressure **water cannons** / **flamethrowers** for the mercy battle (disk pumps and traction on [[Engineering Vehicle Powertrain]]).
 - At Jericho: poisoned arrow from the treeline; [[Vespera]] warns; she **deflects with the "bollocks" dagger**; assassin escapes.
 
 Future reversal: the grave military threat neighbouring nations must not provoke is the **empress**, not the emperor.

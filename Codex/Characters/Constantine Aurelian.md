@@ -237,16 +237,16 @@ Source: [[Book I — Structure Draft]] §8 / §10 / §16.
 - Commands **[[Lucius Aurelian]]'s personal legion** in the mercy battle: full-body steel plate (transparent visors), basalt-fibre-reinforced plywood shields with transparent eye windows.
 - **Kit from [[Sasha Veld]]:** minimap in visor (AI-assisted awareness); armour she personally forged; sword and halberd she trained him with; mostly uses the **billhook to capture men and pull shields down**.
 - **Jack's "shoot the baby" lesson** (pre-ultimatum planning): he sees the logic, and **hates that it is correct**.
-- **Last beat:** Near the end of Book I (penultimate beat; the final scene is Faustina's reveal), he asks Lucius to **teach him magic**. **Open:** whether the request comes before or after [[01-24 The Crown of Thorns]].
+- **Last beat (locked — 2026-09-16):** Near the end of Book I (penultimate beat; the final scene is Faustina's reveal), he asks Lucius to **teach him magic**. ~~**Open:** whether the request comes before or after [[01-24 The Crown of Thorns]].~~ **Locked 2026-09-16:** after [[01-24 The Crown of Thorns]] → magic request → Faustina reveal **FINAL** ([[Book I Outline]] ch. 65).
 
 ### Movement One POV (pointer)
 Constantine POV from the room assassination attempt through the rescue; interludes and Heaven/colonist flashback rules on [[Book I Contact#Movement One POV structure (locked — 2026-09-16)|Book I Contact § Movement One POV]].
 
-## Book I closer (locked — 2026-09-11; end-order RULED — 2026-09-16)
+## Book I closer (locked — 2026-09-11; end-order RULED — 2026-09-16; crown→request locked — 2026-09-16)
 
 Moved to scene → [[01-21 Book I Closer — Abdication]]
 
-End-of-Book-I order after abdication (RULED): Lucius’s anti-slavery declaration (placement confirmed elsewhere) → **proposal → acceptance → Faustina tears exit** → [[01-24 The Crown of Thorns]] → Faustina’s reveal. He is not in Faustina’s chambers for the mask-off.
+End-of-Book-I order after abdication (RULED; crown→request locked 2026-09-16): Lucius’s anti-slavery declaration (placement confirmed elsewhere) → **proposal → acceptance → Faustina tears exit** → [[01-24 The Crown of Thorns]] → Constantine asks Lucius to teach him magic → Faustina’s reveal **FINAL**. He is not in Faustina’s chambers for the mask-off.
 
 ## Conversion (locked — 2026-09-06; timing/engagement RULED — 2026-09-16)
 
@@ -254,7 +254,7 @@ He **does convert** — **late in Book I** (RULED 2026-09-16). Supersedes any ea
 
 The path is not a sudden altar call. He sees what the colonists can build, they save his life and [[Ruth the Maid]], they restore him, and they make it possible to reform the Capital State and reunify the successor states after millennia of pointless war. He is already the kind of person Techno-Puritan endogamy is built to recruit: morally serious, already reading Scripture, then shown a working civilization whose *why* matches the tracts. Full rule: [[Techno-Puritanism]] §5.4.
 
-**Engagement — RULED (2026-09-16):** At the very end of Book I he asks [[Sasha Veld]] to marry him and she agrees. Order: **proposal → acceptance → Faustina leaves in tears → [[01-24 The Crown of Thorns]] → Faustina’s reveal** ([[01-22 Faustina's Mask Off]]). The engagement is the direct trigger for Faustina’s “blacksmith barbarian… supposed to be Empress” rant. After conversion the match is in-faith, not unequally yoked.
+**Engagement — RULED (2026-09-16):** At the very end of Book I he asks [[Sasha Veld]] to marry him and she agrees. Order: **proposal → acceptance → Faustina leaves in tears → [[01-24 The Crown of Thorns]] → Constantine asks Lucius to teach him magic → Faustina’s reveal FINAL** ([[01-22 Faustina's Mask Off]]). ~~OPEN relative to crown~~ **Locked 2026-09-16:** crown → magic request → Faustina reveal. The engagement is the direct trigger for Faustina’s “blacksmith barbarian… supposed to be Empress” rant. After conversion the match is in-faith, not unequally yoked.
 
 - **Wedding:** presumably after Book I — **TO CONFIRM**. Do not lock a Book I wedding.
 - **Open:** is the conversion *public* before the abdication? (A Christian heir taking the throne is the ancestor’s civil-war trigger.)

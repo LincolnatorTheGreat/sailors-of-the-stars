@@ -60,6 +60,7 @@ it locked, move the row to [[Name Roster]], delete it here.
 | Head nurse (Society meeting POV; connects Empress library visit to the planted book) | [[Ruth the Maid]] · [[Aurelian Secret Society]] · [[Book I — Structure Draft]] §22 — **unnamed; do not invent** |
 | Previous Christian empress (left the hidden Scripture copy Faustina found in her chambers) | [[Faustina Aurelian]] § Planted-copy provenance — **which empress OPEN**; do not invent; do not lock as Caesar's wife without a further lock |
 | **The nameless girl** (Kyouka × Felix) | [[Book II]] §5 — she is named *on the page* at the adoption. That naming is the beat. Do not name her in the bible first. |
+| Mercenary POV at the battle before the capital's walls | [[Book I Outline]] ch. 61 — **unnamed; do not invent** |
 
 ## Open place, polity and vessel names
 

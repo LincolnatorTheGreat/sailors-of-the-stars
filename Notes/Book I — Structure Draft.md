@@ -633,7 +633,7 @@ Consequences (PROPOSED unless noted):
 | **S4: the demonstration** | **Slide rules**; wargaming; **the mail machine**; Newton deepens | **Phase 3 (defensive)**: legions summoned → **Jericho** (the arrow) → houses withhold → mercenaries bought; **Ram's Horn prototype** (after Jericho) → **KKV derivation** | Sasha's fury; mutual attraction; Lucius's slaves become slaves in name only |
 | **S5: the defensive war → the hinge** | — | Mercenaries destroyed (thermobaric clusters); proud houses spared (baggage-train strikes, leaflets, **the mercy battle**); captives | Constantine's command; the chain shirt → quiet freeing; conversion (late) |
 | **Hinge: the terror ladder** | **Terror ladder**; the next morning | Ends the defensive phase; the offensive begins | — |
-| **S6: the offensive and the capital** | — | Horn production and engineering vehicles (prerequisites) → the march → **drone** → mole → Ram's Horn → ultimatum → Jack's lesson → barred gates → Felix → praetorians | Abdication → Lucius's declaration → proposal → execution → mask-off → the request to learn magic (final order still open, §16) |
+| **S6: the offensive and the capital** | — | Horn production and engineering vehicles (prerequisites) → the march → **drone** → mole → Ram's Horn → ultimatum → Jack's lesson → barred gates → Felix → praetorians | Abdication → Lucius's declaration → proposal → crown of thorns → magic request → Faustina reveal FINAL (locked 2026-09-16; §16) |
 
 **The mail machine (LOCKED 2026-09-16).**
 - Sasha's design breaks the normal economics of chainmail: a **chainmail-making machine using an electric spot welder**.
@@ -709,9 +709,9 @@ Consequences (PROPOSED unless noted):
 - **Bookend.** The book opens with a tutor fleeing from the boy's gift and ends with the boy asking for the teacher he was denied at the palace gate. *(Adjusted: the request is penultimate; Faustina's reveal closes the book.)*
 - **The ban.** Felix's coerced ban on magic dies with the abdication, and the fear begins to turn.
 - **Lucius's "ideal, worthy pupil" payoff.**
-- ~~**Must resolve: the order of the final scenes.**~~ **Resolved 2026-09-16:** request first, then Faustina's reveal as final scene. [[Book I Coda]] / [[01-25 Book I Coda — First Succubus]] close the book (merge with [[01-22 Faustina's Mask Off]] pending).
+- ~~**Must resolve: the order of the final scenes.**~~ **Resolved 2026-09-16:** request first, then Faustina's reveal as final scene. **Crown position locked 2026-09-16:** after the crown of thorns, immediately before the final scene. [[Book I Coda]] / [[01-25 Book I Coda — First Succubus]] close the book (merge with [[01-22 Faustina's Mask Off]] pending).
 
-**RULED (2026-09-16):** request to learn magic, then Faustina's reveal as the final scene. Position of the request relative to the crown of thorns: OPEN.
+~~**RULED (2026-09-16):** request to learn magic, then Faustina's reveal as the final scene. Position of the request relative to the crown of thorns: OPEN.~~ **Locked 2026-09-16:** crown of thorns → magic request → Faustina reveal **FINAL** (no longer OPEN relative to the crown; see [[Book I Outline]] ch. 64–66).
 
 ## 17. Confirmed assumptions (2026-09-16)
 
@@ -729,7 +729,7 @@ Lincoln confirmed "the other suppositions." Recorded as confirmed:
 
 ## 18. What to define next (priority order)
 
-1. **Final-scene order** (§16).
+1. ~~**Final-scene order** (§16).~~ **Resolved 2026-09-16:** crown → magic request → Faustina reveal FINAL.
 2. ~~POV plan~~ Decided: rotating viewpoints, Constantine central. **Next: per-scene POV assignment** for Movement One.
 3. **Movement One chapter breakdown.** Everything from the tutor to Heaven is blocked but has no scene files; assign POVs and chapter breaks.
 4. **Flashback content:**

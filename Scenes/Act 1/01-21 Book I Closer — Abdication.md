@@ -6,7 +6,7 @@ act: 1
 chapter: 1
 status: idea
 pov: "[[Felix Aurelian]]"
-synopsis: "Spymaster overthrown; Felix abdicates. Conversion already late Book I. After this movement: proposal→acceptance→Faustina tears→Crown of Thorns ⇄ magic request (OPEN relative)→mask-off FINAL (RULED)."
+synopsis: "Spymaster overthrown; Felix abdicates. Conversion already late Book I. After this movement: proposal→acceptance→Faustina tears→Crown of Thorns → magic request → mask-off FINAL (locked 2026-09-16: crown→request→reveal)."
 characters:
   - "[[Constantine Aurelian]]"
   - "[[Felix Aurelian]]"
@@ -26,9 +26,9 @@ wordcount: 219
 
 Spymaster overthrown. [[Felix Aurelian]] abdicates to him. Constantine has already converted **late in Book I** (RULED). [[Sasha Veld]] is visible enough as his match that Faustina will name her as the thief of the title — but the **proposal/acceptance** that triggers the tears-and-mask-off sequence comes **after** abdication (and after Lucius’s anti-slavery declaration, confirmed elsewhere), not inside this scene’s core denouncement. He is not in Faustina's chambers for the mask-off. He leaves Book I believing his mother lost a throne and a marriage, not that she was the trap.
 
-### End-of-book order — RULED (2026-09-16)
+### End-of-book order — RULED (2026-09-16; crown→request locked — 2026-09-16)
 
-**proposal → acceptance → Faustina leaves in tears → [[01-24 The Crown of Thorns]] ⇄ Constantine asks Lucius to teach him magic (OPEN: before or after the crown) → Faustina’s reveal (FINAL SCENE)** ([[01-22 Faustina's Mask Off]] / [[01-25 Book I Coda — First Succubus]], to be merged). Wedding itself **TO CONFIRM** (presumably after Book I). **Open:** whether the conversion is public before the abdication. **Open:** request vs crown of thorns.
+**proposal → acceptance → Faustina leaves in tears → [[01-24 The Crown of Thorns]] → Constantine asks Lucius to teach him magic → Faustina’s reveal (FINAL SCENE)** ([[01-22 Faustina's Mask Off]] / [[01-25 Book I Coda — First Succubus]], to be merged). ~~⇄ OPEN: before or after the crown~~ / ~~**Open:** request vs crown of thorns.~~ **Locked 2026-09-16:** crown → magic request → Faustina reveal **FINAL**. Wedding itself **TO CONFIRM** (presumably after Book I). **Open:** whether the conversion is public before the abdication.
 
 
 ### Ultimatum context (locked — 2026-09-16)

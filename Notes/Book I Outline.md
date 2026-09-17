@@ -15,10 +15,12 @@ tags:
 A clean chapter list that restructures the overloaded parts of [[Book I — Structure Draft]]. That draft stays as the record of rulings; this page is for drafting from.
 
 **Legend**
-- **POV** is in brackets; `?` means not yet decided. Where Batch 6 (2026-09-16) locked a POV, the bracket is filled and marked locked — keep true `?` only where still open.
+- **POV** is in brackets; `?` means not yet decided.
 - **✱** = a scene file already exists.
 - **⇄** = a placement or merge proposed in the restructure and **approved by Lincoln on 2026-09-16**, so now locked. Everything else follows earlier locked canon.
-- **Months** are approximate (not locked) (Constantine is 16–17 at the start and ~19 at the end, so about 30 months in all).
+- **Months** are approximate (not locked)
+- **Recurring minor POV:** one unnamed local smith narrates ch. 32, 33, 44 and 52 (locked 2026-09-16).
+- **POV rule (locked 2026-09-16):** math segments use **Constantine's** POV wherever possible; he is the mathematical genius. (Constantine is 16–17 at the start and ~19 at the end, so about 30 months in all).
 
 ---
 
@@ -27,21 +29,20 @@ A clean chapter list that restructures the overloaded parts of [[Book I — Stru
 These chains force the order of the middle of the book. Their order is locked; only their spacing is proposed.
 
 1. **The metal chain.**
-   1. **Blast furnaces and puddling furnaces** (cheap bulk steel) — before metrology (locked 2026-09-16).
-   2. Metrology.
-   3. Months of work with the smiths.
-   4. Circuits.
-   5. **The mail machine** (with the blueprint machine).
-   6. Cheap civilian mail on sale.
-   7. **The chain shirt**, and that evening **the slave foils the killer**.
-   8. **Saxton's trap** and **Cloudrunner's wound**.
-   9. **Sasha's fury** and the **V-1 builds**.
-   10. **The drone**, on the march to the capital.
+   1. Metrology.
+   2. Months of work with the smiths.
+   3. Circuits.
+   4. **The mail machine** (with the blueprint machine).
+   5. Cheap civilian mail on sale.
+   6. **The chain shirt**, and that evening **the slave foils the killer**.
+   7. **Saxton's trap** and **Cloudrunner's wound**.
+   8. **Sasha's fury** and the **V-1 builds**.
+   9. **The drone**, on the march to the capital.
 2. **The legion chain.** Legions summoned → **Jericho** (with the arrow) → the houses withhold → mercenaries bought.
    - **The Ram's Horn prototype** comes after Jericho, and gives Lucius the **KKV**.
    - Mercenaries destroyed and **the mercy battle** follow.
    - **The terror ladder** is the hinge, and **the offensive** follows it.
-3. **The teaching chain.** Press and tables → **blast/puddling (bulk steel)** → metrology → circuits and telegraph → relay → photography and microdot → slide rules → KKV → terror ladder. Kepler and Newton run alongside from Season 3.
+3. **The teaching chain.** Press and tables → metrology → circuits and telegraph → relay → photography and microdot → slide rules → KKV → terror ladder. Kepler and Newton run alongside from Season 3.
 4. **The Faustina chain.** The maid's interrogation (Movement One) → **the Bible drop** → print shops set up (months pass) → **the pamphlet reveal** to the spymaster.
 5. **The slavery chain.** Control groups → salaries ("slaves in name only") → **the chain shirt** → quiet freeing → **the public declaration** at the end.
 
@@ -75,7 +76,7 @@ Unchanged from the locked chapter list (Structure Draft §22), plus one proposed
 20. Heaven [Ruth]
 21. ⇄ **Helen explains the defibrillator.** Constantine connects it to the lightning spell privately. This must come before the bolt; orbit is the natural place. [Constantine]
 22. Marcus's story (the VR colosseum; the caravan) → the ship question [Constantine / away-team interludes]
-23. Rebecca's offer → on to the manor ✱01-06
+23. Rebecca's offer → on to the manor ✱01-06 [Ruth] (POV locked 2026-09-16)
 
 *⇄ Merge option:* chapters 13 and 15 can be one interleaved court chapter if Movement One runs long.
 
@@ -85,69 +86,87 @@ Unchanged from the locked chapter list (Structure Draft §22), plus one proposed
 
 ### Season 1: Arrival (months 1–3)
 
-24. **The door.** "The most worthy student… in learning magic"; Marcus hears "the mysteries"; "I nearly attacked the guards" [? ⇄ Marcus]
-25. **Maps as rent;** mission architecture, stopping short of the drive [Lucius?]
+24. **The door.** "The most worthy student… in learning magic"; Marcus hears "the mysteries"; "I nearly attacked the guards" [Marcus] (POV locked 2026-09-16: shows the mistranslation)
+25. **Maps as rent;** mission architecture, stopping short of the drive [Lucius] (POV locked 2026-09-16; Constantine repeatedly confirms the unbelievable claims with his own commentary)
 26. **Lucius interrogates Ruth** → the Society is revealed. Ruth admits she meant to take the book quietly and was a day too late. [Lucius] (POV locked 2026-09-16)
-27. **The mistranslation weeks → the bolt.** Rifle demos, Marcus's denial, the training yard, Constantine's silence ✱01-12 ⇄ merged with ✱01-13 and ✱01-14 (same night, the Satan line) [Marcus?]
-28. **The Later Sitting → Two Catches → first *Astrassil*** (drive clue 2) ✱01-15 ✱01-10 ✱01-09 ⇄ one chapter in two sittings [Lucius?]
+27. **The bolt, then the later sitting** [Lucius] (POV and structure locked 2026-09-16) ✱01-12 ✱01-13 ✱01-14 ✱01-15
+    - **Scene 1, the yard.** The mistranslation weeks and rifle demos lead into the argument.
+      - Lucius **already knows** the colonists consider mystic belief dangerous.
+      - Marcus gives that as his reason **not to believe in magic**, which is what prompts the demonstration.
+      - The lightning bolt follows. **In the same scene** come the Satan line, Marcus's self-correction, and the brief Basilisk explanation. This supersedes "same night" as a separate scene.
+      - Constantine stays silent about being able to cast.
+    - **Scene 2, the later theology discussion** (after both have slept on it).
+      - Lucius gives Marcus the **rundown on the types of local magic** (the locked folklore beat, with the legion-slaughter/courtesan hypothesis and the infanticide argument).
+      - Then **Marcus** explains **the inevitable God** (confirmed 2026-09-16).
+28. **Two Catches, then first *Astrassil*** ✱01-10 ✱01-09 [Marcus → Lucius] (POV locked 2026-09-16)
+    - **[Marcus]** The full man-becomes-God argument with its two catches; Lucius laughs at the presumption and does not kneel.
+    - **[Lucius]** Then Lucius's first ascent: Brünnhild, Richter, Aelindoriel (the "minor god"); the plate on stilts (drive clue 2).
 29. **Court:** the household spy's report; edicts in Felix's name; **Lucius's runaround begins** [Spymaster]
-30. **The press and the tables;** the secret Scripture handed to the Society [Marcus?] ⇄ Ruth receives her own copy (proposed)
-31. **Weeks later: the local noble** brings the pierced armour and becomes the first ally [Lucius?]
-32. **Blast furnaces and puddling furnaces** — Sasha helps the local smiths build them for **cheap bulk steel** (locked 2026-09-16). Before metrology. [⇄ a local smith]
+30. **The press and the tables;** the secret Scripture handed to the Society; Ruth receives her own copy [Ruth] (POV locked 2026-09-16)
+31. **Weeks later: the local noble** brings the pierced armour and becomes the first ally [Constantine] (POV locked 2026-09-16)
+32. **Furnaces** (own chapter, locked 2026-09-16): Sasha helps the local smiths build **blast furnaces** and **puddling furnaces** for **cheap bulk steel** [the same local smith as ch. 33] (POV locked 2026-09-16)
 
 ### Season 2: Tooling up (months 4–9)
 
-33. **Metrology and bins;** Sasha begins training the smiths ✱01-11 [Sasha? ⇄ a smith]
+33. **Metrology and bins** ✱01-11 [a local smith (unnamed)] (POV locked 2026-09-16): Sasha begins training the smiths in precision measurement (surface plates; the interchangeable-parts bins).
 34. ⇄ **Saxton's first visit:** bear hugs, samples, the frying-pan sparring match with Sasha, riding lessons begin; ⇄ Bucephalus arrives as a foal [Constantine]
-35. **Circuits and the telegraph (Morse)** ⇄ with the heliograph; Lucius sees letters crossing a continent; **Constantine immediately compares Morse/telegraph to Polybius squares** (locked 2026-09-16) [Lucius?]
+35. **Circuits, the telegraph (Morse) and the heliograph** (heliograph placement locked 2026-09-16); Lucius sees letters crossing a continent [Constantine] (POV locked 2026-09-16; Constantine immediately compares it to **Polybius squares**)
 36. ⇄ **The legion forms:** CAD plate, officer drills, **wargaming begins**. Constantine takes on active command training, moved earlier to give him agency. [Constantine]
-37. **The slavery track opens:** control groups; Marcus and Lucius argue; Lucius's growing burden → **salaries**. POV: **the chain-shirt man** (same slave who later buys the shirt) (locked 2026-09-16) [⇄ the chain-shirt man]
-38. ⇄ **Interlude:** Cloudrunner's first escape [Saxton or Cloudrunner]
+    - **Jack is the mentor in soldier-training sections (locked 2026-09-16).** They detail new gear designs drawn from his experience: **pack harnesses, rations, cookware**.
+37. **The slavery track opens:** control groups; Marcus and Lucius argue; Lucius's growing burden → **salaries** [one of Lucius's slaves (unnamed) — **the same man who later buys the chain shirt** (ch. 46)] (POV locked 2026-09-16)
+38. ⇄ **Interlude:** Cloudrunner's first escape [Saxton] (POV locked 2026-09-16)
 
 ### Season 3: The knife (months 10–15)
 
-39. **The relay computer** recreates the tables; **Kepler and Newton begin** [Lucius?]
-40. **Phase 2 begins:** villagers found in pieces; ⇄ **Helen's optimism crack** at the bodies [Helen? ⇄ Constantine]
+39. **The relay computer** recreates the tables; **Kepler and Newton begin** [Constantine] (POV locked 2026-09-16)
+40. **Phase 2 begins:** villagers found in pieces; **Helen's optimism crack** at the bodies [Constantine, watching Helen break] (POV locked 2026-09-16)
 41. **Attempts during talks with allies;** the glasses foil them ⇄ merged with **the poisoning** (charcoal, stomach pump) [Constantine]
-42. **Photography → microdot → fab** [Lucius?]
+42. **Photography → microdot → fab** [Lucius] (POV locked 2026-09-16)
 43. **Faustina: the Bible drop** → "I have a place to be" [Maid]
-44. **The mail machine and the blueprint machine:** "Now make one for your shop, too" [⇄ a smith]
-45. ⇄ **Interlude:** Cloudrunner, second failed capture; or a court beat [Saxton / Cloudrunner]
+44. **The mail machine and the blueprint machine:** "Now make one for your shop, too" [the same local smith as ch. 32–33] (POV locked 2026-09-16)
+45. ⇄ **Interlude:** Cloudrunner, second failed capture [Saxton] (POV locked 2026-09-16)
 
 ### Season 4: The chain shirt (months 16–20)
 
 46. **The chain shirt.** That morning Lucius sees the man at work and his moral turn is complete; **that evening** the man foils the killer on his way home [Lucius → ⇄ the man]
-47. **Lucius begins freeing his slaves quietly;** Constantine's moral pushback, now voiced [Constantine?]
-48. **Saxton's trap:** the saw; Cloudrunner caught and released; the rescue; Cloudrunner wounded, the killer wounded; Saxton nurses the wyvern [Saxton ⇄ with a Cloudrunner interlude]
-49. **Sasha's fury** → she starts building the V-1s. POV note: **[[Jack Harlan]] watching** (locked 2026-09-16) [⇄ Jack watching]
+47. **Lucius begins freeing his slaves quietly;** Constantine's moral pushback, now voiced [the chain-shirt man] (POV locked 2026-09-16)
+48. **Saxton's trap:** the saw; Cloudrunner caught and released; the rescue; Cloudrunner wounded, the killer wounded; Saxton nurses the wyvern [Cloudrunner only] (POV locked 2026-09-16)
+49. **Sasha's fury** → she starts building the V-1s [Jack, watching her build] (POV locked 2026-09-16)
 50. **Court:** the spymaster's patience ends and he summons legions; **Faustina's pamphlet reveal** (the dead-man's switch) [Spymaster]
-51. **Slide rules;** Newton deepens; officers compute with them [Constantine?]
+51. **Slide rules;** Newton deepens; officers compute with them [Constantine] (per the math POV rule)
 
 ### Season 5: Jericho and the defensive war (months 21–26)
 
-52. **The Jericho demonstration:** neutral nobles; Sasha's laughter; the poisoned arrow deflected by the "bollocks" dagger; the houses withhold; the mercenaries are bought ✱01-16 [? ⇄ a neutral noble]
+52. **The Jericho demonstration:** neutral nobles; Sasha's laughter; the poisoned arrow deflected by the "bollocks" dagger; the houses withhold; the mercenaries are bought ✱01-16 [the local smith who built it] (POV locked 2026-09-16; **the same smith** as ch. 32, 33 and 44)
 53. **The Ram's Horn prototype:** relay guidance; the inert-kinetic remark → **the KKV** [Lucius]
-54. **Mercenaries destroyed:** artillery, thermobaric clusters, gunships on the march [? ⇄ Jack]
+54. **Mercenaries destroyed:** artillery, thermobaric clusters, gunships on the march [Constantine] (POV locked 2026-09-16)
 55. **The proud houses:** baggage-train strikes and leaflets → **the mercy battle** (radios, watches, water cannons and fire, plate armour, the billhook) → captives sent home [Constantine]
 56. **Constantine's conversion, late;** the attraction with Sasha becomes mutual [Constantine]
 
 ### The hinge (month ~26)
 
 57. **The terror ladder.** The virtual cinema; Lucius derives MAD from the relay guidance and Sasha's era labels; Constantine's deduction about the plate and pistons; Lucius flees ✱01-17 [Lucius / Constantine]
-58. **That night:** the yields, Jack's ground effects, Brünnhild, the PAL; the broken laugh → the next morning [Constantine?]
+58. **That night:** the yields, Jack's ground effects, Brünnhild, the PAL; the broken laugh → the next morning [Lucius] (POV locked 2026-09-16)
 
 ---
 
 ## Movement Three — Restoration (months 27–30)
 
-59. **Tooling for the offensive:** **Ram's Horn** production, engineering vehicles, **the march**. **Open:** engine type for the engineering vehicles (locked OPEN 2026-09-16) [?]
+59. **Tooling for the offensive:** Ram's Horn production, engineering vehicles **and their engine designs** (PDE-driven Tesla-turbine generators feeding AC traction motors — see [[Engineering Vehicle Powertrain]], locked 2026-09-16), **the march** [the smith] (POV locked 2026-09-16)
 60. **The drone:** the targeting window, the neutral-fear debate, the sign-off; Jack flies the V-1; the razor-wire mesh [Jack]
-61. **The siege:** the mole in hours; the Ram's Horn breach; Richter's megaphones; the evacuation offer; **Jack's "shoot the baby" lesson** (Constantine hates that it is correct) [Constantine]
-62. **The barred gates:** the edict in Felix's name; the denunciation (**gates still shut** — Felix + spymaster court POV); face-to-face worthy words after gates open; the praetorians; **the abdication** ✱01-21 [Felix ⇄ spymaster for court; then face-to-face]
-63. **Lucius's declaration → the proposal → acceptance → Faustina leaves in tears** [Constantine]
-64. **The crown of thorns** ✱01-24 [?]
-65. **Constantine asks Lucius to teach him magic** (locked: before the final scene). **Open:** whether this comes before or after 64, the crown of thorns.
-66. **FINAL SCENE — the mask-off** (Greek curses; the courtesan) ✱01-22 ✱01-25 ⇄ merged into one scene file (locked 2026-09-16)
+61. **The siege** (structure locked 2026-09-16)
+    - **The battle before the walls** [an unnamed mercenary POV]: the mercenary legions defending the capital meet **rocket-laid barbed wire** (Sasha's fire mission), **flails** (Crabs) and **flamethrowers**; flails and Bobbins open lanes through the wire.
+    - **Then** [Constantine]: the mole in hours; the Ram's Horn breach; Richter's megaphones; the evacuation offer; **Jack's "shoot the baby" lesson** (Constantine hates that it is correct).
+62. **The barred gates:** the edict in Felix's name; the denunciation; the praetorians; **the abdication** ✱01-21 [Felix and the spymaster] (POV locked 2026-09-16)
+    - **Timing (locked 2026-09-16):** the abdication happens **while the gates are still shut**.
+    - **Resolved (locked 2026-09-16): two moments.**
+      1. With the gates shut, Felix denounces the spymaster and abdicates in open court.
+      2. **After the gates open**, Felix tells Constantine **face to face** that he always knew he was worthy.
+    - This supersedes "in front of Constantine" in [[01-21 Book I Closer — Abdication]].
+63. **The gates open → Felix tells Constantine face to face he always knew he was worthy → Lucius's declaration → the proposal → acceptance → Faustina leaves in tears** [Constantine]
+64. **The crown of thorns** ✱01-24 [the spymaster] (POV locked 2026-09-16)
+65. **Constantine asks Lucius to teach him magic** (locked: **after** 64, the crown of thorns, and immediately before the final scene — 2026-09-16). [Constantine] (POV locked 2026-09-16)
+66. **FINAL SCENE — the mask-off** (Greek curses; the courtesan) ✱01-22 ✱01-25 ⇄ merged into one scene file (locked 2026-09-16) [omniscient / external camera] (POV locked 2026-09-16)
 
 ---
 
@@ -158,20 +177,19 @@ Unchanged from the locked chapter list (Structure Draft §22), plus one proposed
   - The chain shirt, Saxton's trap, Sasha's fury and the pamphlet reveal get their own season (4).
   - Jericho and the KKV move to Season 5, where the defensive war is.
 - **Wargaming and legion drills** move to Season 2, giving Constantine active command training long before the mercy battle.
-- **Consolidations (proposed):** the bolt triple (01-12/13/14) and the theology sittings (01-15/10/09) each become one chapter; the mask-off pair (01-22/25) becomes one.
+- **Consolidations (approved):** the bolt triple (01-12/13/14) plus the Later Sitting (01-15) become chapter 27; Two Catches plus first *Astrassil* (01-10/09) become chapter 28; the mask-off pair (01-22/25) becomes one.
 - **New proposed placements:**
-  - **Bulk steel (blast/puddling)** as its own Season 1 closer / tooling hinge (ch. 32; locked Batch 6 — 2026-09-16).
   - Helen's defibrillator explanation in orbit.
   - Saxton's first visit in Season 2.
   - Helen's optimism crack at the villagers' bodies.
   - Two short Cloudrunner interludes.
-- **Chapter count:** about 66 after Batch 6 insert of the bulk-steel chapter (ch. 32). Further trims are possible (chapters 13+15, 41, 58+57) to reach about 60.
+- **Chapter count:** 66, down from an effectively uncounted sprawl. Further trims are possible (chapters 13+15, 41, 57+58) to reach about 60.
 
 ## Decisions this page needs
 
-1. ~~Final-scene order~~ **Resolved 2026-09-16:** the request to learn magic, then Faustina's reveal as the final scene. Still open: whether the request comes before or after the crown of thorns.
+1. ~~Final-scene order~~ **Resolved 2026-09-16:** the request to learn magic, then Faustina's reveal as the final scene. Request placed after the crown of thorns (locked 2026-09-16).
 2. ~~Approve or reject each ⇄ placement~~ **Resolved 2026-09-16:** all approved.
-3. **Placeholder viewpoints** for remaining `?` chapters: **OPEN**. Batch 6 (2026-09-16) filled: ch. 32 local smith; ch. 37 chain-shirt man; ch. 49 Jack watching; ch. 62 Felix+spymaster court (gates shut) then face-to-face; Polybius comparison on ch. 35 (telegraph). Keep true `?` only where still open.
+3. ~~Placeholder viewpoints~~ **Resolved 2026-09-16:** every chapter has a POV.
+5. ~~How Felix's words reach Constantine~~ **Resolved 2026-09-16:** two moments (ch. 62–63).
+6. ~~Engine type~~ **Resolved 2026-09-16:** see [[Engineering Vehicle Powertrain]].
 4. ~~Society reveal POV~~ **Resolved 2026-09-16:** Lucius.
-5. ~~Bulk steel chapter~~ **Resolved 2026-09-16:** inserted as Season 1 ch. 32 after the local noble (blast + puddling); later chapters renumbered +1.
-6. **Engineering-vehicle engine type** (ch. 59): **OPEN**.
