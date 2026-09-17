@@ -4,7 +4,7 @@ title: Book I — Structure Draft
 aliases:
   - Book I Structure
 created: 2026-09-16
-modified: 2026-09-16
+modified: 2026-09-17
 tags:
   - sailors-of-the-stars/Book/I
   - sailors-of-the-stars/Flow/Outline
@@ -79,7 +79,7 @@ Slots marked **NEW** have locked blocking in [[Book I Contact]] or a sheet but n
 
 Days to weeks. Tight, fast, the book's hook.
 
-1. Tutor one: the proof, the martyr-geometer, door slam. → [[01-01 The Tutor's Proof]]
+1. Tutor one: the proof (non-Euclidean; [[Book I Contact]] § Tutor one), the martyr-geometer (**unnamed**), door slam. → [[01-01 The Tutor's Proof]]
 2. Tutor reports; spymaster names the dead emperor. → [[01-07 The Spymaster's Validation]]
 3. Faustina's walk; the book that was not there. **Locked Ch1 closer.** → [[01-03 The Planted Book]]
 4. **NEW** Tutor two; "if the math isn't wrong"; secondary sources; Ruth's smut tease.

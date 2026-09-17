@@ -12,7 +12,7 @@ characters:
 location: ""
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Spymaster's Validation - Notes.md
 created: 2026-09-12
-modified: 2026-09-16
+modified: 2026-09-17
 sourceNote: "[[Court Spymaster]]"
 wordcount: 198
 ---
@@ -25,7 +25,9 @@ Carelessly arrogant. Needs constant verification of power and competence. The su
 
 Keep the balance: competence shows in *outcomes* (bodies never found, an emperor dead with nothing proven, decades of undisturbed power). Flaws show in unforced errors of judgment and self-control (confessing to a tutor, sandbagging chess). If he starts making mistakes that threaten actual capability rather than discretion, he stops being frightening.
 
-The first tutor is never seen again. The replacement is briefed: stick to the plan or what happened to the last one happens to you. The spymaster funds rare books and confiscations so the second tutor can win a philosophical argument with money. It works until Constantine reads the primary source.
+The first tutor is never seen again. **Kill motive (locked — 2026-09-16):** in the report the tutor says he means to send the proof to a **colleague**. The spymaster does not care about math, but he kills the tutor before Constantine's genius can reach the world — plagiarise and the boy learns he was robbed (hence that he *is* a genius); credit someone and everyone asks *who*. This **refines** the body-threat lock ("no one will find the body if he tells the boy"): the threat was about telling the boy; the killing is about telling the world. Full ruling: [[Book I Contact#Why the first tutor is killed (locked — 2026-09-16)|Book I Contact § Why the first tutor is killed]].
+
+The replacement is briefed: stick to the plan or what happened to the last one happens to you. The spymaster funds rare books and confiscations so the second tutor can win a philosophical argument with money. It works until Constantine reads the primary source.
 
 ---
 

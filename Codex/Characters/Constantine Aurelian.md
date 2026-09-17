@@ -225,6 +225,7 @@ Constantine himself is not an open convert at story start.
 
 Moved to scene → [[01-01 The Tutor's Proof]]
 
+- **The proof (locked — 2026-09-16):** non-Euclidean geometry (independence of the parallel postulate), supported by the martyred Christian geometer's part-equals-whole argument about the infinite. Full ruling: [[Book I Contact#The proof (locked — 2026-09-16)|Book I Contact § The proof]]. Geometer **unnamed** — see [[Appendix A]].
 
 ## Book I — telegraph lesson (locked — 2026-09-16)
 

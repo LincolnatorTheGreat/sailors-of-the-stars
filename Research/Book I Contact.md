@@ -3,7 +3,7 @@ type: research
 title: Book I Contact
 researchType: worldbuilding
 created: 2026-09-12
-modified: 2026-09-16
+modified: 2026-09-17
 tags:
   - sailors-of-the-stars/Arc/Lucius_Realization
   - sailors-of-the-stars/Book/Endgame
@@ -37,6 +37,38 @@ After the forest ambush, bodies are **discovered by other parties** (not as a co
 Constantine tries to impress his math tutor with a proof that is recognizably more modern than the court's Euclid. He is an Euler-like genius stuffed in geometry treatises. The tutor is quietly terrified. The lesson introduces fictional historical geometers. When Constantine quotes a scholar who martyred himself for the cursed cross-prophet, the tutor scolds him: that man's arguments must be taken with the highest suspicion. The tutor leaves slamming the door.
 
 Cut to the sweating tutor reporting to an annoyed [[Court Spymaster]]: the boy *just broke Euclid*; the charade is nearing the end of being practical. The boy is the greatest mathematical genius of his generation. The spymaster: no one will find his body if he tells the boy. He hints that the last emperor had an unfortunate accident — **[[Dominicus Aurelian]]**, crowned for about a month, then murdered; [[Felix Aurelian]] took the throne. Wording on the page should name the heir-who-wore-the-crown, not invent a second dead monarch.
+
+#### The proof (locked — 2026-09-16)
+
+- **The proof that "broke Euclid"** is **non-Euclidean geometry**. Constantine shows that Euclid's **parallel postulate cannot be derived** from the other axioms, and that geometries in which it fails (curved like a sphere or a saddle, where a triangle's angles do not sum to two right angles) are **equally consistent**.
+- **Supporting argument:** the **part-equals-whole** argument. For infinite collections, a part can be matched one-to-one with the whole (e.g. all counting numbers with the even numbers), so Euclid's Common Notion 5, "the whole is greater than the part", fails for the infinite.
+  - This is the work of the **martyred Christian geometer** Constantine quotes, whose arguments the tutor warns "must be taken with the highest suspicion."
+  - The geometer's **name is OPEN**; do not invent. See [[Appendix A]].
+
+#### Why the first tutor is killed (locked — 2026-09-16)
+
+- In his report, the tutor tells the [[Court Spymaster]] he means to **send the proof to a colleague**, because it is so momentously important to mathematics.
+- The spymaster **does not care about "silly things" like math or geometry**, but he sees the danger. He has the tutor **killed before he can communicate Constantine's genius to anyone**.
+- His reasoning:
+  - **If the tutor plagiarises the proof** and is hailed as a genius, Constantine will realise he was robbed, and so, by proxy, that he *is* a genius.
+  - **If the tutor credits someone else**, everyone will ask *who*.
+- This **refines** the existing lock ("no one will find the body if he tells the boy"; the tutor is never seen again): the threat was about telling the boy, but the killing is about telling the world.
+
+#### Implications, proposed
+
+*Open / notes (not locked):*
+- Whether any copy or letter left the palace before the tutor died, and whether it resurfaces later (e.g. in a Scaevolana or Occidens academy).
+- Whether Constantine keeps his own notes, which Marcus could later read.
+- Whether [[Faustina Aurelian]] overhears the "colleague" line as well as "the boy broke Euclid."
+- **Historical grounding.**
+  - Saccheri nearly found non-Euclidean geometry in 1733 while trying to prove Euclid right; Gauss, Bolyai and Lobachevsky completed it in the 1820s–30s, using synthetic reasoning with no modern algebra required.
+  - Galileo noted the part-equals-whole paradox in 1638, and Cantor built set theory on it and linked the actual infinite to God.
+- **Theology.**
+  - Occidens's Neoplatonists hold geometric Forms to be eternal and necessary. Showing that Euclid's geometry is one consistent choice among several supports a **contingent creation**: a free Creator chose the rules.
+  - The martyr's actual infinite challenges the Aristotelian "potential infinity only."
+  - Together they set up the second tutor's fallback: *"if the math isn't wrong, are the Christians actually right?"*
+- **Magic.** Platonic magic depends on geometric forms; if geometry is not unique, neither may be magic. This is a possible route past Constantine's visualisation block in later books.
+- **Colonists.** Curved geometry is the foundation of general relativity, the subject of [[Marcus Hale]]'s textbook. Marcus learning that the boy independently opened that door is a candidate payoff.
 
 The first tutor is never seen again. A replacement arrives. Constantine concludes yet another teacher left because he was not worthy.
 

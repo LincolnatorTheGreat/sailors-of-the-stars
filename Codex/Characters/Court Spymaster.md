@@ -6,7 +6,7 @@ aliases:
   - Court Spymaster
   - the spymaster
 created: 2026-09-12
-modified: 2026-09-16
+modified: 2026-09-17
 tags:
   - sailors-of-the-stars/Book/I
   - sailors-of-the-stars/Canon/Locked
@@ -88,7 +88,7 @@ Moved to scene → [[01-07 The Spymaster's Validation]]
 
 ## Key Events (Locked Timeline)
 - **Pre-story:** Tutor suppression. Dominicus crowned ~one month, then murdered. Felix cooperative through demonstrated violence.
-- **Opening:** Tutor one reports Euclid broken; spymaster threatens and name-drops the last emperor. Tutor vanishes. Tutor two funded, then bolts after Scripture is quoted. Palace attempt. Road hunt.
+- **Opening:** Tutor one reports Euclid broken and means to send the proof to a **colleague**; spymaster threatens (body if he tells the boy) and name-drops the last emperor. Tutor killed before he can communicate Constantine's genius to the world (plagiarise → boy learns he is a genius; credit → everyone asks who) — **refines** the tell-the-boy threat; see [[Book I Contact#Why the first tutor is killed (locked — 2026-09-16)|Book I Contact § Why the first tutor is killed]]. Tutor vanishes. Tutor two funded, then bolts after Scripture is quoted. Palace attempt. Road hunt.
 - **After forest:** Assassin leader reports the abduction immediately; spymaster keeps Constantine publicly *missing*; weeks later a household spy at [[Lucius Aurelian]]’s manor reports the sky-people with Constantine (see [[Book I]] §3b–4).
 - **End of Book I (RULED — 2026-09-16):** Dies horribly in [[01-24 The Crown of Thorns]]. Supersedes “survives; court machinery broken by abdication without removing him personally.”
 

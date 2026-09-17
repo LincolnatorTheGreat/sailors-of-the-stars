@@ -14,7 +14,7 @@ characters:
 location: ""
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Tutor's Proof - Notes.md
 created: 2026-09-12
-modified: 2026-09-16
+modified: 2026-09-17
 sourceNote: "[[Constantine Aurelian]]"
 wordcount: 359
 ---
@@ -26,6 +26,7 @@ wordcount: 359
 Full blocking: [[Book I Contact]].
 
 - Euler-like genius. First tutor quietly terrified by a proof that breaks the court's Euclid. Christian-martyr geometer quoted; tutor slams the door.
+- **The proof (locked — 2026-09-16):** non-Euclidean (parallel postulate independence); part-equals-whole via the martyred Christian geometer (**unnamed**). Full ruling: [[Book I Contact#Tutor one — broke Euclid|Book I Contact § Tutor one]].
 - Tutor reports to the [[Court Spymaster]]: the boy broke Euclid; the charade is ending. Threat: no one will find the body; the last emperor had an accident ([[Dominicus Aurelian]], crowned ~one month).
 - First tutor vanishes. Replacement arrives. Constantine concludes the teacher left because he was unworthy.
 - [[Faustina Aurelian]] overhears, comforts him, walks him to the planted book. Reader must see a warm mother in this scene. He discards the thought that the book was never there.

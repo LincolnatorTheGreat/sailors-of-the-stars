@@ -3,7 +3,7 @@ type: research
 title: Appendix A
 researchType: worldbuilding
 created: 2026-09-12
-modified: 2026-09-16
+modified: 2026-09-17
 tags:
   - sailors-of-the-stars/Book/I
   - sailors-of-the-stars/Book/II
@@ -52,6 +52,7 @@ it locked, move the row to [[Name Roster]], delete it here.
 | ~~The albino wyvern (Saxton's running quarry)~~ | **Named [[Cloudrunner]]** (locked — 2026-09-16) — see [[Saxton Hale]] / [[Cloudrunner]]; off open list |
 | Historical Empress (Caesar Aurelian's wife) | [[Caesar Aurelian#The Empress (Unnamed — Open)\|Caesar Aurelian § The Empress]] (Unnamed — Open). *Distinct OPEN from "previous Christian empress" of Faustina's planted copy unless later locked as the same person.* |
 | Constantine's childhood tutors (Euclid tutor; Scripture/replacement tutor; tutor who witnessed the lightning cast — abstract only) | [[Constantine Aurelian]] § The Performance · [[Book I Contact]] § Still open · [[01-01 The Tutor's Proof]] — **do not invent** |
+| Martyred Christian geometer (part-equals-whole / actual infinite) | [[Book I Contact]] § Tutor one — **unnamed; do not invent** |
 | IX Legion legate (bibliophile; first Aurelian emperor; married the rabbi's red-headed daughter) | [[Aurelian Secret Society]] § The legate — **unnamed; do not invent** |
 | Christian legionary (photographic memory; wrote the Society's NT reconstruction from memory) | [[Aurelian Secret Society]] § Society text origin / The original manuscript — **unnamed; do not invent** |
 | Jewish camp follower / rabbi (carried the Tanakh; daughter married the legate) | [[Aurelian Secret Society]] § Society text origin — **unnamed; do not invent** |

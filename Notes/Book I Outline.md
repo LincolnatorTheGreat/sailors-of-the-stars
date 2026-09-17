@@ -2,7 +2,7 @@
 type: note
 title: Book I Outline
 created: 2026-09-16
-modified: 2026-09-16
+modified: 2026-09-17
 tags:
   - sailors-of-the-stars/Book/I
   - sailors-of-the-stars/Flow/Outline
@@ -54,7 +54,7 @@ These chains force the order of the middle of the book. Their order is locked; o
 
 Unchanged from the locked chapter list (Structure Draft §22), plus one proposed addition.
 
-1. Tutor one: the proof; the door slams [Constantine] ✱01-01
+1. Tutor one: the proof (non-Euclidean; [[Book I Contact]] § Tutor one); the door slams [Constantine] ✱01-01
 2. The spymaster's validation [Spymaster] ✱01-07
 3. Faustina's walk; the book that was not there [Constantine] ✱01-03
 4. Tutor two; secondary sources; Ruth's smut tease [Constantine]
