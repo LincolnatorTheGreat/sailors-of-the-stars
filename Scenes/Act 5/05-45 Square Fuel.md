@@ -6,7 +6,7 @@ act: 5
 chapter: 5
 status: idea
 pov: ""
-synopsis: "The five-minute air-shield on the morale-parade street is paid with the thrall network. Faustina is in that tank. She is still "alive" in the forgotte…"
+synopsis: "The five-minute air-shield on the morale-parade street is paid with the thrall network. Faustina is in that tank. She is still \"alive\" in the forgotte…"
 characters:
   - "[[Faustina Aurelian]]"
   - "[[Narcissah]]"
