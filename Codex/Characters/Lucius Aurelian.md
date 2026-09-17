@@ -123,7 +123,8 @@ Source: [[Book I — Structure Draft]] §13 / §14 / §16.
 
 - **Phase 1 runaround:** after Constantine arrives, the [[Court Spymaster]] demands his return under edicts in [[Felix Aurelian]]'s name. Lucius gives the **political runaround** while [[Sasha Veld]] trains smiths and tools up **Lucius's personal legion** (the legion Constantine later commands).
 - **Horn → KKV spark:** the **Horn of Jacob** prototype comes **after** Jericho. It shows Lucius that telegraph relays can guide a weapon accurately. **Refinement, not supersession,** of deriving KKV from Newton ([[Book I Contact]]): the Horn is the spark.
-- **Last beat:** Book I ends with Constantine finally asking Lucius to **teach him magic**. (Final-scene order vs Faustina mask-off still OPEN.) **Addendum (locked — 2026-09-16):** bookend with § At the door — the boy denied when Lucius was **ejected** at the palace gate now asks openly to be taught; Constantine's magic **block** (father's scream / Performance) begins to turn. See [[Constantine Aurelian#The block (locked — 2026-09-16)|Constantine § The block]].
+- **Last beat:** Book I ends with Constantine finally asking Lucius to **teach him magic**. (Final-scene order vs Faustina mask-off still OPEN.)
+- **The teaching problem (locked — 2026-09-16):** Platonic magic needs precise visualization of geometric solids; when Constantine tries, all he sees is his father screaming at him. See [[Constantine Aurelian#The block — his father's scream (locked — 2026-09-16)|Constantine Aurelian § The block]].
 
 ## The argument completed (locked — 2026-09-13; resolved — he does learn)
 
@@ -138,11 +139,11 @@ The paperclip-maximizer threat (see [[The Grandeur of Villainy]], its sequel [[T
 
 ## At the door (locked — 2026-09-16)
 
-**Open gate vs ejected.** When Lucius heard of Constantine's lightning cast, he came to tutor the boy and was **refused entry at the palace gate** — he nearly used war magic on the guards (see § Tutorship History / § Border war). That is the **ejected** beat.
+- When Constantine arrives at the manor, Lucius tells him at the door that he was **the most worthy student he could have imagined in learning magic**, and that he was **robbed of his tutelage**. This makes specific the manor-arrival sentence locked below (2026-09-13).
+- [[Marcus Hale]] hears this. The translation renders it as teaching Constantine **"the mysteries."** This is the first instance of the magic-as-metaphor mistranslation that leads to [[01-12 The Courtyard Bolt]].
+- Lucius tells Marcus **flatly** that he **nearly attacked the guards in rage** when he was **ejected from the palace** to keep him from tutoring the boy.
+- **Open:** § Tutorship History and § Border war say he was **refused entry at the palace gate**; Lincoln's wording here is **ejected from the palace**. Which is right, or were both true (admitted, then thrown out)? **Do not reconcile.**
 
-When Constantine arrives at the manor fleeing court, Lucius **opens the gate**. The manor-arrival sentence already locked below stands: he is the first to tell Constantine he was worthy of tutelage and that the spymaster had robbed him of it. True, and not enough alone — see [[Constantine Aurelian]] § Want.
-
-**Bookend:** Book I ends with Constantine asking Lucius to teach him magic (§ Last beat) — the pupil once denied at the palace door asking at an open one.
 
 ## First ally — the local noble (locked — 2026-09-16)
 

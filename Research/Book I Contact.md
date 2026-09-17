@@ -131,7 +131,7 @@ Source: [[Book I — Structure Draft]] §20.
 ### Sasha's VR-colosseum arrival (locked — 2026-09-16)
 Flashback **inside Marcus's telling** of how they came to this world.
 
-- **Courtyard bolt lead-up (locked — 2026-09-16):** Constantine's refusal/silence before Lucius casts — [[01-12 The Courtyard Bolt#Constantine's silence (locked — 2026-09-16)|01-12 § Constantine's silence]]; palace-gate ejection vs manor open gate — [[Lucius Aurelian#At the door (locked — 2026-09-16)|Lucius § At the door]].
+- **Courtyard bolt lead-up (locked — 2026-09-16):** a couple of weeks of "magic" mistranslated as metaphor (from the manor door on) → Lucius discovers Marcus disbelieves magic → Marcus calls it dangerous mysticism with no empirical effect → training yard, lightning bolt. Constantine stays silent about being able to cast (fear of failing). Detail: [[01-12 The Courtyard Bolt]].
 
 ## What the awe is of
 A sufficiently intelligent ancient man can understand a rifle. The revelation is **where the rifle came from**: mines, furnaces, gauges, schools, law, capital, millions of strangers who made parts of a thing they never saw assembled. The rifle is an unremarkable mass-produced object. That is the mind-breaking part.

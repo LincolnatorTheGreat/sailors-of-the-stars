@@ -32,6 +32,9 @@ The official heir of the last great emperor — the man who publicly converted t
 [[House Aurelian]] is that heir’s surviving line. They still hold the old capital. [[Constantine Aurelian]] is a **direct descendant** of the converted heir.
 
 ## Scripture (revised 2026-09-08)
+
+**Head nurse (locked — 2026-09-16):** the Society meeting with Ruth is told from the head nurse's POV (unnamed); she connects the planted book to an earlier report that the Empress went to the library just before Constantine arrived after his lesson. See [[Ruth the Maid]].
+
 The Society was **too careful to give Constantine Scripture** in that house. They knew what the court does to a prince with a Bible.
 
 [[Faustina Aurelian]] planted the book in the library and walked him to that section so he would be tempted to read. Motherly was the costume. **Provenance (locked — 2026-09-16):** she found a hidden copy in her own chambers left by a previous Christian empress (which empress OPEN) — see [[Faustina Aurelian#Planted-copy provenance (locked — 2026-09-16)|Faustina § Planted-copy provenance]].

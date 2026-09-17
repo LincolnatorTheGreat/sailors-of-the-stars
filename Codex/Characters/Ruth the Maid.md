@@ -56,7 +56,7 @@ She is the only person who told him he was worth something. That is why she did 
 
 **Society meeting** with Ruth is told from the **head nurse's POV** (unnamed; [[Appendix A]]): she connects the planted book to an earlier report that the Empress went to the library just before Constantine arrived after his lesson.
 
-**That night** Ruth debates taking the book and **puts it off until the next day**, while Constantine will be with his tutor. Events then overtake her (the escape). *Reconciles with* the older "refused to confiscate" lock: the postponement *is* her heart refusing — she cannot do it while he is awake and happy; when [[Lucius Aurelian]] interrogates her later, she admits she never could have. See [[Aurelian Secret Society]]; [[Book I — Structure Draft]] §22.
+**That night** Ruth debates taking the book and **puts it off until the next day**, while Constantine will be with his tutor. Events then overtake her (the escape). **Open (not confirmed):** the older lock says she *refused* to confiscate. The new blocking has her *postpone* and be overtaken by events. A proposed reconciliation (the postponement is her heart refusing, which she admits to Lucius later) has **not** been confirmed by Lincoln.
 
 ## Two incidents (locked — 2026-09-11)
 

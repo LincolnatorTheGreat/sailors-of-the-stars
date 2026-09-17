@@ -281,16 +281,18 @@ Constantine is the exception the court failed to finish smothering:
 - In Taillights, lightning restarts [[Ruth the Maid]]'s stopped heart (see [[Book I Contact]] § Ruth's pulse).
 - Later he learns a defibrillator is a controlled lightning-pulse generator and connects it to the spell's danger.
 - **Defibrillation shows no visible arc.** He does **not** recognise it as lightning until someone explains it later. The [[Book I Contact]] "no category" line stands as written.
-- At the manor he could demonstrate the spell and will not, because he refuses to be that careless again. **Visible silence beat** before Lucius casts: [[01-12 The Courtyard Bolt#Constantine's silence (locked — 2026-09-16)|01-12 § Constantine's silence]]. That is why [[Lucius Aurelian]] is the one who shows the crew. See also § The block.
+- At the manor he could demonstrate the spell and does not. He has already connected the defibrillator to the spell, and he **stays silent** about being able to cast because he fears being asked by Marcus to demonstrate and **failing through his own fear** (locked — 2026-09-16). That is why [[Lucius Aurelian]] is the one who shows the crew. See [[01-12 The Courtyard Bolt#Constantine's silence (locked — 2026-09-16)|01-12 § Constantine's silence]] and § The block.
 - Result: a trauma-fueled fear of miscasting dangerous magic. He must overcome it to become the great war mage he has the talent to be.
 
 **The tutor who saw the cast** stays unnamed and appears only in the abstract, inside Felix's berating. Do not invent a name (see [[Appendix A]]).
 
-## The block (locked — 2026-09-16)
+## The block — his father's scream (locked — 2026-09-16)
 
-His father's scream — the coerced berating after the lightning cast ([[01-05 The Performance]]) — is the wound that **blocks** him from casting dangerous magic at the manor. The ban is the formal shape; the scream is what he carries. Visible payoff: [[01-12 The Courtyard Bolt#Constantine's silence (locked — 2026-09-16)|01-12 § Constantine's silence]].
+- Platonic magic relies on **precise visualization of geometric solids** ([[Platonic_Mages]]).
+- When Constantine tries to do magic, **all he can see in his mind is his father screaming at him** ([[01-05 The Performance]]).
+- This is the problem **later**, when [[Lucius Aurelian]] tries to teach him, after Book I ends with Constantine asking to be taught.
+- How it resolves: **OPEN.** Do not invent.
 
-The ban dies with [[Felix Aurelian]]'s abdication; the fear begins to turn when Constantine finally asks [[Lucius Aurelian]] to teach him magic ([[Book I#The last beat (locked — 2026-09-16)|Book I § The last beat]]; [[Lucius Aurelian#At the door (locked — 2026-09-16)|Lucius § At the door]]).
 
 ## Pre-bat humiliation (locked — 2026-09-11)
 
