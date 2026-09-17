@@ -5,7 +5,7 @@ sequence: 12
 act: 1
 chapter: 1
 status: idea
-pov: ""
+pov: "[[Lucius Aurelian]]"
 synopsis: First colonial witness of working magic. Week one or two of sanctuary. Translation pile-up on the word magic. Rifles already demonstrated. Astrassil n…
 characters:
   - "[[Marcus Hale]]"

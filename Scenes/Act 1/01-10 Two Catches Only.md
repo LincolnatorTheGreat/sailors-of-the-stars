@@ -5,7 +5,7 @@ sequence: 15
 act: 1
 chapter: 1
 status: idea
-pov: ""
+pov: "[[Marcus Hale]]"
 synopsis: After the Later Sitting (Sanctuary Theology step 3; both men have slept on the bolt) — not the same sitting as the courtyard bolt. ~~Same sitting, after the courtyard bolt~~ superseded 2026-09-16. Marcus drives man-becomes-God and the arguments for it. Slavery and the full…
 characters:
   - "[[Lucius Aurelian]]"

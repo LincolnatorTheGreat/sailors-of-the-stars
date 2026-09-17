@@ -92,6 +92,8 @@ Book I body: nearly the full first book is the sanctuary period with [[Lucius Au
 
 ### 4a. Industry on the ground (do not stack with 4b/4c)
 
+- **Bulk steel (locked — 2026-09-16):** before the metrology lessons, Sasha helps the local smiths and demonstrates how to build **blast furnaces** and **puddling furnaces**, to make **cheap bulk steel**. Placement: **its own chapter in Season 1** ([[Book I Outline]] ch. 32; locked 2026-09-16).
+
 Sasha teaches local smiths **metrology before machines**: Whitworth three-plate scraping, surface plates as the foundation sentence, gauge blocks, micrometers. Scarce colonial machine-time makes measurement tools; local hands make the parts. The demonstration is **interchangeability of bins**, not two fitted parts. Any acceptable A from bin A mates with any acceptable B from bin B. GD&T so files and chisels can hold functional tolerances. This outsources pioneer capacity while the growth curve is still building. Detail: [[Sasha Veld]].
 
 ---
@@ -117,7 +119,7 @@ Sasha builds a handmade telegraph-relay computer after a short binary/CS primer.
 Full ordered list: [[Book I Contact#Teaching track — order (locked — 2026-09-16)|Book I Contact § Teaching track]]. Summary:
 
 - [[Marcus Hale]] introduces the Gutenberg press **early**; public mass-printed **log/trig tables**; **at the same time, in secret**, small-print **Scripture** (and [[The Martyrdom of Man]]) for the [[Aurelian Secret Society]] to distribute.
-- Telegraph/Morse after metrology; Kepler/Newton start **as soon as the math is understood** (alongside, not after); KKV trigger is the Ram's Horn prototype + kinetic-warhead remark.
+- **Blast/puddling (bulk steel)** before metrology ([[Book I Outline]] ch. 32); Telegraph/Morse after metrology; Kepler/Newton start **as soon as the math is understood** (alongside, not after); KKV trigger is the Ram's Horn prototype + kinetic-warhead remark.
 - Interleave; never stack. Do not treat PROPOSED season-layout notes as locked.
 
 Also: [[Lucius Aurelian]]'s public anti-slavery declaration at end of Book I (after abdication pressure from Felix's courage) — see [[Lucius Aurelian#Slavery arc — Book I (locked — 2026-09-16)|Lucius § Slavery arc]].

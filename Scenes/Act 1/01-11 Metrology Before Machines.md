@@ -16,6 +16,9 @@ modified: 2026-09-16
 sourceNote: "[[Sasha Veld]]"
 wordcount: 242
 ---
+> [!NOTE] POV (Batch 6 — 2026-09-16)
+> Unnamed local smith — leave frontmatter `pov` empty.
+
 
 > [!NOTE] Beat notes — moved here from [[Sasha Veld#Book I teaching (locked — 2026-09-07)|Sasha Veld § Book I teaching]] (locked — 2026-09-07)
 > This is locked canon, not prose. Draft the scene below the rule; keep

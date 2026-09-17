@@ -5,7 +5,7 @@ sequence: 21
 act: 1
 chapter: 1
 status: idea
-pov: ""
+pov: "[[Court Spymaster]]"
 synopsis: Constantine executes the Court Spymaster with a thermal-expansion crown of thorns. As he dies, the spymaster's own flashback to Kyouka's threat in his office surfaces, and his final, true accusation about her is dismissed as a condemned man's desperate lie.
 characters:
   - "[[Constantine Aurelian]]"

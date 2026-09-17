@@ -107,6 +107,11 @@ Current note is still thin beyond purpose, Ruth, and the 2026-09-11 dead-drop.
 ### 2.7 Holy magic vs colonial theology (OPEN — flag only)
 If faith-power is visible and graded, scientifically trained Christians on the ship will not treat it as flavor. Do not resolve in early chapters. Self-perception grading and paladin-fury substitution are locked on the sheets; metaphysics stay ambiguous. See [[Magic Systems]] and [[Book I Contact]].
 
+
+### 2.8 Engineering-vehicle engine type (OPEN — Batch 6 — 2026-09-16)
+
+- **Open:** engine type for the engineering vehicles on the offensive tooling chapter ([[Book I Outline]] ch. 59). Record only; do not invent.
+
 ### 2.8 Book I opening sequence — LOCKED (2026-09-11)
 Tutor siege, Euclid proof, Faustina-planted Scripture, two assassination incidents (palace wit / forest throat), Ruth pulse, Dominicus one-month reign. Do not collapse the two incidents. Full blocking: [[Book I Contact]].
 

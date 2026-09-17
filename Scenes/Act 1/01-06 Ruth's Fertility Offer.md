@@ -5,7 +5,7 @@ sequence: 9
 act: 1
 chapter: 1
 status: idea
-pov: ""
+pov: "[[Ruth the Maid]]"
 synopsis: Right after the Heaven misunderstanding clears, Rebecca learns Ruth's history and offers to extract and freeze her eggs against a future Ruth isn't ready to believe in.
 characters:
   - "[[Ruth the Maid]]"

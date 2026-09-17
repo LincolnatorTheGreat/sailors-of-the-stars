@@ -5,7 +5,7 @@ sequence: 13
 act: 1
 chapter: 1
 status: idea
-pov: ""
+pov: "[[Lucius Aurelian]]"
 synopsis: "Satan line, self-correction, basic Basilisk, spaceship-maintenance, empirical alibi kicked out. Body: Courtyard Bolt."
 characters:
 location: ""

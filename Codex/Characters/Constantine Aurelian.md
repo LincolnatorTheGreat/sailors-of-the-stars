@@ -53,7 +53,7 @@ To be worthy. Trauma: told he was unworthy as a child and believed it. Impostor 
 
 ### The mechanism, on his father's side
 
-*Locked — 2026-09-13.* the [[Court Spymaster]] ordered his tutors to call him inadequate, and separately forced [[Felix Aurelian]] himself, under threat of death, to personally berate him as a failure — the single most credible possible source for the lie, since a child has no framework for suspecting his own father is lying under duress. See [[Felix Aurelian#Want and Wound (locked — 2026-09-13)|Felix Aurelian § Want and Wound]]. **Resolved 2026-09-13: he does learn this, publicly, at the abdication** (see [[01-21 Book I Closer — Abdication#The public denouncement|01-21 Book I Closer — Abdication § The public denouncement]] — Felix declares the spymaster's crimes in open court and tells him directly he knew he was worthy all along. This means Book I ends with the relationship already repaired at the root; the two Endgame father-scenes are its continuation and deepening, not its origin.
+*Locked — 2026-09-13.* the [[Court Spymaster]] ordered his tutors to call him inadequate, and separately forced [[Felix Aurelian]] himself, under threat of death, to personally berate him as a failure — the single most credible possible source for the lie, since a child has no framework for suspecting his own father is lying under duress. See [[Felix Aurelian#Want and Wound (locked — 2026-09-13)|Felix Aurelian § Want and Wound]]. **Resolved 2026-09-13: he does learn this, publicly, at the abdication** (see [[01-21 Book I Closer — Abdication#The public denouncement|01-21 Book I Closer — Abdication § The public denouncement]] — Felix declares the spymaster's crimes in open court **while the city gates are still shut** (Constantine not yet present); **after the gates open**, he tells Constantine **face to face** that he knew he was worthy all along. *(Two moments — locked 2026-09-16; supersedes "in open court / publicly" as a single combined beat.)* This means Book I ends with the relationship already repaired at the root; the two Endgame father-scenes are its continuation and deepening, not its origin.
 
 The mechanism of the wound on page one: he notices a book that was not in the library yesterday and talks himself out of trusting his own correct perception.
 
@@ -225,6 +225,10 @@ Constantine himself is not an open convert at story start.
 
 Moved to scene → [[01-01 The Tutor's Proof]]
 
+
+## Book I — telegraph lesson (locked — 2026-09-16)
+
+- **Telegraph lesson (locked — 2026-09-16):** he immediately compares Morse/telegraph signalling to Polybius squares ([[Book I Outline]] ch. 35).
 
 ## Book I war — mercy battle kit and Jack's lesson (locked — 2026-09-16)
 

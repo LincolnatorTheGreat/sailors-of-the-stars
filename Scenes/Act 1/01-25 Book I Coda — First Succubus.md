@@ -17,6 +17,9 @@ modified: 2026-09-16
 sourceNote: "[[Kyouka]]"
 wordcount: 109
 ---
+> [!NOTE] POV (Batch 6 — 2026-09-16)
+> Omniscient / external camera — leave frontmatter `pov` empty.
+
 
 > [!NOTE] Beat notes — moved here from [[Kyouka#Book I coda (locked — 2026-09-11)|Kyouka § Book I coda]] (locked — 2026-09-11; end-order RULED 2026-09-16)
 > This is locked canon, not prose. Draft the scene below the rule; keep

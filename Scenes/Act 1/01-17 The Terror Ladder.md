@@ -19,6 +19,9 @@ modified: 2026-09-16
 sourceNote: "[[Lucius Aurelian]]"
 wordcount: 867
 ---
+> [!NOTE] POV (Batch 6 — 2026-09-16)
+> Both [[Lucius Aurelian]] and [[Constantine Aurelian]] — leave frontmatter `pov` empty; dual POV.
+
 
 > [!NOTE] Beat notes — moved here from [[Lucius Aurelian#Realization — Terror ladder (locked — 2026-09-07)|Lucius Aurelian § Realization]] — Terror ladder (locked — 2026-09-07)
 > This is locked canon, not prose. Draft the scene below the rule; keep

@@ -18,6 +18,9 @@ modified: 2026-09-16
 sourceNote: "[[Sasha Veld]]"
 wordcount: 293
 ---
+> [!NOTE] POV (Batch 6 — 2026-09-16)
+> Unnamed local smith — leave frontmatter `pov` empty.
+
 
 > [!NOTE] Beat notes — new material, locked 2026-09-12, from [[Sasha Veld]] § Current pride and blind spot
 > Placed after [[01-11 Metrology Before Machines]]: local smiths need to have already engaged with real precision metrology, and to have helped hand-build parts themselves, for the ending to land.

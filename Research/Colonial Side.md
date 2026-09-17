@@ -63,4 +63,12 @@ Local AR agents (when bandwidth is limited or for personal use):
 - [[Sasha Veld]]: **[[Vespera]]** — chuuni vampire bat with enormous floppy wizard hat, longer fangs, membranes connecting properly to body/arms like a real bat. Dramatic Megumin-like personality.
 - [[Helen Reed]]: **[[Montague Hargreaves]]** — white python in pith helmet and pince-nez, Victorian British naturalist/explorer personality.
 
+
+## Orbital logistics (locked — 2026-09-16)
+
+- **Down is easy.** The colonists can drop **re-entry pods of raw material and parts from orbit** relatively easily.
+- **Up is the bottleneck.** [[Brünnhild]]'s payload is the limit for **ascent** to orbit.
+- **Skyhooks.** Brünnhild's ascent payload increases **massively** once **cardioid rotovator skyhooks** are operational. She then needs only a **suborbital intercept** of the tether, not a full single-stage-to-orbit ascent.
+- **Open:** when the skyhooks become operational (which book).
+
 Related: [[World Bible]] · [[AI Roster]] · [[Techno-Puritanism]]

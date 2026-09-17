@@ -72,6 +72,8 @@ The pride beat is load-bearing. It is why a convert this competent was still unm
 
 Moved to scene → [[01-11 Metrology Before Machines]]
 
+- **Bulk steel (locked — 2026-09-16):** before the metrology lessons, Sasha helps the local smiths and demonstrates how to build **blast furnaces** and **puddling furnaces**, to make **cheap bulk steel**. Placement: **its own chapter in Season 1** ([[Book I Outline]] ch. 32; locked 2026-09-16).
+
 ## Current pride and blind spot (locked — 2026-09-12)
 The youth pride above (fame, hogging credit) is resolved — that is what the conversion cost her. What she has never had reason to examine is a different pride, active now: pride in engineering and craftsmanship first, strength and physique and traditional-weapons skill second. She hates playing politics and would rather win a problem through technological power or raw might than through subtlety. It is not the same flaw as the YouTube-era one; it is the temperament the humbled version of her still has. In modern weapons development she pushes for bigger effect ("more biggatons"); [[Jack Harlan]] is the one who correctly argues for sharper, smaller tools over bigger hammers, from practical military experience she does not have. She also reads local combat capability worse than he'd expect from her — except she actually understands *how the locals fight*, historically and technically, far better than Jack does; he underestimates her on that specifically because he assumes his modern-war experience generalizes downward, and it does not.
 
@@ -88,7 +90,7 @@ Source: [[Book I — Structure Draft]] §8 / §10 / §14.
 Modern CAD makes adjustable full-body plate that does not need to be bespoke. She gives local smiths the blueprints for each plate to hammer out. Payoff of [[01-11 Metrology Before Machines]].
 
 ### Industrial rule (clarified)
-Modern technology is not forbidden. The rule is that the *number of modern precision-manufactured parts is limited in scale*. Pipe fittings, precise nozzles, reactor catalysts into local chambers, and a few bushings for basalt-fibre drawing are valid.
+Modern technology is not forbidden. The rule is that the *number of modern precision-manufactured parts is limited in scale*. Pipe fittings, precise nozzles, reactor catalysts into local chambers, and a few bushings for basalt-fibre drawing are valid. The scarcity is precision fabrication capacity, not delivery — parts can be dropped from orbit easily (see [[Colonial Side]] § Orbital logistics).
 
 ### Watches
 Local, made by master smiths under her teaching and by Sasha herself; mechanical horology is one of her interests within precision-manufacturing history. A few springs in modern optimised spring alloys. **Massive future naval implications.** Officer radios + these watches are the more important C2 upgrade for Constantine's legion.

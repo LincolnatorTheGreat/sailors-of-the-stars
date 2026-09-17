@@ -5,7 +5,7 @@ sequence: 16
 act: 1
 chapter: 1
 status: idea
-pov: ""
+pov: "[[Lucius Aurelian]]"
 synopsis: After the laugh, not instead of it. First ascent is exhilarating in a general’s body — weight, the curve, the estate becoming a mark. Do not steal Con…
 characters:
   - "[[Lucius Aurelian]]"

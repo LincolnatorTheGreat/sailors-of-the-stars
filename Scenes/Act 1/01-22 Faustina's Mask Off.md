@@ -20,6 +20,9 @@ modified: 2026-09-16
 sourceNote: "[[Faustina Aurelian]]"
 wordcount: 308
 ---
+> [!NOTE] POV (Batch 6 — 2026-09-16)
+> Omniscient / external camera — leave frontmatter `pov` empty.
+
 
 > [!NOTE] Beat notes — moved here from [[Faustina Aurelian#Book I closer (locked — 2026-09-11)|Faustina Aurelian § Book I closer]] (locked — 2026-09-11; engagement trigger RULED 2026-09-16)
 > This is locked canon, not prose. Draft the scene below the rule; keep

@@ -78,6 +78,10 @@ Jack Harlan is the primary security officer and field trauma medic for the away 
 - **Endgame — the chair hunt (locked — 2026-09-10 / staging 2026-09-11):** He leads the special-forces team that carries [[Marcus Aurelian]] in to [[IIreduss|II'red'uss]] at the **water-tower hatch**, not a storm drain. Regional tracking only; Helen's trap is what pins the lich long enough. After a beat of genuine horror they shoot him on the infected hatch and damn the last-words bargain. Afterward: containment and disinfection. Full lines: [[IIreduss|II'red'uss]]. [[Richter]] is still the extract bird (suborbital SF body by then).
 
 
+## Book I — soldier training (locked — 2026-09-16)
+
+Jack is the **mentor figure in the soldier-training sections** for Lucius's legion. Those sections detail **new gear designs pulled from Jack's experience**: **pack harnesses, rations, cookware**. He is also the POV watching Sasha build the V-1s after Saxton's near-dismemberment ([[Book I Outline]] ch. 49).
+
 ## Book I war — drone and "shoot the baby" (locked — 2026-09-16)
 
 Source: [[Book I — Structure Draft]] §8.

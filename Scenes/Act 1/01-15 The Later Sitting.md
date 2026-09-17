@@ -5,7 +5,7 @@ sequence: 14
 act: 1
 chapter: 1
 status: idea
-pov: ""
+pov: "[[Lucius Aurelian]]"
 synopsis: A second conversation, after both men have slept on it. Not the catechism. Not the two-catch conceit yet.
 characters:
   - "[[Kyouka]]"

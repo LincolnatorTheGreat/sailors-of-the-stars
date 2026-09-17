@@ -90,6 +90,8 @@ Lucius saw through this and tried to interrupt it.
 
 ## Slavery arc — Book I (locked — 2026-09-16)
 
+- **POV (locked — 2026-09-16):** the chain-shirt man is also the POV of the chapter where the slavery debate opens and Lucius starts paying wages ([[Book I Outline]] ch. 37).
+
 1. **Burden.** Lucius comes to see his slaves more and more as a moral burden on himself, and lets them have freedom.
 2. **Slaves in name only.** He avoids the politically dangerous step of freeing them publicly. Instead he pays them a salary and lets them live essentially as free men. *(The control-group experiment effectively ends here.)*
 3. **The chain shirt.** He sees that one of his slaves has **bought a chain shirt and still comes to work in the morning**. That is when he fully accepts the moral argument and begins **freeing his slaves quietly**.
