@@ -149,7 +149,7 @@ By the square she and Constantine (and Daisy and Vespera) are beloved public fig
 - Smaller pieces include a celestial dagger (crescent moon + Milky Way) and a vulgar “bollocks” dagger with swordfighting-penises pattern and bulbous mushroom profile.
 
 ## Relationships
-- **[[Saxton Hale]]**: beats her barehanded; she is the better knife fighter; he is better at throwing knives and axes (locked — 2026-09-16).
+- **[[Saxton Hale]]**: beats her barehanded; she is the better knife fighter; he is better at throwing knives and axes (locked — 2026-09-16). Sword against his Australium frying pan, she wins, but he gives her a good sparring workout; manor onlookers are shocked (locked — 2026-09-16).
 - **[[Constantine Aurelian]]**: mentor → fiancée at Book I end after his late conversion (wedding TO CONFIRM). [[Daisy]] ships them.
 - **[[Vespera]]**: local AR agent; arrow overlay; the personality-surgery refusal.
 - Works closely with the rest of the [[Away Team]].

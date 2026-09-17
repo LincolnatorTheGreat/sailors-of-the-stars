@@ -16,7 +16,7 @@ gallery:
 - path: StoryLine/Sailors of the Stars/Images/Tetsuyama Kurenai.jpg
   caption: ""
 appearance: "Female oni; 6'3\"; tall muscular amazon build; dark red skin. Long dark hair usually in a practical warrior's knot (or loose off-duty). Sharp bright eyes — intense, observant. Practical armor or sturdy combat clothing; twin swords (katana and wakizashi). Expression usually neutral or mildly annoyed; genuine warmth for the princess or, later, Jack."
-distinguishingFeatures: One small sharp horn protruding from forehead — mark of high-status oni warriors; pointed oni horns visible, unhidden (pride and status); twin swords designed for tight quarters.
+distinguishingFeatures: One small sharp horn protruding from forehead — mark of high-status oni warriors; pointed oni horns visible, unhidden (pride and status); twin swords designed for tight quarters; Australium kanabo (gift from Saxton).
 quirks: "Calls Haruka \"my princess\" in public and \"you fool\" in private."
 personality: "A samurai at heart — honor, duty, personal loyalty. Socially direct to the point of bluntness; does not understand courtly indirection. Fiercely protective; capable of extreme violence without hesitation; calm in combat. Attached to etiquette; continuously exasperated by the princess's socially oblivious antics while protecting her unconditionally. Respects competence above rank."
 externalMotivation: "Protect the princess. Marriage terms: she must learn to place family before her duties as a samurai if she is ever to actually marry Jack — duty without a house is what she already has."
@@ -28,7 +28,7 @@ startingPoint: Full adult; enters with the princess in the second book as sworn 
 goal: Keep Haruka safe; after Empress assembly, also keep Haruka from the sister who now has a name — and live with clan shame as liturgy copied in covens.
 expectedChange: Romance with Jack builds through parallel missions; the wreck is the test. She must place family before samurai duty to marry; he must accept she is an oni samurai who cannot be coddled.
 created: 2026-09-12
-modified: 2026-09-15
+modified: 2026-09-16
 tags:
 - sailors-of-the-stars/Canon/Locked
 - sailors-of-the-stars/Canon/Open
@@ -57,6 +57,15 @@ The Tetsuyama general who was [[Inari Tamamo]]'s first love — noble, loyal, al
 
 Kurenai inherits that as family memory, not as a peer of Tamamo. She does **not** tell the ancestor story after Jack's first magazine into the courtesan-druid. At that point the room has a courtesan who seduced Felix, not a name and not a kitsune. She assembles the truth only after the Empress arc culminates: the rescued nameless girl is kitsune and looks like Tamamo; that child came from the courtesan; [[Faustina Aurelian]]'s last monologue says the courtesan sired her miscarriages. That is when she says the ancestor's name out loud, shaking, to Haruka and the away team. Until then Haruka does not know she has that sister.
 
+
+## The Australium kanabo (locked — 2026-09-16)
+
+**The first attempt.** The first time [[Kyouka]] comes after [[Inari Haruka]], before the wreck and with Kyouka **unarmoured**, Kurenai's twin swords are useless against Kyouka's ki-reinforced skin. [[Saxton Hale]] rescues Haruka with a clanging Australium frying-pan upswing to Kyouka's deployed graft. Kurenai and Saxton flee with Haruka over his shoulder.
+
+**The gift.** Afterwards Saxton gives Kurenai an **Australium kanabo**. Its blunt force later transfers through [[Tullia]]'s 300 lb bulletproof plate, which was made for the wreck ([[Tullia#The plate (locked — 2026-09-09)|Tullia § The plate]]).
+
+See [[Saxton Hale#The first attempt (locked — 2026-09-16)|Saxton Hale § The first attempt]].
+
 ## The wreck (locked — 2026-09-09)
 
 Moved to scene → [[05-29 Kurenai and the Wreck]]
@@ -75,6 +84,7 @@ Hers: she must learn to place family before her duties as a samurai if she is ev
 - Pointed oni horns (visible, unhidden — a mark of pride and status)
 - Typically wears practical armor or sturdy combat clothing: leather and steel plates, sword belt, combat boots; when required for court she wears simple, dark-colored formal robes that conceal nothing of her physical presence but maintain respectful formality
 - Carries the typical twin swords of the oni: a **katana** and a **wakizashi** — designed for tight quarters where a large nodachi cannot be drawn quickly; the wakizashi is her primary close-quarters blade
+- Also carries an **Australium kanabo** (gift from [[Saxton Hale]]; locked — 2026-09-16) alongside the twin swords
 - Expression: usually neutral or mildly annoyed; genuine warmth only appears when directed at the princess or, later, at Jack
 
 ## Personality & Manner

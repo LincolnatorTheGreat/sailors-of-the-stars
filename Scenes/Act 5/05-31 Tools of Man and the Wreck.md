@@ -36,11 +36,14 @@ Beat order:
 5. Kyouka pins Haruka, codpiece off, graft on the belly, staged to hit Helen's trauma. By now Haruka knows this is her sister.
 6. Helen crawls to the far side. Richter conscious, immobile, leaking fuel. Pods still live.
 7. At the moment of thrust Helen pistol-shots the only unplated target. Hits. This is Helen's freeze-break.
+*(Clarified 2026-09-16: the only unplated target is Kyouka's penis, exposed as she is about to thrust into the concussed Haruka.)*
 8. Kyouka screams, drops the prize, stalks Helen narrating, and walks into the pod arc. Haruka is unpinned the instant Kyouka turns; she is at a mostly safe distance and crawls farther before the fire.
 9. Richter fires. He knows the leak will cook the mobile core. Gentleman-knight self-sacrifice. Last dump; fortnight-old copy wakes on *Astrassil*. See [[Richter]].
 10. Plate holds. Inner-layer **spalling** — unknown to her and to Tullia — shreds her inside the suit. Delay, not a kill. She still comes for Helen.
 11. Bloodied Kurenai bear-hugs the wrecked plate and calls the first production laser-guided drones onto her own position. Nearly cripples Kyouka. Short shadow-step out. Drones lose her in the trees. This is not the later head-detach fake death.
 12. Kurenai's arms are gone. She lives because the plate was on top of her. [[Jack Harlan]] arrives in [[Taillights]] only in time to tourniquet her.
+
+*(2026-09-16: an earlier, separate Kyouka attempt on Haruka now exists — see [[Saxton Hale#The first attempt (locked — 2026-09-16)|Saxton Hale § The first attempt]]. Whether Kurenai carries the Australium kanabo at the wreck is OPEN.)*
 
 After she can walk again she chooses the elf campaign. Tullia sees the scaling and tries to stop her. Kyouka jumps anyway.
 

@@ -8,7 +8,7 @@ nickname: Saxton
 occupation: Veterinarian / Animal Husbandry / Ornithologist / Quantum Physicist / Gentleman Explorer
 role: Major side-character to the Away Team (not a member; regular visitor, often on his own); Marcus Hale's older brother
 appearance: "Heavily biomodded bodybuilder physique, tall and broad; dresses and acts like the cartoon Saxton Hale (a deliberate impersonation to tease his brother). Masculine square jaw, not the cartoon's exaggerated chin. Neatly groomed Australia-shaped patch of chest hair."
-distinguishingFeatures: Australia-shaped chest hair; Aussie accent; Saxton Hale costume and manner.
+distinguishingFeatures: Australia-shaped chest hair; Aussie accent; Saxton Hale costume and manner; carries an Australium frying pan everywhere.
 personality: "Steve Irwin in personality and ambition. Boisterous gentleman adventurer and explorer; loves teaching children to be responsible gardeners of the world around them. Gracious, loving older brother who needles and teases Marcus."
 quirks: Has no idea what to do with female attention (running gag shared with Marcus). The only non-agent who understands [[Bommie]]'s roars.
 strengths: "Astartes-level biomods (safe bear-wrestling strength); beats Sasha barehanded; better than her at throwing knives and axes; extremely good with a blowgun; veterinarian and animal husbandry; ornithologist; quantum physicist."
@@ -34,6 +34,51 @@ caseSensitive: false
 - Older brother (firstborn) of [[Marcus Hale]].
 - Their **father was Australian**, so **both brothers have Aussie accents**.
 - The father loved *Team Fortress 2* and "classic" (modern-era) games. Knowing his surname, he could not resist naming his firstborn **Saxton**, after the TF2 character.
+
+- **Father Hale was a metallurgist.** He developed a **high-strength, extremely corrosion-resistant alloy** with a distinctly **golden colour**, and named it **Australium**. Father's personal name: **OPEN**; do not invent. Whether he is still living: **OPEN**.
+
+
+## The Australium frying pan (locked — 2026-09-16)
+
+- For Saxton's **18th birthday**, his father gave him an **Australium frying pan**. Saxton **carries it everywhere**.
+- He learned a "swordfighting" style with it, using the pan as a **combined shield and mace**, and he is **quite good** with it.
+- **Against [[Sasha Veld]]:** he **cannot actually beat her**, sword against frying pan, but he **gives her a good sparring workout**.
+- **At the manor:** the people watching are shocked to see the most skilled swordsman they have ever seen **held at bay by a shirtless man with a golden frying pan**.
+- **Mistaken for gold (locked — 2026-09-16).** The pan is **often mistaken for gold**, but good luck taking it from Saxton. It carries a **small tracker**, so bandits who steal it from his campsite **get more than they bargained for**.
+- **Practical tool (locked — 2026-09-16).**
+  - It works as **functional cookware**.
+  - It is **highly reflective**, and its bottom is **slightly concave in a parabolic profile**, so he can use it as a **sunlight-concentrating fire-starter**.
+
+### Australium as a material (locked — 2026-09-16)
+
+- It is **somewhat expensive** to make.
+- It is **dense**, and **more tough than hard**.
+- It makes little sense as a common engineering material. Its niche is **nearly indestructible blunt-force weapons** for characters with **superhuman strength**.
+
+### Kurenai's kanabo (locked — 2026-09-16)
+
+- Saxton **gives [[Tetsuyama Kurenai]] an Australium kanabo** as a gift.
+- **When:** after he **rescues [[Inari Haruka]] with Kurenai** the **first time Kyouka comes after Haruka**. This is a **separate, earlier encounter before the wreck** ([[05-31 Tools of Man and the Wreck]]); do not merge them.
+- **No plate (locked — 2026-09-16):** Kyouka wears **no armour** in this fight. [[Tullia]]'s 300 lb bulletproof steel plate was made **specifically for the wreck** ([[Tullia#The plate (locked — 2026-09-09)|Tullia § The plate]]). This keeps 05-31's "first time she uses tools of man" intact.
+
+#### The first attempt (locked — 2026-09-16)
+
+1. Kyouka fights [[Tetsuyama Kurenai]], whose **swords are useless against her ki-reinforced skin**. **Kyouka calls Haruka "sister"** in this encounter (locked — 2026-09-16).
+2. The **giant with a golden frying pan** comes in to rescue Haruka. He lands a **clanging upswing** of the Australium pan into Kyouka's **deployed balls** (her graft is out). It **lifts her off the ground**, and she **folds over, wheezing in pain**.
+3. Kurenai and Saxton **run**, with **Haruka over Saxton's shoulder**.
+4. **Afterward**, Saxton gives Kurenai the Australium kanabo. Its blunt force will later carry through Tullia's plate (the wreck, and the later hunt).
+
+- **Check against lock (flag, do not resolve):** [[Inari Haruka]] § Birth order and [[Tetsuyama Kurenai]] say Haruka **does not know the sister exists until Kurenai assembles the truth after the Empress arc culminates**. Two readings keep both locks:
+  - (a) The first attempt comes **after** that assembly, so "sister" confirms what Haruka has just learned.
+  - (b) It comes **before**, and Haruka hears "sister" without being able to understand or believe it; Kurenai's later assembly is what makes it real.
+  - **Lincoln to decide.**
+- **The wreck, clarified (locked — 2026-09-16):** in [[05-31 Tools of Man and the Wreck]], Helen's shot at "the only unplated target" is **Kyouka's penis**. It is the only unarmoured part of her as she is about to thrust into the concussed Haruka.
+  - *Not locked:* both of Kyouka's defeats hit the same target, first a frying pan and then a pistol round.
+- **Open:**
+  - Whether Kurenai carries the kanabo at the wreck.
+  - *Not locked:* a natural continuity link is that this blow is why the plate has a **codpiece**, which 05-31 already mentions ("codpiece off").
+
+- *Not locked:* Saxton's Australium pan as one of the few things in that fight Kyouka's steel-shattering ki cannot break.
 
 ## The impersonator (locked — 2026-09-16)
 
@@ -144,7 +189,10 @@ Saxton eventually becomes a **wyvern rider**, with his **old pal**.
 - **[[Bommie]]**: local AR agent (chibi yeti; roars).
 - **[[Marcus Hale]]**: younger brother; loving rivalry. First-appearance shock: mountain of a man, but the faces make the brotherhood obvious (locked — 2026-09-16).
 - **[[Richter]]**: fast friend; gentleman explorer and gentleman knight.
-- **[[Sasha Veld]]**: he wins barehanded; she wins with knives.
+- **[[Sasha Veld]]**: he wins barehanded; she wins with knives and with the sword. His frying pan gives her a good sparring workout.
 - **[[Helen Reed]]**: animal-side counterpart to her botany and farming; first appearance includes botanical samples for her (locked — 2026-09-16).
 - **[[Constantine Aurelian]]**: riding teacher; gave him [[Bucephalus]].
 - **The albino wyvern**: quarry, rival, rescuer, and eventually mount.
+- **[[Tetsuyama Kurenai]]**: rescued Haruka with her; gave her the Australium kanabo.
+- **[[Inari Haruka]]**: carried her to safety over his shoulder in Kyouka's first attempt.
+- **[[Kyouka]]**: the frying-pan upswing.

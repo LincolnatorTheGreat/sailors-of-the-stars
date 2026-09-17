@@ -221,6 +221,10 @@ Kyouka herself knows Haruka exists after the Helen escape. Dramatic irony lives 
 
 Moved to scene → [[02-27 Kyouka Contacts the Crew]]
 
+## First attempt on Haruka (locked — 2026-09-16)
+
+- **First attempt on Haruka (locked — 2026-09-16):** a separate encounter **before** the wreck; [[Tetsuyama Kurenai]] and [[Saxton Hale]] rescue Haruka from her; Kurenai's swords fail against her ki-reinforced skin; afterwards Saxton gives Kurenai an Australium kanabo, whose blunt force carries through [[Tullia]]'s 300 lb plate. She wears **no plate** in this fight (the plate is for the wreck). Saxton's Australium pan upswing to her deployed graft lifts her off the ground; Kurenai and Saxton flee with Haruka over his shoulder. Kyouka calls Haruka "sister" in this encounter (timing vs Kurenai's assembly: OPEN).
+
 ## Tools of man and the wreck (locked — 2026-09-09)
 
 Moved to scene → [[05-31 Tools of Man and the Wreck]]

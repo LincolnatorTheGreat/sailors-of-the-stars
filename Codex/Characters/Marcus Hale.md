@@ -122,7 +122,7 @@ Much earlier in his mentorship of [[Constantine Aurelian]] — well before any o
 
 ## Family and the brothers (locked — 2026-09-16)
 
-- Younger brother of [[Saxton Hale]]. Their **father was Australian**; Marcus has an **Aussie accent**. The father loved *Team Fortress 2* and named his firstborn after its character.
+- Younger brother of [[Saxton Hale]]. Their **father was Australian**; Marcus has an **Aussie accent**. The father, a *Team Fortress 2* fan and a **metallurgist** (creator of the golden alloy **Australium**), named his firstborn after the TF2 character.
 - Marcus was **better than Saxton at 4X / Civilization / Hearts of Iron–style strategy games**, worse at most other games (consistent with his locked strength at high-level political strategy).
 - **Teaching split:** Marcus loves teaching **young adults and adults** sophisticated topics; Saxton teaches **children** to be responsible gardeners of the world.
 - **Running gag:** both brothers are heartthrobs with no idea what to do with female attention. Marcus is the **sensitive, gentle scholar and poet**.
