@@ -1,0 +1,24 @@
+---
+type: scene
+title: Funded Debates
+sequence: 5
+act: 1
+chapter: 5
+status: idea
+pov: ""
+synopsis: Funded debates; one source left; he reads Scripture.
+location: ""
+notesFile: StoryLine/Sailors of the Stars/SceneNotes/Funded Debates - Notes.md
+created: 2026-09-17
+modified: 2026-09-17
+sourceNote: "[[Book I Outline]]"
+---
+> [!NOTE] Scene notes — [[Funded Debates - Notes]]
+
+
+> [!NOTE] Beat notes — from [[Book I Outline]] (locked structure — 2026-09-16), chapter 5
+> Locked canon, not prose. Draft the scene below the rule.
+
+Funded debates; one source left; he reads Scripture.
+
+## Draft

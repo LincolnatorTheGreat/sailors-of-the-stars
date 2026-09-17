@@ -17,11 +17,11 @@ Not one lecture. Three steps. Do not collapse them into the courtyard.
 
 ## 1. Same night as the bolt
 
-Moved to scene → [[01-14 Same Night — the Satan Line]]
+Moved to scene → [[01-28 The Courtyard Bolt]]
 
 ## 2. Later sitting (locked — 2026-09-12)
 
-Moved to scene → [[01-15 The Later Sitting]]
+Moved to scene → [[01-28 The Courtyard Bolt]]
 
 ## 3. Core conceit talk (already locked — 2026-09-10)
 

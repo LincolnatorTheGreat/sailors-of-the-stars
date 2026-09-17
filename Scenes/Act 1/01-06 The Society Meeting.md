@@ -1,0 +1,24 @@
+---
+type: scene
+title: The Society Meeting
+sequence: 6
+act: 1
+chapter: 6
+status: idea
+pov: ""
+synopsis: The Society meeting; the library report.
+location: ""
+notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Society Meeting - Notes.md
+created: 2026-09-17
+modified: 2026-09-17
+sourceNote: "[[Book I Outline]]"
+---
+> [!NOTE] Scene notes — [[The Society Meeting - Notes]]
+
+
+> [!NOTE] Beat notes — from [[Book I Outline]] (locked structure — 2026-09-16), chapter 6
+> Locked canon, not prose. Draft the scene below the rule.
+
+The Society meeting; the library report.
+
+## Draft

@@ -51,4 +51,4 @@ Live in the pocket tablet, not the frames. Nightly radio backup to the nearest A
 - [[AI Backup]]
 - [[Yume-tan's Captain]] — not an admiral
 
-Related: [[Away team]]
+Related: [[Away Team]]

@@ -104,11 +104,10 @@ The **[[Name Roster|Ram's Horn]]** is **not an ATGM** and **not a bunker-buster 
 - **Launch:** on land, from a **heavy cart or dedicated launch vehicle** (Book I siege). **At sea**, only the **first ironclads** carry the full Ram's Horn; the wingships do not (locked — 2026-09-17).
 - **Penetration and fusing (locked — 2026-09-17):** the Horn **kinetically penetrates** the wall before exploding.
   - **Primary fuse:** a **contact fuse on the rear control fins**. It fires when the fins reach the wall face, i.e. once the body is buried. It is not a timed delay.
-  - **Time fuse:** a **self-destruct**, in case the round goes completely off course.
+  - **Time fuse:** a **self-destruct**, in case the round goes completely off course, or the contact fuse fails to detonate, and the rocket is still embedded in the target wall.
 - *Engineering note (not locked):*
   - Penetration depth depends heavily on impact speed and on the wall's face versus its rubble core.
-  - If the body stops before the fins reach the face, the fin fuse never fires. An **inertial "stopped short" backup** (fire on deceleration without fin contact) would cover that case.
-  - A terminal boost, or a hardened nose, helps a slow wire-guided round get its body in.
+  - A hardened nose helps a slow wire-guided round get its body in.
 
 
 Arithmetic: [[Missile Design]].
@@ -137,8 +136,7 @@ Second-generation anti-ship missile. **Better magazine depth.**
 
 Inversion of Earth's order: **satellite repeaters exist before any local wireless net.** A set that can reach orbit is on the same net as every other set.
 
-- **No spark-gap / Marconi radios at all.** Spark-gap jams the band; that is why Earth banned them. Spark-gap transmitters are withheld as a local technology (Earth bans them for interference). **Exception (locked — 2026-09-17):** a **private demo for [[Lucius Aurelian]]**, right after the telegraph demo, so he sees a **wireless telegraph**. It is not repeated for the smiths.
-- First sets are **basic transistor radios**, or **vacuum tubes**. They are **colonial-made**, not a cottage industry: transistors from *Astrassil* or [[Jīnshū]] semiconductor fabs. [[Jīnshū]] is on the Moon and can make tubes and send them down by **orbital drop pod**.
+- **No spark-gap / Marconi radios at all.** Spark-gap jams the band; that is why Earth banned them. Spark-gap transmitters are withheld as a local technology (Earth bans them for interference). **Exception (locked — 2026-09-17):** a **private demo for [[Lucius Aurelian]]**, right after the telegraph demo, so he sees a **wireless telegraph**. It is not repeated for the smiths. - First sets are **basic transistor radios**, or **vacuum tubes**. They are **colonial-made**, not a cottage industry: transistors from *Astrassil* or [[Jīnshū]] semiconductor fabs. [[Jīnshū]] is on the Moon and can make tubes and send them down by **orbital drop pod**.
 - Few sets change the war. **One radio per ship** is affordable.
 - Locals have **no EW** unless someone hands them the spark-gap idea. The sets stay simple.
 

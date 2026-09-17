@@ -87,4 +87,4 @@ Master index of all character notes. Obsidian wikilinks throughout.
 - [[World Bible]]
 - [[Plot Outline]]
 
-Related: [[Away team]]
+Related: [[Away Team]]

@@ -1,9 +1,9 @@
 ---
 type: scene
 title: The Planted Book
-sequence: 4
+sequence: 3
 act: 1
-chapter: 1
+chapter: 3
 status: idea
 pov: ""
 synopsis: She placed the book in the library and took Constantine on a motherly walk through that section so he would be tempted to read. She overhears the tuto…
@@ -15,10 +15,13 @@ characters:
 location: ""
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Planted Book - Notes.md
 created: 2026-09-12
-modified: 2026-09-16
+modified: 2026-09-17
 sourceNote: "[[Faustina Aurelian]]"
-wordcount: 233
+wordcount: 227
+charcount: 1253
 ---
+> [!NOTE] Scene notes — [[The Planted Book - Notes]]
+
 
 > [!NOTE] Beat notes — moved here from [[Faustina Aurelian#Scripture and the opening walk (locked — 2026-09-11)|Faustina Aurelian § Scripture and the opening walk]] (locked — 2026-09-11)
 > This is locked canon, not prose. Draft the scene below the rule; keep

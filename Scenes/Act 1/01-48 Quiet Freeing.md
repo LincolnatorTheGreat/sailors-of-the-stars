@@ -1,0 +1,24 @@
+---
+type: scene
+title: Quiet Freeing
+sequence: 48
+act: 1
+chapter: 48
+status: idea
+pov: ""
+synopsis: Lucius begins freeing his slaves quietly; Constantine's moral pushback, now voiced.
+location: ""
+notesFile: StoryLine/Sailors of the Stars/SceneNotes/Quiet Freeing - Notes.md
+created: 2026-09-17
+modified: 2026-09-17
+sourceNote: "[[Book I Outline]]"
+---
+> [!NOTE] Scene notes — [[Quiet Freeing - Notes]]
+
+
+> [!NOTE] Beat notes — from [[Book I Outline]] (locked structure — 2026-09-16), chapter 48
+> Locked canon, not prose. Draft the scene below the rule.
+
+Lucius begins freeing his slaves quietly; Constantine's moral pushback, now voiced.
+
+## Draft

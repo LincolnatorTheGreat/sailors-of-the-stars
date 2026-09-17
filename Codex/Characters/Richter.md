@@ -94,4 +94,4 @@ The iron crosses are *not* a coincidence and *not* mere decoration — they are 
 
 ## Related
 
-- [[Away team]] · [[Kyouka]] · [[Helen Reed]] · [[Curt Lemon]] · [[Narcissah]] · [[IIreduss]] · [[AI Backup]] · [[Endgame Locks]]
+- [[Away Team]] · [[Kyouka]] · [[Helen Reed]] · [[Curt Lemon]] · [[Narcissah]] · [[IIreduss]] · [[AI Backup]] · [[Endgame Locks]]

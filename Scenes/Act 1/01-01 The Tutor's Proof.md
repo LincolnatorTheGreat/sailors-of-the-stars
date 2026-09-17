@@ -1,7 +1,7 @@
 ---
 type: scene
 title: The Tutor's Proof
-sequence: 2
+sequence: 1
 act: 1
 chapter: 1
 status: draft
@@ -14,8 +14,14 @@ notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Tutor's Proof - Notes.m
 created: 2026-09-12
 modified: 2026-09-17
 sourceNote: "[[Constantine Aurelian]]"
-wordcount: 359
+wordcount: 459
+charcount: 2955
+universalFields:
+  uf_mu5vsvpt_os4vb: j
+scene_blocking: j
 ---
+> [!NOTE] Scene notes — [[The Tutor's Proof - Notes]]
+
 
 > [!NOTE] Beat notes — moved here from [[Constantine Aurelian#Opening sequence (locked — 2026-09-11)|Constantine Aurelian § Opening sequence]] (locked — 2026-09-11)
 > This is locked canon, not prose. Draft the scene below the rule; keep

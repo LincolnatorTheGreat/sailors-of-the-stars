@@ -39,11 +39,11 @@ Vespera is [[Sasha Veld]]’s personal AR agent. She is a female vampire bat wit
 
 ## Jericho arrow (locked — 2026-09-16)
 
-At the [[01-16 The Jericho Demonstration|Jericho demonstration]], while [[Sasha Veld]] laughs like a madwoman at the destruction, a **poisoned arrow** is loosed at her from the treeline. **[[Vespera]] warns her.** Sasha **deflects it with her "bollocks" dagger**; the assassin escapes. Motif family with Jack's blade-catches: a sky-person stopping a lethal point by hand. Seeds the later empress-reversal (neutral nobles watch the sky-giantess swat a poisoned arrow). Feeds Sasha's fury that later builds the V-1s. See [[Book I]] § War track Phase 3; [[Sasha Veld]].
+At the [[01-53 The Jericho Demonstration|Jericho demonstration]], while [[Sasha Veld]] laughs like a madwoman at the destruction, a **poisoned arrow** is loosed at her from the treeline. **[[Vespera]] warns her.** Sasha **deflects it with her "bollocks" dagger**; the assassin escapes. Motif family with Jack's blade-catches: a sky-person stopping a lethal point by hand. Seeds the later empress-reversal (neutral nobles watch the sky-giantess swat a poisoned arrow). Feeds Sasha's fury that later builds the V-1s. See [[Book I]] § War track Phase 3; [[Sasha Veld]].
 
 ## Book I forest (locked — 2026-09-11)
 
-Moved to scene → [[01-19 Book I Forest — Vespera]]
+Moved to scene → [[01-16 Book I Forest — Sasha]]
 
 ## Endgame irony (locked — 2026-09-11)
 [[Narcissah]], incognito in the capital before the invasion, sees a television interview of Vespera talking about real vampire-bat biology (painless bites, drinking until they have to urinate, fastest kidneys). Combined with public colonial talk of WMD / biological weapons / MAD, that interview completes the inspiration for the bat-plague. Narcissah says as much in the square monologue.

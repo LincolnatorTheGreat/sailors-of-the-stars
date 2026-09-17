@@ -27,48 +27,48 @@ the live version of this; the table is for reading order at a glance.
 >
 > | Scene | Old index slot | Where its own locks put it |
 > |---|---|---|
-> | [[01-02 The Peace Offering]] | 1.5 (before the planted book) | After the palace escape |
-> | [[01-06 Ruth's Fertility Offer]] | 3.5 (before the spymaster report) | After Heaven clears, before the manor |
-> | [[01-07 The Spymaster's Validation]] | 4 | Inside the opening tutor sequence (right after tutor one) |
-> | [[01-10 Two Catches Only]], [[01-09 First Astrassil]] | 6–7 | After the bolt and the Later Sitting |
-> | [[01-11 Metrology Before Machines]] | 8 (before the bolt) | Bolt is week one or two; metrology comes later |
-> | [[01-18 Book I Forest — Sasha]], [[01-19 Book I Forest — Vespera]] | 14–15 (after the terror ladder) | The opening forest ambush |
+> | [[01-12 The Peace Offering]] | 1.5 (before the planted book) | After the palace escape |
+> | [[01-23 Ruth's Fertility Offer]] | 3.5 (before the spymaster report) | After Heaven clears, before the manor |
+> | [[01-02 The Spymaster's Validation]] | 4 | Inside the opening tutor sequence (right after tutor one) |
+> | [[01-29 Two Catches Only]], [[01-29 Two Catches Only]] | 6–7 | After the bolt and the Later Sitting |
+> | [[01-34 Metrology Before Machines]] | 8 (before the bolt) | Bolt is week one or two; metrology comes later |
+> | [[01-16 Book I Forest — Sasha]], [[01-16 Book I Forest — Sasha]] | 14–15 (after the terror ladder) | The opening forest ambush |
 > | [[01-20 Jack's Paladin Thread]] | 16 | Endgame material (water tower); **not a Book I scene** |
 >
-> **Two Catches vs [[Sanctuary Theology]] — RULED (2026-09-16):** Sanctuary Theology **step 3** stands. [[01-10 Two Catches Only]] is **after the Later Sitting** (itself after both men have slept on the bolt), **not** the same sitting as the courtyard bolt. Scene-file “Same sitting…” wording is ~~struck / superseded~~ — see the scene file.
+> **Two Catches vs [[Sanctuary Theology]] — RULED (2026-09-16):** Sanctuary Theology **step 3** stands. [[01-29 Two Catches Only]] is **after the Later Sitting** (itself after both men have slept on the bolt), **not** the same sitting as the courtyard bolt. Scene-file “Same sitting…” wording is ~~struck / superseded~~ — see the scene file.
 >
-> **End-of-Book-I order — RULED (2026-09-16):** proposal → acceptance → Faustina tears exit → [[01-24 The Crown of Thorns]] → Faustina’s reveal ([[01-22]] / [[01-25]]). Index rows below put Crown before Mask Off / Coda.
+> **End-of-Book-I order — RULED (2026-09-16):** proposal → acceptance → Faustina tears exit → [[01-66 The Crown of Thorns]] → Faustina’s reveal ([[01-22]] / [[01-25]]). Index rows below put Crown before Mask Off / Coda.
 
 > **Storyline `sequence` sync (locked — 2026-09-16):** Act 1 scene frontmatter `sequence:` values were renumbered 1–25 to match this reading order (Peace Offering before forest; bolt → Later Sitting → Two Catches). Filenames unchanged. Act 2+ starts at existing sequences ≥26 — not renumbered in this pass. [[01-20 Jack's Paladin Thread]] kept at sequence 25 as endgame mis-file last among Act 1 files.
 >
-> Consolidation candidates (not reordered away): bolt = 01-12+01-13+01-14; forest = 01-18+01-19; mask-off = 01-22+01-25. Non-scenes: [[01-08 The Teaching Split]], [[01-23 The Courtesan]]. Mislabelled: [[01-04 Ruth Refuses the Confiscation]] holds two-incidents blocking; the refusal itself has no scene.
+> Consolidation candidates (not reordered away): bolt = 01-12+01-13+01-14; forest = 01-18+01-19; mask-off = 01-22+01-25. Non-scenes: [[01-08 The Teaching Split]], [[01-23 The Courtesan]]. Mislabelled: [[01-09 Ruth Refuses the Confiscation]] holds two-incidents blocking; the refusal itself has no scene.
 
 | # | Act | Scene | Beat notes came from |
 |---|---|---|---|
-| 0.5 | 1 | [[01-05 The Performance]] | [[Felix Aurelian#Want and Wound (locked — 2026-09-13)\|Felix Aurelian § Want and Wound]] (locked — 2026-09-13) | — nested flashback inside [[01-02 The Peace Offering]] (locked — 2026-09-16); Storyline sequence 1
+| 0.5 | 1 | [[01-12 The Peace Offering]] | [[Felix Aurelian#Want and Wound (locked — 2026-09-13)\|Felix Aurelian § Want and Wound]] (locked — 2026-09-13) | — nested flashback inside [[01-12 The Peace Offering]] (locked — 2026-09-16); Storyline sequence 1
 | 1 | 1 | [[01-01 The Tutor's Proof]] | [[Constantine Aurelian#Opening sequence (locked — 2026-09-11)\|Constantine Aurelian § Opening sequence]] (locked — 2026-09-11) |
-| 1.5 | 1 | [[01-07 The Spymaster's Validation]] | [[Court Spymaster#Validation compulsion (locked — 2026-09-11)\|Court Spymaster § Validation compulsion]] (locked — 2026-09-11) — opening tutor sequence |
+| 1.5 | 1 | [[01-02 The Spymaster's Validation]] | [[Court Spymaster#Validation compulsion (locked — 2026-09-11)\|Court Spymaster § Validation compulsion]] (locked — 2026-09-11) — opening tutor sequence |
 | 2 | 1 | [[01-03 The Planted Book]] | [[Faustina Aurelian#Scripture and the opening walk (locked — 2026-09-11)\|Faustina Aurelian § Scripture and the opening walk]] (locked — 2026-09-11) |
-| 3 | 1 | [[01-04 Ruth Refuses the Confiscation]] | [[Ruth the Maid#Two incidents (locked — 2026-09-11)\|Ruth the Maid § Two incidents]] (locked — 2026-09-11) |
-| 3.5 | 1 | [[01-02 The Peace Offering]] | [[Faustina Aurelian#Long game (locked — 2026-09-08)\|Faustina Aurelian § Long game]] / [[Felix Aurelian]] § peace offering (RULED timeline 2026-09-16) — after palace escape | — **before forest**; Storyline sequence 6 (2026-09-16)
-| 3.6 | 1 | [[01-18 Book I Forest — Sasha]] | [[Sasha Veld#Book I forest (locked — 2026-09-11)\|Sasha Veld § Book I forest]] (locked — 2026-09-11) — opening forest ambush |
-| 3.7 | 1 | [[01-19 Book I Forest — Vespera]] | [[Vespera#Book I forest (locked — 2026-09-11)\|Vespera § Book I forest]] (locked — 2026-09-11) — opening forest ambush |
-| 4.5 | 1 | [[01-06 Ruth's Fertility Offer]] | [[Ruth the Maid#Fertility beat — egg extraction (locked — 2026-09-13)\|Ruth the Maid § Fertility beat]] — after Heaven, before manor |
+| 3 | 1 | [[01-09 Ruth Refuses the Confiscation]] | [[Ruth the Maid#Two incidents (locked — 2026-09-11)\|Ruth the Maid § Two incidents]] (locked — 2026-09-11) |
+| 3.5 | 1 | [[01-12 The Peace Offering]] | [[Faustina Aurelian#Long game (locked — 2026-09-08)\|Faustina Aurelian § Long game]] / [[Felix Aurelian]] § peace offering (RULED timeline 2026-09-16) — after palace escape | — **before forest**; Storyline sequence 6 (2026-09-16)
+| 3.6 | 1 | [[01-16 Book I Forest — Sasha]] | [[Sasha Veld#Book I forest (locked — 2026-09-11)\|Sasha Veld § Book I forest]] (locked — 2026-09-11) — opening forest ambush |
+| 3.7 | 1 | [[01-16 Book I Forest — Sasha]] | [[Vespera#Book I forest (locked — 2026-09-11)\|Vespera § Book I forest]] (locked — 2026-09-11) — opening forest ambush |
+| 4.5 | 1 | [[01-23 Ruth's Fertility Offer]] | [[Ruth the Maid#Fertility beat — egg extraction (locked — 2026-09-13)\|Ruth the Maid § Fertility beat]] — after Heaven, before manor |
 | 5 | 1 | [[01-08 The Teaching Split]] | [[Lucius Aurelian#Teaching split (locked — 2026-09-10)\|Lucius Aurelian § Teaching split]] (locked — 2026-09-10) — rules/state note, not a scene |
-| 6 | 1 | [[01-12 The Courtyard Bolt]] | [[Courtyard Bolt]] § Courtyard Bolt |
-| 7 | 1 | [[01-13 Marcus and the Bolt]] | [[Marcus Hale#Courtyard bolt (locked — 2026-09-11 / theology 2026-09-12)\|Marcus Hale § Courtyard bolt]] (locked — 2026-09-11 / theology 2026-09-12) |
-| 8 | 1 | [[01-14 Same Night — the Satan Line]] | [[Sanctuary Theology]] § 1. Same night as the bolt |
-| 9 | 1 | [[01-15 The Later Sitting]] | [[Sanctuary Theology]] § 2. Later sitting (locked — 2026-09-12) |
-| 10 | 1 | [[01-10 Two Catches Only]] | [[Lucius Aurelian#Core conceit — two catches only (locked — 2026-09-10)\|Lucius Aurelian § Core conceit]] — [[Sanctuary Theology]] step 3 **RULED (2026-09-16)**; after Later Sitting, not same sitting; Storyline sequence 15 |
-| 11 | 1 | [[01-09 First Astrassil]] | [[Lucius Aurelian#First *Astrassil* (locked — 2026-09-10)\|Lucius Aurelian § First *Astrassil*]] (locked — 2026-09-10) — was broken link `01-07 First Astrassil` |
-| 12 | 1 | [[01-11 Metrology Before Machines]] | [[Sasha Veld#Book I teaching (locked — 2026-09-07)\|Sasha Veld § Book I teaching]] (locked — 2026-09-07) — after bolt |
-| 13 | 1 | [[01-16 The Jericho Demonstration]] | [[Sasha Veld#Current pride and blind spot (locked — 2026-09-12)\|Sasha Veld § Current pride and blind spot]] (locked — 2026-09-12) |
-| 14 | 1 | [[01-17 The Terror Ladder]] | [[Lucius Aurelian#Realization — Terror ladder (locked — 2026-09-07)\|Lucius Aurelian § Realization]] — Terror ladder (locked — 2026-09-07) |
-| 15 | 1 | [[01-21 Book I Closer — Abdication]] | [[Constantine Aurelian#Book I closer (locked — 2026-09-11)\|Constantine Aurelian § Book I closer]] — then proposal/acceptance (RULED) |
-| 16 | 1 | [[01-24 The Crown of Thorns]] | [[Court Spymaster#The office (locked — 2026-09-13)\|Court Spymaster § The office]] — Faustina absent (RULED) |
-| 17 | 1 | [[01-22 Faustina's Mask Off]] | [[Faustina Aurelian#Book I closer (locked — 2026-09-11)\|Faustina Aurelian § Book I closer]] — after Crown; engagement trigger (RULED) |
+| 6 | 1 | [[01-28 The Courtyard Bolt]] | [[Courtyard Bolt]] § Courtyard Bolt |
+| 7 | 1 | [[01-28 The Courtyard Bolt]] | [[Marcus Hale#Courtyard bolt (locked — 2026-09-11 / theology 2026-09-12)\|Marcus Hale § Courtyard bolt]] (locked — 2026-09-11 / theology 2026-09-12) |
+| 8 | 1 | [[01-28 The Courtyard Bolt]] | [[Sanctuary Theology]] § 1. Same night as the bolt |
+| 9 | 1 | [[01-28 The Courtyard Bolt]] | [[Sanctuary Theology]] § 2. Later sitting (locked — 2026-09-12) |
+| 10 | 1 | [[01-29 Two Catches Only]] | [[Lucius Aurelian#Core conceit — two catches only (locked — 2026-09-10)\|Lucius Aurelian § Core conceit]] — [[Sanctuary Theology]] step 3 **RULED (2026-09-16)**; after Later Sitting, not same sitting; Storyline sequence 15 |
+| 11 | 1 | [[01-29 Two Catches Only]] | [[Lucius Aurelian#First *Astrassil* (locked — 2026-09-10)\|Lucius Aurelian § First *Astrassil*]] (locked — 2026-09-10) — was broken link `01-07 First Astrassil` |
+| 12 | 1 | [[01-34 Metrology Before Machines]] | [[Sasha Veld#Book I teaching (locked — 2026-09-07)\|Sasha Veld § Book I teaching]] (locked — 2026-09-07) — after bolt |
+| 13 | 1 | [[01-53 The Jericho Demonstration]] | [[Sasha Veld#Current pride and blind spot (locked — 2026-09-12)\|Sasha Veld § Current pride and blind spot]] (locked — 2026-09-12) |
+| 14 | 1 | [[01-59 The Terror Ladder]] | [[Lucius Aurelian#Realization — Terror ladder (locked — 2026-09-07)\|Lucius Aurelian § Realization]] — Terror ladder (locked — 2026-09-07) |
+| 15 | 1 | [[01-64 Book I Closer — Abdication]] | [[Constantine Aurelian#Book I closer (locked — 2026-09-11)\|Constantine Aurelian § Book I closer]] — then proposal/acceptance (RULED) |
+| 16 | 1 | [[01-66 The Crown of Thorns]] | [[Court Spymaster#The office (locked — 2026-09-13)\|Court Spymaster § The office]] — Faustina absent (RULED) |
+| 17 | 1 | [[01-68 Faustina's Mask Off]] | [[Faustina Aurelian#Book I closer (locked — 2026-09-11)\|Faustina Aurelian § Book I closer]] — after Crown; engagement trigger (RULED) |
 | 18 | 1 | [[01-23 The Courtesan]] | [[Felix Aurelian#The courtesan (locked — 2026-09-11)\|Felix Aurelian § The courtesan]] — origin/state note, not endgame chronology |
-| 19 | 1 | [[01-25 Book I Coda — First Succubus]] | [[Kyouka#Book I coda (locked — 2026-09-11)\|Kyouka § Book I coda]] — with mask-off |
+| 19 | 1 | [[01-68 Faustina's Mask Off]] | [[Kyouka#Book I coda (locked — 2026-09-11)\|Kyouka § Book I coda]] — with mask-off |
 | 20 | 1* | [[01-20 Jack's Paladin Thread]] | [[Jack Harlan#Paladin thread (locked — 2026-09-11)\|Jack Harlan § Paladin thread]] — **endgame / water tower; not Book I** (mis-filed under Act 1) |
 | 21 | 2 | [[02-26 Witchery on the Page]] | [[Faustina Aurelian]] § Book II |
 | 22 | 2 | [[02-27 Kyouka Contacts the Crew]] | [[Kyouka#Book II contact with the crew (locked)\|Kyouka § Book II contact with the crew]] (locked) |

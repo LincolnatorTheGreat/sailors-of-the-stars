@@ -3,17 +3,17 @@ type: character
 name: Faustina Aurelian
 group: Local
 aliases:
-- Faustina
-- the Empress
-- Faustina Aurelian
-- the Dowager
+  - Faustina
+  - the Empress
+  - Faustina Aurelian
+  - the Dowager
 nickname: Faustina, the Empress, Faustina Aurelian, the Dowager
 tagline: occupation
 occupation: Empress of the Capital State until the Book I abdication
 role: Court antagonist; witch; wife of Felix; mother of Constantine
 family: High noble of [[Occidens]] (birth state locked 2026-09-16). Peace-treaty bride after [[Lucius Aurelian|Lucius]]'s war with Occidens; wife of Felix; mother of Constantine and two full sisters (names open). Colludes with [[Tullia]] on coastal slave raids destabilising [[Aurelia]].
 externalMotivation: Wants to become a succubus and an immortal god-empress. Wants years, beauty, and a throne that would not need a husband.
-formativeMemories: "Mother was frequent lover and witch-student of Kyouka in Tullia's coven. Faustina remembers Kyouka as favorite auntie and her mother's close friend; witchcraft taught as a favor. Sexual relationship with Kyouka begins only after she marries Felix."
+formativeMemories: Mother was frequent lover and witch-student of Kyouka in Tullia's coven. Faustina remembers Kyouka as favorite auntie and her mother's close friend; witchcraft taught as a favor. Sexual relationship with Kyouka begins only after she marries Felix.
 secrets: "Long game: nameless girl for sacrifice fuel; Scripture planted so the court would treat the only son as treason — planted copy found hidden in her chambers, left by a previous Christian empress (which empress OPEN); finding it is when the untraceable-assassination plan took shape. After Constantine's escape, engineers circumstances expecting Felix to die declaring his son's worth to the spymaster — rage in The Peace Offering is that plan failing, not grief over her son."
 startingPoint: Current Empress; witch; occasional lover of Kyouka after marriage.
 goal: Life-extension from a sacrificed child (the nameless girl); drain Felix and take his graft; found her own coven as immortal god-empress of the Capital State. Bait the court into treating Constantine as treason via planted Scripture.
@@ -21,14 +21,14 @@ expectedChange: Fails. Dies as fuel (square).
 created: 2026-09-12
 modified: 2026-09-17
 tags:
-- sailors-of-the-stars/Book/Endgame
-- sailors-of-the-stars/Book/I
-- sailors-of-the-stars/Book/II
-- sailors-of-the-stars/Canon/Locked
-- sailors-of-the-stars/Canon/Open
-- sailors-of-the-stars/Faction/House_Aurelian
-- sailors-of-the-stars/Race/Human
-- sailors-of-the-stars/Tradition/Witchcraft/Witches
+  - sailors-of-the-stars/Book/Endgame
+  - sailors-of-the-stars/Book/I
+  - sailors-of-the-stars/Book/II
+  - sailors-of-the-stars/Canon/Locked
+  - sailors-of-the-stars/Canon/Open
+  - sailors-of-the-stars/Faction/House_Aurelian
+  - sailors-of-the-stars/Race/Human
+  - sailors-of-the-stars/Tradition/Witchcraft/Witches
 ---
 
 # Faustina Aurelian
@@ -59,7 +59,7 @@ Kyouka could not resist cucking an emperor. Faustina wanted years, beauty, and a
 
 ### Felix as a target too
 
-*Locked — 2026-09-13.* Step 3 requires his death, not just his graft's extraction while conveniently alive — she does not need to act directly if she can arrange for someone else's hand to do it. After Constantine's escape, she engineers circumstances expecting Felix to attempt a brave, fatal declaration of his son's worth to the spymaster, gambling on the spymaster killing him for it. He is too much of a coward to take the risk. Her rage in [[01-02 The Peace Offering]] is this plan failing, not grief over her son — deliberately written to read as the latter on first pass.
+*Locked — 2026-09-13.* Step 3 requires his death, not just his graft's extraction while conveniently alive — she does not need to act directly if she can arrange for someone else's hand to do it. After Constantine's escape, she engineers circumstances expecting Felix to attempt a brave, fatal declaration of his son's worth to the spymaster, gambling on the spymaster killing him for it. He is too much of a coward to take the risk. Her rage in [[01-12 The Peace Offering]] is this plan failing, not grief over her son — deliberately written to read as the latter on first pass.
 
 **Trap reading (preferred until changed):** she planted Scripture so the court would treat the only son as treason. The spymaster's knife is the court being itself. She does not have to have ordered that specific false-flag.
 
@@ -105,7 +105,7 @@ Once the spymaster had **crushed Constantine, Lucius, and the sky-people**, she 
 - **Told in the interrogation (Movement One), not at the Bible drop.**
 
 ### Mask-off detail (locked — 2026-09-16)
-In the reveal scene Faustina **curses in multiple languages, including Greek**. This exposes her "Latin only" claim from the interrogation as a lie. Scene: [[01-22 Faustina's Mask Off]].
+In the reveal scene Faustina **curses in multiple languages, including Greek**. This exposes her "Latin only" claim from the interrogation as a lie. Scene: [[01-68 Faustina's Mask Off]].
 
 ### Confrontation with Nursemaids (locked — 2026-09-16)
 - Nursemaids knew Faustina planted the book. Her maid **pressingly demands why** she put Scripture in the library.
@@ -114,9 +114,9 @@ In the reveal scene Faustina **curses in multiple languages, including Greek**. 
 
 ## Book I closer (locked — 2026-09-11; engagement trigger RULED — 2026-09-16)
 
-Moved to scene → [[01-22 Faustina's Mask Off]]
+Moved to scene → [[01-68 Faustina's Mask Off]]
 
-**Engagement / reveal order — RULED (2026-09-16):** [[Constantine Aurelian]] proposes to [[Sasha Veld]] late in Book I (after his conversion); she accepts; Faustina runs out in tears that first read as joy for her boy — **those tears are rage**. Direct trigger for the mask-off line “blacksmith barbarian… supposed to be Empress.” Then: [[01-24 The Crown of Thorns]] (Faustina **absent** from the execution) → Faustina’s reveal / mask-off. Rhymes with the Ch1 walk, where her tears also read as love. Wedding itself: **TO CONFIRM** (presumably after Book I).
+**Engagement / reveal order — RULED (2026-09-16):** [[Constantine Aurelian]] proposes to [[Sasha Veld]] late in Book I (after his conversion); she accepts; Faustina runs out in tears that first read as joy for her boy — **those tears are rage**. Direct trigger for the mask-off line “blacksmith barbarian… supposed to be Empress.” Then: [[01-66 The Crown of Thorns]] (Faustina **absent** from the execution) → Faustina’s reveal / mask-off. Rhymes with the Ch1 walk, where her tears also read as love. Wedding itself: **TO CONFIRM** (presumably after Book I).
 
 ## Book II
 

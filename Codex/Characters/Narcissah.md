@@ -3,39 +3,39 @@ type: character
 name: Narcissah
 group: Antagonist
 aliases:
-- "Nar'ciss'ah"
-- Narcissah
-nickname: "Nar'ciss'ah, Narcissah"
+  - Nar'ciss'ah
+  - Narcissah
+nickname: Nar'ciss'ah, Narcissah
 tagline: role
-occupation: "Human lich; only human ever granted full lichdom among the lizardmen"
-role: "Major antagonist; protege and \"daughter\" of II'red'uss; biological daughter of Marcus Aurelian; seductive whisper at court"
-family: "Biological daughter of Marcus Aurelian; raised as daughter/protege by II'red'uss (incapable of love); adoptive mother is II'red'uss's old flame (cackling witch; married-couple performance — love is performance on both sides)."
-appearance: "Lichdom young enough that she is still in the prime of her beauty when made immortal. Gorgeous human seductress for centuries; does not wear II'red'uss's undead style. Can appear truly lifelike — beating heart, warm blood, body heat — only while she has willingly given living blood to drink; without it the living warmth fails. Deeply forked tongue from the arrow-catch trial. Obsidian tongue piercing fully and permanently embedded in the base of the tongue (Smoking Scheme reflection, hidden) — almost never visible; only [[IIreduss|II'red'uss]] knows it is there."
-distinguishingFeatures: "Deeply forked tongue from the lichdom arrow trial; final catch read as matching Xol's fist-feat — piercing caught arrowhead, fist was sleight (greatest knife-tongue lie); piercing permanently embedded at tongue base, hidden (only II'red'uss knows); near-peak human archer (keyhole down the street; three coins in the air) raised from childhood with a bow; extensive knife, knife-throwing, and knapped-obsidian shuriken practice; lifelike warmth (beating heart / warm blood / body heat) only while fed willingly given living blood from devotee bites; inverted-basilisk / known-betrayal sculpture test (open mockery then praise for passing; greatest glaring lie; honest truth actively refused); piercing cult-claim cuts palate less on pleasing lies, more on truth."
+occupation: Human lich; only human ever granted full lichdom among the lizardmen
+role: Major antagonist; protege and "daughter" of II'red'uss; biological daughter of Marcus Aurelian; seductive whisper at court
+family: Biological daughter of Marcus Aurelian; raised as daughter/protege by II'red'uss (incapable of love); adoptive mother is II'red'uss's old flame (cackling witch; married-couple performance — love is performance on both sides).
+appearance: Lichdom young enough that she is still in the prime of her beauty when made immortal. Gorgeous human seductress for centuries; does not wear II'red'uss's undead style. Can appear truly lifelike — beating heart, warm blood, body heat — only while she has willingly given living blood to drink; without it the living warmth fails. Deeply forked tongue from the arrow-catch trial. Obsidian tongue piercing fully and permanently embedded in the base of the tongue (Smoking Scheme reflection, hidden) — almost never visible; only [[IIreduss|II'red'uss]] knows it is there.
+distinguishingFeatures: Deeply forked tongue from the lichdom arrow trial; final catch read as matching Xol's fist-feat — piercing caught arrowhead, fist was sleight (greatest knife-tongue lie); piercing permanently embedded at tongue base, hidden (only II'red'uss knows); near-peak human archer (keyhole down the street; three coins in the air) raised from childhood with a bow; extensive knife, knife-throwing, and knapped-obsidian shuriken practice; lifelike warmth (beating heart / warm blood / body heat) only while fed willingly given living blood from devotee bites; inverted-basilisk / known-betrayal sculpture test (open mockery then praise for passing; greatest glaring lie; honest truth actively refused); piercing cult-claim cuts palate less on pleasing lies, more on truth.
 externalMotivation: "Declared she would become the archetype every future villainous seductress is cut from. After Constantine's inversion she sees what she always wanted: a genuinely worthy rival to scheme against — and targets his worthiness because it is real. Ultimate dream: surpass both parents, and give her father his perfect laugh — then he would love her for real."
 strengths: "Learns from failure without ego — actively hunts where she could improve ahead of the next failure (why she surpassed her father). Near-peak human archer — raised from childhood with a bow; can reliably put an arrow through a keyhole from down the street, and hit three coins thrown in the air before they land. Extensive practice with knives, knife throwing, and throwing knapped obsidian shuriken. Signature devotion-sculpture art (known-betrayal test: choose sculpture knowing betrayal; open mockery then praise to living for 'passing'; willing neck and all blood); lifelike only on willingly given living blood; inverted basilisk — wants the fail; gleeful on fail and on pass so she can break them again; greatest glaring lie still believed (honest truth actively refused). Institutional rot from inside (Wood-Elf Queendom completed execution)."
-flaws: "Hunger for love never satisfied — redirected into manufacturing adoring devotees at industrial scale. Collapse of the love-lie has to come from outside (the recording). Cannot surpass mother at plaguecraft; cannot surpass father at long-distance disaster projection (not personal enough) — these keep her from fully surpassing both."
+flaws: Hunger for love never satisfied — redirected into manufacturing adoring devotees at industrial scale. Collapse of the love-lie has to come from outside (the recording). Cannot surpass mother at plaguecraft; cannot surpass father at long-distance disaster projection (not personal enough) — these keep her from fully surpassing both.
 fears: "The question she was too afraid to ask: whether he loved her; what she was being shaped into, and why."
-misbelief: "Believed II'red'uss's craftsman's pride was love. Fear of asking whether a father who raised her as a weapon actually loved her let the lie hold for centuries."
-formativeMemories: "Daughter of Marcus Aurelian and his wife (who died in an early choice-trap). Kept as slave of a cruel son, then \"saved\" and molded by II'red'uss as the blade to pierce Marcus's heart — raised from childhood with a bow in her hands. Does not know rocking-chair Uncle Marcus is her biological father."
-accomplishments: "Co-author The Grandeur of Villainy; solo sequel The Herald of Sacrifice; author of The Apotheosis of Bliss (atonement after realizing depths of her evil); forked-tongue lichdom trial (three catches; final read as Xol fist-feat, actually piercing+sleight; priest dies on tie); near-peak human archery (childhood bow; keyhole / three-coin benchmarks); extensive knives / knife-throwing / knapped-obsidian shuriken; willing-blood lifelikeness (devotee bites; full drain at sculpture); known-betrayal sculpture test (open mockery / praise-to-living; glaring lie refused when told truth); bats — form and function her craft (plaguecraft completed by adoptive mother); airborne necromantic plague masterpiece; synthesis ceiling of villainous-seductress type."
+misbelief: Believed II'red'uss's craftsman's pride was love. Fear of asking whether a father who raised her as a weapon actually loved her let the lie hold for centuries.
+formativeMemories: Daughter of Marcus Aurelian and his wife (who died in an early choice-trap). Kept as slave of a cruel son, then "saved" and molded by II'red'uss as the blade to pierce Marcus's heart — raised from childhood with a bow in her hands. Does not know rocking-chair Uncle Marcus is her biological father.
+accomplishments: Co-author The Grandeur of Villainy; solo sequel The Herald of Sacrifice; author of The Apotheosis of Bliss (atonement after realizing depths of her evil); forked-tongue lichdom trial (three catches; final read as Xol fist-feat, actually piercing+sleight; priest dies on tie); near-peak human archery (childhood bow; keyhole / three-coin benchmarks); extensive knives / knife-throwing / knapped-obsidian shuriken; willing-blood lifelikeness (devotee bites; full drain at sculpture); known-betrayal sculpture test (open mockery / praise-to-living; glaring lie refused when told truth); bats — form and function her craft (plaguecraft completed by adoptive mother); airborne necromantic plague masterpiece; synthesis ceiling of villainous-seductress type.
 secrets: "Does not know Uncle Marcus is her father (and he does not know until the hatch). First-sculpture devotee's withheld truth orbits the same secret. Final tongue-catch: piercing caught the arrowhead; fist-on-shaft was sleight recreating Xol's feat — greatest knife-tongue lie, sheltered by Smoking Scheme. Permanent base-of-tongue obsidian embed known only to II'red'uss. Square scheme: extract his forgiveness to save the world, then laugh in his face — broken when she sees herself in his eyes and actually repents."
 startingPoint: "Authentic monster for centuries — gleefully filled the mold; molded in, not a secret good girl. Inverted basilisk: wants you to fail; sculpture betrayal is a known test; open mockery then praise for passing; some pass and she breaks them again; greatest glaring lie — honest truth actively refused."
 expectedChange: "Third pole of the Basilisk-dive: looks back when the love-lie collapses. Square: appreciates artistry while screaming; one last scheme — extract Constantine's world-saving forgiveness, then laugh in his face. When he forgives, sees herself in his eyes; actual repentance (not an act). Holy Light ladder (A9); ash / Apotheosis filming."
 created: 2026-09-12
 modified: 2026-09-16
 tags:
-- sailors-of-the-stars/Book/Endgame
-- sailors-of-the-stars/Canon/Locked
-- sailors-of-the-stars/Canon/Open
-- sailors-of-the-stars/Faction/Lizardman_Empire
-- sailors-of-the-stars/Faction/Lizardman_Empire/Lich_Generals
-- sailors-of-the-stars/Location/The_Public_Square
-- sailors-of-the-stars/Race/Lizardman
-- sailors-of-the-stars/Theme/Basilisk
-- sailors-of-the-stars/Theme/Pride
-- sailors-of-the-stars/Theme/Worth
-- sailors-of-the-stars/Tradition/Necromancers
+  - sailors-of-the-stars/Book/Endgame
+  - sailors-of-the-stars/Canon/Locked
+  - sailors-of-the-stars/Canon/Open
+  - sailors-of-the-stars/Faction/Lizardman_Empire
+  - sailors-of-the-stars/Faction/Lizardman_Empire/Lich_Generals
+  - sailors-of-the-stars/Location/The_Public_Square
+  - sailors-of-the-stars/Race/Lizardman
+  - sailors-of-the-stars/Theme/Basilisk
+  - sailors-of-the-stars/Theme/Pride
+  - sailors-of-the-stars/Theme/Worth
+  - sailors-of-the-stars/Tradition/Necromancers
 ---
 
 # Nar'ciss'ah

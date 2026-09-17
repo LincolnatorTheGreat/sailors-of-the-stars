@@ -1,6 +1,18 @@
 {
   "version": 1,
-  "fields": [],
+  "fields": [
+    {
+      "id": "uf_mu5vsvpt_os4vb",
+      "label": "scene blocking",
+      "section": "Scene",
+      "category": "scene",
+      "type": "textarea",
+      "options": [],
+      "placeholder": "",
+      "topLevelKey": "scene_blocking",
+      "order": 1789670826641
+    }
+  ],
   "sectionOrders": {
     "Personality|character": [
       {

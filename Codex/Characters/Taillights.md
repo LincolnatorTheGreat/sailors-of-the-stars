@@ -46,4 +46,4 @@ Speaks rarely and with the minimum of words possible. Emotes through action and 
 No full name required; the Stig reference is the character. Keep dialogue sparse by design.
 
 
-Related: [[Away team]]
+Related: [[Away Team]]

@@ -3,20 +3,20 @@ type: character
 name: Sasha Veld
 group: Away Team
 aliases:
-- Sasha
-- Veld
+  - Sasha
+  - Veld
 nickname: Sasha, Veld
 tagline: occupation
 occupation: Engineer / Mechanic / Tinkerer / Bladesmith
 role: Away Team primary engineer; eventual romantic interest and wife of Constantine (engaged end of Book I; wedding TO CONFIRM)
 image: StoryLine/Sailors of the Stars/Images/sasha_veld.jpg
 gallery:
-- path: StoryLine/Sailors of the Stars/Images/sasha_veld.jpg
-  caption: ""
+  - path: StoryLine/Sailors of the Stars/Images/sasha_veld.jpg
+    caption: ""
 appearance: "Height 6'9\" (Martian upbringing + labor + Martian growth medicines). Properly black skin; naturally dark iridescent purple hair, long. Extremely muscular and amazonian yet well-proportioned. Typical clothing: skintight leggings, loose tank tops and/or sports bras; wraparound safety glasses when working. Often sweaty and forge-sooted."
-distinguishingFeatures: "6'9\" Martian stature; iridescent purple hair; can casually lift and carry a grown man over her head."
-quirks: "First instinct is to chatter at the nearest blacksmith or carpenter about whether her historical craftsmanship knowledge is accurate; may unironically say \"poggers.\""
-props: "Primary showpiece: nearly 5-foot zweihander (~4 feet of blade) with repeating dolphins jumping through flaming rings over ocean waves (oxides, anodization, alloys). Also celestial dagger and vulgar \"bollocks\" dagger."
+distinguishingFeatures: 6'9" Martian stature; iridescent purple hair; can casually lift and carry a grown man over her head.
+quirks: First instinct is to chatter at the nearest blacksmith or carpenter about whether her historical craftsmanship knowledge is accurate; may unironically say "poggers."
+props: 'Primary showpiece: nearly 5-foot zweihander (~4 feet of blade) with repeating dolphins jumping through flaming rings over ocean waves (oxides, anodization, alloys). Also celestial dagger and vulgar "bollocks" dagger.'
 personality: Genki, excitable, motormouth; whimsical and vulgar internet-shaped humor; open disdain for courtly manners; enthusiastic teacher.
 strengths: Advanced engineering and tinkering; traditional fine craftsmanship; master bladesmith of pictorial Damascus; HEMA practitioner and patient swordsmanship teacher; proven rocks-to-CNC industrial bootstrap.
 flaws: "Youth fame/credit-hogging pride is resolved by conversion. Current blind spot: pride in engineering and craftsmanship first, strength and traditional-weapons skill second — hates politics, would rather win through technological power or raw might than subtlety; in modern weapons pushes for bigger effect while Jack correctly argues for sharper tools."
@@ -28,12 +28,12 @@ expectedChange: Mentor → admirer over ~2 years; fiancée at end of Book I afte
 created: 2026-09-12
 modified: 2026-09-16
 tags:
-- sailors-of-the-stars/Arc/Constantine
-- sailors-of-the-stars/Book/Endgame
-- sailors-of-the-stars/Book/I
-- sailors-of-the-stars/Canon/Locked
-- sailors-of-the-stars/Race/Human
-- sailors-of-the-stars/Theme/Pride
+  - sailors-of-the-stars/Arc/Constantine
+  - sailors-of-the-stars/Book/Endgame
+  - sailors-of-the-stars/Book/I
+  - sailors-of-the-stars/Canon/Locked
+  - sailors-of-the-stars/Race/Human
+  - sailors-of-the-stars/Theme/Pride
 ---
 
 # Sasha Veld
@@ -70,7 +70,7 @@ The pride beat is load-bearing. It is why a convert this competent was still unm
 
 ## Book I teaching (locked — 2026-09-07)
 
-Moved to scene → [[01-11 Metrology Before Machines]]
+Moved to scene → [[01-34 Metrology Before Machines]]
 
 - **Bulk steel (locked — 2026-09-16):** before the metrology lessons, Sasha helps the local smiths and demonstrates how to build **blast furnaces** and **puddling furnaces**, to make **cheap bulk steel**. Placement: **its own chapter in Season 1** ([[Book I Outline]] ch. 33; locked 2026-09-16).
 - **Era labels (locked — 2026-09-16):** she habitually categorises technological paradigms by year ("1830s tech," "1960s tech," "1980s tech"), which gives Lucius a working timeline.
@@ -80,7 +80,7 @@ The youth pride above (fame, hogging credit) is resolved — that is what the co
 
 ### The Jericho demonstration
 
-*Locked — 2026-09-12.* Book I, once local smiths have engaged with real precision metrology (after [[01-11 Metrology Before Machines]]) and helped hand-build the parts themselves. Full scene → [[01-16 The Jericho Demonstration]].
+*Locked — 2026-09-12.* Book I, once local smiths have engaged with real precision metrology (after [[01-34 Metrology Before Machines]]) and helped hand-build the parts themselves. Full scene → [[01-53 The Jericho Demonstration]].
 
 
 ## Book I war kit — armour, watches, industrial rule, Constantine's kit (locked — 2026-09-16)
@@ -88,7 +88,7 @@ The youth pride above (fame, hogging credit) is resolved — that is what the co
 Source: [[Book I — Structure Draft]] §8 / §10 / §14.
 
 ### Armour CAD
-Modern CAD makes adjustable full-body plate that does not need to be bespoke. She gives local smiths the blueprints for each plate to hammer out. Payoff of [[01-11 Metrology Before Machines]].
+Modern CAD makes adjustable full-body plate that does not need to be bespoke. She gives local smiths the blueprints for each plate to hammer out. Payoff of [[01-34 Metrology Before Machines]].
 
 ### Industrial rule (clarified)
 Modern technology is not forbidden. The rule is that the *number of modern precision-manufactured parts is limited in scale*. Pipe fittings, precise nozzles, reactor catalysts into local chambers, and a few bushings for basalt-fibre drawing are valid. The scarcity is precision fabrication capacity, not delivery — parts can be dropped from orbit easily (see [[Colonial Side]] § Orbital logistics).
@@ -119,7 +119,7 @@ Future reversal: the grave military threat neighbouring nations must not provoke
 
 ## Book I forest (locked — 2026-09-11)
 
-Moved to scene → [[01-18 Book I Forest — Sasha]]
+Moved to scene → [[01-16 Book I Forest — Sasha]]
 
 ## Endgame
 By the square she and Constantine (and Daisy and Vespera) are beloved public figures. In the run-up to the square, she has been enthusiastically, publicly explaining weapons of mass destruction — including bioweapons — to crowds who adore her for it, the same enthusiasm already locked as her core pride (§ Current pride and blind spot). [[Narcissah]] wants the mob to tear them apart, not to kill them herself. **Corrected 2026-09-13:** at the square itself, Sasha and Vespera's reaction is shock and horror only, in the moment — the monologue has exactly one payload, and it isn't aimed at them (see [[05-49 The Public Square]] § Simplified to one payload). Any reckoning with her own public enthusiasm having the same shape as the paperclip-maximizer logic belongs in a later scene, not this one. When Vespera considers erasing her own personality after learning she inspired the bat-plague, Sasha stops her. Protect that scene.
@@ -169,4 +169,4 @@ Her civilization treated a rocks-to-CNC bootstrap as a YouTube hobby. That is th
 ## Visual Reference
 ![[sasha_veld.jpg]]
 
-Related: [[Away team]] · [[Book I Contact]]
+Related: [[Away Team]] · [[Book I Contact]]

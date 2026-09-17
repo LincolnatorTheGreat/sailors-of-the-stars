@@ -3,9 +3,9 @@ type: character
 name: Constantine Aurelian
 group: Local
 aliases:
-- Constantine
-- the prince
-- Prince Constantine
+  - Constantine
+  - the prince
+  - Prince Constantine
 nickname: Constantine, the prince, Prince Constantine
 tagline: role
 age: 16–17 at opening; ~19 at abdication
@@ -15,7 +15,7 @@ family: Direct descendant of the legitimate converted heir of the last great emp
 appearance: Lean and still growing; relatively tall for his age; dark hair; intelligent fine-featured face with a clear patrician nose; dark observant eyes; Mediterranean / Roman complexion. Currently underfed and weathered from being on the run; aristocratic bone structure and posture remain.
 personality: Intelligent, well-read, morally serious; seed of a great leader; eager student. Comfort in mathematics — the tutors cannot gaslight a proof.
 externalMotivation: To be worthy. Impostor syndrome survives restoration, being hailed as the return of Caesar, and teachers he admires telling him he is brilliant. Every later doubt asks the same question.
-strengths: "Absorbs fieldcraft from Jack, swordsmanship and engineering from Sasha, history and moral framing from Marcus. Moral clarity that later inverts the villains' cosmology into purpose."
+strengths: Absorbs fieldcraft from Jack, swordsmanship and engineering from Sasha, history and moral framing from Marcus. Moral clarity that later inverts the villains' cosmology into purpose.
 flaws: "Impostor syndrome that makes him distrust his own correct perception. Later pride-trap: mistaking seeing clearly for being personally, singularly necessary — believing himself the keystone between the universe and eternal horror."
 belief: "Story's moral center: compared to away-team mentors, consistently has the best sense of what is right — not cleverest, not most pragmatic. As confidence grows he pushes back when pragmatic and right diverge."
 misbelief: Told he was unworthy as a child and believed it. Court Spymaster ordered tutors to call him inadequate and forced Felix, under threat of death, to berate him as a failure — the most credible source for the lie.
@@ -26,18 +26,18 @@ expectedChange: "Hidden brilliance → sanctuary → conversion late Book I → 
 created: 2026-09-12
 modified: 2026-09-17
 tags:
-- sailors-of-the-stars/Arc/Constantine
-- sailors-of-the-stars/Book/Endgame
-- sailors-of-the-stars/Book/I
-- sailors-of-the-stars/Canon/Locked
-- sailors-of-the-stars/Canon/Open
-- sailors-of-the-stars/Theme/Pride
-- sailors-of-the-stars/Faction/House_Aurelian
-- sailors-of-the-stars/Race/Human
-- sailors-of-the-stars/Theme/Pride
-- sailors-of-the-stars/Theme/Sanctuary
-- sailors-of-the-stars/Theme/Succession
-- sailors-of-the-stars/Theme/Worth
+  - sailors-of-the-stars/Arc/Constantine
+  - sailors-of-the-stars/Book/Endgame
+  - sailors-of-the-stars/Book/I
+  - sailors-of-the-stars/Canon/Locked
+  - sailors-of-the-stars/Canon/Open
+  - sailors-of-the-stars/Theme/Pride
+  - sailors-of-the-stars/Faction/House_Aurelian
+  - sailors-of-the-stars/Race/Human
+  - sailors-of-the-stars/Theme/Pride
+  - sailors-of-the-stars/Theme/Sanctuary
+  - sailors-of-the-stars/Theme/Succession
+  - sailors-of-the-stars/Theme/Worth
 ---
 
 # Constantine Aurelian
@@ -53,7 +53,7 @@ To be worthy. Trauma: told he was unworthy as a child and believed it. Impostor 
 
 ### The mechanism, on his father's side
 
-*Locked — 2026-09-13.* the [[Court Spymaster]] ordered his tutors to call him inadequate, and separately forced [[Felix Aurelian]] himself, under threat of death, to personally berate him as a failure — the single most credible possible source for the lie, since a child has no framework for suspecting his own father is lying under duress. See [[Felix Aurelian#Want and Wound (locked — 2026-09-13)|Felix Aurelian § Want and Wound]]. **Resolved 2026-09-13: he does learn this, publicly, at the abdication** (see [[01-21 Book I Closer — Abdication#The public denouncement|01-21 Book I Closer — Abdication § The public denouncement]] — Felix declares the spymaster's crimes in open court **while the city gates are still shut** (Constantine not yet present); **after the gates open**, he tells Constantine **face to face** that he knew he was worthy all along. *(Two moments — locked 2026-09-16; supersedes "in open court / publicly" as a single combined beat.)* This means Book I ends with the relationship already repaired at the root; the two Endgame father-scenes are its continuation and deepening, not its origin.
+*Locked — 2026-09-13.* the [[Court Spymaster]] ordered his tutors to call him inadequate, and separately forced [[Felix Aurelian]] himself, under threat of death, to personally berate him as a failure — the single most credible possible source for the lie, since a child has no framework for suspecting his own father is lying under duress. See [[Felix Aurelian#Want and Wound (locked — 2026-09-13)|Felix Aurelian § Want and Wound]]. **Resolved 2026-09-13: he does learn this, publicly, at the abdication** (see [[01-64 Book I Closer — Abdication#The public denouncement|01-21 Book I Closer — Abdication § The public denouncement]] — Felix declares the spymaster's crimes in open court **while the city gates are still shut** (Constantine not yet present); **after the gates open**, he tells Constantine **face to face** that he knew he was worthy all along. *(Two moments — locked 2026-09-16; supersedes "in open court / publicly" as a single combined beat.)* This means Book I ends with the relationship already repaired at the root; the two Endgame father-scenes are its continuation and deepening, not its origin.
 
 The mechanism of the wound on page one: he notices a book that was not in the library yesterday and talks himself out of trusting his own correct perception.
 
@@ -136,7 +136,7 @@ The declaration, its lead-up, and the live reading/commentary are a **direct str
 
 Write the endgame arc so a reader who remembers Faustina's plant, the secondary-source stall, and the closet quote feels the full rhyme — not only the last line — without a narrator label.
 
-His resolution has four parts, stated together, not one principle doing all the work alone. First, doctrinal: *do not interrupt the Basilisk in its work.* The book is a real trial, however monstrous, and suppressing it is the "shielding others from temptation" failure already locked as worse than the trial itself (see [[Techno-Puritanism]] § 5.5, § 5.6). Second, the externalized-harm exception that *would* justify intervention is answered directly, not waved away: the sacrifices are prosecuted, without mercy, as the murderers' own chosen crimes — the trial is not interrupted, but giving in to it stops being free. Third, and this is the actual content of the declaration, close to verbatim: *"the torment will not be eternal, and may not even manifest at all, because we will rise through the generations as the heroes that vanquish it."* This is not false certainty — "may not even manifest at all" keeps the villains' own thesis exactly as unconfirmed as it has always been (see [[Techno-Puritanism]] § 5.6). He is not claiming to know the future. He is correctly noting that the book's claimed inevitability is no more confirmed than his own hope is, and that uncertainty is grounds for effort, not despair. **The line that completes it, same speech:** *"The relentless enemy is now known and growing, and you must grow to meet it and vanquish it, or all of reality will be consumed by horror and torment."* This is [[Lucius Aurelian]]'s Book I skepticism about relentlessness (see his sheet, § The argument completed) answered by demonstrated fact rather than further theology — the abstract wager Marcus made in [[01-10 Two Catches Only]] is no longer abstract. Fourth: the book's own predicted spread ladder (see [[The Grandeur of Villainy]] § The technological predictions) is answered with the doctrine already locked as "seeking the mystic shortcut is presumption" (see [[Techno-Puritanism]] § 5.5) — the lizardmen will spread faster through shortcut; the colonists will advance faster through discipline. Spread is not the same as advancement. He does not just assert any of this. He demonstrates it live, in the same breath, by answering the book's despair with a better argument instead of a ban.
+His resolution has four parts, stated together, not one principle doing all the work alone. First, doctrinal: *do not interrupt the Basilisk in its work.* The book is a real trial, however monstrous, and suppressing it is the "shielding others from temptation" failure already locked as worse than the trial itself (see [[Techno-Puritanism]] § 5.5, § 5.6). Second, the externalized-harm exception that *would* justify intervention is answered directly, not waved away: the sacrifices are prosecuted, without mercy, as the murderers' own chosen crimes — the trial is not interrupted, but giving in to it stops being free. Third, and this is the actual content of the declaration, close to verbatim: *"the torment will not be eternal, and may not even manifest at all, because we will rise through the generations as the heroes that vanquish it."* This is not false certainty — "may not even manifest at all" keeps the villains' own thesis exactly as unconfirmed as it has always been (see [[Techno-Puritanism]] § 5.6). He is not claiming to know the future. He is correctly noting that the book's claimed inevitability is no more confirmed than his own hope is, and that uncertainty is grounds for effort, not despair. **The line that completes it, same speech:** *"The relentless enemy is now known and growing, and you must grow to meet it and vanquish it, or all of reality will be consumed by horror and torment."* This is [[Lucius Aurelian]]'s Book I skepticism about relentlessness (see his sheet, § The argument completed) answered by demonstrated fact rather than further theology — the abstract wager Marcus made in [[01-29 Two Catches Only]] is no longer abstract. Fourth: the book's own predicted spread ladder (see [[The Grandeur of Villainy]] § The technological predictions) is answered with the doctrine already locked as "seeking the mystic shortcut is presumption" (see [[Techno-Puritanism]] § 5.5) — the lizardmen will spread faster through shortcut; the colonists will advance faster through discipline. Spread is not the same as advancement. He does not just assert any of this. He demonstrates it live, in the same breath, by answering the book's despair with a better argument instead of a ban.
 
 ### The claim stated in its sharpest, most specific form
 
@@ -150,7 +150,7 @@ That better idea is his own ambition, declared publicly for the first time: to b
 
 ### After, privately
 
-*Locked — 2026-09-13.* He is not sure it was enough — the declaration doesn't come with confirmation attached, and he knows it. [[Felix Aurelian]] embraces him in tears and tells him he has made him the proudest father of his son's bravery in the whole universe, whatever his own worth as a coward beside it — Felix's honest self-assessment does not dilute the pride, it is what makes the pride land as real rather than reflexive parental praise. [[Lucius Aurelian]], who first told him on arrival at the manor that he was worthy and had been robbed of his tutelage by the spymaster, tells him now that he has completed the philosophical argument from [[01-10 Two Catches Only]] — and that the student has finally surpassed the teacher. **This is the same shape as [[Narcissah]] surpassing [[IIreduss|II'red'uss]] (see her sheet, § Learning without ego), on the opposite side.** See [[Techno-Puritanism]] § 5.6.
+*Locked — 2026-09-13.* He is not sure it was enough — the declaration doesn't come with confirmation attached, and he knows it. [[Felix Aurelian]] embraces him in tears and tells him he has made him the proudest father of his son's bravery in the whole universe, whatever his own worth as a coward beside it — Felix's honest self-assessment does not dilute the pride, it is what makes the pride land as real rather than reflexive parental praise. [[Lucius Aurelian]], who first told him on arrival at the manor that he was worthy and had been robbed of his tutelage by the spymaster, tells him now that he has completed the philosophical argument from [[01-29 Two Catches Only]] — and that the student has finally surpassed the teacher. **This is the same shape as [[Narcissah]] surpassing [[IIreduss|II'red'uss]] (see her sheet, § Learning without ego), on the opposite side.** See [[Techno-Puritanism]] § 5.6.
 
 #### The pride-trap this creates
 
@@ -241,16 +241,16 @@ Source: [[Book I — Structure Draft]] §8 / §10 / §16.
   - **Only the legate** carries a **transmitter**.
 - **Kit from [[Sasha Veld]]:** minimap in visor (AI-assisted awareness); armour she personally forged; sword and halberd she trained him with; mostly uses the **billhook to capture men and pull shields down**.
 - **Jack's "shoot the baby" lesson** (pre-ultimatum planning): he sees the logic, and **hates that it is correct**.
-- **Last beat (locked — 2026-09-16):** Near the end of Book I (penultimate beat; the final scene is Faustina's reveal), he asks Lucius to **teach him magic**. ~~**Open:** whether the request comes before or after [[01-24 The Crown of Thorns]].~~ **Locked 2026-09-16:** after [[01-24 The Crown of Thorns]] → magic request → Faustina reveal **FINAL** ([[Book I Outline]] ch. 67).
+- **Last beat (locked — 2026-09-16):** Near the end of Book I (penultimate beat; the final scene is Faustina's reveal), he asks Lucius to **teach him magic**. ~~**Open:** whether the request comes before or after [[01-66 The Crown of Thorns]].~~ **Locked 2026-09-16:** after [[01-66 The Crown of Thorns]] → magic request → Faustina reveal **FINAL** ([[Book I Outline]] ch. 67).
 
 ### Movement One POV (pointer)
 Constantine POV from the room assassination attempt through the rescue; interludes and Heaven/colonist flashback rules on [[Book I Contact#Movement One POV structure (locked — 2026-09-16)|Book I Contact § Movement One POV]].
 
 ## Book I closer (locked — 2026-09-11; end-order RULED — 2026-09-16; crown→request locked — 2026-09-16)
 
-Moved to scene → [[01-21 Book I Closer — Abdication]]
+Moved to scene → [[01-64 Book I Closer — Abdication]]
 
-End-of-Book-I order after abdication (RULED; crown→request locked 2026-09-16): Lucius’s anti-slavery declaration (placement confirmed elsewhere) → **proposal → acceptance → Faustina tears exit** → [[01-24 The Crown of Thorns]] → Constantine asks Lucius to teach him magic → Faustina’s reveal **FINAL**. He is not in Faustina’s chambers for the mask-off.
+End-of-Book-I order after abdication (RULED; crown→request locked 2026-09-16): Lucius’s anti-slavery declaration (placement confirmed elsewhere) → **proposal → acceptance → Faustina tears exit** → [[01-66 The Crown of Thorns]] → Constantine asks Lucius to teach him magic → Faustina’s reveal **FINAL**. He is not in Faustina’s chambers for the mask-off.
 
 ## Conversion (locked — 2026-09-06; timing/engagement RULED — 2026-09-16)
 
@@ -258,7 +258,7 @@ He **does convert** — **late in Book I** (RULED 2026-09-16). Supersedes any ea
 
 The path is not a sudden altar call. He sees what the colonists can build, they save his life and [[Ruth the Maid]], they restore him, and they make it possible to reform the Capital State and reunify the successor states after millennia of pointless war. He is already the kind of person Techno-Puritan endogamy is built to recruit: morally serious, already reading Scripture, then shown a working civilization whose *why* matches the tracts. Full rule: [[Techno-Puritanism]] §5.4.
 
-**Engagement — RULED (2026-09-16):** At the very end of Book I he asks [[Sasha Veld]] to marry him and she agrees. Order: **proposal → acceptance → Faustina leaves in tears → [[01-24 The Crown of Thorns]] → Constantine asks Lucius to teach him magic → Faustina’s reveal FINAL** ([[01-22 Faustina's Mask Off]]). ~~OPEN relative to crown~~ **Locked 2026-09-16:** crown → magic request → Faustina reveal. The engagement is the direct trigger for Faustina’s “blacksmith barbarian… supposed to be Empress” rant. After conversion the match is in-faith, not unequally yoked.
+**Engagement — RULED (2026-09-16):** At the very end of Book I he asks [[Sasha Veld]] to marry him and she agrees. Order: **proposal → acceptance → Faustina leaves in tears → [[01-66 The Crown of Thorns]] → Constantine asks Lucius to teach him magic → Faustina’s reveal FINAL** ([[01-68 Faustina's Mask Off]]). ~~OPEN relative to crown~~ **Locked 2026-09-16:** crown → magic request → Faustina reveal. The engagement is the direct trigger for Faustina’s “blacksmith barbarian… supposed to be Empress” rant. After conversion the match is in-faith, not unequally yoked.
 
 - **Wedding:** presumably after Book I — **TO CONFIRM**. Do not lock a Book I wedding.
 - **Open:** is the conversion *public* before the abdication? (A Christian heir taking the throne is the ancestor’s civil-war trigger.)
@@ -275,7 +275,7 @@ Constantine is the exception the court failed to finish smothering:
 
 ## The Performance — lightning berating (locked — 2026-09-16)
 
-**Trigger for the berating** (see [[01-05 The Performance]]; [[Felix Aurelian]] § The Performance berating trigger):
+**Trigger for the berating** (see [[01-12 The Peace Offering]]; [[Felix Aurelian]] § The Performance berating trigger):
 
 1. Constantine has seen the lightning-bolt spell **once** (Lucius's working). It is feared not for wounds but because it often **stops the heart** with little visible damage. **[[Lucius Aurelian]] is not at the party when the boy casts** (locked — 2026-09-17).
 2. After seeing it **once**, Constantine replicates it at the birthday party and casts it to impress his tutor. His geometry genius makes that possible — Platonic magic is nested 3-D visualization. Lucius learns of the cast by **rumor**, which is why he comes storming back (see [[Lucius Aurelian#Tutorship History (Locked)|Lucius § Tutorship History]]).
@@ -288,7 +288,7 @@ Constantine is the exception the court failed to finish smothering:
 - In Taillights, lightning restarts [[Ruth the Maid]]'s stopped heart (see [[Book I Contact]] § Ruth's pulse).
 - Later he learns a defibrillator is a controlled lightning-pulse generator and connects it to the spell's danger.
 - **Defibrillation shows no visible arc.** He does **not** recognise it as lightning until someone explains it later. The [[Book I Contact]] "no category" line stands as written.
-- At the manor he could demonstrate the spell and does not. He has already connected the defibrillator to the spell, and he **stays silent** about being able to cast because he fears being asked by Marcus to demonstrate and **failing through his own fear** (locked — 2026-09-16). That is why [[Lucius Aurelian]] is the one who shows the crew. See [[01-12 The Courtyard Bolt#Constantine's silence (locked — 2026-09-16)|01-12 § Constantine's silence]] and § The block.
+- At the manor he could demonstrate the spell and does not. He has already connected the defibrillator to the spell, and he **stays silent** about being able to cast because he fears being asked by Marcus to demonstrate and **failing through his own fear** (locked — 2026-09-16). That is why [[Lucius Aurelian]] is the one who shows the crew. See [[01-28 The Courtyard Bolt#Constantine's silence (locked — 2026-09-16)|01-12 § Constantine's silence]] and § The block.
 - Result: a trauma-fueled fear of miscasting dangerous magic. He must overcome it to become the great war mage he has the talent to be.
 
 **The tutor who saw the cast** stays unnamed and appears only in the abstract, inside Felix's berating. Do not invent a name (see [[Appendix A]]).
@@ -296,7 +296,7 @@ Constantine is the exception the court failed to finish smothering:
 ## The block — his father's scream (locked — 2026-09-16)
 
 - Platonic magic relies on **precise visualization of geometric solids** ([[Platonic_Mages]]).
-- When Constantine tries to do magic, **all he can see in his mind is his father screaming at him** ([[01-05 The Performance]]).
+- When Constantine tries to do magic, **all he can see in his mind is his father screaming at him** ([[01-12 The Peace Offering]]).
 - This is the problem **later**, when [[Lucius Aurelian]] tries to teach him, after Constantine asks near the end of Book I (penultimate beat; the final scene is Faustina's reveal).
 - How it resolves: **OPEN.** Do not invent.
 
@@ -333,8 +333,8 @@ Moved to scene → [[05-44 Pre-bat — Constantine]]
 - **[[Felix Aurelian]]**: Father — the figurehead emperor. Fond but distant. Abdication is Felix's one great act.
 - **[[Faustina Aurelian]]**: Mother. In Book I he leaves believing she comforted him and found him a book. The costume is real warmth and a trap at once. Do not brief him in Book I. He learns she was still alive as fuel on the square, not before.
 - **[[Ruth the Maid]]**: Wet nurse and lifelong caregiver; she loves him as a son and nearly died saving him. Pulse habit. Member of the Christian [[Aurelian Secret Society]].
-- **[[Lucius Aurelian]]**: Paternal uncle. Destination of the flight. First person to tell him, on arrival at the manor, that he was worthy of tutelage and that the spymaster had robbed him of it — true, and not enough to kill the wound on its own. Much later, the one who tells him he has completed the philosophical argument from [[01-10 Two Catches Only]], and that the student has finally surpassed the teacher.
-- **[[Court Spymaster]]**: Executes him personally, at the end of Book I, with a thermal-expansion crown of thorns built from materials science learned from the colonists. See [[01-24 The Crown of Thorns]].
+- **[[Lucius Aurelian]]**: Paternal uncle. Destination of the flight. First person to tell him, on arrival at the manor, that he was worthy of tutelage and that the spymaster had robbed him of it — true, and not enough to kill the wound on its own. Much later, the one who tells him he has completed the philosophical argument from [[01-29 Two Catches Only]], and that the student has finally surpassed the teacher.
+- **[[Court Spymaster]]**: Executes him personally, at the end of Book I, with a thermal-expansion crown of thorns built from materials science learned from the colonists. See [[01-66 The Crown of Thorns]].
 - **[[Sasha Veld]]**: Mentor → fiancée at end of Book I after late conversion (RULED 2026-09-16); wedding **TO CONFIRM**. Impromptu beheading after the election audience. Faustina's "blacksmith barbarian from the sky."
 - **[[Daisy]]**: AR agent. Aggressive shipper. The voice that IDs Narcissah at the labor-firm audience.
 - **[[Narcissah]]**: Received at court. Almost claimed as family (leave that beat alone — Public Square / almost-claimed material unchanged). The voice that later tells him winning was the apocalypse and that the shield is his mother. **Locked 2026-09-15 (A10/A11; scheme — 2026-09-16):** square-born scheme — extract his world-saving forgiveness then laugh in his face; when he forgives she sees herself in his eyes and actually repents (not an act); she dies in holy light as he arrives. Signs the inscribed [[The Apotheosis of Bliss]] as his **repenting older sister**. See § The fall answered, § The inscribed copy.

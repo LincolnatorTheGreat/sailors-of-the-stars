@@ -1,3 +1,274 @@
 {
-  "corkboardPositions": {}
+  "corkboardPositions": {
+    "StoryLine/Sailors of the Stars/Scenes/Act 1/01-01 The Tutor's Proof.md": {
+      "x": 0,
+      "y": 0,
+      "z": 1
+    },
+    "StoryLine/Sailors of the Stars/Scenes/Act 1/01-02 The Peace Offering.md": {
+      "x": 320,
+      "y": 0,
+      "z": 2
+    },
+    "StoryLine/Sailors of the Stars/Scenes/Act 1/01-03 The Planted Book.md": {
+      "x": 640,
+      "y": 0,
+      "z": 3
+    },
+    "StoryLine/Sailors of the Stars/Scenes/Act 1/01-04 Ruth Refuses the Confiscation.md": {
+      "x": 960,
+      "y": 0,
+      "z": 4
+    },
+    "StoryLine/Sailors of the Stars/Scenes/Act 1/01-06 Ruth's Fertility Offer.md": {
+      "x": 320,
+      "y": 230,
+      "z": 6
+    },
+    "StoryLine/Sailors of the Stars/Scenes/Act 1/01-08 The Teaching Split.md": {
+      "x": 960,
+      "y": 230,
+      "z": 8
+    },
+    "StoryLine/Sailors of the Stars/Scenes/Act 1/01-09 First Astrassil.md": {
+      "x": 0,
+      "y": 460,
+      "z": 9
+    },
+    "StoryLine/Sailors of the Stars/Scenes/Act 1/01-10 Two Catches Only.md": {
+      "x": 320,
+      "y": 460,
+      "z": 10
+    },
+    "StoryLine/Sailors of the Stars/Scenes/Act 1/01-11 Metrology Before Machines.md": {
+      "x": 640,
+      "y": 460,
+      "z": 11
+    },
+    "StoryLine/Sailors of the Stars/Scenes/Act 1/01-12 The Courtyard Bolt.md": {
+      "x": 960,
+      "y": 460,
+      "z": 12
+    },
+    "StoryLine/Sailors of the Stars/Scenes/Act 1/01-13 Marcus and the Bolt.md": {
+      "x": 0,
+      "y": 690,
+      "z": 13
+    },
+    "StoryLine/Sailors of the Stars/Scenes/Act 1/01-14 Same Night — the Satan Line.md": {
+      "x": 320,
+      "y": 690,
+      "z": 14
+    },
+    "StoryLine/Sailors of the Stars/Scenes/Act 1/01-15 The Later Sitting.md": {
+      "x": 640,
+      "y": 690,
+      "z": 15
+    },
+    "StoryLine/Sailors of the Stars/Scenes/Act 1/01-16 The Jericho Demonstration.md": {
+      "x": 960,
+      "y": 690,
+      "z": 16
+    },
+    "StoryLine/Sailors of the Stars/Scenes/Act 1/01-17 The Terror Ladder.md": {
+      "x": 0,
+      "y": 920,
+      "z": 17
+    },
+    "StoryLine/Sailors of the Stars/Scenes/Act 1/01-18 Book I Forest — Sasha.md": {
+      "x": 320,
+      "y": 920,
+      "z": 18
+    },
+    "StoryLine/Sailors of the Stars/Scenes/Act 1/01-19 Book I Forest — Vespera.md": {
+      "x": 640,
+      "y": 920,
+      "z": 19
+    },
+    "StoryLine/Sailors of the Stars/Scenes/Act 1/01-20 Jack's Paladin Thread.md": {
+      "x": 960,
+      "y": 920,
+      "z": 20
+    },
+    "StoryLine/Sailors of the Stars/Scenes/Act 1/01-21 Book I Closer — Abdication.md": {
+      "x": 0,
+      "y": 1150,
+      "z": 21
+    },
+    "StoryLine/Sailors of the Stars/Scenes/Act 1/01-22 Faustina's Mask Off.md": {
+      "x": 320,
+      "y": 1150,
+      "z": 22
+    },
+    "StoryLine/Sailors of the Stars/Scenes/Act 1/01-23 The Courtesan.md": {
+      "x": 640,
+      "y": 1150,
+      "z": 23
+    },
+    "StoryLine/Sailors of the Stars/Scenes/Act 1/01-24 The Crown of Thorns.md": {
+      "x": 960,
+      "y": 1150,
+      "z": 24
+    },
+    "StoryLine/Sailors of the Stars/Scenes/Act 1/01-25 Book I Coda — First Succubus.md": {
+      "x": 0,
+      "y": 1380,
+      "z": 25
+    },
+    "StoryLine/Sailors of the Stars/Scenes/Act 2/02-26 Witchery on the Page.md": {
+      "x": 320,
+      "y": 1380,
+      "z": 26
+    },
+    "StoryLine/Sailors of the Stars/Scenes/Act 2/02-27 Kyouka Contacts the Crew.md": {
+      "x": 640,
+      "y": 1380,
+      "z": 27
+    },
+    "StoryLine/Sailors of the Stars/Scenes/Act 2/02-28 The Forgotten Cell.md": {
+      "x": 960,
+      "y": 1380,
+      "z": 28
+    },
+    "StoryLine/Sailors of the Stars/Scenes/Act 5/05-29 Kurenai and the Wreck.md": {
+      "x": 0,
+      "y": 1610,
+      "z": 29
+    },
+    "StoryLine/Sailors of the Stars/Scenes/Act 5/05-30 Richter's Wreck.md": {
+      "x": 320,
+      "y": 1610,
+      "z": 30
+    },
+    "StoryLine/Sailors of the Stars/Scenes/Act 5/05-31 Tools of Man and the Wreck.md": {
+      "x": 640,
+      "y": 1610,
+      "z": 31
+    },
+    "StoryLine/Sailors of the Stars/Scenes/Act 5/05-32 Living Richter.md": {
+      "x": 960,
+      "y": 1610,
+      "z": 32
+    },
+    "StoryLine/Sailors of the Stars/Scenes/Act 5/05-33 Third Living Body — Spaceplane.md": {
+      "x": 0,
+      "y": 1840,
+      "z": 33
+    },
+    "StoryLine/Sailors of the Stars/Scenes/Act 5/05-34 Undead Richter.md": {
+      "x": 320,
+      "y": 1840,
+      "z": 34
+    },
+    "StoryLine/Sailors of the Stars/Scenes/Act 5/05-35 Elves and the Long Hunt.md": {
+      "x": 640,
+      "y": 1840,
+      "z": 35
+    },
+    "StoryLine/Sailors of the Stars/Scenes/Act 5/05-36 Kyouka's Fake Death.md": {
+      "x": 960,
+      "y": 1840,
+      "z": 36
+    },
+    "StoryLine/Sailors of the Stars/Scenes/Act 5/05-37 Willow — Two Thresholds.md": {
+      "x": 0,
+      "y": 2070,
+      "z": 37
+    },
+    "StoryLine/Sailors of the Stars/Scenes/Act 5/05-38 Willow at the Wood-Elf Court.md": {
+      "x": 320,
+      "y": 2070,
+      "z": 38
+    },
+    "StoryLine/Sailors of the Stars/Scenes/Act 5/05-39 The Snow-Elf Princess.md": {
+      "x": 640,
+      "y": 2070,
+      "z": 39
+    },
+    "StoryLine/Sailors of the Stars/Scenes/Act 5/05-40 The Glacier Knight.md": {
+      "x": 960,
+      "y": 2070,
+      "z": 40
+    },
+    "StoryLine/Sailors of the Stars/Scenes/Act 5/05-41 The Barren-Womb Clinic.md": {
+      "x": 0,
+      "y": 2300,
+      "z": 41
+    },
+    "StoryLine/Sailors of the Stars/Scenes/Act 5/05-42 Rebecca and the Princess.md": {
+      "x": 320,
+      "y": 2300,
+      "z": 42
+    },
+    "StoryLine/Sailors of the Stars/Scenes/Act 5/05-43 Water Tower.md": {
+      "x": 640,
+      "y": 2300,
+      "z": 43
+    },
+    "StoryLine/Sailors of the Stars/Scenes/Act 5/05-44 Pre-bat — Constantine.md": {
+      "x": 960,
+      "y": 2300,
+      "z": 44
+    },
+    "StoryLine/Sailors of the Stars/Scenes/Act 5/05-45 Pre-bat — II'red'uss.md": {
+      "x": 0,
+      "y": 2530,
+      "z": 45
+    },
+    "StoryLine/Sailors of the Stars/Scenes/Act 5/05-46 Pre-bat — Narcissah.md": {
+      "x": 320,
+      "y": 2530,
+      "z": 46
+    },
+    "StoryLine/Sailors of the Stars/Scenes/Act 5/05-47 Vampire-Bat Opera.md": {
+      "x": 640,
+      "y": 2530,
+      "z": 47
+    },
+    "StoryLine/Sailors of the Stars/Scenes/Act 5/05-48 Bat Crossing.md": {
+      "x": 960,
+      "y": 2530,
+      "z": 48
+    },
+    "StoryLine/Sailors of the Stars/Scenes/Act 5/05-49 The Public Square.md": {
+      "x": 0,
+      "y": 2760,
+      "z": 49
+    },
+    "StoryLine/Sailors of the Stars/Scenes/Act 5/05-50 The Holy Light Ordeal.md": {
+      "x": 320,
+      "y": 2760,
+      "z": 50
+    },
+    "StoryLine/Sailors of the Stars/Scenes/Act 5/05-51 Marcus Aurelian's Death.md": {
+      "x": 640,
+      "y": 2760,
+      "z": 51
+    },
+    "StoryLine/Sailors of the Stars/Scenes/Act 5/05-52 II'red'uss's Death.md": {
+      "x": 960,
+      "y": 2760,
+      "z": 52
+    },
+    "StoryLine/Sailors of the Stars/Scenes/Act 5/05-53 Dead-Man's Doves.md": {
+      "x": 0,
+      "y": 2990,
+      "z": 53
+    },
+    "StoryLine/Sailors of the Stars/Scenes/Act 5/05-54 Richter — Epilogue.md": {
+      "x": 320,
+      "y": 2990,
+      "z": 54
+    },
+    "StoryLine/Sailors of the Stars/Scenes/Act 1/01-02 The Spymaster's Validation.md": {
+      "x": 640,
+      "y": 230,
+      "z": 7
+    },
+    "StoryLine/Sailors of the Stars/Scenes/Act 1/01-05 The Performance.md": {
+      "x": 0,
+      "y": 230,
+      "z": 5
+    }
+  }
 }

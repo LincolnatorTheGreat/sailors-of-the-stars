@@ -137,7 +137,7 @@ Also: [[Lucius Aurelian]]'s public anti-slavery declaration at end of Book I (af
   - Historical and moral perspective, as well as the history of science and mathematics from [[Marcus Hale]]
 - Constantine's initial crush on [[Helen Reed]] (who is happily married and uninterested) fades. Prolonged exposure to Helen, [[Sasha Veld]], and [[Aelindoriel]]'s avatar changes his tastes; later court seduction attempts fail.
 - **Scripture truth (hidden in Book I):** Constantine leaves believing he found the book himself. The truth — that [[Faustina Aurelian]] planted it as bait (**provenance locked 2026-09-16:** she found a hidden copy in her chambers left by a previous Christian empress; which empress OPEN — see [[Faustina Aurelian#Planted-copy provenance (locked — 2026-09-16)|Faustina § Planted-copy provenance]]), that the [[Aurelian Secret Society]] debated confiscation, and that [[Ruth the Maid]] meant to take it quietly and was a day too late — remains unrevealed until later. Faustina's long game (life-extension through a sacrificed child; the nameless girl fathered by [[Felix Aurelian]] upon [[Kyouka]]; founding her own coven as immortal god-empress) operates off-page in Book I but is the hidden engine of the court's malice. **Secret colonial printing** of Scripture for Society distribution runs in Movement Two (see §4d).
-- **Spymaster death (RULED — 2026-09-16):** The [[Court Spymaster]] does **not** survive Book I — he dies horribly in [[01-24 The Crown of Thorns]]. Supersedes “Spymaster survival / resent observer through early restoration.” His private chess humiliation with Felix (Felix intentionally lets him win; the spymaster knows it) remains load-bearing through Book I as the micro-level version of the figurehead never being as useless as the court arranged him to be — but it ends with his execution, not a lingering post-abdication presence.
+- **Spymaster death (RULED — 2026-09-16):** The [[Court Spymaster]] does **not** survive Book I — he dies horribly in [[01-66 The Crown of Thorns]]. Supersedes “Spymaster survival / resent observer through early restoration.” His private chess humiliation with Felix (Felix intentionally lets him win; the spymaster knows it) remains load-bearing through Book I as the micro-level version of the figurehead never being as useless as the court arranged him to be — but it ends with his execution, not a lingering post-abdication presence.
 - [[Daisy]] actively ships Constantine × Sasha and sabotages rival approaches. At first what was an attempt to redirect potentially problematic lust eventually becomes mutual attraction after a couple years, where Constantine has matured significantly and is now 19, and an accomplished leader of men in battle and statecraft.
 
 ---
@@ -177,7 +177,7 @@ Source: [[Book I — Structure Draft]] §8 / §13.
 - It works, which **forces the spymaster to buy mercenaries**.
 - **Source (locked — 2026-09-16):** both mercenary waves are bought from **[[Severiana]]**, the martial cousin-claimant with the largest army, which sells its surplus soldiers (see [[Successor States]]).
 - **The spymaster drains the treasury** paying for them.
-- Full scene file: [[01-16 The Jericho Demonstration]].
+- Full scene file: [[01-53 The Jericho Demonstration]].
 
 ---
 
@@ -255,7 +255,7 @@ Source: [[Book I — Structure Draft]] §8.
 - **Spymaster:** refuses surrender and orders the **gates barred**.
 - **Felix's moment:** that is what makes **Felix denounce him**.
 - **The save:** Felix is saved by **his own praetorian guard**, finally doing their actual job, because they are terrified of dying pointlessly to artillery for the spymaster's pride.
-  - **Supersedes** "saved only by last-second intervention from the away team" (stale on [[Felix Aurelian]] and [[01-21 Book I Closer — Abdication]]).
+  - **Supersedes** "saved only by last-second intervention from the away team" (stale on [[Felix Aurelian]] and [[01-64 Book I Closer — Abdication]]).
 - **Would the colonists have fired on a barred city?** The clock was a **plan**: ultimatum long enough that the people would revolt to escape. As the deadline neared they would have **announced one section of the city to be targeted the next day**, flattened it, then moved on (**evacuation offer in miniature, inside the walls**). Some casualties if people stay in targeted districts; colonists have done everything they can to avoid them.
 - **Felix's second motive:** the spymaster announced the gate-barring **as an edict in Felix's name**. The city's people would have torn Felix apart for it. Denouncement is courage and survival at once.
 
@@ -271,8 +271,8 @@ Source: [[Book I — Structure Draft]] §8.
 
 Source: [[Book I — Structure Draft]] §16.
 - ~~Book I ends with Constantine finally asking Lucius to teach him magic.~~ **Superseded 2026-09-16:** Constantine's request to learn magic is the **penultimate** beat.
-- ~~**Open:** whether the request comes before or after [[01-24 The Crown of Thorns]].~~ **Locked 2026-09-16:** crown of thorns → magic request → Faustina reveal **FINAL** (no longer OPEN relative to the crown).
-- **Order (locked — 2026-09-16):** [[01-24 The Crown of Thorns]] → Constantine asks Lucius to teach him magic ([[Book I Outline]] ch. 67) → Faustina's reveal — [[01-22 Faustina's Mask Off]] / [[01-25 Book I Coda — First Succubus]] (to be merged) as the **final scene**.
+- ~~**Open:** whether the request comes before or after [[01-66 The Crown of Thorns]].~~ **Locked 2026-09-16:** crown of thorns → magic request → Faustina reveal **FINAL** (no longer OPEN relative to the crown).
+- **Order (locked — 2026-09-16):** [[01-66 The Crown of Thorns]] → Constantine asks Lucius to teach him magic ([[Book I Outline]] ch. 67) → Faustina's reveal — [[01-68 Faustina's Mask Off]] / [[01-68 Faustina's Mask Off]] (to be merged) as the **final scene**.
 
 
 Related: [[Overview]] · [[Book II]] · [[Books 3-4]] · [[Endgame]] · [[Book I Contact]] · [[Book I — Structure Draft]] · [[TODO]]

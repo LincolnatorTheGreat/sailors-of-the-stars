@@ -6,7 +6,7 @@ act: 5
 chapter: 5
 status: idea
 pov: ""
-synopsis: "At the end of the victory parade, Narcissah lands on the podium and hijacks Constantine's own microphone for a final monologue — airborne plague announced (A6), conduit/anchor (A7), Herald of Sacrifice already published; secretly aimed at breaking Daisy by breaking Constantine. Daisy's jumbotron counter."
+synopsis: At the end of the victory parade, Narcissah lands on the podium and hijacks Constantine's own microphone for a final monologue — airborne plague announced (A6), conduit/anchor (A7), Herald of Sacrifice already published; secretly aimed at breaking Daisy by breaking Constantine. Daisy's jumbotron counter.
 characters:
   - "[[Narcissah]]"
   - "[[Constantine Aurelian]]"

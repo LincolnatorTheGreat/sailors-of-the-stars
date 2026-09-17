@@ -91,7 +91,7 @@ Loose short sundress / romper-style dress with deep cleavage and no bra. Designe
 - Ship mothers and infants: primary professional focus.
 - Medical team and ship AIs: coordinates closely for infant care logistics.
 - **[[Helen Reed]]**: No pre-mission relationship. Sketched beat, placement open (locked — 2026-09-12): Helen privately believes she passed a basilisk test Rebecca failed, by never having cosmetic surgery. She is wrong on both counts — Rebecca's fall was lust, not vanity, and the surgery was fertility-functional, not cosmetic (the bunny ears and tail were a joke, not a beauty choice). Helen figuring this out deepens the friendship and recontextualizes how she sees Rebecca. See [[Helen Reed#The all-natural hypocrisy (locked — 2026-09-12)|Helen Reed § The all-natural hypocrisy]].
-- **[[Ruth the Maid|Ruth]] (locked — 2026-09-13):** Book I, right after the Heaven misunderstanding clears — extracts and freezes Ruth's eggs after learning her history of miscarriages and the exposed infant daughter. No obligation attached. Full scene → [[01-06 Ruth's Fertility Offer]]. Payoff years later: after Ruth marries [[Felix Aurelian]], these are the eggs Rebecca's IVF uses.
+- **[[Ruth the Maid|Ruth]] (locked — 2026-09-13):** Book I, right after the Heaven misunderstanding clears — extracts and freezes Ruth's eggs after learning her history of miscarriages and the exposed infant daughter. No obligation attached. Full scene → [[01-23 Ruth's Fertility Offer]]. Payoff years later: after Ruth marries [[Felix Aurelian]], these are the eggs Rebecca's IVF uses.
 
 ## Snow-elf princess (locked — 2026-09-12)
 

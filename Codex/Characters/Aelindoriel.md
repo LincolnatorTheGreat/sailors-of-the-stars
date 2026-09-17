@@ -66,4 +66,4 @@ All AIs render in non-photorealistic styles by design. Aelindoriel’s avatar is
 ![[aelindoriel.jpg]]
 
 
-Related: [[Away team]] · [[Willow]]
+Related: [[Away Team]] · [[Willow]]

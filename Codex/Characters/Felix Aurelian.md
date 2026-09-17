@@ -3,34 +3,34 @@ type: character
 name: Felix Aurelian
 group: Local
 aliases:
-- Felix Aurelian
-- the figurehead emperor
-- "Constantine's father"
-- the happy father
-nickname: "Felix Aurelian, the figurehead emperor, Constantine's father, the happy father"
+  - Felix Aurelian
+  - the figurehead emperor
+  - Constantine's father
+  - the happy father
+nickname: Felix Aurelian, the figurehead emperor, Constantine's father, the happy father
 tagline: occupation
 occupation: Figurehead emperor of the Capital State
 role: Father of Constantine; older brother of Lucius; husband of Faustina until the marriage is politically dead
 family: "One son (Constantine) and two full daughters by Faustina (names open). Daughter by Kyouka: the nameless girl, adopted after rescue. Later marries Ruth the Maid."
 personality: Cowardly, not stupid. Raised to be pleasant and irrelevant. Fond but distant — the shape coercion took from the outside.
 externalMotivation: To become a father worthy of the incredible son he does not feel he deserves to be the father of.
-flaws: "Complicity by docility. Learned the lesson the spymaster taught with Dominicus perfectly, and paid twice — once in his brother's blood, once in his own son's face."
-fears: "Fear is not secondhand: Dominicus was crowned emperor for about a month before an \"unfortunate accident.\" Felix inherited knowing exactly what the crown had just done."
-misbelief: "Was forced under threat of death to personally berate Constantine as a failure — a lie he never believed. From outside: \"fond, distant\"; from inside: watching himself do to his son exactly what he knew was false."
-formativeMemories: "Forced berating of Constantine (age 11–12) after the boy replicated Lucius's lightning-bolt spell; under Court Spymaster threat Felix bans him from magic (reward afterward was Kyouka). Dominicus's murder as demonstration that resisting the court is fatal."
+flaws: Complicity by docility. Learned the lesson the spymaster taught with Dominicus perfectly, and paid twice — once in his brother's blood, once in his own son's face.
+fears: 'Fear is not secondhand: Dominicus was crowned emperor for about a month before an "unfortunate accident." Felix inherited knowing exactly what the crown had just done.'
+misbelief: 'Was forced under threat of death to personally berate Constantine as a failure — a lie he never believed. From outside: "fond, distant"; from inside: watching himself do to his son exactly what he knew was false.'
+formativeMemories: Forced berating of Constantine (age 11–12) after the boy replicated Lucius's lightning-bolt spell; under Court Spymaster threat Felix bans him from magic (reward afterward was Kyouka). Dominicus's murder as demonstration that resisting the court is fatal.
 startingPoint: Emperor in name only; courtiers raised him to be pleasant and irrelevant after Dominicus died resisting them.
 goal: Become, by degrees, the father he was forced to fail.
 expectedChange: "Abdication is first real courage (still closer to withdrawal). Book II: raising the nameless girl with Ruth is actual fatherhood rehearsal. Endgame post-declaration moment remains; Holy Light reach beat superseded 2026-09-15 (A10) — replacement OPEN. Marries Ruth after the court is broken."
 created: 2026-09-12
 modified: 2026-09-16
 tags:
-- sailors-of-the-stars/Book/I
-- sailors-of-the-stars/Book/II
-- sailors-of-the-stars/Canon/Locked
-- sailors-of-the-stars/Canon/Open
-- sailors-of-the-stars/Faction/House_Aurelian
-- sailors-of-the-stars/Race/Human
-- sailors-of-the-stars/Theme/Succession
+  - sailors-of-the-stars/Book/I
+  - sailors-of-the-stars/Book/II
+  - sailors-of-the-stars/Canon/Locked
+  - sailors-of-the-stars/Canon/Open
+  - sailors-of-the-stars/Faction/House_Aurelian
+  - sailors-of-the-stars/Race/Human
+  - sailors-of-the-stars/Theme/Succession
 ---
 
 # Felix Aurelian — The Figurehead Emperor
@@ -55,15 +55,15 @@ He had a mild, inconsequential suspicion that he might have gotten a gorgeous co
 
 His arc across the books is becoming, by degrees, the father he was forced to fail. **Abdication** is the first real act of courage, but it is still closer to withdrawal than engagement — he removes himself from danger rather than stepping actively into a hard role for his son. **The nameless girl**, in Book II, is the actual rehearsal: a fresh relationship with no history of coerced betrayal attached, lower stakes, where "raising her with Ruth is actual fatherhood" already stands locked on his own Character Arc. He learns to be present there first, where nothing forced him to lie to her yet. **Constantine** is where it's hardest, because the specific harm runs years deep and was never his own choice to begin — and it's why the post-declaration moment (see § Later, after the declaration) remains a payoff of the arc: a time he gets to say, without a blade over his own throat, what he has always actually believed about his son. **The Holy Light Ordeal "what finally reaches his son" beat is superseded 2026-09-15 (A10)** — replacement OPEN; do not treat the old two-attempt answer as live canon.
 
-**Open — does Constantine ever learn the coercion was real, not doubt: resolved 2026-09-13.** He does — at the abdication (see [[01-21 Book I Closer — Abdication#The public denouncement|01-21 Book I Closer — Abdication § The public denouncement]]): Felix declares the spymaster's crimes in open court **while the city gates are still shut** (Constantine not yet present); **after the gates open**, he tells Constantine **face to face** that he knew he was worthy all along. *(Two moments — locked 2026-09-16; supersedes "in open court / publicly" as a single combined beat.)* This means the Endgame father-moments land on a relationship that was already repaired at the root, years earlier — continuation and deepening of a father who is already actively present, not the first time Constantine learns his father believed in him. Write accordingly: relief and growth, not revelation. **Note 2026-09-15:** § What finally reaches his son (Holy Light) is superseded / OPEN; § Later, after the declaration remains locked.
+**Open — does Constantine ever learn the coercion was real, not doubt: resolved 2026-09-13.** He does — at the abdication (see [[01-64 Book I Closer — Abdication#The public denouncement|01-21 Book I Closer — Abdication § The public denouncement]]): Felix declares the spymaster's crimes in open court **while the city gates are still shut** (Constantine not yet present); **after the gates open**, he tells Constantine **face to face** that he knew he was worthy all along. *(Two moments — locked 2026-09-16; supersedes "in open court / publicly" as a single combined beat.)* This means the Endgame father-moments land on a relationship that was already repaired at the root, years earlier — continuation and deepening of a father who is already actively present, not the first time Constantine learns his father believed in him. Write accordingly: relief and growth, not revelation. **Note 2026-09-15:** § What finally reaches his son (Holy Light) is superseded / OPEN; § Later, after the declaration remains locked.
 
 ### The core berating scene, with its own worse flashback
 
-*Locked — 2026-09-13.* A flashback to Constantine's childhood shows Felix forced to berate him. Inside that flashback, Felix has a flashback of his own: the [[Court Spymaster]] cruelly congratulating him on his "performance" afterward, and rewarding him with a new, extraordinarily beautiful, wildly seductive courtesan to enjoy — unbeknownst to the reader at the time, [[Kyouka]]. This is the actual origin of "the incredible night" already locked on [[01-23 The Courtesan]] and Kyouka's own sheet: not chance, but the spymaster's reward mechanism for successful cruelty, with the nameless girl conceived from an encounter that began as payment for an act against her own half-brother. Full scene: [[01-05 The Performance]].
+*Locked — 2026-09-13.* A flashback to Constantine's childhood shows Felix forced to berate him. Inside that flashback, Felix has a flashback of his own: the [[Court Spymaster]] cruelly congratulating him on his "performance" afterward, and rewarding him with a new, extraordinarily beautiful, wildly seductive courtesan to enjoy — unbeknownst to the reader at the time, [[Kyouka]]. This is the actual origin of "the incredible night" already locked on [[01-23 The Courtesan]] and Kyouka's own sheet: not chance, but the spymaster's reward mechanism for successful cruelty, with the nameless girl conceived from an encounter that began as payment for an act against her own half-brother. Full scene: [[01-12 The Peace Offering]].
 
 ## The peace offering (locked — 2026-09-13; timeline RULED — 2026-09-16)
 
-*Supersedes the 2026-09-13 conflation that put the courtesan-offer in the present.* Full scene: [[01-02 The Peace Offering]].
+*Supersedes the 2026-09-13 conflation that put the courtesan-offer in the present.* Full scene: [[01-12 The Peace Offering]].
 
 - **Present (after Constantine's escape):** Faustina's rage is the **failed Felix-death plan** (RULED) — she had hoped he would get himself killed declaring his son's worth / taking a fatal risk against the [[Court Spymaster]]; his cowardice foils it. First-pass reading is grief over their missing son. See [[Faustina Aurelian#Long game (locked — 2026-09-08)|Faustina Aurelian § Long game]].
 - **Flashback (years earlier, right after the reward night above):** the earlier rage; she calls him a **worthless coward**; his panicked offer of [[Kyouka]] as a slave; her shocked laugh; the remark about preferring women's company. That night is the origin of Faustina's "occasional lover after her marriage" relationship with Kyouka and the start of that relationship. The earlier rage was "never really about their son" — **what it *was* about remains OPEN**; do not invent.
@@ -71,7 +71,7 @@ His arc across the books is becoming, by degrees, the father he was forced to fa
 
 ## The Performance berating trigger (locked — 2026-09-16)
 
-**What precipitates the coerced berating** (scene: [[01-05 The Performance]]; detail on Constantine's side: [[Constantine Aurelian#The Performance — lightning berating (locked — 2026-09-16)|Constantine Aurelian § The Performance]]):
+**What precipitates the coerced berating** (scene: [[01-12 The Peace Offering]]; detail on Constantine's side: [[Constantine Aurelian#The Performance — lightning berating (locked — 2026-09-16)|Constantine Aurelian § The Performance]]):
 
 1. At Constantine's birthday party (Constantine age **11–12**), [[Lucius Aurelian]] demonstrates the lightning-bolt spell — feared because it often **stops the heart** with little visible damage.
 2. After seeing it **once**, Constantine replicates and casts it to impress his tutor (geometry genius; Platonic magic as nested 3-D visualization).
@@ -87,7 +87,7 @@ Source: [[Book I — Structure Draft]] §8 / §20.
 
 - Spymaster refuses surrender and orders the **gates barred** so no one can leave — that is what makes Felix **denounce him**.
 - **Second motive:** the spymaster announced the gate-barring **as an edict in Felix's name**. The city's people would have torn Felix apart for it. Denouncement is courage and survival at once.
-- **Peace Offering placement:** right after Constantine's escape; flashback while Felix hesitates at Faustina's screaming door; ends when the courtesan arrives. Scene: [[01-02 The Peace Offering]].
+- **Peace Offering placement:** right after Constantine's escape; flashback while Felix hesitates at Faustina's screaming door; ends when the courtesan arrives. Scene: [[01-12 The Peace Offering]].
 - **Chess interlude (Movement One):** the spymaster is trolled at chess by Felix, leaves angrily, and receives the first-contact caravan report (metal arm catching a sword). See [[Book I Contact#Movement One POV structure (locked — 2026-09-16)|Book I Contact § Movement One POV]].
 
 ## The courtesan (locked — 2026-09-11)

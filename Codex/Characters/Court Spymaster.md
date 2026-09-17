@@ -19,7 +19,7 @@ tags:
 
 **Role:** Spymaster and senior operative of the Capital State court apparatus
 **Affiliation:** The figurehead emperor’s household / court apparatus — not loyal to [[Constantine Aurelian]]; loyal to the court’s self-preservation
-**Status:** Dead at end of Book I — dies horribly in [[01-24 The Crown of Thorns]] (RULED 2026-09-16). Supersedes earlier “survives / persistent court presence” lines on this sheet.
+**Status:** Dead at end of Book I — dies horribly in [[01-66 The Crown of Thorns]] (RULED 2026-09-16). Supersedes earlier “survives / persistent court presence” lines on this sheet.
 **Personal name:** Still open (user: ask before locking)
 
 ## Overview
@@ -35,7 +35,7 @@ The court’s senior intelligence operative. He ordered Constantine’s tutors t
 
 ## The office (locked — 2026-09-13)
 
-As he suffers through his own execution — see [[01-24 The Crown of Thorns]] — he has his own flashback, and it has a precise sequence. Not long after the failed assassination, the assassin himself returns first: trembling, missing an eye, giving an unbelievable report to a disbelieving spymaster. Sent out of the room. The spymaster does not believe a word of it and is about to order the man liquidated for the failure and the embarrassment — and then Kyouka appears from nowhere in his own, highly guarded office, pins him to his desk, and dangles the assassin's harvested eyeball over his head. She tells him that if he speaks a word of what he has seen to anyone, she will personally tear him limb from limb, and he believes her completely. She demands he chew and swallow the eye as proof of the vow. He does, with pathetic, total cowardice.
+As he suffers through his own execution — see [[01-66 The Crown of Thorns]] — he has his own flashback, and it has a precise sequence. Not long after the failed assassination, the assassin himself returns first: trembling, missing an eye, giving an unbelievable report to a disbelieving spymaster. Sent out of the room. The spymaster does not believe a word of it and is about to order the man liquidated for the failure and the embarrassment — and then Kyouka appears from nowhere in his own, highly guarded office, pins him to his desk, and dangles the assassin's harvested eyeball over his head. She tells him that if he speaks a word of what he has seen to anyone, she will personally tear him limb from limb, and he believes her completely. She demands he chew and swallow the eye as proof of the vow. He does, with pathetic, total cowardice.
 
 He obviously believes the assassin now. After she leaves, he scraps the liquidation order and replaces it with a promotion instead — the man who told the truth and nearly died for it is worth more alive and loyal than dead and embarrassing. This is why the spymaster has never told anyone what Kyouka actually is, for years — not discretion, terror.
 
@@ -69,14 +69,14 @@ Additive to existing suppression material; coordinate with other Book I Structur
 
 ## Validation compulsion (locked — 2026-09-11)
 
-Moved to scene → [[01-07 The Spymaster's Validation]]
+Moved to scene → [[01-02 The Spymaster's Validation]]
 
 ## Character Arc
 - **The suppressor of heirs:** tutor campaign against Constantine’s self-worth.
 - **The killer of a sitting emperor:** Dominicus, one month on the throne.
 - **Two attempts on Constantine:** palace closet (fails: cart, bedsheets, dead-drop); forest search party (fails: away team, guns, Taillights). Full blocking: [[Book I Contact]].
 - **The chess humiliation (ongoing through Book I).**
-- **Dies at the end of Book I (RULED — 2026-09-16):** executed in [[01-24 The Crown of Thorns]]. Supersedes the old “resent survivor / remains useful after abdication” arc — he does not survive Book I.
+- **Dies at the end of Book I (RULED — 2026-09-16):** executed in [[01-66 The Crown of Thorns]]. Supersedes the old “resent survivor / remains useful after abdication” arc — he does not survive Book I.
 
 ## Personality & Manner
 - Petty, arrogant, inferiority complex, hamfisted because the court has never required subtlety, compulsive need to have power confirmed out loud.
@@ -84,13 +84,13 @@ Moved to scene → [[01-07 The Spymaster's Validation]]
 ## Political Function
 - Proximate cause of Constantine’s flight.
 - Structural antagonist for the figurehead arrangement.
-- Removed at the end of Book I ([[01-24 The Crown of Thorns]]); his death does not by itself remake the court — abdication and restoration still change the rules. Supersedes “persistent internal problem; not solved by removing him.”
+- Removed at the end of Book I ([[01-66 The Crown of Thorns]]); his death does not by itself remake the court — abdication and restoration still change the rules. Supersedes “persistent internal problem; not solved by removing him.”
 
 ## Key Events (Locked Timeline)
 - **Pre-story:** Tutor suppression. Dominicus crowned ~one month, then murdered. Felix cooperative through demonstrated violence.
 - **Opening:** Tutor one reports Euclid broken and means to send the proof to a **colleague**; spymaster threatens (body if he tells the boy) and name-drops the last emperor. Tutor killed before he can communicate Constantine's genius to the world (plagiarise → boy learns he is a genius; credit → everyone asks who) — **refines** the tell-the-boy threat; see [[Book I Contact#Why the first tutor is killed (locked — 2026-09-16)|Book I Contact § Why the first tutor is killed]]. Tutor vanishes. Tutor two funded, then bolts after Scripture is quoted. Palace attempt. Road hunt.
 - **After forest:** Assassin leader reports the abduction immediately; spymaster keeps Constantine publicly *missing*; weeks later a household spy at [[Lucius Aurelian]]’s manor reports the sky-people with Constantine (see [[Book I]] §3b–4).
-- **End of Book I (RULED — 2026-09-16):** Dies horribly in [[01-24 The Crown of Thorns]]. Supersedes “survives; court machinery broken by abdication without removing him personally.”
+- **End of Book I (RULED — 2026-09-16):** Dies horribly in [[01-66 The Crown of Thorns]]. Supersedes “survives; court machinery broken by abdication without removing him personally.”
 
 ## Related
 - [[Constantine Aurelian]] · [[Felix Aurelian]] · [[Dominicus Aurelian]] · [[Lucius Aurelian]] · [[Ruth the Maid]] · [[Book I Contact]]

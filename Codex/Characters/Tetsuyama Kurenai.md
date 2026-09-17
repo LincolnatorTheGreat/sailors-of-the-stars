@@ -3,22 +3,22 @@ type: character
 name: Tetsuyama Kurenai
 group: Local
 aliases:
-- Tetsuyama Kurenai
-- The Oni Guard
-- "Princess's Sword"
-- The Straight Man
-nickname: "Tetsuyama Kurenai, The Oni Guard, Princess's Sword, The Straight Man"
+  - Tetsuyama Kurenai
+  - The Oni Guard
+  - Princess's Sword
+  - The Straight Man
+nickname: Tetsuyama Kurenai, The Oni Guard, Princess's Sword, The Straight Man
 tagline: occupation
 occupation: Personal guard, sworn sword, closest servant and friend to Inari Haruka
 role: Oni samurai guard; emotional anchor and straight man to the princess; eventual romantic interest of Jack Harlan
 image: StoryLine/Sailors of the Stars/Images/Tetsuyama Kurenai.jpg
 gallery:
-- path: StoryLine/Sailors of the Stars/Images/Tetsuyama Kurenai.jpg
-  caption: ""
-appearance: "Female oni; 6'3\"; tall muscular amazon build; dark red skin. Long dark hair usually in a practical warrior's knot (or loose off-duty). Sharp bright eyes — intense, observant. Practical armor or sturdy combat clothing; twin swords (katana and wakizashi). Expression usually neutral or mildly annoyed; genuine warmth for the princess or, later, Jack."
+  - path: StoryLine/Sailors of the Stars/Images/Tetsuyama Kurenai.jpg
+    caption: ""
+appearance: Female oni; 6'3"; tall muscular amazon build; dark red skin. Long dark hair usually in a practical warrior's knot (or loose off-duty). Sharp bright eyes — intense, observant. Practical armor or sturdy combat clothing; twin swords (katana and wakizashi). Expression usually neutral or mildly annoyed; genuine warmth for the princess or, later, Jack.
 distinguishingFeatures: One small sharp horn protruding from forehead — mark of high-status oni warriors; pointed oni horns visible, unhidden (pride and status); twin swords designed for tight quarters; Australium kanabo (gift from Saxton).
-quirks: "Calls Haruka \"my princess\" in public and \"you fool\" in private."
-personality: "A samurai at heart — honor, duty, personal loyalty. Socially direct to the point of bluntness; does not understand courtly indirection. Fiercely protective; capable of extreme violence without hesitation; calm in combat. Attached to etiquette; continuously exasperated by the princess's socially oblivious antics while protecting her unconditionally. Respects competence above rank."
+quirks: Calls Haruka "my princess" in public and "you fool" in private.
+personality: A samurai at heart — honor, duty, personal loyalty. Socially direct to the point of bluntness; does not understand courtly indirection. Fiercely protective; capable of extreme violence without hesitation; calm in combat. Attached to etiquette; continuously exasperated by the princess's socially oblivious antics while protecting her unconditionally. Respects competence above rank.
 externalMotivation: "Protect the princess. Marriage terms: she must learn to place family before her duties as a samurai if she is ever to actually marry Jack — duty without a house is what she already has."
 strengths: Elite swordsmanship and personal combat; tactical awareness; deep knowledge of oni martial traditions and honor codes; bridge between cultures when the princess is too excited to speak clearly.
 flaws: Protective intensity creates recurring social friction; must learn to put family before the oath if they are ever to marry.
@@ -30,13 +30,13 @@ expectedChange: Romance with Jack builds through parallel missions; the wreck is
 created: 2026-09-12
 modified: 2026-09-16
 tags:
-- sailors-of-the-stars/Canon/Locked
-- sailors-of-the-stars/Canon/Open
-- sailors-of-the-stars/Faction/Kitsune_Empire
-- sailors-of-the-stars/Race/Oni
-- sailors-of-the-stars/Theme/Abandonment_Motherhood
-- sailors-of-the-stars/Theme/Pride
-- sailors-of-the-stars/Tradition/Kitsune_Magic/Oni_Ki
+  - sailors-of-the-stars/Canon/Locked
+  - sailors-of-the-stars/Canon/Open
+  - sailors-of-the-stars/Faction/Kitsune_Empire
+  - sailors-of-the-stars/Race/Oni
+  - sailors-of-the-stars/Theme/Abandonment_Motherhood
+  - sailors-of-the-stars/Theme/Pride
+  - sailors-of-the-stars/Tradition/Kitsune_Magic/Oni_Ki
 ---
 
 # Tetsuyama Kurenai — Sworn Sword of Princess Inari Haruka

@@ -80,8 +80,8 @@ Runabout (*Yumebari*) name locked; trailing main-colony ship names. Formal name 
 - **Jack two-beat blade-catch locked (2026-09-11):** first beat is that failed first-contact de-escalation (before guns). Second beat is the forest ambush. Motif, not a collapse of the two incidents.
 
 ### 2.2b Book I vault ops (Batch 4 — 2026-09-16)
-- [ ] **Approved scene merges (do not rename/merge yet — Storyline pass):** [[01-12 The Courtyard Bolt]] / [[01-13 Marcus and the Bolt]] / [[01-14 Same Night — the Satan Line]]; [[01-15 The Later Sitting]] / [[01-10 Two Catches Only]] / [[01-09 First Astrassil]]; [[01-22 Faustina's Mask Off]] / [[01-25 Book I Coda — First Succubus]]. See [[Book I Outline]].
-- [ ] **Rename pending Lincoln's approval:** [[01-04 Ruth Refuses the Confiscation]] title is stale (Ruth postponed, not refused). Rename only inside Obsidian so links update.
+- [ ] **Approved scene merges (do not rename/merge yet — Storyline pass):** [[01-28 The Courtyard Bolt]] / [[01-28 The Courtyard Bolt]] / [[01-28 The Courtyard Bolt]]; [[01-28 The Courtyard Bolt]] / [[01-29 Two Catches Only]] / [[01-29 Two Catches Only]]; [[01-68 Faustina's Mask Off]] / [[01-68 Faustina's Mask Off]]. See [[Book I Outline]].
+- [ ] **Rename pending Lincoln's approval:** [[01-09 Ruth Refuses the Confiscation]] title is stale (Ruth postponed, not refused). Rename only inside Obsidian so links update.
 
 
 ### 2.3 Revelation Timing — Nukes & Main Ships

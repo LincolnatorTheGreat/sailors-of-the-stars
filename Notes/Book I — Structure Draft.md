@@ -35,10 +35,10 @@ These are real conflicts between locked or current files, not style issues.
 1. **Does the court think Constantine is dead? — RULED (2026-09-16).** The assassin leader reports to the spymaster immediately, so the spymaster knows at once what happened. He keeps it quiet, and publicly Constantine is still *missing*. From the spymaster's frame, Constantine was **abducted** by strange people with flying machines that play deafening alien music, impossibly fast horseless carriages, and rapid-shooting crossbows that throw tiny slingstones at impossible speed. He does not know where they took him. **Weeks later**, a spy in [[Lucius Aurelian]]'s household (unnamed) sends a panicked report: the sky-people are *at the manor with Constantine*, allying with Lucius, and teaching him their powerful magic.
    - Stale lines to fix: [[Book I]] §3b ("tracking spies believe the prince is dead"); [[Book I]] §4 and [[Key Early Plot Beats]] #5 ("bodies found weeks later; the court realizes he lives") — **repaired / superseded**.
    - **Bodies discovered — LOCKED (2026-09-16):** not a court reveal that Constantine lives. Forest bodies found by a **local noble's huntsman**; guards recover body + **pierced armor**; noble (Lucius's scholarly friend) brings armor to Lucius, meets the away team, **first political ally outside Lucius**. Spymaster still keeps sky-people secret; Constantine still publicly *missing*.
-2. **Does the spymaster survive Book I? — RULED (2026-09-16).** No. He dies horribly at the end of Book I ([[01-24 The Crown of Thorns]]). Stale lines to fix: [[Court Spymaster]] header *Status*, § Character Arc ("resent survivor"), § Key Events ("survives…"); [[Book I]] §5 "Spymaster survival."
+2. **Does the spymaster survive Book I? — RULED (2026-09-16).** No. He dies horribly at the end of Book I ([[01-66 The Crown of Thorns]]). Stale lines to fix: [[Court Spymaster]] header *Status*, § Character Arc ("resent survivor"), § Key Events ("survives…"); [[Book I]] §5 "Spymaster survival."
 3. **Two Catches placement. — RULED (2026-09-16).** [[Sanctuary Theology]] step 3 stands: after the Later Sitting (itself after both men have slept on the bolt), **not** the same sitting as the courtyard bolt. Scene file and Scene Index updated; ~~"Same sitting, after the courtyard bolt"~~ superseded.
 4. **Key Early Plot Beats #5** says the team "flies Constantine directly to the uncle." [[Book I]] §3b–3c: medevac to orbit, surgery, Heaven, then to the manor. Stale line.
-5. **[[01-02 The Peace Offering]] timeline — RULED (2026-09-16).** [[Felix Aurelian]] § The peace offering stands.
+5. **[[01-12 The Peace Offering]] timeline — RULED (2026-09-16).** [[Felix Aurelian]] § The peace offering stands.
    - **Present (after the escape):** Faustina's rage is the failed Felix-death plan.
    - **Flashback (years earlier, right after the reward night):** the earlier rage, "worthless coward," and the panicked offer of the courtesan as a slave. Her shocked laugh and the remark about preferring women's company both belong to that night. That night is the start of her relationship with the courtesan.
    - The scene file needs rewriting to match.
@@ -59,15 +59,15 @@ Current [[Scene Index]] order contradicts the scene files' own placement notes.
 
 | Scene | Index slot | Where its own locks put it |
 |---|---|---|
-| [[01-02 The Peace Offering]] | 1.5 (before the planted book) | After the palace escape |
-| [[01-06 Ruth's Fertility Offer]] | 3.5 (before the spymaster report) | After Heaven clears, before the manor |
-| [[01-07 The Spymaster's Validation]] | 4 | Inside the opening tutor sequence (right after tutor one) |
-| [[01-10 Two Catches Only]], [[01-09 First Astrassil]] | 6–7 | After the bolt and the Later Sitting |
-| [[01-11 Metrology Before Machines]] | 8 (before the bolt) | Bolt is week one or two; metrology comes later |
-| [[01-18 Book I Forest — Sasha]], [[01-19 Book I Forest — Vespera]] | 14–15 (after the terror ladder) | The opening forest ambush |
+| [[01-12 The Peace Offering]] | 1.5 (before the planted book) | After the palace escape |
+| [[01-23 Ruth's Fertility Offer]] | 3.5 (before the spymaster report) | After Heaven clears, before the manor |
+| [[01-02 The Spymaster's Validation]] | 4 | Inside the opening tutor sequence (right after tutor one) |
+| [[01-29 Two Catches Only]], [[01-29 Two Catches Only]] | 6–7 | After the bolt and the Later Sitting |
+| [[01-34 Metrology Before Machines]] | 8 (before the bolt) | Bolt is week one or two; metrology comes later |
+| [[01-16 Book I Forest — Sasha]], [[01-16 Book I Forest — Sasha]] | 14–15 (after the terror ladder) | The opening forest ambush |
 | [[01-20 Jack's Paladin Thread]] | 16 | Endgame material (water tower); not a Book I scene |
 
-**Consolidation candidates** (one scene split across several files): bolt = 01-12 + 01-13 + 01-14; forest = 01-18 + 01-19; mask-off = 01-22 + 01-25. **Not scenes** (rules or state notes): [[01-08 The Teaching Split]], [[01-23 The Courtesan]]. **Mislabelled:** [[01-04 Ruth Refuses the Confiscation]] actually holds the two-incidents blocking; the refusal itself has no scene.
+**Consolidation candidates** (one scene split across several files): bolt = 01-12 + 01-13 + 01-14; forest = 01-18 + 01-19; mask-off = 01-22 + 01-25. **Not scenes** (rules or state notes): [[01-08 The Teaching Split]], [[01-23 The Courtesan]]. **Mislabelled:** [[01-09 Ruth Refuses the Confiscation]] actually holds the two-incidents blocking; the refusal itself has no scene.
 
 ---
 
@@ -80,20 +80,20 @@ Slots marked **NEW** have locked blocking in [[Book I Contact]] or a sheet but n
 Days to weeks. Tight, fast, the book's hook.
 
 1. Tutor one: the proof (non-Euclidean; [[Book I Contact]] § Tutor one), the martyr-geometer (**unnamed**), door slam. → [[01-01 The Tutor's Proof]]
-2. Tutor reports; spymaster names the dead emperor. → [[01-07 The Spymaster's Validation]]
+2. Tutor reports; spymaster names the dead emperor. → [[01-02 The Spymaster's Validation]]
 3. Faustina's walk; the book that was not there. **Locked Ch1 closer.** → [[01-03 The Planted Book]]
 4. **NEW** Tutor two; "if the math isn't wrong"; secondary sources; Ruth's smut tease.
 5. **NEW** Money-funded debates; one source left; he reads Scripture.
 6. **NEW** Ruth's decision: he shows her, she does not take it. (The actual "refuses the confiscation" beat.)
 7. **NEW** "Have you read it?" / "…no…" / "Well, I have." Tutor bolts.
-8. **NEW** Palace night: cart, whistle, bedsheets, the wall, dead-drop, Shattering history. → blocking in [[01-04 Ruth Refuses the Confiscation]]
-9. Felix outside Faustina's door. → [[01-02 The Peace Offering]]. PROPOSED single Felix chapter with a nested memory chain: door (present) → the berating and the reward ([[01-05 The Performance]]) → her rage and the offer (years ago) → back to the door → the courtesan arrives, unnamed → private grief over the miscarriage.
+8. **NEW** Palace night: cart, whistle, bedsheets, the wall, dead-drop, Shattering history. → blocking in [[01-09 Ruth Refuses the Confiscation]]
+9. Felix outside Faustina's door. → [[01-12 The Peace Offering]]. PROPOSED single Felix chapter with a nested memory chain: door (present) → the berating and the reward ([[01-12 The Peace Offering]]) → her rage and the offer (years ago) → back to the door → the courtesan arrives, unnamed → private grief over the miscarriage.
 10. *(No colonist-POV chapter here — decision A, 2026-09-16. Capital-side scenes without Constantine, like the spymaster report and the Peace Offering, still count as "his side" of the story.)*
-11. **NEW** Forest — **first chapter with any colonist POV (PROPOSED).** Jack's second blade-catch carries the flashback to his first one (failed first contact). The same image triggers the assassin leader's Kyouka memory: botany walk, search-party confusion, guns, Jack's second blade-catch, Sasha and Vespera, the eyepatch hesitation, Valkyries. → [[01-18 Book I Forest — Sasha]] + [[01-19 Book I Forest — Vespera]]
+11. **NEW** Forest — **first chapter with any colonist POV (PROPOSED).** Jack's second blade-catch carries the flashback to his first one (failed first contact). The same image triggers the assassin leader's Kyouka memory: botany walk, search-party confusion, guns, Jack's second blade-catch, Sasha and Vespera, the eyepatch hesitation, Valkyries. → [[01-16 Book I Forest — Sasha]] + [[01-16 Book I Forest — Sasha]]
 12. **NEW** Taillights: Ruth's pulse, the defibrillator.
 13. **NEW** Ascent: AR glasses, [[Daisy]], Mach 3, 3–4 G.
 14. **NEW** Ruth's Heaven.
-15. Rebecca's offer. → [[01-06 Ruth's Fertility Offer]]
+15. Rebecca's offer. → [[01-23 Ruth's Fertility Offer]]
 16. **NEW** Court side: the leader reports the abduction; the spymaster buries it (Constantine officially missing); the leader is liquidated; the replacement is hired with no destination yet.
 
 ### Movement Two — Sanctuary (the manor; roughly months 1–24)
@@ -109,15 +109,15 @@ The thesis-bearing body. Locked rule: interleave, never stack classrooms. PROPOS
 - **NEW** Lucius interrogates Ruth about leaving the book → the [[Aurelian Secret Society]] reveal.
 - **NEW** Rifle and range demos; translation pile-up on *magic*.
 - Courtyard bolt + Satan line. → 01-12 / 01-13 / 01-14
-- Later Sitting. → [[01-15 The Later Sitting]]
-- Two Catches → the laugh. → [[01-10 Two Catches Only]]
-- First *Astrassil*. → [[01-09 First Astrassil]]
+- Later Sitting. → [[01-28 The Courtyard Bolt]]
+- Two Catches → the laugh. → [[01-29 Two Catches Only]]
+- First *Astrassil*. → [[01-29 Two Catches Only]]
 
 **Teaching track — order LOCKED 2026-09-16** (interleave war and character beats between steps; never stack)
 1. **Printing press** (Marcus).
 2. **Log and trig tables**, computer-generated and printed. Marcus's Kepler-history framing and his realization about mass-printed tables happen here.
    - **At the same time, in secret (LOCKED 2026-09-16):** the colonists print **Scripture as small-print books** and give them to the [[Aurelian Secret Society]] to distribute to the faithful, many of whom have never seen a copy. Copies of **[[The Martyrdom of Man]]** go with them.
-3. **Metrology and bins** → [[01-11 Metrology Before Machines]].
+3. **Metrology and bins** → [[01-34 Metrology Before Machines]].
 4. **Basic electric circuits and the telegraph (with Morse)** (LOCKED 2026-09-16). Lucius immediately sees the use of sending letters across a continent in moments.
 5. **Relay computer.** Sasha shows him what wired-together relays can do, including recreating the tables locally.
 6. **Photography → microdot → die → fab.**
@@ -128,7 +128,7 @@ The thesis-bearing body. Locked rule: interleave, never stack classrooms. PROPOS
    *(Renamed 2026-09-16 from "Horn of Jacob": the biblical rams' horns that brought down Jericho's walls were blown under **Joshua** (Joshua 6), not Jacob; "Ram's Horn" = battering-ram replacement + that Jericho nod.)*
    - Sasha mentions that **inert kinetic warheads** are also a possible payload: they punch a hole clean through a stone wall and destroy what is behind it through **spalling and fragmentation** of the wall's back face.
    - Lucius realises pure kinetic energy can be immensely destructive, applies that to his orbital mechanics and Newton, does the math, and reaches the terrifying conclusion.
-10. **Terror ladder** → [[01-17 The Terror Ladder]]; the next morning, same breakfast, same pump.
+10. **Terror ladder** → [[01-59 The Terror Ladder]]; the next morning, same breakfast, same pump.
 
 *Placement check:* the heliograph was grouped with Morse and the telegraph in the previous pass. Presumably it now sits at step 4 with Morse. TO CONFIRM.
 
@@ -136,7 +136,7 @@ The thesis-bearing body. Locked rule: interleave, never stack classrooms. PROPOS
 - The spy's report.
 - Seasons of knife attempts.
 - The request for house legions.
-- The Jericho demonstration → [[01-16 The Jericho Demonstration]] (needs local production, so after step 3 at the earliest).
+- The Jericho demonstration → [[01-53 The Jericho Demonstration]] (needs local production, so after step 3 at the earliest).
 - Mercenaries destroyed.
 - The mercy battle.
 - The V-1 drone.
@@ -240,9 +240,9 @@ The thesis-bearing body. Locked rule: interleave, never stack classrooms. PROPOS
 - **GAP — the bridge.** Nothing locked says why Constantine, Lucius, and the away team go to the capital, or how the spymaster is actually overthrown. See decision B.
 - Felix's public denouncement; away team's last-second save; abdication.
 - **NEW** Lucius's public anti-slavery declaration (LOCKED 2026-09-16; placement after the abdication proposed).
-- **NEW** Proposal; acceptance; Faustina leaves in tears. (Order locked 2026-09-16.) → [[01-21 Book I Closer — Abdication]]
-- Crown of thorns; the dismissed rant. → [[01-24 The Crown of Thorns]]
-- Mask-off / first succubus. → [[01-22 Faustina's Mask Off]] + [[01-25 Book I Coda — First Succubus]]
+- **NEW** Proposal; acceptance; Faustina leaves in tears. (Order locked 2026-09-16.) → [[01-64 Book I Closer — Abdication]]
+- Crown of thorns; the dismissed rant. → [[01-66 The Crown of Thorns]]
+- Mask-off / first succubus. → [[01-68 Faustina's Mask Off]] + [[01-68 Faustina's Mask Off]]
 
 ---
 
@@ -253,7 +253,7 @@ The thesis-bearing body. Locked rule: interleave, never stack classrooms. PROPOS
 Consequences (PROPOSED unless noted):
 - The failed first contacts ([[TODO]] §2.2) only need to be developed to the depth the flashbacks use. They still have to explain why the VTOL is hidden and why the team is on foot.
 - **Jack's first blade-catch** must land in reading order before or at the second. Proposal: flash back to it *inside* the forest catch, from Jack's POV. The assassin leader's Kyouka memory fires on the same image, so one moment carries two flashbacks, one per side.
-- The locked Sasha VR-arena flashback ([[01-18 Book I Forest — Sasha]]) is the arrival-news carrier. It goes in or right after the forest.
+- The locked Sasha VR-arena flashback ([[01-16 Book I Forest — Sasha]]) is the arrival-news carrier. It goes in or right after the forest.
 - The ascent and Daisy (slot 13) become the reader's first sustained look at colonial tech, through Constantine's eyes.
 - The [[Helen Optimism Cracks Beat]], if timed before the rescue, becomes a flashback too. The alternative is moving it to the manor.
 - Risk: the SF genre promise waits until the forest, so Movement One has to hook on court intrigue alone.
@@ -281,7 +281,7 @@ Consequences (PROPOSED unless noted):
 **Payoff chain.**
 - In Taillights, lightning restarts Ruth's stopped heart.
 - Later, Constantine learns a defibrillator is a controlled lightning-pulse generator and connects it to the spell's danger.
-- At the manor he could demonstrate the spell and will not, because he refuses to be that careless again. That is why [[Lucius Aurelian]] is the one who shows the crew ([[01-12 The Courtyard Bolt]]).
+- At the manor he could demonstrate the spell and will not, because he refuses to be that careless again. That is why [[Lucius Aurelian]] is the one who shows the crew ([[01-28 The Courtyard Bolt]]).
 - The result is a trauma-fueled fear of miscasting dangerous magic. He must overcome it to become the great war mage he has the talent to be.
 
 **Clarifications (LOCKED 2026-09-16):**
@@ -387,7 +387,7 @@ Consequences (PROPOSED unless noted):
   - **The spymaster's move.** He **refuses surrender and orders the gates barred** so no one can leave.
   - **Felix's moment.** That is what makes **Felix denounce him**.
   - **The save.** Felix is saved by **his own praetorian guard**, finally doing their actual job, because they are terrified of dying pointlessly to artillery for nothing but the spymaster's pride.
-  - **Supersedes** "saved only by last-second intervention from the away team." Stale lines confirmed in [[Felix Aurelian]] and [[01-21 Book I Closer — Abdication]] (the phrase is not in [[Book I]]).
+  - **Supersedes** "saved only by last-second intervention from the away team." Stale lines confirmed in [[Felix Aurelian]] and [[01-64 Book I Closer — Abdication]] (the phrase is not in [[Book I]]).
 - *PROPOSED implications:*
   - **Human shields.** Barring the gates turns the city's people into shields, so the spymaster becomes the party threatening civilians. That is the externalised-cost line, from his side.
   - **Felix's courage fits his arc.** He could not defend his son, but he defends the city. The breach creates the moment; the barred gates create the reason.
@@ -485,7 +485,7 @@ Consequences (PROPOSED unless noted):
   - The houses will notice the difference: their men were spared while the hired killers were not. That is plausibly what finally breaks the coalition.
 - **Constantine's battle.** This matches the locked "accomplished leader of men in battle" by 19. The mercy battle is a moral-center action, not a clever or merely pragmatic one, and he fights it without casting.
 - **The armour (LOCKED 2026-09-16): Sasha's insight.** Modern CAD makes it possible to design adjustable full-body plate that does not need to be bespoke. She gives local smiths the blueprints for each plate to hammer out.
-  - This is the metrology and interchangeable-bins lesson ([[01-11 Metrology Before Machines]]) paying off in armour.
+  - This is the metrology and interchangeable-bins lesson ([[01-34 Metrology Before Machines]]) paying off in armour.
   - *PROPOSED grounding:*
     - Historical munition armour (Almain rivets) was mass-produced and adjustable.
     - The Roman lorica segmentata was already segmented plate, so legionaries will find the kit familiar.
@@ -540,7 +540,7 @@ Consequences (PROPOSED unless noted):
 - [[Marcus Hale]] teaches the historical importance of log tables to calculating Kepler's orbital laws. He then realizes how useful a **mass-printed set of mathematical tables** would be for this world.
 
 **PROPOSED implications:**
-- **Placement.** The lesson belongs on the curriculum path toward accurate astronomy, Newton, and the KKV, so Season 2–3, before [[01-17 The Terror Ladder]]. History supports the link: Kepler's Rudolphine Tables relied on Napier's newly published logarithms.
+- **Placement.** The lesson belongs on the curriculum path toward accurate astronomy, Newton, and the KKV, so Season 2–3, before [[01-59 The Terror Ladder]]. History supports the link: Kepler's Rudolphine Tables relied on Napier's newly published logarithms.
 - **Industrial rule.** The pioneers' compute makes error-free tables trivial. Scale graduations come from photographic reduction and photo-etched screens, a payoff of the photography/microdot lesson, instead of a dividing engine.
 - **The Babbage echo.** Babbage designed the Difference Engine to end errors in printed tables, some of which endangered ships. The colonists' computers produce what he wanted. Marcus would see it.
 - **Naval tie-in.** Tables, chronometers, and slide rules together make longitude navigation.
@@ -709,7 +709,7 @@ Consequences (PROPOSED unless noted):
 - **Bookend.** The book opens with a tutor fleeing from the boy's gift and ends with the boy asking for the teacher he was denied at the palace gate. *(Adjusted: the request is penultimate; Faustina's reveal closes the book.)*
 - **The ban.** Felix's coerced ban on magic dies with the abdication, and the fear begins to turn.
 - **Lucius's "ideal, worthy pupil" payoff.**
-- ~~**Must resolve: the order of the final scenes.**~~ **Resolved 2026-09-16:** request first, then Faustina's reveal as final scene. **Crown position locked 2026-09-16:** after the crown of thorns, immediately before the final scene. [[Book I Coda]] / [[01-25 Book I Coda — First Succubus]] close the book (merge with [[01-22 Faustina's Mask Off]] pending).
+- ~~**Must resolve: the order of the final scenes.**~~ **Resolved 2026-09-16:** request first, then Faustina's reveal as final scene. **Crown position locked 2026-09-16:** after the crown of thorns, immediately before the final scene. [[Book I Coda]] / [[01-68 Faustina's Mask Off]] close the book (merge with [[01-68 Faustina's Mask Off]] pending).
 
 ~~**RULED (2026-09-16):** request to learn magic, then Faustina's reveal as the final scene. Position of the request relative to the crown of thorns: OPEN.~~ **Locked 2026-09-16:** crown of thorns → magic request → Faustina reveal **FINAL** (no longer OPEN relative to the crown; see [[Book I Outline]] ch. 66–68).
 
@@ -958,7 +958,7 @@ Lincoln confirmed "the other suppositions." Recorded as confirmed:
 - ***Astrassil*'s propulsion is hidden from the reader** until **Lucius and Constantine** reveal it at the terror ladder.
 - **Fair-play clue:** a rocket-literate reader can work it out early from the descriptions of *Astrassil*'s exterior. The ship has a **thick, flat plate on stilts at one end** (the Orion pusher plate on its shock absorbers).
   - Constantine describes it first, on the ascent or in orbit.
-  - Lucius describes it later, around [[01-09 First Astrassil]].
+  - Lucius describes it later, around [[01-29 Two Catches Only]].
 - Consistent with canon: the pioneer ship uses Orion plus laser-sail boost ([[Core Premise]], [[Colonial Side]]).
 
 *PROPOSED writing rules and notes:*
@@ -969,7 +969,7 @@ Lincoln confirmed "the other suppositions." Recorded as confirmed:
   - **Constantine's deduction:** once he gets past the gibbering terror of Bravo's fireball, **Constantine realises what the plate and the pistons are for**.
   - **The final blow:** Lucius is at the end of his shaken, sweating horror at MAD. **Constantine quietly asks whether his guess about the plate and pistons is correct, and Marcus confirms it.**
   - **What breaks Lucius:** learning that the colonists **actually have** a nuclear arsenal, not just facing the abstract terror of one under MAD. He **flees the room in a cold sweat**.
-  - *Supersedes in [[01-17 The Terror Ladder]]:* the colonists *telling* the drive as step 7, and Lucius's "Do you have one?" line. Constantine's question now does that work.
+  - *Supersedes in [[01-59 The Terror Ladder]]:* the colonists *telling* the drive as step 7, and Lucius's "Do you have one?" line. Constantine's question now does that work.
 - **Later that night (LOCKED 2026-09-16).**
   1. Lucius composes himself and **comes back to Marcus asking for details**.
   2. **Constantine tells him the yields.** He **stayed to continue his promised lesson** on the propulsion mechanics while Lucius ran.
@@ -978,12 +978,12 @@ Lincoln confirmed "the other suppositions." Recorded as confirmed:
   5. It dawns on Lucius and Constantine **just how unprepared** the pioneer team was to find anyone at their destination.
   6. **Lucius laughs hysterically, almost brokenly**, at the idea of 10 Mt devices meant for **civil engineering**, excavating mountain ranges on a world expected to be lifeless.
   7. Then the next morning: same breakfast, same pump.
-- *Supersedes:* [[01-17 The Terror Ladder]] and [[Jack Harlan]] ("Jack gives ground-effect numbers for the *small* end only; Lucius or Marcus scales up"). Jack now covers all three.
+- *Supersedes:* [[01-59 The Terror Ladder]] and [[Jack Harlan]] ("Jack gives ground-effect numbers for the *small* end only; Lucius or Marcus scales up"). Jack now covers all three.
 - *Presumably retained:* Jack does not explain boosting or symmetry-mistiming mechanics. TO CONFIRM.
 - *PROPOSED notes:*
   - **Roles reverse.** The boy who gibbered at the fireball stays to learn; the general flees. When Lucius returns, the nephew he once wanted to tutor is the one teaching *him*.
   - **Marcus keeps his orbital promise** the same night.
-  - **Two laughs.** Lucius's broken laugh echoes his earlier laugh at Techno-Puritan presumption in [[01-10 Two Catches Only]]. One is amused disbelief; this one is cracked.
+  - **Two laughs.** Lucius's broken laugh echoes his earlier laugh at Techno-Puritan presumption in [[01-29 Two Catches Only]]. One is amused disbelief; this one is cracked.
 - **Check [[Book I Contact]] and the manor-arrival disclosure** for any line that names the drive.
 - **Keep other exterior details plain.** If the laser sail or its rigging is visible, describe it as something neutral.
 

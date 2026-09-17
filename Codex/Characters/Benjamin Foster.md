@@ -62,4 +62,4 @@ Tight olive or dark t-shirts, camouflage or cargo pants, combat boots, tactical 
 Visual locked to the provided reference. Fully human so he can operate in armored space suits without modification issues.
 
 
-Related: [[Away team]]
+Related: [[Away Team]]

@@ -3,37 +3,37 @@ type: character
 name: IIreduss
 group: Antagonist
 aliases:
-- "II'red'uss"
-- IIreduss
-- the eccentric lich
-- the artist of agonies
-nickname: "II'red'uss, IIreduss, the eccentric lich, the artist of agonies"
+  - II'red'uss
+  - IIreduss
+  - the eccentric lich
+  - the artist of agonies
+nickname: II'red'uss, IIreduss, the eccentric lich, the artist of agonies
 tagline: role
 occupation: Lich-general of the lizardman empires
 role: Primary individual antagonist among the Lizardmen; the completed Basilisk-dive
 personality: Eccentric, charismatic, conversationally pleasant; warmly affable carnival-of-horrors. Treats horror as hospitality and terror as a gift. Loves dramatic monologues. Acts as a doting grandfather chiding victims as beloved grandchildren (Nurgle tone). Incapable of love.
 externalMotivation: Artistic torture with worthy heroes as audience. Intends to be the storybook villain later storybook villains are cut from — giddy to be one in a long train forcing heroes to taste the finest vintages of pain. Relieved and ecstatic when pioneers proved real heroes with serious strength.
 strengths: Master of pyramid-ritual long-distance disaster projection (storms/earthquakes); breaking minds through patience, reasoning, and the regret mechanism; theatrical presence; curiosity about colonial tech and faith used to find cracks. Founder-generation lizardman (portal origin).
-flaws: "Prices the colonists as a \"class of toy\" — same error as letting a resistance nest grow under his floor for amusement. Learns mostly by incident; does not hunt lessons ahead of failure. Craftsman's pride in Narcissah mistaken by her for love."
+flaws: Prices the colonists as a "class of toy" — same error as letting a resistance nest grow under his floor for amusement. Learns mostly by incident; does not hunt lessons ahead of failure. Craftsman's pride in Narcissah mistaken by her for love.
 fears: Boredom is the only apocalypse he fears. Competent overmatch without despair or monologues is an aesthetic disaster.
-belief: "Consciously agrees an inevitable God (colonists' cosmology) is the most likely correct map — and takes the square labeled villain as vocation. Does not convert."
+belief: Consciously agrees an inevitable God (colonists' cosmology) is the most likely correct map — and takes the square labeled villain as vocation. Does not convert.
 formativeMemories: "At birth his mother saw him walking between the stars causing eternal torment of the cosmos (vision true). She despised and feared him; publicly violated status rules to punish him. He invented his method against her: perfect model child, no visible suffering, private knowing smile — breaking a mind through patience and reasoning rather than pain."
 accomplishments: Co-author of The Grandeur of Villainy; first herald to succeed the entanglement-swap proof through the centennial ritual; molded Narcissah into his greatest masterpiece.
-secrets: "Knows about the resistance caves under his estate and lets them grow. Wrote Marcus's tracking enchantment into the book as a calculated human-shield bet."
-startingPoint: "Jumped down the Basilisk's throat whole and never looked back — fully cognizant, unrepentant."
+secrets: Knows about the resistance caves under his estate and lets them grow. Wrote Marcus's tracking enchantment into the book as a calculated human-shield bet.
+startingPoint: Jumped down the Basilisk's throat whole and never looked back — fully cognizant, unrepentant.
 created: 2026-09-12
-modified: '2026-09-15'
+modified: 2026-09-15
 tags:
-- sailors-of-the-stars/Book/Endgame
-- sailors-of-the-stars/Canon/Locked
-- sailors-of-the-stars/Canon/Open
-- sailors-of-the-stars/Faction/Lizardman_Empire
-- sailors-of-the-stars/Faction/Lizardman_Empire/Lich_Generals
-- sailors-of-the-stars/Race/Lizardman
-- sailors-of-the-stars/Theme/Basilisk
-- sailors-of-the-stars/Theme/Pride
-- sailors-of-the-stars/Theme/Worth
-- sailors-of-the-stars/Tradition/Necromancers
+  - sailors-of-the-stars/Book/Endgame
+  - sailors-of-the-stars/Canon/Locked
+  - sailors-of-the-stars/Canon/Open
+  - sailors-of-the-stars/Faction/Lizardman_Empire
+  - sailors-of-the-stars/Faction/Lizardman_Empire/Lich_Generals
+  - sailors-of-the-stars/Race/Lizardman
+  - sailors-of-the-stars/Theme/Basilisk
+  - sailors-of-the-stars/Theme/Pride
+  - sailors-of-the-stars/Theme/Worth
+  - sailors-of-the-stars/Tradition/Necromancers
 ---
 
 # II'red'uss

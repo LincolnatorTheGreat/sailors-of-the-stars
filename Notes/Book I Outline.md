@@ -170,7 +170,7 @@ Unchanged from the locked chapter list (Structure Draft §22), plus one proposed
     - **Resolved (locked 2026-09-16): two moments.**
       1. With the gates shut, Felix denounces the spymaster and abdicates in open court.
       2. **After the gates open**, Felix tells Constantine **face to face** that he always knew he was worthy.
-    - This supersedes "in front of Constantine" in [[01-21 Book I Closer — Abdication]].
+    - This supersedes "in front of Constantine" in [[01-64 Book I Closer — Abdication]].
 65. **The gates open → Felix tells Constantine face to face he always knew he was worthy → Lucius's declaration → the proposal → acceptance → Faustina leaves in tears** [Constantine]
 66. **The crown of thorns** ✱01-24 [the spymaster] (POV locked 2026-09-16)
 67. **Constantine asks Lucius to teach him magic** (locked: **after** 66, the crown of thorns, and immediately before the final scene — 2026-09-16). [Constantine] (POV locked 2026-09-16)

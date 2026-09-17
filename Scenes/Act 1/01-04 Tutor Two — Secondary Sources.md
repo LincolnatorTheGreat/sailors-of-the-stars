@@ -1,0 +1,24 @@
+---
+type: scene
+title: Tutor Two — Secondary Sources
+sequence: 4
+act: 1
+chapter: 4
+status: idea
+pov: ""
+synopsis: Tutor two; secondary sources; Ruth's smut tease.
+location: ""
+notesFile: StoryLine/Sailors of the Stars/SceneNotes/Tutor Two — Secondary Sources - Notes.md
+created: 2026-09-17
+modified: 2026-09-17
+sourceNote: "[[Book I Outline]]"
+---
+> [!NOTE] Scene notes — [[Tutor Two — Secondary Sources - Notes]]
+
+
+> [!NOTE] Beat notes — from [[Book I Outline]] (locked structure — 2026-09-16), chapter 4
+> Locked canon, not prose. Draft the scene below the rule.
+
+Tutor two; secondary sources; Ruth's smut tease.
+
+## Draft
