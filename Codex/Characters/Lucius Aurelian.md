@@ -16,7 +16,7 @@ family: Younger brother of Felix (figurehead emperor); brother of Dominicus (dea
 personality: "Inclusive Roman supremacist: jingoistic about Romanitas, inclusive about who can become Roman. Of the capital and not of the court — no patience left for palace manners. Glad to see his nephew alive; grateful to the sky-people who saved him."
 strengths: War mage and general on border wars; already concludes the two chains on the empire are (1) the unjust war on Christianity and (2) slavery — before the colonists arrive. Peer intellect with Marcus on physics, conceit, and the terror ladder.
 belief: "Secretly read Scripture and concluded nothing wrong except that it is not Roman — and that the empire's violent opposition to Christianity, not Christianity itself, shattered the state."
-formativeMemories: "Young Constantine (age 11–12) impressed him at a birthday party and cast the lightning-bolt spell after seeing it once; left country seat to tutor him; refused at the palace gate and nearly used war magic on the guards; courtiers blocked with \"accidental\" scheduling; withdrew to estates in frustration. Spymaster-sent border war he was meant to die in — returned conquering general; began anti-slavery economic experiments with control groups. Constantine kept fond memories of a wise, fatherly uncle — why he flees to him."
+formativeMemories: "Young Constantine (age 11–12) impressed him at a birthday party; first offer to tutor → ejected. Not present for the lightning cast; hears the rumors and storms back, nearly using war magic on the guards. Courtiers also blocked with \"accidental\" scheduling; withdrew to estates in frustration. Spymaster-sent border war he was meant to die in — returned conquering general; began anti-slavery economic experiments with control groups. Constantine kept fond memories of a wise, fatherly uncle — why he flees to him."
 startingPoint: Stoic scholar-lord on extra-capital estates after the court blocked his attempt to interrupt the figurehead system.
 expectedChange: "Book I: reconstructs what industrial civilization is and why his world sat in the bucket. Endgame: learns the paperclip-maximizer threat; tells Constantine he has completed the philosophical argument from Two Catches Only and that the student has finally surpassed the teacher."
 created: 2026-09-12
@@ -64,18 +64,23 @@ In the Capital State the emperor of the Aurelian fragment is largely a **figureh
 Lucius saw through this and tried to interrupt it.
 
 ## Tutorship History (Locked)
-- At a childhood birthday party, young Constantine impressed Lucius with intelligence and curiosity.
-- Lucius left his country seat to tutor the boy personally in the capital.
-- Courtiers repeatedly blocked this with “accidental” scheduling conflicts and interruptions. **Escalation (locked — 2026-09-16):** refused entry at the palace gate when he came to tutor the boy after hearing of the lightning cast, he nearly used war magic on the guards.
-- Unable to actually teach him, Lucius eventually left the capital in frustration and returned to his estates.
-- Constantine kept **fond childhood memories of a wise and fatherly uncle**.
-- That remembered bond is why Constantine flees *to him*, and why the reunion is emotionally real rather than merely political.
+
+Two trips. Do not collapse them into one visit (locked — 2026-09-17).
+
+1. At a childhood birthday party, young Constantine impressed Lucius with intelligence and curiosity. Lucius left his country seat, offered to tutor the boy personally, and was **ejected from the palace**.
+2. **He was not present when Constantine cast the lightning bolt.** He **hears the rumors** of that cast. That demonstrated talent is why he comes **storming back** and is **refused at the palace gate**, where he **nearly uses war magic on the guards**.
+
+Courtiers also blocked the tutorship with “accidental” scheduling conflicts and interruptions. Unable to actually teach him, Lucius eventually left the capital in frustration and returned to his estates.
+
+Constantine kept **fond childhood memories of a wise and fatherly uncle**. That remembered bond is why Constantine flees *to him*, and why the reunion is emotionally real rather than merely political.
+
+See [[Constantine Aurelian#The Performance — lightning berating (locked — 2026-09-16)|Constantine § The Performance]].
 
 ## Border war and the spymaster (locked — 2026-09-16)
 
 - **The border war.** The [[Court Spymaster]] sent Lucius to a pointless border war hoping he would die. Lucius came back the conquering general.
 - **Against [[Occidens]] (locked — 2026-09-16).** The war was fought against **[[Occidens]]**. Peace afterward included [[Faustina Aurelian]]'s marriage to [[Felix Aurelian]] as a **peace-treaty bride** (see [[Faustina Aurelian]] § Origin / family).
-- **Nearly war-magic at the gate (locked — 2026-09-16).** Lucius heard about Constantine's lightning cast at the birthday party. Refused entry at the palace gate when he came to tutor the boy, he nearly used war magic on the guards. This **escalates** the "scheduling sabotage" version already on this sheet (§ Tutorship History) — the blockade was not only calendar tricks.
+- **Nearly war-magic at the gate (locked — 2026-09-16; two-trip 2026-09-17).** Second trip: Lucius hears rumors of Constantine's lightning cast. He was **not an eyewitness**. Refused entry at the palace gate when he storms back, he nearly used war magic on the guards. This **escalates** the scheduling-sabotage blockade — the blockade was not only calendar tricks. *Supersedes* any line that put Lucius in the room for the party cast.
 - **Years of patient opposition.** Lucius has been eroding the spymaster's support for years, with slow but steady progress.
 
 ## Anti-slavery experiment and control groups (locked — 2026-09-16)
@@ -140,12 +145,11 @@ The paperclip-maximizer threat (see [[The Grandeur of Villainy]], its sequel [[T
 *Locked — 2026-09-13.* This is not their first real exchange. When Constantine first arrives at the manor, fleeing court, Lucius is the first person to tell him directly that he is worthy of his tutelage, and that the spymaster had robbed him of it. True, and not sufficient on its own — see [[Constantine Aurelian]] § Want: impostor syndrome survives being told he's worthy by teachers he admires. It takes the full weight of everything since to actually answer what one honest sentence at the manor gate could not.
 
 
-## At the door (locked — 2026-09-16)
+## At the door (locked — 2026-09-16; two-trip 2026-09-17)
 
-- When Constantine arrives at the manor, Lucius tells him at the door that he was **the most worthy student he could have imagined in learning magic**, and that he was **robbed of his tutelage**. This makes specific the manor-arrival sentence locked below (2026-09-13).
+- When Constantine arrives at the manor, Lucius tells him at the door that he was **the most worthy student he could have imagined in learning magic**, and that he was **robbed of his tutelage**. This makes specific the manor-arrival sentence locked above (2026-09-13).
 - [[Marcus Hale]] hears this. The translation renders it as teaching Constantine **"the mysteries."** This is the first instance of the magic-as-metaphor mistranslation that leads to [[01-12 The Courtyard Bolt]].
-- Lucius tells Marcus **flatly** that he **nearly attacked the guards in rage** when he was **ejected from the palace** to keep him from tutoring the boy.
-- **Open:** § Tutorship History and § Border war say he was **refused entry at the palace gate**; Lincoln's wording here is **ejected from the palace**. Which is right, or were both true (admitted, then thrown out)? **Do not reconcile.**
+- Lucius tells Marcus **flatly** that he **nearly attacked the guards in rage** when he came back after the lightning rumors. **Both** "ejected from the palace" (first trip, after the offer) and "refused at the gate" (second trip, after the rumors) are true, **in that order**. Do not collapse them.
 
 
 ## First ally — the local noble (locked — 2026-09-16)
