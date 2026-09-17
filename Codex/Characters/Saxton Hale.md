@@ -10,7 +10,7 @@ role: Major side-character to the Away Team (not a member; regular visitor, ofte
 appearance: "Heavily biomodded bodybuilder physique, tall and broad; dresses and acts like the cartoon Saxton Hale (a deliberate impersonation to tease his brother). Masculine square jaw, not the cartoon's exaggerated chin. Neatly groomed Australia-shaped patch of chest hair."
 distinguishingFeatures: Australia-shaped chest hair; Aussie accent; Saxton Hale costume and manner.
 personality: "Steve Irwin in personality and ambition. Boisterous gentleman adventurer and explorer; loves teaching children to be responsible gardeners of the world around them. Gracious, loving older brother who needles and teases Marcus."
-quirks: Has no idea what to do with female attention (running gag shared with Marcus). The only non-agent who understands his AR agent's roars.
+quirks: Has no idea what to do with female attention (running gag shared with Marcus). The only non-agent who understands [[Bommie]]'s roars.
 strengths: "Astartes-level biomods (safe bear-wrestling strength); beats Sasha barehanded; better than her at throwing knives and axes; extremely good with a blowgun; veterinarian and animal husbandry; ornithologist; quantum physicist."
 flaws: ""
 created: 2026-09-16
@@ -80,6 +80,13 @@ Saxton is **the ornithologist [[Richter]] helped deploy the bird recorders**. Th
 - Saxton is **not on the away team**, but he is a **regular visitor**.
 - He is **often on his own**, since he is physically capable of taking care of himself.
 
+## First appearance — Lucius's manor (locked — 2026-09-16)
+
+- **First on-page appearance:** at [[Lucius Aurelian]]'s manor.
+- He shows up **uninvited**, to come and **excitedly tell everyone** about the beautiful new undiscovered animal he found in the wild — the **albino wyvern** (the start of that running gag).
+- He also **drops off a bunch of interesting botanical samples** he found for [[Helen Reed]].
+- There is **shock** that this **mountain of a man** is [[Marcus Hale]]'s brother — though **their faces make the resemblance obvious**.
+
 ## The albino wyvern — running gag (locked — 2026-09-16)
 
 - An **occasional**, continuous background narrative: Saxton keeps trying, and comically failing, to **capture a particularly clever wild albino wyvern for study**.
@@ -118,25 +125,26 @@ Saxton eventually becomes a **wyvern rider**, with his **old pal**.
 - **Timing (locked — 2026-09-16):** Bucephalus **appears in Book I**, but is **only rideable in Book II**. Constantine does not ride him in the Book I mercy battle.
 - **Open:** exactly when in Book I Bucephalus appears (as a foal?).
 
-## Local AR agent (locked — 2026-09-16)
+## Local AR agent — [[Bommie]] (locked — 2026-09-16; name locked — 2026-09-16)
 
+- Named **[[Bommie]]**.
 - A **chibi, Pixar-style yeti** that talks only in **Wookiee-style roars**.
 - **Saxton is the only non-agent who understands him.** (Other AR agents can understand him.)
-- Name: **OPEN**. Do not invent.
 
 ## Open
 
-- First on-page appearance.
 - Age (older than Marcus, who reads mid-to-late 30s / early 40s).
 - Faith / Techno-Puritan standing, and marital prospects.
 - Hair and face beyond the jaw.
 - How II'red'uss obtains the entanglement frame.
+- Exact beat placement of the manor first appearance within Movement Two seasons (arrival week vs later visit).
 
 ## Relationships
 
-- **[[Marcus Hale]]**: younger brother; loving rivalry.
+- **[[Bommie]]**: local AR agent (chibi yeti; roars).
+- **[[Marcus Hale]]**: younger brother; loving rivalry. First-appearance shock: mountain of a man, but the faces make the brotherhood obvious (locked — 2026-09-16).
 - **[[Richter]]**: fast friend; gentleman explorer and gentleman knight.
 - **[[Sasha Veld]]**: he wins barehanded; she wins with knives.
-- **[[Helen Reed]]**: animal-side counterpart to her botany and farming.
+- **[[Helen Reed]]**: animal-side counterpart to her botany and farming; first appearance includes botanical samples for her (locked — 2026-09-16).
 - **[[Constantine Aurelian]]**: riding teacher; gave him [[Bucephalus]].
 - **The albino wyvern**: quarry, rival, rescuer, and eventually mount.

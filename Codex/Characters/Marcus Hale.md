@@ -126,6 +126,7 @@ Much earlier in his mentorship of [[Constantine Aurelian]] — well before any o
 - Marcus was **better than Saxton at 4X / Civilization / Hearts of Iron–style strategy games**, worse at most other games (consistent with his locked strength at high-level political strategy).
 - **Teaching split:** Marcus loves teaching **young adults and adults** sophisticated topics; Saxton teaches **children** to be responsible gardeners of the world.
 - **Running gag:** both brothers are heartthrobs with no idea what to do with female attention. Marcus is the **sensitive, gentle scholar and poet**.
+- **Resemblance (locked — 2026-09-16):** people are shocked that the mountain of a man is Marcus's brother; **their faces make the resemblance obvious**.
 - Saxton dresses and acts as a Saxton Hale impersonator, and became a quantum physics professor, specifically to tease Marcus about being "the smart one."
 - **Two brothers, two stolen lessons:** Marcus's relativity textbook reaches [[K'Har'Inn]]; Saxton's entanglement frame reaches [[IIreduss|II'red'uss]] (both locked).
 - **Open:** the frontmatter alias `Hale` is now ambiguous between the brothers.

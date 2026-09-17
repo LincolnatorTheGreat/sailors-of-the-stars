@@ -47,7 +47,7 @@ it locked, move the row to [[Name Roster]], delete it here.
 | Constantine's two full sisters | [[Felix Aurelian]] · [[Faustina Aurelian]] |
 | Constantine's son (epilogue champion; takes inscribed *Apotheosis* copy to the podium) | [[The Apotheosis of Bliss]] § Epilogue — the replacement debate · [[Constantine Aurelian]] — **unnamed; do not invent** |
 | The Satyr's daughter (epilogue opponent; argues bliss overwrite of tracts; inherited mother's beauty and deer-cock) | [[The Satyr]] § The Satyr's daughter · [[The Apotheosis of Bliss]] § Epilogue — the replacement debate · [[Constantine Aurelian]] — **unnamed; do not invent** |
-| Saxton Hale's AR agent (chibi Pixar-style yeti; speaks in roars) | [[Saxton Hale]] § Local AR agent — **unnamed; do not invent** |
+| ~~Saxton Hale's AR agent~~ | **Named [[Bommie]]** (locked — 2026-09-16) — see [[Saxton Hale]] / [[Bommie]]; off open list |
 | The albino wyvern (Saxton's running quarry) | [[Saxton Hale]] § The albino wyvern — **unnamed; do not invent** |
 | Historical Empress (Caesar Aurelian's wife) | [[Caesar Aurelian#The Empress (Unnamed — Open)\|Caesar Aurelian § The Empress]] (Unnamed — Open). *Distinct OPEN from "previous Christian empress" of Faustina's planted copy unless later locked as the same person.* |
 | Constantine's childhood tutors (Euclid tutor; Scripture/replacement tutor; tutor who witnessed the lightning cast — abstract only) | [[Constantine Aurelian]] § The Performance · [[Book I Contact]] § Still open · [[01-01 The Tutor's Proof]] — **do not invent** |

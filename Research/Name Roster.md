@@ -20,6 +20,7 @@ Open personal names are **not** listed here. See [[Appendix A]] and [[TODO]].
 |------|------|---------------|
 | Historian | Marcus Hale | [[Marcus Hale]] |
 | Veterinarian / ornithologist / quantum physicist (Marcus's older brother) | Saxton Hale | [[Saxton Hale]] |
+| Saxton Hale's AR agent (chibi Pixar-style yeti; roars) | Bommie | [[Bommie]] |
 | Constantine's horse (gift from Saxton) | Bucephalus | [[Bucephalus]] |
 | Historian's agent | Minerva Quill | [[Minerva Quill]] |
 | Security veteran | Jack Harlan | [[Jack Harlan]] |

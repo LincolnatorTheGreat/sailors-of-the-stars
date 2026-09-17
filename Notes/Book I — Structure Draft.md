@@ -102,6 +102,7 @@ The thesis-bearing body. Locked rule: interleave, never stack classrooms. PROPOS
 
 **Season 1 — arrival (first weeks)**
 - **NEW** Manor arrival (LOCKED 2026-09-16): at the door Lucius tells Constantine he was the most worthy student imaginable in learning magic, robbed of his tutelage; Marcus hears "the mysteries"; Lucius tells Marcus flatly he nearly attacked the guards when ejected from the palace. See [[Lucius Aurelian#At the door (locked — 2026-09-16)|Lucius § At the door]]. (Gate-refusal vs ejection: OPEN.)
+- **NEW** [[Saxton Hale]] first appearance (LOCKED 2026-09-16): **uninvited** at Lucius's manor; excitedly announces the albino wyvern; botanical samples for [[Helen Reed]]; shock that this mountain of a man is Marcus's brother (faces make resemblance obvious). AR agent [[Bommie]].
 - **NEW** Court side, weeks in: the household spy's panicked report — sky-people at the manor, allied with Lucius, teaching him magic. The replacement assassin now has a target. (PROPOSED: this is the pressure line under Movement Two.)
 - **NEW (LOCKED 2026-09-16):** Local noble's huntsman finds forest bodies; pierced armor to Lucius; noble meets away team → first ally outside Lucius. Cover story unchanged (prince missing; sky-people secret).
 - **NEW** Maps as rent; whole-world-in-a-month terror; mission architecture and the trailing fleet disclosed.

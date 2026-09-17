@@ -113,7 +113,7 @@ She is proudest of her body for being **all-natural** — no cosmetic surgery, e
 - Reinforces that Helen is completely unavailable for romance. She does not always think to broadcast that; the jewelry has to do some of the talking
 
 ## Relationships
-- **[[Saxton Hale]]**: veterinarian / animal-husbandry counterpart to her botany and farming (locked — 2026-09-16).
+- **[[Saxton Hale]]**: veterinarian / animal-husbandry counterpart to her botany and farming (locked — 2026-09-16). First appearance at Lucius's manor: botanical samples for her; shock that this mountain of a man is Marcus's brother (faces make it obvious) (locked — 2026-09-16).
 - **[[Sam Reed]]**: Devoted husband (off-page).
 - **[[Constantine Aurelian]]**: Object of the prince’s initial crush. Helen has no romantic interest in him. Prolonged proximity helps desensitize the prince to conventional court beauty.
 - **[[Rebecca Foster]]**: No pre-mission relationship. On the ship they are colleagues who walked out of related fires at different hours.

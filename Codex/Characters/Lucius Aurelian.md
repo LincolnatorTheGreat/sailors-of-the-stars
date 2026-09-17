@@ -158,6 +158,7 @@ See [[Book I]] § manor / weeks-later; [[Appendix A]].
 
 
 ## Relationships
+- **[[Saxton Hale]]**: first appearance is an uninvited manor visit — wyvern news, samples for Helen, shock at the brotherhood (locked — 2026-09-16).
 - **[[Constantine Aurelian]]**: Brother’s son; the child who showed promise the court wanted to smother. Destination of the flight. Will resume, in earnest, the education the courtiers stole. In the Bravo room he is the one who may have to explain deterrence to the boy after he understands it himself.
 - **[[Ruth the Maid]]**: Will sternly question her about giving Constantine Scripture; that interrogation is the intended reveal of the [[Aurelian Secret Society]].
 - **[[Sasha Veld]]**: The person who will make the industrial difference tactile (plates, bins, relays, microdot). Not a courtier. Worse: a craftsman who thinks like a civilization.
