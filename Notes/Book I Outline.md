@@ -37,7 +37,7 @@ These chains force the order of the middle of the book. Their order is locked; o
    8. **Sasha's fury** and the **V-1 builds**.
    9. **The drone**, on the march to the capital.
 2. **The legion chain.** Legions summoned → **Jericho** (with the arrow) → the houses withhold → mercenaries bought.
-   - **The Horn of Jacob prototype** comes after Jericho, and gives Lucius the **KKV**.
+   - **The Ram's Horn prototype** comes after Jericho, and gives Lucius the **KKV**.
    - Mercenaries destroyed and **the mercy battle** follow.
    - **The terror ladder** is the hinge, and **the offensive** follows it.
 3. **The teaching chain.** Press and tables → metrology → circuits and telegraph → relay → photography and microdot → slide rules → KKV → terror ladder. Kepler and Newton run alongside from Season 3.
@@ -124,7 +124,7 @@ Unchanged from the locked chapter list (Structure Draft §22), plus one proposed
 ### Season 5: Jericho and the defensive war (months 21–26)
 
 51. **The Jericho demonstration:** neutral nobles; Sasha's laughter; the poisoned arrow deflected by the "bollocks" dagger; the houses withhold; the mercenaries are bought ✱01-16 [? ⇄ a neutral noble]
-52. **The Horn of Jacob prototype:** relay guidance; the inert-kinetic remark → **the KKV** [Lucius]
+52. **The Ram's Horn prototype:** relay guidance; the inert-kinetic remark → **the KKV** [Lucius]
 53. **Mercenaries destroyed:** artillery, thermobaric clusters, gunships on the march [? ⇄ Jack]
 54. **The proud houses:** baggage-train strikes and leaflets → **the mercy battle** (radios, watches, water cannons and fire, plate armour, the billhook) → captives sent home [Constantine]
 55. **Constantine's conversion, late;** the attraction with Sasha becomes mutual [Constantine]
@@ -140,7 +140,7 @@ Unchanged from the locked chapter list (Structure Draft §22), plus one proposed
 
 58. **Tooling for the offensive:** Horn production, engineering vehicles, **the march** [?]
 59. **The drone:** the targeting window, the neutral-fear debate, the sign-off; Jack flies the V-1; the razor-wire mesh [Jack]
-60. **The siege:** the mole in hours; the Horn breach; Richter's megaphones; the evacuation offer; **Jack's "shoot the baby" lesson** (Constantine hates that it is correct) [Constantine]
+60. **The siege:** the mole in hours; the Ram's Horn breach; Richter's megaphones; the evacuation offer; **Jack's "shoot the baby" lesson** (Constantine hates that it is correct) [Constantine]
 61. **The barred gates:** the edict in Felix's name; the denunciation; the praetorians; **the abdication** ✱01-21 [Felix ⇄ Constantine]
 62. **Lucius's declaration → the proposal → acceptance → Faustina leaves in tears** [Constantine]
 63. **The crown of thorns** ✱01-24 [?]

@@ -23,6 +23,7 @@ Open personal names are **not** listed here. See [[Appendix A]] and [[TODO]].
 | Saxton Hale's AR agent (chibi Pixar-style yeti; roars) | Bommie | [[Bommie]] |
 | Constantine's horse (gift from Saxton) | Bucephalus | [[Bucephalus]] |
 | Albino wyvern (Saxton's running quarry → mount) | Cloudrunner | [[Cloudrunner]] |
+| Sasha's wall-buster rocket | Ram's Horn(s) | [[Book I]] § Siege of the capital / [[Book I]] § Ram's Horn prototype order |
 | Father Hale's alloy | Australium | [[Australium]] · [[Saxton Hale]] § Name and family |
 | Historian's agent | Minerva Quill | [[Minerva Quill]] |
 | Security veteran | Jack Harlan | [[Jack Harlan]] |

@@ -166,7 +166,7 @@ Interleave war and character beats between steps; **never stack** classrooms. So
 6. **Photography → microdot → die → fab.**
 7. **Slide rules**, with photo-printed log scales.
 8. **Kepler and Newton** (the months-long curriculum). **Moved earlier (locked — 2026-09-16):** starts as soon as the math is understood, because Marcus is so eager to teach its beauty. Runs **alongside** the steps above rather than after them.
-9. **KKV** (Lucius derives it; the silence in months of talk). **Trigger (locked — 2026-09-16):** Lucius sees the **first Horn of Jacob prototype** demonstrated; Sasha mentions that **inert kinetic warheads** are also a possible payload (spalling/fragmentation of a wall's back face); Lucius applies that to orbital mechanics and Newton and reaches the terrifying conclusion.
+9. **KKV** (Lucius derives it; the silence in months of talk). **Trigger (locked — 2026-09-16):** Lucius sees the **first Ram's Horn prototype** demonstrated; Sasha mentions that **inert kinetic warheads** are also a possible payload (spalling/fragmentation of a wall's back face); Lucius applies that to orbital mechanics and Newton and reaches the terrifying conclusion.
 10. **Terror ladder** → [[01-17 The Terror Ladder]]; the next morning, same breakfast, same pump.
 
 *Supersedes 2026-09-16:* ~~the first thing printed is a math table, not a Bible~~ — tables are the **public** output; Scripture is printed alongside them in **secret**.

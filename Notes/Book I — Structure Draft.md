@@ -124,7 +124,8 @@ The thesis-bearing body. Locked rule: interleave, never stack classrooms. PROPOS
 7. **Slide rules**, with photo-printed log scales.
 8. **Kepler and Newton** (the months-long curriculum). **Moved earlier (LOCKED 2026-09-16):** it starts as soon as the math is understood, because Marcus is so eager to teach its beauty. It runs alongside the steps above rather than after them.
 9. **KKV** (Lucius derives it; the silence in months of talk). **Trigger (LOCKED 2026-09-16):**
-   - Lucius sees the **first Horn of Jacob prototype** demonstrated.
+   - Lucius sees the **first Ram's Horn prototype** demonstrated.
+   *(Renamed 2026-09-16 from "Horn of Jacob": the biblical rams' horns that brought down Jericho's walls were blown under **Joshua** (Joshua 6), not Jacob; "Ram's Horn" = battering-ram replacement + that Jericho nod.)*
    - Sasha mentions that **inert kinetic warheads** are also a possible payload: they punch a hole clean through a stone wall and destroy what is behind it through **spalling and fragmentation** of the wall's back face.
    - Lucius realises pure kinetic energy can be immensely destructive, applies that to his orbital mechanics and Newton, does the math, and reaches the terrifying conclusion.
 10. **Terror ladder** → [[01-17 The Terror Ladder]]; the next morning, same breakfast, same pump.
@@ -372,7 +373,7 @@ Consequences (PROPOSED unless noted):
 - **The Jericho echo.** The walls of the capital fall to the successors of the "Jericho" demonstration, a biblical echo the Christian characters would feel.
 - **The siege of the capital (LOCKED 2026-09-16).**
   - **The mole.** The defenders watch one of Sasha's engineering armoured vehicles, fitted with **dozer blades** and immune to arrows and catapults, build a **mole** (the earthen siege ramp) in **hours**. A legion would need weeks by hand, under continuous missile fire.
-  - **The breach.** One of the **"Horns of Jacob"** (the wall-buster) collapses a section of wall.
+  - **The breach.** One of the **"Ram's Horns"** (the wall-buster) collapses a section of wall.
   - **The demand.** Then [[Richter]] flies over the city with **megaphones** to demand its surrender.
   - **An inversion of Roman doctrine.** Traditionally, once the ram touched the walls, the time for surrender had passed and the city would be sacked. Here they **breach first, then demand surrender.**
 - *PROPOSED implications:*
@@ -629,10 +630,10 @@ Consequences (PROPOSED unless noted):
 | **S1: arrival** | Manor arrival; maps; bolt; later sitting; two catches; first *Astrassil*; **press**; **tables** (secret Scripture) | **Phase 1** runaround; spy report | Society reveal; Ruth's copy; Helen crush; training begins |
 | **S2: tooling up** | **Metrology**; **telegraph and Morse**; the math foundations | Smiths trained; Lucius's legion equipped | Slavery track (control groups); Daisy's shipping |
 | **S3: the knife** | **Relay**; **photography → microdot**; **Kepler and Newton begin** (Marcus's eagerness) | **Phase 2**: dismembered villagers; attempts at negotiations; **the poisoning** | Helen's crack? Constantine's voice |
-| **S4: the demonstration** | **Slide rules**; wargaming; **the mail machine**; Newton deepens | **Phase 3 (defensive)**: legions summoned → **Jericho** (the arrow) → houses withhold → mercenaries bought; **Horn of Jacob prototype** (after Jericho) → **KKV derivation** | Sasha's fury; mutual attraction; Lucius's slaves become slaves in name only |
+| **S4: the demonstration** | **Slide rules**; wargaming; **the mail machine**; Newton deepens | **Phase 3 (defensive)**: legions summoned → **Jericho** (the arrow) → houses withhold → mercenaries bought; **Ram's Horn prototype** (after Jericho) → **KKV derivation** | Sasha's fury; mutual attraction; Lucius's slaves become slaves in name only |
 | **S5: the defensive war → the hinge** | — | Mercenaries destroyed (thermobaric clusters); proud houses spared (baggage-train strikes, leaflets, **the mercy battle**); captives | Constantine's command; the chain shirt → quiet freeing; conversion (late) |
 | **Hinge: the terror ladder** | **Terror ladder**; the next morning | Ends the defensive phase; the offensive begins | — |
-| **S6: the offensive and the capital** | — | Horn production and engineering vehicles (prerequisites) → the march → **drone** → mole → Horn of Jacob → ultimatum → Jack's lesson → barred gates → Felix → praetorians | Abdication → Lucius's declaration → proposal → execution → mask-off → the request to learn magic (final order still open, §16) |
+| **S6: the offensive and the capital** | — | Horn production and engineering vehicles (prerequisites) → the march → **drone** → mole → Ram's Horn → ultimatum → Jack's lesson → barred gates → Felix → praetorians | Abdication → Lucius's declaration → proposal → execution → mask-off → the request to learn magic (final order still open, §16) |
 
 **The mail machine (LOCKED 2026-09-16).**
 - Sasha's design breaks the normal economics of chainmail: a **chainmail-making machine using an electric spot welder**.

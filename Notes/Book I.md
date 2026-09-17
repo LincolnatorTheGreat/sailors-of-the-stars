@@ -117,7 +117,7 @@ Sasha builds a handmade telegraph-relay computer after a short binary/CS primer.
 Full ordered list: [[Book I Contact#Teaching track — order (locked — 2026-09-16)|Book I Contact § Teaching track]]. Summary:
 
 - [[Marcus Hale]] introduces the Gutenberg press **early**; public mass-printed **log/trig tables**; **at the same time, in secret**, small-print **Scripture** (and [[The Martyrdom of Man]]) for the [[Aurelian Secret Society]] to distribute.
-- Telegraph/Morse after metrology; Kepler/Newton start **as soon as the math is understood** (alongside, not after); KKV trigger is the Horn of Jacob prototype + kinetic-warhead remark.
+- Telegraph/Morse after metrology; Kepler/Newton start **as soon as the math is understood** (alongside, not after); KKV trigger is the Ram's Horn prototype + kinetic-warhead remark.
 - Interleave; never stack. Do not treat PROPOSED season-layout notes as locked.
 
 Also: [[Lucius Aurelian]]'s public anti-slavery declaration at end of Book I (after abdication pressure from Felix's courage) — see [[Lucius Aurelian#Slavery arc — Book I (locked — 2026-09-16)|Lucius § Slavery arc]].
@@ -205,10 +205,11 @@ Source: [[Book I — Structure Draft]] §14.
 
 ---
 
-## Horn of Jacob prototype order (locked — 2026-09-16)
+## Ram's Horn prototype order (locked — 2026-09-16)
 
 Source: [[Book I — Structure Draft]] §14 (S4 order).
-- The **Horn of Jacob** prototype (wall-buster) comes **after** the Jericho demonstration.
+- **Name (locked — 2026-09-16):** **Ram's Horn** / plural **Ram's Horns** (~~Horn of Jacob~~). Functional replacement for a **battering ram**, with a biblical nod to the **rams' horns** blown at Jericho under **Joshua** (Joshua 6) — not Jacob; that misattribution is why it was renamed.
+- The **Ram's Horn** prototype (wall-buster) comes **after** the Jericho demonstration.
 - It also shows Lucius that **telegraph relays can guide a weapon** to hit a specific target accurately, in contrast to unguided rocket artillery.
 - **Refinement, not supersession,** of [[Book I Contact]]'s "Lucius derives kinetic kill from Newton": the Horn prototype is the spark. Detail: [[Lucius Aurelian]].
 
@@ -232,7 +233,7 @@ Source: [[Book I — Structure Draft]] §8.
 
 Source: [[Book I — Structure Draft]] §8.
 - **The mole.** Defenders watch one of Sasha's engineering armoured vehicles (dozer blades; immune to arrows and catapults) build a **mole** (earthen siege ramp) in **hours**.
-- **The breach.** One of the **"Horns of Jacob"** collapses a section of wall.
+- **The breach.** One of the **"Ram's Horns"** collapses a section of wall.
 - **The demand.** [[Richter]] flies over with **megaphones** to demand surrender.
 - **Inversion of Roman doctrine:** traditionally, once the ram touched the walls, surrender time had passed. Here they **breach first, then demand surrender.**
 
