@@ -129,26 +129,26 @@ Saxton is **the ornithologist [[Richter]] helped deploy the bird recorders**. Th
 ## First appearance — Lucius's manor (locked — 2026-09-16)
 
 - **First on-page appearance:** at [[Lucius Aurelian]]'s manor.
-- He shows up **uninvited**, to come and **excitedly tell everyone** about the beautiful new undiscovered animal he found in the wild — the **albino wyvern** (the start of that running gag).
+- He shows up **uninvited**, to come and **excitedly tell everyone** about the beautiful new undiscovered animal he found in the wild — the **albino wyvern** [[Cloudrunner]] (the start of that running gag).
 - He also **drops off a bunch of interesting botanical samples** he found for [[Helen Reed]].
 - There is **shock** that this **mountain of a man** is [[Marcus Hale]]'s brother — though **their faces make the resemblance obvious**.
 
-## The albino wyvern — running gag (locked — 2026-09-16)
+## The albino wyvern — [[Cloudrunner]] (locked — 2026-09-16; name locked — 2026-09-16)
 
-- An **occasional**, continuous background narrative: Saxton keeps trying, and comically failing, to **capture a particularly clever wild albino wyvern for study**.
+- An **occasional**, continuous background narrative: Saxton keeps trying, and comically failing, to **capture a particularly clever wild albino wyvern for study** — [[Cloudrunner]].
 - A **comical nod to *Moby-Dick***, but the dynamic is **Road Runner and Wile E. Coyote**.
-- **One or two interludes** are told from **Saxton's or the wyvern's perspective**.
-- Wyvern name (if any): **OPEN**. Do not invent.
+- **One or two interludes** are told from **Saxton's or [[Cloudrunner]]'s perspective**.
+- Name: **[[Cloudrunner]]** (locked — 2026-09-16).
 
 ### The killer's trap (locked — 2026-09-16)
 
 1. The replacement assassin ([[Court Spymaster]] § The replacement) learns that **Marcus's brother is on his own in the wilderness most of the time**, and tries to **trap and kill him**.
 2. **Saxton plays the Road Runner** in this chase, but he is **eventually trapped**.
-3. This happens **at the same moment he finally traps the wyvern**, the two of them **in view of each other**.
-4. As the assassin **starts trying to cut his body apart with a saw**, Saxton **remotely releases the trap** and lets the wyvern go.
-5. **The wyvern saves Saxton**, so he can keep playing their game of cat and mouse.
-6. **The wyvern drives off and wounds the assassin**, but is **injured by the assassin**.
-7. **Saxton gets himself out of the trap** and **nurses the wyvern back to health**.
+3. This happens **at the same moment he finally traps [[Cloudrunner]]**, the two of them **in view of each other**.
+4. As the assassin **starts trying to cut his body apart with a saw**, Saxton **remotely releases the trap** and lets [[Cloudrunner]] go.
+5. **[[Cloudrunner]] saves Saxton**, so he can keep playing their game of cat and mouse.
+6. **[[Cloudrunner]] drives off and wounds the assassin**, but is **injured by the assassin**.
+7. **Saxton gets himself out of the trap** and **nurses [[Cloudrunner]] back to health**.
 8. **Consequence:** Sasha's fury at Saxton's near-dismemberment is what makes her **start building cruise missiles**, the pulse-detonation-engine V-1 analogues, one of which becomes Jack's drone.
 
 The assassin survives, wounded, and dies later by the V-1 drone.
@@ -157,7 +157,7 @@ The assassin survives, wounded, and dies later by the V-1 drone.
 
 ### Later books (locked — 2026-09-16)
 
-Saxton eventually becomes a **wyvern rider**, with his **old pal**.
+Saxton eventually becomes a **wyvern rider**, with his **old pal** [[Cloudrunner]].
 
 ## With the team (locked — 2026-09-16)
 
@@ -199,7 +199,7 @@ Saxton eventually becomes a **wyvern rider**, with his **old pal**.
 - **[[Sasha Veld]]**: he wins barehanded; she wins with knives and with the sword. His frying pan gives her a good sparring workout.
 - **[[Helen Reed]]**: animal-side counterpart to her botany and farming; first appearance includes botanical samples for her (locked — 2026-09-16).
 - **[[Constantine Aurelian]]**: riding teacher; gave him [[Bucephalus]]; gave him the childhood TF2 comics while he was learning English, bringing him in on the impersonation joke (locked — 2026-09-16).
-- **The albino wyvern**: quarry, rival, rescuer, and eventually mount.
+- **[[Cloudrunner]]**: the albino wyvern — quarry, rival, rescuer, and eventually mount (name locked — 2026-09-16).
 - **[[Tetsuyama Kurenai]]**: rescued Haruka with her; gave her the Australium kanabo.
 - **[[Inari Haruka]]**: carried her to safety over his shoulder in Kyouka's first attempt.
 - **[[Kyouka]]**: the frying-pan upswing.
