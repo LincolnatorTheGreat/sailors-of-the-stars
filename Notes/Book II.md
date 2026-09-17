@@ -76,6 +76,8 @@ Source: [[Book I — Structure Draft]] §19. Book II opens with the lead-in to t
 - **No navy.** [[Constantine Aurelian]] is left without one, and other powers begin to **raid his coastline**.
 - **This drives the naval battle arcs.**
 
+Worksheet for Horn / Sea Horn / Spearfish masses and galley morale: [[Missile Design]].
+
 ### Wingships (locked — 2026-09-16; trimaran / foils 2026-09-17)
 
 Local shipbuilding meets modern ideas. *Supersedes* "hydrofoil catamaran" (2026-09-16).
@@ -98,6 +100,8 @@ The **[[Name Roster|Ram's Horn]]** is **not an ATGM** and **not a bunker-buster 
 - Point design: **~200 kg nitrostarch** fill if the charge **embeds** then detonates (tamped). Face-slap without embed roughly doubles the fill. All-up round on the order of **450–600 kg**, ~3 m, ~350–400 mm, pitch + ammonium perchlorate motor, **~1 mile** range.
 - An **inert kinetic / back-face spall** payload remains a mentioned **alternate store** — that remark is what gives [[Lucius Aurelian]] the KKV. It is **not** what the Horn is *for*.
 - **Full Ram's Horn launch capability sits on the first ironclads, not the wingships.**
+
+Arithmetic: [[Missile Design]].
 
 ### Sea Horn (locked — 2026-09-17)
 
@@ -130,4 +134,4 @@ Inversion of Earth's order: **satellite repeaters exist before any local wireles
 ### Reconciliation with existing Book II opening — TO CONFIRM (dual-track)
 Existing lock above: Book II *opens* with witchery on the page and [[Faustina Aurelian]] clawing the court back. This naval lead-in is also locked as the Book II wartime opening. **Presumably both run together** (external naval crisis + internal court plot); Faustina exploiting the crisis is a natural link. **TO CONFIRM** — do not delete either lock until confirmed.
 
-Related: [[Overview]] · [[Book I]] · [[Books 3-4]] · [[Endgame]] · [[Plot Outline Book II Locks]] · [[Book I — Structure Draft]] · [[TODO]] · [[Faustina Aurelian]] · [[Saxton Hale]] · [[Jīnshū]]
+Related: [[Overview]] · [[Book I]] · [[Books 3-4]] · [[Endgame]] · [[Plot Outline Book II Locks]] · [[Book I — Structure Draft]] · [[TODO]] · [[Faustina Aurelian]] · [[Saxton Hale]] · [[Jīnshū]] · [[Missile Design]]
