@@ -12,7 +12,7 @@ tags:
 
 # Engineering Vehicle Powertrain
 
-Used by [[Sasha Veld]]'s engineering and armoured vehicles (see [[Book I Outline]] ch. 59, where the smith narrates the engine designs).
+Used by [[Sasha Veld]]'s engineering and armoured vehicles (see [[Book I Outline]] ch. 61, where the smith narrates the engine designs).
 
 ## Design (locked — 2026-09-16)
 
@@ -98,7 +98,7 @@ The engineering and armoured vehicles carry many attachments in the spirit of **
 - **Sasha's special delivery:** **rocket artillery that launches barbed wire**, so a fire mission can remotely reshape the battlefield.
 - **The Crabs (flails)** and **Bobbins** open paths through the deployed wire.
   - *Engineering note (not locked):* historically, flails cut and cleared wire, while Bobbins laid mat roadways. So flails break the wire, and Bobbins lay a crossing over the flattened wire and soft ground.
-- **Placement (locked — 2026-09-16):** part of the siege chapter ([[Book I Outline]] ch. 61), **before the mole**.
-- **POV (locked — 2026-09-16):** an **unnamed mercenary** ([[Book I Outline]] ch. 61; see [[Appendix A]] — **unnamed; do not invent**).
+- **Placement (locked — 2026-09-16):** part of the siege chapter ([[Book I Outline]] ch. 63), **before the mole**.
+- **POV (locked — 2026-09-16):** an **unnamed mercenary** ([[Book I Outline]] ch. 63; see [[Appendix A]] — **unnamed; do not invent**).
 
 Related: [[Sasha Veld]] · [[Book I]] · [[Book I Outline]] · [[Appendix A]]

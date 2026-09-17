@@ -3,7 +3,7 @@ type: research
 title: Colonial Side
 researchType: worldbuilding
 created: 2026-09-12
-modified: 2026-09-12
+modified: 2026-09-16
 tags:
   - sailors-of-the-stars/Canon/Locked
   - sailors-of-the-stars/Location/Astrassil
@@ -71,4 +71,14 @@ Local AR agents (when bandwidth is limited or for personal use):
 - **Skyhooks.** Brünnhild's ascent payload increases **massively** once **cardioid rotovator skyhooks** are operational. She then needs only a **suborbital intercept** of the tether, not a full single-stage-to-orbit ascent.
 - **Open:** when the skyhooks become operational (which book).
 
-Related: [[World Bible]] · [[AI Roster]] · [[Techno-Puritanism]]
+
+## Nitrates (locked — 2026-09-16)
+
+Nitrate production is used for **fertiliser as much as explosives**.
+- **First:** the **Birkeland–Eyde electric-arc process**, fixing nitrogen from air with electricity (it suits the waterwheel/dynamo base).
+- **Later:** **Haber–Bosch**, with scarce catalysts (and high-pressure parts) supplied under the industrial rule.
+- **Placement (locked — 2026-09-16):** the arc plant is introduced in the **mail-machine chapter** ([[Book I Outline]] ch. 45), in the smith's workshop world; it later feeds the Jericho rockets (ch. 53).
+
+*Historical notes (not locked):* Roman agronomists (Columella, Varro) already knew fallowing and legume rotation, so [[Helen Reed]] extends a half-known practice into the four-field system (wheat, turnips, barley, clover). Early farm machinery (steel plough, seed drill, horse-drawn reaper, threshing machine) is roughly 1700s–1830s technology — see also the ploughshares interlude ([[Book I Outline]] ch. 54).
+
+Related: [[World Bible]] · [[AI Roster]] · [[Techno-Puritanism]] · [[Book I Outline]] · [[Helen Reed]]

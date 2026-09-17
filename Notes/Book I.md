@@ -86,13 +86,14 @@ Book I body: nearly the full first book is the sanctuary period with [[Lucius Au
 - Peaceful, intellectually serious contact begins. The away team offers to pay for their residence with modern topographical and photographically accurate terrain maps of the area, to Lucius' amazement at the incredible quality and accuracy of the maps: he also is quietly terrified that they claim to have mapped the **entire surface of the world** with similar quality in *less than a month* from their arrival. This is a relatively trivial exercise for the colonists, with a small constellation of low orbit hyperspectral imaging and SAR satellites.
 - The Away Team are open and honest with the mission architecture and the timeline of the oncoming colony ships, and freely describe the trailing main colony vessels once peaceful sanctuary allows. They conceal the propulsion details (Medusa drive / laser-boost mechanics) and the presence and nature of the nuclear arsenal — until the private terror-ladder breach below.
 - [[Lucius Aurelian]] also receives AR glasses.
+- **Helen as local doctor / farming (locked — 2026-09-16):** right after arrival, [[Helen Reed]] treats locals and spreads **crop rotation and modern farming** ([[Book I Outline]] ch. 26); her optimism later cracks when one of those patients is among the Phase 2 dismembered victims (ch. 41). Nitrate fertiliser (Birkeland–Eyde) arrives with the mail machine (ch. 45); ploughshares interlude after Jericho (ch. 54). See [[Colonial Side]] § Nitrates.
 - [[Daisy]] starts her tentative shipping campaign in an attempt to get Constantine to stop lusting after [[Helen Reed|Helen]], a happily married woman. Constantine is exposed to colonial meme culture via group chat and DMs; most of it remains incomprehensible, but he slowly acquires partial literacy with Daisy's help.
 
 ---
 
 ### 4a. Industry on the ground (do not stack with 4b/4c)
 
-- **Bulk steel (locked — 2026-09-16):** before the metrology lessons, Sasha helps the local smiths and demonstrates how to build **blast furnaces** and **puddling furnaces**, to make **cheap bulk steel**. Placement: **its own chapter in Season 1** ([[Book I Outline]] ch. 32; locked 2026-09-16).
+- **Bulk steel (locked — 2026-09-16):** before the metrology lessons, Sasha helps the local smiths and demonstrates how to build **blast furnaces** and **puddling furnaces**, to make **cheap bulk steel**. Placement: **its own chapter in Season 1** ([[Book I Outline]] ch. 33; locked 2026-09-16).
 
 Sasha teaches local smiths **metrology before machines**: Whitworth three-plate scraping, surface plates as the foundation sentence, gauge blocks, micrometers. Scarce colonial machine-time makes measurement tools; local hands make the parts. The demonstration is **interchangeability of bins**, not two fitted parts. Any acceptable A from bin A mates with any acceptable B from bin B. GD&T so files and chisels can hold functional tolerances. This outsources pioneer capacity while the growth curve is still building. Detail: [[Sasha Veld]].
 
@@ -119,7 +120,7 @@ Sasha builds a handmade telegraph-relay computer after a short binary/CS primer.
 Full ordered list: [[Book I Contact#Teaching track — order (locked — 2026-09-16)|Book I Contact § Teaching track]]. Summary:
 
 - [[Marcus Hale]] introduces the Gutenberg press **early**; public mass-printed **log/trig tables**; **at the same time, in secret**, small-print **Scripture** (and [[The Martyrdom of Man]]) for the [[Aurelian Secret Society]] to distribute.
-- **Blast/puddling (bulk steel)** before metrology ([[Book I Outline]] ch. 32); Telegraph/Morse after metrology; Kepler/Newton start **as soon as the math is understood** (alongside, not after); KKV trigger is the Ram's Horn prototype + kinetic-warhead remark.
+- **Blast/puddling (bulk steel)** before metrology ([[Book I Outline]] ch. 33); Telegraph/Morse after metrology; Kepler/Newton start **as soon as the math is understood** (alongside, not after); KKV trigger is the Ram's Horn prototype + kinetic-warhead remark.
 - Interleave; never stack. Do not treat PROPOSED season-layout notes as locked.
 
 Also: [[Lucius Aurelian]]'s public anti-slavery declaration at end of Book I (after abdication pressure from Felix's courage) — see [[Lucius Aurelian#Slavery arc — Book I (locked — 2026-09-16)|Lucius § Slavery arc]].
@@ -267,7 +268,7 @@ Source: [[Book I — Structure Draft]] §8.
 Source: [[Book I — Structure Draft]] §16.
 - ~~Book I ends with Constantine finally asking Lucius to teach him magic.~~ **Superseded 2026-09-16:** Constantine's request to learn magic is the **penultimate** beat.
 - ~~**Open:** whether the request comes before or after [[01-24 The Crown of Thorns]].~~ **Locked 2026-09-16:** crown of thorns → magic request → Faustina reveal **FINAL** (no longer OPEN relative to the crown).
-- **Order (locked — 2026-09-16):** [[01-24 The Crown of Thorns]] → Constantine asks Lucius to teach him magic ([[Book I Outline]] ch. 65) → Faustina's reveal — [[01-22 Faustina's Mask Off]] / [[01-25 Book I Coda — First Succubus]] (to be merged) as the **final scene**.
+- **Order (locked — 2026-09-16):** [[01-24 The Crown of Thorns]] → Constantine asks Lucius to teach him magic ([[Book I Outline]] ch. 67) → Faustina's reveal — [[01-22 Faustina's Mask Off]] / [[01-25 Book I Coda — First Succubus]] (to be merged) as the **final scene**.
 
 
 Related: [[Overview]] · [[Book II]] · [[Books 3-4]] · [[Endgame]] · [[Book I Contact]] · [[Book I — Structure Draft]] · [[TODO]]

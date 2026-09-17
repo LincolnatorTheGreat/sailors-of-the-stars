@@ -101,7 +101,7 @@ caseSensitive: false
 - **Teaching split between the brothers:**
   - [[Marcus Hale]] loves teaching **young adults and adults** sophisticated topics.
   - Saxton loves teaching **children** to be **responsible gardeners of the world around them**.
-- **Crew role:** the **veterinarian and animal-husbandry** counterpart to [[Helen Reed]]'s botany and farming.
+- **Crew role:** the **veterinarian and animal-husbandry** counterpart to [[Helen Reed]]'s botany and farming. In Book I, Helen's crop rotation and local doctoring ([[Book I Outline]] ch. 26) are the **plant** side of the same uplift; Saxton's animal husbandry is the livestock side (locked — 2026-09-16).
 
 ## The brothers (locked — 2026-09-16)
 

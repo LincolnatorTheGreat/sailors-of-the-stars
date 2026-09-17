@@ -2,14 +2,18 @@
 type: note
 title: Helen Optimism Cracks Beat
 created: 2026-09-12
-modified: 2026-09-12
+modified: 2026-09-16
 tags:
+  - sailors-of-the-stars/Canon/Locked
   - sailors-of-the-stars/Canon/Open
   - sailors-of-the-stars/Flow/Fleeting
   - sailors-of-the-stars/Theme/Uplift
 ---
 
 # Helen Optimism Cracks Beat (DRAFT)
+
+> **Superseded as to incident and timing (locked — 2026-09-16):** the optimism crack is now locked to [[Book I Outline]] ch. 41 — villagers found in pieces; among them is Helen's ch. 26 patient; Constantine watches her break. See [[Helen Reed]] § Character Arc. This page remains as the earlier draft rationale.
+
 
 Draft beat flagged during the 2026-08-23 Simone Collins session (see `Archive/`) and confirmed in the 2026-09-06 full-vault review. **Not canon until locked.**
 

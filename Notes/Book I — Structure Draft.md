@@ -623,7 +623,7 @@ Consequences (PROPOSED unless noted):
 
 ## 14. PROPOSED season layout (second pass)
 
-*Superseded as a working layout by [[Book I Outline]] (2026-09-16).*
+*Superseded as a working layout by [[Book I Outline]] (2026-09-16). **Batch 6c (2026-09-16):** the outline is now **68 chapters** (was a filled ~66-chapter pass); Helen doctor (26), optimism crack over her patient (41), ploughshares (54), nitrates at mail-machine (45), Ram's Horn at 55; tooling/siege renumbered to 61/63. Prefer the outline for chapter numbers.*
 
 | Season (approx.) | Teaching track | War track | Character threads |
 |---|---|---|---|
@@ -711,7 +711,7 @@ Consequences (PROPOSED unless noted):
 - **Lucius's "ideal, worthy pupil" payoff.**
 - ~~**Must resolve: the order of the final scenes.**~~ **Resolved 2026-09-16:** request first, then Faustina's reveal as final scene. **Crown position locked 2026-09-16:** after the crown of thorns, immediately before the final scene. [[Book I Coda]] / [[01-25 Book I Coda — First Succubus]] close the book (merge with [[01-22 Faustina's Mask Off]] pending).
 
-~~**RULED (2026-09-16):** request to learn magic, then Faustina's reveal as the final scene. Position of the request relative to the crown of thorns: OPEN.~~ **Locked 2026-09-16:** crown of thorns → magic request → Faustina reveal **FINAL** (no longer OPEN relative to the crown; see [[Book I Outline]] ch. 64–66).
+~~**RULED (2026-09-16):** request to learn magic, then Faustina's reveal as the final scene. Position of the request relative to the crown of thorns: OPEN.~~ **Locked 2026-09-16:** crown of thorns → magic request → Faustina reveal **FINAL** (no longer OPEN relative to the crown; see [[Book I Outline]] ch. 66–68).
 
 ## 17. Confirmed assumptions (2026-09-16)
 

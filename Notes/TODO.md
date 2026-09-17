@@ -110,7 +110,7 @@ If faith-power is visible and graded, scientifically trained Christians on the s
 
 ### 2.8 Engineering-vehicle engine type ~~(OPEN — Batch 6 — 2026-09-16)~~ **Resolved 2026-09-16**
 
-- ~~**Open:** engine type for the engineering vehicles on the offensive tooling chapter ([[Book I Outline]] ch. 59). Record only; do not invent.~~ **Locked:** see [[Engineering Vehicle Powertrain]] (Tesla turbine + PDE; attachments / capital mercenaries).
+- ~~**Open:** engine type for the engineering vehicles on the offensive tooling chapter ([[Book I Outline]] ch. 61). Record only; do not invent.~~ **Locked:** see [[Engineering Vehicle Powertrain]] (Tesla turbine + PDE; attachments / capital mercenaries).
 
 ### 2.8 Book I opening sequence — LOCKED (2026-09-11)
 Tutor siege, Euclid proof, Faustina-planted Scripture, two assassination incidents (palace wit / forest throat), Ruth pulse, Dominicus one-month reign. Do not collapse the two incidents. Full blocking: [[Book I Contact]].
