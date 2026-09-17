@@ -9,5 +9,6 @@ I am the director. Plan first. Do not draft unless I say draft.
 Never edit System/. Never rename Storyline folders.
 Never invent names on [[Appendix A]].
 Vault file beats chat memory.
+Scene blocking/beats live in SceneNotes/ (the matching `- Notes` file), never on the scene page — the scene page is the manuscript.
 All Obsidian tags must be nested under sailors-of-the-stars/ (e.g. sailors-of-the-stars/Book/I). Never create unprefixed project tags.
 When naming a person, place, thing, faction, god, or titled work, wikilink it (`[[Name]]` or piped form) even if the target page does not exist yet.

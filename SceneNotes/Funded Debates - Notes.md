@@ -1,6 +1,13 @@
+<<<<<<< HEAD
+=======
+### Scene file — [[01-05 Funded Debates]]
+
+> [!NOTE] Scene notes for [[01-05 Funded Debates]]. Blocking and beats live here; the scene file is the manuscript.
+
+>>>>>>> 9dcfcb3 (Move scene blocking off scene pages into SceneNotes; encode blocking-in-notes convention (2026-09-17))
 ### Scene notes — [[01-05 Funded Debates]] (locked reference)
 
-> [!NOTE] Full draft/blocking lives in the scene file: [[01-05 Funded Debates]]. This file holds extra reference material only. See [[Scene Index]] and [[Locked Scene Timeline]] for current timeline placement.
+> [!NOTE] Blocking and beats live here — the scene file is the manuscript. See [[01-05 Funded Debates]] for the page. See [[Scene Index]] and [[Locked Scene Timeline]] for current timeline placement.
 
 ### Scene blocking (approved — 2026-09-17)
 

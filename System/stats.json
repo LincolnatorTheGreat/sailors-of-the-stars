@@ -1,12 +1,20 @@
 {
   "writingTrackerData": {
     "history": {
+<<<<<<< HEAD
       "2026-09-17": 6980
+=======
+      "2026-09-17": 5704
+>>>>>>> 9dcfcb3 (Move scene blocking off scene pages into SceneNotes; encode blocking-in-notes convention (2026-09-17))
     },
     "revisionHistory": {
       "2026-09-14": 758,
       "2026-09-15": 47582,
+<<<<<<< HEAD
       "2026-09-17": 18370
+=======
+      "2026-09-17": 5704
+>>>>>>> 9dcfcb3 (Move scene blocking off scene pages into SceneNotes; encode blocking-in-notes convention (2026-09-17))
     },
     "sprintLog": []
   }

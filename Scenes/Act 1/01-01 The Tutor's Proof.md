@@ -48,6 +48,7 @@ The copy of Scripture was planted by Faustina, not handed by Ruth. Ruth meant to
 
 ---
 
+<<<<<<< HEAD
 ## Scene blocking (2026-09-17)
 
 **Setting (locked — 2026-09-17):** a private study room in the palace — one slate board on a stand, scrolls and older students' books on a side table, a single window, early light. An established, routine room for these lessons.
@@ -225,3 +226,6 @@ On the slate the great-circle triangle still showed its three angles, more than 
 He wished, not for the first time, that truth were the same thing as being believed.
 
 Outside, sandals went away down the colonnade at a pace that was not a teacher's pace. Constantine told himself he had imagined that too.
+=======
+## Draft
+>>>>>>> 9dcfcb3 (Move scene blocking off scene pages into SceneNotes; encode blocking-in-notes convention (2026-09-17))
