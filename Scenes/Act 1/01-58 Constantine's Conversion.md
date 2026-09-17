@@ -5,7 +5,7 @@ sequence: 58
 act: 1
 chapter: 58
 status: idea
-pov: ""
+pov: "[[Constantine Aurelian]]"
 synopsis: Constantine's conversion, late; the attraction with Sasha becomes mutual.
 location: ""
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/Constantine's Conversion - Notes.md

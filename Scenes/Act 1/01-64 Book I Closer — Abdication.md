@@ -20,6 +20,8 @@ sourceNote: "[[Constantine Aurelian]]"
 wordcount: 219
 ---
 > [!NOTE] Scene notes — [[Book I Closer — Abdication - Notes]]
+> [!NOTE] POV (Batch 10 — 2026-09-17)
+> Shifts to [[Court Spymaster]] for his side of the court scene; gates are still shut.
 
 
 > [!NOTE] Beat notes — moved here from [[Constantine Aurelian#Book I closer (locked — 2026-09-11)|Constantine Aurelian § Book I closer]] (locked — 2026-09-11; end-order RULED 2026-09-16)

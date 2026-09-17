@@ -5,7 +5,7 @@ sequence: 42
 act: 1
 chapter: 42
 status: idea
-pov: ""
+pov: "[[Constantine Aurelian]]"
 synopsis: Attempts during talks with allies; the glasses foil them; the poisoning (charcoal, stomach pump).
 location: ""
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/Attempts and the Poisoning - Notes.md

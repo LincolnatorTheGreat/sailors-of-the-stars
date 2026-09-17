@@ -5,7 +5,7 @@ sequence: 2
 act: 1
 chapter: 2
 status: idea
-pov: ""
+pov: "[[Court Spymaster]]"
 synopsis: Carelessly arrogant. Needs constant verification of power and competence. The supposedly all-powerful manipulator admits regicide to a random math tut…
 characters:
   - "[[Court Spymaster]]"

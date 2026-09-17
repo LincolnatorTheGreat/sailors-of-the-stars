@@ -14,6 +14,8 @@ modified: 2026-09-17
 sourceNote: "[[Book I Outline]]"
 ---
 > [!NOTE] Scene notes — [[Furnaces - Notes]]
+> [!NOTE] POV (Batch 10 — 2026-09-17)
+> The local smith. Unnamed; do not invent a name. Same smith as ch. 34, 45, 53, 54, 61.
 
 
 > [!NOTE] Beat notes — from [[Book I Outline]] (locked structure — 2026-09-16), chapter 33

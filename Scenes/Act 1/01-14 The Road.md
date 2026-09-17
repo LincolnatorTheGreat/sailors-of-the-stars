@@ -5,7 +5,7 @@ sequence: 14
 act: 1
 chapter: 14
 status: idea
-pov: ""
+pov: "[[Constantine Aurelian]]"
 synopsis: The road.
 location: ""
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Road - Notes.md

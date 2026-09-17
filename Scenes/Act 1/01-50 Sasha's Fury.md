@@ -5,7 +5,7 @@ sequence: 50
 act: 1
 chapter: 50
 status: idea
-pov: ""
+pov: "[[Jack Harlan]]"
 synopsis: Sasha's fury; she starts building the V-1s.
 location: ""
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/Sasha's Fury - Notes.md

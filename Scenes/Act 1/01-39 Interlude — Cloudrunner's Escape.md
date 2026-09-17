@@ -5,7 +5,7 @@ sequence: 39
 act: 1
 chapter: 39
 status: idea
-pov: ""
+pov: "[[Saxton Hale]]"
 synopsis: "Interlude: Cloudrunner's first escape."
 location: ""
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/Interlude — Cloudrunner's Escape - Notes.md

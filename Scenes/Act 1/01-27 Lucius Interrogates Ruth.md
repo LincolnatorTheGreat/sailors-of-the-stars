@@ -5,7 +5,7 @@ sequence: 27
 act: 1
 chapter: 27
 status: idea
-pov: ""
+pov: "[[Lucius Aurelian]]"
 synopsis: Lucius interrogates Ruth; the Society is revealed; she was a day too late.
 location: ""
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/Lucius Interrogates Ruth - Notes.md

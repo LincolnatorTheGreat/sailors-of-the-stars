@@ -5,7 +5,7 @@ sequence: 60
 act: 1
 chapter: 60
 status: idea
-pov: ""
+pov: "[[Lucius Aurelian]]"
 synopsis: "That night: the yields, Jack's ground effects, Brünnhild, the PAL; the broken laugh; the next morning."
 location: ""
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/That Night — the Yields - Notes.md

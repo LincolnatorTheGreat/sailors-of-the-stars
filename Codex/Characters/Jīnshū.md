@@ -25,7 +25,7 @@ tags:
 **Affiliation:** Pioneer / colony industrial infrastructure  
 **Presentation Style:** Disney *Mulan* (1998) cartoon style — classical Chinese court official  
 **Personal name:** **Jīnshū** (金淑) — “metal/gold + virtuous”  
-**Pet name used by the Mimir:** **Chang’e** (嫦娥)
+**Pet name used by the Mimir:** **Chang'e** (嫦娥)
 
 ## Overview
 Prim, proper, long-suffering classical Confucian court official rendered in the clean, expressive line style of the original Disney *Mulan*. She runs schedules, production, and industrial order with Confucian seriousness — and loses composure in highly specific, industrial ways when those schedules are disrupted.

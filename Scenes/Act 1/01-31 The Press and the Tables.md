@@ -5,7 +5,7 @@ sequence: 31
 act: 1
 chapter: 31
 status: idea
-pov: ""
+pov: "[[Ruth the Maid]]"
 synopsis: The press and the tables; paper and ink making; the secret Scripture handed to the Society; Ruth receives her own copy.
 location: ""
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Press and the Tables - Notes.md

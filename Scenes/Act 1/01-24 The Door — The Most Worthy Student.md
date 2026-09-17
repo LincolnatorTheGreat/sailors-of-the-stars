@@ -5,7 +5,7 @@ sequence: 24
 act: 1
 chapter: 24
 status: idea
-pov: ""
+pov: "[[Marcus Hale]]"
 synopsis: The door. "The most worthy student… in learning magic"; Marcus hears "the mysteries"; "I nearly attacked the guards".
 location: ""
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Door — The Most Worthy Student - Notes.md

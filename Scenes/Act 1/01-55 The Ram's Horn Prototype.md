@@ -5,7 +5,7 @@ sequence: 55
 act: 1
 chapter: 55
 status: idea
-pov: ""
+pov: "[[Lucius Aurelian]]"
 synopsis: "The Ram's Horn prototype: relay guidance; the inert-kinetic remark; the KKV."
 location: ""
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Ram's Horn Prototype - Notes.md

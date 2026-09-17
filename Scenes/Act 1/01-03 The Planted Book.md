@@ -5,7 +5,7 @@ sequence: 3
 act: 1
 chapter: 3
 status: idea
-pov: ""
+pov: "[[Constantine Aurelian]]"
 synopsis: She placed the book in the library and took Constantine on a motherly walk through that section so he would be tempted to read. She overhears the tuto…
 characters:
   - "[[Faustina Aurelian]]"

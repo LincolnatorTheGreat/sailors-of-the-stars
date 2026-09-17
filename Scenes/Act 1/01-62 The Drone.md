@@ -5,7 +5,7 @@ sequence: 62
 act: 1
 chapter: 62
 status: idea
-pov: ""
+pov: "[[Jack Harlan]]"
 synopsis: "The drone: the targeting window, the neutral-fear debate, the sign-off; Jack flies the V-1; the razor-wire mesh."
 location: ""
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Drone - Notes.md

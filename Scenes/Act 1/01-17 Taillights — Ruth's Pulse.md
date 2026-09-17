@@ -5,7 +5,7 @@ sequence: 17
 act: 1
 chapter: 17
 status: idea
-pov: ""
+pov: "[[Constantine Aurelian]]"
 synopsis: "Taillights: Ruth's pulse."
 location: ""
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/Taillights — Ruth's Pulse - Notes.md

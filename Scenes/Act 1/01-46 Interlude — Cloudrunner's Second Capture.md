@@ -5,7 +5,7 @@ sequence: 46
 act: 1
 chapter: 46
 status: idea
-pov: ""
+pov: "[[Saxton Hale]]"
 synopsis: "Interlude: Cloudrunner, second failed capture."
 location: ""
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/Interlude — Cloudrunner's Second Capture - Notes.md

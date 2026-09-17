@@ -5,7 +5,7 @@ sequence: 67
 act: 1
 chapter: 67
 status: idea
-pov: ""
+pov: "[[Constantine Aurelian]]"
 synopsis: Constantine asks Lucius to teach him magic. (After the crown of thorns; immediately before the final scene.)
 location: ""
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/Teach Me Magic - Notes.md

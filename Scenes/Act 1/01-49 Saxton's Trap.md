@@ -5,7 +5,7 @@ sequence: 49
 act: 1
 chapter: 49
 status: idea
-pov: ""
+pov: "[[Cloudrunner]]"
 synopsis: "Saxton's trap: the saw; Cloudrunner caught and released; the rescue; Cloudrunner wounded; Saxton nurses the wyvern."
 location: ""
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/Saxton's Trap - Notes.md

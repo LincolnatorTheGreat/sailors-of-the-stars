@@ -5,7 +5,7 @@ sequence: 25
 act: 1
 chapter: 25
 status: idea
-pov: ""
+pov: "[[Lucius Aurelian]]"
 synopsis: Maps as rent; mission architecture, stopping short of the drive.
 location: ""
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/Maps as Rent - Notes.md
@@ -14,6 +14,8 @@ modified: 2026-09-17
 sourceNote: "[[Book I Outline]]"
 ---
 > [!NOTE] Scene notes — [[Maps as Rent - Notes]]
+> [!NOTE] POV (Batch 10 — 2026-09-17)
+> Constantine repeatedly confirms the claims with his own commentary.
 
 
 > [!NOTE] Beat notes — from [[Book I Outline]] (locked structure — 2026-09-16), chapter 25

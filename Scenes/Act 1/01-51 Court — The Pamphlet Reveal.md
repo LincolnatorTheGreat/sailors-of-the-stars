@@ -5,7 +5,7 @@ sequence: 51
 act: 1
 chapter: 51
 status: idea
-pov: ""
+pov: "[[Court Spymaster]]"
 synopsis: "Court: the spymaster's patience ends and he summons legions; Faustina's pamphlet reveal (the dead-man's switch)."
 location: ""
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/Court — The Pamphlet Reveal - Notes.md

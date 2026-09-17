@@ -5,7 +5,7 @@ sequence: 12
 act: 1
 chapter: 12
 status: idea
-pov: ""
+pov: "[[Felix Aurelian]]"
 synopsis: "After Constantine's escape: present rage = failed Felix-death plan (reads as grief). Flashback after the reward night: courtesan offered as slave. Present ends with Kyouka's arrival and Felix's private miscarriage grief — deliberately ambiguous."
 characters:
   - "[[Felix Aurelian]]"

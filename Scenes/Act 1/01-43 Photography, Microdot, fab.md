@@ -5,7 +5,7 @@ sequence: 43
 act: 1
 chapter: 43
 status: idea
-pov: ""
+pov: "[[Lucius Aurelian]]"
 synopsis: Photography; microdot; fab.
 location: ""
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/Photography, Microdot, fab - Notes.md

@@ -19,6 +19,8 @@ sourceNote: "[[Sasha Veld]]"
 wordcount: 293
 ---
 > [!NOTE] Scene notes — [[The Jericho Demonstration - Notes]]
+> [!NOTE] POV (Batch 10 — 2026-09-17)
+> The local smith. Unnamed; do not invent a name. Same smith as ch. 33–34, 45.
 
 > [!NOTE] POV (Batch 6 — 2026-09-16)
 > Unnamed local smith — leave frontmatter `pov` empty.

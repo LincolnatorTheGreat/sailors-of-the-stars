@@ -5,7 +5,7 @@ sequence: 16
 act: 1
 chapter: 16
 status: idea
-pov: ""
+pov: "[[Constantine Aurelian]]"
 synopsis: Search-party collision. She holds one side of the ring with the zweihander. Vespera paints arrow trajectories. Sasha has trained the swat for hours in…
 characters:
   - "[[Sasha Veld]]"

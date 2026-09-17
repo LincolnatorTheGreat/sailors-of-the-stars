@@ -5,7 +5,7 @@ sequence: 7
 act: 1
 chapter: 7
 status: idea
-pov: ""
+pov: "[[Ruth the Maid]]"
 synopsis: "Ruth's night: she means to take the book quietly while it is out of his sight, and postpones until tomorrow's lesson."
 location: ""
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/Ruth's Night - Notes.md

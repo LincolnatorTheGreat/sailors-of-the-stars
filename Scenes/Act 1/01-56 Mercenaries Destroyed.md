@@ -5,7 +5,7 @@ sequence: 56
 act: 1
 chapter: 56
 status: idea
-pov: ""
+pov: "[[Constantine Aurelian]]"
 synopsis: "Mercenaries destroyed: artillery, thermobaric clusters, gunships on the march."
 location: ""
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/Mercenaries Destroyed - Notes.md

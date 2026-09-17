@@ -14,6 +14,8 @@ modified: 2026-09-17
 sourceNote: "[[Book I Outline]]"
 ---
 > [!NOTE] Scene notes — [[The Slavery Track Opens - Notes]]
+> [!NOTE] POV (Batch 10 — 2026-09-17)
+> One of Lucius's slaves. Unnamed; do not invent a name. The same man who later buys the chain shirt (ch. 47–48) and foils the assassin.
 
 
 > [!NOTE] Beat notes — from [[Book I Outline]] (locked structure — 2026-09-16), chapter 38

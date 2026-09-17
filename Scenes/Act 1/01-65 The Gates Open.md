@@ -5,7 +5,7 @@ sequence: 65
 act: 1
 chapter: 65
 status: idea
-pov: ""
+pov: "[[Constantine Aurelian]]"
 synopsis: "The gates open: Felix tells Constantine face to face he always knew he was worthy; Lucius's declaration; the proposal; the acceptance; Faustina leaves in tears."
 location: ""
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Gates Open - Notes.md

@@ -5,7 +5,7 @@ sequence: 57
 act: 1
 chapter: 57
 status: idea
-pov: ""
+pov: "[[Constantine Aurelian]]"
 synopsis: "The proud houses: baggage-train strikes and leaflets; the mercy battle (radios, watches, water cannons and fire, plate armour, the billhook); captives sent home."
 location: ""
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Proud Houses — the Mercy Battle - Notes.md

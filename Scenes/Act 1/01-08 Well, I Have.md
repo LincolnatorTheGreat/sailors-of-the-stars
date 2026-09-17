@@ -5,7 +5,7 @@ sequence: 8
 act: 1
 chapter: 8
 status: idea
-pov: ""
+pov: "[[Constantine Aurelian]]"
 synopsis: '"Well, I have." The tutor bolts.'
 location: ""
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/Well, I Have - Notes.md

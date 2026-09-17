@@ -14,6 +14,8 @@ modified: 2026-09-17
 sourceNote: "[[Book I Outline]]"
 ---
 > [!NOTE] Scene notes — [[Helen, the Local Doctor - Notes]]
+> [!NOTE] POV (Batch 10 — 2026-09-17)
+> A local villager/patient. Unnamed; do not invent a name. Same person later found among the killer's victims in ch. 41.
 
 
 > [!NOTE] Beat notes — from [[Book I Outline]] (locked structure — 2026-09-16), chapter 26

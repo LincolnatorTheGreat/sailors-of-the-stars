@@ -5,7 +5,7 @@ sequence: 4
 act: 1
 chapter: 4
 status: idea
-pov: ""
+pov: "[[Constantine Aurelian]]"
 synopsis: Tutor two; secondary sources; Ruth's smut tease.
 location: ""
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/Tutor Two — Secondary Sources - Notes.md

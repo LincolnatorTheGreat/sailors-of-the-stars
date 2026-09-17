@@ -5,7 +5,7 @@ sequence: 18
 act: 1
 chapter: 18
 status: idea
-pov: ""
+pov: "[[Constantine Aurelian]]"
 synopsis: The ascent; Daisy; the plate on stilts (drive clue 1).
 location: ""
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Ascent — Daisy and the Plate - Notes.md

@@ -5,7 +5,7 @@ sequence: 59
 act: 1
 chapter: 59
 status: idea
-pov: ""
+pov: "[[Lucius Aurelian]]"
 synopsis: Supersedes the shorter Bravo-only note.
 characters:
   - "[[Lucius Aurelian]]"
@@ -20,6 +20,8 @@ sourceNote: "[[Lucius Aurelian]]"
 wordcount: 867
 ---
 > [!NOTE] Scene notes — [[The Terror Ladder - Notes]]
+> [!NOTE] POV (Batch 10 — 2026-09-17)
+> Shifts to [[Constantine Aurelian]] for his deduction about the plate and pistons.
 
 > [!NOTE] POV (Batch 6 — 2026-09-16)
 > Both [[Lucius Aurelian]] and [[Constantine Aurelian]] — leave frontmatter `pov` empty; dual POV.

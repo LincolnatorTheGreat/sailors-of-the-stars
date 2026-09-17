@@ -5,7 +5,7 @@ sequence: 32
 act: 1
 chapter: 32
 status: idea
-pov: ""
+pov: "[[Constantine Aurelian]]"
 synopsis: "Weeks later: the local noble brings the pierced armour; first ally."
 location: ""
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Local Noble - Notes.md

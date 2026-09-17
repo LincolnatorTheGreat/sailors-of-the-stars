@@ -5,7 +5,7 @@ sequence: 20
 act: 1
 chapter: 20
 status: idea
-pov: ""
+pov: "[[Ruth the Maid]]"
 synopsis: Heaven.
 location: ""
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/Heaven - Notes.md

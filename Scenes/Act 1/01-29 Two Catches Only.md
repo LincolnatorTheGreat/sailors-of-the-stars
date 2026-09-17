@@ -17,6 +17,8 @@ sourceNote: "[[Lucius Aurelian]]"
 wordcount: 350
 ---
 > [!NOTE] Scene notes — [[Two Catches Only - Notes]]
+> [!NOTE] POV (Batch 10 — 2026-09-17)
+> Shifts to [[Lucius Aurelian]] for the merged First Astrassil material (his first ascent).
 
 
 > [!NOTE] Beat notes — moved here from [[Lucius Aurelian#Core conceit — two catches only (locked — 2026-09-10)|Lucius Aurelian § Core conceit]] — two catches only (locked — 2026-09-10)

@@ -5,7 +5,7 @@ sequence: 40
 act: 1
 chapter: 40
 status: idea
-pov: ""
+pov: "[[Constantine Aurelian]]"
 synopsis: The relay computer recreates the tables; Kepler and Newton begin.
 location: ""
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Relay Computer - Notes.md

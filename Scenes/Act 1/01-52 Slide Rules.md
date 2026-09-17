@@ -5,7 +5,7 @@ sequence: 52
 act: 1
 chapter: 52
 status: idea
-pov: ""
+pov: "[[Constantine Aurelian]]"
 synopsis: Slide rules; Newton deepens; officers compute with them.
 location: ""
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/Slide Rules - Notes.md

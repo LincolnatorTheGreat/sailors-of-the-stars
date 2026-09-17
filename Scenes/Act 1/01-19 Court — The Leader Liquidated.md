@@ -5,7 +5,7 @@ sequence: 19
 act: 1
 chapter: 19
 status: idea
-pov: ""
+pov: "[[Court Spymaster]]"
 synopsis: 'Court: the leader liquidated; "fool"; the killer who never fails.'
 location: ""
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/Court — The Leader Liquidated - Notes.md

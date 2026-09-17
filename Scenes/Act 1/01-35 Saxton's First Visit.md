@@ -5,7 +5,7 @@ sequence: 35
 act: 1
 chapter: 35
 status: idea
-pov: ""
+pov: "[[Constantine Aurelian]]"
 synopsis: "Saxton's first visit: bear hugs, samples, the frying-pan sparring match; riding lessons; Bucephalus arrives as a foal."
 location: ""
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/Saxton's First Visit - Notes.md

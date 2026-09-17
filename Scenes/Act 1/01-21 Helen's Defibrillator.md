@@ -5,7 +5,7 @@ sequence: 21
 act: 1
 chapter: 21
 status: idea
-pov: ""
+pov: "[[Constantine Aurelian]]"
 synopsis: Helen explains the defibrillator; Constantine connects it to the lightning spell privately. Must come before the bolt; orbit is the natural place.
 location: ""
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/Helen's Defibrillator - Notes.md

@@ -5,7 +5,7 @@ sequence: 5
 act: 1
 chapter: 5
 status: idea
-pov: ""
+pov: "[[Constantine Aurelian]]"
 synopsis: Funded debates; one source left; he reads Scripture.
 location: ""
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/Funded Debates - Notes.md
