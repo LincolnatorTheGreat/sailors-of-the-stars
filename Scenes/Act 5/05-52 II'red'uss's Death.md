@@ -20,6 +20,7 @@ modified: 2026-09-15
 sourceNote: "[[IIreduss]]"
 wordcount: 706
 ---
+> [!NOTE] Scene notes — [[II'red'uss's Death - Notes]]
 
 > [!NOTE] Beat notes — moved here from [[IIreduss#Death scene (locked — 2026-09-09 / dialogue 2026-09-10; hatch 2026-09-11)|IIreduss § Death scene]] (locked — 2026-09-09 / dialogue 2026-09-10; hatch 2026-09-11)
 > This is locked canon, not prose. Draft the scene below the rule; keep

@@ -19,6 +19,7 @@ modified: 2026-09-15
 sourceNote: "[[IIreduss]]"
 wordcount: 169
 ---
+> [!NOTE] Scene notes — [[Pre-bat — II'red'uss - Notes]]
 
 > [!NOTE] Beat notes — moved here from [[IIreduss#Pre-bat humiliation (locked — 2026-09-11)|IIreduss § Pre-bat humiliation]] (locked — 2026-09-11)
 > This is locked canon, not prose. Draft the scene below the rule; keep
