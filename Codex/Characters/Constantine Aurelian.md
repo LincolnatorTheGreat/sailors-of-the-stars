@@ -246,6 +246,14 @@ Source: [[Book I — Structure Draft]] §8 / §10 / §16.
 ### Movement One POV (pointer)
 Constantine POV from the room assassination attempt through the rescue; interludes and Heaven/colonist flashback rules on [[Book I Contact#Movement One POV structure (locked — 2026-09-16)|Book I Contact § Movement One POV]].
 
+## Book I — the Amalekite scripture niggle (seeded — 2026-09-17)
+
+**Seed (ch. 05, [[01-05 Funded Debates]]):** reading Scripture for the refutation table, the one passage that refuses to close — `1 Samuel 15` (a God who commands Amalek's utter destruction — man, woman, child, infant; Saul stripped of the kingship for sparing the women and children; `Deut 25:17–19` = Amalek's dishonourable ambush of the weak). He cannot reconcile it; it **niggles at him for the whole book**, unresolved and un-parkable. Full blocking: [[Book I Outline]] ch. 5 and [[Funded Debates - Notes]] § Thread.
+
+**Payoff (ch. 63, [[01-63 The Siege]]):** Jack's "shoot the baby" lesson — more moral to shoot the babies and kill the monstrous people using them as body armour than to let the tactic be seen to work (if it works, they will keep doing it); the moral crime is on the users, not the shooter; take the hostage shot when it can save them, but never let it make you hesitate against a mortal enemy. This clarifies the Amalekite passage: **he knows it is right, and hates it, as he should.** (Pointer from § Book I war — mercy battle kit and Jack's lesson.)
+
+**Contract:** do not resolve or reuse the niggle anywhere between ch. 5 and ch. 63.
+
 ## Book I closer (locked — 2026-09-11; end-order RULED — 2026-09-16; crown→request locked — 2026-09-16)
 
 Moved to scene → [[01-64 Book I Closer — Abdication]]
