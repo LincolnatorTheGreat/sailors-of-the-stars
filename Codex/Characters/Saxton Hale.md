@@ -116,7 +116,7 @@ Saxton is **the ornithologist [[Richter]] helped deploy the bird recorders**. Th
 
 ## The entanglement theft (locked — 2026-09-16)
 
-- Saxton is **the quantum physicist** from whom [[IIreduss|II'red'uss]] steals the misapplied entanglement frame behind the swap mechanism.
+- Saxton is **the quantum physicist** from whom [[IIreduss|II'red'uss]] steals the misapplied entanglement frame behind the swap mechanism (named as such in [[The Grandeur of Villainy]]).
 - *Supersedes* "a minor, unnamed colonist figure" on [[IIreduss]], [[Lizardmen]], and [[Marcus Hale]].
 - The frame remains **quantum entanglement misapplied as a concept, not real physics**; that part of the 2026-09-13 lock is unchanged.
 - **Open:** how II'red'uss obtains it (lecture, children's teaching, text, recording).

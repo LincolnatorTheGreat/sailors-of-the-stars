@@ -1,7 +1,7 @@
 ---
 type: character
 name: Bucephalus
-group: Pioneer Ship crew
+group: Animals
 created: 2026-09-16
 modified: 2026-09-16
 tags:
