@@ -11,10 +11,14 @@
       "2026-09-14": 758,
       "2026-09-15": 47582,
 <<<<<<< HEAD
+<<<<<<< HEAD
       "2026-09-17": 18370
 =======
       "2026-09-17": 5704
 >>>>>>> 9dcfcb3 (Move scene blocking off scene pages into SceneNotes; encode blocking-in-notes convention (2026-09-17))
+=======
+      "2026-09-17": 7672
+>>>>>>> 19b25ce (Record 01-06 Society Meeting blocking + ch07 opening, POV coda shift, Society canon locks (2026-09-17))
     },
     "sprintLog": []
   }

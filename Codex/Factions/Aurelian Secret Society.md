@@ -35,6 +35,10 @@ The official heir of the last great emperor — the man who publicly converted t
 
 **Head nurse (locked — 2026-09-16):** the Society meeting with Ruth is told from the head nurse's POV (unnamed); she connects the planted book to an earlier report that the Empress went to the library just before Constantine arrived after his lesson. See [[Ruth the Maid]].
 
+**Primary location (locked — 2026-09-17):** the head nurse's office in the **attached palace orphanage** — the order's primary location.
+
+**Ch. 06 deduction (refined — 2026-09-17):** the head nurse treats the Empress's involvement as **most likely suspect, not confirmed** — analytic discipline, no unsupported assumptions, a contingency or three prepared. The on-page reader reveal in ch. 06 is suspicion only; confirmation lands elsewhere (timing open).
+
 The Society was **too careful to give Constantine Scripture** in that house. They knew what the court does to a prince with a Bible.
 
 [[Faustina Aurelian]] planted the book in the library and walked him to that section so he would be tempted to read. Motherly was the costume. **Provenance (locked — 2026-09-16):** she found a hidden copy in her own chambers left by a previous Christian empress (which empress OPEN) — see [[Faustina Aurelian#Planted-copy provenance (locked — 2026-09-16)|Faustina § Planted-copy provenance]].
