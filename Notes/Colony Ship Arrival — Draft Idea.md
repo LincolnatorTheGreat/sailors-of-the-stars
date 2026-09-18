@@ -12,7 +12,7 @@ tags:
 
 # Colony Ship Arrival — Draft Idea (NOT LOCKED)
 
-Draft scene idea for the arrival of the **first main colony ship** (the pair of very large Medusa-drive vessels — millions of tons of mass, miles in length). Placed after the first lizardman invasion has been foiled by the first use of thermonuclear weapons. This is a sketch to consider; nothing here is canon until locked.
+Draft scene idea for the arrival of the **first main colony ship** (a very large Medusa-drive vessel — millions of tons of mass, miles in length). Placed after the first lizardman invasion has been foiled by the first use of thermonuclear weapons. This is a sketch to consider; nothing here is canon until locked.
 
 ## The Scene (as sketched)
 - The arrival is **clearly visible from the ground** to anyone looking at the sky during the deceleration into orbit of the world.

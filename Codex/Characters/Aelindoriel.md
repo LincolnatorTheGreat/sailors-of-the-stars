@@ -65,6 +65,8 @@ All AIs render in non-photorealistic styles by design. Aelindoriel’s avatar is
 ## Visual Reference
 ![[aelindoriel.jpg]]
 
+- **Drive (locked — 2026-09-17):** Orion (in-system) plus Medusa (interstellar leg — laser-sail boost outbound, magsail/lightsail pulse-unit deceleration inbound). Full detail: [[Medusa Drive]].
+
 ## Auxiliary drive — fission fragment reactor (locked — 2026-09-17)
 
 [[Astrassil]] carries a breeder-type fission fragment reactor for highly efficient, lower-thrust in-system maneuvers, distinct from her primary Orion pulse drive. Full detail: [[Fission Fragment Reactors]] § Astrassil / Aelindoriel ("Dori") — the breeder.

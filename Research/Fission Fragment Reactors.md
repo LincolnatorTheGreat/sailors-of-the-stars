@@ -18,6 +18,20 @@ Instead of using reactor heat to warm a separate propellant, the **fission fragm
 
 **The core engineering problem this design has to solve:** fission fragments have an extremely short range inside solid matter — a fragment born inside bulk fuel would normally just slam into surrounding material and thermalise before escaping. The real-world proposed fix is spreading the fissile material impossibly thin (dust, fibre mat, thin coating on fine particles) so a fragment born anywhere has a real chance of reaching a surface and escaping. **A dusty plasma of fissile material is that solution taken to its natural extreme**, and is the shared architecture behind both reactors below.
 
+### Afterburner mode (locked — 2026-09-17)
+
+Both Astrassil's and Yume-tan's FFREs support an **afterburner mode**: spraying additional propellant mass directly into the fission-fragment exhaust stream. The fragments collisionally drag and heat the injected mass — total thrust rises, specific impulse falls, the standard tradeoff of sharing a fixed momentum budget across more total exhaust mass.
+
+**Requires open-cycle operation** — the nozzle vented to space, fragments (genuine fission products) released along with everything else.
+
+### Sealed / closed-cycle generation mode (locked — 2026-09-17)
+
+For pure electrical generation (see each reactor's dual-use note below), the nozzle can instead be **sealed**, capturing all fission fragments internally — no fragments, no radioactive material, vented anywhere. Same underlying open-cycle/closed-cycle distinction as real gas-core nuclear thermal rocket literature (open-cycle designs vent fissile material for performance; closed-cycle "nuclear lightbulb" designs contain it for cleanliness) — see [[Nuclear Lightbulb Engines]] for the spaceplanes' own closed-cycle design.
+
+**Why Yume-tan avoids afterburner mode for takeoff and landing:** doing so would mean venting fission fragments near a surface — a real radiological release near wherever she's operating, which may be inhabited or ecologically sensitive (Terra, Aphrodite, etc.). Instead, for takeoff and landing she runs the FFRE **sealed**, purely for power (charging the tether flywheel — see [[Yume-tan]] § Flywheel power storage), and relies entirely on the tether rockets — mechanically clean, no radiological signature — for actual thrust.
+
+**Staged use:** the tether rockets only need to put her on a **suborbital trajectory**. Once she is clear of the surface and coasting ballistically, the FFRE can safely open to full open-cycle operation (afterburner if extra thrust is needed, or plain high-Isp fragment thrust otherwise) to finish the maneuver — the regime FFREs are actually good at (very high Isp, very low thrust, poor at fighting a gravity well directly, excellent at completing a maneuver from an already-ballistic start).
+
 ## Astrassil / Aelindoriel ("Dori") — the breeder (locked — 2026-09-17)
 
 - **Moderator/coolant:** **heavy (deuterated) water**, doing three jobs at once:

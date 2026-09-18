@@ -58,6 +58,10 @@ She runs the main ship's laser. Teacher and weapon in one body: overwhelming for
 
 Public teaching is **invited**. [[Constantine Aurelian]] builds the schools as a place for all children to learn, with teachers implicitly worthy of trust. The original four ASIs taught as overflow on top of their jobs. She takes the daily load because that arrangement was asked for. Guest-teacher continuity: the four stay visible. She does not descend and claim a generation's minds.
 
+## Drive (locked — 2026-09-17)
+
+Same architecture as [[Astrassil]]: Orion (in-system) plus Medusa (interstellar leg). Full detail: [[Medusa Drive]].
+
 ## Related
 
 - [[Aelindoriel]] · [[Yume-tan]] · [[Jīnshū]] · [[Mimir]] · [[Curt Lemon]] · [[Constantine Aurelian]] · [[Techno-Puritanism]] · [[AI Backup]] · [[AI Roster]]
