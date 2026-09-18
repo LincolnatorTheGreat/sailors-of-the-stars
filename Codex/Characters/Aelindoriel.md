@@ -65,5 +65,9 @@ All AIs render in non-photorealistic styles by design. Aelindoriel’s avatar is
 ## Visual Reference
 ![[aelindoriel.jpg]]
 
+## Auxiliary drive — fission fragment reactor (locked — 2026-09-17)
+
+[[Astrassil]] carries a breeder-type fission fragment reactor for highly efficient, lower-thrust in-system maneuvers, distinct from her primary Orion pulse drive. Full detail: [[Fission Fragment Reactors]] § Astrassil / Aelindoriel ("Dori") — the breeder.
+
 
 Related: [[Away Team]] · [[Willow]]

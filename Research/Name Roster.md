@@ -67,5 +67,7 @@ Open personal names are **not** listed here. See [[Appendix A]] and [[TODO]].
 | Mountain Kingdom pass fortress | Jericho | [[The Mountain Kingdom]] |
 | Mountain Kingdom fjord port | Capernaum | [[The Mountain Kingdom]] |
 | Inland sea (Christian name) | Galilee | [[The Mountain Kingdom]] · [[Mediterranea]] |
+| The inhabited world where the novel takes place | Terra | [[Aphrodite]] § Naming |
+| The colony's Venus-analog volatiles/propellant world | Aphrodite | [[Aphrodite]] |
 
 Related: [[World Bible]] · [[AI Roster]] · [[Successor States]] · [[Appendix A]]

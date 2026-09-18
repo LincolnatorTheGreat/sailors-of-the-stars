@@ -43,6 +43,7 @@ it locked, move the row to [[Name Roster]], delete it here.
 | The nymph prophet (formerly listed as author of [[The Apotheosis of Bliss]]) | [[The Apotheosis of Bliss]] · [[Nymphs]] — **AUTHOR ASK (2026-09-15): do NOT remove this row yet.** Apotheosis authorship is now locked to [[Narcissah]] (supersedes nymph-prophet author). Confirm whether this role should be retired, reassigned, or kept for a different unnamed nymph figure. |
 | The old flame (homeworld priest; plaguecraft expert; II'red'uss's married-couple-bit partner; Narcissah's adoptive mother — love is performance) | [[Lizardmen]] § The old flame · [[Narcissah]] § Family triad |
 | The captured Roman commander who trains the red-team legion | [[Lizardmen]] § The Red-Team Legion |
+| Standing third spaceplane at Aphrodite (crew-safety/evacuation asset) | [[Aphrodite]] § Crew safety — **unnamed; do not invent** |
 | The captured Roman smith (fire-gilding) | [[Lizardmen#The Red-Team Legion (locked — 2026-09-13)\|Lizardmen § The Red-Team Legion]], [[K'Har'Inn]] |
 | Constantine's two full sisters | [[Felix Aurelian]] · [[Faustina Aurelian]] |
 | Constantine's son (epilogue champion; takes inscribed *Apotheosis* copy to the podium) | [[The Apotheosis of Bliss]] § Epilogue — the replacement debate · [[Constantine Aurelian]] — **unnamed; do not invent** |

@@ -70,6 +70,7 @@ Local AR agents (when bandwidth is limited or for personal use):
 - **Up is the bottleneck.** [[Brünnhild]]'s payload is the limit for **ascent** to orbit.
 - **Skyhooks.** Brünnhild's ascent payload increases **massively** once **cardioid rotovator skyhooks** are operational. She then needs only a **suborbital intercept** of the tether, not a full single-stage-to-orbit ascent.
 - **Open:** when the skyhooks become operational (which book).
+- **A second skyhook operates at [[Aphrodite]]** (locked — 2026-09-17), reboosted by a different mechanism than Terra's — see [[Aphrodite]] § Skyhook / orbital logistics.
 
 
 ## Nitrates (locked — 2026-09-16)

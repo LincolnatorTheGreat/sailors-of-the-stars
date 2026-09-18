@@ -49,5 +49,9 @@ Personal name locked: Brünnhild (callsign for the Bismarck-style shipgirl AI). 
 
 **Orbital logistics (locked — 2026-09-16):** ascent payload is the bottleneck; skyhooks change that — see [[Colonial Side]] § Orbital logistics.
 
+## Engine (locked — 2026-09-17)
+
+Nuclear lightbulb engine, detailed in [[Nuclear Lightbulb Engines]]. Propellant sourced from [[Aphrodite]].
+
 
 Related: [[Away Team]]

@@ -43,6 +43,10 @@ Future-materials **centrifugal carbon-nanotube tether rocket**. ToughSF-style ar
 
 She can **land** on airless moons and lower-gravity planets with powered descent and takeoff. Do not park her in a Capital-State atmosphere like a VTOL.
 
+## Auxiliary drive — fission fragment reactor (locked — 2026-09-17)
+
+For highly efficient, lower-thrust in-system maneuvers, distinct from the tether-rocket drive above. Full detail: [[Fission Fragment Reactors]] § Yume-tan — the burner. Also serves as her primary electrical generator.
+
 ## Carried spaceplane — [[Utsutsu]]
 
 One spaceplane of the same *type* as [[Brünnhild]] — tanker / ISR / high-endurance logistics bird, not a second Bismarck-lookalike. **Not a ship.** Spaceplanes do not get hull christenings. Only ASIs do.

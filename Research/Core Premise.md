@@ -33,6 +33,8 @@ The mission architecture is central:
 
 **The fallback (locked — 2026-09-06): the O'Neill cylinder program.** In parallel with the land negotiations, the pioneers begin the long industrial buildup toward a crewed O'Neill-class cylinder — **sized for the main fleet's complement (tens of thousands, effective floor)** — a place to live other than a pod, capable of hosting families, if no land grant is secured in time. The cylinder is the strategic hedge that lets the pioneers negotiate from strength: they strongly prefer a planet with a working biosphere, but they are not compelled to accept ruinous terms.
 
+**Propulsion doctrine (locked — 2026-09-17):** spaceplane nuclear lightbulb engines are detailed in [[Nuclear Lightbulb Engines]]. Auxiliary fission-fragment maneuvering systems for [[Astrassil]] and [[Yume-tan]] are detailed in [[Fission Fragment Reactors]]. The colony's second volatiles source, [[Aphrodite]], is detailed on its own page.
+
 **Core Themes**
 - Triumph of civilization and knowledge over ignorance and brutality.
 - Culture clash and technological uplift.

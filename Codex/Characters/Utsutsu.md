@@ -33,4 +33,5 @@ Do not build her a parallel sitcom. She exists when *Yumebari* is in frame.
 
 ## Related
 
+- **Engine:** nuclear lightbulb, same type as [[Brünnhild]] — see [[Nuclear Lightbulb Engines]].
 - [[Yume-tan]] · [[Brünnhild]] · [[Aelindoriel]] · [[Yume-tan's Captain]] · [[AI Roster]]
