@@ -35,4 +35,4 @@
 
 ### Handoff
 
-- Ch. 07 ([[01-07 Ruth's Night]]): opens with Ruth searching Constantine's room for the book — and **not finding it**; realization, to her horror, that he took it to the lesson with him (recorded in [[Ruth's Night - Notes]]). Feeds ch. 08's "Well, I have."
+- Ch. 07 ([[01-07 Ruth's Morning]]): opens with Ruth searching Constantine's room for the book — and **not finding it**; realization, to her horror, that he took it to the lesson with him (recorded in [[Ruth's Morning - Notes]]). Feeds ch. 08's "Well, I have."

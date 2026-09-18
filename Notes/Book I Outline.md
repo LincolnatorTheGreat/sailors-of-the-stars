@@ -60,7 +60,7 @@ Unchanged from the locked chapter list (Structure Draft §22), plus one proposed
 4. Tutor two; secondary sources; Ruth's smut tease [Constantine]
 5. Funded debates; one source left; he reads Scripture [Constantine]
 6. The Society meeting; the library report [Head nurse]
-7. Ruth's night: she means to take the book quietly while it is out of his sight, and postpones until tomorrow's lesson [Ruth]
+7. Ruth's morning (title: was "Ruth's Night" — renamed 2026-09-17): retrieval foiled — she goes to take the book at the lesson-hour and finds his room empty; he took it to the lesson. She hears the lesson collapse from outside; the tutor flees past her; Constantine emerges, haunted, asking why, and she answers: foolishly brave, but brave nonetheless [Ruth]
 8. "Well, I have." The tutor bolts [Constantine]
 9. The assassination attempt → the escape; the dead-drop; the Shattering [Constantine] ✱01-04
 10. The guard, the closet, the bedsheets [Guard]

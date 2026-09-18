@@ -923,7 +923,7 @@ Lincoln confirmed "the other suppositions." Recorded as confirmed:
 4. Tutor two; the secondary sources; Ruth's smut tease [Constantine]
 5. Money-funded debates; one source left; he reads Scripture [Constantine]
 6. The Society meeting: the connection to the library report [Head nurse]
-7. Ruth's night: debate and postponement [Ruth]
+7. Ruth's morning (was night): retrieval foiled; he took the book to the lesson; the tutor flees past her [Ruth]
 8. "Have you read it?" / "…no…" / "Well, I have." Tutor bolts [Constantine]
 9. The assassination attempt in his room → the escape: cart, whistle, bedsheets, the wall, dead-drop, Shattering history [Constantine] (blocking in ✱01-04)
 10. **The guard** bursts through Constantine's door, primed with the false-flag script ("Christian spies murdered the prince"). He finds the **assassins still trapped in the closet** and the **bedsheets out the window** [Guard] **(LOCKED 2026-09-16)**
