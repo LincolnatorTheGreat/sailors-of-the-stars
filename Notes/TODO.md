@@ -30,6 +30,10 @@ tags:
 
 ---
 
+## Flag for Lincoln (2026-09-18, Cycle 3)
+
+- **Amazon consort-succubus vs the "about twelve" count:** the coven network's succubus count is locked at "about twelve total," specific to [[Tullia]]'s political franchise. The Amazon tribes are a separate structure — decide whether the functional-queen consort (grafted by [[Kyouka]]; see [[Amazons]]) is a **thirteenth exception** outside that count, or whether "twelve" needs a footnote limiting it to Tullia's own network.
+
 ## Priority Legend
 
 | Tag | Meaning |
