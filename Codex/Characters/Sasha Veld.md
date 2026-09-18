@@ -8,7 +8,7 @@ aliases:
 nickname: Sasha, Veld
 tagline: occupation
 occupation: Engineer / Mechanic / Tinkerer / Bladesmith
-role: Away Team primary engineer; eventual romantic interest and wife of Constantine (engaged end of Book I; wedding TO CONFIRM)
+role: Away Team primary engineer; eventual romantic interest and wife of Constantine (engaged end of Book I; wedding on Constantine's acclamation day (locked — 2026-09-18))
 image: StoryLine/Sailors of the Stars/Images/sasha_veld.jpg
 gallery:
   - path: StoryLine/Sailors of the Stars/Images/sasha_veld.jpg
@@ -24,7 +24,7 @@ formativeMemories: Relatively poor Martian orphan obsessed with blacksmithing/in
 accomplishments: YouTube historical blacksmithing and DIY machine tools; capstone industrial CNC from first principles (rocks and hands); shortlisted for pioneer mission because she personally built an industrial base from almost nothing.
 startingPoint: Techno-Puritan convert, young and still unmatched when the pioneer ship launched; expected to enter the marriage market when main colony ships arrived.
 goal: Teach and build — climbing the ladder of mechanical precision; later, a people rather than an audience.
-expectedChange: Mentor → admirer over ~2 years; fiancée at end of Book I after his late conversion (RULED 2026-09-16); wedding TO CONFIRM; he lands a hero-consort role. Pride lesson is why she can teach him without being worshipped.
+expectedChange: Mentor → admirer over ~2 years; fiancée at end of Book I after his late conversion (RULED 2026-09-16); wedding on the acclamation day (locked — 2026-09-18); he lands a hero-consort role. Pride lesson is why she can teach him without being worshipped.
 created: 2026-09-12
 modified: 2026-09-16
 tags:
@@ -51,7 +51,7 @@ She is a **Techno-Puritan convert**, young and still unmatched when the pioneer 
 ## Character Arc
 - **Pride → humiliation → conversion:** She succumbs to well-earned pride before twenty; after poorly considered words to a collaborator, she recognizes she was being a dick and that hogging credit was sabotaging the project. She makes public apologies that are personally humiliating but restore her image. One of those collaborators introduces her to [[Techno-Puritanism]]; she converts.
 - **The pioneer mission:** Shortlisted because she personally built an industrial base from almost nothing — the exact pioneer problem. The pride lesson is load-bearing: it is why this convert stayed unmatched and hungry for a people, not an audience, and why she can teach Constantine without being worshipped.
-- **Mentor → admirer → fiancée (Book I end):** She begins as the cool big-sister teaching [[Constantine Aurelian]] engineering and swords; over ~2 years she comes to admire the man he becomes; romance develops; he converts **late in Book I** and proposes; she accepts (RULED 2026-09-16). Match is in-faith → he lands a hero-consort role. **Wedding TO CONFIRM** (presumably after Book I). Supersedes any implication that they marry inside Book I.
+- **Mentor → admirer → fiancée (Book I end):** She begins as the cool big-sister teaching [[Constantine Aurelian]] engineering and swords; over ~2 years she comes to admire the man he becomes; romance develops; he converts **late in Book I** and proposes; she accepts (RULED 2026-09-16). Match is in-faith → he lands a hero-consort role. ~~Wedding TO CONFIRM (presumably after Book I).~~ **Wedding (locked — 2026-09-18): same day as Constantine's acclamation ceremony in Book II** (see [[Faustina Aurelian]] § Book I closer).
 
 ## Origin (locked — 2026-09-06)
 Relatively poor Martian orphan. As a child she saw a documentary on blacksmithing and the industrial revolution and became obsessed with the history of craftsmanship. She taught herself to pull metal out of rock in bloomeries and to forge it, with AI help and almost no money.
@@ -154,7 +154,7 @@ By the square she and Constantine (and Daisy and Vespera) are beloved public fig
 
 ## Relationships
 - **[[Saxton Hale]]**: beats her barehanded; she is the better knife fighter; he is better at throwing knives and axes (locked — 2026-09-16). Sword against his Australium frying pan, she wins, but he gives her a good sparring workout; manor onlookers are shocked (locked — 2026-09-16).
-- **[[Constantine Aurelian]]**: mentor → fiancée at Book I end after his late conversion (wedding TO CONFIRM). [[Daisy]] ships them.
+- **[[Constantine Aurelian]]**: mentor → fiancée at Book I end after his late conversion; wedding on the acclamation day (locked — 2026-09-18). [[Daisy]] ships them.
 - **[[Vespera]]**: local AR agent; arrow overlay; the personality-surgery refusal.
 - Works closely with the rest of the [[Away Team]].
 
@@ -162,7 +162,7 @@ By the square she and Constantine (and Daisy and Vespera) are beloved public fig
 **[[Vespera]]** – Female vampire bat with comically dramatic chuunibyou (Megumin-like) personality. Enormous floppy wizard hat.
 
 ## Notes
-Sasha is one of the most immediately alien-looking members of the crew to local eyes. Inside the crew the later marriage is not a doctrinal scandal: she was already in the faith, and he converts (late Book I; wedding timing TO CONFIRM).
+Sasha is one of the most immediately alien-looking members of the crew to local eyes. Inside the crew the later marriage is not a doctrinal scandal: she was already in the faith, and he converts (late Book I; wedding on the acclamation day — locked 2026-09-18).
 
 Her civilization treated a rocks-to-CNC bootstrap as a YouTube hobby. That is the fact Lucius has to live with after he understands the three-plate method.
 

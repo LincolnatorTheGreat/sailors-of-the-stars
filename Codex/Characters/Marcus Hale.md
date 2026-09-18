@@ -122,6 +122,8 @@ Much earlier in his mentorship of [[Constantine Aurelian]] — well before any o
 
 ## Family and the brothers (locked — 2026-09-16)
 
+**Book II bond (locked — 2026-09-18):** the brothers bond and warm their relationship over the **shared terror of having beautiful women squarely in their strike zones actively pursuing them** — the tanuki girl for Saxton; Haruka for Marcus. Both reuse already-locked material — "loving rivalry," Saxton's impersonation/professorship as needling, and "both brothers are heartthrobs with no idea what to do with female attention" (locked for BOTH, not just Saxton). **Texture distinction to preserve:** the tanuki girl deliberately/aggressively pursues Saxton; Haruka's effect on Marcus is explicitly NOT courtship/flirtation on her part (per her own sheet) — it's her unintentional presence plus his flusterable nature. Same helpless state, different mechanisms — do not flatten the two women into identical pursuers.
+
 - Younger brother of [[Saxton Hale]]. Their **father was Australian**; Marcus has an **Aussie accent**. The father, a *Team Fortress 2* fan and a **metallurgist** (creator of the golden alloy **Australium**), named his firstborn after the TF2 character.
 - Marcus was **better than Saxton at 4X / Civilization / Hearts of Iron–style strategy games**, worse at most other games (consistent with his locked strength at high-level political strategy).
 - **Teaching split:** Marcus loves teaching **young adults and adults** sophisticated topics; Saxton teaches **children** to be responsible gardeners of the world.
@@ -135,7 +137,7 @@ Much earlier in his mentorship of [[Constantine Aurelian]] — well before any o
 - **[[Saxton Hale]]**: older brother. Loving rivalry; see [[Saxton Hale#The brothers (locked — 2026-09-16)|Saxton Hale § The brothers]].
 - **[[Constantine Aurelian]]**: Becomes mentor and father-figure. Provides historical perspective, moral guidance, and intellectual framing.
 - **[[Lucius Aurelian]]**: Peer. Courtyard bolt. Same-night basics. Later sitting. Conceit talk. Terror ladder.
-- **[[Inari Haruka]]**: Scientific counterpart. The bolt is why he is standing next to her when the first meter arrives.
+- **[[Inari Haruka]]**: Scientific counterpart. The bolt is why he is standing next to her when the first meter arrives. **Marriage and conversion (locked — 2026-09-18):** she proposes marriage to him relatively early — bluntly, unashamedly, for unrestricted access to colonial knowledge/technology, fully willing to convert — causing him private horror/flustering. His objection: he doesn't want a relationship with a student (on-brand for his locked scholar-mentor seriousness); her counter: she's not technically enrolled anywhere, so what's the problem. Does not break the existing "relationship deepens over time through scientific collaboration" lock — it relocates that deepening to *after* the pragmatic marriage agreement. His love — he loves her for her mind — is the specific reason she never had a local suitor's *romantic* interest in her (see [[Inari Haruka]] § Marriage to Marcus and conversion).
 - **[[Minerva Quill]]**: His local AR agent.
 - Works closely with [[Jack Harlan]], [[Helen Reed]], and [[Sasha Veld]].
 

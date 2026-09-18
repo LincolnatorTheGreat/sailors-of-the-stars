@@ -195,6 +195,17 @@ Moved to plot → [[Book II#Wingships (locked — 2026-09-16; trimaran / foils 2
 - After the first fights he reports that even a **Sea Horn** (~50 kg thermobaric) is comically oversized against galleys. That report authorizes **[[Spearfish]]** (20 kg; magazine depth).
 - One colonial **transistor or tube radio per ship**, talking to **orbit repeaters**. No spark-gap. See [[Book II#Satcom before ground radio (locked — 2026-09-17)|Book II § Satcom]].
 
+## Book I background legend (locked — 2026-09-18)
+
+Recurring episodic anecdotes, delivered primarily via background-NPC rumor/commentary (same device already used for Kyouka's Book I "rumor offstage" placement):
+
+- (a) A traveler watches a panicking horse kick him in the face, which he laughs off (payoff of his locked "safe bear-wrestling strength"), then he splints the horse's broken leg — must be a **different, unnamed horse** from [[Bucephalus]] (keep separate; Bucephalus has his own locked timeline).
+- (b) He literally wrestles a bear away from a hunter who stumbled into her cubs — a near-literal dramatization of the same locked stat phrase.
+
+## Shizune's daughter — first meeting (locked — 2026-09-18)
+
+At the palace she asks around for her "legendary hunk" and gets Saxton's name. When he bursts in with his booming laugh, she's vibrating with anticipation; he responds to her flirting with flustered polite formality (his locked "no idea what to do with female attention" gag, **intact at this stage** — she's eventually the one who breaks it), which disappoints her but gives her an opening to tease him. Full beat: [[Saxton Hale#Shizune's daughter|§ Relationships]] / the tanuki girl's draft sheet.
+
 ## Open
 
 - Age (older than Marcus, who reads mid-to-late 30s / early 40s).
@@ -210,7 +221,8 @@ Moved to plot → [[Book II#Wingships (locked — 2026-09-16; trimaran / foils 2
 - **[[Richter]]**: fast friend; gentleman explorer and gentleman knight.
 - **[[Sasha Veld]]**: he wins barehanded; she wins with knives and with the sword. His frying pan gives her a good sparring workout. She builds the Horn family; he skippers the first boat that fires Sea Horns.
 - **[[Helen Reed]]**: animal-side counterpart to her botany and farming; first appearance includes botanical samples for her (locked — 2026-09-16).
-- **[[Constantine Aurelian]]**: riding teacher; gave him [[Bucephalus]]; gave him the childhood TF2 comics while he was learning English, bringing him in on the impersonation joke (locked — 2026-09-16). Book II: trains the first wingship cadre for Constantine's navy.
+- **[[Constantine Aurelian]]**: ~~riding teacher~~ **correction (locked — 2026-09-18): the direction on the sheet was reversed — Saxton teaches Constantine equestrianism**; gave him [[Bucephalus]] and the childhood TF2 comics while he was learning English, bringing him in on the impersonation joke (locked — 2026-09-16). Book II: trains the first wingship cadre for Constantine's navy.
+- **Shizune's daughter (tanuki; name OPEN — do not invent):** his love interest. Deliberately/aggressively pursues him; the first thing to break his already-locked "has no idea what to do with female attention" running gag. After he admits his feelings he gifts her an Australium butterfly knife/dagger, a pantsuit, and a balaclava. Draft sheet: [[Saxton Hale#Shizune's daughter|§ Shizune's daughter]] notes below; page target ``Codex/Characters/[name — OPEN, do not invent].md``.
 - **[[Cloudrunner]]**: the albino wyvern — quarry, rival, rescuer, and eventually mount (name locked — 2026-09-16).
 - **[[Tetsuyama Kurenai]]**: rescued Haruka with her; gave her the Australium kanabo.
 - **[[Inari Haruka]]**: carried her to safety over his shoulder in Kyouka's first attempt.

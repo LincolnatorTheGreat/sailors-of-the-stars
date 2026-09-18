@@ -14,9 +14,9 @@ role: Court antagonist; witch; wife of Felix; mother of Constantine
 family: High noble of [[Occidens]] (birth state locked 2026-09-16). Peace-treaty bride after [[Lucius Aurelian|Lucius]]'s war with Occidens; wife of Felix; mother of Constantine and two full sisters (names open). Colludes with [[Tullia]] on coastal slave raids destabilising [[Aurelia]].
 externalMotivation: Wants to become a succubus and an immortal god-empress. Wants years, beauty, and a throne that would not need a husband.
 formativeMemories: Mother was frequent lover and witch-student of Kyouka in Tullia's coven. Faustina remembers Kyouka as favorite auntie and her mother's close friend; witchcraft taught as a favor. Sexual relationship with Kyouka begins only after she marries Felix.
-secrets: "Long game: nameless girl for sacrifice fuel; Scripture planted so the court would treat the only son as treason — planted copy found hidden in her chambers, left by a previous Christian empress (which empress OPEN); finding it is when the untraceable-assassination plan took shape. After Constantine's escape, engineers circumstances expecting Felix to die declaring his son's worth to the spymaster — rage in The Peace Offering is that plan failing, not grief over her son."
+secrets: "Long game: nameless girl for sacrifice fuel; Scripture planted so the court would treat the only son as treason — planted copy found hidden in her chambers, left by a previous Christian empress (which empress OPEN); finding it is when the untraceable-assassination plan took shape. After Constantine's escape, engineers circumstances expecting Felix to die declaring his son's worth to the spymaster — rage in The Peace Offering is that plan failing, not grief over her son. | Her coven already exists (locked 2026-09-18), founded by Faustina herself, with Tullia's blessing, after marrying Felix and relocating to the capital of Aurelia; it secretly raises Kyouka's nameless daughter by Felix for eventual sacrifice. What remains a future goal is the completed throne-level installation: draining Felix, taking his graft, becoming the succubus-empress."
 startingPoint: Current Empress; witch; occasional lover of Kyouka after marriage.
-goal: Life-extension from a sacrificed child (the nameless girl); drain Felix and take his graft; found her own coven as immortal god-empress of the Capital State. Bait the court into treating Constantine as treason via planted Scripture.
+goal: Life-extension from a sacrificed child (the nameless girl); drain Felix and take his graft; complete the installation as immortal god-empress of the Capital State (drain Felix, take his graft, become the succubus) — her coven is already founded (locked 2026-09-18). Bait the court into treating Constantine as treason via planted Scripture.
 expectedChange: Fails. Dies as fuel (square).
 created: 2026-09-12
 modified: 2026-09-17
@@ -52,10 +52,24 @@ Her mother was a frequent lover and witch-student of Kyouka, sitting in [[Tullia
 Kyouka could not resist cucking an emperor. Faustina wanted years, beauty, and a throne that would not need a husband.
 
 ## Long game (locked — 2026-09-08)
-1. Life-extension planned from a sacrificed child. Power of that fuel rises with the child's age and drops at puberty onset.
-2. That child is the nameless girl Kyouka carried to term by Felix. Kyouka can be a mother, never a living father. A coven raises the girl. She was never given a personal name. She is **six** at the Book I coda; about seven or eight at rescue.
-3. Drain Felix. Take his graft. Become a succubus. Found her own coven as immortal god-empress of the Capital State.
+1. Life-extension planned from a sacrificed child. Power of that fuel rises with the child's age and drops at puberty onset. **Extended (locked — 2026-09-18):** Kyouka offers a way to extract even more power than patience alone would yield — **puberty blockers**, copied in function from colonial medicine and reproduced through druidism/witchery, indefinitely extending the fuel-harvest window at the cost of permanently destroying the child's future fertility and growth; Kyouka, the child's own biological and indifferent mother, supplies this with total indifference. They are **never administered** — Faustina's impatience (below) moves first.
+2. That child is the nameless girl Kyouka carried to term by Felix. Kyouka can be a mother, never a living father. **Faustina's own coven raises the girl** (see below). She was never given a personal name. She is **six** at the Book I coda; about seven or eight at rescue.
+3. ~~Found her own coven as immortal god-empress of the Capital State.~~ **Reworded (locked — 2026-09-18):** the throne-level **installation** — drain Felix, take his graft, become the succubus-empress of the Capital State — remains a future goal; the coven itself is **already founded** (see below).
 4. Constantine is Felix's only son. Two full sisters exist. Killing him is still a stupid way to clear the board; the court could have ruled through a sister. Faustina's library walk with [[Constantine Aurelian|Constantine]] is how the court is baited into doing it for her.
+
+### The coven — already founded (locked — 2026-09-18)
+
+~~Future ambition.~~ **Founded:** Faustina founded the coven herself, **with [[Tullia]]'s blessing, after marrying Felix and relocating to the capital state of Aurelia.** It is this coven that secretly raises Kyouka's nameless daughter by Felix for eventual sacrifice. The Book II opening ([[02-27 Kyouka Contacts the Crew]]) takes place there. What remains a future goal is the *completed installation* (draining Felix, taking his graft, becoming the succubus-empress) — separated from the coven: already founded.
+
+### Why she rushes the sacrifice (locked — 2026-09-18)
+
+Her plan was to wait, patiently, for the child to be fully ripe — maximizing fuel value, which rises with age per item 1. She had every reason to wait, and her Book II ascension plans might well have succeeded if she had.
+
+**The reason she doesn't wait is simple:** [[Helen Reed|Helen]] is the only woman in any room who is more beautiful than Faustina, and Faustina cannot bear it. This is not political calculation — it is a direct hit on one of her three explicitly locked core wants (**years, beauty, a throne**). It is the one blind spot in an otherwise ice-cold, patient operator, and it is what pushes her to move on the sacrifice **years earlier** than the puberty clock would have forced her to.
+
+### The blockers and the child's rescue (locked — 2026-09-18)
+
+Extension of item 1. Because Faustina moves to attempt the sacrifice before her patience runs out — rather than settling in to bank years of extra fuel via Kyouka's puberty blockers — her plan is **exposed and the child rescued** (already locked: rescued at age seven or eight) **before blockers are ever administered**. **The child's rescue is a side effect of Faustina's vanity, not anyone's mercy**, and the child never learns that.
 
 ### Felix as a target too
 
@@ -116,7 +130,7 @@ In the reveal scene Faustina **curses in multiple languages, including Greek**. 
 
 Moved to scene → [[01-68 Faustina's Mask Off]]
 
-**Engagement / reveal order — RULED (2026-09-16):** [[Constantine Aurelian]] proposes to [[Sasha Veld]] late in Book I (after his conversion); she accepts; Faustina runs out in tears that first read as joy for her boy — **those tears are rage**. Direct trigger for the mask-off line “blacksmith barbarian… supposed to be Empress.” Then: [[01-66 The Crown of Thorns]] (Faustina **absent** from the execution) → Faustina’s reveal / mask-off. Rhymes with the Ch1 walk, where her tears also read as love. Wedding itself: **TO CONFIRM** (presumably after Book I).
+**Engagement / reveal order — RULED (2026-09-16):** [[Constantine Aurelian]] proposes to [[Sasha Veld]] late in Book I (after his conversion); she accepts; Faustina runs out in tears that first read as joy for her boy — **those tears are rage**. Direct trigger for the mask-off line “blacksmith barbarian… supposed to be Empress.” Then: [[01-66 The Crown of Thorns]] (Faustina **absent** from the execution) → Faustina’s reveal / mask-off. Rhymes with the Ch1 walk, where her tears also read as love. ~~Wedding itself: TO CONFIRM (presumably after Book I).~~ **Wedding (locked — 2026-09-18):** same day as Constantine's acclamation ceremony (Book II; see § Book II below) — resolves the TO-CONFIRM flag. Faustina attends, shaking and sobbing through nearly the whole thing; everyone reads it as a proud mother overcome, but privately she knows that if she weren't sobbing she'd be screaming obscenities. Show the acclamation and wedding through her POV, disparaging everything, nearly breaking into screamed obscenities at the sight of purple silk in delighted, muddy street urchins' hands. No contradiction with the private mask-off reveal ([[01-68 Faustina's Mask Off]]) — that scene is witnessed only by the courtesan and the reader, so the public/court still believes her performance at the time of this later scene. Third iteration of the already-locked recurring device (tears misread as love/pride when they are actually rage — Ch1 walk; engagement-tears exit) — keep the rhyme deliberate when drafted.
 
 ## Book II
 

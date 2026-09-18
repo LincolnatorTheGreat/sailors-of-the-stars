@@ -37,3 +37,37 @@ She eventually becomes part of [[Marcus Aurelian]]'s resistance network (see [[M
 - [[World Bible]] — colonist education initiative
 - [[Plot Outline]] — invasion arc POV
 - [[TODO]] — tracked as a new major character need (education initiative victim / invasion POV)
+
+---
+
+## Development session — banked research (2026-09-18; NOT locked canon)
+
+*Developed at length this session; deliberately not condensed. Research notes only — do not write into `Codex/Characters/` as a locked sheet until further direction. Name and age at capture remain OPEN — do not invent.*
+
+**Working subject:** the unnamed Educated Slave viewpoint character (the girl from the draft-idea above).
+
+**Origin.** She is the daughter of Helen's unnamed ch. 26 patient ("Helen, the Local Doctor") — the same villager already locked as one of the replacement killer's victims in ch. 41 ("Helen's Optimism Cracks"). After her parent's death, Helen takes her in. This gives the optimism-crack scene a forward consequence it currently lacks on its own.
+
+**Medical training.** She eagerly learns to be a nurse under [[Helen Reed]], and later a doctor and surgeon.
+
+**Second, parallel mentorship.** She separately learns druidism from an incognito [[Kyouka]], to augment her growing skill in modern medicine. This does not need to be the same specific druid identity/timeline Kyouka uses on Helen — Kyouka's "druid cover" is already established as a standing M.O., not a one-off disguise, so this can be a different persona in a different village, on its own timeline, with no collision required (though the option remains open for a later gut-punch reveal if wanted).
+
+**Traveling-healer arc.** She becomes a traveling healer and identifies a gap: remote villages get none of the agricultural/medical outreach that capital-adjacent regions receive. They still starve in winter and die of birthing fever after childbirth. She becomes the local face of how even the most basic colonist knowledge can help — specific interventions to log:
+- Rocket stoves from hand-shaped mud or clay — any child can learn to build one; roughly a fourfold reduction in firewood-gathering labor from higher fuel efficiency; massively reduced smoke, and thus reduced smoke-inhalation illness in children from indoor cooking fires.
+- Germ theory.
+- Antiseptic wound cleaning.
+- Boiling suspicious water sources.
+- Oral rehydration therapy for cholera — sugar/salt water taken to rehydrate via the small intestine instead of the large intestine.
+- Proper placement and construction of latrines relative to water sources.
+
+**She founds an order** of traveling healers — a vaguely Doctors Without Borders-style order that helps common people in remote areas, and that she personally teaches.
+
+**Capture.** She is eventually captured and sold into the lizardmen's slave trade — no raid required; this runs through the already-locked mechanism that II'red'uss's people buy slaves legally through imperial ports. A healer traveling alone between remote, thinly-patrolled villages — specifically because that's where the gap in outreach is — is a plausible, tragic target through the ordinary market. The same quality that makes her valuable to the mission is what exposes her.
+
+**Presumed dead; near-canonization.** After her disappearance, she becomes a martyr in the early-Christian sense. Her followers and her order nearly declare her a saint. The colonists explain the doctrine of idolatry (already locked as a Techno-Puritan tract topic — "why monotheisms prohibit idolatry"), which stops formal sainthood, though she is still honored as a martyr for future generations and held up as the moral example of what a true martyr looks like. This ties directly to Techno-Puritanism's central good-is-defined-as-expanding-the-potentiality-of-man doctrine (§2.3 of [[Techno-Puritanism]]) — she embodies it without ever having been catechized in it, in the mold of early Christian martyrs who worked themselves to death nursing plague victims abandoned by their own families.
+
+**Recovery.** She is recovered alive alongside Marcus "the chair" ([[Marcus Aurelian]]), in the same raid, to cheers of adulation at home — returning after being presumed dead for years. This lines up with the existing lock that Marcus is recovered in the climactic raid on II'red'uss ("the hunters walking in with the chair"), and with her already-drafted role feeding Marcus's resistance network from inside.
+
+**Open dramatic question, not resolved, worth preserving:** her order and followers will have spent years building a martyr cult around her before she's recovered alive — whether that veneration curdles into something she has to push back against, or whether it validates the church's earlier doctrinal correction in hindsight, is undecided.
+
+**Still open per the existing draft file:** her name, her age at capture. Do not invent either.

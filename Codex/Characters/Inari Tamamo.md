@@ -97,6 +97,10 @@ She has been empress for centuries. She has no plans to change, until she finds 
 - Genuinely hedonistic and debauched; takes pleasure in pregnancy, seduction, and the exercise of her beauty; this is not a facade or performance but her authentic nature, sustained over centuries of rule. She gains significantly whenever she becomes pregnant: her spiritual connection to the island deepens measurably, and her pregnancy produces a small but noticeable material increase in the land's fertility and agricultural productivity — a strategic benefit she does not ignore. She has no consort; the imperial line is spiritual (connection to the island's spirit), not dynastic through marriage, which allows her freedom to fuck whoever she likes, whenever she likes.
 - Pursues [[Admiral Elias Brandt]] relentlessly but honorably in Books 3–4 (see Character Arc)
 
+## Haruka's behavioral template (locked — 2026-09-18)
+
+[[Inari Haruka|Haruka]] inherited the *behavioral template* of unashamed direct pursuit from watching her mother — locked as a "hungry seductress... genuinely hedonistic, not a facade" — even though Haruka's own motive (access/cementing the pragmatic marriage with [[Marcus Hale]]) is nothing like Tamamo's actual lust. See [[Inari Haruka]] § Marriage to Marcus and conversion (day one).
+
 ## Political Function
 - Ruler of the empire's religious, magical, and diplomatic structure
 - Source of the princess's pre-colonial scholarly education and ambassador appointment

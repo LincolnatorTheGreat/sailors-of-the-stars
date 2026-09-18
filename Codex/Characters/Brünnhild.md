@@ -54,4 +54,11 @@ Personal name locked: Brünnhild (callsign for the Bismarck-style shipgirl AI). 
 Nuclear lightbulb engine, detailed in [[Nuclear Lightbulb Engines]]. Propellant sourced from [[Aphrodite]].
 
 
+## Book II — the acclamation-day flyby (locked — 2026-09-18)
+
+- On the day of Constantine's acclamation (same day as his wedding to [[Sasha Veld]] — see [[Faustina Aurelian]] § Book I closer), she and [[Utsutsu]] do a flyby airshow using their already-locked airdrop capability (no new capability needed) and eject tons of candy on purple-synthetic-silk parachutes over the crowd. **Purple dye is, in this world, as rare/expensive/status-coded as historical Tyrian purple.** This is a calculated joint move: **[[Marcus Hale]] architects the soft-power flex** (consistent with his locked strength at high-level political strategy), and **[[Constantine Aurelian]] supplies the message** — his egalitarian philosophy that there's a spark of nobility in every soul; staging street urchins happily playing with purple silk in the mud on his own acclamation day is the demonstration. Ties directly to his locked "Theme/Worth" arc (told he was unworthy despite royal blood — a street urchin with no blood claim at all is the mirror image of that wound) and previews the already-flagged future-books reckoning thread about successor states that sold humans into the lizardmen's slave markets.
+- **A flex of wealth, not a leak of method:** keep consistent with the existing selective-knowledge-transfer posture; never explain how the dye is made on the page. Causes panic among textile merchants (and, if Aurelia has sumptuary law reserving purple for nobility, undercuts that legal privilege in front of the crowd — author's call whether to add that law).
+- The candy is the same genetically modified cocoa/chocolate from [[Helen Reed]] § The wonder crops — the acclamation payoff of the cocoa arc: two exclusivity symbols (imperial-coded dye, noble-coded food) given away free to street urchins in the same gesture, in Faustina's direct view.
+- *(A dedicated scene is anticipated; canon lives here until one exists.)*
+
 Related: [[Away Team]]

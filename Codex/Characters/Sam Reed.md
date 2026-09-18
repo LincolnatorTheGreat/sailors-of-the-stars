@@ -20,12 +20,25 @@ tags:
 **Spouse:** [[Helen Reed]]
 
 ## Overview
-Helen’s husband. Shy, bashful software engineer who is also a qualified machinist. Very sweet and thoughtful romantic. His presence is felt entirely through the custom-engraved jewelry, small romantic keepsakes, and letters that arrive with supply drops — which Helen coos over.
 
-He exists to:
+*Superseded — 2026-09-18; the backstory below replaces the prior sketch. Header fields (Role, Affiliation, Status, Spouse) and the three reasons for his existing are UNCHANGED.*
+
+~~Helen’s husband. Shy, bashful software engineer who is also a qualified machinist. Very sweet and thoughtful romantic. His presence is felt entirely through the custom-engraved jewelry, small romantic keepsakes, and letters that arrive with supply drops — which Helen coos over.~~
+
+He exists to (UNCHANGED):
 1. Close off any romantic possibility between Helen and Constantine (or anyone else).
 2. Quietly demonstrate Techno-Puritan family norms under mission conditions.
 3. Give Helen an emotional anchor and a reason her affection is already fully allocated.
+
+### Backstory (locked — 2026-09-18)
+
+Sam was engaged to Helen since childhood — from a second pornographic-modeling dynasty that raised him as the male genetic-optimization counterpart to Helen: near-perfect athletic body, handsome face, unbelievably skilled in bed. He became a porn actor and fashion designer, spiraling into hedonism after Helen left for the mission (he genuinely loved her and she genuinely loved him, but she had to leave), until a near-fatal drug overdose. He then read the Techno-Puritan tracts Helen had spoken of before leaving, converted, and got clean specifically so he could still marry her — became productive (fashion design) rather than a washed-up hedonist. He dislikes crowds and high society. He appeared once as Helen's date at a ball, **off-page/anecdotal only** (preserve the "never on-page" rule — keep this retold, not dramatized) — mobbed by every noble lady present, he refuses to ever go again.
+
+He personally designs and makes essentially Helen's **entire** wardrobe — not just ballroom gowns but everyday and exercise wear too — all cut to show off and perfectly accentuate her body, including gowns with animated embroidery (micro-electronics/micro-mechanical systems making embroidered flower/bird patterns move as if alive), a colonial-tech showcase Faustina has no way to match.
+
+**Vanity layer (both of them):** Sam has earned, real vanity in his own work — he finally has an entire world of neophytes to demonstrate his skill to, and supplies his "perfect canvas" with the right showcase piece for any occasion. Helen's court social friction is thus caused partly by her own self-blind vanity — she wants to wear what her husband makes and enjoys the display, consistent with her already-locked "proud of showing off as craftsmanship, doesn't see it as vanity" blind spot (her conscious excuse to herself: pride in her husband's work — a second rationalization alongside the already-locked "basilisk test for others" reframe, not a replacement) — and partly by Sam's showman pride. This is distinct from and additional to her passive/unconscious field-doctoring friction, which stays purely accidental/under-preparation per the existing lock; her own interiority there is unchanged, only the material cause (why her clothes are always this flattering) is now explained.
+
+**Parallel addition — fills the "virtue" half of her already-locked self-deception mechanism** (which explicitly names "competence and virtue" as the two things it covers, with only the competence/display half previously built — see [[Helen Reed]] § Pride and self-deception): Helen's public compassion/selflessness is genuine and she'd do it for its own sake regardless — but she also likes the attention it gets her and subtly acts to make her good deeds known, and, consistent with the existing lock, would never admit this second motive to herself.
 
 ## Notes
 Do not bring him on-page unless a future plot beat specifically requires it. The gifts and Helen’s reaction are the character.

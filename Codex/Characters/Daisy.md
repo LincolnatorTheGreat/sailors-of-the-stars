@@ -50,6 +50,7 @@ Daisy is the one recurring, effective counter to [[Narcissah]]'s court manipulat
 
 ## Function with the Prince
 - Provides AR interface, sensor fusion, translation support, and information overlay
+- **Voice changer + AR overlay (extension, locked — 2026-09-18):** can disguise herself as another away-team/local character while safe and in private — used in the body-language/lie-discernment training with Shizune's tanuki daughter (name OPEN). See [[Saxton Hale]] § Shizune's daughter and the tanuki girl's draft sheet.
 - Prince has no neural implant, so he relies on voice control and Daisy’s assistance
 - Continuously present; exposes him to running commentary and shipping agenda
 - Contributes to desensitization that makes later court seduction attempts fail
