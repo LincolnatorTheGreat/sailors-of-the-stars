@@ -1,10 +1,7 @@
-<<<<<<< HEAD
-=======
 ### Scene file — [[01-06 The Society Meeting]]
 
 > [!NOTE] Scene notes for [[01-06 The Society Meeting]]. Blocking and beats live here; the scene file is the manuscript.
 
->>>>>>> 19b25ce (Record 01-06 Society Meeting blocking + ch07 opening, POV coda shift, Society canon locks (2026-09-17))
 ### Scene notes — [[01-06 The Society Meeting]] (locked reference)
 
 > [!NOTE] Blocking and beats live here — the scene file is the manuscript. See [[01-06 The Society Meeting]] for the page. See [[Scene Index]] and [[Locked Scene Timeline]] for current timeline placement.

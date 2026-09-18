@@ -1,10 +1,7 @@
-<<<<<<< HEAD
-=======
 ### Scene file — [[01-08 Well, I Have]]
 
 > [!NOTE] Scene notes for [[01-08 Well, I Have]]. Blocking and beats live here; the scene file is the manuscript.
 
->>>>>>> 6dfd5ef (Record 01-08 Well I Have blocking: the deposition, the quote set, the brave-rehash (2026-09-17))
 ### Scene notes — [[01-08 Well, I Have]] (locked reference)
 
 > [!NOTE] Blocking and beats live here — the scene file is the manuscript. See [[01-08 Well, I Have]] for the page. See [[Scene Index]] and [[Locked Scene Timeline]] for current timeline placement.

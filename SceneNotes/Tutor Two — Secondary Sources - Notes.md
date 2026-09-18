@@ -1,10 +1,7 @@
-<<<<<<< HEAD
-=======
 ### Scene file — [[01-04 Tutor Two — Secondary Sources]]
 
 > [!NOTE] Scene notes for [[01-04 Tutor Two — Secondary Sources]]. Blocking and beats live here; the scene file is the manuscript.
 
->>>>>>> 9dcfcb3 (Move scene blocking off scene pages into SceneNotes; encode blocking-in-notes convention (2026-09-17))
 ### Scene notes — [[01-04 Tutor Two — Secondary Sources]] (locked reference)
 
 > [!NOTE] Blocking and beats live here — the scene file is the manuscript. See [[01-04 Tutor Two — Secondary Sources]] for the page. See [[Scene Index]] and [[Locked Scene Timeline]] for current timeline placement.
