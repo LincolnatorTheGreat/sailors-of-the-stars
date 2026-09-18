@@ -75,6 +75,7 @@ They call her messiah. Full fuel and Satyr: [[Magic Systems]] §8.
 ## Travel arc (locked — 2026-09-09)
 
 After custody and naming, she and [[Inari Nao]] go around fixing leftovers where they can. Visibility is how [[Kyouka]] hears Willow is *there*. The arc culminates in the house-break.
+**Breaking point (locked — 2026-09-18):** Kyouka's attack on Nao is attempted **rape**, not assassination (see [[Inari Nao]] — corrected motive) — sharper than protecting Nao from death: Willow endures abuse against herself (already established) but cannot bear that one specific violation she knows the cost of being inflicted on the person she loves.
 
 ## Pacifism — two thresholds (locked — 2026-09-12)
 

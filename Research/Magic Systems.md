@@ -87,4 +87,16 @@ Precise costs/ranges; full sigil list; training pipelines; first meter; holy-mag
 
 ## 8. Hedge Witchery, Druids, Succubi (stub — full rules in [[Witches]], [[Succubi]], [[Hags]], [[Nymphs]])
 
+### 8.1 The casting system (locked — 2026-09-18)
+
+Ordinary witch magic (glamours, curses, illusions) requires **orgasm-or-arousal on a graduated scale** — tiny arousal for weak effects, orgasm for the strongest. Needing orgasm is NOT exclusive to [[Kyouka]]; her abilities just sit at the top of the same scale.
+
+- **Systemic consequence:** the tradition selects for people who can arouse themselves on command — which is why witches as a class skew pathologically narcissistic.
+- **Sadism/sadistic fantasy fuels OFFENSIVE casting; masochism fuels DEFENSIVE charms** — making the predatory cruelty already built into every witch character mechanically load-bearing, not just characterization.
+- **Power storage:** witches store power in **charms/jewelry as rechargeable batteries** — functionally analogous to, but deliberately distinct from, onmyouji **ofuda** (one-use/versatile vs. rechargeable/less versatile). A witch noblewoman's ostentatious jewelry is simultaneously vanity and her literal ammunition.
+- **Glass cannons:** witches' pride/intolerance of harm means the vast majority are glass cannons — narcissism and masochism are near-mutually-exclusive, so the same trait empowering their offense locks them out of defense. [[Kyouka]] is a full switch sadomasochist, which is why she alone can use the full panoply.
+- **Rare masochist subtype:** masochists who take PRIDE specifically in enduring abuse (redirecting narcissism toward endurance rather than untouchability) — closest to becoming Kyouka, but scoped without her oni ki (can heal/endure, not immensely strong). Derided by other witches as feral/worthless. They throw themselves into bandit camps — explicitly "an evil version of [[Willow]]." Many are nymph converts. Kyouka seeks them out because they're eager for rougher treatment than she can usually give ordinary partners without killing them.
+
+*(Supersedes any earlier partial framing of witch magic as arousal-free; this is the unified system.)*
+
 Same socket (shrine/necromancy), different payload (destroyed pregnancy). Full fuel ladder and franchise: subpages. Willow's three doors and arc: [[Willow]].

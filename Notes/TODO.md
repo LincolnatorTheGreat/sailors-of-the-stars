@@ -125,7 +125,7 @@ Tutor siege, Euclid proof, Faustina-planted Scripture, two assassination inciden
 - Internal culture beyond the high-level theocratic description.
 - Exact geography relative to Capital State and to Lucius’s seat.
 - Timeline and beats for first meaningful contact / anti-slavery extraction cooperation.
-- Trigger conditions for sharing pulse-detonation aircraft tech (loss of a VTOL is locked as one trigger).
+- ~~Trigger conditions for sharing pulse-detonation aircraft tech (loss of a VTOL is locked as one trigger).~~ **Superseded (locked — 2026-09-18):** wyverns only ever target the zeppelins, never the VTOL; the escalation stakes ride on zeppelin losses instead (see [[Notes/Book II|Book II]] § Key Book II Beats).
 
 ### 3.2 Specific Land Packages
 - What strategic sites the colonists will actually push for (ports, resource nodes, defensible plateaus, ISRU-friendly locations, distance from hostile powers).

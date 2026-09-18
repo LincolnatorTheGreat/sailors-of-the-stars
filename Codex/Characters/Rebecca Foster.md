@@ -97,6 +97,11 @@ Loose short sundress / romper-style dress with deep cleavage and no bra. Designe
 
 Moved to scene → [[05-42 Rebecca and the Princess]]
 
+## The Helen miscarriage investigation (locked — 2026-09-18)
+
+- [[Helen Reed]] calls her in to investigate a **miscarriage epidemic** around the satellite coven's embedded stay ([[Kyouka]] § The Helen operation). She investigates — and it is **in person, in that investigation**, that Kyouka first learns of her fertility modifications, well before Tamamo hears of them secondhand via Haruka's letters.
+- **The keystone stakes (locked — 2026-09-18):** if Kyouka had completed acquiring these mods she could have become nearly unstoppable — only Faustina's impatience foreclosed it. Treat as close to the thematic spine of the whole arc (see [[Faustina Aurelian]] § The Helen operation).
+
 ## Notes
 Visual locked to the provided reference images. Biomods: continuous fertility, birth control ineffective, 5–6 month gestation, high litter size, high-volume lactation.
 

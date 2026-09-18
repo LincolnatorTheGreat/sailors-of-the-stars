@@ -206,6 +206,27 @@ Recurring episodic anecdotes, delivered primarily via background-NPC rumor/comme
 
 At the palace she asks around for her "legendary hunk" and gets Saxton's name. When he bursts in with his booming laugh, she's vibrating with anticipation; he responds to her flirting with flustered polite formality (his locked "no idea what to do with female attention" gag, **intact at this stage** — she's eventually the one who breaks it), which disappoints her but gives her an opening to tease him. Full beat: [[Saxton Hale#Shizune's daughter|§ Relationships]] / the tanuki girl's draft sheet.
 
+## Second comically failing pursuer — [[Kyouka]] (locked — 2026-09-18)
+
+Book II. After the already-locked Australium-frying-pan hit (Saxton is uniquely the one who has hurt her with pure strength, not colonial guns), she wants his baby and repeatedly fails to seduce him in disguise — right body type, wrong personality (mirrors the tanuki girl's structure in reverse). Ties to the fuel economics: her own pregnancies are her best fuel regardless of the father's bloodline, so a man who proved dangerous enough to hurt her is a worthy sire by her standards.
+
+Three in-character disguise failures:
+1. **Courtesan** — polite decline.
+2. **Lustful barmaid** — lectured on marital virtue.
+3. **Damsel-in-distress** — heroically handed to the authorities for medical help.
+
+**Sharpens, doesn't contradict, his locked "no idea what to do with female attention" gag:** flustered around attention he might reciprocate; composed/moralizing rebuffing attention he's not tempted by. *(Tone note: this gives Kyouka a genuinely light slapstick register in the Saxton thread, distinct from her horror material elsewhere — consciously calibrated so the two facets don't collide jarringly.)*
+
+## Wyvern pack instincts and taming (locked — 2026-09-18)
+
+- **Pack leaders establish dominance via chase-and-catch play.** Roman wyvern orders instead tame by domination/starvation: permanently muzzled except in locked feeding rooms; **unmuzzling is a capital offense**; wyverns don't breed in captivity, so orders steal eggs from wild nests.
+- **Saxton discovered the real method: sustained successful pursuit = pack-leader dominance by instinct** — no one else could physically hunt a wyvern well enough to try (his Astartes-level biomods clear the bar). **This recontextualizes his Book I comic failures as secretly-succeeding pursuit** — which is *why* Cloudrunner had any reason to intervene against the killer, which the nursing-back-to-health then cements: one three-part bonding arc, not competing origins.
+- **Second Saxton/Cloudrunner beat:** they sneak into wyvern-order castles together to free muzzled wyverns — Saxton's personal moral crusade (distinct from the tactical war), doubling as incidental sabotage of enemy aerial assets; unmuzzling is a capital offense, so real stakes. **Tone: comedic in its own right** — cartoonish heist register, using Sasha-provided gadgets (she's already the colony's universal fabricator — no new justification needed). Fits Saxton's own already-locked deliberate-cartoon-action-hero design. Cloudrunner actively participates, not just carries him.
+
+### The killer's trap — mechanism (locked — 2026-09-18)
+
+For the already-locked, compressed [[01-49 Saxton's Trap]] scene: the killer catches Saxton using a **recovered, abandoned trap — one Sasha built for Saxton's own earlier (failed) attempt to catch Cloudrunner, left in the wilderness, which the killer finds and repurposes.** Saxton's comic failures literally leave the weapon used against him lying in the woods.
+
 ## Open
 
 - Age (older than Marcus, who reads mid-to-late 30s / early 40s).

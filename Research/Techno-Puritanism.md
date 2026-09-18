@@ -105,6 +105,14 @@ The site's most AI-relevant tract is the alignment one; combined with the "For A
 
 ---
 
+## 4b. The creed line (locked — 2026-09-18)
+
+**"God condemned Man to be free, in all its terrifying responsibility."**
+
+- Confirmed to be spoken on the page (Book I or II); **speaker undecided** — [[Constantine Aurelian]] is a strong candidate, given his "Worth" arc precisely matches the line (nobody else's judgment saves or condemns him).
+- Unifies several already-locked, previously-scattered doctrinal points: the "good = expands the potentiality of man" ethic (§2.3); the [[The Herald of Sacrifice|Herald of Sacrifice]] doctrine (suppressing a real trial is worse than letting it stand); the afterlife rules (no retributive suffering, reward-or-nonexistence — §2 above).
+- The theistic-Sartre synthesis mirrors the faith's own real-world origin (self-described "raised atheists" synthesizing serious material into theism).
+
 ## 5. Fiction-Continuity Notes / How to Use This
 
 - **Culture, not faction:** treat Techno-Puritanism as the colonists' ambient moral operating system — high-fertility, pronatal, materialist-monist, anti-mystical, progress-and-flourishing oriented — rather than a rigid creed with a fixed catechism.

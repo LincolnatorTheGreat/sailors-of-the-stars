@@ -102,3 +102,9 @@ The engineering and armoured vehicles carry many attachments in the spirit of **
 - **POV (locked — 2026-09-16):** an **unnamed mercenary** ([[Book I Outline]] ch. 63; see [[Appendix A]] — **unnamed; do not invent**).
 
 Related: [[Sasha Veld]] · [[Book I]] · [[Book I Outline]] · [[Appendix A]]
+
+## Trucks and cargo zeppelins (locked — 2026-09-18)
+
+- **Trucks** are built with this powertrain for transport and logistics (the already-locked line, now dramatised in the march on the capital — see [[Colonial Side]] § Book I — the march on the capital).
+- **Unmanned hydrogen cargo zeppelins** use the same Tesla-turbine/PDE engine family — lightweight, gearbox-free, a natural fit for airships (no new engine invented). They carry the logistics chain that sustains 100 mi/day on the thunder run.
+- Hydrogen-lifted; the envelope is the vulnerability (see [[Richter]] § Thunder-run medevac escort and the wyvern-order contest).

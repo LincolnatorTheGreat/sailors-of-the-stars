@@ -68,6 +68,7 @@ Arrives **after** Willow gives herself to colonial custody. Seals. Names her in 
 ### Travel arc
 
 *Locked — 2026-09-09.* they go around fixing Willow's leftovers where the rule allows. Seal a thistle field, clear it. Leave the soldier his antlers. Visible on the road. That visibility is how [[Kyouka]] hears Willow is with her. The arc ends at the house: Kyouka comes to kill Nao; Willow drops pacifism. Do not put Kyouka in the naming scene. Do not make the climax a roadside duel.
+**Corrected motive (locked — 2026-09-18):** Kyouka's attack on Nao is an **attempted RAPE, not an assassination.** She sees Nao as *another sister she can rape for power* — literally accurate: Nao is another of [[Inari Tamamo]]'s daughters, sharing Kyouka's silhouette, and she is a genuinely valuable **magical-blooded target** per the fuel mechanic (a fetus she sires is potent fuel to her), not just a menaced bystander. Physical staging (currently a choke) needs adjusting to an **assault**; the beat structure is unchanged (hesitation, Nao's encouraging sign, the grievous-not-fatal grove strike, Kyouka fleeing).
 
 ### Wood-elf palace
 

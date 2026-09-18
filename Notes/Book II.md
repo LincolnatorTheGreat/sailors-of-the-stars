@@ -61,7 +61,7 @@ Abdication is **not** in this list. It already happened at the end of Book I.
 - **Medium-term beats from Book I bleeding into Book II:**
   - Gradual construction of basic industrial capacity and self-replicating growth curve.
   - Technical assistance and selective knowledge transfer.
-  - Christian Mountain Kingdom cooperation; possible VTOL ambush by wyvern riders; loss triggers pulse-detonation aircraft sharing.
+  - Christian Mountain Kingdom cooperation; ~~possible VTOL ambush by wyvern riders; loss triggers pulse-detonation aircraft sharing~~ **REPLACED (locked — 2026-09-18): wyverns only ever target the zeppelins, never Richter/the VTOL.** The wyvern-order contest is on the thunder run itself (see [[Colonial Side]] § Book I — the march on the capital, and [[Richter]] § Thunder-run medevac escort).
   - Communication-mirror reveal (locked): mirrors have no range limit. A mirror planted in the home system gives true FTL interstellar communication. [[Inari Tamamo]] holds the bargaining card.
   - [[Lucius Aurelian]]'s conclusions about Christianity and slavery become politically relevant.
 
@@ -74,6 +74,15 @@ Source: [[Book I — Structure Draft]] §19. Book II opens with the lead-in to t
 - **The coastal houses flee.** The rich, slave-owning coastal houses that ruled the ports (the same houses that sent legions and were humiliated by mercy) **burn the ports and every ship they do not take**, load the rest with slaves, and **sack their own city** before leaving, rather than give up their slaves.
 - **Destination (locked — 2026-09-16):** they flee to **[[Occidens]]** (see [[Successor States]]; Faustina's birth state and the west-coast slave ports).
 - **No navy.** [[Constantine Aurelian]] is left without one, and other powers begin to **raid his coastline**.
+
+**Coastal patrol (locked — 2026-09-18):**
+- **Orbital ISR gives coastal-raid warning**; capacity expands as the already-locked telegraph-with-Morse network grows in physical reach (heliograph stays backup for cut lines).
+- New coastal-patrol platform for the **already-locked Sea Horn missile** (no new weapon): **drone zeppelins airdrop Sea Horns**, engines ignited clear of the flammable hydrogen airframe, guided by **TV camera**.
+- **Guidance sequencing — keep distinct:** ground/naval Horn/Sea Horn/Spearfish stay **wire-guided MCLOS** (unchanged); the zeppelin-delivered Sea Horn gets a separate, **LATER SACLOS** (contrast-tracking) upgrade, since remote camera-based employment doesn't work well on pure MCLOS. Zeppelin employment comes only after that SACLOS electronics work is done — sequence, don't front-load.
+- Zeppelins are almost entirely locally made; the drone "brain" is a **vacuum-tube computer** — direct extension of the already-locked Jīnshū fab split (tubes = easy/cheap at moon-base scale, shipped down by orbital drop pod; semiconductors = Astrassil/Jīnshū fabs, used sparingly until upgraded). Tubes also become the source for most radio equipment. Jīnshū can spare a full tube production line.
+- **Remote control beams down from orbit via comm sats** — **this resolves the open flag** (see § Satcom below). Jīnshū also drops **CRT TV cameras** and **image-intensifier tubes** for ISR/close-navigation; zeppelins carry their own radar.
+- **Side benefit, worth keeping deliberate:** zeppelin guidance-computer work gives locals OTHER than Lucius a hands-on path into computer architecture — echoes Constantine's already-locked "spark of nobility in every soul" theme.
+
 - **This drives the naval battle arcs.**
 
 Worksheet for Horn / Sea Horn / Spearfish masses and galley morale: [[Missile Design]].
@@ -140,8 +149,7 @@ Inversion of Earth's order: **satellite repeaters exist before any local wireles
 - Few sets change the war. **One radio per ship** is affordable.
 - Locals have **no EW** unless someone hands them the spark-gap idea. The sets stay simple.
 
-- **Open (flag for Lincoln):** § Satcom says "satellite repeaters exist before any local wireless net." Book I's legate transmitter broadcasting to the centurions' receivers is a **local** wireless link.
-  - *Suggested wording:* "no **locally made transmitters** and no spark sets; the only local transmitters are colonial-made (e.g. the legate's)."
+- ~~**Open (flag for Lincoln):** § Satcom says "satellite repeaters exist before any local wireless net." Book I's legate transmitter broadcasting to the centurions' receivers is a **local** wireless link.~~ **Resolved (locked — 2026-09-18):** remote control of the drone zeppelins beams down from orbit via the comm sats — a genuine satellite-to-ground remote link, distinct from the legate's local net. *Suggested wording:* "no **locally made transmitters** and no spark sets; the only local transmitters are colonial-made (e.g. the legate's); orbital command uplinks reach the zeppelins' tube-computers."
   - *Security note:* any captured receive-only set can overhear the legate's broadcasts.
 
 ### Reconciliation with existing Book II opening — TO CONFIRM (dual-track)

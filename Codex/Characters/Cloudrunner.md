@@ -31,9 +31,15 @@ Full beat on [[Saxton Hale]] § The killer's trap. In short:
 3. **Cloudrunner saves Saxton**, drives off and wounds the assassin, and is **injured** doing it.
 4. Saxton gets free and **nurses Cloudrunner back to health** — the turn from quarry to bonded partner.
 
+## Book II — the loyal pet (locked — 2026-09-18)
+
+By Book II Cloudrunner is Saxton's **openly loyal, playful PET** — comic register shifts from "wild quarry" (Book I) to "pet owner wrangling his beloved but stubborn animal" (Book II) — same trap-like gear still used (you can't corral a wyvern with a broomstick), just deployed affectionately now.
+
+- **Origin (locked — 2026-09-18):** the already-locked Book I "Saxton's Trap" injury — Saxton nurses him back to health after he's wounded defending Saxton from the killer. That, plus Saxton's secretly-succeeding pursuit (see [[Saxton Hale]] § Wyvern pack instincts and taming), is the bonding chain.
+- **Intelligence (resolved — 2026-09-18):** Toothless/Maximus-(Tangled)-tier intelligent — an animal smart enough to plan, and therefore more believable as one that recognizes and submits to a dominance challenge. Reinforces the pack-leader mechanic. *(Resolves the previously-open "intelligence" sub-item.)*
+
 ## Open
 
-- Wild-wyvern behaviour still to define: intelligence, range, diet, flight (see [[TODO]]).
 - Exact beat placement of the trap within the Movement Two seasons.
 - How the riding partnership settles in later books (tone, gear, combat role).
 

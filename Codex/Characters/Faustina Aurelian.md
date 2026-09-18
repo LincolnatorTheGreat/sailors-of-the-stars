@@ -67,6 +67,12 @@ Her plan was to wait, patiently, for the child to be fully ripe — maximizing f
 
 **The reason she doesn't wait is simple:** [[Helen Reed|Helen]] is the only woman in any room who is more beautiful than Faustina, and Faustina cannot bear it. This is not political calculation — it is a direct hit on one of her three explicitly locked core wants (**years, beauty, a throne**). It is the one blind spot in an otherwise ice-cold, patient operator, and it is what pushes her to move on the sacrifice **years earlier** than the puberty clock would have forced her to.
 
+### The Helen operation — her role and its cost (locked — 2026-09-18)
+
+- She originally believed Helen's healing was real **magic** (the premise that starts the operation — see [[Kyouka]] § The Helen operation). Once Kyouka realizes it's secular knowledge, the operation continues on Kyouka's own reproductive-biology motive; Faustina's contribution remains the disguise and the access.
+- After the assault fails to produce a scandal, she spreads **rumors through proxies that Helen was raped and is hiding the pregnancy** — the consistent fallback smear (the real scandal failed, so she manufactures its appearance). It never lands: Helen cleans herself immediately and there is no pregnancy (see [[Helen Reed]] § The coven operation — her side).
+- **The keystone consequence (locked — 2026-09-18):** had she not run out of patience over Helen's social ruin, Kyouka could have completed acquiring [[Rebecca Foster]]'s fertility modifications and become nearly unstoppable. Treat this as close to the thematic spine of the whole arc — a second major consequence of her one blind spot (beyond costing her the throne and accidentally saving her sacrifice-child from the blockers).
+
 ### The blockers and the child's rescue (locked — 2026-09-18)
 
 Extension of item 1. Because Faustina moves to attempt the sacrifice before her patience runs out — rather than settling in to bank years of extra fuel via Kyouka's puberty blockers — her plan is **exposed and the child rescued** (already locked: rescued at age seven or eight) **before blockers are ever administered**. **The child's rescue is a side effect of Faustina's vanity, not anyone's mercy**, and the child never learns that.
