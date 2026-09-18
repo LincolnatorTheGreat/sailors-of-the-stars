@@ -37,7 +37,7 @@
 
 **9. World-tilt — the double:** (a) the court's portrait of the cult is a portrait he doesn't recognize; the anti-Christian argument is false at every level he can check; the math still stands. (b) The book has its own genuine horror — the 1 Sam 15 passage niggles at him on its own merits, not on the court's say-so. Seed: *what else have they lied about.*
 
-**10. He shows Ruth.** She is quietly terrified for him — she understands what his having read Scripture means with an immediacy he doesn't share. **Default (2026-09-17):** he sees her fear, and does not take it in; the settlement reasserts. (No explanation, no decision on her part here — that thread runs to ch. 07.)
+**10. He shows Ruth — his confession (corrected — 2026-09-17).** The day before ch. 06's meeting, he comes to her, shaky, and tells her himself: what the book actually is, that he has read it, and his plan — **to debate his tutor using Scripture as the authoritative source that proves his proof correct once and for all**. She is quietly terrified for him; she tells him **not to** — wait, think about the risks. He **backs off noncommittally** (the settlement reasserts at the close — see beat 11). Her terror is now specific: she knows the plan's shape. [Default: he sees her fear and does not take it in.] This confession is what triggers her report to the head nurse (ch. 06).
 
 **11. Closer:** the settlement reasserts; he returns to the book. Her side hands to ch. 07 (she intends to take it quietly, a day too late); ch. 06 is the Society/library report on the head nurse's side; ch. 08's "Well, I have" waits downstream.
 

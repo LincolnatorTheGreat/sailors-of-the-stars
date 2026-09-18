@@ -23,7 +23,7 @@
 
 **3. The library report.** One of theirs notes in passing, with no alarm, that the **Empress went into the library just before Constantine arrived after his lesson** — strange only because she never goes there. The head nurse goes still.
 
-**4. Ruth's report.** Constantine has the book; he has *read* it — he showed her himself (ch. 05). The book he calls "a boring historical treatise" is Scripture.
+**4. Ruth's report — the confession (corrected — 2026-09-17).** Constantine has the book and has read it — he came to her yesterday, shaky, and told her himself: what it is, and his plan to **debate his tutor using Scripture as the authoritative source that proves his proof once and for all**. She tried to stop him (told him not to, to wait and think about the risks; he backed off noncommittally). **Her report is the trigger of this meeting** — the Society learns not just that he has read it, but that he means to present it to a tutor. The retrieval is now time-boxed to before the lesson day.
 
 **5. The deduction — analytic discipline.** She does **not** conclude. Internal monologue makes the distinction explicit: the Empress **could have** planted it and is the **most likely suspect** — but no unsupported assumptions. She weights the possibilities (other paths the book could have taken; what the timing implies; what the Empress would want) and prepares **a contingency or three**: if the boy keeps reading; if the court learns; if the Empress moves again. Her order survives on the discipline of not assuming. **Reader-reveal note:** ch. 06 shows suspicion only — the reader does not get confirmation here; confirmation lands elsewhere (timing open).
 
