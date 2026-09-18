@@ -158,6 +158,10 @@ Because of her lust for her mother, and her mother being the platonic ideal of t
 
 Courtesan identities in successor courts give real political weight she does not personally care about. [[Tullia]] insisted she walk those rooms. She enjoys cucking high nobles who mock a courtesan behind her back or even to her face, and bedding those same husbands, who do not know she is why their wives miscarry. Many of those pregnancies were hers.
 
+### The Amazons and the seduction game (locked — 2026-09-18)
+
+See [[Amazons]]. She is their technical Queen (natural consequence of being their already-locked worshipped ideal); their functional queen is a sitting consort-succubus she grafted the massive cock of that tribe's favorite, most virile breeder-slave onto — **by Kyouka specifically**, using the locked grafting monopoly, no new mechanics. She genuinely likes the consort — zero courtly bullshit, just wants to fuck — but keeps returning to [[Tullia]]'s court because she **loves the game of courtship and seduction**, a separate specific appetite the Amazons literally cannot satisfy (no seduction happens there, only force). That is the motive behind the cucking line above, previously stated with none: the discipline of polite courtship and social manuever is the pleasure, exercising it on nobles too small to catch her. **Distinction to preserve:** she still disdains courtly POLITICS itself — politics is the necessary container for the seduction game, not a pleasure on its own. Don't conflate "likes the seduction game" with "likes court politics."
+
 ## Magic and body
 - **Oni ki:** catches blades, shatters steel, tears a man limb from limb with pure brute strength. Steel blades and arrows barely scratch her.
 - **Shadow ninja arts:** short shadow-step, concealment, glamour, summoned clothes, hide ears and tail, hide her cock. **Inward concealment (locked — 2026-09-09):** she can hide a thought from herself. Hide, not erase. She cannot retrieve it on purpose. Outside evidence can still strike. Hers alone.

@@ -217,6 +217,16 @@ Three in-character disguise failures:
 
 **Sharpens, doesn't contradict, his locked "no idea what to do with female attention" gag:** flustered around attention he might reciprocate; composed/moralizing rebuffing attention he's not tempted by. *(Tone note: this gives Kyouka a genuinely light slapstick register in the Saxton thread, distinct from her horror material elsewhere — consciously calibrated so the two facets don't collide jarringly.)*
 
+## The Amazons (locked — 2026-09-18)
+
+See [[Amazons]]. **Timeline correction — the Amazon pursuit predates [[Kyouka]] entirely:** it began when he stumbled on a tribe in the wilderness and rescued their captured men, **well before he ever met Kyouka**. His later fame from hurting her (their icon) compounds their interest once it circulates — it does **not** originate it.
+
+**Repeating Book I/II background gag:** Saxton runs into Amazon tribes in the wilderness and gives them a merry chase while carrying rescued captive men over his shoulder. The tribes actively hunt any trace of him — they want him as much as Kyouka does, for the same underlying reason (proven strength/virility). Reinforces rather than duplicates his existing comic-pursuit thread with her ([[Saxton Hale#Second comically failing pursuer|§ Second comically failing pursuer]]).
+
+## The serial liberator (locked — 2026-09-18)
+
+Names a pattern already built three times this session without being stated as a throughline: he frees escaped slaves via the zeppelin extraction network (§ [[Colonial Side]] — opportunistic, not coordinating), frees muzzled wyverns from the wyvern orders (§ [[Saxton Hale#Wyvern pack instincts and taming|Wyvern pack instincts and taming]] above), and now frees Amazon breeding-captives (above) — a consistent **serial-liberator** trait across species and captor type. Worth keeping deliberate now that it's visible, rather than treating each instance as an unrelated act of kindness.
+
 ## Wyvern pack instincts and taming (locked — 2026-09-18)
 
 - **Pack leaders establish dominance via chase-and-catch play.** Roman wyvern orders instead tame by domination/starvation: permanently muzzled except in locked feeding rooms; **unmuzzling is a capital offense**; wyverns don't breed in captivity, so orders steal eggs from wild nests.

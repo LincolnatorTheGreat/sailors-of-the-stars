@@ -1,0 +1,52 @@
+---
+type: faction
+tags: [sailors-of-the-stars/Research]
+---
+
+# Amazons (locked — 2026-09-18)
+
+**Aliases:** the warrior-woman tribes (the in-fiction ethnonym; most of them are literal martial tribes)
+
+## Build
+
+Physically strong, **not** weak. Their already-locked fast healing also accelerates muscle recovery/growth from ordinary training, giving them peak mundane athletic development. **Not** oni-tier supernatural strength like [[Kyouka]]; "not immensely strong like her" means "not superhuman," not "weak."
+
+Most are warrior-women who regard [[Kyouka]] as the ideal of their hedonistic path.
+
+## Naming
+
+Deliberate, in-universe-plausible naming: "amazon/amazonian" is already used purely as a **build descriptor** across several existing character sheets, including Kyouka's own ("visible muscle and amazon stature from oni father"). The proper-noun name recognizes that the word already fits this body type.
+
+Historically grounded: Amazons originate in Greek historiography, inherited and written about by Roman scholars — Roman-derived successor-state scholars having classical references to a legendary warrior-woman island, mapped onto a real group they've encountered, fits the setting's Roman heritage.
+
+## Culture
+
+Organized into **tribes** — the Amazon equivalent of a coven or nymph/druid circle.
+
+Wild, tribal sexual man-hunters: keep men as **breeding slaves**, raid into civilized territory for more. This is the already-established witch fuel economy (pregnancy = power) run as an **open way of life** rather than a court secret.
+
+**Berserkers in combat** — pain-arousal fuels real-time healing mid-fight, a direct application of the already-locked **masochism-fuels-defense** rule ([[Magic Systems]] §8.1), not a new mechanic.
+
+## Leadership
+
+[[Kyouka]] is their **technical Queen** (the natural consequence of already being their worshipped ideal).
+
+Her actual consort — the **functional queen** other tribes pay tribute to — is a **succubus**, having had the massive cock of her favorite, most virile breeder-slave grafted onto her **by Kyouka specifically**. Uses two already-locked mechanics directly: Kyouka's monopoly on grafting ("nobody else can park life-force, so nobody else can transfer") and the existing "succubus" title for a coven head with a lasting graft.
+
+**Flag, needs a decision:** the coven network's succubus count is locked at "about twelve total," specific to [[Tullia]]'s political franchise. Since Amazon tribes are a separate structure, decide whether this consort is a **thirteenth exception** outside that count, or whether "twelve" needs a footnote limiting it to Tullia's own network.
+
+## Why Kyouka keeps returning to Tullia's court
+
+She likes the consort for having **zero courtly bullshit** — she just wants to fuck. But Kyouka still goes back to [[Tullia]] specifically because she **loves the game of courtship and seduction** — a separate, specific appetite the Amazons can't satisfy at all (no seduction happens there, just force).
+
+This is a direct, deliberate explanation for an already-locked trait, previously stated with no motive given: on [[Kyouka]]'s sheet, "she enjoys cucking high nobles who mock a courtesan behind her back or even to her face, and bedding those same husbands, who do not know she is why their wives miscarry."
+
+**Precise distinction to preserve:** she still disdains courtly **politics** itself; politics is the necessary container for the seduction game, not a pleasure on its own. Don't conflate "likes the game of courtship and seduction" with "likes court politics."
+
+## Related
+
+- [[Kyouka]] § Amazons and the seduction game
+- [[Saxton Hale]] § The Amazons
+- [[Magic Systems]] §8 / §8.1
+- [[Succubi]]
+- [[Tullia]]
