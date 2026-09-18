@@ -90,11 +90,11 @@ Constantine had drawn a line, and a point not on it, and through the point anoth
 
 "Three worlds," Constantine said. "And they do not contradict themselves."
 
-He took the chalk. On the slate he drew the dome of the palace chapel as seen from below: ribs meeting, a closed curve. "Call a straight line the shortest path on the surface. On a sphere that path is a great circle. Any two great circles meet. There is no parallel as Euclid means it. A triangle drawn there — here, from the pole to two points on the equator — has two right angles at the base and a third at the crown. The three together exceed two right angles."
+He took the chalk. On the slate he drew the dome of the palace temple as seen from below: ribs meeting, a closed curve. "Call a straight line the shortest path on the surface. On a sphere that path is a great circle. Any two great circles meet. There is no parallel as Euclid means it. A triangle drawn there — here, from the pole to two points on the equator — has two right angles at the base and a third at the crown. The three together exceed two right angles."
 
 "A sphere is not a plane."
 
-"No. That is the point. The first four postulates still hold if we are careful about what we name a line. The fifth does not. The geometry is not broken. It is *other*. It is as consistent as Euclid's. You can calculate on it. Navigators already do, when they sail by the curve of the world and pretend the chart is flat only for a little while."
+"No. That is the point. The first four postulates still hold if we are careful about what we name a line. The fifth does not. The geometry is not broken. It is *other.* It is as consistent as Euclid's. You can calculate on it. Navigators already do, when they sail by the curve of the world and pretend the chart is flat only for a little while."
 
 The tutor had not told him to stop. Constantine took that for permission, because he needed it to be permission.
 
@@ -102,7 +102,7 @@ He turned the slate. The second figure was uglier. He had had to invent a saddle
 
 "Here the opposite. Through a point not on a line you may draw many lines that never meet it. A triangle's angles fall short of two right angles. Again the first four survive. Again the fifth does not. Again nothing inside the system breaks."
 
-The tutor's throat moved. He did not look terrified. He looked like a man deciding whether he had heard a blasphemy or a child's game, and not liking either answer.
+The tutor's throat moved. He did not look impressed. He looked like a man deciding whether he had heard a blasphemy or a child's game, and not liking either answer.
 
 "This is curiosity," he said. "A clever rearrangement of names. The Forms do not rearrange because a prince is bored of his lessons."
 
@@ -130,9 +130,9 @@ Constantine had known the question would come. He had practiced the answer in th
 
 "I did not name him."
 
-"You quoted him. That is worse. His arguments are to be taken with the highest suspicion. Do you understand me. The *highest*. A man who died for the cursed cross-prophet does not get to unmake Euclid because he was clever on the way to the scaffold."
+"You quoted him. That is worse. His arguments are to be taken with the highest suspicion. Do you understand me. The *highest*. A man who died for the cursed cross-prophet does not get to unmake Euclid because he was clever on the way to his crucifixion."
 
-The chapel bells marked the half-hour. In the court a servant laughed and was cut off.
+The temple bells marked the half-hour. In the court a servant laughed and was cut off.
 
 Constantine looked at the paired marks, because looking at the tutor had become difficult. "The pairing does not care who wrote it. If it is wrong, show me where the pairing fails. If a part cannot be matched to a whole, show me the number that has no partner. I have tried. I cannot find one. That is all I am asking you to look at."
 
@@ -156,7 +156,7 @@ He was reading a man's temper and calling it a theorem. He did that. He had been
 
 "Magister?"
 
-The tutor closed the Euclid. He did it the way a man closes a window against weather. He stacked Constantine's bark-paper without reading the last lines, squared the edges, and set the stack on the Euclid as if burying one book with the other.
+The tutor closed the Elements. He did it the way a man closes a window against weather. He stacked Constantine's bark-paper without reading the last lines, squared the edges, and set the stack on the Euclid as if burying one book with the other.
 
 "You will leave this." His voice had gone flat. "You will not copy it. You will not show it to the other masters. You will not speak of spheres and saddles and infinite parts as if they were lessons. Euclid is the lesson. You have not mastered Euclid. That is why you wander into this — this *filth* — looking for a door that is not there. A worthy student would have finished the Elements before he presumed to correct them."
 
