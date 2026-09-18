@@ -40,10 +40,10 @@ Opens with Ruth searching Constantine's room for the book — and **not finding 
 
 **11. Ruth's answer (locked — 2026-09-17):** *foolishly brave for what he just did — but brave nonetheless.* The comfort that validates without lying to her own dread: "foolishly" carries her fear into the sentence without surfacing it; it keeps him calm and mobile for what's coming.
 
-**12. Closer.** His back turned, or gone inside; Ruth alone with the tutor's face running toward the spymaster — the extinguishing knowledge that they were a day too late — and her own heart hammering against the comfort habit that is his, not hers.
+**12. The walk — closer (revised — 2026-09-17).** Ruth walks him toward his room. His arm through hers, or his hand on her shoulder — steadying; the corridor stretches; he is half-present, re-hearing the room behind them; she guides. In her head runs the tutor's face — the flat run, the direction of it — and the extinguishing knowledge that they were a day too late; her heart hammers against the comfort habit that is his, not hers; and she is likely the only person in the palace who knows what just happened, walking the boy who caused it like the child she never got to keep. The chapter closes on the two of them moving down the corridor.
 
 ### Structure notes
 
 - **Title:** "Ruth's Morning" (was "Ruth's Night" — renamed 2026-09-17 with link propagation; outline + scene page + note file updated).
-- **Boundary (locked — 2026-09-17):** ch. 07 owns the door-side (flight + emergence + his question). Ch. 08 owns the lesson inside through the bolt and his interior, ending as he looks up into primal terror; zero lesson content here beyond stray arguments.
-- **Handoff:** [[Book I Contact]]'s "Ruth comforts him in the library, privately terrified" may land as ch. 08's coda — confirm when blocking ch. 08.
+- **Boundary (revised — 2026-09-17):** ch. 07 ends with Ruth walking him toward his room. Ch. 08 is the recap of the debate (inside), and ends with the walk back toward his room — the two chapters bookend on the same walk from opposite POVs.
+- **Comfort (moved — 2026-09-17):** the comforting happens in the hallway on the walk back toward his room (ch. 08's coda), not in the library. Her "privately terrified" interior is ch. 07's domain; in ch. 08 he receives the comfort, unaware of her dread.

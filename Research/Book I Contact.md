@@ -94,7 +94,7 @@ He shows Ruth and explains. This is when she must decide whether to take the boo
 
 He asks the tutor: have you actually read Scripture? Nervous no. Constantine excuses himself (not converting like the ancestor; private philosophy only) and quotes. By the end he feels true pride — the proof is unassailable; they have to recognize him now. He looks up. Wide-eyed primal terror: not only the political implication of the heir holding a Bible, but the tutor's own theological presuppositions shattered. The tutor bolts and reports.
 
-Ruth comforts him in the library, privately terrified.
+Ruth comforts him in the hallway on the walk back to his room, privately terrified. *(Location moved from the library — 2026-09-17; see [[Ruth's Morning - Notes]].)*
 
 ### Incident one — palace escape (not the throat)
 Ruth brings a meal cart. She trips. The cart jams between bed and closet door. A whistle outside: signal for assassins in the closet. Bedroom door barred from outside; guards on an unreported break. Closet jammed by the cart.
