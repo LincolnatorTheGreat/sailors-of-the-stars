@@ -269,9 +269,9 @@ Moved to scene → [[05-31 Tools of Man and the Wreck]]
 
 Moved to scene → [[05-35 Elves and the Long Hunt]]
 
-## Fake death, wandering, surrender, seppuku (locked — 2026-09-09; womb/lock 2026-09-12)
+## Fake death, wandering, surrender, seppuku (locked — 2026-09-09; womb/lock 2026-09-12; elaboration 2026-09-19)
 
-Moved to scene → [[05-36 Kyouka's Fake Death]]
+Moved to scene → [[05-36 Kyouka's Fake Death]]. **Beats — 2026-09-19:** the wreck includes her father's graft as evidence; centuries of stored power on a bone-deep disguise that runs out before the womb finishes; years wandering as an illiterate prostitute still secretly training oni ki; learns to read for newspapers, and grasps the nuclear arsenal's true scale only later — meaning the "this was built for me, and never used" reframe ([[Endgame Locks]] § Nuclear reveal) lands AFTER the seppuku-era wandering, as the final horror on top of the surrender. She sees the main colony ship ***Lucerna Davidis*** arrive and understands her ambition was hopeless. No contradiction with the 2026-09-12 lock; precision only.
 
 ## Visual reference
 Standing / unglamoured:

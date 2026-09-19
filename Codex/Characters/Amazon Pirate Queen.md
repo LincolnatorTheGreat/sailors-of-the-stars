@@ -61,6 +61,22 @@ Becomes a **recurring villain** for Saxton. He goes on a naval exploration arc l
 - **The rescue cadence:** she can never hold him long before flying cavalry (usually including his tanuki girlfriend, who **despises** her) rescues him; she finds the girlfriend adorable and **roots for the couple** even while pursuing him — the generous-rather-than-spiteful detail that earns her fan-favorite status.
 - **The Nemo-homage organ:** first on-page use — Saxton is secretly giddy the first time he's brought bound to her organ room, carried in to a dramatic villainous piece. They share a peaceful lunch after he gives his word he'll be retied peacefully after — both characters' honor codes (his gentlemanly, her pirate-code) working together in one scene.
 - **Three pursuers, three distinct tones (locked — 2026-09-19):** horror-tinged comedy ([[Kyouka]]), earnest romance (the tanuki girlfriend), swashbuckling mutual-respect adventure-pastiche (the pirate queen).
+- **Heart-to-heart with the tanuki girlfriend (locked — 2026-09-19):** in the post-invasion period (girlfriend joins every mission "to keep that hussy off of him"), the queen has a genuine heart-to-heart with her: admits she's mostly seducing Saxton **for love of the game at this point**, wants the two of them to **marry**, and offers to be **godmother**. She recognizes her dynamic with Saxton as a dramatic version of [[Inari Tamamo]]/[[Admiral Elias Brandt|Brandt]]'s romance — she'd be **disappointed in him if he ever caved**, has accepted she'll never have him, but still finds him wonderfully fun to tease. The girlfriend still despises her. See [[Saxton Hale]] § Post-invasion — lizardman continent.
+
+## The final capture of Saxton — where she lets him go (locked — 2026-09-19)
+
+**This is the dramatized test of her resolution, not a restatement of it.** Sequence:
+
+- **The trap actually works:** his tracking implant **cannot broadcast through the ocean surface once he's on her submarine** — grounded reason: real radio attenuates heavily underwater — so no rescue is possible.
+- **She seriously considers catching him for real** — then realizes she **values their ongoing cat-and-mouse game and his happiness with his girlfriend more than actually having him**.
+- She still takes him on a **romantic seafloor cruise** (candlelit dinner, fine wine, opulent dining hall) as **pure mutually-enjoyed theater**.
+- **The unifier:** this is the exact scene where they **spot the undead army marching on the seafloor, palace-chariots and all** — unifying the "first to sound the alarm" and "becomes an invaluable ally" beats ([[Amazon Pirate Queen#Structural payoff and the nuclear arc|§ Structural payoff]]) into one dramatized moment. **This is her turn from charismatic rival to ally proper.** See [[Book II]] § Naval lead-in.
+
+## The druid she sold (locked — 2026-09-19)
+
+- She reveals she once **sold a captured druid — the banked [[The Educated Slave — Viewpoint Character|Educated Slave]] — to the lizardmen**, asking for payment in **cultural information rather than gold**, out of curiosity.
+- **She is the one who unknowingly seeded the resistance network** that later helps defeat her own buyers.
+- **Flag:** this connection must travel with the Educated Slave material whenever it's promoted off the banked list (see [[The Educated Slave — Viewpoint Character]] § Pirate-queen origin connection).
 
 ## The submarine (locked — 2026-09-19)
 

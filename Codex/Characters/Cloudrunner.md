@@ -38,6 +38,13 @@ By Book II Cloudrunner is Saxton's **openly loyal, playful PET** — comic regis
 - **Origin (locked — 2026-09-18):** the already-locked Book I "Saxton's Trap" injury — Saxton nurses him back to health after he's wounded defending Saxton from the killer. That, plus Saxton's secretly-succeeding pursuit (see [[Saxton Hale]] § Wyvern pack instincts and taming), is the bonding chain.
 - **Intelligence (resolved — 2026-09-18):** Toothless/Maximus-(Tangled)-tier intelligent — an animal smart enough to plan, and therefore more believable as one that recognizes and submits to a dominance challenge. Reinforces the pack-leader mechanic. *(Resolves the previously-open "intelligence" sub-item.)*
 
+## Sunwing (locked — 2026-09-19)
+
+- The tanuki girlfriend (name OPEN) earns her own wyvern — **provisionally named Sunwing**, golden-scaled (a thematic color echo of the lizardmen's sun-beasts, not the same animal).
+- Saxton guides her through the **pursuit-taming method** (see [[Saxton Hale]] § Wyvern pack instincts and taming).
+- Sunwing and Cloudrunner become a **mating pair** — a deliberate Toothless/Light Fury homage, continuing the already-planted comparison — mirroring the human couple.
+- [[K'Har'Inn]] wants Sunwing captured and turned undead rather than earned. See [[K'Har'Inn]] § Saxton, the rival.
+
 ## Open
 
 - Exact beat placement of the trap within the Movement Two seasons.

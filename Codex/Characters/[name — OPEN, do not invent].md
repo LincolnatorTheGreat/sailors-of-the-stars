@@ -33,7 +33,8 @@ Saxton Hale's love interest. **Name OPEN — do not invent.** Draft sheet (locke
 ## Saxton (locked — 2026-09-18)
 
 - **Deliberate/aggressive pursuit** (contrast in kind with Haruka's effect on Marcus — see [[Inari Haruka]] § Marriage to Marcus and conversion).
-- After Saxton admits his feelings, he gifts her an **Australium butterfly knife/dagger**, plus a **pantsuit and balaclava** (practical ninja gear, also a deliberate wink at the intent).
+- **Butterfly-knife beat, FINAL VERSION (locked — 2026-09-19; supersedes):** after Saxton admits his feelings, he gifts her his **Australium butterfly knife** — but the knife is **[[Marcus Hale]]'s own**, given to Saxton by Marcus as fraternal reconciliation (Marcus values his brother's happiness over his own embarrassment at Saxton's antics); Saxton is restored as the one who ultimately gives it, now with real inherited weight. Plus a **pantsuit and balaclava** (practical ninja gear, also a deliberate wink at the intent). ~~Earlier framing: a butterfly knife Saxton simply had.~~
+- **Marcus separately (locked — 2026-09-19):** teaches her butterfly-knife tricks, and — to needle Saxton — the **most obnoxious French accent possible** (Spy's nationality in TF2), continuing the brothers' established needling dynamic with her as a willing co-conspirator.
 - She is the **first thing to break** his already-locked "has no idea what to do with female attention" running gag.
 
 ## Training Constantine (locked — 2026-09-18)
@@ -41,6 +42,14 @@ Saxton Hale's love interest. **Name OPEN — do not invent.** Draft sheet (locke
 - She collaborates with **[[Daisy]]** (Constantine's AR agent, already locked as extremely observant of body language and the standing counter to Narcissah) to train **[[Constantine Aurelian]]** in reading body language and discerning lies, drawing delighted inspiration from the TF2 Spy (extends the existing TF2 motif — same source as the impersonation joke).
 - **Mechanic:** Daisy uses a voice changer plus AR overlay (extension of her already-locked capabilities) to disguise herself as another away-team/local character while safe and in private; Constantine must discern the real person without removing his glasses. Fits his "Worth"/deception-vulnerability arc.
 - Anchoring to Lucius's manor: where Saxton habitually visits, and where Constantine is in sanctuary for most of Book I — resolves why she has standing access.
+
+## Post-invasion — lizardman continent (locked — 2026-09-19)
+
+- **Joins every mission** "to keep that hussy off of him" — jealousy plus her ninja combat training make her an active participant, not a stay-behind love interest.
+- **Earns her own wyvern, provisionally named Sunwing** (golden-scaled; a thematic color echo of the sun-beasts, not the same animal), guided by Saxton through the **pursuit-taming method** (see [[Saxton Hale]] § Wyvern pack instincts and taming). A genuine growth arc: the method demands **patience — the trait she's weakest in**. Sunwing and [[Cloudrunner]] become a **mating pair** (deliberate Toothless/Light Fury homage, continuing the already-planted comparison), mirroring her and Saxton.
+- **Enemy interest in Sunwing:** [[K'Har'Inn]] tries to capture Sunwing specifically (he plans to simply make it undead rather than earn its loyalty), which puts a real personal stake on the wyvern-eaming arc — the same wyvern she is earning is the one K'Har'Inn wants to turn into a puppet. See [[K'Har'Inn]] § Saxton, the rival.
+- **Pirate queen heart-to-heart (locked — 2026-09-19):** the queen admits she's mostly seducing Saxton for love of the game at this point, wants the two of them to **marry**, and offers to be **godmother**. She recognizes her dynamic with Saxton as a dramatic version of [[Inari Tamamo]]/[[Admiral Elias Brandt|Brandt]]'s romance — she'd be disappointed in him if he ever caved, has accepted she'll never have him, but still finds him wonderfully fun to tease. The girlfriend still **despises** her. See [[Amazon Pirate Queen]] § Post-invasion.
+- **Prime ongoing resistance liaison (locked — 2026-09-19):** she and Saxton are the ongoing operational contact with the lizardman resistance — distinct from the banked [[The Educated Slave — Viewpoint Character|Educated Slave]] material (the origin spark).
 
 ## Development note (not a locked beat — flag for the director)
 

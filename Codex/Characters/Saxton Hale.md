@@ -38,6 +38,7 @@ caseSensitive: false
 - As a child, for Saxton's birthday, his father also gave him the ***Team Fortress 2* comics**. Saxton keeps them and later passes that gift on (see § TF2 comics below).
 
 - **Father Hale was a metallurgist.** He developed a **high-strength, extremely corrosion-resistant alloy** with a distinctly **golden colour**, and named it **Australium**. Father's personal name: **OPEN**; do not invent. Whether he is still living: **OPEN**.
+- **Cosplay arsenal, the alloy's true origin (locked — 2026-09-19):** Father Hale cosplayed as TF2's **Sniper** (fitting his Australian nationality) and **originally developed Australium specifically to build himself a real, functional Sniper rifle, SMG, and kukri in the game's cosmetic style** — this is the alloy's name's origin (he was making the game's joke material real, not naming an invention after a game he liked). He also made an **Australium Ambassador revolver and butterfly knife** for [[Marcus Hale]] (Spy-class gear, fitting Marcus's slender/academic build — Marcus keeps the Ambassador as his ongoing sidearm). **Family pattern:** Saxton's pan is one surviving piece of a larger cosplay-arsenal tradition, not an isolated gift.
 
 
 ## The Australium frying pan (locked — 2026-09-16)
@@ -45,6 +46,7 @@ caseSensitive: false
 - For Saxton's **18th birthday**, his father gave him an **Australium frying pan**. Saxton **carries it everywhere**.
 - He learned a "swordfighting" style with it, using the pan as a **combined shield and mace**, and he is **quite good** with it.
 - **Against [[Sasha Veld]]:** he **cannot actually beat her**, sword against frying pan, but he **gives her a good sparring workout**.
+- **Combat split, clarified (locked — 2026-09-19):** **barehanded** he wins purely on **physique overwhelming her superior skill**; once **weapons** are introduced, **skill wins and the balance shifts back to her** — reconciles his "barehanded, he can beat Sasha" with "she is the more skilled knife fighter / wins with the sword" without contradiction.
 - **At the manor:** the people watching are shocked to see the most skilled swordsman they have ever seen **held at bay by a shirtless man with a golden frying pan**.
 - **Mistaken for gold (locked — 2026-09-16).** The pan is **often mistaken for gold**, but good luck taking it from Saxton. It carries a **small tracker**, so bandits who steal it from his campsite **get more than they bargained for**.
 - **Practical tool (locked — 2026-09-16).**
@@ -246,6 +248,14 @@ Names a pattern already built three times this session without being stated as a
 
 For the already-locked, compressed [[01-49 Saxton's Trap]] scene: the killer catches Saxton using a **recovered, abandoned trap — one Sasha built for Saxton's own earlier (failed) attempt to catch Cloudrunner, left in the wilderness, which the killer finds and repurposes.** Saxton's comic failures literally leave the weapon used against him lying in the woods.
 
+## Post-invasion — lizardman continent (locked — 2026-09-19)
+
+- **Sunwing:** the tanuki girlfriend earns **her own wyvern, provisionally named Sunwing** (golden-scaled; distinct from the sun-beasts, a thematic color echo only), with Saxton guiding her through the pursuit-taming method — a genuine growth arc, since the method demands the **patience she's established as weakest in**. Sunwing and [[Cloudrunner]] become a **mating pair** (a deliberate Toothless/Light Fury homage, continuing the already-planted comparison), mirroring the human couple. See [[K'Har'Inn]] § Saxton, the rival for who else wants that wyvern.
+- **Independent air transport:** Cloudrunner provides quiet, logistically independent air transport within the lizardman continent — no fuel supply chain needed in hostile territory.
+- **The girlfriend joins every mission** "to keep that hussy off of him" — motivated by her established jealousy plus her ninja combat training. The pirate queen's heart-to-heart with her (including the godmother offer, and her recognition of the Tamamo/Brandt parallel) is on [[Amazon Pirate Queen]] § Post-invasion.
+- **The serial liberator, fourth instance:** his animal-liberation crusade extends to the lizardmen's already-locked **sun-beasts** (golden-scaled chariot-draft animals) and slaves, extracted via the pirate queen's submarine. (Instances: escaped slaves via the zeppelin network; muzzled wyverns from the orders; Amazon breeding-captives; now lizardman sun-beasts and slaves.)
+- **Ongoing resistance contact (locked — 2026-09-19):** he and the girlfriend become the prime **ONGOING** operational contact with the lizardman resistance — distinct from the banked [[The Educated Slave — Viewpoint Character|Educated Slave]] material, which is the **origin spark** of contact, not the ongoing liaison.
+
 ## Open
 
 - Age (older than Marcus, who reads mid-to-late 30s / early 40s).
@@ -262,7 +272,7 @@ For the already-locked, compressed [[01-49 Saxton's Trap]] scene: the killer cat
 - **[[Sasha Veld]]**: he wins barehanded; she wins with knives and with the sword. His frying pan gives her a good sparring workout. She builds the Horn family; he skippers the first boat that fires Sea Horns.
 - **[[Helen Reed]]**: animal-side counterpart to her botany and farming; first appearance includes botanical samples for her (locked — 2026-09-16).
 - **[[Constantine Aurelian]]**: ~~riding teacher~~ **correction (locked — 2026-09-18): the direction on the sheet was reversed — Saxton teaches Constantine equestrianism**; gave him [[Bucephalus]] and the childhood TF2 comics while he was learning English, bringing him in on the impersonation joke (locked — 2026-09-16). Book II: trains the first wingship cadre for Constantine's navy.
-- **Shizune's daughter (tanuki; name OPEN — do not invent):** his love interest. Deliberately/aggressively pursues him; the first thing to break his already-locked "has no idea what to do with female attention" running gag. After he admits his feelings he gifts her an Australium butterfly knife/dagger, a pantsuit, and a balaclava. Draft sheet: [[Saxton Hale#Shizune's daughter|§ Shizune's daughter]] notes below; page target ``Codex/Characters/[name — OPEN, do not invent].md``.
+- **Shizune's daughter (tanuki; name OPEN — do not invent):** his love interest. Deliberately/aggressively pursues him; the first thing to break his already-locked "has no idea what to do with female attention" running gag. **Butterfly-knife beat, FINAL VERSION (locked — 2026-09-19; supersedes):** [[Marcus Hale]], seeing Saxton paralyzed over whether to confess his feelings, gives Saxton **his own Australium butterfly knife** — fraternal reconciliation — and Saxton then gives **that knife** to her himself as his declaration gift (plus a pantsuit and a balaclava), restoring Saxton as the one who ultimately gives it, now with real inherited weight. Marcus does separately teach her butterfly-knife tricks, and — to needle Saxton — the most obnoxious French accent possible (Spy's nationality in TF2), with her as a willing co-conspirator. ~~Earlier framing: Saxton gifts her a butterfly knife he simply had.~~ Draft sheet: [[Saxton Hale#Shizune's daughter|§ Shizune's daughter]] notes below; page target ``Codex/Characters/[name — OPEN, do not invent].md``.
 - **[[Cloudrunner]]**: the albino wyvern — quarry, rival, rescuer, and eventually mount (name locked — 2026-09-16).
 - **[[Tetsuyama Kurenai]]**: rescued Haruka with her; gave her the Australium kanabo.
 - **[[Inari Haruka]]**: carried her to safety over his shoulder in Kyouka's first attempt.

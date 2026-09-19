@@ -39,6 +39,11 @@ tags:
 - She later gives him a **personal** communication mirror and teases with hot-spring/beach calls and summer skins. FTL/no-lag is discovered when she calls him in orbit while Haruka is present with AR glasses and an agent, so Dori can compare timestamps. Official imperial mirrors remain a separate chip. The personal pair is a flirt that accidentally hands the fleet a physics paper.
 - **Books 3–4:** fertility-mod fall, the imperial-mirror-for-a-night test she does *not* make, respect, later conversion and marriage. Do not collapse the first meeting into the fall.
 
+## The nuclear reveal (locked — 2026-09-19)
+
+- **His line, the dramatization of the colonists' hidden nuclear arsenal:** *"Let us disabuse these primitive cultists of the notion that the power of the sun is on their side. ... Get me the football."* See [[Endgame Locks]] § Nuclear reveal — the arsenal.
+- He authorized [[Sasha Veld]]'s warheads **only under a real authorization chain with PAL systems** (already built in by Sasha) — his standing resistance to the arsenal, and the discipline behind the reveal. See [[Sasha Veld]] § The arsenal she built.
+
 ## Character Arc
 He refuses because of doctrine, command example, and a dead wife's memory. Tamamo's honor (not dangling the *imperial* backbone for a night, even in full breeding frenzy) is when he starts to respect her as more than a picture. Epilogue remains: she abdicates, converts, marries him, large family.
 

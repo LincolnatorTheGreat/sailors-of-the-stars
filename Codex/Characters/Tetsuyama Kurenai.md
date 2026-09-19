@@ -76,6 +76,14 @@ Jack's trauma: he does not want her in battle again. He has to come to terms wit
 
 Hers: she must learn to place family before her duties as a samurai if she is ever to actually marry him. Duty without a house is what she already has.
 
+## Hidden softness — trashy romance novels (locked — 2026-09-19)
+
+- She privately loves **trashy star-crossed-lovers romance novels** (oni samurai heroine kept from a rival clan's prince/heir by duty) — a hidden-softness contrast to her stoic exterior.
+- **The real-life echo is her actual already-locked conflict** (guard duty to Haruka standing between her and marrying [[Jack Harlan]]), not Jack fitting the surface trope.
+- **The begging trope lands on her for real:** a recurring trope in her books — the love interest tearfully begging her not to fight — is already something Jack does for real post-wreck. The fiction she loves happens to her in earnest, which should produce a **complicated reaction**: moved, but still refusing him as her book heroines always do.
+- **Shipping (locked — 2026-09-19):** [[Saxton Hale]]'s tanuki girlfriend (name OPEN) and [[Inari Haruka]] **ship Kurenai/Jack aggressively** — parallel to [[Daisy]]'s established shipper role.
+- **The real obstacle is internal (locked — 2026-09-19):** Haruka would **release Kurenai from guard duty the instant she asked** — revealing the real obstacle is Kurenai's own honor, which won't let her ask, not any external duty. **Good future beat:** someone eventually points this out to her.
+
 ## Appearance
 - **Height:** 6'3" — tall muscular amazon build; dark red skin
 - One small, sharp horn protruding from her forehead — a mark of high-status oni warriors

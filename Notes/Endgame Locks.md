@@ -123,6 +123,28 @@ Imperial custody. Unnamed cell. The sentence is abandonment: no food, no water, 
 
 Detail: [[Faustina Aurelian]].
 
+## Invasion discovery — the ISR review (locked — 2026-09-19)
+
+- The heroes don't grasp the invasion's scale until **orbital ISR review** reveals a **"parade" from months earlier was the actual mobilization**.
+- When the army marches ashore and **sacrifices villagers on palace-chariots**, ISR review reveals the red **"sheets" on festival pyramids were never fabric — literal rivers of blood** — the visual payoff of the already-locked "real, power-producing blood sacrifice" culture ([[Lizardmen]]), not new lore. Nothing here is new lore about the lizardmen; it is the colonists finally *reading* what was always true.
+
+## Nuclear reveal — the arsenal (locked — 2026-09-19)
+
+**The dramatized line — Admiral Brandt:**
+
+> "Let us disabuse these primitive cultists of the notion that the power of the sun is on *their* side. ... Get me the football."
+
+This is the dramatization of the vault's biggest planted secret: the colonists' hidden nuclear arsenal, deliberately withheld until the lizardman war forces its use. See [[Admiral Elias Brandt]] § The nuclear reveal, [[Sasha Veld]] § The arsenal she built, [[Core Premise]] § moral tension.
+
+**Full hardware and origin (locked — 2026-09-19):**
+- **MRBMs, MIRV-style, 4 × 30 kt warheads each** (Trident-scale). **RVs are unguided/clustered rather than independently targeted** — realistic scoping for a young industrial base.
+- **Guidance by ground-based radio** — no EW-capable enemies exist to jam it (the same simplification logic as the RV clustering), and it keeps the colonists' guided-weapon systems on **one unified radio/guidance backbone** with the drone zeppelins and Sea Horns (see [[Book II]] § Naval lead-in).
+- **Built by [[Sasha Veld]] after the elf-mass-rape revelation (Book 3 — the campaign on [[05-35 Elves and the Long Hunt]]).** She is friends with [[Willow]]; the horror of what was done ([[Kyouka]]'s elf campaign — mass-rape as warfare, the intervention line) gave her a **personal motive** to build something able to finally permanently kill Kyouka (established near-unkillable: survived decapitation, castration, repeated grievous wounds).
+- She asked [[Admiral Elias Brandt|Brandt]] for warheads specifically **to end Kyouka on the next clean 15–20 minute position fix**. Brandt demanded a real **authorization chain and PAL systems** — which Sasha had already built in.
+- **Silos are aboveground, sited around the continent** for shorter response time.
+- **This exact system — built for a personal vendetta — is what's used against the lizardman parade before it can disperse.**
+- **Kyouka's psychological beat (lands later, once she fully understands the weapon's scale — see [[05-36 Kyouka's Fake Death]]):** learning this system existed specifically to end her, and was never used even at her full power, retroactively reframes every past survival as **her enemies' restraint rather than her own invincibility**. This lands AFTER her seppuku-era wandering (she doesn't immediately grasp the weapons' actual scale even once literate — the fuller horror comes later, on top of the "built for me" reframe).
+
 ## Open
 - Snow-elf princess name.
 - Glacier knight name.

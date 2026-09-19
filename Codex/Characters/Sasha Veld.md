@@ -124,6 +124,14 @@ Moved to scene → [[01-16 Book I Forest — Sasha]]
 ## Endgame
 By the square she and Constantine (and Daisy and Vespera) are beloved public figures. In the run-up to the square, she has been enthusiastically, publicly explaining weapons of mass destruction — including bioweapons — to crowds who adore her for it, the same enthusiasm already locked as her core pride (§ Current pride and blind spot). [[Narcissah]] wants the mob to tear them apart, not to kill them herself. **Corrected 2026-09-13:** at the square itself, Sasha and Vespera's reaction is shock and horror only, in the moment — the monologue has exactly one payload, and it isn't aimed at them (see [[05-49 The Public Square]] § Simplified to one payload). Any reckoning with her own public enthusiasm having the same shape as the paperclip-maximizer logic belongs in a later scene, not this one. When Vespera considers erasing her own personality after learning she inspired the bat-plague, Sasha stops her. Protect that scene.
 
+## The arsenal she built (locked — 2026-09-19)
+
+- **MRBMs, MIRV-style, 4 × 30 kt warheads each** (Trident-scale), RVs **unguidied/clustered** rather than independently targeted (realistic scoping for a young industrial base); ground-based **radio guidance** — no EW-capable enemies exist to jam it, and it keeps all colonial guided-weapon systems on one unified radio/guidance backbone (drone zeppelins, Sea Horns).
+- **Trigger (Book 3):** after the **elf-mass-rape revelation** (the campaign on [[05-35 Elves and the Long Hunt]]), she is friends with [[Willow]], and the horror of what was done gave her a **personal motive** to build something able to finally permanently kill [[Kyouka]] (established near-unkillable: survived decapitation, castration, repeated grievous wounds).
+- She asked [[Admiral Elias Brandt|Brandt]] for warheads **specifically to end Kyouka on the next clean 15–20 minute position fix**. Brandt demanded a real **authorization chain and PAL systems** — which Sasha had **already built in**.
+- **Silos are aboveground, sited around the continent** for shorter response time.
+- **This exact system — built for a personal vendetta — is what is used against the lizardman parade before it can disperse.** See [[Endgame Locks]] § Nuclear reveal — the arsenal.
+
 ## Physical Description
 - **Height:** 6'9" (Martian upbringing + intense physical labor + standard Martian muscle-and-bone growth medicines; dose corrected before mission)
 - **Skin:** Properly black

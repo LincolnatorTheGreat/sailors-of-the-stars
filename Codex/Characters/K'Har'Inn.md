@@ -82,6 +82,12 @@ K'Har'Inn's goal for the RKKV is purely personal and honor-culture-scaled: a sin
 
 II'red'uss never corrects K'Har'Inn's read of what they're building, and this is genuine respect, not manipulation — he sees no reason to take the game away from a friend who impresses him. The vehicle serves both purposes perfectly and simultaneously. K'Har'Inn should never learn the larger purpose, consistent with his established difficulty with anything he cannot personally see or verify.
 
+## Saxton, the rival (locked — 2026-09-19)
+
+- K'Har'Inn takes [[Saxton Hale]] as his **personal rival** because Saxton is the only hero who will **meet him in honorable single combat** rather than calling in an airstrike — a precise match to K'Har'Inn's core value ("the ask itself, not survival, is the honor"). Saxton is **the only man who can beat him in single combat**.
+- **His own weapon (locked — 2026-09-19):** a **Nahuatl macuahuitl-style club with flint inserts**, capable of **nonlethal flaying** as well as bone-shattering — fits his warrior culture's preference for prolonged, witnessed tests over quick kills. *(Saxton's Australium frying pan being effective against undead flesh is a separate, already-established fact — not K'Har'Inn's weapon.)*
+- **Attempts to capture Sunwing (locked — 2026-09-19):** learning of the tanuki girlfriend's wyvern ([[Saxton Hale]] § Post-invasion), he tries to capture it, planning to simply **make it undead rather than earn its loyalty** — completing a **three-way contrast on wyvern-taming**: the Roman orders' starvation-domination, Saxton's earned loyalty, and K'Har'Inn's **undeath-domination**, which skips the need for a bond entirely. Real personal stakes for Saxton and the girlfriend: the same wyvern she is earning is the one he wants to turn into a puppet.
+
 ## Personality
 - Total, unexamined conviction in the empire's warrior-cult values — not cynicism, not self-deception, genuine belief, held all the way down
 - Commands through fear and internal culling, not cooperation; reads to outsiders as professional discipline

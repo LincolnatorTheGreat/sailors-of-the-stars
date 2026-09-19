@@ -32,6 +32,14 @@ She eventually becomes part of [[Marcus Aurelian]]'s resistance network (see [[M
 - How does she react to Marcus's rocking-chair state? 
 - potentially an orphan who was raised in an Imperial Nursery orphanage, and is a secret member of the imperial line: she was an "exposed" imperial daughter that was secretly transferred to the orphanage.  explains her brilliance and intelligence.
 
+## Pirate-queen origin connection (locked — 2026-09-19)
+
+**Flag — this connection must travel with the Educated Slave material whenever it's promoted off the banked list:**
+
+- The [[Amazon Pirate Queen]] reveals she once **sold a captured druid — the banked Educated Slave — to the lizardmen**, asking for payment in **cultural information rather than gold**, out of curiosity.
+- She is thus the one who **unknowingly seeded the resistance network** that later helps defeat her own buyers.
+- Sheet-home: [[Amazon Pirate Queen]] § The druid she sold.
+
 ## Related
 - [[Marcus Aurelian]] — her eventual resistance contact
 - [[World Bible]] — colonist education initiative

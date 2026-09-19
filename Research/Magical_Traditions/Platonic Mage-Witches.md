@@ -42,6 +42,7 @@ Second figure, same discipline — the school's **default case** (contrast with 
 - **Better in mass army combat, worse as anti-air.** Famous war mage in [[Occidens]] — the second piece of concrete content for a previously-empty successor state (after Faustina's birth state).
 - **Mechanism for her army-combat strength:** draws suffering-power **faster** than the lightning berserker specifically off **grouped/dense targets**, letting her **chain repeated castings** after hitting a formation or packed ship.
 - **Casualty profile:** most victims die hours to days later from catastrophic burns, not instantly.
+- **Personal detail (locked — 2026-09-19):** she is a **dominatrix sadist who uses hot wax, heated irons, and branding on sexual victims** — a precise thematic echo of her sadism-fueled fire magic, the same appetite in two registers.
 
 ## Narrative technique note (locked — 2026-09-19)
 

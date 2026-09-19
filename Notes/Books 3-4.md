@@ -32,6 +32,10 @@ Locked (2026-09-08): This is when the empress leaves the letter and the pout. Ta
 
 ---
 
+## Book 3 — the arsenal's trigger (locked — 2026-09-19)
+
+[[Sasha Veld]] begins building the MRBM arsenal after the **elf-mass-rape revelation** ([[05-35 Elves and the Long Hunt]]) — her friendship with [[Willow]] and the horror of what was done to the elves give her a personal motive to build something able to finally kill [[Kyouka]]. Full detail: [[Sasha Veld]] § The arsenal she built · [[Endgame Locks]] § Nuclear reveal.
+
 ## Political Payload — Reunification (Books 3–4)
 
 This is the core political outcome of Books 3–4, not endgame.
