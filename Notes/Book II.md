@@ -87,6 +87,10 @@ Source: [[Book I — Structure Draft]] §19. Book II opens with the lead-in to t
 
 Worksheet for Horn / Sea Horn / Spearfish masses and galley morale: [[Missile Design]].
 
+**Sea Horn, first blood (locked — 2026-09-19):** when the Sea Horn first erases a galley, the watching second ship's captain's **first thought** should be the Occidens fire witch incinerating a ship/mercenary company he personally saw burn in a previous war — the same "locals process incomprehensible colonial tech through their nearest magical frame of reference" device already used for Haruka and Kyouka, turned toward dread. See [[Platonic Mage-Witches]].
+
+**Amazon pirate queen & the submarine (locked — 2026-09-19):** full arc on [[Amazon Pirate Queen]]. Load-bearing for the endgame: she and Saxton are the first to sound the alarm on the lizardman invasion (zombie army walking across the seafloor, spotted via the sub's remote underwater viewing); afterward her invisible, teleport-capable submarine inserts/recover special-ops teams on the lizardman coastline. Her SEP-field-plus-glamor fleet defeats the colonists' orbital ISR advantage at first — a genuine capability gap, not colonial self-restraint.
+
 ### Wingships (locked — 2026-09-16; trimaran / foils 2026-09-17)
 
 Local shipbuilding meets modern ideas. *Supersedes* "hydrofoil catamaran" (2026-09-16).

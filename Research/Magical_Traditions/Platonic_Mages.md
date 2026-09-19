@@ -16,7 +16,7 @@ tags:
 Human geometric sigil tradition; nested 3D forms; limited personal mana; slow artillery role; expensive pre-assembled enchanted items. Lucius and Marcus Hale are accomplished practitioners.
 
 ## Related
-- [[Magic Systems]] · [[World Bible]] · [[Authorial intent]]
+- [[Magic Systems]] · [[World Bible]] · [[Authorial intent]] · **[[Platonic Mage-Witches]]** (the hybrid witch sub-school — locked — 2026-09-19)
 
 ---
 # Detailed Rules (from [[Magic Systems]])

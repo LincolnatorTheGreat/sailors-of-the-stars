@@ -73,7 +73,7 @@ Blood-ritual; zombie labor; lich phylacteries; vampire-bat plague (**non-airborn
 
 ---
 
-## 6. Cross-System Interactions (stub — full rules in [[Cross_System]])
+## 6. Cross-System Interactions (stub — full rules in [[Cross_System]]; first real interplay developed in [[Platonic Mage-Witches]] — locked — 2026-09-19)
 
 Vibes-based, no mana points. Holy > necromancy; onmyouji > elven bonds; geometric = slow artillery; hedge + body art ignores steel; rifles still work.
 

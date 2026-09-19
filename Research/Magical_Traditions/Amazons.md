@@ -31,9 +31,9 @@ Wild, tribal sexual man-hunters: keep men as **breeding slaves**, raid into civi
 
 [[Kyouka]] is their **technical Queen** (the natural consequence of already being their worshipped ideal).
 
-Her actual consort — the **functional queen** other tribes pay tribute to — is a **succubus**, having had the massive cock of her favorite, most virile breeder-slave grafted onto her **by Kyouka specifically**. Uses two already-locked mechanics directly: Kyouka's monopoly on grafting ("nobody else can park life-force, so nobody else can transfer") and the existing "succubus" title for a coven head with a lasting graft.
+Her actual consort — the **functional queen** other tribes pay tribute to — is a **succubus** (the **primitivist queen consort**: rejects all civilization's trappings as weakness — "reject modernity, return to monke"; see [[Amazon Pirate Queen]] for the third point on the spectrum she occupies), having had the massive cock of her favorite, most virile breeder-slave grafted onto her **by Kyouka specifically**. Uses two already-locked mechanics directly: Kyouka's monopoly on grafting ("nobody else can park life-force, so nobody else can transfer") and the existing "succubus" title for a coven head with a lasting graft.
 
-**Flag, needs a decision:** the coven network's succubus count is locked at "about twelve total," specific to [[Tullia]]'s political franchise. Since Amazon tribes are a separate structure, decide whether this consort is a **thirteenth exception** outside that count, or whether "twelve" needs a footnote limiting it to Tullia's own network.
+~~**Flag, needs a decision:** the coven network's succubus count is locked at "about twelve total," specific to [[Tullia]]'s political franchise. Since Amazon tribes are a separate structure, decide whether this consort is a **thirteenth exception** outside that count, or whether "twelve" needs a footnote limiting it to Tullia's own network.~~ **RULED — 2026-09-19:** the "about twelve" count is **not a hard number, just an order-of-magnitude sense** of Tullia's franchise; Amazon and other structures sit outside it and need no headcount reconciliation (see [[Amazon Pirate Queen]] § Her graft).
 
 ## Why Kyouka keeps returning to Tullia's court
 

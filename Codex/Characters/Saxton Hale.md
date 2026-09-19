@@ -223,6 +223,15 @@ See [[Amazons]]. **Timeline correction — the Amazon pursuit predates [[Kyouka]
 
 **Repeating Book I/II background gag:** Saxton runs into Amazon tribes in the wilderness and gives them a merry chase while carrying rescued captive men over his shoulder. The tribes actively hunt any trace of him — they want him as much as Kyouka does, for the same underlying reason (proven strength/virility). Reinforces rather than duplicates his existing comic-pursuit thread with her ([[Saxton Hale#Second comically failing pursuer|§ Second comically failing pursuer]]).
 
+## The Amazon pirate queen (locked — 2026-09-19)
+
+See [[Amazon Pirate Queen]]. She becomes a **recurring villain** for him. **Motor for his naval exploration arc:** he goes on it largely to escape the barbarian Amazons' amorous intentions — which puts him in her sights instead. She wants him for his dick AND (matching his already-locked Book II role training Constantine's first wingship cadre) as the **wingship designer**, on her side — poaching the engineer himself, another "stolen lessons" instance.
+
+- **Genuinely raises the stakes beyond his other pursuers:** Saxton likes her MORE than [[Kyouka]] (her playful tomboy personality matches his own — a real fidelity test, not a safe comic non-starter). She wants genuine seduction, not force — she wants his willing loyalty as a defector — and she is drawn to him as a fellow engineer (she thinks like one herself, trains her crew relentlessly, runs experimental shipyard designs).
+- **Shared performance:** they mutually enjoy the cat-and-mouse game, playing up "seductive villainess"/"dashing hero resisting her wiles" — fits his established deliberate-cartoon-hero persona.
+- **Rescue cadence:** she can never hold him long before flying cavalry (usually including his tanuki girlfriend, who despises her) rescues him; she finds the girlfriend adorable and roots for the couple — the generous detail that earns her fan-favorite status.
+- **Three pursuers, three distinct tones (locked — 2026-09-19):** horror-tinged comedy ([[Kyouka]]), earnest romance (the tanuki girlfriend), swashbuckling mutual-respect adventure-pastiche (the pirate queen).
+
 ## The serial liberator (locked — 2026-09-18)
 
 Names a pattern already built three times this session without being stated as a throughline: he frees escaped slaves via the zeppelin extraction network (§ [[Colonial Side]] — opportunistic, not coordinating), frees muzzled wyverns from the wyvern orders (§ [[Saxton Hale#Wyvern pack instincts and taming|Wyvern pack instincts and taming]] above), and now frees Amazon breeding-captives (above) — a consistent **serial-liberator** trait across species and captor type. Worth keeping deliberate now that it's visible, rather than treating each instance as an unrelated act of kindness.

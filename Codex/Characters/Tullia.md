@@ -41,6 +41,8 @@ Centaurs pass the Harkness Test. They are people. What follows is slavery and co
 
 Callsign **stallion** is branding: she is the one who deals in grafts. Not a personal-taste joke.
 
+**Home state (locked — 2026-09-19):** she is from **[[Mediterranea]]** — already locked as the successor state with the harshest anti-Christian persecution, scapegoating its own dysfunction as sabotage — which explains how she ended up kidnapped onto the beastman steppe by the mercenary captain (already locked above). She personally hates Christians and **weaponizes Mediterranea's persecution culture for political ends**: misfortune curses expose Christians, and she frequently frames rivals — especially sensible reformers — as hidden Christians to get them crucified. She is a product of Mediterranea's dysfunction *continuing* the exact scapegoating culture she grew up in, not an aberration from it.
+
 The hag who first bullshitted Kyouka later bullshitted Tullia too, then was glad when they left. Tullia's real theology is her own. See Franchise.
 
 ## Office
