@@ -44,6 +44,8 @@ She wanders as an ordinary person and sees what she threw away. A discarded news
 
 Reunion. Tamamo must order the execution and does not want to. Kyouka asks for seppuku after Tamamo shows her the implant child — just beginning to talk, loved and loving. She will not let her actions shame that daughter. She can finally forgive the abandonment because she sees the life she threw away restored in the girl. Tamamo accepts, weeping.
 
+**Precision (locked — 2026-09-19):** the seppuku is not merely to avoid shaming her sister — it is **specifically to remove the dishonor of her cowardice** — having **never once simply asked her mother what she wanted** (the unused out; see [[Kyouka]] § The cut). Seeing the implant child loved and thriving, she asks so it doesn't stain her sister by association. Tamamo agrees, weeping.
+
 ---
 
 ## Draft

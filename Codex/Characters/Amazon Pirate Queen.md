@@ -52,6 +52,12 @@ Tullia has a similar but **GRUDGING** arrangement with the primitivist queen (sm
 
 Capture by her crews is a sailor's fantasy, but the reality is more mercantile and darker — **most captured sailors' fantasies end when they're sold as ordinary slaves the moment the ship reaches port**.
 
+## Institutional reform and the tribute structure (locked — 2026-09-19)
+
+- **The "no raping, only seduction" rule is an actual imposed crew-wide policy** — most tributaries follow it, mostly. Gives her institutional-reform arc concrete substance.
+- **Enforced through economic leverage** (shipyard/facility/fencing access), not fear — consistent with her engineer/infrastructure-builder character.
+- **Correction (locked — 2026-09-19):** the wild/primitivist Amazon tribes do **NOT** pay her tribute, and her pirate crews do **NOT** pay the primitivist queen tribute — **two entirely separate, non-overlapping networks, not one shared hierarchy.** (Her crew's Amazon-witch members are recruited individuals, not a tributary tribe.)
+
 ## Saxton relationship (locked — 2026-09-19)
 
 Becomes a **recurring villain** for Saxton. He goes on a naval exploration arc largely to **escape the barbarian Amazons' amorous intentions**, which puts him in her sights instead — she wants him for his dick **AND** (matching his already-locked Book II role training Constantine's first wingship cadre) as the **wingship designer**, on her side — another instance of the session's "stolen lessons" theme (poaching the engineer himself, not just his ideas). She captures and tries to seduce him repeatedly.

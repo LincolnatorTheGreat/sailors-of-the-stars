@@ -134,6 +134,13 @@ Source: [[Book I — Structure Draft]] §13 / §14 / §16.
 - **Last beat (locked — 2026-09-16):** Near the end of Book I (penultimate beat; the final scene is Faustina's reveal), Constantine asks Lucius to **teach him magic**. ~~**Open:** whether the request comes before or after [[01-66 The Crown of Thorns]].~~ **Locked 2026-09-16:** after [[01-66 The Crown of Thorns]] → magic request → Faustina reveal **FINAL** ([[Book I Outline]] ch. 67).
 - **The teaching problem (locked — 2026-09-16):** Platonic magic needs precise visualization of geometric solids; when Constantine tries, all he sees is his father screaming at him. See [[Constantine Aurelian#The block — his father's scream (locked — 2026-09-16)|Constantine Aurelian § The block]].
 
+## Sasha's escalation and the ICBM threshold (locked — 2026-09-19)
+
+- **Sasha escalates his education:** relay computer → **thermionic vacuum tubes** → building the **zeppelin drone brain** alongside the technicians being trained to maintain them.
+- **The two-stage guidance upgrade is explained by Sasha herself** after the MCLOS demo — NOT his own derivation: (1) **TOW-type system** (quadrant IR detectors track a flare on the missile's own tail, automating missile-position correction while the operator still manually tracks the target); (2) a separate **contrast-tracker upgrade** that automates target-tracking too. See [[Book II]] § Naval lead-in.
+- **His own synthesis — the ICBM threshold (locked — 2026-09-19):** the radio demo plus the zeppelins' **radar altimeter/terrain-avoidance system** gives him the final conceptual piece for grasping the **minimum tech threshold for an ICBM**, assembled while watching a **Trinity-and-beyond history lesson** — the same "teach via real Earth history" device as the TF2 comics and the annotated Mein Kampf. *This* piece is his synthesis, not Sasha's teaching.
+- **Moral valence (locked — 2026-09-19):** sanctioned capability-building for a trusted ally — deliberately distinct from the [[K'Har'Inn]]/RKKV "stolen lesson" pattern (Marcus's textbook reaching K'Har'Inn).
+
 ## The argument completed (locked — 2026-09-13; resolved — he does learn)
 
 His actual objection in [[01-29 Two Catches Only]] was never "stability is better" outright — it was that empires fracture from overextension, and Marcus's answer was that relentlessness means compounding capability, not conquest, and that "a relentless actor still sets the tempo; adapters become relentless or lose." Book I leaves it there: Lucius grants the surface logic, laughs at the presumption, does not kneel.

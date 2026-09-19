@@ -37,6 +37,8 @@ Her actual consort — the **functional queen** other tribes pay tribute to — 
 
 ## Why Kyouka keeps returning to Tullia's court
 
+**Tribute-structure correction (locked — 2026-09-19):** the wild/primitivist tribes do **NOT** pay the [[Amazon Pirate Queen]] tribute, and her pirate crews do **NOT** pay this queen tribute — two entirely separate, non-overlapping networks, not one shared hierarchy (see [[Amazon Pirate Queen]] § Institutional reform and the tribute structure).
+
 She likes the consort for having **zero courtly bullshit** — she just wants to fuck. But Kyouka still goes back to [[Tullia]] specifically because she **loves the game of courtship and seduction** — a separate, specific appetite the Amazons can't satisfy at all (no seduction happens there, just force).
 
 This is a direct, deliberate explanation for an already-locked trait, previously stated with no motive given: on [[Kyouka]]'s sheet, "she enjoys cucking high nobles who mock a courtesan behind her back or even to her face, and bedding those same husbands, who do not know she is why their wives miscarry."

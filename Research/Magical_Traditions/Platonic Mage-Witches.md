@@ -40,13 +40,28 @@ Second figure, same discipline — the school's **default case** (contrast with 
 
 - **Wide-scale sadistic fire magic** — fireballs and pillars of flame cast with laughing abandon. Less accurate/fast than the lightning berserker; prefers burning/exploding to precision.
 - **Better in mass army combat, worse as anti-air.** Famous war mage in [[Occidens]] — the second piece of concrete content for a previously-empty successor state (after Faustina's birth state).
-- **Mechanism for her army-combat strength:** draws suffering-power **faster** than the lightning berserker specifically off **grouped/dense targets**, letting her **chain repeated castings** after hitting a formation or packed ship.
+- **Mechanism for her army-combat strength (extended — locked 2026-09-19):** draws suffering-power **faster** than the lightning berserker specifically off **grouped/dense targets** — and crucially, she **gets real orgasms from AOE hits on dense targets, each orgasm empowering her next spell** (extends the orgasm-gates witchery mechanic), which is the exact mechanism behind her already-logged "chains repeated castings."
 - **Casualty profile:** most victims die hours to days later from catastrophic burns, not instantly.
+- **Aroused by torturous death (locked — 2026-09-19):** she is a genuinely malevolent, sadistic **Megumin** — actively aroused by victims' torturous death, not just fond of explosions.
+- **Needs guards between casts (locked — 2026-09-19):** she needs guards to **hold her upright between casts** (Megumin homage) — turns her "glass cannon" status into a concrete tactical vulnerability: the orgasms that fuel her next spell also incapacitate her.
+- **Power level (locked — 2026-09-19):** a walking napalm MLRS with LOS range — matches colonial heavy artillery in power but is **not indirect fire**. Once she is confirmed in an area, standard doctrine is to **remove the whole grid square**.
+- **Physical/coven details (locked — 2026-09-19):** Megumin-scale stature, comically large floppy hat. Her **graft donor was one of [[Tullia]]'s centaur slaves** (ties to Tullia's own locked origin), chosen for overcompensation, giving her a **visible-bulge problem** — constant in combat, given the orgasm mechanic — the same problem Tullia has when erect; the size is deliberately painful for partners, which she enjoys (same sadism, different register). **Only redeeming quality: she's cute.**
+- **Full-term expropriation (locked — 2026-09-19):** she forces her coven to carry sacrifices to **full term** — NOT fuel-yield discipline but vanity/greed: she **expropriates the sacrifice for herself** rather than letting the bearing witch keep her own fuel.
+- **Vanity visibly (locked — 2026-09-19):** she is vain — centuries old, looks ~18 and petite with a mature mid-20s face — from **over-consuming sacrifices for age-reversal** (the narcissism-selects-witches rule made physically visible).
 - **Personal detail (locked — 2026-09-19):** she is a **dominatrix sadist who uses hot wax, heated irons, and branding on sexual victims** — a precise thematic echo of her sadism-fueled fire magic, the same appetite in two registers.
 
-## Narrative technique note (locked — 2026-09-19)
+### The lightning berserker's full combat arc (locked — 2026-09-19)
 
-When the Sea Horn first erases a galley, the watching second ship's captain's **first thought** should be the fire witch incinerating a ship/mercenary company he **personally saw burn in a previous war** — the same "locals process incomprehensible colonial tech through their nearest magical frame of reference" device already used for Haruka and Kyouka, turned **toward dread**. See [[Book II]] § Naval lead-in.
+- **Missile interception:** she survives Ram's Horn/Sea Horn hits by **shooting incoming missiles out of the air with precision lightning** — extends her established fast/accurate long-range attacks; explains her persistence as a recurring threat and sharpens her asymmetry with Kyouka (this is what she does that Kyouka cannot).
+- **Correction — her interception is general, not guidance-type-specific:** she can shoot down **unguided rockets too**.
+- **How she is finally disabled (Richter's saturation):** 68 rockets dumped **simultaneously at short range (~2 second window)** exceed any point-defense's engagement ceiling, regardless of munition type. She survives the ship sinking under her, not the salvo — **she has to walk home to Severiana in fury** (ship disabled, not her).
+- **The LOS-guidance exposure:** LOS guidance for manned Sea Horn use exposes the launching aircraft to her retaliation **for the whole engagement** — explains why later solutions abandon guidance entirely.
+- **Altitude limits:** can't reach high-altitude aircraft; degraded at medium altitude; but can still **intercept descending munitions regardless of the platform's altitude**.
+- **Eventual defeat:** [[Richter]] drops a **wire-guided, IR-flare-marked, unpowered bomb at night** — denying the visual tracking her intercept ability needs: no launch signature, no powered approach, no visual cue in darkness.
+
+## Narrative technique note (locked — 2026-09-19; fire-witch intro corrected 2026-09-19)
+
+~~When the Sea Horn first erases a galley, the watching second ship's captain's first thought should be the fire witch...~~ **Corrected (locked — 2026-09-19):** the fire witch's introduction beat is tied to the **first ground-launched Ram's Horn anti-ship kill** (the Book II stopgap measure — NOT a later "Sea Horn erases a galley" as previously logged). The witnessing captain's **flashback to her own fiery destruction** — a ship/mercenary company he personally saw burn in a previous war — is her actual introduction beat, using the same "locals process incomprehensible colonial tech through their nearest magical frame of reference" device already used for Haruka and Kyouka, turned **toward dread**. See [[Book II]] § Naval lead-in.
 
 ## Related
 
