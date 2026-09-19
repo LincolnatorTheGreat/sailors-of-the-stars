@@ -237,6 +237,7 @@ See [[Amazon Pirate Queen]]. She becomes a **recurring villain** for him. **Moto
 - **Shared performance:** they mutually enjoy the cat-and-mouse game, playing up "seductive villainess"/"dashing hero resisting her wiles" — fits his established deliberate-cartoon-hero persona.
 - **Rescue cadence:** she can never hold him long before flying cavalry (usually including his tanuki girlfriend, who despises her) rescues him; she finds the girlfriend adorable and roots for the couple — the generous detail that earns her fan-favorite status.
 - **Three pursuers, three distinct tones (locked — 2026-09-19):** horror-tinged comedy ([[Kyouka]]), earnest romance (the tanuki girlfriend), swashbuckling mutual-respect adventure-pastiche (the pirate queen).
+- **One line (2026-09-19):** the pirate queen's [[Crew lamia]] is the coil answer to his Astartes strength + Australium pan — once coiled, the pan cannot drop her before the coil finishes.
 
 ## The serial liberator (locked — 2026-09-18)
 

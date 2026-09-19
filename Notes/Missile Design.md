@@ -27,6 +27,8 @@ Related plot: [[Book II#Ram's Horn — what the wall round is (locked — 2026-0
 
 All three are **wire-guided MCLOS**, flown like an ATGM. The Horn is **not** an ATGM and **not** a bunker-buster whose object is what sits behind the wall. The object of the Horn **is the wall**.
 
+**Earth-cavalry as the ATGM driver (2026-09-19):** the steppe earth-witch centaur tribe ([[Platonic Mage-Witches]] § Earth golem mage-witches; [[Kyouka]] § The earth-witch steppe tribe) — stone-armor strength, steel bows at heavy-/siege-crossbow draw, rapid fire, shock charge, hardened against bullets — is the **primary in-setting reason for later tandem-charge and shaped-charge ATGMs**. **Ram's Horn is UNCHANGED:** it collapses a thick stone-and-earth city wall; it is still **not** an ATGM.
+
 Guidance cousinhood is why a foiling trimaran can steer a Sea Horn onto a hull: four independently wand-controlled foils make a stable sight picture in foilable sea states.
 
 Motors for the sizing below: **pitch binder + ammonium perchlorate**, dirty early composite, sea-level Isp about 180 s. Range assumption **~1 mile**.

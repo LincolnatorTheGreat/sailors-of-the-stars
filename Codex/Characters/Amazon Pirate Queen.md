@@ -23,6 +23,15 @@ Distinct from the first (primitivist) Amazon queen consort — that queen reject
 - **Explicit moral positioning, a hard line not a preference:** pirate, killer, raider — but **NOT a rapist**, and can be bought to help heroes for the right price.
 - Genuinely charming; meant as a **fan-favorite antagonist**.
 
+## Platonic magic, witchery, and fuel (2026-09-19)
+
+- **Water is her primary Platonic specialty** — she is a **skilled mage**, with witchery as an **amplifier**. Also has **wind, fire, lightning**. **No earth, no stone armor.**
+- **Both power AND control** (rare among the [[Platonic Mage-Witches]] hybrids, who tend to trade power for control or lean on pre-loaded implements).
+- **Offense fuel = conquest-and-seduction,** NOT sadism ([[Magic Systems]] §8.1 — the legal third fuel). Swashbuckling seductive pirate queen.
+- **Her Amazon masochism** is **defense/endurance** flavor: likes taking hits and the pain of strength/athletic training. **Do not merge her with the [[Platonic Mage-Witches|Severiana lightning berserker]].**
+- **Lightning sexual touch that AVOIDS pain receptors** — the **inverse** of Severiana's berserker (which preserves nerves so pain never ends). A precision-pleasure touch, same element, opposite intent.
+- **She still has the cock-hide.** She is NOT the ritual-shadow researcher — **that is the catgirl first mate** (name OPEN).
+
 ## Origin
 
 Daughter of an Amazon tribal, captured as a slave by [[Oriens]] on a punitive raid (a third successor state now getting concrete content), sold as a bed-slave to a **"sellsail" captain** (the origin of her seamanship), eventually captured by a pirate king. She seduced his crew and him, betrayed him, took his ship, made him her bedslave.
@@ -43,6 +52,11 @@ Later and separately, she **captured Kyouka's ship** while Kyouka was traveling 
 Her path to Kyouka's shadow-magic cock-concealment trick ran through a captive first: a **catgirl ninja** (fits the established cat-person ninja tradition) she seduced, who became her first mate and taught her foundational shadow-ninja magic — a believable skill dependency (Kyouka's trick is a specialized application, not a beginner spell), and the concrete proof of her "captives choose me" signature. *(First mate's name OPEN — do not invent.)*
 
 **Her backstory (locked — 2026-09-19):** she has **one eye**, removed by an abusive previous master for a disproportionate "failure" (she was asleep, off-duty, when the pirate queen's ship approached). The pirate queen **healed the wound with masochism-branch witchery as part of seducing her** — the clearest example yet of the "wants captives to choose her" signature. **Nuanced characterization:** the first mate was already a masochist who genuinely enjoyed her former master's whippings (why she stayed so long) — but the eye removal, a permanent non-consensual mutilation, **crossed a line her masochism never covered**. She eagerly becomes a masochism witch afterward — a second plausible recruitment pathway for the subtype (pre-existing disposition + formal introduction by an established witch). *(Echo: she learns the masochist-healing mechanic from her captain, who learned it by birthright — see [[Amazons]] § All Amazons are masochism witches.)*
+
+## Crew and the lamia (2026-09-19)
+
+- **Fire-witch saves:** she is water-primary, so she has **water-saves vs the fire witch on several other nights** — do **NOT** put those saves in the fire-witch intro flashback (the first ground-launched Ram's Horn anti-ship kill; [[Platonic Mage-Witches]] § Narrative technique note).
+- **Crew lamia ([[Crew lamia|name OPEN]]):** her most dangerous boarder, and her answer to Saxton's Astartes strength + Australium pan — she **wraps**; once coiled the pan cannot drop her before the coil finishes. See [[Crew lamia]].
 
 ## Tullia relationship
 

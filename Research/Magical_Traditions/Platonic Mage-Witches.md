@@ -15,7 +15,10 @@ Witches who are also Platonic Mages — fills the never-developed "Cross_System"
 
 ## The school
 
-- **Offense is lightning/fire** ("sith lightning," projected pain and suffering) powered by **hatred and sadism** — a direct application of the already-locked sadism-fuels-offense rule from the witchery casting system; no new mechanic.
+- **Offense is NOT only lightning/fire (amended — 2026-09-19).** Lightning/fire remains the **default sadism-projectile branch** ("sith lightning," projected pain and suffering) powered by **hatred and sadism** — a direct application of the already-locked sadism-fuels-offense rule; no new mechanic.
+- **Earth is a separate implement-heavy DEFENSE/endurance branch** — masochism-fueled **stone armor** (see § Earth golem mage-witches below).
+- **Water is the [[Amazon Pirate Queen]]'s primary Platonic specialty** (a skilled mage; witchery as amplifier). She also has wind, fire, lightning. **No earth, no stone armor.**
+- **Other hybrids** trade power for control, and lean on pre-loaded implements. **The pirate queen has both power AND control.**
 - **Trade-off specialization:** less talented at illusion/indirect curses than [[Tullia]]'s branch.
 - **The school's witchery power-gathering extends lifespan and boosts power/endurance beyond a normal platonic mage** — specifically solves the "limited mana pool and regeneration" constraint that defines ordinary Platonic Mages like [[Lucius Aurelian]].
 - **Pre-loaded implements:** because their sadism-fueled power sacrifices the calm precision raw casting needs, they prefer **platonic enchantments pre-loaded into casting implements (staffs, wands)** over normal casting — direct use of the already-locked "enchanted items are pre-assembled spell geometries" rule.
@@ -62,6 +65,24 @@ Second figure, same discipline — the school's **default case** (contrast with 
 ## Narrative technique note (locked — 2026-09-19; fire-witch intro corrected 2026-09-19)
 
 ~~When the Sea Horn first erases a galley, the watching second ship's captain's first thought should be the fire witch...~~ **Corrected (locked — 2026-09-19):** the fire witch's introduction beat is tied to the **first ground-launched Ram's Horn anti-ship kill** (the Book II stopgap measure — NOT a later "Sea Horn erases a galley" as previously logged). The witnessing captain's **flashback to her own fiery destruction** — a ship/mercenary company he personally saw burn in a previous war — is her actual introduction beat, using the same "locals process incomprehensible colonial tech through their nearest magical frame of reference" device already used for Haruka and Kyouka, turned **toward dread**. See [[Book II]] § Naval lead-in.
+
+## Earth golem mage-witches (new type — 2026-09-19)
+
+- **Each stone component is enchanted with witchery** and worn as **power armor** — bulletproof juggernauts.
+- **Masochism-fueled** (defense/endurance branch).
+- **Pre-colonial legion counter:** ropes + leverage to tip them over, then pickaxes — and ruinously casualty-intensive.
+- **[[Constantine Aurelian]]'s counter:** a **water bubble over the torso** — leave the field or drown.
+- Earth magic also **stabilizes footing** and **blocks Platonic mud/quicksand**.
+
+## The earth succubus — Tullia's daughter (name OPEN, 2026-09-19)
+
+- **Centauress. Person. Name OPEN — do not invent.** She is Tullia's daughter.
+- **Conception (one paragraph, off-stage, never staged):** Tullia used a centauress slave once, did not like it, never again. Not the horse yard. Not yard-as-bedroom.
+- **Childhood:** Tullia **physically abused** her, **not sexually**. That is why this branch is masochism-fueled. **Do not stage the abuse.**
+- **Learned witchery by watching Tullia.**
+- **Used Tullia's centaur stallion slaves for foal pregnancies aborted for power** — person-pregnancies on the real fuel ladder, **not** animal knockoff inventory.
+- **Sold by Tullia as a war mount** to a visiting Platonic **earth** war mage. The daughter went enthusiastically, learned earth from him, betrayed him, stole his enchanted foci.
+- **Founded a steppe tribe of earth-witches** (the friendly earth-witch centaur tribe — see [[Kyouka]] § The earth tribe).
 
 ## Related
 

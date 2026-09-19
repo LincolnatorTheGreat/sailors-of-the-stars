@@ -226,7 +226,13 @@ She could have had welcome visits — the strange fox the tribe half-fears and h
 
 Later colonial chases (taillights, aircraft) bring the memory back: she is fast; she is not a horse at full gallop.
 
-## What the crew knows, and when (locked — 2026-09-09)
+### The earth-witch steppe tribe (post-scatter, 2026-09-19)
+
+- **After** the origin-tribe slaughter that taught **all** centaurs to run from Kyouka on sight (the [[Tullia]] incident above). In the post-scatter era, "catch a tribe for once" means **LIVE capture** — a concept that used to be near-impossible.
+- **A friendly earth-witch centaur tribe helping her bag the band she was chasing = a delightful gift.** Witches know her; some [[Amazons]] travel to the tribe to learn stone armor. Graft is the standard reward for their help (Kyouka's monopoly on grafting — [[Kyouka#Magic and body|§ Magic and body]]).
+- **Tribe capabilities (that is why the old empire never finished the steppe):** stone-armor strength; **steel bows at heavy-/siege-crossbow draw with full recurve power stroke** and rapid fire; shock charge. Frame: **elephants that gallop and shoot light torsion artillery.** See [[Platonic Mage-Witches]] § Earth golem mage-witches and § The earth succubus.
+- **Primary in-setting reason for later tandem-charge and shaped-charge ATGMs** (see [[Book II]] / missile notes). **Ram's Horn unchanged:** collapse a thick city wall; still not an ATGM.
+- *This friendly tribe is distinct from the raided ones — it does not reconcile her with them.* (locked — 2026-09-09)
 
 The reader has already seen the courtesan's cock and the title *first succubus* at the Book I coda. The crew has not. After the Helen attempt the crew has a traveling druid who tried to rape Helen. [[Ruth the Maid]] IDs the glamour-down recording as the **courtesan who seduced Felix**. Not kitsune. Not a name. The recording must not read as fox.
 
@@ -268,6 +274,13 @@ Moved to scene → [[05-31 Tools of Man and the Wreck]]
 ## Elves and the long hunt (locked — 2026-09-09)
 
 Moved to scene → [[05-35 Elves and the Long Hunt]]
+
+## Lamps, skin-shed, fake death (2026-09-19)
+
+- **Lamps too bright for a darkness cloak** — that is **not** the exit ([[Constantine Aurelian]] § The Kyouka near-capture).
+- **The narrow escape:** she **detaches her own skin**, steps from **the shadow of that hide**, then **regrows** the skin.
+- **Skin-shed is NOT the fake death.** It is the narrow escape that convinces her fake death is **necessary** — war mages now have a total counter even behind civilians. It is also the **idea-source** for a later **head-detach (idea only, not the 05-36 mechanism)**.
+- **Fake-death lock unchanged:** disguise-first; Rebecca-womb unfinished; barren; lock starves; 30 kt PGM considered and refused. ([[05-36 Kyouka's Fake Death]])
 
 ## Fake death, wandering, surrender, seppuku (locked — 2026-09-09; womb/lock 2026-09-12; elaboration 2026-09-19)
 
