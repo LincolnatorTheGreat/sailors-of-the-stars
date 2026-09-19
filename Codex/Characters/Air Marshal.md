@@ -33,6 +33,7 @@ tags:
 - Mid-duel, **maternal instinct lets the mother betray her master to protect her child** — which is what actually defeats the Air Marshal. **Domination fails under real pressure while Saxton/Cloudrunner's genuine bond holds.**
 - Saxton **unmuzzles her** afterward; she is released to **live wild and free, visited regularly** rather than re-captured.
 - **Theme resolution (the session's central wyvern-taming thread):** genuine loyalty and freedom aren't in conflict; only domination and freedom are.
+- **Duel mechanics (locked — 2026-09-19):** she compels her wind-magic-boosted mount with spurs and hard rein-yanks; Saxton/Cloudrunner's bonded coordination doesn't need it — and the coercion is shown **visibly straining throughout the fight** (foreshadowing the betrayal, not a sudden twist). She can track blind via wind currents in principle, but her mount often refuses to trust her enough to do it — the coercion, not her magic, is the limiting factor. Full detail: [[Saxton Hale]] § The Air Marshal duel · [[Cloudrunner]] § The duel.
 
 ## Related
 

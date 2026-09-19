@@ -80,6 +80,8 @@ His arc across the books is becoming, by degrees, the father he was forced to fa
 
 The nested flashback reward ([[Kyouka]] as "performance" payment) already locked under § The core berating scene stands. This section locks **why** that berating happens: the lightning cast, not a generic failure lecture.
 
+**What he actually wanted to say (locked — 2026-09-19):** under the spymaster's coercion he could not, but Felix genuinely wanted to scold Constantine for the *recklessness* **and** tell him he was **proud of his talent**. The pairing stays explicit with Constantine's defibrillator closure — using the banned spell to restart a heart is the literal inverse of the exact danger that coerced the scream (see [[Constantine Aurelian]] § The electromagnetic/plasma specialization).
+
 
 ## Ultimatum, barred gates, and second motive (locked — 2026-09-16)
 

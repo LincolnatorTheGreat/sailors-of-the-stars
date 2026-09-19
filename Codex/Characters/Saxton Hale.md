@@ -7,7 +7,7 @@ aliases:
 nickname: Saxton
 occupation: Veterinarian / Animal Husbandry / Ornithologist / Quantum Physicist / Gentleman Explorer / Seaman
 role: Major side-character to the Away Team (not a member; regular visitor, often on his own); Marcus Hale's older brother; Book II first wingship skipper
-appearance: Heavily biomodded bodybuilder physique, tall and broad; dresses and acts like the cartoon Saxton Hale (a deliberate impersonation to tease his brother). Masculine square jaw, not the cartoon's exaggerated chin. Neatly groomed Australia-shaped patch of chest hair.
+appearance: **About 7 feet tall**, broad-chested, heavily muscled; heavily biomodded bodybuilder physique (concrete physical specification locked — 2026-09-19); dresses and acts like the cartoon Saxton Hale (a deliberate impersonation to tease his brother). Masculine square jaw, not the cartoon's exaggerated chin. Neatly groomed Australia-shaped patch of chest hair.
 distinguishingFeatures: Australia-shaped chest hair; Aussie accent; Saxton Hale costume and manner; carries an Australium frying pan everywhere.
 personality: Steve Irwin in personality and ambition. Boisterous gentleman adventurer and explorer; loves teaching children to be responsible gardeners of the world around them. Gracious, loving older brother who needles and teases Marcus.
 quirks: Has no idea what to do with female attention (running gag shared with Marcus). The only non-agent who understands [[Bommie]]'s roars.
@@ -89,6 +89,10 @@ caseSensitive: false
 - He is **not** the TF2 character. He is a **Saxton Hale impersonator**: a bodybuilder who has *chosen* to dress and act like the cartoon, **in order to tease his brother**.
 - He has a **masculine, square jaw**, but not the cartoon's comically masculine chin.
 - He has a neatly groomed **Australia-shaped patch of chest hair**.
+
+## Physical specification (locked — 2026-09-19)
+
+- **About 7 feet tall**, broad-chested, heavily muscled — concrete numbers on a physical presence already implied consistently (biomods, bear-wrestling strength, out-muscling Sasha on physique alone — [[Saxton Hale#Biomods and combat|§ Biomods and combat]]), not new characterization.
 
 ## Biomods and combat (locked — 2026-09-16)
 
@@ -243,6 +247,15 @@ Names a pattern already built three times this session without being stated as a
 - **Pack leaders establish dominance via chase-and-catch play.** Roman wyvern orders instead tame by domination/starvation: permanently muzzled except in locked feeding rooms; **unmuzzling is a capital offense**; wyverns don't breed in captivity, so orders steal eggs from wild nests.
 - **Saxton discovered the real method: sustained successful pursuit = pack-leader dominance by instinct** — no one else could physically hunt a wyvern well enough to try (his Astartes-level biomods clear the bar). **This recontextualizes his Book I comic failures as secretly-succeeding pursuit** — which is *why* Cloudrunner had any reason to intervene against the killer, which the nursing-back-to-health then cements: one three-part bonding arc, not competing origins.
 - **Second Saxton/Cloudrunner beat:** they sneak into wyvern-order castles together to free muzzled wyverns — Saxton's personal moral crusade (distinct from the tactical war), doubling as incidental sabotage of enemy aerial assets; unmuzzling is a capital offense, so real stakes. **Tone: comedic in its own right** — cartoonish heist register, using Sasha-provided gadgets (she's already the colony's universal fabricator — no new justification needed). Fits Saxton's own already-locked deliberate-cartoon-action-hero design. Cloudrunner actively participates, not just carries him.
+
+### The Air Marshal duel — full mechanics (locked — 2026-09-19)
+
+Extends the already-established duel ([[Air Marshal]]; [[Book II]] § Manned fixed-wing aircraft and the wyvern-order air war) and its wind-magic-boosted mount speed:
+
+- He **blocks/breaks her lances with the Australium frying pan** (consistent application of his established biomods).
+- **Core counterbalance:** his genuine bond of loyalty lets him and Cloudrunner **move as one**; the Marshal has to **compel her mount with spurs and hard rein-yanks**. A coerced bond costs real precision under pressure; his instant, willing coordination doesn't. Mirrors the raw-power-vs-versatility design philosophy already used for Constantine ([[Constantine Aurelian]] § The electromagnetic/plasma specialization), applied to mounted combat. **Foreshadows the already-established climax** (her mount is Cloudrunner's own mother, who eventually betrays her — [[Cloudrunner]] § His mother) by showing the coercion **visibly straining throughout the fight**, rather than the betrayal arriving as a sudden twist.
+- **His glasses (locked — 2026-09-19):** Saxton has **multispectral vision via his glasses** — sees through clouds and near-total darkness. Cloudrunner implicitly trusts his guidance to fly blind.
+- **World-rule, retroactively grounds the heist capers (locked — 2026-09-19):** normal wyvern **night-flying is essentially impossible** (or extremely dangerous) for ordinary riders/mounts. Saxton and Cloudrunner's safe night-operation capability is a genuine, rare exception — the concrete mechanical reason their wyvern-liberation capers have been plausible all along.
 
 ### The killer's trap — mechanism (locked — 2026-09-18)
 

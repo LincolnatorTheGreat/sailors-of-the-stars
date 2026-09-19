@@ -19,6 +19,14 @@ Deliberate, in-universe-plausible naming: "amazon/amazonian" is already used pur
 
 Historically grounded: Amazons originate in Greek historiography, inherited and written about by Roman scholars — Roman-derived successor-state scholars having classical references to a legendary warrior-woman island, mapped onto a real group they've encountered, fits the setting's Roman heritage.
 
+## All Amazons are masochism witches (locked — 2026-09-19)
+
+- **All Amazons are masochism witches** — including the [[Amazon Pirate Queen]] (by birthright, as an Amazon herself). Clarifies, doesn't contradict, the earlier "rare masochist witch" material ([[Magic Systems]] §8.1): the subtype is rare **across the broader witch population as a whole**; this specifies it **concentrates into one cultural group** (the Amazons) rather than scattering as isolated individuals.
+- The pirate queen enjoys the thrill of combat and **visibly healing from wounds in front of enemies as a deliberate domination display** — gives the masochism-heals mechanic a tactical/psychological purpose beyond simple durability.
+- **This is why Amazons (pirate crews specifically) wear near-nonexistent "bikini armor" unironically:** a culture that heals rapidly and finds injury thrilling has little use for armor's traditional purpose, and more exposed skin means more surface for what they're actually seeking. Pulls double duty with a second, independent reason: their raiding/seduction culture (capturing men by making them want to be captured) means the attire is also deliberately seductive.
+- **The primitivist Amazons go further still:** raiding in **nothing but body paint and jewelry, no armor concept at all** — the more extreme expression of their "reject all civilization's trappings" philosophy (even minimal armor is a civilized convention the pirate crews retain).
+- **Correction (locked — 2026-09-19):** the naked, tribal-painted figures from Saxton's first extraction mission ([[Colonial Side]] § Anchor set-piece) were the rescued **MALE breeding-slave captives**, not Amazon women — the pursuing warrior women are a separate group; nothing about their own combat attire was established by that description. ~~Any prior connection drawn between that detail and primitivist dress is retracted.~~
+
 ## Culture
 
 Organized into **tribes** — the Amazon equivalent of a coven or nymph/druid circle.

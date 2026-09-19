@@ -51,6 +51,12 @@ By Book II Cloudrunner is Saxton's **openly loyal, playful PET** — comic regis
 - **The climactic aerial duel ([[Book II]] § Manned fixed-wing aircraft and the wyvern-order air war):** mid-duel, **maternal instinct lets her betray her master to protect her child** — which is what actually defeats the Air Marshal. Domination fails under real pressure while Saxton/Cloudrunner's genuine bond holds.
 - Saxton **unmuzzles her** afterward; she is released to **live wild and free, visited regularly** rather than re-captured — resolving the wyvern-taming theme: genuine loyalty and freedom aren't in conflict; only domination and freedom are.
 
+## The duel — blind flight and the coercion mirror (locked — 2026-09-19)
+
+- [[Saxton Hale]] has **multispectral vision via his glasses** (sees through clouds and near-total darkness); Cloudrunner **implicitly trusts his guidance to fly blind**.
+- **Precise mirror on the Marshal's side:** she can sense wind currents well enough to track blind in principle, but her mount (Cloudrunner's own mother) often **refuses to trust her enough to do it** — her magic isn't the limiting factor, **the coercion is**. Every strain in the duel ([[Saxton Hale]] § The Air Marshal duel) foreshadows the mother's eventual betrayal.
+- **World-rule (locked — 2026-09-19):** normal wyvern night-flying is essentially impossible or extremely dangerous for ordinary riders/mounts. Saxton and Cloudrunner's safe night-operation is a genuine, rare exception — the mechanical reason the liberation capers were always plausible.
+
 ## Open
 
 - Exact beat placement of the trap within the Movement Two seasons.
