@@ -7,7 +7,7 @@ aliases:
 nickname: Saxton
 occupation: Veterinarian / Animal Husbandry / Ornithologist / Quantum Physicist / Gentleman Explorer / Seaman
 role: Major side-character to the Away Team (not a member; regular visitor, often on his own); Marcus Hale's older brother; Book II first wingship skipper
-appearance: **About 7 feet tall**, broad-chested, heavily muscled; heavily biomodded bodybuilder physique (concrete physical specification locked — 2026-09-19); dresses and acts like the cartoon Saxton Hale (a deliberate impersonation to tease his brother). Masculine square jaw, not the cartoon's exaggerated chin. Neatly groomed Australia-shaped patch of chest hair.
+appearance: About 7 feet tall, broad-chested, heavily muscled; heavily biomodded bodybuilder physique (concrete physical specification locked — 2026-09-19); dresses and acts like the cartoon Saxton Hale (a deliberate impersonation to tease his brother). Masculine square jaw, not the cartoon's exaggerated chin. Neatly groomed Australia-shaped patch of chest hair.
 distinguishingFeatures: Australia-shaped chest hair; Aussie accent; Saxton Hale costume and manner; carries an Australium frying pan everywhere.
 personality: Steve Irwin in personality and ambition. Boisterous gentleman adventurer and explorer; loves teaching children to be responsible gardeners of the world around them. Gracious, loving older brother who needles and teases Marcus.
 quirks: Has no idea what to do with female attention (running gag shared with Marcus). The only non-agent who understands [[Bommie]]'s roars.
