@@ -8,7 +8,7 @@ aliases:
   - Head Maid
 image: StoryLine/Sailors of the Stars/Images/shizune.jpg
 created: 2026-09-12
-modified: 2026-09-12
+modified: 2026-09-19
 tags:
   - sailors-of-the-stars/Faction/Kitsune_Empire
   - sailors-of-the-stars/Race/Cat_Person
@@ -26,6 +26,8 @@ tags:
 Cat-person. They age like people. Kitsune do not. Grey at the temples, first lines at eyes and mouth, still pretty, still exact. Petite, modest frame, kuudere, sarcasm flat enough to read as minutes.
 
 Many Suzuya maids are her daughters. Some grandchildren are still in training. The order is a house, not a collection Nao picked for looking at.
+
+**Daughter (locked — 2026-09-19):** [[Hayate]] is her tanuki daughter by an unnamed tanuki father. Hayate is Saxton's love interest.
 
 She follows Nao to Willow's testing site as personal servant. Hands folded. Bells on when she is staff. Bells off when she is working. She taught the others the report-from-nowhere game.
 
@@ -51,4 +53,4 @@ She is the local point of contact for ninja networks. Nao cuts seals. Shizune kn
 
 ## Related
 
-- [[Inari Nao]] · [[Willow]] · [[Suzuya]] · [[Jack Harlan]] · [[Sasha Veld]] · [[Kyouka]]
+- [[Inari Nao]] · [[Willow]] · [[Suzuya]] · [[Jack Harlan]] · [[Sasha Veld]] · [[Kyouka]] · [[Hayate]] · [[Saxton Hale]]
