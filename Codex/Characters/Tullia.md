@@ -98,7 +98,7 @@ Pointer: [[Faustina Aurelian]] (birth state **[[Occidens]]**) is **colluding wit
 
 ## Daughter (2026-09-19)
 
-- A daughter: the [[Earth succubus — Tullia's daughter|earth succubus]] (name OPEN) — a centauress from a single use, physically abused (never sexually) in childhood, sold as a war mount, now founder of a steppe tribe of earth-witches. See [[Platonic Mage-Witches]] § The earth succubus. **Do not stage either the conception or the abuse.**
+- A daughter: the [[Hippodamia|earth succubus]] (personal name locked — 2026-09-19: Hippodamia) — a centauress from a single use, physically abused (never sexually) in childhood, sold as a war mount, now founder of a steppe tribe of earth-witches. See [[Platonic Mage-Witches]] § The earth succubus. **Do not stage either the conception or the abuse.**
 
 ## Related
 - [[Narcissah]] — her backstage-court-politician role is one of three things Narcissah's synthesis-seductress archetype combines and exceeds (locked — 2026-09-13; see [[Narcissah]] § The archetype seductress)

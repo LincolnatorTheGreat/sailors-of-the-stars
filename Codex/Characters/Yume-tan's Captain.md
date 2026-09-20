@@ -13,4 +13,4 @@ tags:
 
 # Yume-tan's Captain
 
-Canonical note: [[Keuko Amundsen]]
+Canonical note: [[Keiko Amundsen]]

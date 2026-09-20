@@ -28,7 +28,7 @@ it locked, move the row to [[Name Roster]], delete it here.
 |---|---|
 | Court Spymaster | [[Naevius]] · [[Name Roster]] |
 | Second Pioneer Admiral | [[Second Pioneer Admiral]] · [[Name Roster]] |
-| Yume-tan's Captain | [[Keuko Amundsen]] — personal name **locked — 2026-09-19: Keuko Amundsen** |
+| ~~Yume-tan's Captain~~ | **Locked — 2026-09-19: [[Keiko Amundsen]]** (romanization amended; female) |
 | Snow-elf princess | [[05-39 The Snow-Elf Princess]] |
 | Glacier knight (her failed protector; later Willow's translator) | [[05-40 The Glacier Knight]] |
 | First-sculpture witness (the slave-father's son) | [[Narcissah#First sculpture (locked — 2026-09-10)\|Narcissah § First sculpture]] — "Name still open" |

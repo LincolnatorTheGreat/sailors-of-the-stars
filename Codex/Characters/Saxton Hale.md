@@ -232,13 +232,13 @@ See [[Amazons]]. **Timeline correction — the Amazon pursuit predates [[Kyouka]
 
 ## The Amazon pirate queen (locked — 2026-09-19)
 
-See [[Amazon Pirate Queen]]. She becomes a **recurring villain** for him. **Motor for his naval exploration arc:** he goes on it largely to escape the barbarian Amazons' amorous intentions — which puts him in her sights instead. She wants him for his dick AND (matching his already-locked Book II role training Constantine's first wingship cadre) as the **wingship designer**, on her side — poaching the engineer himself, another "stolen lessons" instance.
+See [[Thalestris]]. She becomes a **recurring villain** for him. **Motor for his naval exploration arc:** he goes on it largely to escape the barbarian Amazons' amorous intentions — which puts him in her sights instead. She wants him for his dick AND (matching his already-locked Book II role training Constantine's first wingship cadre) as the **wingship designer**, on her side — poaching the engineer himself, another "stolen lessons" instance.
 
 - **Genuinely raises the stakes beyond his other pursuers:** Saxton likes her MORE than [[Kyouka]] (her playful tomboy personality matches his own — a real fidelity test, not a safe comic non-starter). She wants genuine seduction, not force — she wants his willing loyalty as a defector — and she is drawn to him as a fellow engineer (she thinks like one herself, trains her crew relentlessly, runs experimental shipyard designs).
 - **Shared performance:** they mutually enjoy the cat-and-mouse game, playing up "seductive villainess"/"dashing hero resisting her wiles" — fits his established deliberate-cartoon-hero persona.
 - **Rescue cadence:** she can never hold him long before flying cavalry (usually including his tanuki girlfriend, who despises her) rescues him; she finds the girlfriend adorable and roots for the couple — the generous detail that earns her fan-favorite status.
 - **Three pursuers, three distinct tones (locked — 2026-09-19):** horror-tinged comedy ([[Kyouka]]), earnest romance (the tanuki girlfriend), swashbuckling mutual-respect adventure-pastiche (the pirate queen).
-- **One line (2026-09-19):** the pirate queen's [[Crew lamia]] is the coil answer to his Astartes strength + Australium pan — once coiled, the pan cannot drop her before the coil finishes.
+- **One line (2026-09-19):** the pirate queen's [[Glyke]] is the coil answer to his Astartes strength + Australium pan — once coiled, the pan cannot drop her before the coil finishes.
 
 ## The serial liberator (locked — 2026-09-18)
 
@@ -271,7 +271,7 @@ For the already-locked, compressed [[01-49 Saxton's Trap]] scene: the killer cat
 
 - **Sunwing:** the tanuki girlfriend earns **her own wyvern, provisionally named Sunwing** (golden-scaled; distinct from the sun-beasts, a thematic color echo only), with Saxton guiding her through the pursuit-taming method — a genuine growth arc, since the method demands the **patience she's established as weakest in**. Sunwing and [[Cloudrunner]] become a **mating pair** (a deliberate Toothless/Light Fury homage, continuing the already-planted comparison), mirroring the human couple. See [[K'Har'Inn]] § Saxton, the rival for who else wants that wyvern.
 - **Independent air transport:** Cloudrunner provides quiet, logistically independent air transport within the lizardman continent — no fuel supply chain needed in hostile territory.
-- **The girlfriend joins every mission** "to keep that hussy off of him" — motivated by her established jealousy plus her ninja combat training. The pirate queen's heart-to-heart with her (including the godmother offer, and her recognition of the Tamamo/Brandt parallel) is on [[Amazon Pirate Queen]] § Post-invasion.
+- **The girlfriend joins every mission** "to keep that hussy off of him" — motivated by her established jealousy plus her ninja combat training. The pirate queen's heart-to-heart with her (including the godmother offer, and her recognition of the Tamamo/Brandt parallel) is on [[Thalestris]] § Post-invasion.
 - **The serial liberator, fourth instance:** his animal-liberation crusade extends to the lizardmen's already-locked **sun-beasts** (golden-scaled chariot-draft animals) and slaves, extracted via the pirate queen's submarine. (Instances: escaped slaves via the zeppelin network; muzzled wyverns from the orders; Amazon breeding-captives; now lizardman sun-beasts and slaves.)
 - **Ongoing resistance contact (locked — 2026-09-19):** he and the girlfriend become the prime **ONGOING** operational contact with the lizardman resistance — distinct from the banked [[The Educated Slave — Viewpoint Character|Educated Slave]] material, which is the **origin spark** of contact, not the ongoing liaison.
 

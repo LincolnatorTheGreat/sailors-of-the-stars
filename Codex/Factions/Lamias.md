@@ -22,4 +22,4 @@ tags:
 
 ## Related
 
-- [[Amazon Pirate Queen]] · [[Crew lamia]] · [[Local World]]
+- [[Thalestris]] · [[Glyke]] · [[Local World]]

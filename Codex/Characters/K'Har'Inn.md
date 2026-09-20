@@ -90,7 +90,7 @@ II'red'uss never corrects K'Har'Inn's read of what they're building, and this is
 
 ## The crew lamia and the denied glory (locked — 2026-09-20)
 
-- **After the water sphere incapacitates him, the crew lamia usually finishes him** — crushing his skeleton and swallowing his skull ([[Crew lamia]]; [[Amazon Pirate Queen]] § The water-kraken combat form).
+- **After the water sphere incapacitates him, the crew lamia usually finishes him** — crushing his skeleton and swallowing his skull ([[Glyke]]; [[Thalestris]] § The water-kraken combat form).
 - **This does NOT trap him, and he is not rigidly honor-bound to the point of stubbornness:** he has a phylactery and is practical enough to **simply abandon the swallowed skull and reconstitute there**.
 - **What actually enrages him is denied glory, not captivity:** his ideal death is a **witnessed, glorious battle with his skull shattered by a worthy opponent in combat**; being swallowed and forced into an undignified, anticlimactic retreat via digestion instead **robs him of that narrative**. The humiliation is about the **mundane, unheroic manner of the loss**, not about being trapped.
 

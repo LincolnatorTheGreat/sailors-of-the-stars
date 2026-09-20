@@ -36,9 +36,9 @@ She eventually becomes part of [[Marcus Aurelian]]'s resistance network (see [[M
 
 **Flag — this connection must travel with the Educated Slave material whenever it's promoted off the banked list:**
 
-- The [[Amazon Pirate Queen]] reveals she once **sold a captured druid — the banked Educated Slave — to the lizardmen**, asking for payment in **cultural information rather than gold**, out of curiosity.
+- The [[Thalestris]] reveals she once **sold a captured druid — the banked Educated Slave — to the lizardmen**, asking for payment in **cultural information rather than gold**, out of curiosity.
 - She is thus the one who **unknowingly seeded the resistance network** that later helps defeat her own buyers.
-- Sheet-home: [[Amazon Pirate Queen]] § The druid she sold.
+- Sheet-home: [[Thalestris]] § The druid she sold.
 
 ## Related
 - [[Marcus Aurelian]] — her eventual resistance contact

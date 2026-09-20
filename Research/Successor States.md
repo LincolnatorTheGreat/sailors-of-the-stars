@@ -48,7 +48,7 @@ Six imperial successors: **1 Aurelian + 2 cousin-claimant + 3 sister-marriage** 
 - **Book II:** the fleeing coastal slaving houses go to **[[Occidens]]**. See [[Book II]] § Naval lead-in.
 - **[[Severiana]] (locked — 2026-09-19):** home of the **lightning berserker succubus** war mage (see [[Platonic Mage-Witches]]) — the martial state's slave-harvesting weapon in battle.
 - **[[Occidens]] (locked — 2026-09-19):** home of the **fire witch** — the glass-cannon war mage of the mage-academy slave ports (see [[Platonic Mage-Witches]]).
-- **[[Oriens]] (locked — 2026-09-19):** the punitive-raid slave trade that captured an Amazon tribal's daughter — sold as a bed-slave to a sellsail captain; she later became the [[Amazon Pirate Queen]].
+- **[[Oriens]] (locked — 2026-09-19):** the punitive-raid slave trade that captured an Amazon tribal's daughter — sold as a bed-slave to a sellsail captain; she later became the [[Thalestris]].
 
 ### Naming pattern (locked — 2026-09-16)
 

@@ -25,7 +25,7 @@ Master index of all character notes. Obsidian wikilinks throughout.
 
 ## Colonial – Command
 - [[Admiral Elias Brandt]] — Veteran flag officer; fleet command; widower; steadfast against [[Inari Tamamo]] (locked: Elias Brandt)
-- [[Keuko Amundsen]] — Runabout (*Yumebari*) captain; industrial / systems type (name locked — 2026-09-19). [[Second Pioneer Admiral]] is a redirect only.
+- [[Keiko Amundsen]] — Runabout (*Yumebari*) captain; industrial / systems type (name locked — 2026-09-19). [[Second Pioneer Admiral]] is a redirect only.
 
 ## Colonial – Ship & Base AIs
 → [[AI Roster]]
@@ -66,6 +66,15 @@ Master index of all character notes. Obsidian wikilinks throughout.
 
 ## Locals – Witch layer
 - [[Tullia]] — Favorite succubus of Kyouka; stallion; backstage courts
+- [[Thalestris]] — Amazon pirate queen (personal name locked — 2026-09-19); recurring Saxton antagonist-turned-ally
+- [[Otrera]] — Primitivist Amazon queen consort (personal name locked — 2026-09-19); Kyouka's actual consort
+- [[Fulvia]] — Lightning berserker succubus (Severiana; locked — 2026-09-19)
+- [[Vestia]] — Fire witch (Occidens; locked — 2026-09-19)
+- [[Hippodamia]] — Earth succubus (Tullia's daughter; locked — 2026-09-19)
+- [[Tsubaki]] — Catgirl first mate to Thalestris (locked — 2026-09-19)
+
+## Amazon crew (Thalestris's)
+- [[Glyke]] — Crew lamia (personal name locked — 2026-09-19); most dangerous boarder
 
 ## Antagonists
 - [[IIreduss|II'red'uss]] — Eccentric lich-general; artist of eternal agony ([[Lizardmen]])

@@ -17,16 +17,16 @@ Witches who are also Platonic Mages — fills the never-developed "Cross_System"
 
 - **Offense is NOT only lightning/fire (amended — 2026-09-19).** Lightning/fire remains the **default sadism-projectile branch** ("sith lightning," projected pain and suffering) powered by **hatred and sadism** — a direct application of the already-locked sadism-fuels-offense rule; no new mechanic.
 - **Earth is a separate implement-heavy DEFENSE/endurance branch** — masochism-fueled **stone armor** (see § Earth golem mage-witches below).
-- **Water is the [[Amazon Pirate Queen]]'s primary Platonic specialty** (a skilled mage; witchery as amplifier). She also has wind, fire, lightning. **No earth, no stone armor.**
+- **Water is the [[Thalestris]]'s primary Platonic specialty** (a skilled mage; witchery as amplifier). She also has wind, fire, lightning. **No earth, no stone armor.**
 - **Other hybrids** trade power for control, and lean on pre-loaded implements. **The pirate queen has both power AND control.**
 - **Trade-off specialization:** less talented at illusion/indirect curses than [[Tullia]]'s branch.
 - **The school's witchery power-gathering extends lifespan and boosts power/endurance beyond a normal platonic mage** — specifically solves the "limited mana pool and regeneration" constraint that defines ordinary Platonic Mages like [[Lucius Aurelian]].
 - **Pre-loaded implements:** because their sadism-fueled power sacrifices the calm precision raw casting needs, they prefer **platonic enchantments pre-loaded into casting implements (staffs, wands)** over normal casting — direct use of the already-locked "enchanted items are pre-assembled spell geometries" rule.
 - **Balance of power:** pure platonic magic keeps the edge in versatility/precision, but this school beats almost every platonic mage in **raw power** — sole exception, [[Inari Haruka]] (already self-taught in platonic magic, "almost unmatched talent").
 
-## The lightning berserker succubus (Severiana — name OPEN, do not invent)
+## The lightning berserker succubus — Fulvia (name locked — 2026-09-19; [[Severiana]])
 
-Leader of the school. A **third branch** of the narcissism-redirection pattern: [[Tullia]] = beauty/status, Amazons = endurance, hers = **combat power**. Not politically minded; hamfisted at court intrigue by contrast with Tullia.
+Leader of the school. **Personal name locked — 2026-09-19: Fulvia** ([[Codex/Characters/Fulvia|sheet]]). A **third branch** of the narcissism-redirection pattern: [[Tullia]] = beauty/status, Amazons = endurance, hers = **combat power**. Not politically minded; hamfisted at court intrigue by contrast with Tullia.
 
 - **A full switch (sadist and masochist)** like [[Kyouka]], but **LEARNED it deliberately from the [[Amazons]]** rather than being born to it — keep that origin distinct from Kyouka's innate nature (she is closest to Kyouka short of the Amazons).
 - Also enjoys cucking noblemen, blundering at the surrounding politics (Kyouka's cucking trait, minus the courtly touch).
@@ -37,9 +37,9 @@ Leader of the school. A **third branch** of the narcissism-redirection pattern: 
 - **Tactical role:** famous, powerful war mage in [[Severiana]]; open-battle antagonist. Unlike Kyouka, she has reliable, fast, accurate **long-range** attacks — genuinely dangerous to drones/low-altitude air power. A second boss-tier threat with a **different tactical problem** than Kyouka.
 - **Disable, not kill:** her attacks deliberately disable rather than kill — screaming agony, minimal physical damage, ideal for producing war captives/slaves. This makes her a **slave-harvesting weapon for Severiana**, directly feeding the same slave economy [[Lucius Aurelian]]/the [[The Mountain Kingdom|Mountain Kingdom]] oppose elsewhere — sharp dramatic irony, no need to state it on the page.
 
-## The fire witch — glass cannon (Occidens — name OPEN, do not invent)
+## The fire witch — glass cannon — Vestia (name locked — 2026-09-19; [[Occidens]])
 
-Second figure, same discipline — the school's **default case** (contrast with the lightning berserker's learned full-switch and Kyouka's innate one).
+Second figure, same discipline — the school's **default case**. **Personal name locked — 2026-09-19: Vestia** ([[Codex/Characters/Vestia|sheet]]; deliberately no Fausta/Faustina alias collision). (contrast with the lightning berserker's learned full-switch and Kyouka's innate one).
 
 - **Wide-scale sadistic fire magic** — fireballs and pillars of flame cast with laughing abandon. Less accurate/fast than the lightning berserker; prefers burning/exploding to precision.
 - **Better in mass army combat, worse as anti-air.** Famous war mage in [[Occidens]] — the second piece of concrete content for a previously-empty successor state (after Faustina's birth state).
@@ -74,9 +74,9 @@ Second figure, same discipline — the school's **default case** (contrast with 
 - **[[Constantine Aurelian]]'s counter:** a **water bubble over the torso** — leave the field or drown.
 - Earth magic also **stabilizes footing** and **blocks Platonic mud/quicksand**.
 
-## The earth succubus — Tullia's daughter (name OPEN, 2026-09-19)
+## The earth succubus — Tullia's daughter, Hippodamia (name locked — 2026-09-19)
 
-- **Centauress. Person. Name OPEN — do not invent.** She is Tullia's daughter.
+- **Centauress. Person. Personal name locked — 2026-09-19: Hippodamia** ([[Codex/Characters/Hippodamia|sheet]]). She is Tullia's daughter.
 - **Conception (one paragraph, off-stage, never staged):** Tullia used a centauress slave once, did not like it, never again. Not the horse yard. Not yard-as-bedroom.
 - **Childhood:** Tullia **physically abused** her, **not sexually**. That is why this branch is masochism-fueled. **Do not stage the abuse.**
 - **Learned witchery by watching Tullia.**

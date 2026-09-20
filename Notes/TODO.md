@@ -32,7 +32,7 @@ tags:
 
 ## Flag for Lincoln (2026-09-18, Cycle 3)
 
-- ~~Amazon consort-succubus vs the "about twelve" count~~ **RULED — 2026-09-19 (Cycle 4):** the "about twelve" succubi count is **not a hard number, just an order-of-magnitude sense** of Tullia's franchise; the Amazon consort, the [[Amazon Pirate Queen]], and the [[Platonic Mage-Witches|lightning berserker / fire witch]] sit outside it and need no headcount reconciliation.
+- ~~Amazon consort-succubus vs the "about twelve" count~~ **RULED — 2026-09-19 (Cycle 4):** the "about twelve" succubi count is **not a hard number, just an order-of-magnitude sense** of Tullia's franchise; the Amazon consort, the [[Thalestris]], and the [[Platonic Mage-Witches|lightning berserker / fire witch]] sit outside it and need no headcount reconciliation.
 
 ## Priority Legend
 
@@ -56,7 +56,7 @@ Do not invent these. Ask the user.
 | [[Ruth the Maid\\|Ruth]]                | **Locked**                   | Ruth. Full background, appearance, and early medevac/“Heaven” sequence locked.               |
 | [[Naevius]]                    | **Locked — Naevius (2026-09-19)** | Court Spymaster's personal name: **Naevius**. Title stays Court Spymaster. Appearance, deeper loyalties, and court faction still open. Validation-compulsion and Dominicus threat locked. |
 | [[Admiral Elias Brandt\\|Elias Brandt]] | **Locked**                   | Elias Brandt. Commands *Astrassil*. Personality/background now fleshed (widower, shipgirl origin, Tamamo arc); **appearance still thin**. |
-| [[Keuko Amundsen]]                    | **Locked — Keuko Amundsen (2026-09-19)** | Runabout (*Yumebari*) captain (industrial / systems); not an admiral of a second pioneer ship. Second Pioneer Admiral is a redirect only. Personality/appearance still thin. |
+| [[Keiko Amundsen]]                    | **Locked — Keiko Amundsen (2026-09-19; romanization amended, female)** | Runabout (*Yumebari*) captain (industrial / systems); not an admiral of a second pioneer ship. Second Pioneer Admiral is a redirect only. Personality/appearance still thin. |
 | [[Jīnshū\\|Jīnshū]]                | **Locked**                   | Jīnshū (金淑). Mimir calls her Chang’e.                                                        |
 | [[Mimir]]                              | **Locked — Mimir**           | Living-mine dwarf visual locked; name locked (Mimir).                                        |
 | [[Brünnhild]]                          | **Locked — Brünnhild**       | Bismarck archetype locked; name locked (Brünnhild). Repair bots NOT arachne-girl triplets (visual locked 2026-09-19); no bot names — bots do not speak. |
@@ -308,6 +308,6 @@ Vault head after the morning lock commits plus this hygiene file: see latest `ma
 - Endgame sync page: [[Endgame Locks]]
 - Gregorius already existed from 2026-09-10; marked closed here
 
-**Still open on purpose:** Willow first-kill fork (house default). ~~snow-elf princess name~~ **Locked — 2026-09-19: Isolde** (glacier knight **Ansgar**). ~~first-sculpture name~~ **Locked — 2026-09-19: Ionas.** ~~tutor names~~ **Locked — 2026-09-19: Heliodorus / Quintus.** ~~Court Spymaster name~~ **Locked — 2026-09-19: Naevius.** ~~runabout captain name~~ **Locked — 2026-09-19: Keuko Amundsen.**
+**Still open on purpose:** Willow first-kill fork (house default). ~~snow-elf princess name~~ **Locked — 2026-09-19: Isolde** (glacier knight **Ansgar**). ~~first-sculpture name~~ **Locked — 2026-09-19: Ionas.** ~~tutor names~~ **Locked — 2026-09-19: Heliodorus / Quintus.** ~~Court Spymaster name~~ **Locked — 2026-09-19: Naevius.** ~~runabout captain name~~ **Locked — 2026-09-19: Keiko Amundsen** (romanization amended; female).
 
 Related: [[README]]

@@ -44,7 +44,7 @@ Open personal names are **not** listed here. See [[Appendix A]] and [[TODO]].
 | Maid / Wet nurse | Ruth | [[Ruth the Maid]] |
 | Court Spymaster | Naevius (locked — 2026-09-19) | [[Naevius]] |
 | First Pioneer Admiral | Elias Brandt (*Astrassil*) | [[Admiral Elias Brandt]] |
-| Second Pioneer Admiral | Keuko Amundsen (locked — 2026-09-19) | [[Keuko Amundsen]] |
+| Second Pioneer Admiral | Keuko Amundsen (locked — 2026-09-19) | [[Keiko Amundsen]] |
 | Confucian Industrial AI | Jīnshū (金淑) | [[Jīnshū]] |
 | Mimir | Living-mine dwarf (locked: Mimir) | [[Mimir]] |
 | Brünnhild | Bismarck archetype (locked: Brünnhild) | [[Brünnhild]] |
@@ -70,4 +70,12 @@ Open personal names are **not** listed here. See [[Appendix A]] and [[TODO]].
 | The inhabited world where the novel takes place | Terra | [[Aphrodite]] § Naming |
 | The colony's Venus-analog volatiles/propellant world | Aphrodite | [[Aphrodite]] |
 
+
+| Amazon pirate queen | Thalestris (locked — 2026-09-19) | [[Thalestris]] |
+| Primitivist queen consort | Otrera (locked — 2026-09-19) | [[Otrera]] |
+| Lightning berserker succubus (Severiana) | Fulvia (locked — 2026-09-19) | [[Fulvia]] |
+| Fire witch (Occidens) | Vestia (locked — 2026-09-19) | [[Vestia]] |
+| Earth succubus (Tullia's daughter) | Hippodamia (locked — 2026-09-19) | [[Hippodamia]] |
+| Catgirl first mate | Tsubaki (locked — 2026-09-19) | [[Tsubaki]] |
+| Crew lamia | Glyke (locked — 2026-09-19) | [[Glyke]] |
 Related: [[World Bible]] · [[AI Roster]] · [[Successor States]] · [[Appendix A]]

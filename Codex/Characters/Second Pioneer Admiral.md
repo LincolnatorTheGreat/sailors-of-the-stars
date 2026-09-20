@@ -14,4 +14,4 @@ tags:
 
 # Second Pioneer Admiral
 
-Canonical note: [[Keuko Amundsen]]
+Canonical note: [[Keiko Amundsen]]

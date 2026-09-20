@@ -19,7 +19,7 @@ tags:
 
 Witchcraft, hedge witchery, and succubus franchises — same fuel (destroyed pregnancy), different scale. Includes old hags, Tullia's coven franchise, and the hippie-nymph circles. Full rules: [[Magic Systems]] §8.
 
-**Gate (clarified — 2026-09-19):** casting requires **arousal/orgasm** on the graduated scale; sadism→offense and masochism→defense are the **usual** couplings, **not the only legal fuel** — **conquest-and-seduction arousal is a legal third fuel** (e.g. the [[Amazon Pirate Queen]]). Does not require sadism. See [[Magic Systems]] §8.1.
+**Gate (clarified — 2026-09-19):** casting requires **arousal/orgasm** on the graduated scale; sadism→offense and masochism→defense are the **usual** couplings, **not the only legal fuel** — **conquest-and-seduction arousal is a legal third fuel** (e.g. the [[Thalestris]]). Does not require sadism. See [[Magic Systems]] §8.1.
 
 ## Related
 - [[Magic Systems]] · [[World Bible]] · [[Authorial intent]]

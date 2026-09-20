@@ -1,0 +1,160 @@
+---
+type: character
+title: Thalestris
+created: 2026-09-19
+modified: 2026-09-19
+tags:
+  - sailors-of-the-stars/Character
+  - sailors-of-the-stars/Faction/Amazons
+---
+
+# Thalestris (locked — 2026-09-19)
+
+**Personal name locked — 2026-09-19: Thalestris.** Title "pirate queen" remains the office; dialogue and later citations use Thalestris. *(Supersedes "Name: OPEN — do not invent".)* ~~# Amazon Pirate Queen~~
+
+**Status:** Daughter of an Amazon tribal; pirate queen of a hidden island base off [[Oriens]]'s coast. Succubus (grafted by [[Kyouka]]). Recurring antagonist-turned-ally to [[Saxton Hale]] and the colonists. Explicitly **not** a genocidal villain.
+
+## Position on the spectrum
+
+Distinct from the first (primitivist) Amazon queen consort — that queen rejects all civilization's trappings as weakness ("reject modernity, return to monke"). The pirate queen sits at a **third point** on the spectrum between [[Tullia]]'s pure-seduction court and the primitivist queen's pure-raiding barbarism:
+
+- Still loves civilization's comforts; still a raider at heart; but has a **genuine taste for seduction** — she wants captives to **decide to want HER**, not conquest by force.
+- **Pirate-code honor:** surrenders are exchanged for booty (or dick).
+- **Explicit moral positioning, a hard line not a preference:** pirate, killer, raider — but **NOT a rapist**, and can be bought to help heroes for the right price.
+- Genuinely charming; meant as a **fan-favorite antagonist**.
+
+## Platonic magic, witchery, and fuel (2026-09-19)
+
+- **Water is her primary Platonic specialty** — she is a **skilled mage**, with witchery as an **amplifier**. Also has **wind, fire, lightning**. **No earth, no stone armor.**
+- **Both power AND control** (rare among the [[Platonic Mage-Witches]] hybrids, who tend to trade power for control or lean on pre-loaded implements).
+- **Offense fuel = conquest-and-seduction,** NOT sadism ([[Magic Systems]] §8.1 — the legal third fuel). Swashbuckling seductive pirate queen.
+- **Her Amazon masochism** is **defense/endurance** flavor: likes taking hits and the pain of strength/athletic training. **Do not merge her with the [[Platonic Mage-Witches|Severiana lightning berserker]].**
+- **Lightning sexual touch that AVOIDS pain receptors** — the **inverse** of Severiana's berserker (which preserves nerves so pain never ends). A precision-pleasure touch, same element, opposite intent.
+- **She still has the cock-hide.** She is NOT the ritual-shadow researcher — **that is the catgirl first mate [[Tsubaki]]** (name locked — 2026-09-19).
+
+## Origin
+
+Daughter of an Amazon tribal, captured as a slave by [[Oriens]] on a punitive raid (a third successor state now getting concrete content), sold as a bed-slave to a **"sellsail" captain** (the origin of her seamanship), eventually captured by a pirate king. She seduced his crew and him, betrayed him, took his ship, made him her bedslave.
+
+- Being genuinely **tribal-born** (not an outsider) is why other tribes give her real tribute despite her civilized tastes.
+- **Crew:** built partly from her own loins and partly from recruited women turned into Amazon witches.
+- **Reproduction — corrected (locked — 2026-09-20):** she does **NOT** sacrifice children. ~~The previously-logged "keeps ~1 in 3 of her own pregnancies to term, aborts the rest for fuel" is reframed entirely as mundane fertility medicine:~~ the **catgirl first mate's herblore/alchemy expertise** produces **fertility potions that induce multiple pregnancies (usually triplets), with all but one reduced** — same basic statistic, completely different (non-predatory) moral content. Consistent with Cycle 8's reframing of her as a skilled Platonic mage using witchery only as an amplifier.
+- **Shipyard:** actively recruits shipwrights; real shipyard infrastructure on her hidden island off Oriens's coast.
+
+## Her graft
+
+Later and separately, she **captured Kyouka's ship** while Kyouka was traveling on a charter from Tullia for an unrelated witch-empress installation scheme (confirms Tullia runs several such plots in parallel). She herself seduced Kyouka — a genuine rarity, since Kyouka is the expert seductress in nearly every other relationship; hence **delight, not anger, at being captured**.
+
+- **The graft:** Kyouka performed it using the already-enslaved former pirate king as donor, in exchange for **standing free passage on the pirate queen's ships** — Kyouka now travels free on any Amazon pirate ship, toll paid in sex with the crew.
+- *(Succubus headcount note — locked — 2026-09-19: the "about twelve total" count is an order-of-magnitude sense, not a hard number; no headcount reconciliation needed for her, the consort, the lightning berserker, or the fire witch.)*
+
+## Learning shadow magic — the catgirl first mate
+
+Her path to Kyouka's shadow-magic cock-concealment trick ran through a captive first: a **catgirl ninja** (fits the established cat-person ninja tradition) she seduced, who became her first mate and taught her foundational shadow-ninja magic — a believable skill dependency (Kyouka's trick is a specialized application, not a beginner spell), and the concrete proof of her "captives choose me" signature. *(First mate's name locked — 2026-09-19: [[Tsubaki]].)*
+
+**Her backstory (locked — 2026-09-19):** she has **one eye**, removed by an abusive previous master for a disproportionate "failure" (she was asleep, off-duty, when the pirate queen's ship approached). The pirate queen **healed the wound with masochism-branch witchery as part of seducing her** — the clearest example yet of the "wants captives to choose her" signature. **Nuanced characterization:** the first mate was already a masochist who genuinely enjoyed her former master's whippings (why she stayed so long) — but the eye removal, a permanent non-consensual mutilation, **crossed a line her masochism never covered**. She eagerly becomes a masochism witch afterward — a second plausible recruitment pathway for the subtype (pre-existing disposition + formal introduction by an established witch). *(Echo: she learns the masochist-healing mechanic from her captain, who learned it by birthright — see [[Amazons]] § All Amazons are masochism witches.)*
+
+## Crew and the lamia (2026-09-19)
+
+- **Fire-witch saves:** she is water-primary, so she has **water-saves vs the fire witch on several other nights** — do **NOT** put those saves in the fire-witch intro flashback (the first ground-launched Ram's Horn anti-ship kill; [[Platonic Mage-Witches]] § Narrative technique note).
+- **Crew lamia ([[Glyke]]):** her most dangerous boarder, and her answer to Saxton's Astartes strength + Australium pan — she **wraps**; once coiled the pan cannot drop her before the coil finishes. See [[Glyke]].
+
+## Tullia relationship
+
+**Standing arrangement (locked — 2026-09-19):** Tullia's spies feed intelligence on lucrative raid targets; in exchange she raids ships that interfere with Tullia's rivals and spares ships critical to Tullia's own operations; Tullia supplies port fences for stolen goods. Same deniable-violence-for-political-ends pattern as the Faustina/coastal-raid collusion.
+
+Tullia has a similar but **GRUDGING** arrangement with the primitivist queen (smooth for the civilization-comfortable pirate queen, tolerated out of necessity by the queen who rejects civilization on principle).
+
+## Tonal grounding
+
+Capture by her crews is a sailor's fantasy, but the reality is more mercantile and darker — **most captured sailors' fantasies end when they're sold as ordinary slaves the moment the ship reaches port**.
+
+## Institutional reform and the tribute structure (locked — 2026-09-19)
+
+- **The "no raping, only seduction" rule is an actual imposed crew-wide policy** — most tributaries follow it, mostly. Gives her institutional-reform arc concrete substance.
+- **Enforced through economic leverage** (shipyard/facility/fencing access), not fear — consistent with her engineer/infrastructure-builder character.
+- **Correction (locked — 2026-09-19):** the wild/primitivist Amazon tribes do **NOT** pay her tribute, and her pirate crews do **NOT** pay the primitivist queen tribute — **two entirely separate, non-overlapping networks, not one shared hierarchy.** (Her crew's Amazon-witch members are recruited individuals, not a tributary tribe.)
+
+## Saxton relationship (locked — 2026-09-19)
+
+Becomes a **recurring villain** for Saxton. He goes on a naval exploration arc largely to **escape the barbarian Amazons' amorous intentions**, which puts him in her sights instead — she wants him for his dick **AND** (matching his already-locked Book II role training Constantine's first wingship cadre) as the **wingship designer**, on her side — another instance of the session's "stolen lessons" theme (poaching the engineer himself, not just his ideas). She captures and tries to seduce him repeatedly.
+
+- **Genuinely raises the stakes beyond his other pursuers:** Saxton likes her **MORE** than Kyouka (her playful tomboy personality matches his own — a real fidelity test, not a safe comic non-starter). She wants **genuine seduction, not force**, because she wants his **willing loyalty as a defector**, not just his body. A third axis of attraction beyond personality and physical type: she's drawn to him as a **fellow engineer** — she thinks like one herself, relentlessly trains her crew, runs experimental shipyard designs.
+- **Shared performance:** they come to mutually enjoy their cat-and-mouse game, playing up "seductive villainess" vs. "dashing hero resisting her wiles" — fits his established deliberate-cartoon-hero persona.
+- **The rescue cadence:** she can never hold him long before flying cavalry (usually including his tanuki girlfriend, who **despises** her) rescues him; she finds the girlfriend adorable and **roots for the couple** even while pursuing him — the generous-rather-than-spiteful detail that earns her fan-favorite status.
+- **The Nemo-homage organ:** first on-page use — Saxton is secretly giddy the first time he's brought bound to her organ room, carried in to a dramatic villainous piece. They share a peaceful lunch after he gives his word he'll be retied peacefully after — both characters' honor codes (his gentlemanly, her pirate-code) working together in one scene.
+- **Three pursuers, three distinct tones (locked — 2026-09-19):** horror-tinged comedy ([[Kyouka]]), earnest romance (the tanuki girlfriend), swashbuckling mutual-respect adventure-pastiche (the pirate queen).
+- **Heart-to-heart with the tanuki girlfriend (locked — 2026-09-19):** in the post-invasion period (girlfriend joins every mission "to keep that hussy off of him"), the queen has a genuine heart-to-heart with her: admits she's mostly seducing Saxton **for love of the game at this point**, wants the two of them to **marry**, and offers to be **godmother**. She recognizes her dynamic with Saxton as a dramatic version of [[Inari Tamamo]]/[[Admiral Elias Brandt|Brandt]]'s romance — she'd be **disappointed in him if he ever caved**, has accepted she'll never have him, but still finds him wonderfully fun to tease. The girlfriend still despises her. See [[Saxton Hale]] § Post-invasion — lizardman continent.
+
+## The final capture of Saxton — where she lets him go (locked — 2026-09-19)
+
+**This is the dramatized test of her resolution, not a restatement of it.** Sequence:
+
+- **The trap actually works:** his tracking implant **cannot broadcast through the ocean surface once he's on her submarine** — grounded reason: real radio attenuates heavily underwater — so no rescue is possible.
+- **She seriously considers catching him for real** — then realizes she **values their ongoing cat-and-mouse game and his happiness with his girlfriend more than actually having him**.
+- She still takes him on a **romantic seafloor cruise** (candlelit dinner, fine wine, opulent dining hall) as **pure mutually-enjoyed theater**.
+- **The unifier:** this is the exact scene where they **spot the undead army marching on the seafloor, palace-chariots and all** — unifying the "first to sound the alarm" and "becomes an invaluable ally" beats ([[Thalestris#Structural payoff and the nuclear arc|§ Structural payoff]]) into one dramatized moment. **This is her turn from charismatic rival to ally proper.** See [[Book II]] § Naval lead-in.
+
+## The druid she sold (locked — 2026-09-19)
+
+- She reveals she once **sold a captured druid — the banked [[The Educated Slave — Viewpoint Character|Educated Slave]] — to the lizardmen**, asking for payment in **cultural information rather than gold**, out of curiosity.
+- **She is the one who unknowingly seeded the resistance network** that later helps defeat her own buyers.
+- **Flag:** this connection must travel with the Educated Slave material whenever it's promoted off the banked list (see [[The Educated Slave — Viewpoint Character]] § Pirate-queen origin connection).
+
+## The submarine (locked — 2026-09-19)
+
+**Naval stealth magic** (established, extended): advanced shadow magic + witchery ritual circles hide entire ships from inside; the first mate's cat-person night vision enables night raiding; a **SEP field plus shadow/witchery glamor largely defeats the colonists' orbital ISR advantage at first** — a genuine capability gap (not colonial self-restraint), giving her fleet a credible reason to survive contact with overwhelming colonial tech.
+
+**Genesis:** she buys [[20,000 Leagues Under the Sea]] and gets the idea to convert her island's previously-useless underwater harbor into a **submarine base** — a genuine threat to the established tier of local ironclads/steamships (not parity with the colonists' own top-tier systems). A fourth "stolen lessons" instance, widened from technical manuals to fiction. **Idea and capability kept separate:** she separately has to intercept a cargo shipment of machine tools and a small library of machinist's handbooks before her crew can build it.
+
+**Attack method:** short-range shadow teleportation (extends the established shadow-step tradition) inserts raiding crews directly onto a target ship from below, bypassing the hull. Group-teleport is achieved via a **combined witchery/shadow-magic ritual circle built into the sub** (an engineered apparatus, not a personal-ability extension — parallels the ship-hiding ritual approach). Later escalation: **shadow-teleported barrels of black powder with lit fuses** placed directly against the enemy hull — a proto-torpedo effect using existing magic + period-appropriate black powder, correctly scoped below what self-propelled torpedo tech would require.
+
+**Solves a real pre-existing tactical constraint:** the teleport ritual previously needed a slow lock-on, worked only at night against unalert targets, and required sailing suspiciously close alongside the target (exposure risk) — the sub removes that exposure by shadowing from below. The whole submarine pursuit is a solution to a known operational bottleneck, not just a neat idea.
+
+**Teleport-ritual mechanics — sensible asymmetry (locked — 2026-09-20):**
+- The **slow lock-on delay applies only to projecting an OUTBOUND teleport.** **Returning is fast** — just needs range, triggered by **breaking a carried charm** that pulls the returner and whatever they are carrying back to the ship.
+- **Two mutually-consenting circle-equipped ships can lock onto each other more easily than a hostile target** (ease-of-use only, not a real range increase) — enables at-sea crew/cargo exchange without lashing together.
+- **The return-teleport's range cap stays close to the projection range** so it is not an overpowered escape valve.
+- **The ritual circle is standard equipment even on ordinary pirate ships** (man-overboard rescue; extracting boarders with loot from a still-resisting target) — grounds the magic in everyday piracy logistics.
+- **On-theme detail:** a boarder can **hug an appealing target and trigger the return to escape with them mid-raid**.
+
+**Ship-tracking:** operatives plant small **witchery-charged tracking charms** in a target ship's hull during routine port loading/unloading (often with Tullia's help) — gives the standing Tullia intelligence arrangement a concrete operational mechanism.
+
+**Weapons:** adopts black powder weapons and modern sail plans the moment books reach her — the iconic **bandolier of muzzle-loading pistols**. Rifled, firing minie balls for accuracy, but still **flintlock-ignition** (asymmetric/piecemeal tech diffusion, consistent with the setting's established pattern). She avoids percussion-cap/primer manufacture **deliberately** — a real hazard, and she won't hand her slave workforce access to explosives-production knowledge (revolt risk); also genuinely more mechanically/mystically minded than chemistry-minded. Seals the frizzen and barrel wad in wax to waterproof the pistols — small, practical engineering detail.
+
+**Powerplant:** the cargo ship she intercepted for tools/handbooks was ALSO carrying a **working PDE/Tesla-turbine unit as its own main powerplant** — a proper ship-scale naval engine (same family as Sasha's trucks and the drone zeppelins), which she extracts and repurposes — a better mechanical fit than a smaller vehicle-scale unit, and another "stolen lessons" instance.
+
+- **Lead-acid batteries** for silent sprint propulsion and an **air compressor**.
+- **LOx oxidizer** produced on-board by a deliberately crude, inefficient expansion-cooling air-liquefaction plant — good enough to slowly recharge stores, not efficient, exactly the "make it work" solution a talented engineer without full cryogenic infrastructure would build.
+- **Fuel** from natural **tar-pit petroleum seepage** on her island, refined by basic fractional distillation — full logistical self-sufficiency.
+- **Snorkels** for most routine cruising (runs the PDE on atmospheric air, reserving the crude LOx system for when true submersion is needed — resolves what would otherwise be an efficiency gap, matches real diesel-electric submarine practice); hides the snorkel mast from radar with **shadow magic specifically** (a well-scoped, cheap application, addressing a real historical submarine vulnerability). Underwater navigation uses the same combined magic toolkit for remote exterior viewing without a porthole.
+
+**Major infrastructure escalation (locked — 2026-09-20):**
+- The **catgirl first mate builds a fixed teleport circle in an underground coastal resistance base** for the submarine's transfers.
+- The lizardman continent has an **inner sea connected to the ocean by a wide, deep river**; the **lizardman capital sits on a water-surrounded island in a lake**, deliberately modeled on **Tenochtitlan** — payoff of the already-locked Mesoamerican cultural framing.
+- **Late in the war**, once the resistance is established, a **second circle goes into a base under the capital itself**, and the pirate queen builds a **chain of bathysphere teleport-relay stations along the riverbed to open ocean** — each hop under a mile, with the bathyspheres physically crawling significant distances between hops via a **two-anchor-point winching system** (keeps the system properly scoped, not an unlimited magic pipeline). **She needs colonial diving gear to install these.**
+- **Flag, strong connection worth keeping in mind (locked — 2026-09-20):** this reads as close to **ideal infrastructure for the eventual extraction of Marcus "the chair" and the Educated Slave character** from II'red'uss's household, **if that household sits at or near the capital**. See [[Endgame Locks]] § Chair tracking and [[The Educated Slave — Viewpoint Character]].
+- **Colonial mining/tunnel-boring hardware (UUGVs)** also expands the resistance base itself, giving it **active sabotage capability** (collapsing important buildings) and broader tunnel access to the city — a natural late-war escalation.
+
+**The organ:** a slave who was an organist helped her build and learn to play a full organ aboard the sub — "just like Captain Nemo," deepening her Verne inspiration from purely functional into genuinely aesthetic/emotional.
+
+## The water-kraken combat form (locked — 2026-09-20)
+
+- **Once she has the diving gear, her water shield is far more than passive:** a **25-foot sphere of water she actively shapes and controls**, usually into a **kraken form with her inside** — breaking the surface occasionally for air (the rebreather is backup, not the sole solution).
+- **An active combat construct:** water tentacles, pressurized cutting jets, crushing pressure, and precisely aimed harpoons.
+- **The concrete demonstration of Cycle 8's "has both power AND control" exception** (most hybrid mages must choose one — [[Platonic Mage-Witches]]).
+- **[[K'Har'Inn]] hates fighting her:** caught inside the sphere, he is fighting for his life against a genuinely lethal, multi-front environment, not merely inconvenienced. See [[K'Har'Inn]] § The crew lamia and the denied glory.
+
+## Structural payoff and the nuclear arc (locked — 2026-09-19)
+
+**The lizardman alarm:** she and Saxton become the first to sound the alarm on the lizardman invasion, having spotted an army of zombies walking across the seafloor — made possible specifically by the sub's **remote underwater viewing**. This turns the subplot load-bearing for the main endgame plot: this relationship is how the war's opening moment gets discovered at all. She becomes an invaluable ally afterward — her invisible, teleport-capable submarine is used for **inserting/recovering special-operations teams on the lizardman coastline**. Every piece of submarine capability built gets a concrete strategic payoff here.
+
+**The nuclear offer and her independent reactor:** after becoming an ally, the colonists offer (and she accepts) a **nuclear powerplant** — deliberately **low-enriched fuel** requiring an 18-month return for resupply, since no one else has enrichment capacity (a real-world-consistent nonproliferation leverage strategy). She has her first mate steal a nuclear physics textbook and independently reverse-engineers a **DIFFERENT reactor** — graphite-moderated, **natural-uranium**-fueled (uranium extracted from seawater) — removing her dependence on colonial fuel resupply entirely.
+
+**Characterization, resolved:** explicitly NOT a genocidal villain like several other antagonists. She is quietly **terrified** of the plutonium-production capability she now theoretically has, doesn't want to develop or use it as a weapon, but believes she needs a **nuclear deterrent** to preserve her island's independence once the total war against the lizardmen ends and wartime-ally status no longer protects her — driven by a concrete, already-established pressure: her island's secrecy is now obsolete once the colonists' orbital ISR is fully operational. A **reluctant-deterrent posture, not ambition**, keeping her a morally grey rival, not a villain.
+
+**The reform and the coup fear:** this drives her to reform and rebrand her raiding band into an organization with a genuine moral core — her own scruples aren't enough once nuclear stewardship is involved. Primarily, though, this is about the acute risk of a **violent coup**: running "a literal den of pirates," she fears being backstabbed and usurped by an ambitious rival within her own crew — sharp dramatic irony, since she herself became queen by seducing, betraying, and deposing the previous pirate king. She isn't worried about an abstract successor; she's worried about **someone running the exact playbook she wrote**. The institutional-reform angle is the slower-burning version of the same fear; the coup risk is the sharper, more immediate one.
+
+## Related
+
+- [[Amazons]] · [[Kyouka]] · [[Saxton Hale]] · [[Tullia]] · [[Oriens]] · [[Occidens]] · [[Severiana]] · [[Book II]] · [[Magic Systems]] §8 · [[20,000 Leagues Under the Sea]]
