@@ -42,21 +42,22 @@ Saxton Hale's love interest. **Personal name locked — 2026-09-19: Hayate.** Da
 
 ## Training Constantine (locked — 2026-09-18)
 
-- She collaborates with **[[Daisy]]** to train **[[Constantine Aurelian]]** in reading body language and discerning lies, drawing delighted inspiration from the TF2 Spy.
-- **Mechanic:** Daisy uses a voice changer plus AR overlay to disguise herself as another away-team/local character while safe and in private; Constantine must discern the real person without removing his glasses.
-- Anchoring to Lucius's manor: where Saxton habitually visits, and where Constantine is in sanctuary for most of Book I.
+- She collaborates with **[[Daisy]]** (Constantine's AR agent, already locked as extremely observant of body language and the standing counter to Narcissah) to train **[[Constantine Aurelian]]** in reading body language and discerning lies, drawing delighted inspiration from the TF2 Spy (extends the existing TF2 motif — same source as the impersonation joke).
+- **Mechanic:** Daisy uses a voice changer plus AR overlay (extension of her already-locked capabilities) to disguise herself as another away-team/local character while safe and in private; Constantine must discern the real person without removing his glasses. Fits his "Worth"/deception-vulnerability arc.
+- Anchoring to Lucius's manor: where Saxton habitually visits, and where Constantine is in sanctuary for most of Book I — resolves why she has standing access.
 
 ## Post-invasion — lizardman continent (locked — 2026-09-19)
 
-- **Joins every mission** "to keep that hussy off of him."
-- **Earns her own wyvern, provisionally named Sunwing** (golden-scaled), guided by Saxton through the pursuit-taming method. Sunwing and [[Cloudrunner]] become a **mating pair**.
-- **[[K'Har'Inn]]** tries to capture Sunwing to make it undead.
-- **[[Thalestris]] heart-to-heart:** the queen wants them to marry and offers to be godmother. Hayate still despises her in that scene; warmth later is fond exasperation, not trust.
-- Prime ongoing resistance liaison with Saxton.
-- Wyvern-liberation heists: Australium butterfly knife for stealth kills on guards; humiliating non-lethal traps for named leadership.
+- **Joins every mission** "to keep that hussy off of him" — jealousy plus her ninja combat training make her an active participant, not a stay-behind love interest.
+- **Earns her own wyvern, provisionally named Sunwing** (golden-scaled; a thematic color echo of the sun-beasts, not the same animal), guided by Saxton through the **pursuit-taming method** (see [[Saxton Hale]] § Wyvern pack instincts and taming). A genuine growth arc: the method demands **patience — the trait she's weakest in**. Sunwing and [[Cloudrunner]] become a **mating pair** (deliberate Toothless/Light Fury homage, continuing the already-planted comparison), mirroring her and Saxton.
+- **Enemy interest in Sunwing:** [[K'Har'Inn]] tries to capture Sunwing specifically (he plans to simply make it undead rather than earn its loyalty), which puts a real personal stake on the wyvern-taming arc — the same wyvern she is earning is the one K'Har'Inn wants to turn into a puppet. See [[K'Har'Inn]] § Saxton, the rival.
+- **Pirate queen heart-to-heart (locked — 2026-09-19):** [[Thalestris]] admits she's mostly seducing Saxton for love of the game at this point, wants the two of them to **marry**, and offers to be **godmother**. She recognizes her dynamic with Saxton as a dramatic version of [[Inari Tamamo]]/[[Admiral Elias Brandt|Brandt]]'s romance — she'd be disappointed in him if he ever caved, has accepted she'll never have him, but still finds him wonderfully fun to tease. Hayate still **despises** her at that moment. See [[Thalestris]] § Post-invasion.
+- **Arc completion (locked — 2026-09-19):** the heart-to-heart **completes her arc from hostility toward the queen into presumable real warmth** — the despising softens into something closer to fond exasperation, without ever becoming trust.
+- **Prime ongoing resistance liaison (locked — 2026-09-19):** she and Saxton are the ongoing operational contact with the lizardman resistance — distinct from the banked [[The Educated Slave — Viewpoint Character|Educated Slave]] material (the origin spark).
+- **Wyvern-liberation heists (locked — 2026-09-20):** joins later, fitting her ninja stealth/maneuverability. Uses **her Australium butterfly knife** (the declaration-gift knife — [[Saxton Hale]] § Relationships) for stealth kills on wyvern-knight guards — the knife as both romantic symbol and signature weapon. Also booby-traps **order-head offices** with a chair-triggered stink-bomb/barbed-wire combination — non-lethal, humiliating, reserved specifically for **named leadership**, a deliberate tonal split from the lethal stealth-combat used on rank-and-file guards. See [[Saxton Hale]] § The heist toolkit.
 
-## Development note (not a locked beat)
+## Development note (not a locked beat — flag for the director)
 
-Elevate her to recurring importance comparable to Haruka's studies with Marcus — independent narrative function, not only "Saxton's girlfriend." Body-language training is the start.
+Author's explicit goal: elevate her to a character of **similar recurring importance to Haruka's studies with Marcus**. To fully land that comparison she needs a **sustained independent narrative function of her own** (the way Haruka's is magic-mechanism/diplomacy), not just "Saxton's girlfriend" — the body-language training thread is a start; keep building on it.
 
 Related: [[Saxton Hale]] · [[Shizune]] · [[Inari Haruka]] · [[Inari Tamamo]] · [[Daisy]] · [[Thalestris]]
