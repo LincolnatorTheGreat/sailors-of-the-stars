@@ -3,7 +3,7 @@ type: character
 name: Cloudrunner
 group: Animals
 created: 2026-09-16
-modified: 2026-09-16
+modified: 2026-09-20
 tags:
   - sailors-of-the-stars/Book/I
   - sailors-of-the-stars/Book/II
@@ -42,31 +42,33 @@ By Book II Cloudrunner is Saxton's **openly loyal, playful PET** — comic regis
 
 ## Sunwing (locked — 2026-09-19)
 
-- The tanuki girlfriend (name OPEN) earns her own wyvern — **provisionally named Sunwing**, golden-scaled (a thematic color echo of the lizardmen's sun-beasts, not the same animal).
+- [[Hayate]] earns her own wyvern — **provisionally named Sunwing**, golden-scaled (a thematic color echo of the lizardmen's sun-beasts, not the same animal).
 - Saxton guides her through the **pursuit-taming method** (see [[Saxton Hale]] § Wyvern pack instincts and taming).
 - Sunwing and Cloudrunner become a **mating pair** — a deliberate Toothless/Light Fury homage, continuing the already-planted comparison — mirroring the human couple.
 - [[K'Har'Inn]] wants Sunwing captured and turned undead rather than earned. See [[K'Har'Inn]] § Saxton, the rival.
 
 ## His mother (locked — 2026-09-19)
 
-- His mother is the [[Air Marshal]]'s mount — a muzzled, dominated wyvern with **no genuine bond** to her rider (the orders' domination method).
+- His mother is [[Orithya]]'s mount (colonial handle: Air Marshal) — a muzzled, dominated wyvern with **no genuine bond** to her rider (the orders' domination method).
 - **His escape was self-directed (locked — 2026-09-20):** he flew off as a young wyvern, then **worked a tree branch against his own muzzle buckle to open it himself** — a direct, literal payoff of his established exceptional intelligence. He has an **active origin for his own freedom**, not a passive rescue recipient.
-- **He was meant to be the [[Air Marshal]]'s own DAUGHTER's mount** before he escaped alone — the mother never got free and remains her mount. The daughter's fate is OPEN — do not invent details; keep the Marshal's motivation visible when drafted. Deepens the duel: the mother's maternal instinct toward her actual child sits alongside the Marshal's own disrupted plan for her daughter. Her drive is "trying to recover what she failed to give her own child," not just "wants a good mount."
-- **The climactic aerial duel ([[Book II]] § Manned fixed-wing aircraft and the wyvern-order air war):** mid-duel, **maternal instinct lets her betray her master to protect her child** — which is what actually defeats the Air Marshal. Domination fails under real pressure while Saxton/Cloudrunner's genuine bond holds. **Reframed (2026-09-20):** this is the son who got away finally confronting the mother who never could — likely for the first time since his escape. **His return, fighting on the opposing side, is plausibly what finally gives her the resolve to break from the Marshal too.**
+- **He was meant to be [[Orithya]]'s own DAUGHTER's mount** before he escaped alone — the mother never got free and remains her mount. The daughter's fate is OPEN — do not invent details; keep Orithya's motivation visible when drafted. Deepens the duel: the mother's maternal instinct toward her actual child sits alongside Orithya's own disrupted plan for her daughter. Her drive is "trying to recover what she failed to give her own child," not just "wants a good mount."
+- **The climactic aerial duel ([[Book II]] § Manned fixed-wing aircraft and the wyvern-order air war):** mid-duel, **maternal instinct lets her betray her master to protect her child** — which is what actually defeats Orithya. Domination fails under real pressure while Saxton/Cloudrunner's genuine bond holds. **Reframed (2026-09-20):** this is the son who got away finally confronting the mother who never could — likely for the first time since his escape. **His return, fighting on the opposing side, is plausibly what finally gives her the resolve to break from Orithya too.**
 - Saxton **unmuzzles her** afterward; she is released to **live wild and free, visited regularly** rather than re-captured — resolving the wyvern-taming theme: genuine loyalty and freedom aren't in conflict; only domination and freedom are.
 
 ## The duel — blind flight and the coercion mirror (locked — 2026-09-19)
 
 - [[Saxton Hale]] has **multispectral vision via his glasses** (sees through clouds and near-total darkness); Cloudrunner **implicitly trusts his guidance to fly blind**.
-- **Precise mirror on the Marshal's side:** she can sense wind currents well enough to track blind in principle, but her mount (Cloudrunner's own mother) often **refuses to trust her enough to do it** — her magic isn't the limiting factor, **the coercion is**. Every strain in the duel ([[Saxton Hale]] § The Air Marshal duel) foreshadows the mother's eventual betrayal.
+- **Precise mirror on Orithya's side:** she can sense wind currents well enough to track blind in principle, but her mount (Cloudrunner's own mother) often **refuses to trust her enough to do it** — her magic isn't the limiting factor, **the coercion is**. Every strain in the duel ([[Saxton Hale]] § The Air Marshal duel) foreshadows the mother's eventual betrayal.
 - **World-rule (locked — 2026-09-19):** normal wyvern night-flying is essentially impossible or extremely dangerous for ordinary riders/mounts. Saxton and Cloudrunner's safe night-operation is a genuine, rare exception — the mechanical reason the liberation capers were always plausible.
 
 ## Open
 
 - Exact beat placement of the trap within the Movement Two seasons.
 - How the riding partnership settles in later books (tone, gear, combat role).
+- Orithya's daughter's fate.
 
 ## Relationships
 
 - **[[Saxton Hale]]**: quarry → rival → rescuer → patient → mount. The game of cat and mouse continues until the trap beat flips it.
 - **Replacement assassin** ([[Naevius]] § The replacement): wounds Cloudrunner; dies later by the V-1 drone.
+- **[[Orithya]]**: rider of his mother; defeated when the mother breaks the muzzle-bond to protect him.
