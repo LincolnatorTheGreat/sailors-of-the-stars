@@ -3,7 +3,7 @@ type: research
 title: Name Roster
 researchType: worldbuilding
 created: 2026-09-12
-modified: 2026-09-19
+modified: 2026-09-20
 tags:
   - sailors-of-the-stars/Canon/Locked
   - sailors-of-the-stars/Canon/Open
@@ -79,4 +79,5 @@ Open personal names are **not** listed here. See [[Appendix A]] and [[TODO]].
 | Catgirl first mate | Tsubaki (locked — 2026-09-19) | [[Tsubaki]] |
 | Crew lamia | Glyke (locked — 2026-09-19) | [[Glyke]] |
 | Saxton's tanuki love interest (Shizune's daughter) | Hayate (locked — 2026-09-19) | [[Hayate]] |
+| Air Marshal (Scaevolana; wind succubus) | Orithya (locked — 2026-09-20) | [[Orithya]] |
 Related: [[World Bible]] · [[AI Roster]] · [[Successor States]] · [[Appendix A]]

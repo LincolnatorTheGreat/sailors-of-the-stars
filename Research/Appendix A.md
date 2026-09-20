@@ -14,7 +14,7 @@ tags:
 
 # Appendix A — Live Open-Names List
 
-**Single source of truth for what is still unnamed.** Hygiene pass 2026-09-20 after Cycles 10–12. [[Name Roster]] holds locked names; this page holds open ones; the working checklist is [[TODO]].
+**Single source of truth for what is still unnamed.** Hygiene pass 2026-09-20 after Cycles 10–13. [[Name Roster]] holds locked names; this page holds open ones; the working checklist is [[TODO]].
 
 **Rule:** if a role appears below, **do not invent a name for it.** Propose, get it locked, move the row to [[Name Roster]], delete it here.
 
@@ -30,7 +30,6 @@ tags:
 | Head nurse | Imperial Nursemaids |
 | Historical Empress (Caesar Aurelian's wife) | [[Caesar Aurelian]] |
 | Previous Christian empress | which empress OPEN |
-| Air Marshal | [[Saxton Hale]] § Air Marshal duel |
 | Lucius's first-ally local noble | [[Lucius Aurelian]] § First ally |
 | That noble's huntsman | [[Lucius Aurelian]] § First ally |
 | Assassin leader | [[Naevius]] § The two assassins |
@@ -49,6 +48,9 @@ tags:
 | Faustina's maid | unnamed |
 | Villager/patient POV | unnamed |
 | Mercenary POV | unnamed |
+| Faustina's mother | [[Faustina Aurelian]] / [[Tullia]] |
+| Remaining Kyouka-grafted succubi (~5–6 of ~12) | [[Kyouka]] · census 2026-09-20 |
+| Orithya's daughter | [[Orithya]] · fate OPEN |
 
 ## Named later on the page — do not invent now
 
@@ -84,6 +86,7 @@ tags:
 - Earth succubus — [[Hippodamia]]
 - Catgirl first mate — [[Tsubaki]]
 - Crew lamia — [[Glyke]]
+- Air Marshal — [[Orithya]] (locked — 2026-09-20)
 - Society public / inner — Imperial Nursemaids / Ladies of Our Martyr
 - Spaceplane — still [[Richter]]
 - Main pioneer ship *Astrassil*; system runabout *Yumebari*; main colony ship *Lucerna Davidis*
