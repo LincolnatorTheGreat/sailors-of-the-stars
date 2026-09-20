@@ -24,6 +24,7 @@ tags:
 ## Role (locked — 2026-09-19)
 
 - **Buying seduction-over-rape** (the queen's signature). Physically strongest on the crew; most dangerous boarder.
+- **Finishes K'Har'Inn (locked — 2026-09-20):** after his fight in the queen's water sphere incapacitates him, she usually finishes him — crushing his skeleton and swallowing his skull. This does not trap him (he abandons the swallowed skull and reconstitutes at his phylactery); what enrages him is the denied honorable death. See [[K'Har'Inn]] § The crew lamia and the denied glory.
 - **The queen's answer to Saxton's Astartes strength + Australium pan:** she **wraps**; once coiled, **the pan cannot drop her before the coil finishes** (see [[Saxton Hale]] § Relationships).
 - **Likes pain; Amazon heal** (Amazon masochism-flavor heal — [[Amazons]] § All Amazons are masochism witches).
 
@@ -44,6 +45,7 @@ tags:
   - Does **NOT** hunt people for food.
   - **Will swallow the dead** — calories and body disposal.
   - **Live swallow** = rare **execution** of a betrayer or hated enemy, when she or the queen is that angry. Not pantry.
+- **Ordinary diet (locked — 2026-09-20):** whole pigs and sheep, **constricted to death first** — ordinary anaconda-based physiology, unrelated to and distinct from the rare people-exceptions above.
 
 ## The coil vs the sub lock (locked — 2026-09-19)
 

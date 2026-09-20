@@ -37,6 +37,8 @@ By Book II Cloudrunner is Saxton's **openly loyal, playful PET** — comic regis
 
 - **Origin (locked — 2026-09-18):** the already-locked Book I "Saxton's Trap" injury — Saxton nurses him back to health after he's wounded defending Saxton from the killer. That, plus Saxton's secretly-succeeding pursuit (see [[Saxton Hale]] § Wyvern pack instincts and taming), is the bonding chain.
 - **Intelligence (resolved — 2026-09-18):** Toothless/Maximus-(Tangled)-tier intelligent — an animal smart enough to plan, and therefore more believable as one that recognizes and submits to a dominance challenge. Reinforces the pack-leader mechanic. *(Resolves the previously-open "intelligence" sub-item.)*
+- **Dismounted combat (locked — 2026-09-20):** he fights alongside Saxton even dismounted, covering his back and flanks — made meaningful by explicit contrast: **normal, coerced wyverns sit passively and resist orders once their rider dismounts**. In the stables he covers the door while Saxton strips muzzles.
+- **Head-mounted flamethrower (locked — 2026-09-20):** Sasha-supplied, triggered automatically past a certain mouth-opening angle — **not a natural wyvern trait**, completing the ongoing Toothless homage almost literally. See [[Saxton Hale]] § The heist toolkit.
 
 ## Sunwing (locked — 2026-09-19)
 
@@ -48,7 +50,9 @@ By Book II Cloudrunner is Saxton's **openly loyal, playful PET** — comic regis
 ## His mother (locked — 2026-09-19)
 
 - His mother is the [[Air Marshal]]'s mount — a muzzled, dominated wyvern with **no genuine bond** to her rider (the orders' domination method).
-- **The climactic aerial duel ([[Book II]] § Manned fixed-wing aircraft and the wyvern-order air war):** mid-duel, **maternal instinct lets her betray her master to protect her child** — which is what actually defeats the Air Marshal. Domination fails under real pressure while Saxton/Cloudrunner's genuine bond holds.
+- **His escape was self-directed (locked — 2026-09-20):** he flew off as a young wyvern, then **worked a tree branch against his own muzzle buckle to open it himself** — a direct, literal payoff of his established exceptional intelligence. He has an **active origin for his own freedom**, not a passive rescue recipient.
+- **He was meant to be the [[Air Marshal]]'s own DAUGHTER's mount** before he escaped alone — the mother never got free and remains her mount. The daughter's fate is OPEN — do not invent details; keep the Marshal's motivation visible when drafted. Deepens the duel: the mother's maternal instinct toward her actual child sits alongside the Marshal's own disrupted plan for her daughter. Her drive is "trying to recover what she failed to give her own child," not just "wants a good mount."
+- **The climactic aerial duel ([[Book II]] § Manned fixed-wing aircraft and the wyvern-order air war):** mid-duel, **maternal instinct lets her betray her master to protect her child** — which is what actually defeats the Air Marshal. Domination fails under real pressure while Saxton/Cloudrunner's genuine bond holds. **Reframed (2026-09-20):** this is the son who got away finally confronting the mother who never could — likely for the first time since his escape. **His return, fighting on the opposing side, is plausibly what finally gives her the resolve to break from the Marshal too.**
 - Saxton **unmuzzles her** afterward; she is released to **live wild and free, visited regularly** rather than re-captured — resolving the wyvern-taming theme: genuine loyalty and freedom aren't in conflict; only domination and freedom are.
 
 ## The duel — blind flight and the coercion mirror (locked — 2026-09-19)

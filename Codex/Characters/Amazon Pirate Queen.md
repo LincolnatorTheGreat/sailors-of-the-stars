@@ -37,7 +37,8 @@ Distinct from the first (primitivist) Amazon queen consort — that queen reject
 Daughter of an Amazon tribal, captured as a slave by [[Oriens]] on a punitive raid (a third successor state now getting concrete content), sold as a bed-slave to a **"sellsail" captain** (the origin of her seamanship), eventually captured by a pirate king. She seduced his crew and him, betrayed him, took his ship, made him her bedslave.
 
 - Being genuinely **tribal-born** (not an outsider) is why other tribes give her real tribute despite her civilized tastes.
-- **Crew:** built partly from her own loins (keeps ~1 in 3 of her own pregnancies to term, aborts the rest for fuel) and partly from recruited women turned into Amazon witches.
+- **Crew:** built partly from her own loins and partly from recruited women turned into Amazon witches.
+- **Reproduction — corrected (locked — 2026-09-20):** she does **NOT** sacrifice children. ~~The previously-logged "keeps ~1 in 3 of her own pregnancies to term, aborts the rest for fuel" is reframed entirely as mundane fertility medicine:~~ the **catgirl first mate's herblore/alchemy expertise** produces **fertility potions that induce multiple pregnancies (usually triplets), with all but one reduced** — same basic statistic, completely different (non-predatory) moral content. Consistent with Cycle 8's reframing of her as a skilled Platonic mage using witchery only as an amplifier.
 - **Shipyard:** actively recruits shipwrights; real shipyard infrastructure on her hidden island off Oriens's coast.
 
 ## Her graft
@@ -110,6 +111,13 @@ Becomes a **recurring villain** for Saxton. He goes on a naval exploration arc l
 
 **Solves a real pre-existing tactical constraint:** the teleport ritual previously needed a slow lock-on, worked only at night against unalert targets, and required sailing suspiciously close alongside the target (exposure risk) — the sub removes that exposure by shadowing from below. The whole submarine pursuit is a solution to a known operational bottleneck, not just a neat idea.
 
+**Teleport-ritual mechanics — sensible asymmetry (locked — 2026-09-20):**
+- The **slow lock-on delay applies only to projecting an OUTBOUND teleport.** **Returning is fast** — just needs range, triggered by **breaking a carried charm** that pulls the returner and whatever they are carrying back to the ship.
+- **Two mutually-consenting circle-equipped ships can lock onto each other more easily than a hostile target** (ease-of-use only, not a real range increase) — enables at-sea crew/cargo exchange without lashing together.
+- **The return-teleport's range cap stays close to the projection range** so it is not an overpowered escape valve.
+- **The ritual circle is standard equipment even on ordinary pirate ships** (man-overboard rescue; extracting boarders with loot from a still-resisting target) — grounds the magic in everyday piracy logistics.
+- **On-theme detail:** a boarder can **hug an appealing target and trigger the return to escape with them mid-raid**.
+
 **Ship-tracking:** operatives plant small **witchery-charged tracking charms** in a target ship's hull during routine port loading/unloading (often with Tullia's help) — gives the standing Tullia intelligence arrangement a concrete operational mechanism.
 
 **Weapons:** adopts black powder weapons and modern sail plans the moment books reach her — the iconic **bandolier of muzzle-loading pistols**. Rifled, firing minie balls for accuracy, but still **flintlock-ignition** (asymmetric/piecemeal tech diffusion, consistent with the setting's established pattern). She avoids percussion-cap/primer manufacture **deliberately** — a real hazard, and she won't hand her slave workforce access to explosives-production knowledge (revolt risk); also genuinely more mechanically/mystically minded than chemistry-minded. Seals the frizzen and barrel wad in wax to waterproof the pistols — small, practical engineering detail.
@@ -121,7 +129,21 @@ Becomes a **recurring villain** for Saxton. He goes on a naval exploration arc l
 - **Fuel** from natural **tar-pit petroleum seepage** on her island, refined by basic fractional distillation — full logistical self-sufficiency.
 - **Snorkels** for most routine cruising (runs the PDE on atmospheric air, reserving the crude LOx system for when true submersion is needed — resolves what would otherwise be an efficiency gap, matches real diesel-electric submarine practice); hides the snorkel mast from radar with **shadow magic specifically** (a well-scoped, cheap application, addressing a real historical submarine vulnerability). Underwater navigation uses the same combined magic toolkit for remote exterior viewing without a porthole.
 
+**Major infrastructure escalation (locked — 2026-09-20):**
+- The **catgirl first mate builds a fixed teleport circle in an underground coastal resistance base** for the submarine's transfers.
+- The lizardman continent has an **inner sea connected to the ocean by a wide, deep river**; the **lizardman capital sits on a water-surrounded island in a lake**, deliberately modeled on **Tenochtitlan** — payoff of the already-locked Mesoamerican cultural framing.
+- **Late in the war**, once the resistance is established, a **second circle goes into a base under the capital itself**, and the pirate queen builds a **chain of bathysphere teleport-relay stations along the riverbed to open ocean** — each hop under a mile, with the bathyspheres physically crawling significant distances between hops via a **two-anchor-point winching system** (keeps the system properly scoped, not an unlimited magic pipeline). **She needs colonial diving gear to install these.**
+- **Flag, strong connection worth keeping in mind (locked — 2026-09-20):** this reads as close to **ideal infrastructure for the eventual extraction of Marcus "the chair" and the Educated Slave character** from II'red'uss's household, **if that household sits at or near the capital**. See [[Endgame Locks]] § Chair tracking and [[The Educated Slave — Viewpoint Character]].
+- **Colonial mining/tunnel-boring hardware (UUGVs)** also expands the resistance base itself, giving it **active sabotage capability** (collapsing important buildings) and broader tunnel access to the city — a natural late-war escalation.
+
 **The organ:** a slave who was an organist helped her build and learn to play a full organ aboard the sub — "just like Captain Nemo," deepening her Verne inspiration from purely functional into genuinely aesthetic/emotional.
+
+## The water-kraken combat form (locked — 2026-09-20)
+
+- **Once she has the diving gear, her water shield is far more than passive:** a **25-foot sphere of water she actively shapes and controls**, usually into a **kraken form with her inside** — breaking the surface occasionally for air (the rebreather is backup, not the sole solution).
+- **An active combat construct:** water tentacles, pressurized cutting jets, crushing pressure, and precisely aimed harpoons.
+- **The concrete demonstration of Cycle 8's "has both power AND control" exception** (most hybrid mages must choose one — [[Platonic Mage-Witches]]).
+- **[[K'Har'Inn]] hates fighting her:** caught inside the sphere, he is fighting for his life against a genuinely lethal, multi-front environment, not merely inconvenienced. See [[K'Har'Inn]] § The crew lamia and the denied glory.
 
 ## Structural payoff and the nuclear arc (locked — 2026-09-19)
 

@@ -20,8 +20,10 @@ tags:
 ## Position
 
 - **The elemental set (locked — 2026-09-19):** fire/Occidens (the [[Platonic Mage-Witches|fire witch]]), lightning/Severiana (the lightning berserker), wind/this order (her). Completes a clean elemental triad.
+- **From [[Scaevolana]] (locked — 2026-09-20):** the **fifth** of the six original successor states to receive concrete character content this session (after Occidens, Severiana, Oriens, and Mediterranea) — closing the gap flagged at the start of the vault health-check.
 - **Her order is her coven.** One of several wyvern orders, but **first among equals** because most of her rank-and-file also use wind magic, not just her.
 - Leads the wyvern orders' **heliograph-based air-raid warning network** — their own model of the colonists' telegraph system, used to systematically hunt zeppelins across other states' airspace (adversary adaptation, not new invention). See [[Book II]] § Manned fixed-wing aircraft and the wyvern-order air war.
+- **Coordinated multi-order response (locked — 2026-09-20):** she coordinates and **shares interception/air-warning tactics with the other wyvern orders** — the colonists face a coordinated multi-order response, not isolated local resistance; the heliograph network has real strategic coherence.
 
 ## Rivalry with Saxton (locked — 2026-09-19)
 
@@ -30,6 +32,7 @@ tags:
 ## The climactic duel — her mount (locked — 2026-09-19)
 
 - Her mount is **[[Cloudrunner]]'s mother** — a muzzled, dominated wyvern with **no genuine bond** to her rider (the orders' starvation/domination method, [[Saxton Hale]] § Wyvern pack instincts and taming).
+- **Cloudrunner was meant to be her own daughter's mount** before he escaped alone — the mother never got free and remains her mount. Her drive is "**trying to recover what she failed to give her own child**," not just "wants a good mount" — well past simple tactical value. The daughter's fate: **OPEN — do not invent**.
 - Mid-duel, **maternal instinct lets the mother betray her master to protect her child** — which is what actually defeats the Air Marshal. **Domination fails under real pressure while Saxton/Cloudrunner's genuine bond holds.**
 - Saxton **unmuzzles her** afterward; she is released to **live wild and free, visited regularly** rather than re-captured.
 - **Theme resolution (the session's central wyvern-taming thread):** genuine loyalty and freedom aren't in conflict; only domination and freedom are.

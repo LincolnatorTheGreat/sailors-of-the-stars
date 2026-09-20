@@ -88,6 +88,12 @@ II'red'uss never corrects K'Har'Inn's read of what they're building, and this is
 - **His own weapon (locked — 2026-09-19):** a **Nahuatl macuahuitl-style club with flint inserts**, capable of **nonlethal flaying** as well as bone-shattering — fits his warrior culture's preference for prolonged, witnessed tests over quick kills. *(Saxton's Australium frying pan being effective against undead flesh is a separate, already-established fact — not K'Har'Inn's weapon.)*
 - **Attempts to capture Sunwing (locked — 2026-09-19):** learning of the tanuki girlfriend's wyvern ([[Saxton Hale]] § Post-invasion), he tries to capture it, planning to simply **make it undead rather than earn its loyalty** — completing a **three-way contrast on wyvern-taming**: the Roman orders' starvation-domination, Saxton's earned loyalty, and K'Har'Inn's **undeath-domination**, which skips the need for a bond entirely. Real personal stakes for Saxton and the girlfriend: the same wyvern she is earning is the one he wants to turn into a puppet.
 
+## The crew lamia and the denied glory (locked — 2026-09-20)
+
+- **After the water sphere incapacitates him, the crew lamia usually finishes him** — crushing his skeleton and swallowing his skull ([[Crew lamia]]; [[Amazon Pirate Queen]] § The water-kraken combat form).
+- **This does NOT trap him, and he is not rigidly honor-bound to the point of stubbornness:** he has a phylactery and is practical enough to **simply abandon the swallowed skull and reconstitute there**.
+- **What actually enrages him is denied glory, not captivity:** his ideal death is a **witnessed, glorious battle with his skull shattered by a worthy opponent in combat**; being swallowed and forced into an undignified, anticlimactic retreat via digestion instead **robs him of that narrative**. The humiliation is about the **mundane, unheroic manner of the loss**, not about being trapped.
+
 ## Personality
 - Total, unexamined conviction in the empire's warrior-cult values — not cynicism, not self-deception, genuine belief, held all the way down
 - Commands through fear and internal culling, not cooperation; reads to outsiders as professional discipline
