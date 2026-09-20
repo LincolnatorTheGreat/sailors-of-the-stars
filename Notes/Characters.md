@@ -63,6 +63,8 @@ Master index of all character notes. Obsidian wikilinks throughout.
 - [[Inari Tamamo]] — The Empress; hedonist; mother of [[Kyouka]] and [[Inari Haruka]]; grandmother who visits the nameless girl
 - [[Inari Haruka]] — Princess; ambassador after the adoption report; scientific curiosity; not firstborn
 - [[Tetsuyama Kurenai]] — Hybrid oni samurai guard to Haruka; clan inherits the ruined general; eventual romance with [[Jack Harlan]]
+- [[Hayate]] — [[Shizune]]'s tanuki daughter; [[Saxton Hale]]'s love interest (personal name locked — 2026-09-19)
+- [[Shizune]] — Suzuya head maid
 
 ## Locals – Witch layer
 - [[Tullia]] — Favorite succubus of Kyouka; stallion; backstage courts
