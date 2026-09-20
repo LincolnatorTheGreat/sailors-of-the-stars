@@ -33,7 +33,7 @@ Full blocking: [[Book I Contact]].
 
 - Euler-like genius. First tutor quietly terrified by a proof that breaks the court's Euclid. Christian-martyr geometer quoted; tutor slams the door.
 - **The proof (locked — 2026-09-16):** non-Euclidean (parallel postulate independence); part-equals-whole via the martyred Christian geometer (**unnamed**). Full ruling: [[Book I Contact#Tutor one — broke Euclid|Book I Contact § Tutor one]].
-- Tutor reports to the [[Court Spymaster]]: the boy broke Euclid; the charade is ending. Threat: no one will find the body; the last emperor had an accident ([[Dominicus Aurelian]], crowned ~one month).
+- Tutor reports to the [[Naevius]]: the boy broke Euclid; the charade is ending. Threat: no one will find the body; the last emperor had an accident ([[Dominicus Aurelian]], crowned ~one month).
 - First tutor vanishes. Replacement arrives. Constantine concludes the teacher left because he was unworthy.
 - [[Faustina Aurelian]] overhears, comforts him, walks him to the planted book. Reader must see a warm mother in this scene. He discards the thought that the book was never there.
 - Math is the one place tutors cannot lie. Second tutor's last redoubt: the theory resembles Christian scholars. Question: *if the math isn't wrong, are the Christians actually right?* Secondary sources first, then Scripture.
@@ -42,7 +42,7 @@ Full blocking: [[Book I Contact]].
 - **Incident one — palace:** meal cart jams the closet; whistle; barred door; bedsheet rope; dead-drop to the Ladies of Our Martyr; heading to Lucius. No blood.
 - **Incident two — forest:** search party confused by the away team on a botany walk; guns; Jack's second blade-catch; Sasha/Vespera; Kyouka-PTSD hesitation; Taillights donut to Valkyries; Ruth's throat; his hand on her pulse is the missing monitor; defibrillation he has no category for.
 
-The copy of Scripture was planted by Faustina, not handed by Ruth. Ruth meant to take it quietly, out of his sight, and was a day too late (corrected 2026-09-16). The [[Court Spymaster]] panics when the tutor reports the heir quoting it and orders the palace attempt, then the road hunt.
+The copy of Scripture was planted by Faustina, not handed by Ruth. Ruth meant to take it quietly, out of his sight, and was a day too late (corrected 2026-09-16). The [[Naevius]] panics when the tutor reports the heir quoting it and orders the palace attempt, then the road hunt.
 
 **Why he read Scripture:** the tutors' sabotage made him doubt everything they taught. Scripture was the source they all declared evil. If even that contained truth, nothing they had said was safe. Finding truth there confirmed the lie and explained it.
 

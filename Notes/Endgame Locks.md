@@ -78,9 +78,9 @@ Pointers only — detail on the scene files:
 - **A6:** later airborne necromantic plague = Narcissah's masterpiece announced in the square; mother sacrifices self + phylactery; bat plague stays blood/saliva/waterborne. [[05-49 The Public Square]].
 - **A7:** both plagues anchored through Narcissah; death echo empowers; holy-light echo burns microbes. [[05-49 The Public Square]] · [[05-50 The Holy Light Ordeal]].
 
-## Snow-elf princess (locked — 2026-09-12)
+## Snow-elf princess — Isolde (locked — 2026-09-12; name locked — 2026-09-19)
 
-Name open. [[Kyouka]] rape victim. Miscarriage left her barren. Leaves against the queen with her glacier knight. Bitten on the arm on that road. He amputates cleanly with the pykrete/ice-composite sword. Arrives **early** in the bat arc, one arm gone. Blizzard remains a hard counter to swarms. [[Rebecca Foster]] takes the womb as a challenge: repair if she can; if not, her own womb for surrogacy; eggs frozen. Full origin: [[Snow Elves]].
+**Name locked — 2026-09-19: Isolde.** Her glacier knight: **Ansgar** (name locked — 2026-09-19). [[Kyouka]] rape victim. Miscarriage left her barren. Leaves against the queen with her glacier knight. Bitten on the arm on that road. He amputates cleanly with the pykrete/ice-composite sword. Arrives **early** in the bat arc, one arm gone. Blizzard remains a hard counter to swarms. [[Rebecca Foster]] takes the womb as a challenge: repair if she can; if not, her own womb for surrogacy; eggs frozen. Full origin: [[Snow Elves]].
 
 ## Forest salting clock (locked — 2026-09-12)
 
@@ -101,7 +101,7 @@ Two thresholds, not one. Detail: [[Willow]].
 
 Queen thralled. Nao imprisoned on the stock pretext (hated onmyouji). Willow told Nao dies if she leaves. Purpose: deny Willow's healing **and** run the salting clock.
 
-Translator: the glacier knight. Locked. Names of princess and knight still open.
+Translator: the glacier knight — **Ansgar** (name locked — 2026-09-19); the princess is **Isolde** (name locked — 2026-09-19).
 
 Kyouka is dead for years before the bats. Do not restage her into the puppet court.
 
@@ -146,9 +146,9 @@ This is the dramatization of the vault's biggest planted secret: the colonists' 
 - **Kyouka's psychological beat (lands later, once she fully understands the weapon's scale — see [[05-36 Kyouka's Fake Death]]):** learning this system existed specifically to end her, and was never used even at her full power, retroactively reframes every past survival as **her enemies' restraint rather than her own invincibility**. This lands AFTER her seppuku-era wandering (she doesn't immediately grasp the weapons' actual scale even once literate — the fuller horror comes later, on top of the "built for me" reframe).
 
 ## Open
-- Snow-elf princess name.
-- Glacier knight name.
-- First-sculpture name.
+- ~~Snow-elf princess name.~~ **Locked — 2026-09-19: Isolde.**
+- ~~Glacier knight name.~~ **Locked — 2026-09-19: Ansgar.**
+- ~~First-sculpture name.~~ **Locked — 2026-09-19: Ionas** ([[Narcissah]] § The first sculpture).
 - Whether [[Richter]] perceives the mother's head on the crossing (see [[05-48 Bat Crossing]]).
 - Snow-elf mosquito-omission attribution (see [[05-47 Vampire-Bat Opera]]).
 - Who barred Narcissah from airborne plague development; beg/warning phrasing in the square (see [[05-49 The Public Square]]).

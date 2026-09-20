@@ -8,6 +8,8 @@
 
 **Presentation method (locked — 2026-09-17):** Constantine works the proof live at the slate board, talking as he goes — not a handed-over written proof.
 
+**The tutor (name locked — 2026-09-19):** this is tutor two, **Quintus** — the replacement who later rejects the proof and bolted when the heir pulled the book ([[01-04 Tutor Two — Secondary Sources]]); tutor one, **Heliodorus**, vanished after the Euclid door-slam.
+
 **Constantine's read on the tutor (locked — 2026-09-17):** he is confused. The tutor's composure holds, but only barely, and Constantine reads the strain as anger/dismissal at him personally, not fear of the mathematics.
 
 #### Beats
@@ -21,11 +23,11 @@
 7. The tutor's control slips one degree, not ten: a clipped, too-fast correction — this is unsound, not to be spoken of, has no place here. Hands not quite steady stacking the scrolls. He is trying, and barely managing, to sound irritated rather than afraid.
 8. Constantine reads it as anger, not fear, and it lands on his standing wound: he assumes he is being dismissed as too proud, showing off again. He pushes back — insists the proof is correct, dares the tutor to find the error — because mathematics is the one thing that has never lied to him, and it feels like even that is being taken away.
 9. The tutor does not engage with the mathematics at all — refuses to be drawn on whether the logic holds, focuses only on the source being unsound. To Constantine this reads as an inability to refute it. Neither says the word "heresy"; the tutor is too controlled, too aware of being overheard.
-10. The exit: the tutor gathers his things too fast, avoids Constantine's eyes, says something brief about needing to "consult" on this (planted here without explanation; this is the line that gets him killed — see [[Court Spymaster]] / [[Book I Contact]] § Tutor one). Constantine, still holding the chalk, genuinely asks if he did something wrong. No answer.
+10. The exit: the tutor gathers his things too fast, avoids Constantine's eyes, says something brief about needing to "consult" on this (planted here without explanation; this is the line that gets him killed — see [[Naevius]] / [[Book I Contact]] § Tutor one). Constantine, still holding the chalk, genuinely asks if he did something wrong. No answer.
 11. **Locked closer:** the door slams. Constantine alone with the board, the cooling tea, the geometry still standing there, correct, unrefuted, and apparently unforgivable.
 
 #### Open / proposed (not locked — flag for Lincoln)
 
 - **Provenance of the geometer's proof:** proposed as an unattributed old scroll/folio in the palace archive, no religious context in Constantine's telling. Alternative sourcings are open.
-- **The "consult" line:** kept as a single ambiguous phrase rather than spelling out "send it to a colleague," since that intent is confirmed later from [[Court Spymaster]]'s POV (ch. 2) — do not make it explicit here.
+- **The "consult" line:** kept as a single ambiguous phrase rather than spelling out "send it to a colleague," since that intent is confirmed later from [[Naevius]]'s POV (ch. 2) — do not make it explicit here.
 - **No physical danger to the tutor is shown or hinted at in this scene.** It surfaces only later, from the spymaster's side.

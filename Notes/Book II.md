@@ -16,7 +16,7 @@ tags:
 
 Locked gate (2026-09-08): Peaceful official first contact happens **after** the Lucius book — once the pioneers have a political footprint and unification is starting. No named kitsune on the page in Book I; Book I may mention an eastern fox-empire as an offstage polity.
 
-**Book I already closed:** the [[Court Spymaster]] is overthrown; [[Felix Aurelian]] has abdicated to [[Constantine Aurelian]]; [[Faustina Aurelian]] has had the private mask-off. Book II *opens* with witchery on the page and Faustina clawing the court back. The girl-rescue, Helen recording, and kitsune ambassador sequence stay here.
+**Book I already closed:** the [[Naevius]] is overthrown; [[Felix Aurelian]] has abdicated to [[Constantine Aurelian]]; [[Faustina Aurelian]] has had the private mask-off. Book II *opens* with witchery on the page and Faustina clawing the court back. The girl-rescue, Helen recording, and kitsune ambassador sequence stay here.
 
 ---
 

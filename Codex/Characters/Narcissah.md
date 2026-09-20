@@ -140,7 +140,7 @@ The **willing full-blood gift at the neck** in the final phase is locked. The **
 
 After the first pair-statue in the new style, [[IIreduss|II'red'uss]] is delighted. Privately he is cackling that she has accidentally reverse-engineered her own secret tragedy as her signature. He laughs, tells her he is proud. This is the laugh that *nearly* was — not the perfect laugh. She remembers it as the proudest gift of her life until the recording inverts it.
 
-The first sculpture watches. His slave-father, now dead, told him II'red'uss took Narcissah from her mother and put her in the cruel son's house *on purpose*. The man never told her. His Basilisk test was to tell her; he failed. He does **not** know she is Marcus's daughter. Name still open.
+The first sculpture watches. His slave-father, now dead, told him II'red'uss took Narcissah from her mother and put her in the cruel son's house *on purpose*. The man never told her. His Basilisk test was to tell her; he failed. He does **not** know she is Marcus's daughter. **Name locked — 2026-09-19: Ionas.** *(His slave-father — now dead — knew Narcissah was placed in the cruel son's house on purpose and never told her; that reads as the withheld-truth orbit above.)*
 
 ## The tracts (locked — 2026-09-09)
 
@@ -277,7 +277,7 @@ The count came out tied — and on a tie, it is the priest who dies, not the pet
 
 ## Open
 - Exact rank among lich-generals
-- Name of the first sculpture
+- ~~Name of the first sculpture~~ **Locked — 2026-09-19: Ionas** ([[Narcissah]] § The first sculpture).
 - Snow-elf princess name
 - Willow first-kill fork (house vs cell)
 - Who barred Narcissah from developing the airborne plague (do not invent)

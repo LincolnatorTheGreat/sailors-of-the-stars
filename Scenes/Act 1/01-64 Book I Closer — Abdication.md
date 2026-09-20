@@ -21,7 +21,7 @@ wordcount: 219
 ---
 > [!NOTE] Scene notes — [[Book I Closer — Abdication - Notes]]
 > [!NOTE] POV (Batch 10 — 2026-09-17)
-> Shifts to [[Court Spymaster]] for his side of the court scene; gates are still shut.
+> Shifts to [[Naevius]] for his side of the court scene; gates are still shut.
 
 
 > [!NOTE] Beat notes — moved here from [[Constantine Aurelian#Book I closer (locked — 2026-09-11)|Constantine Aurelian § Book I closer]] (locked — 2026-09-11; end-order RULED 2026-09-16)
@@ -41,7 +41,7 @@ Before the denouncement: colonists threaten field-artillery treatment of the cit
 
 ### The public denouncement
 
-*Locked — 2026-09-13; two moments — 2026-09-16.* Abdication is not just stepping aside — Felix declares in open court — **while the city gates are still shut**, so Constantine is not yet present (locked — 2026-09-16) — every one of the [[Court Spymaster]]'s crimes: Dominicus's murder, the threats of regicide used to keep him docile for twenty-plus years, and the coercion that forced him to personally berate his own son as a failure. **After the gates open**, he tells Constantine **face to face** that he knew he was worthy all along, and was too much of an unworthy coward to say so (two moments — locked 2026-09-16; supersedes "in front of the whole court"). He expects to be killed on the spot — the spymaster has done exactly this before, to Dominicus, for less — and does it anyway. He is saved by **his own praetorian guard**, finally doing their actual job (terrified of dying pointlessly to artillery for the spymaster's pride). **Supersedes** "saved only by last-second intervention from the away team" (2026-09-16). POV: Felix and the spymaster for the court scene (locked — 2026-09-16). See [[Book I]] § Ultimatum and the throne room · [[Felix Aurelian#Ultimatum, barred gates, and second motive (locked — 2026-09-16)|Felix Aurelian § Ultimatum]]. See [[Felix Aurelian#Want and Wound (locked — 2026-09-13)|Felix Aurelian § Want and Wound]], [[Constantine Aurelian]] § Want.
+*Locked — 2026-09-13; two moments — 2026-09-16.* Abdication is not just stepping aside — Felix declares in open court — **while the city gates are still shut**, so Constantine is not yet present (locked — 2026-09-16) — every one of the [[Naevius]]'s crimes: Dominicus's murder, the threats of regicide used to keep him docile for twenty-plus years, and the coercion that forced him to personally berate his own son as a failure. **After the gates open**, he tells Constantine **face to face** that he knew he was worthy all along, and was too much of an unworthy coward to say so (two moments — locked 2026-09-16; supersedes "in front of the whole court"). He expects to be killed on the spot — the spymaster has done exactly this before, to Dominicus, for less — and does it anyway. He is saved by **his own praetorian guard**, finally doing their actual job (terrified of dying pointlessly to artillery for the spymaster's pride). **Supersedes** "saved only by last-second intervention from the away team" (2026-09-16). POV: Felix and the spymaster for the court scene (locked — 2026-09-16). See [[Book I]] § Ultimatum and the throne room · [[Felix Aurelian#Ultimatum, barred gates, and second motive (locked — 2026-09-16)|Felix Aurelian § Ultimatum]]. See [[Felix Aurelian#Want and Wound (locked — 2026-09-13)|Felix Aurelian § Want and Wound]], [[Constantine Aurelian]] § Want.
 
 Faustina’s private reveal: [[01-68 Faustina's Mask Off]] (after the Crown of Thorns; she is absent from the execution).
 

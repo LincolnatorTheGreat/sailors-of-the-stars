@@ -69,4 +69,4 @@ By Book II Cloudrunner is Saxton's **openly loyal, playful PET** — comic regis
 ## Relationships
 
 - **[[Saxton Hale]]**: quarry → rival → rescuer → patient → mount. The game of cat and mouse continues until the trap beat flips it.
-- **Replacement assassin** ([[Court Spymaster]] § The replacement): wounds Cloudrunner; dies later by the V-1 drone.
+- **Replacement assassin** ([[Naevius]] § The replacement): wounds Cloudrunner; dies later by the V-1 drone.

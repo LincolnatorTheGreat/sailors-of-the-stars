@@ -9,7 +9,7 @@ pov: ""
 synopsis: "After proposal/acceptance and Faustina's tears exit, and after Crown of Thorns: mask-off. Engagement triggers blacksmith-barbarian Empress rant. Courtesan coda."
 characters:
   - "[[Faustina Aurelian]]"
-  - "[[Court Spymaster]]"
+  - "[[Naevius]]"
   - "[[Felix Aurelian]]"
   - "[[Ruth the Maid]]"
   - "[[Sasha Veld]]"
@@ -30,7 +30,7 @@ wordcount: 308
 > This is locked canon, not prose. Draft the scene below the rule; keep
 > the locks intact or update the codex entry to match.
 
-Book I culminates with the [[Court Spymaster]] overthrown and [[Felix Aurelian]] abdicating to Constantine. Sanctuary with Lucius remains the body of the book. Restoration is the last movement.
+Book I culminates with the [[Naevius]] overthrown and [[Felix Aurelian]] abdicating to Constantine. Sanctuary with Lucius remains the body of the book. Restoration is the last movement.
 
 ### Placement — RULED (2026-09-16)
 

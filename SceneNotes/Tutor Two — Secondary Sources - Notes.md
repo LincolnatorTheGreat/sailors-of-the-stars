@@ -10,6 +10,8 @@
 
 **POV:** [[Constantine Aurelian]] · **Setting:** the palace; primarily his own room
 
+**The tutor (name locked — 2026-09-19):** tutor two — **Quintus** (the same man as [[01-01 The Tutor's Proof]]; the failed replacement after tutor one, **Heliodorus**, vanished over the Euclid break). Interchangeable enough that the door-slam stays the point.
+
 **The real shape of this chapter:** Constantine has concluded — privately, quietly, with mathematical certainty — that the *only* objection left to his proof is not mathematical. It's that the geometer was Christian. He can't dismiss that without understanding something about Christianity, and the moment he has that thought, it stalls against the book sitting in his room. He knows what it is. He hasn't opened it. And the thought of opening it frightens him in a way he can't fully explain to himself yet.
 
 So he finds a detour: secondary sources. Histories, philosophical critiques, court scholarship on why the Christian cult is dangerous — anything that lets him study Christianity at arm's length, without picking up that book. He is doing the intellectually weaker thing for the emotionally survivable reason, and he knows it, and does it anyway.

@@ -5,7 +5,7 @@ sequence: 30
 act: 1
 chapter: 30
 status: idea
-pov: "[[Court Spymaster]]"
+pov: "[[Naevius]]"
 synopsis: "Court: the household spy's report; edicts in Felix's name; Lucius's runaround begins."
 location: ""
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/Court — The Spy's Report - Notes.md

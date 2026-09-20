@@ -49,6 +49,6 @@ Live in the pocket tablet, not the frames. Nightly radio backup to the nearest A
 - [[Away Team]]
 - [[World Bible]]
 - [[AI Backup]]
-- [[Yume-tan's Captain]] — not an admiral
+- [[Keuko Amundsen]] — [[Yume-tan's Captain]] / runabout captain; not an admiral (name locked — 2026-09-19). [[Second Pioneer Admiral]] is a redirect only.
 
 Related: [[Away Team]]

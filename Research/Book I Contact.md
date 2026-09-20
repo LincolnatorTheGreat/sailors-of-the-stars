@@ -25,7 +25,7 @@ Nearly the first full book is the sanctuary period with [[Lucius Aurelian]]. Tha
 
 ## Forest bodies → first ally (locked — 2026-09-16)
 
-After the forest ambush, bodies are **discovered by other parties** (not as a court reveal that Constantine lives). A **huntsman** of the **local noble** finds them; guards recover a body and **pierced armor**. The noble — Lucius’s scholarly friend — brings the armor to the manor out of curiosity, meets the away team, and becomes the **first political ally outside [[Lucius Aurelian]]**. Constantine remains publicly *missing*; the [[Court Spymaster]] keeps the sky-people secret. Detail: [[Book I]] · [[Lucius Aurelian]] § First ally.
+After the forest ambush, bodies are **discovered by other parties** (not as a court reveal that Constantine lives). A **huntsman** of the **local noble** finds them; guards recover a body and **pierced armor**. The noble — Lucius’s scholarly friend — brings the armor to the manor out of curiosity, meets the away team, and becomes the **first political ally outside [[Lucius Aurelian]]**. Constantine remains publicly *missing*; the [[Naevius]] keeps the sky-people secret. Detail: [[Book I]] · [[Lucius Aurelian]] § First ally.
 
 ## Opening — Constantine's want (locked — 2026-09-11)
 
@@ -33,10 +33,10 @@ After the forest ambush, bodies are **discovered by other parties** (not as a co
 
 **Chapter 1 closer (preferred):** first tutor slams the door; Faustina walks him to the book that was not there yesterday; he discards his own correct perception. That is the wound caught in the act.
 
-### Tutor one — broke Euclid
+### Tutor one — Heliodorus (name locked — 2026-09-19)
 Constantine tries to impress his math tutor with a proof that is recognizably more modern than the court's Euclid. He is an Euler-like genius stuffed in geometry treatises. The tutor is quietly terrified. The lesson introduces fictional historical geometers. When Constantine quotes a scholar who martyred himself for the cursed cross-prophet, the tutor scolds him: that man's arguments must be taken with the highest suspicion. The tutor leaves slamming the door.
 
-Cut to the sweating tutor reporting to an annoyed [[Court Spymaster]]: the boy *just broke Euclid*; the charade is nearing the end of being practical. The boy is the greatest mathematical genius of his generation. The spymaster: no one will find his body if he tells the boy. He hints that the last emperor had an unfortunate accident — **[[Dominicus Aurelian]]**, crowned for about a month, then murdered; [[Felix Aurelian]] took the throne. Wording on the page should name the heir-who-wore-the-crown, not invent a second dead monarch.
+Cut to the sweating tutor reporting to an annoyed [[Naevius]]: the boy *just broke Euclid*; the charade is nearing the end of being practical. The boy is the greatest mathematical genius of his generation. The spymaster: no one will find his body if he tells the boy. He hints that the last emperor had an unfortunate accident — **[[Dominicus Aurelian]]**, crowned for about a month, then murdered; [[Felix Aurelian]] took the throne. Wording on the page should name the heir-who-wore-the-crown, not invent a second dead monarch.
 
 #### The proof (locked — 2026-09-16)
 
@@ -47,7 +47,7 @@ Cut to the sweating tutor reporting to an annoyed [[Court Spymaster]]: the boy *
 
 #### Why the first tutor is killed (locked — 2026-09-16)
 
-- In his report, the tutor tells the [[Court Spymaster]] he means to **send the proof to a colleague**, because it is so momentously important to mathematics.
+- In his report, the tutor tells the [[Naevius]] he means to **send the proof to a colleague**, because it is so momentously important to mathematics.
 - The spymaster **does not care about "silly things" like math or geometry**, but he sees the danger. He has the tutor **killed before he can communicate Constantine's genius to anyone**.
 - His reasoning:
   - **If the tutor plagiarises the proof** and is hailed as a genius, Constantine will realise he was robbed, and so, by proxy, that he *is* a genius.
@@ -79,8 +79,8 @@ To the reader she is a genuinely warm mother in this scene. Justification for si
 
 Constantine thinks *I could have sworn that book was never there* and discards the thought — first small instance of unwarranted self-doubt overriding a correct sense. He takes the book. Once he comprehends the danger he thinks of her words and keeps reading anyway. Then fear wins for a stretch: he hides it and stops.
 
-### Tutor two — if the math is right
-The replacement is briefed: stick to the plan or what happened to the last tutor happens to you. He valiantly tries and fails to poke holes. Constantine considers the proof his magnum opus. He still doubts *himself*; he does not doubt the mathematics. Math is the one place the tutors cannot lie.
+### Tutor two — Quintus (name locked — 2026-09-19)
+The replacement — **Quintus** — is briefed: stick to the plan or what happened to the last tutor (**Heliodorus**) happens to you. He valiantly tries and fails to poke holes. Constantine considers the proof his magnum opus. He still doubts *himself*; he does not doubt the mathematics. Math is the one place the tutors cannot lie.
 
 The tutor's last redoubt that works is: the theory resembles work by scholars who turned out to be Christians, so it must be wrong. Constantine leaves defeated.
 
@@ -116,7 +116,7 @@ A search party canvasses dense forest. They are confused by the [[Away Team]] on
 
 [[Sasha Veld]] holds the other side with the zweihander. [[Vespera]] highlights arrow trajectories. Sasha has VR-trained the swat with subscriber archers. Not precognition. Expert human on machine-assisted information. Martian anti-atrophy dose was calibrated for ordinary activity; her obsessive training outran it; she was too poor to get it checked until streaming paid for a real doctor. Corrected before the mission.
 
-Assassin leader: grizzled, eyepatch, scars radiating from under it. **The same assassin the spymaster promoted rather than liquidated after Kyouka's threat (see [[Court Spymaster]] § The office) — the causal irony belongs here as much as there.** The hand catching a sword triggers PTSD from the order to dispose of the pregnant courtesan who was [[Kyouka]]: she caught his blade, bent it, tore his eye out, and **kept it as a keepsake** rather than destroying it, laughing with an inhuman gekkering. **Revised 2026-09-13:** she does not chew and spit it back — the eye survives intact, which is what makes it usable as a weapon against the man who ordered it later. See [[Court Spymaster#The office (locked — 2026-09-13)|Court Spymaster § The office]], and [[Kyouka#The reward, the pregnancy, and the assassination attempt|Kyouka § The reward]], the pregnancy, and the assassination attempt. The spymaster ordered this expecting her to be on contraceptives like every other courtesan; his actual motive was not political liability but his own established inferiority complex — one more insufferably capable Aurelian bastard in the world was more than he could stand. He orders stop and regroup, composes, is angry at his own weakness, orders the attack again. Hesitation is long enough for Taillights to crash through the canopy to *Ride of the Valkyries* (Richter could not help himself), donut the ring, run over most of the surrounding assassins, doors pop. Team piles in with Ruth and Constantine. Helen and Jack work on Ruth.
+Assassin leader: grizzled, eyepatch, scars radiating from under it. **The same assassin the spymaster promoted rather than liquidated after Kyouka's threat (see [[Naevius]] § The office) — the causal irony belongs here as much as there.** The hand catching a sword triggers PTSD from the order to dispose of the pregnant courtesan who was [[Kyouka]]: she caught his blade, bent it, tore his eye out, and **kept it as a keepsake** rather than destroying it, laughing with an inhuman gekkering. **Revised 2026-09-13:** she does not chew and spit it back — the eye survives intact, which is what makes it usable as a weapon against the man who ordered it later. See [[Naevius#The office (locked — 2026-09-13)|Court Spymaster § The office]], and [[Kyouka#The reward, the pregnancy, and the assassination attempt|Kyouka § The reward]], the pregnancy, and the assassination attempt. The spymaster ordered this expecting her to be on contraceptives like every other courtesan; his actual motive was not political liability but his own established inferiority complex — one more insufferably capable Aurelian bastard in the world was more than he could stand. He orders stop and regroup, composes, is angry at his own weakness, orders the attack again. Hesitation is long enough for Taillights to crash through the canopy to *Ride of the Valkyries* (Richter could not help himself), donut the ring, run over most of the surrounding assassins, doors pop. Team piles in with Ruth and Constantine. Helen and Jack work on Ruth.
 
 Leader: "AFTER THEM, YOU FOOLS!" Richter keeps playing and circling as a distracting target, spooking horses. [[Marcus Hale]] takes Jack's rifle and the extra ammo in Taillights and shoots at chasing horsemen. Horses beat the truck in dense trees. On the road Taillights opens the throttle and leaves them.
 
@@ -136,7 +136,7 @@ Source: [[Book I — Structure Draft]] §20.
 
 **Interludes** break it up:
 - **The assassin leader tracking him.**
-- **The chess scene.** The [[Court Spymaster]] is **trolled at chess by [[Felix Aurelian]]**, leaves angrily, and receives, through his spy network, **the report of the first bad first contact**:
+- **The chess scene.** The [[Naevius]] is **trolled at chess by [[Felix Aurelian]]**, leaves angrily, and receives, through his spy network, **the report of the first bad first contact**:
   - A slave caravan on the road met by **some Christians**.
   - One man had a **cross tattoo** on one arm, and his other arm was **made of metal and caught a sword**.
   - "For some strange reason" they were **not the slavering, John-Brown-style abolitionists most Christians are**, and they **left peacefully**.

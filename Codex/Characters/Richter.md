@@ -48,7 +48,7 @@ Battle-hungry and eager for duels of honor, otherwise a perfect noble gentleman 
 
 ## Megaphones — capital surrender demand (locked — 2026-09-16)
 
-At the siege of the capital, after the mole and the Horn breach, [[Richter]] flies over the city with **megaphones** to demand its surrender. Callback: the [[Court Spymaster]] once described flying machines that play "deafening alien music"; now the flying machine **speaks, in Latin**, demanding surrender. Richter's gentleman-adventurer voice suits a courtly ultimatum. Pattern across Book I: demonstrate capability, then offer mercy (Jericho demo, mercy battle, breach). See [[Book I#Siege of the capital (locked — 2026-09-16)|Book I § Siege of the capital]].
+At the siege of the capital, after the mole and the Horn breach, [[Richter]] flies over the city with **megaphones** to demand its surrender. Callback: the [[Naevius]] once described flying machines that play "deafening alien music"; now the flying machine **speaks, in Latin**, demanding surrender. Richter's gentleman-adventurer voice suits a courtly ultimatum. Pattern across Book I: demonstrate capability, then offer mercy (Jericho demo, mercy battle, breach). See [[Book I#Siege of the capital (locked — 2026-09-16)|Book I § Siege of the capital]].
 
 ## The wreck (locked — 2026-09-09)
 
@@ -59,6 +59,8 @@ Moved to scene → [[05-30 Richter's Wreck]]
 Moved to scene → [[05-32 Living Richter]]
 
 ## Third living body — spaceplane (locked — 2026-09-09 / handoff 2026-09-11)
+
+**Hull name (locked — 2026-09-19):** the special-forces suborbital spaceplane (XCOM analogue, post main-fleet) is **still Richter**. No new AI name. No second personality. *(Supersedes TODO "Spaceplane AI name" as an open item.)*
 
 Moved to scene → [[05-33 Third Living Body — Spaceplane]]
 
@@ -91,7 +93,7 @@ Moved to scene → [[05-54 Richter — Epilogue]]
 ## Thunder-run medevac escort and wyvern duels (locked — 2026-09-18)
 
 - **Proximity-fused warheads (locked — 2026-09-18):** added for the wyvern-order engagements specifically — the technically correct fix for his sheet's own stated weakness ("unguided rockets cannot reliably [hit smaller/faster targets]"). **Not a new capability**; the same unguided rocket pods, now with proximity fusing for this engagement.
-- **The main wyvern-order contest is on the thunder run:** the orders ally with the [[Court Spymaster]] (his established pattern of throwing every available asset at the Constantine problem) and try to destroy every zeppelin they can. Backdrop for Richter as **aerial duelist**, fighting them off with his already-locked machine-gun turrets and rocket pods (wyverns only ever target the zeppelins, never Richter — see [[Notes/Book II|Book II]] § Key Book II Beats).
+- **The main wyvern-order contest is on the thunder run:** the orders ally with the [[Naevius]] (his established pattern of throwing every available asset at the Constantine problem) and try to destroy every zeppelin they can. Backdrop for Richter as **aerial duelist**, fighting them off with his already-locked machine-gun turrets and rocket pods (wyverns only ever target the zeppelins, never Richter — see [[Notes/Book II|Book II]] § Key Book II Beats).
 - **No conflict with [[Cloudrunner]]** — a separate, individual wild wyvern; organized wyvern-order commanders are a distinct thing.
 - **Dramatic beat — the rockslide:** the spymaster's agents engineer a rockslide (or similar) ambush against the advancing legion, wounding soldiers; a zeppelin medevacs them back to Lucius's estate, where [[Helen Reed]] is waiting. **Richter's characterization:** deliberately, without hesitation, he gives up a strafing-run opportunity on fleeing mercenaries — exactly the honorable duel his sheet says he craves — to personally escort the wounded ambulance zeppelin home through the now-known wyvern threat instead. Does not contradict his "battle-hungry" trait, it **disciplines** it (same chivalric instinct as his megaphone-mercy pattern, turned toward duty over personal glory). Every subsequent duel is now about defending wounded men, not cargo.
 - **Penicillin closes the loop:** Helen's Book I penicillin program (workshop-scale, manual vats) exists specifically to prepare for thunder-run casualties; that batch, plus some modern antibiotic stockpile, cures sepsis in the very soldiers Richter medevacs back. **(Equipment consequence — see [[Helen Reed]] § Penicillin program: the vats require full cleaning/disinfection after any contamination.)**

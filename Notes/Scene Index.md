@@ -47,7 +47,7 @@ the live version of this; the table is for reading order at a glance.
 |---|---|---|---|
 | 0.5 | 1 | [[01-12 The Peace Offering]] | [[Felix Aurelian#Want and Wound (locked — 2026-09-13)\|Felix Aurelian § Want and Wound]] (locked — 2026-09-13) | — nested flashback inside [[01-12 The Peace Offering]] (locked — 2026-09-16); Storyline sequence 1
 | 1 | 1 | [[01-01 The Tutor's Proof]] | [[Constantine Aurelian#Opening sequence (locked — 2026-09-11)\|Constantine Aurelian § Opening sequence]] (locked — 2026-09-11) |
-| 1.5 | 1 | [[01-02 The Spymaster's Validation]] | [[Court Spymaster#Validation compulsion (locked — 2026-09-11)\|Court Spymaster § Validation compulsion]] (locked — 2026-09-11) — opening tutor sequence |
+| 1.5 | 1 | [[01-02 The Spymaster's Validation]] | [[Naevius#Validation compulsion (locked — 2026-09-11)\|Court Spymaster § Validation compulsion]] (locked — 2026-09-11) — opening tutor sequence |
 | 2 | 1 | [[01-03 The Planted Book]] | [[Faustina Aurelian#Scripture and the opening walk (locked — 2026-09-11)\|Faustina Aurelian § Scripture and the opening walk]] (locked — 2026-09-11) |
 | 3 | 1 | [[01-09 Ruth Refuses the Confiscation]] | [[Ruth the Maid#Two incidents (locked — 2026-09-11)\|Ruth the Maid § Two incidents]] (locked — 2026-09-11) |
 | 3.5 | 1 | [[01-12 The Peace Offering]] | [[Faustina Aurelian#Long game (locked — 2026-09-08)\|Faustina Aurelian § Long game]] / [[Felix Aurelian]] § peace offering (RULED timeline 2026-09-16) — after palace escape | — **before forest**; Storyline sequence 6 (2026-09-16)
@@ -65,7 +65,7 @@ the live version of this; the table is for reading order at a glance.
 | 13 | 1 | [[01-53 The Jericho Demonstration]] | [[Sasha Veld#Current pride and blind spot (locked — 2026-09-12)\|Sasha Veld § Current pride and blind spot]] (locked — 2026-09-12) |
 | 14 | 1 | [[01-59 The Terror Ladder]] | [[Lucius Aurelian#Realization — Terror ladder (locked — 2026-09-07)\|Lucius Aurelian § Realization]] — Terror ladder (locked — 2026-09-07) |
 | 15 | 1 | [[01-64 Book I Closer — Abdication]] | [[Constantine Aurelian#Book I closer (locked — 2026-09-11)\|Constantine Aurelian § Book I closer]] — then proposal/acceptance (RULED) |
-| 16 | 1 | [[01-66 The Crown of Thorns]] | [[Court Spymaster#The office (locked — 2026-09-13)\|Court Spymaster § The office]] — Faustina absent (RULED) |
+| 16 | 1 | [[01-66 The Crown of Thorns]] | [[Naevius#The office (locked — 2026-09-13)\|Court Spymaster § The office]] — Faustina absent (RULED) |
 | 17 | 1 | [[01-68 Faustina's Mask Off]] | [[Faustina Aurelian#Book I closer (locked — 2026-09-11)\|Faustina Aurelian § Book I closer]] — after Crown; engagement trigger (RULED) |
 | 18 | 1 | [[01-23 The Courtesan]] | [[Felix Aurelian#The courtesan (locked — 2026-09-11)\|Felix Aurelian § The courtesan]] — origin/state note, not endgame chronology |
 | 19 | 1 | [[01-68 Faustina's Mask Off]] | [[Kyouka#Book I coda (locked — 2026-09-11)\|Kyouka § Book I coda]] — with mask-off |

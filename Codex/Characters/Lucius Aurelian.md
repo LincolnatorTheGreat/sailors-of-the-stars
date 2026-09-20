@@ -43,9 +43,9 @@ tags:
 **Local AR agent:** [[Gregorius]] — capuchin monastic sage (locked 2026-09-10)
 
 ## Origin
-Lucius was born in the old capital as a member of [[House Aurelian]]. The throne passed first to his elder brother [[Dominicus Aurelian]] (crowned about a month before an "unfortunate accident" arranged by the [[Court Spymaster]]), then to [[Felix Aurelian]] (Constantine's father), who was raised — like most Aurelian heirs — as a manageable figurehead. *Supersedes* the shorter Origin line that skipped Dominicus's month. Lucius took the other path the house still allows a younger son: arms, command, and letters.
+Lucius was born in the old capital as a member of [[House Aurelian]]. The throne passed first to his elder brother [[Dominicus Aurelian]] (crowned about a month before an "unfortunate accident" arranged by the [[Naevius]]), then to [[Felix Aurelian]] (Constantine's father), who was raised — like most Aurelian heirs — as a manageable figurehead. *Supersedes* the shorter Origin line that skipped Dominicus's month. Lucius took the other path the house still allows a younger son: arms, command, and letters.
 
-He made his name as a **war mage and general** on the border wars against beast-kingdoms and rival successors — including the pointless border war against **[[Occidens]]** the [[Court Spymaster]] sent him to hoping he would die, from which he returned the conquering general (locked — 2026-09-16; opponent locked Batch 7) — then inherited the family’s extra-capital estates — the rural seat historically used when the clan wanted distance from the palace. After the court blocked his attempt to tutor Constantine, he withdrew to those lands in frustration and lived as a stoic scholar-lord until his nephew arrived on the run.
+He made his name as a **war mage and general** on the border wars against beast-kingdoms and rival successors — including the pointless border war against **[[Occidens]]** the [[Naevius]] sent him to hoping he would die, from which he returned the conquering general (locked — 2026-09-16; opponent locked Batch 7) — then inherited the family’s extra-capital estates — the rural seat historically used when the clan wanted distance from the palace. After the court blocked his attempt to tutor Constantine, he withdrew to those lands in frustration and lived as a stoic scholar-lord until his nephew arrived on the run.
 
 He is therefore both *of the capital* and *not of the court*: Aurelian blood, Roman education, independent territorial power, and no patience left for palace manners.
 
@@ -78,7 +78,7 @@ See [[Constantine Aurelian#The Performance — lightning berating (locked — 20
 
 ## Border war and the spymaster (locked — 2026-09-16)
 
-- **The border war.** The [[Court Spymaster]] sent Lucius to a pointless border war hoping he would die. Lucius came back the conquering general.
+- **The border war.** The [[Naevius]] sent Lucius to a pointless border war hoping he would die. Lucius came back the conquering general.
 - **Against [[Occidens]] (locked — 2026-09-16).** The war was fought against **[[Occidens]]**. Peace afterward included [[Faustina Aurelian]]'s marriage to [[Felix Aurelian]] as a **peace-treaty bride** (see [[Faustina Aurelian]] § Origin / family).
 - **Nearly war-magic at the gate (locked — 2026-09-16; two-trip 2026-09-17).** Second trip: Lucius hears rumors of Constantine's lightning cast. He was **not an eyewitness**. Refused entry at the palace gate when he storms back, he nearly used war magic on the guards. This **escalates** the scheduling-sabotage blockade — the blockade was not only calendar tricks. *Supersedes* any line that put Lucius in the room for the party cast.
 - **Years of patient opposition.** Lucius has been eroding the spymaster's support for years, with slow but steady progress.
@@ -129,7 +129,7 @@ Moved to scene → [[01-59 The Terror Ladder]]
 
 Source: [[Book I — Structure Draft]] §13 / §14 / §16.
 
-- **Phase 1 runaround:** after Constantine arrives, the [[Court Spymaster]] demands his return under edicts in [[Felix Aurelian]]'s name. Lucius gives the **political runaround** while [[Sasha Veld]] trains smiths and tools up **Lucius's personal legion** (the legion Constantine later commands).
+- **Phase 1 runaround:** after Constantine arrives, the [[Naevius]] demands his return under edicts in [[Felix Aurelian]]'s name. Lucius gives the **political runaround** while [[Sasha Veld]] trains smiths and tools up **Lucius's personal legion** (the legion Constantine later commands).
 - **Horn → KKV spark:** the **Ram's Horn** prototype comes **after** Jericho. It shows Lucius that telegraph relays can guide a weapon accurately. **Refinement, not supersession,** of deriving KKV from Newton ([[Book I Contact]]): the Horn is the spark.
 - **Last beat (locked — 2026-09-16):** Near the end of Book I (penultimate beat; the final scene is Faustina's reveal), Constantine asks Lucius to **teach him magic**. ~~**Open:** whether the request comes before or after [[01-66 The Crown of Thorns]].~~ **Locked 2026-09-16:** after [[01-66 The Crown of Thorns]] → magic request → Faustina reveal **FINAL** ([[Book I Outline]] ch. 67).
 - **The teaching problem (locked — 2026-09-16):** Platonic magic needs precise visualization of geometric solids; when Constantine tries, all he sees is his father screaming at him. See [[Constantine Aurelian#The block — his father's scream (locked — 2026-09-16)|Constantine Aurelian § The block]].
@@ -161,7 +161,7 @@ The paperclip-maximizer threat (see [[The Grandeur of Villainy]], its sequel [[T
 
 ## First ally — the local noble (locked — 2026-09-16)
 
-The old “bodies found → court learns Constantine lives” beat is **repurposed**. Forest dead are discovered by **other parties** while Constantine stays publicly *missing* and the [[Court Spymaster]] keeps the sky-people secret.
+The old “bodies found → court learns Constantine lives” beat is **repurposed**. Forest dead are discovered by **other parties** while Constantine stays publicly *missing* and the [[Naevius]] keeps the sky-people secret.
 
 - A **huntsman** of the **local noble** (both unnamed) finds the bodies in the forest.
 - The noble’s **guards** recover a body and the **pierced armor**.

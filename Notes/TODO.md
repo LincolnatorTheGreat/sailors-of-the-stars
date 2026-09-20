@@ -54,18 +54,18 @@ Do not invent these. Ask the user.
 | Item                                   | Current status               | Notes                                                                                        |
 | -------------------------------------- | ---------------------------- | -------------------------------------------------------------------------------------------- |
 | [[Ruth the Maid\\|Ruth]]                | **Locked**                   | Ruth. Full background, appearance, and early medevac/“Heaven” sequence locked.               |
-| [[Court Spymaster]]                    | Open                         | Proximate early antagonist. Appearance, deeper loyalties, and court faction still open. Name still open. Validation-compulsion and Dominicus threat locked. |
+| [[Naevius]]                    | **Locked — Naevius (2026-09-19)** | Court Spymaster's personal name: **Naevius**. Title stays Court Spymaster. Appearance, deeper loyalties, and court faction still open. Validation-compulsion and Dominicus threat locked. |
 | [[Admiral Elias Brandt\\|Elias Brandt]] | **Locked**                   | Elias Brandt. Commands *Astrassil*. Personality/background now fleshed (widower, shipgirl origin, Tamamo arc); **appearance still thin**. |
-| [[Second Pioneer Admiral]]             | Open                         | Runabout (*Yumebari*) captain (industrial / systems). Not an admiral of a second pioneer ship. Needs name + personality. |
+| [[Keuko Amundsen]]                    | **Locked — Keuko Amundsen (2026-09-19)** | Runabout (*Yumebari*) captain (industrial / systems); not an admiral of a second pioneer ship. Second Pioneer Admiral is a redirect only. Personality/appearance still thin. |
 | [[Jīnshū\\|Jīnshū]]                | **Locked**                   | Jīnshū (金淑). Mimir calls her Chang’e.                                                        |
 | [[Mimir]]                              | **Locked — Mimir**           | Living-mine dwarf visual locked; name locked (Mimir).                                        |
-| [[Brünnhild]]                          | **Locked — Brünnhild**       | Bismarck archetype locked; name locked (Brünnhild). Arachne triplet names open (optional).   |
+| [[Brünnhild]]                          | **Locked — Brünnhild**       | Bismarck archetype locked; name locked (Brünnhild). Repair bots NOT arachne-girl triplets (visual locked 2026-09-19); no bot names — bots do not speak. |
 | [[Rebecca Foster]]                     | **Locked — Rebecca Foster**  | Spouse Benjamin Foster. Visual locked.                                                       |
 | [[Benjamin Foster]]                    | **Locked — Benjamin Foster** | Spouse Rebecca Foster. Visual locked.                                                        |
 | [[Gregorius]]                          | **Locked**                   | Lucius's AR agent. Capuchin sage. Note exists. Portrait still missing. |
 
 **Also still open (lower urgency):**  
-Runabout (*Yumebari*) name locked; trailing main-colony ship names. Formal name of the [[Aurelian Secret Society]] (if it has one beyond the descriptive label). Tutor names (do not invent). Snow-elf princess name. First-sculpture name (Narcissah's first pair-statue witness). Spaceplane AI name. Historical Empress (Caesar Aurelian's wife). Constantine's two full sisters.
+Runabout (*Yumebari*) name locked; trailing main-colony ship names. ~~Formal name of the [[Aurelian Secret Society]] (if it has one beyond the descriptive label)~~ **Closed — 2026-09-19: the names are the names — Imperial Nursemaids (public) / Ladies of Our Martyr (inner inductees).** ~~Tutor names (do not invent)~~ **Locked — 2026-09-19: Heliodorus (one) / Quintus (two).** ~~Snow-elf princess name~~ **Locked — 2026-09-19: Isolde** (knight **Ansgar**). ~~First-sculpture name~~ **Locked — 2026-09-19: Ionas.** ~~Spaceplane AI name~~ **Closed — 2026-09-19: still Richter, no new AI.** Historical Empress (Caesar Aurelian's wife). ~~Constantine's two full sisters~~ **Locked — 2026-09-19: Sabina and Lucilla.**
 
 ---
 
@@ -125,7 +125,7 @@ Tutor siege, Euclid proof, Faustina-planted Scripture, two assassination inciden
 ## 3. High-Value Mid-Early Flesh-Out (P1)
 
 ### 3.1 Christian Mountain Kingdom
-- Leadership: name and character of the **Sword of Christ**, senior priests / oligarchs.
+- Leadership: ~~name and character of the Sword of Christ~~ **Sword of Christ named — 2026-09-19: Gideon** ([[Codex/Locations/The Mountain Kingdom|The Mountain Kingdom]] § Leadership); character and the rest of the senior priests / oligarchs still open.
 - Internal culture beyond the high-level theocratic description.
 - Exact geography relative to Capital State and to Lucius’s seat.
 - Timeline and beats for first meaningful contact / anti-slavery extraction cooperation.
@@ -211,12 +211,12 @@ All portraits live in `Images/` and are embedded as `![[filename.jpg]]`.
 | [[Constantine Aurelian]] | Missing | High priority for early story |
 | [[Lucius Aurelian]] | Missing | High priority once sanctuary arc is written |
 | [[Ruth the Maid]] | Missing | |
-| [[Court Spymaster]] | Missing | |
+| [[Naevius]] | Missing | |
 | [[Admiral Elias Brandt]] | Missing | |
 | [[Second Pioneer Admiral]] | Missing | |
 | [[Jīnshū]] | Missing | Strong visual already described |
 | [[Mimir]] | Missing | Strong visual already described |
-| [[Brünnhild]] + arachne triplets | Missing | |
+| [[Brünnhild]] + repair bots | ~~Missing~~ **Visual locked 2026-09-19 — jumping-spider bot mascots (Jīnshū's metal-rabbit family), not arachne-girl triplets; no portraits generated** | |
 | [[Richter]] (name locked) | Missing | VTOL AI; name locked (Richter). Visual optional / lower |
 | [[Taillights]] / "Tails" (Taillights) | Missing | Stig-successor; nickname locked (Taillights / Tails). Optional / lower |
 | [[IIreduss\|II'red'uss]] | Missing | Endgame; can wait |
@@ -308,6 +308,6 @@ Vault head after the morning lock commits plus this hygiene file: see latest `ma
 - Endgame sync page: [[Endgame Locks]]
 - Gregorius already existed from 2026-09-10; marked closed here
 
-**Still open on purpose:** Willow first-kill fork (house default), snow-elf princess name, first-sculpture name, tutor names, Court Spymaster name, runabout captain (*Yumebari*) name.
+**Still open on purpose:** Willow first-kill fork (house default). ~~snow-elf princess name~~ **Locked — 2026-09-19: Isolde** (glacier knight **Ansgar**). ~~first-sculpture name~~ **Locked — 2026-09-19: Ionas.** ~~tutor names~~ **Locked — 2026-09-19: Heliodorus / Quintus.** ~~Court Spymaster name~~ **Locked — 2026-09-19: Naevius.** ~~runabout captain name~~ **Locked — 2026-09-19: Keuko Amundsen.**
 
 Related: [[README]]

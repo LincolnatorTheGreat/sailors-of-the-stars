@@ -5,22 +5,22 @@ sequence: 2
 act: 1
 chapter: 2
 status: idea
-pov: "[[Court Spymaster]]"
+pov: "[[Naevius]]"
 synopsis: Carelessly arrogant. Needs constant verification of power and competence. The supposedly all-powerful manipulator admits regicide to a random math tut…
 characters:
-  - "[[Court Spymaster]]"
+  - "[[Naevius]]"
 location: ""
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Spymaster's Validation - Notes.md
 created: 2026-09-12
 modified: 2026-09-17
-sourceNote: "[[Court Spymaster]]"
+sourceNote: "[[Naevius]]"
 wordcount: 282
 charcount: 1735
 ---
 > [!NOTE] Scene notes — [[The Spymaster's Validation - Notes]]
 
 
-> [!NOTE] Beat notes — moved here from [[Court Spymaster#Validation compulsion (locked — 2026-09-11)|Court Spymaster § Validation compulsion]] (locked — 2026-09-11)
+> [!NOTE] Beat notes — moved here from [[Naevius#Validation compulsion (locked — 2026-09-11)|Court Spymaster § Validation compulsion]] (locked — 2026-09-11)
 > This is locked canon, not prose. Draft the scene below the rule; keep
 > the locks intact or update the codex entry to match.
 

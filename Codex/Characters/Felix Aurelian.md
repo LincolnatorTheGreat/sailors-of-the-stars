@@ -11,7 +11,7 @@ nickname: Felix Aurelian, the figurehead emperor, Constantine's father, the happ
 tagline: occupation
 occupation: Figurehead emperor of the Capital State
 role: Father of Constantine; older brother of Lucius; husband of Faustina until the marriage is politically dead
-family: "One son (Constantine) and two full daughters by Faustina (names open). Daughter by Kyouka: the nameless girl, adopted after rescue. Later marries Ruth the Maid."
+family: "One son (Constantine) and two full daughters by Faustina (Sabina and Lucilla — locked 2026-09-19). Daughter by Kyouka: the nameless girl, adopted after rescue. Later marries Ruth the Maid."
 personality: Cowardly, not stupid. Raised to be pleasant and irrelevant. Fond but distant — the shape coercion took from the outside.
 externalMotivation: To become a father worthy of the incredible son he does not feel he deserves to be the father of.
 flaws: Complicity by docility. Learned the lesson the spymaster taught with Dominicus perfectly, and paid twice — once in his brother's blood, once in his own son's face.
@@ -43,15 +43,15 @@ Felix is emperor in name only. Courtiers raised him to be pleasant and irrelevan
 
 ### Succession
 
-*Locked — 2026-09-11.* Dominicus *was* emperor — crowned, sitting — for about a month before the [[Court Spymaster]] arranged an "unfortunate accident." Felix inherited the same crown next, knowing exactly what it had just done to the last man who wore it. Fear is not secondhand. Abdication is walking back into the circumstances that murdered his brother a month into the job. He should know, better than anyone alive, what he is risking.
+*Locked — 2026-09-11.* Dominicus *was* emperor — crowned, sitting — for about a month before the [[Naevius]] arranged an "unfortunate accident." Felix inherited the same crown next, knowing exactly what it had just done to the last man who wore it. Fear is not secondhand. Abdication is walking back into the circumstances that murdered his brother a month into the job. He should know, better than anyone alive, what he is risking.
 
-He has one son (Constantine) and two full daughters by Faustina (names **open**).
+He has one son (Constantine) and two full daughters by Faustina: **Sabina Aurelian** and **Lucilla Aurelian** (names locked — 2026-09-19). They are plot context, not plot engines.
 
 He had a mild, inconsequential suspicion that he might have gotten a gorgeous courtesan pregnant. That courtesan was [[Kyouka]]. The child is the nameless girl.
 
 ## Want and Wound (locked — 2026-09-13)
 
-**Want:** to become a father worthy of the incredible son he does not feel he deserves to be the father of. **Wound:** he is smart enough to see exactly what Constantine is — a brilliant, good young man of genuinely impeccable moral character — and the [[Court Spymaster]] forced him, under direct threat of death, to personally berate his own son as a failure anyway. Not distance from doubt. Distance from being made into the instrument of a lie he never believed, aimed at the one person whose good opinion should have been guaranteed. "Fond, distant" was the shape that coercion took from the outside; from the inside it was watching himself do to his son exactly what he knew was false, because refusing meant dying and leaving Constantine with nothing at all. Complicity by docility, stated plainly on his own Character Arc: he learned the lesson the spymaster taught him with Dominicus perfectly, and paid for that lesson twice — once in his brother's blood, once in his own son's face.
+**Want:** to become a father worthy of the incredible son he does not feel he deserves to be the father of. **Wound:** he is smart enough to see exactly what Constantine is — a brilliant, good young man of genuinely impeccable moral character — and the [[Naevius]] forced him, under direct threat of death, to personally berate his own son as a failure anyway. Not distance from doubt. Distance from being made into the instrument of a lie he never believed, aimed at the one person whose good opinion should have been guaranteed. "Fond, distant" was the shape that coercion took from the outside; from the inside it was watching himself do to his son exactly what he knew was false, because refusing meant dying and leaving Constantine with nothing at all. Complicity by docility, stated plainly on his own Character Arc: he learned the lesson the spymaster taught him with Dominicus perfectly, and paid for that lesson twice — once in his brother's blood, once in his own son's face.
 
 His arc across the books is becoming, by degrees, the father he was forced to fail. **Abdication** is the first real act of courage, but it is still closer to withdrawal than engagement — he removes himself from danger rather than stepping actively into a hard role for his son. **The nameless girl**, in Book II, is the actual rehearsal: a fresh relationship with no history of coerced betrayal attached, lower stakes, where "raising her with Ruth is actual fatherhood" already stands locked on his own Character Arc. He learns to be present there first, where nothing forced him to lie to her yet. **Constantine** is where it's hardest, because the specific harm runs years deep and was never his own choice to begin — and it's why the post-declaration moment (see § Later, after the declaration) remains a payoff of the arc: a time he gets to say, without a blade over his own throat, what he has always actually believed about his son. **The Holy Light Ordeal "what finally reaches his son" beat is superseded 2026-09-15 (A10)** — replacement OPEN; do not treat the old two-attempt answer as live canon.
 
@@ -59,13 +59,13 @@ His arc across the books is becoming, by degrees, the father he was forced to fa
 
 ### The core berating scene, with its own worse flashback
 
-*Locked — 2026-09-13.* A flashback to Constantine's childhood shows Felix forced to berate him. Inside that flashback, Felix has a flashback of his own: the [[Court Spymaster]] cruelly congratulating him on his "performance" afterward, and rewarding him with a new, extraordinarily beautiful, wildly seductive courtesan to enjoy — unbeknownst to the reader at the time, [[Kyouka]]. This is the actual origin of "the incredible night" already locked on [[01-23 The Courtesan]] and Kyouka's own sheet: not chance, but the spymaster's reward mechanism for successful cruelty, with the nameless girl conceived from an encounter that began as payment for an act against her own half-brother. Full scene: [[01-12 The Peace Offering]].
+*Locked — 2026-09-13.* A flashback to Constantine's childhood shows Felix forced to berate him. Inside that flashback, Felix has a flashback of his own: the [[Naevius]] cruelly congratulating him on his "performance" afterward, and rewarding him with a new, extraordinarily beautiful, wildly seductive courtesan to enjoy — unbeknownst to the reader at the time, [[Kyouka]]. This is the actual origin of "the incredible night" already locked on [[01-23 The Courtesan]] and Kyouka's own sheet: not chance, but the spymaster's reward mechanism for successful cruelty, with the nameless girl conceived from an encounter that began as payment for an act against her own half-brother. Full scene: [[01-12 The Peace Offering]].
 
 ## The peace offering (locked — 2026-09-13; timeline RULED — 2026-09-16)
 
 *Supersedes the 2026-09-13 conflation that put the courtesan-offer in the present.* Full scene: [[01-12 The Peace Offering]].
 
-- **Present (after Constantine's escape):** Faustina's rage is the **failed Felix-death plan** (RULED) — she had hoped he would get himself killed declaring his son's worth / taking a fatal risk against the [[Court Spymaster]]; his cowardice foils it. First-pass reading is grief over their missing son. See [[Faustina Aurelian#Long game (locked — 2026-09-08)|Faustina Aurelian § Long game]].
+- **Present (after Constantine's escape):** Faustina's rage is the **failed Felix-death plan** (RULED) — she had hoped he would get himself killed declaring his son's worth / taking a fatal risk against the [[Naevius]]; his cowardice foils it. First-pass reading is grief over their missing son. See [[Faustina Aurelian#Long game (locked — 2026-09-08)|Faustina Aurelian § Long game]].
 - **Flashback (years earlier, right after the reward night above):** the earlier rage; she calls him a **worthless coward**; his panicked offer of [[Kyouka]] as a slave; her shocked laugh; the remark about preferring women's company. That night is the origin of Faustina's "occasional lover after her marriage" relationship with Kyouka and the start of that relationship. The earlier rage was "never really about their son" — **what it *was* about remains OPEN**; do not invent.
 - **Present close:** Kyouka arrives to comfort Faustina; Felix privately grieves another miscarriage from earlier that week — wanting a fresh-start son rather than repairing things with Constantine — grateful to the person most likely responsible for taking that fresh start away. Deliberately ambiguous on first read.
 
@@ -75,7 +75,7 @@ His arc across the books is becoming, by degrees, the father he was forced to fa
 
 1. At Constantine's birthday party (Constantine age **11–12**), [[Lucius Aurelian]] demonstrates the lightning-bolt spell — feared because it often **stops the heart** with little visible damage.
 2. After seeing it **once**, Constantine replicates and casts it to impress his tutor (geometry genius; Platonic magic as nested 3-D visualization).
-3. Under the [[Court Spymaster]]'s coercion, Felix berates him for suicidally careless use of that spell and **bans him from magic** until he learns responsibility.
+3. Under the [[Naevius]]'s coercion, Felix berates him for suicidally careless use of that spell and **bans him from magic** until he learns responsibility.
 4. To Constantine this is the first and only time his father was ever angry with him.
 
 The nested flashback reward ([[Kyouka]] as "performance" payment) already locked under § The core berating scene stands. This section locks **why** that berating happens: the lightning cast, not a generic failure lecture.
@@ -98,7 +98,7 @@ Moved to scene → [[01-23 The Courtesan]]
 
 ## Character Arc
 - Learned fear after Dominicus. Complicity by docility.
-- **Abdication (locked — Book I closer; save supersession — 2026-09-16; two moments — 2026-09-16):** When Constantine returns capable of rule, Felix voluntarily steps aside and denies the courtiers. He declares the spymaster's crimes in open court — **while the city gates are still shut**, so Constantine is not yet present — expecting to be killed for it. **After the gates open**, he tells Constantine **face to face** that he knew he was worthy all along and was too much of an unworthy coward to say so. *(Supersedes 2026-09-16: "in open court, in front of Constantine" / "publicly" as one combined worthy-words beat.)* **Saved by his own praetorian guard**, finally doing their actual job (terrified of dying pointlessly to artillery for the spymaster's pride). **Supersedes** "saved only by last-second intervention from the away team." Name becomes briefly true. The [[Court Spymaster]] falls in the same movement. See [[Faustina Aurelian]] for the private mask-off that follows. Detail: [[Book I]] § Ultimatum and the throne room.
+- **Abdication (locked — Book I closer; save supersession — 2026-09-16; two moments — 2026-09-16):** When Constantine returns capable of rule, Felix voluntarily steps aside and denies the courtiers. He declares the spymaster's crimes in open court — **while the city gates are still shut**, so Constantine is not yet present — expecting to be killed for it. **After the gates open**, he tells Constantine **face to face** that he knew he was worthy all along and was too much of an unworthy coward to say so. *(Supersedes 2026-09-16: "in open court, in front of Constantine" / "publicly" as one combined worthy-words beat.)* **Saved by his own praetorian guard**, finally doing their actual job (terrified of dying pointlessly to artillery for the spymaster's pride). **Supersedes** "saved only by last-second intervention from the away team." Name becomes briefly true. The [[Naevius]] falls in the same movement. See [[Faustina Aurelian]] for the private mask-off that follows. Detail: [[Book I]] § Ultimatum and the throne room.
 - **The girl (Book II, after abdication):** Faustina moves the sacrifice date up because she is impatient that he grew a spine. The Nursemaids and colonists pull the child out. Felix finds out the courtesan suspicion was a daughter. Raising her with [[Ruth the Maid]] is actual fatherhood. Naming her is the first human thing anyone does for her. She is about seven or eight, kitsune-eared; Haruka later teaches grooming he cannot.
 - **Ruth:** After the court is broken he marries Ruth. Rebecca's IVF gives them more children. The eggs were banked years earlier, in Book I, right after Ruth's rescue — see [[Ruth the Maid#Fertility beat — egg extraction (locked — 2026-09-13)|Ruth the Maid § Fertility beat]]. Do not collapse this into Book I.
 - **Square:** he learns Faustina was still "alive" in the forgotten cell with everyone else, or not at all. Default with the street: he hears Narcissah say it. He does not get a private briefing first.
@@ -109,7 +109,7 @@ Moved to scene → [[01-23 The Courtesan]]
 - **[[Faustina Aurelian]]**: wife; witch; he does not know the long game in Book I. He does not know the graft.
 - **[[Ruth the Maid]]**: later wife; he does not know her Society job in Book I.
 - **[[Lucius Aurelian]]**: younger brother; thin cordiality.
-- **[[Court Spymaster]]**: the man who killed a crowned brother and faced no consequence; chess is Felix's one private competence.
+- **[[Naevius]]**: the man who killed a crowned brother and faced no consequence; chess is Felix's one private competence.
 - **Nameless girl**: daughter by Kyouka; adopted after rescue.
 - **The courtesan**: one incredible night; idle suspicion she visits Faustina; daydream only.
 

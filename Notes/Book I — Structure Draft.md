@@ -35,7 +35,7 @@ These are real conflicts between locked or current files, not style issues.
 1. **Does the court think Constantine is dead? — RULED (2026-09-16).** The assassin leader reports to the spymaster immediately, so the spymaster knows at once what happened. He keeps it quiet, and publicly Constantine is still *missing*. From the spymaster's frame, Constantine was **abducted** by strange people with flying machines that play deafening alien music, impossibly fast horseless carriages, and rapid-shooting crossbows that throw tiny slingstones at impossible speed. He does not know where they took him. **Weeks later**, a spy in [[Lucius Aurelian]]'s household (unnamed) sends a panicked report: the sky-people are *at the manor with Constantine*, allying with Lucius, and teaching him their powerful magic.
    - Stale lines to fix: [[Book I]] §3b ("tracking spies believe the prince is dead"); [[Book I]] §4 and [[Key Early Plot Beats]] #5 ("bodies found weeks later; the court realizes he lives") — **repaired / superseded**.
    - **Bodies discovered — LOCKED (2026-09-16):** not a court reveal that Constantine lives. Forest bodies found by a **local noble's huntsman**; guards recover body + **pierced armor**; noble (Lucius's scholarly friend) brings armor to Lucius, meets the away team, **first political ally outside Lucius**. Spymaster still keeps sky-people secret; Constantine still publicly *missing*.
-2. **Does the spymaster survive Book I? — RULED (2026-09-16).** No. He dies horribly at the end of Book I ([[01-66 The Crown of Thorns]]). Stale lines to fix: [[Court Spymaster]] header *Status*, § Character Arc ("resent survivor"), § Key Events ("survives…"); [[Book I]] §5 "Spymaster survival."
+2. **Does the spymaster survive Book I? — RULED (2026-09-16).** No. He dies horribly at the end of Book I ([[01-66 The Crown of Thorns]]). Stale lines to fix: [[Naevius]] header *Status*, § Character Arc ("resent survivor"), § Key Events ("survives…"); [[Book I]] §5 "Spymaster survival."
 3. **Two Catches placement. — RULED (2026-09-16).** [[Sanctuary Theology]] step 3 stands: after the Later Sitting (itself after both men have slept on the bolt), **not** the same sitting as the courtyard bolt. Scene file and Scene Index updated; ~~"Same sitting, after the courtyard bolt"~~ superseded.
 4. **Key Early Plot Beats #5** says the team "flies Constantine directly to the uncle." [[Book I]] §3b–3c: medevac to orbit, surgery, Heaven, then to the manor. Stale line.
 5. **[[01-12 The Peace Offering]] timeline — RULED (2026-09-16).** [[Felix Aurelian]] § The peace offering stands.
@@ -750,7 +750,7 @@ Lincoln confirmed "the other suppositions." Recorded as confirmed:
    - Stale lines (spymaster survival, away-team save, "believed dead").
    - Duplicate and non-scene files.
    - Broken links.
-   - Rewrites of 01-02, 01-10, 01-21, and [[Court Spymaster]], [[Felix Aurelian]], [[Constantine Aurelian]] (party age).
+   - Rewrites of 01-02, 01-10, 01-21, and [[Naevius]], [[Felix Aurelian]], [[Constantine Aurelian]] (party age).
    - Moving new canon into the relevant sheets.
 
 ## 19. Hand-off to Book II — naval lead-in (LOCKED 2026-09-16)

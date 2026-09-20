@@ -16,7 +16,7 @@ tags:
 
 Sanctuary with [[Lucius Aurelian]] remains the body of Book I. This page is the last movement.
 
-1. [[Court Spymaster]] overthrown.
+1. [[Naevius]] overthrown.
 2. [[Felix Aurelian]] abdicates to [[Constantine Aurelian]].
 3. [[Sasha Veld]] is already the public face of the new bed. Visible enough that Faustina names her as the thief of the title.
 4. Private chambers. [[Faustina Aurelian]]'s mask comes off. Tantrum: Constantine was supposed to die; the plan was perfect until that cross-worshipping maid bumbled the assassination; *she* was supposed to be Empress, not the towering blacksmith barbarian from the sky. She does not know [[Ruth the Maid]] is Society.

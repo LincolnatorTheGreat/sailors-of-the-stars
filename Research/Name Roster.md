@@ -42,9 +42,9 @@ Open personal names are **not** listed here. See [[Appendix A]] and [[TODO]].
 | Uncle | Lucius Aurelian | [[Lucius Aurelian]] |
 | Figurehead Emperor | Felix Aurelian | [[Felix Aurelian]] |
 | Maid / Wet nurse | Ruth | [[Ruth the Maid]] |
-| Court Spymaster | (personal name open) | [[Court Spymaster]] |
+| Court Spymaster | Naevius (locked — 2026-09-19) | [[Naevius]] |
 | First Pioneer Admiral | Elias Brandt (*Astrassil*) | [[Admiral Elias Brandt]] |
-| Second Pioneer Admiral | (personal name open) | [[Second Pioneer Admiral]] |
+| Second Pioneer Admiral | Keuko Amundsen (locked — 2026-09-19) | [[Keuko Amundsen]] |
 | Confucian Industrial AI | Jīnshū (金淑) | [[Jīnshū]] |
 | Mimir | Living-mine dwarf (locked: Mimir) | [[Mimir]] |
 | Brünnhild | Bismarck archetype (locked: Brünnhild) | [[Brünnhild]] |

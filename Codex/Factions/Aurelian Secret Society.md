@@ -19,12 +19,19 @@ tags:
 **Purpose:** Protect the imperial line of [[House Aurelian]] from the shadows  
 **Hope:** That an Aurelian emperor will finally bring tolerance and safety for Christians
 
+## Names — already the names (locked — 2026-09-19)
+
+- **Public / cover / working order name:** the **Imperial Nursemaids** (also "imperial order of nursemaids").
+- **Those inducted into the truth of the order** (Christian purpose, converted-heir succession, Scripture work): the **Ladies of Our Martyr**.
+- **"Aurelian Secret Society" remains the vault filename and out-of-world index term.** In-world characters do not need a third secret Latin title.
+- *(Supersedes TODO "Formal name of the Aurelian Secret Society (if it has one beyond the descriptive label)"; any reading that Ladies of Our Martyr is only a dead-drop addressee and not the inner-order name; and both "formal inner name... remains open" lines on this page. Ruth's 2026-09-11 dead-drop addressee (the Ladies of Our Martyr) is unchanged. Head nurse stays unnamed.)*
+
 ## Origin — The Ladies of Our Martyr (Imperial Order of Nursemaids)
 The society was originally founded by the **Christian Empress** (the wife of the emperor who supported the conversion of [[Augustinian Aurelius]]), outwardly as an **imperial order of nursemaids** — the **Imperial Nursemaids** — loyal only to the crown, tasked with caring for the children of the imperial line. The Empress formed it as a check against future emperors trying to expose imperial children: she hated the practice of infant exposure, and with the Emperor's blessing created an order of caregivers who would "expose" any future imperial child ordered to be exposed by instead secreting them away into orphanages supported by the crown. The order operates openly through several charities and orphanages under the name of the imperial nursemaids, ostensibly to act as a recruitment pool for the actual caregivers of the imperial family. Their Christian nature is kept secret. They are the **Ladies of Our Martyr** — named after Christ — and their hidden purpose is the preservation of that bloodline.
 
 ### Book I dead-drop
 
-*Locked — 2026-09-11.* Leaving the city after the palace escape, [[Ruth the Maid]] leaves a short charcoal message for the Ladies of Our Martyr: what happened, and that they are heading to [[Lucius Aurelian]]'s estate. She begins explaining the Shattering from the Society's history because Constantine asks what she is doing. Formal inner name beyond this public/hidden pair remains open.
+*Locked — 2026-09-11.* Leaving the city after the palace escape, [[Ruth the Maid]] leaves a short charcoal message for the Ladies of Our Martyr: what happened, and that they are heading to [[Lucius Aurelian]]'s estate. She begins explaining the Shattering from the Society's history because Constantine asks what she is doing. ​~Formal inner name beyond this public/hidden pair remains open~​ **The names are the names (locked — 2026-09-19):** the formal inner name IS “Ladies of Our Martyr” (see § Names above).
 
 ## Core Claim (Locked)
 The official heir of the last great emperor — the man who publicly converted to Christianity after reading Scripture — was the **legitimate successor to the throne**. The civil war that shattered the empire was the result of the empire’s violent opposition to that conversion, not a defect in the succession itself.
@@ -93,7 +100,7 @@ They had already suspected Faustina was a witch. After the attempt on [[Helen Re
 
 ### Book II Open (flag — 2026-09-16)
 
-Formal Society name (if any), full hierarchy, and other cells beyond Ladies of Our Martyr remain **OPEN** — do not invent. Head nurse stays unnamed ([[Appendix A]]).
+​~Formal Society name (if any)...~​ **Resolved (locked — 2026-09-19):** the formal names ARE the Imperial Nursemaids (public) and the Ladies of Our Martyr (inner inductees) — no third formal name (see § Names). Full hierarchy, other cells, geographic reach, and persecution-survival methods remain **OPEN** — do not invent. Head nurse stays unnamed ([[Appendix A]]).
 
 
 ## Known Methods / Facts
@@ -104,7 +111,7 @@ Formal Society name (if any), full hierarchy, and other cells beyond Ladies of O
 - Occasional contact with agents of the Christian Mountain Kingdom. Christian nature hidden from imperial oversight.
 
 ## Open
-- Formal inner name beyond Imperial Nursemaids / Ladies of Our Martyr
+- ~~Formal inner name beyond Imperial Nursemaids / Ladies of Our Martyr~~ **Closed — 2026-09-19:** the names are the names (see § Names).
 - Size, hierarchy, and geographic reach
 - How many other members sit in other successor courts
 - How they have survived crucifixion-level persecution for generations

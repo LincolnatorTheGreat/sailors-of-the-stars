@@ -32,7 +32,7 @@ Felix hears his wife screaming and crying in rage from inside her chambers, and 
 
 **What the reader is meant to believe, on first pass:** grief, or fury, over Constantine's disappearance / near-assassination.
 
-**What the present rage actually is (RULED):** the failed Felix-death plan. [[Faustina Aurelian]] had engineered circumstances expecting Felix to attempt exactly the kind of brave, fatal declaration he does not manage until years later at the abdication — hoping he would get himself killed trying to tell his son he was worthy (or otherwise die by the [[Court Spymaster]]'s hand). He was too much of a coward to take that risk. Her plan is foiled by nothing more dramatic than Felix's own cowardice. Same Long Game already locked on her sheet — step 3, drain Felix, take his graft — she does not need to act directly if she can arrange for him to die by someone else's hand. Supersedes any reading that puts the courtesan-offer in the present.
+**What the present rage actually is (RULED):** the failed Felix-death plan. [[Faustina Aurelian]] had engineered circumstances expecting Felix to attempt exactly the kind of brave, fatal declaration he does not manage until years later at the abdication — hoping he would get himself killed trying to tell his son he was worthy (or otherwise die by the [[Naevius]]'s hand). He was too much of a coward to take that risk. Her plan is foiled by nothing more dramatic than Felix's own cowardice. Same Long Game already locked on her sheet — step 3, drain Felix, take his graft — she does not need to act directly if she can arrange for him to die by someone else's hand. Supersedes any reading that puts the courtesan-offer in the present.
 
 ### Flashback (years earlier, right after the reward night) — RULED (2026-09-16)
 
@@ -61,16 +61,16 @@ As she leaves, she looks back once and tells him to stop thinking about having b
 
 > [!NOTE] Merged from `01-05 The Performance.md` — archived 2026-09-17 (canon preserved below)
 
-> [!NOTE] Beat notes — new material, locked 2026-09-13, from [[Felix Aurelian]] § Want and Wound and [[Court Spymaster]] § The reward
+> [!NOTE] Beat notes — new material, locked 2026-09-13, from [[Felix Aurelian]] § Want and Wound and [[Naevius]] § The reward
 > **Placement confirmed:** predates the palace escape with Ruth (see [[Book I Contact#Incident one — palace escape (not the throat)|Book I Contact § Incident one]] — palace escape). Sequence 0.5 stands as the pre-escape slot.
 
-A flashback to Constantine's childhood: Felix, under direct threat of death from the [[Court Spymaster]], berates his own son as a failure. He knows exactly what Constantine actually is — brilliant, good, of genuinely impeccable moral character — and says the opposite anyway, because refusing means dying and leaving the boy with nothing at all.
+A flashback to Constantine's childhood: Felix, under direct threat of death from the [[Naevius]], berates his own son as a failure. He knows exactly what Constantine actually is — brilliant, good, of genuinely impeccable moral character — and says the opposite anyway, because refusing means dying and leaving the boy with nothing at all.
 
 Inside that memory, a worse one surfaces: afterward, the spymaster cruelly congratulates him on his "performance," and rewards him with a new, extraordinarily beautiful, wildly seductive courtesan to enjoy — unbeknownst to the reader at the time, [[Kyouka]]. Not generosity. Conditioning, the same instrument used on the tutors, now turned on Felix personally. This is the actual origin of "the incredible night" already locked on [[01-23 The Courtesan]] — not chance, but payment for cruelty, with the nameless girl eventually conceived from an encounter that began as a reward for an act against her own half-brother.
 
 ### The connection to the assassin leader's PTSD
 
-*Locked — 2026-09-13.* This scene supplies the missing cause behind an already-locked beat: the assassin leader's PTSD trigger (a hand catching a sword) comes from being ordered to "dispose of the pregnant courtesan who was Kyouka" (see [[Book I Contact]] § forest ambush). That order only exists because this reward encounter produced a pregnancy that became a political liability — the spymaster's own conditioning scheme created the loose end he then tried, catastrophically, to eliminate. He lost an eye to it. See [[Court Spymaster#The reward|Court Spymaster § The reward]].
+*Locked — 2026-09-13.* This scene supplies the missing cause behind an already-locked beat: the assassin leader's PTSD trigger (a hand catching a sword) comes from being ordered to "dispose of the pregnant courtesan who was Kyouka" (see [[Book I Contact]] § forest ambush). That order only exists because this reward encounter produced a pregnancy that became a political liability — the spymaster's own conditioning scheme created the loose end he then tried, catastrophically, to eliminate. He lost an eye to it. See [[Naevius#The reward|Court Spymaster § The reward]].
 
 ---
 

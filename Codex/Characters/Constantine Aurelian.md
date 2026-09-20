@@ -53,7 +53,7 @@ To be worthy. Trauma: told he was unworthy as a child and believed it. Impostor 
 
 ### The mechanism, on his father's side
 
-*Locked — 2026-09-13.* the [[Court Spymaster]] ordered his tutors to call him inadequate, and separately forced [[Felix Aurelian]] himself, under threat of death, to personally berate him as a failure — the single most credible possible source for the lie, since a child has no framework for suspecting his own father is lying under duress. See [[Felix Aurelian#Want and Wound (locked — 2026-09-13)|Felix Aurelian § Want and Wound]]. **Resolved 2026-09-13: he does learn this, publicly, at the abdication** (see [[01-64 Book I Closer — Abdication#The public denouncement|01-21 Book I Closer — Abdication § The public denouncement]] — Felix declares the spymaster's crimes in open court **while the city gates are still shut** (Constantine not yet present); **after the gates open**, he tells Constantine **face to face** that he knew he was worthy all along. *(Two moments — locked 2026-09-16; supersedes "in open court / publicly" as a single combined beat.)* This means Book I ends with the relationship already repaired at the root; the two Endgame father-scenes are its continuation and deepening, not its origin.
+*Locked — 2026-09-13.* the [[Naevius]] ordered his tutors to call him inadequate, and separately forced [[Felix Aurelian]] himself, under threat of death, to personally berate him as a failure — the single most credible possible source for the lie, since a child has no framework for suspecting his own father is lying under duress. See [[Felix Aurelian#Want and Wound (locked — 2026-09-13)|Felix Aurelian § Want and Wound]]. **Resolved 2026-09-13: he does learn this, publicly, at the abdication** (see [[01-64 Book I Closer — Abdication#The public denouncement|01-21 Book I Closer — Abdication § The public denouncement]] — Felix declares the spymaster's crimes in open court **while the city gates are still shut** (Constantine not yet present); **after the gates open**, he tells Constantine **face to face** that he knew he was worthy all along. *(Two moments — locked 2026-09-16; supersedes "in open court / publicly" as a single combined beat.)* This means Book I ends with the relationship already repaired at the root; the two Endgame father-scenes are its continuation and deepening, not its origin.
 
 The mechanism of the wound on page one: he notices a book that was not in the library yesterday and talks himself out of trusting his own correct perception.
 
@@ -86,9 +86,9 @@ The Inversion is the moment Constantine becomes, in his own eyes, a true and wor
 
 ### Opponent — the same tutor (locked — 2026-09-16)
 
-The opposition puts forward a **prominent thinker** as their champion in the debate. Behind the scenes he is supported by [[Narcissah]]'s proxies. That thinker **is the same man** Constantine quoted Scripture at in [[01-01 The Tutor's Proof]] — the **replacement / second tutor** (the one who bolted when the heir pulled the book; not the first tutor who vanished after the Euclid break). Name still open unless locked elsewhere.
+The opposition puts forward a **prominent thinker** as their champion in the debate. Behind the scenes he is supported by [[Narcissah]]'s proxies. That thinker **is the same man** Constantine quoted Scripture at in [[01-01 The Tutor's Proof]] — the **replacement / second tutor** (the one who bolted when the heir pulled the book; not the first tutor who vanished after the Euclid break). **Name locked — 2026-09-19:** this is **Quintus**; the first Euclid-door tutor was **Heliodorus** (see [[Constantine Aurelian#Court Politics & Childhood|§ Court Politics & Childhood]]).
 
-**What the interests behind him want:** a **surveillance and censorship state**, ostensibly to stop the book from spreading — and, under that cover, to **seize power from the shadows** the way the old [[Court Spymaster]] did.
+**What the interests behind him want:** a **surveillance and censorship state**, ostensibly to stop the book from spreading — and, under that cover, to **seize power from the shadows** the way the old [[Naevius]] did.
 
 ### Lead-up — full structural rhyme with bringing Scripture (locked — 2026-09-16)
 
@@ -132,7 +132,7 @@ The declaration, its lead-up, and the live reading/commentary are a **direct str
 | Audience | Private | **Open court**, heard by the world |
 | Entry | Have you read it? / no / well, I have | **Same** — tutor's *no* is trembling recognition of the rhyme |
 | Aim | Prove the good book **right** | Prove the evil book **wrong** (inevitability; threat's shape conceded) |
-| Stakes behind the tutor | [[Court Spymaster]]'s charade | Surveillance/censorship state as Spymaster-shaped power-grab |
+| Stakes behind the tutor | [[Naevius]]'s charade | Surveillance/censorship state as Spymaster-shaped power-grab |
 
 Write the endgame arc so a reader who remembers Faustina's plant, the secondary-source stall, and the closet quote feels the full rhyme — not only the last line — without a narrator label.
 
@@ -221,6 +221,11 @@ Constantine is a **direct descendant** of the official, **legitimate heir** of t
 
 Constantine himself is not an open convert at story start.
 
+## Full siblings — Sabina and Lucilla (locked — 2026-09-19)
+
+- **Sabina Aurelian** and **Lucilla Aurelian**: [[Felix Aurelian]]'s daughters; Constantine's **only full siblings**, besides himself the only son. Two sisters by Faustina.
+- They exist so the assassination is even dumber. **Do not promote them to plot engines in this pass.** No personalities, ages, or marriages invented. *(Supersedes "Constantine's two full sisters — names open.")*
+
 ## Opening sequence (locked — 2026-09-11)
 
 Moved to scene → [[01-01 The Tutor's Proof]]
@@ -277,7 +282,7 @@ In the Capital State the Aurelian emperor is largely a **figurehead**. Courtiers
 Constantine is the exception the court failed to finish smothering:
 - At age **11–12** (locked — 2026-09-16), at a birthday party, he impressed his paternal uncle [[Lucius Aurelian]] with intelligence and curiosity. **Two trips** (locked — 2026-09-17): Lucius offers to tutor and is **ejected**. He is **not present** when Constantine later casts the lightning-bolt spell after seeing it once. Lucius **hears the rumors** of that cast and storms back. See [[Lucius Aurelian#Tutorship History (Locked)|Lucius § Tutorship History]] and § The Performance.
 - Courtiers also blocked the tutorship with “accidental” scheduling conflicts and interruptions.
-- Once the court recognized how bright he was, they replaced his tutors and told him the old ones had left because he wasn't good enough. Deliberate: they wanted the failure to feel like his.
+- Once the court recognized how bright he was, they replaced his tutors and told him the old ones had left because he wasn't good enough. Deliberate: they wanted the failure to feel like his. **Tutors (locked — 2026-09-19):** tutor one was **Heliodorus** (the failed Euclid-door tutor — the door-slam stays the point); tutor two, the replacement, was **Quintus** (the secondary-sources tutor of [[01-01 The Tutor's Proof]]/[[01-04 Tutor Two — Secondary Sources]], who bolted when the heir pulled the book). *(Supersedes "Tutor names (do not invent)." Keep both interchangeable enough that the door-slam stays the point.)*
 - Relentless self-study in the imperial library. Several languages by comparing translations. Mechanics and mathematics demonstrated to tutors who were quietly terrified.
 - Lucius returned to his estates in frustration. Constantine kept fond memories of a wise, fatherly uncle — which is why he flees toward those lands.
 
@@ -287,7 +292,7 @@ Constantine is the exception the court failed to finish smothering:
 
 1. Constantine has seen the lightning-bolt spell **once** (Lucius's working). It is feared not for wounds but because it often **stops the heart** with little visible damage. **[[Lucius Aurelian]] is not at the party when the boy casts** (locked — 2026-09-17).
 2. After seeing it **once**, Constantine replicates it at the birthday party and casts it to impress his tutor. His geometry genius makes that possible — Platonic magic is nested 3-D visualization. Lucius learns of the cast by **rumor**, which is why he comes storming back (see [[Lucius Aurelian#Tutorship History (Locked)|Lucius § Tutorship History]]).
-3. Under the [[Court Spymaster]]'s coercion, [[Felix Aurelian]] berates him for being suicidally careless with such a dangerous spell and **bans him from magic** until he learns responsibility.
+3. Under the [[Naevius]]'s coercion, [[Felix Aurelian]] berates him for being suicidally careless with such a dangerous spell and **bans him from magic** until he learns responsibility.
 4. To Constantine, this is the first and only time his father was ever angry with him.
 
 **Ages (locked — 2026-09-16):** the birthday party happens when Constantine is **11–12**. *(Supersedes any "young child" framing that implied a toddler-age cast.)*
@@ -312,7 +317,7 @@ Constantine is the exception the court failed to finish smothering:
 
 **Supersedes Cycle 7 insofar as it boxed him as an EM/plasma specialist — overdone.** He is **very good at EM Platonic work because he likes EM-theory math** — he is **NOT limited to it**. Defib, shields, water effects, railgun = **tools he can use, not a class lock.** A deliberate character motif remains: Constantine uses **cleverness and advanced understanding of colonial physics** to engineer creative spells that specifically counter the raw power of the hybrid witch-mages ([[Platonic Mage-Witches]]) — a distinct niche from [[Lucius Aurelian]] (accomplished war mage generally) and [[Sasha Veld]] (builds physical technology). A useful set, not an exclusive domain:
 
-1. **Lightning bolt as defibrillator (Book II).** He uses it to restart/stabilize a stopped heart (poison simplified to a plain paralytic that stops both heart and respiration), keeping someone alive via CPR until real help arrives. **Major closure:** this is literally the same spell from his original casting trauma — the coercion locked above was specifically about this spell being dangerous and heart-stopping ([[Constantine Aurelian#The Performance — lightning berating|§ The Performance]]). Using it to **restart** a heart is the precise, literal inverse of the exact danger that once terrified his father into cruelty. Extends the coercion theme with a concrete instance: Felix's scream was coerced by the [[Court Spymaster]]; he actually wanted to scold Constantine for recklessness **and** tell him he was proud of his talent, but couldn't (see [[Felix Aurelian]] § The Performance berating trigger). **Keep this pairing explicit when drafted — not a vague growth moment, a precise closed loop on one spell.** No conflict with the [[Platonic Mage-Witches|lightning berserker (Severiana)]] — she is defined by sadism-fueled, orgasm-escalated mastery, not exclusive access to the element; same relationship as two characters both knowing "fire magic" at different levels.
+1. **Lightning bolt as defibrillator (Book II).** He uses it to restart/stabilize a stopped heart (poison simplified to a plain paralytic that stops both heart and respiration), keeping someone alive via CPR until real help arrives. **Major closure:** this is literally the same spell from his original casting trauma — the coercion locked above was specifically about this spell being dangerous and heart-stopping ([[Constantine Aurelian#The Performance — lightning berating|§ The Performance]]). Using it to **restart** a heart is the precise, literal inverse of the exact danger that once terrified his father into cruelty. Extends the coercion theme with a concrete instance: Felix's scream was coerced by the [[Naevius]]; he actually wanted to scold Constantine for recklessness **and** tell him he was proud of his talent, but couldn't (see [[Felix Aurelian]] § The Performance berating trigger). **Keep this pairing explicit when drafted — not a vague growth moment, a precise closed loop on one spell.** No conflict with the [[Platonic Mage-Witches|lightning berserker (Severiana)]] — she is defined by sadism-fueled, orgasm-escalated mastery, not exclusive access to the element; same relationship as two characters both knowing "fire magic" at different levels.
 2. **Lightning shield** — a cold-plasma-field wall **grounding/short-circuiting the lightning berserker's bolts**. Precise payoff of the established Platonic-Mage-vs-hybrid-witch trade-off (versatility/precision vs. raw power) — he wins on the exact axis his tradition is supposed to win on, not by out-powering her.
 3. **Water armor**, countering the fire witch — a skintight water covering using the real **Leidenfrost effect** (flash-to-steam insulation) to make troops resistant to sustained flame — but **NOT** to the concussive force of fireballs, and only for as long as water supply lasts for resupply. Precisely scoped, not a universal counter.
 4. **Railgun** — suspended, magically-constructed oppositely-charged **plasma rails** accelerating a conductive projectile (real electromagnetic physics; magic supplies the rails). Gives him a genuine offensive capability alongside the prior defensive/utility spells. *(Tools, not a class lock.)*
@@ -361,7 +366,7 @@ Moved to scene → [[05-44 Pre-bat — Constantine]]
 - **[[Faustina Aurelian]]**: Mother. In Book I he leaves believing she comforted him and found him a book. The costume is real warmth and a trap at once. Do not brief him in Book I. He learns she was still alive as fuel on the square, not before.
 - **[[Ruth the Maid]]**: Wet nurse and lifelong caregiver; she loves him as a son and nearly died saving him. Pulse habit. Member of the Christian [[Aurelian Secret Society]].
 - **[[Lucius Aurelian]]**: Paternal uncle. Destination of the flight. First person to tell him, on arrival at the manor, that he was worthy of tutelage and that the spymaster had robbed him of it — true, and not enough to kill the wound on its own. Much later, the one who tells him he has completed the philosophical argument from [[01-29 Two Catches Only]], and that the student has finally surpassed the teacher.
-- **[[Court Spymaster]]**: Executes him personally, at the end of Book I, with a thermal-expansion crown of thorns built from materials science learned from the colonists. See [[01-66 The Crown of Thorns]].
+- **[[Naevius]]**: Executes him personally, at the end of Book I, with a thermal-expansion crown of thorns built from materials science learned from the colonists. See [[01-66 The Crown of Thorns]].
 - **[[Sasha Veld]]**: Mentor → fiancée at end of Book I after late conversion (RULED 2026-09-16); wedding **TO CONFIRM**. Impromptu beheading after the election audience. Faustina's "blacksmith barbarian from the sky."
 - **[[Daisy]]**: AR agent. Aggressive shipper. The voice that IDs Narcissah at the labor-firm audience.
 - **[[Narcissah]]**: Received at court. Almost claimed as family (leave that beat alone — Public Square / almost-claimed material unchanged). The voice that later tells him winning was the apocalypse and that the shield is his mother. **Locked 2026-09-15 (A10/A11; scheme — 2026-09-16):** square-born scheme — extract his world-saving forgiveness then laugh in his face; when he forgives she sees herself in his eyes and actually repents (not an act); she dies in holy light as he arrives. Signs the inscribed [[The Apotheosis of Bliss]] as his **repenting older sister**. See § The fall answered, § The inscribed copy.
@@ -372,4 +377,4 @@ His claim is not merely “he holds the old capital.” The locked historical po
 
 **Open plot thread, future books, not this arc (added 2026-09-13).** Some of the successor states he restores as legitimate rulership may be the same states that legally sold humans into the lizardman slave markets over centuries — see [[Lizardmen#How II'red'uss acquired Marcus, and the slave-market pivot (locked — 2026-09-13)|Lizardmen § How II'red'uss acquired Marcus]], and the slave-market pivot. A real historical/political reckoning, distinct from the Basilisk material, once the colonists piece together where generations of "missing" slaves actually went.
 
-Related: [[Court Spymaster]] · [[Book I Contact]] · [[Endgame Locks]] · [[Faustina Aurelian]]
+Related: [[Naevius]] · [[Book I Contact]] · [[Endgame Locks]] · [[Faustina Aurelian]]

@@ -26,9 +26,9 @@ it locked, move the row to [[Name Roster]], delete it here.
 
 | Role | Where the "open" marker actually lives |
 |---|---|
-| Court Spymaster | [[Court Spymaster]] · [[Name Roster]] |
+| Court Spymaster | [[Naevius]] · [[Name Roster]] |
 | Second Pioneer Admiral | [[Second Pioneer Admiral]] · [[Name Roster]] |
-| Yume-tan's Captain | [[Yume-tan's Captain]] — "Personal name **open**. Do not invent." |
+| Yume-tan's Captain | [[Keuko Amundsen]] — personal name **locked — 2026-09-19: Keuko Amundsen** |
 | Snow-elf princess | [[05-39 The Snow-Elf Princess]] |
 | Glacier knight (her failed protector; later Willow's translator) | [[05-40 The Glacier Knight]] |
 | First-sculpture witness (the slave-father's son) | [[Narcissah#First sculpture (locked — 2026-09-10)\|Narcissah § First sculpture]] — "Name still open" |
@@ -38,8 +38,8 @@ it locked, move the row to [[Name Roster]], delete it here.
 | The Satyr | [[Willow]] § Hippie-nymphs · [[Witches]] |
 | Local noble (Lucius's scholarly friend; brings pierced forest armor; first political ally outside Lucius) | [[Book I]] · [[Lucius Aurelian#First ally — the local noble\|Lucius Aurelian § First ally]] — **unnamed; do not invent** |
 | Local noble's huntsman (finds forest bodies after the ambush) | [[Book I]] · [[Lucius Aurelian]] § First ally — **unnamed; do not invent** |
-| The assassin leader (Kyouka's eye, later liquidated by the spymaster) | [[Court Spymaster]] § The two assassins |
-| His replacement (the sloppy serial-killer assassin) | [[Court Spymaster]] § The two assassins |
+| The assassin leader (Kyouka's eye, later liquidated by the spymaster) | [[Naevius]] § The two assassins |
+| His replacement (the sloppy serial-killer assassin) | [[Naevius]] § The two assassins |
 | The nymph prophet (formerly listed as author of [[The Apotheosis of Bliss]]) | [[The Apotheosis of Bliss]] · [[Nymphs]] — **AUTHOR ASK (2026-09-15): do NOT remove this row yet.** Apotheosis authorship is now locked to [[Narcissah]] (supersedes nymph-prophet author). Confirm whether this role should be retired, reassigned, or kept for a different unnamed nymph figure. |
 | The old flame (homeworld priest; plaguecraft expert; II'red'uss's married-couple-bit partner; Narcissah's adoptive mother — love is performance) | [[Lizardmen]] § The old flame · [[Narcissah]] § Family triad |
 | The captured Roman commander who trains the red-team legion | [[Lizardmen]] § The Red-Team Legion |

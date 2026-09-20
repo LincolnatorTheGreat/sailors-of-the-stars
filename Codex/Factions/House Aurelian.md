@@ -11,7 +11,8 @@ tags:
 # House Aurelian
 
 **Realm:** [[Aurelia]] (the Capital State; formal Latin name locked 2026-09-16) — smallest successor state, still holds the old imperial capital  
-**Current heir:** [[Constantine Aurelian]]  
+**Current heir:** [[Constantine Aurelian]]
+**Felix's daughters (locked — 2026-09-19):** Sabina Aurelian and Lucilla Aurelian — Constantine's only full siblings. *(Roster context only.)*  
 **Claim:** Direct descent from the last great emperor’s **official, legitimate heir** — the man whose public conversion to Christianity triggered the civil war that split the empire
 
 ## Founding (locked — 2026-09-16)
@@ -46,4 +47,4 @@ The Aurelian emperor in the capital is largely a **figurehead**. Courtiers, advi
 - Political goal of both Constantine’s arc and the society: restore a unified empire that can tolerate Christians — now with the unexpected backing of starfaring Christian colonists
 
 
-Related: [[Court Spymaster]]
+Related: [[Naevius]]

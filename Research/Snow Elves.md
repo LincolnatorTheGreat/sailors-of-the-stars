@@ -37,11 +37,11 @@ Inhabiting protected valleys of the northern mountain range, where glaciers and 
 - Clothing/armor woven from natural fibers, wood pulp, and **pykrete** (ice-reinforced composite).
 - Male elves grow tools via tree-spirit bonds or forge from ice via glacier-spirit bonds.
 
-## The princess (locked — 2026-09-12)
+## The princess — Isolde (locked — 2026-09-12; name locked — 2026-09-19)
 
 Moved to scene → [[05-39 The Snow-Elf Princess]]
 
-## The glacier knight (locked — 2026-09-12)
+## The glacier knight — Ansgar (locked — 2026-09-12; name locked — 2026-09-19)
 
 Moved to scene → [[05-40 The Glacier Knight]]
 

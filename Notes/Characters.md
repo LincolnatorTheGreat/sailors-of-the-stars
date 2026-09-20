@@ -25,7 +25,7 @@ Master index of all character notes. Obsidian wikilinks throughout.
 
 ## Colonial – Command
 - [[Admiral Elias Brandt]] — Veteran flag officer; fleet command; widower; steadfast against [[Inari Tamamo]] (locked: Elias Brandt)
-- [[Second Pioneer Admiral]] — Industrial / systems type (name open)
+- [[Keuko Amundsen]] — Runabout (*Yumebari*) captain; industrial / systems type (name locked — 2026-09-19). [[Second Pioneer Admiral]] is a redirect only.
 
 ## Colonial – Ship & Base AIs
 → [[AI Roster]]
@@ -55,9 +55,9 @@ Master index of all character notes. Obsidian wikilinks throughout.
 - [[Marcus Aurelian]] — Younger brother of the converting heir; eternal captive “rocking chair” of [[IIreduss|II'red'uss]]; father of [[Narcissah]]
 - [[Caesar Aurelian]] — Supporting figure of the line
 - [[Ruth the Maid]] — Wet nurse; [[Aurelian Secret Society]] operative; meant to confiscate the planted book quietly; a day too late (corrected 2026-09-16)
-- Constantine's two full sisters — names open
+- Constantine's two full sisters — **Locked — 2026-09-19: Sabina and Lucilla Aurelian**
 - Nameless girl — Kyouka × Felix; never named; ~7–8 at rescue; adopted by Felix and Ruth
-- [[Court Spymaster]] — Ordered the assassination (name open)
+- [[Naevius]] — the [[Court Spymaster]]; ordered the assassination (personal name locked — 2026-09-19)
 
 ## Locals – Eastern Kitsune Empire
 - [[Inari Tamamo]] — The Empress; hedonist; mother of [[Kyouka]] and [[Inari Haruka]]; grandmother who visits the nameless girl

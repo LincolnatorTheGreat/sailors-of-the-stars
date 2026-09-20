@@ -5,7 +5,7 @@ sequence: 15
 act: 1
 chapter: 15
 status: idea
-pov: "[[Court Spymaster]]"
+pov: "[[Naevius]]"
 synopsis: "Interlude: the chess humiliation; the caravan report."
 location: ""
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/Interlude — The Chess Humiliation - Notes.md

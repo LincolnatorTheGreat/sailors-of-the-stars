@@ -150,7 +150,7 @@ Saxton is **the ornithologist [[Richter]] helped deploy the bird recorders**. Th
 
 ### The killer's trap (locked — 2026-09-16)
 
-1. The replacement assassin ([[Court Spymaster]] § The replacement) learns that **Marcus's brother is on his own in the wilderness most of the time**, and tries to **trap and kill him**.
+1. The replacement assassin ([[Naevius]] § The replacement) learns that **Marcus's brother is on his own in the wilderness most of the time**, and tries to **trap and kill him**.
 2. **Saxton plays the Road Runner** in this chase, but he is **eventually trapped**.
 3. This happens **at the same moment he finally traps [[Cloudrunner]]**, the two of them **in view of each other**.
 4. As the assassin **starts trying to cut his body apart with a saw**, Saxton **remotely releases the trap** and lets [[Cloudrunner]] go.

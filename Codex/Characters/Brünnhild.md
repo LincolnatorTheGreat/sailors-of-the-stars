@@ -31,17 +31,17 @@ The spaceplane itself has nuclear-hybrid jet engines: below ~Mach 2.5 the nuclea
 - Spacer dress uniform incorporating spaceplane hull features as rigging
 - As [[Lucius Aurelian]] meets her (locked — 2026-09-10): revealing military overcoat and little else — already a scandal by his manners; [[Aelindoriel]] is a different scale after that
 - Mother-hen demeanor
-- Accompanied by three autonomous utility/construction repair bots that appear as **adorable loli arachne-girl triplets** with hard hats and utility belts (vaguely Tachikoma-like morphology)
+- Accompanied by three autonomous utility/construction repair bots ~~that appear as adorable loli arachne-girl triplets~~ **Visual (locked — 2026-09-19): large-eyed jumping spiders with personality, same design family as [[Jīnshū]]'s metal rabbits (basalt-fiber fur rabbits that ship the pair) — animal-mech mascots, not girls, not children, not humanoid arachne. Hard hats / utility belts may stay as optional kit gags if they still read as bots. Do not put them in schoolgirl or loli framing. They do NOT speak; no personal names; personality is body language, hops, head-tilts, tool-waving.** ~~(vaguely Tachikoma-like morphology)~~
 
 ## Personality
 - Mild mother hen
-- Protective of crew and of her arachne triplets
+- Protective of crew and of her repair bots
 - Competent, professional, less eccentric than the pure ship AIs in social presentation (still stylized, not photoreal)
 
 ## Relationships
 - **Away Team**: Primary airlift, ISR, and fuel logistics.
 - **[[Richter]]**: Refuels the VTOL regularly.
-- **Arachne triplets**: Subordinate repair/construction bots under her care.
+- **Repair bots** (locked — 2026-09-19): three autonomous utility/construction bots under her care — jumping-spider animal-mech mascots (Jīnshū's metal-rabbit design family), not girls and not arachne-girl triplets. See § Visual Description.
 - **[[Lucius Aurelian]]**: One of the first two humanoid avatars he meets (with Richter), before Dori.
 
 ## Notes

@@ -4,7 +4,7 @@
 
 ### Scene blocking (2026-09-17)
 
-**Setting (locked — 2026-09-17):** the [[Court Spymaster]]'s private chambers — cold, functional, no scrolls for their own sake. Everything in the room is a tool.
+**Setting (locked — 2026-09-17):** the [[Naevius]]'s private chambers — cold, functional, no scrolls for their own sake. Everything in the room is a tool.
 
 **Structure (locked — 2026-09-17):** in person, picking up **mid-pattern** — this is at least the **second or third** such meeting between the spymaster and [[Constantine Aurelian]]'s tutor. No flashback to the first meeting; the pattern is conveyed through dialogue and the spymaster's weary, mounting contempt.
 
