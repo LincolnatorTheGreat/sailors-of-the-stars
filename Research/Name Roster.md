@@ -3,7 +3,7 @@ type: research
 title: Name Roster
 researchType: worldbuilding
 created: 2026-09-12
-modified: 2026-09-17
+modified: 2026-09-19
 tags:
   - sailors-of-the-stars/Canon/Locked
   - sailors-of-the-stars/Canon/Open
@@ -44,7 +44,7 @@ Open personal names are **not** listed here. See [[Appendix A]] and [[TODO]].
 | Maid / Wet nurse | Ruth | [[Ruth the Maid]] |
 | Court Spymaster | Naevius (locked — 2026-09-19) | [[Naevius]] |
 | First Pioneer Admiral | Elias Brandt (*Astrassil*) | [[Admiral Elias Brandt]] |
-| Second Pioneer Admiral | Keuko Amundsen (locked — 2026-09-19) | [[Keiko Amundsen]] |
+| Second Pioneer Admiral | Keiko Amundsen (locked — 2026-09-19; female) | [[Keiko Amundsen]] |
 | Confucian Industrial AI | Jīnshū (金淑) | [[Jīnshū]] |
 | Mimir | Living-mine dwarf (locked: Mimir) | [[Mimir]] |
 | Brünnhild | Bismarck archetype (locked: Brünnhild) | [[Brünnhild]] |
@@ -78,4 +78,5 @@ Open personal names are **not** listed here. See [[Appendix A]] and [[TODO]].
 | Earth succubus (Tullia's daughter) | Hippodamia (locked — 2026-09-19) | [[Hippodamia]] |
 | Catgirl first mate | Tsubaki (locked — 2026-09-19) | [[Tsubaki]] |
 | Crew lamia | Glyke (locked — 2026-09-19) | [[Glyke]] |
+| Saxton's tanuki love interest (Shizune's daughter) | Hayate (locked — 2026-09-19) | [[Hayate]] |
 Related: [[World Bible]] · [[AI Roster]] · [[Successor States]] · [[Appendix A]]
