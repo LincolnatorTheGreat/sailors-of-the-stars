@@ -6,7 +6,6 @@ modified: 2026-09-19
 tags:
   - sailors-of-the-stars/Book/II
   - sailors-of-the-stars/Canon/Locked
-  - sailors-of-the-stars/Faction/Lizardman_Empire
   - sailors-of-the-stars/Tradition/Platonic_Mages
   - sailors-of-the-stars/Tradition/Witchery
 ---
