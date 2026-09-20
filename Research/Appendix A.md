@@ -35,9 +35,6 @@ tags:
 | That noble's huntsman | [[Lucius Aurelian]] § First ally |
 | Assassin leader | [[Naevius]] § The two assassins |
 | His replacement | [[Naevius]] § The two assassins |
-| Mining Base AI | AI roster / Jīnshū notes |
-| Bunny Daycare Doctor | [[Bunny Daycare Doctor]] |
-| Security-operator husband | same household |
 | Successor-state philosopher names | [[Successor States]] |
 | Trailing main-colony ship names beyond *Lucerna Davidis* | fleet notes |
 | Old flame | [[Lizardmen]] § The old flame |
@@ -67,6 +64,9 @@ tags:
 - *Yumebari* captain — [[Keiko Amundsen]]
 - Court Spymaster — [[Naevius]]
 - Confucian industrial AI — [[Jīnshū]]
+- Mining Base AI — [[Mimir]] (living-mine dwarf; Chang'e is Jīnshū's pet name, not a second AI)
+- Bunny Daycare Doctor — [[Rebecca Foster]]
+- Security-operator husband — [[Benjamin Foster]]
 - Lucius's AR agent — [[Gregorius]]
 - The Uncle — [[Lucius Aurelian]]
 - Figurehead emperor — [[Felix Aurelian]]
