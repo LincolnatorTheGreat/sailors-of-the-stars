@@ -87,9 +87,10 @@ Unchanged from the locked chapter list (Structure Draft §22), plus one proposed
 ### Season 1: Arrival (months 1–3)
 
 24. **The door.** "The most worthy student… in learning magic"; Marcus hears "the mysteries"; "I nearly attacked the guards" [Marcus] (POV locked 2026-09-16: shows the mistranslation)
-25. **Maps as rent;** mission architecture, stopping short of the drive [Lucius] (POV locked 2026-09-16; Constantine repeatedly confirms the unbelievable claims with his own commentary)
-26. **Helen, the local doctor** (placement locked 2026-09-16: right after arrival): Helen begins treating local people and spreading **crop rotation and modern farming techniques** [an unnamed local villager / patient] (POV locked 2026-09-16; **later one of the killer's victims**, ch. 41) — **named specifics (locked — 2026-09-18): potatoes (staple), industrial hemp (cash crop; decorticator designs), GM cocoa bred for mild climates (seed bank + onboard GM capacity = Helen; engineered livestock sequences/frozen embryos = Saxton). Cocoa arc: Marcus history lesson → Lucius asks for seeds (Book I back half); chocolate debuts as a luxury at an early Book II court function; the same chocolate is the candy dropped at Constantine's acclamation.**
-27. **Lucius interrogates Ruth** → the Society is revealed. Ruth admits she meant to take the book quietly and was a day too late. [Lucius] (POV locked 2026-09-16)
+25. **Lucius interrogates Ruth** → the Society is revealed. Ruth admits she meant to take the book quietly and was a day too late. [Lucius] (POV locked 2026-09-16)
+26. **Maps as rent;** mission architecture, stopping short of the drive [Lucius] (POV locked 2026-09-16; Constantine repeatedly confirms the unbelievable claims with his own commentary)
+    - **Also carries (locked — 2026-09-20):** the rifle demo; Sasha's dramatized sword duel against a new, unnamed guard captain — *"Only for fun. Wanna spar?"* (guard captain's name OPEN — do not invent); Helen's verbal offer to serve as doctor/healer.
+27. **Helen, the local doctor** (~~placement locked 2026-09-16: right after arrival~~ **reorder locked — 2026-09-20: now ch. 27, after Maps as rent; supersedes the 2026-09-16 placement lock on this chapter — new order: 24 the door → 25 Ruth interrogation → 26 Maps as rent → 27 Helen, the local doctor → 28 the bolt, unchanged as culmination**): Helen begins treating local people and spreading **crop rotation and modern farming techniques** [an unnamed local villager / patient] (POV locked 2026-09-16; **later one of the killer's victims**, ch. 41) — **named specifics (locked — 2026-09-18): potatoes (staple), industrial hemp (cash crop; decorticator designs), GM cocoa bred for mild climates (seed bank + onboard GM capacity = Helen; engineered livestock sequences/frozen embryos = Saxton). Cocoa arc: Marcus history lesson → Lucius asks for seeds (Book I back half); chocolate debuts as a luxury at an early Book II court function; the same chocolate is the candy dropped at Constantine's acclamation.**
 28. **The bolt, then the later sitting** [Lucius] (POV and structure locked 2026-09-16) ✱01-12 ✱01-13 ✱01-14 ✱01-15
     - **Scene 1, the yard.** The mistranslation weeks and rifle demos lead into the argument.
       - Lucius **already knows** the colonists consider mystic belief dangerous.
@@ -111,6 +112,9 @@ Unchanged from the locked chapter list (Structure Draft §22), plus one proposed
 
 34. **Metrology and bins** ✱01-11 [a local smith (unnamed)] (POV locked 2026-09-16): Sasha begins training the smiths in precision measurement (surface plates; the interchangeable-parts bins).
 35. ⇄ **Saxton's first visit:** bear hugs, samples, the frying-pan sparring match with Sasha, riding lessons begin; ⇄ Bucephalus arrives as a foal [Constantine]
+    - **Also carries (locked — 2026-09-20):** the **TF2 comics gift** (proposed placement — see [[Saxton Hale]] § TF2 comics).
+    - **Sword-spar mechanism (locked — 2026-09-20, for the already-locked outcome):** Saxton could win via his armored skin, but treats a solid hit as a proper hit — gentleman's rules; the spar lands as already locked.
+    - **Proposed Scene 2 (guard POV):** the frying-pan duel told from a guard's perspective. [Open for placement]
 36. **Circuits, the telegraph (Morse) and the heliograph** (heliograph placement locked 2026-09-16); Lucius sees letters crossing a continent [Constantine] (POV locked 2026-09-16; Constantine immediately compares it to **Polybius squares**)
     - **Private demo (locked 2026-09-17):** after the telegraph, the colonists show Lucius alone a spark-gap **wireless telegraph**.
 37. ⇄ **The legion forms:** CAD plate, officer drills, **wargaming begins**. Constantine takes on active command training, moved earlier to give him agency. [Constantine]
@@ -137,7 +141,7 @@ Unchanged from the locked chapter list (Structure Draft §22), plus one proposed
 
 47. **The chain shirt.** That morning Lucius sees the man at work and his moral turn is complete; **that evening** the man foils the killer on his way home [Lucius → ⇄ the man]
 48. **Lucius begins freeing his slaves quietly;** Constantine's moral pushback, now voiced [the chain-shirt man] (POV locked 2026-09-16)
-49. **Saxton's trap:** the saw; Cloudrunner caught and released; the rescue; Cloudrunner wounded, the killer wounded; Saxton nurses the wyvern [Cloudrunner only] (POV locked 2026-09-16)
+49. **Saxton's trap:** the saw; Cloudrunner caught and released; the rescue; Cloudrunner wounded, the killer wounded; Saxton nurses the wyvern [Cloudrunner only] (POV locked 2026-09-16) **Book I arc boundary (locked — 2026-09-20):** Cloudrunner's Book I arc ENDS here (the trap/nursing). Everything built on top since (dominance-taming reveal, wyvern-liberation heist capers, gadget arsenal, Air Marshal duel mechanics, the tanuki girlfriend) is Book II — no Book I placement needed.
 50. **Sasha's fury** → she starts building the V-1s [Jack, watching her build] (POV locked 2026-09-16)
 51. **Court:** the spymaster's patience ends and he summons legions; **Faustina's pamphlet reveal** (the dead-man's switch) [Spymaster]
 52. **Slide rules;** Newton deepens; officers compute with them [Constantine] (per the math POV rule)

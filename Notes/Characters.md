@@ -64,6 +64,10 @@ Master index of all character notes. Obsidian wikilinks throughout.
 - [[Inari Haruka]] — Princess; ambassador after the adoption report; scientific curiosity; not firstborn
 - [[Tetsuyama Kurenai]] — Hybrid oni samurai guard to Haruka; clan inherits the ruined general; eventual romance with [[Jack Harlan]]
 - [[Hayate]] — [[Shizune]]'s tanuki daughter; [[Saxton Hale]]'s love interest (personal name locked — 2026-09-19)
+- [[Suzu — Tamamo's successor daughter|Suzu]] — Tamamo's successor daughter (working name; personal name OPEN — do not invent)
+- [[Suzu's prank-helper — name OPEN]] — Suzu's prank-helper (name OPEN; cycle-12 suggested name collides with the locked [[Hayate]])
+- [[Constantine's childhood friend]] — future imperial consort; first colonial carrier captain (name OPEN)
+- [[Orithya]] — the Air Marshal (locked — 2026-09-20)
 - [[Shizune]] — Suzuya head maid
 
 ## Locals – Witch layer

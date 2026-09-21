@@ -42,6 +42,7 @@ Future-materials **centrifugal carbon-nanotube tether rocket**. ToughSF-style ar
 - Propellant can be almost anything: solid powders, liquids, or gases
 
 She can **land** on airless moons and lower-gravity planets with powered descent and takeoff. Do not park her in a Capital-State atmosphere like a VTOL.
+- **Bases and deployment (locked — 2026-09-20):** she **carries and deploys bases** like [[Jīnshū]] and [[Mimir]]. **Mimir delivery (locked — 2026-09-20):** Mimir gets a **single-use inflatable reentry shield/parachute plus retrorockets**, letting Yume-tan deliver him **without ever entering atmosphere herself** — resolving her existing no-atmosphere-landing constraint. His **~1000-ton meteor-fall arrival is the concrete Book II centerpiece** dramatizing the previously-unstaged "gradual industrial capacity" beat ([[Book II]] § ... "gradual construction of basic industrial capacity").
 
 ## Auxiliary drive — fission fragment reactor (locked — 2026-09-17)
 

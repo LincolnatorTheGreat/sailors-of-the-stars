@@ -100,7 +100,7 @@ caseSensitive: false
 - **Barehanded, he can beat [[Sasha Veld]].** She is the more skilled knife fighter.
 - He **throws his bowie knife and throwing axes better** than she does.
 - He is **extremely good with a blowgun**.
-- **Walking-stick blowgun (locked — 2026-09-20):** his walking stick doubles as a blowgun for **tranquilizer darts** — fits his gentleman-adventurer aesthetic and veterinary profession. **Retroactive explanation:** his early conventional attempts to capture Cloudrunner failed because **Cloudrunner's scales stop tranquilizer darts outright** — any conventional hunter would have failed identically; the ordinary approach was never going to work on a wyvern. Reinforces, rather than undercuts, the established taming lore ([[Saxton Hale#Wyvern pack instincts and taming|§ Wyvern pack instincts and taming]]).
+- **Walking-stick blowgun (locked — 2026-09-20):** his walking stick doubles as a blowgun for **tranquilizer darts** — fits his gentleman-adventurer aesthetic and veterinary profession. **Australium (locked — 2026-09-20):** the stick is also **Australium** and **doubles as a quarterstaff** (see [[Australium]] § Origin — the cosplay arsenal). **Retroactive explanation:** his early conventional attempts to capture Cloudrunner failed because **Cloudrunner's scales stop tranquilizer darts outright** — any conventional hunter would have failed identically; the ordinary approach was never going to work on a wyvern. Reinforces, rather than undercuts, the established taming lore ([[Saxton Hale#Wyvern pack instincts and taming|§ Wyvern pack instincts and taming]]).
 
 ## Personality and teaching (locked — 2026-09-16)
 

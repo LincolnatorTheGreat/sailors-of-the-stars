@@ -59,7 +59,7 @@ Abdication is **not** in this list. It already happened at the end of Book I.
 - **Scripture / Faustina:** Faustina planted it. Society did not. Debate is confiscation, not gift. Constantine does not learn the walk was bait in Book I.
 - **Industrial espionage begins** as relations cool with Constantine's rising unification.
 - **Medium-term beats from Book I bleeding into Book II:**
-  - Gradual construction of basic industrial capacity and self-replicating growth curve.
+  - Gradual construction of basic industrial capacity and self-replicating growth curve. **Dramatized centerpiece (locked — 2026-09-20):** Mimir's ~1000-ton meteor-fall arrival (single-use inflatable reentry shield/parachute + retrorockets; Yume-tan never enters atmosphere to deliver him) is the on-page embodiment of this beat — see [[Mimir]] / [[Yume-tan]] § Bases.
   - Technical assistance and selective knowledge transfer.
   - Christian Mountain Kingdom cooperation; ~~possible VTOL ambush by wyvern riders; loss triggers pulse-detonation aircraft sharing~~ **REPLACED (locked — 2026-09-18): wyverns only ever target the zeppelins, never Richter/the VTOL.** The wyvern-order contest is on the thunder run itself (see [[Colonial Side]] § Book I — the march on the capital, and [[Richter]] § Thunder-run medevac escort).
   - Communication-mirror reveal (locked): mirrors have no range limit. A mirror planted in the home system gives true FTL interstellar communication. [[Inari Tamamo]] holds the bargaining card.

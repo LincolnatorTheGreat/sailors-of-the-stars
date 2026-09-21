@@ -190,7 +190,7 @@ Plates/bins, the relay computer, and photo → microdot → die are locked teach
 Interleave war and character beats between steps; **never stack** classrooms. Source: [[Book I — Structure Draft]] §3 Movement Two.
 
 1. **Printing press** ([[Marcus Hale]]).
-2. **Log and trig tables**, computer-generated and printed. Marcus's Kepler-history framing and his realization about mass-printed tables happen here.
+2. **Log and trig tables**, computer-generated and printed. Marcus's Kepler-history framing and his realization about mass-printed tables happen here. **Three-tier product line locked — 2026-09-20 (pocket quire / 5-place bag volume / 8-place tome; all Astrassil-computed; companion primer bundled with the quire; relay computer = tabulator + pedagogy, not table source) — see [[Book I — Structure Draft]] §11.**
    - **At the same time, in secret (locked — 2026-09-16):** the colonists print **Scripture as small-print books** and give them to the [[Aurelian Secret Society]] to distribute to the faithful, many of whom have never seen a copy. Copies of **[[The Martyrdom of Man]]** go with them.
 3. **Metrology and bins** → [[01-34 Metrology Before Machines]].
 4. **Basic electric circuits and the telegraph (with Morse)** (locked — 2026-09-16). [[Lucius Aurelian]] immediately sees the use of sending letters across a continent in moments.

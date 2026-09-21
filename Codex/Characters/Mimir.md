@@ -39,6 +39,7 @@ Rough, charming, archetypal dwarven miner — reimagined as a living mine. He co
 
 ## Relationships
 - **[[Jīnshū]]**: Persistent flirtation target. She is flustered and will never admit reciprocity; he knows anyway.
+- **[[Jīnshū]] / division of labor (locked — 2026-09-20):** Jīnshū = **lunar/orbital**; Mimir = **terrestrial industrial capacity for colonists**. Yume-tan carries both — he is deployed via a **single-use inflatable reentry shield/parachute plus retrorockets** (Yume-tan never enters atmosphere to deliver him; see [[Yume-tan]] § Bases). His **~1000-ton meteor-fall arrival** is the Book II centerpiece dramatizing the gradual-industrial-capacity beat.
 - Second ship / mining operations: primary interface of the industrial runabout/mining side.
 
 ## Notes

@@ -69,7 +69,9 @@ Local AR agents (when bandwidth is limited or for personal use):
 - **Down is easy.** The colonists can drop **re-entry pods of raw material and parts from orbit** relatively easily.
 - **Up is the bottleneck.** [[Brünnhild]]'s payload is the limit for **ascent** to orbit.
 - **Skyhooks.** Brünnhild's ascent payload increases **massively** once **cardioid rotovator skyhooks** are operational. She then needs only a **suborbital intercept** of the tether, not a full single-stage-to-orbit ascent.
-- **Open:** when the skyhooks become operational (which book).
+- ~~**Open:** when the skyhooks become operational (which book).~~ **Resolved (locked — 2026-09-20):** both Terra's and Aphrodite's skyhooks are **online by mid-early Book II** (see [[Aphrodite]] § Skyhook / orbital logistics).
+- **Tether sourcing (locked — 2026-09-20):** tether cables come from **repurposed Medusa-drive structural cabling** (the same materials-loop pattern as the Death Star of David — see [[Medusa Drive]]).
+- **Sync constraint (locked — 2026-09-20):** precise synchronization is required to **intercept payloads**, limiting **launch windows and cadence**.
 - **A second skyhook operates at [[Aphrodite]]** (locked — 2026-09-17), reboosted by a different mechanism than Terra's — see [[Aphrodite]] § Skyhook / orbital logistics.
 
 

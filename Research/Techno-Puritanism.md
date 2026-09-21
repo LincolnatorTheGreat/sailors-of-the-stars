@@ -105,6 +105,12 @@ The site's most AI-relevant tract is the alignment one; combined with the "For A
 
 ---
 
+## 4b. Gerontocracy is sin (locked — 2026-09-20)
+
+- **Doctrine:** gerontocracy is sin; **elders must hand off to the ready young** — grounded directly in the recursive-improvement God definition (§2.3; God is what humanity becomes through recursive intergenerational improvement — a gerontocratic blockage of the young is a direct offense against that God).
+- **Ties [[Inari Tamamo]]'s psychological flaw** ([[Inari Tamamo]] § Over-functioning, under-delegating) **and this doctrine into one and the same internal work** — the doctrine is the theological name for her exact sin. **Abdication is proof of that work, not step one of a checklist** (the epilogue abdication [[Inari Tamamo#Character Arc (Books 3–4)|§ Character Arc]] is the payoff of the delegation learning, not the beginning of it).
+- **Fic uses:** Constantine's "spark of nobility in every soul" egalitarian thread; the Techno-Puritan version of succession/election debates; the recursive-improvement hero archetype ([[Techno-Puritanism#5. Fiction-Continuity Notes / How to Use This|§5]]).
+
 ## 4b. The creed line (locked — 2026-09-18)
 
 **"God condemned Man to be free, in all its terrifying responsibility."**

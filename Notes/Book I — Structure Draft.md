@@ -548,6 +548,13 @@ Consequences (PROPOSED unless noted):
 - **Marcus's role.** The historian becomes the uplift planner: history of science as the playbook for what to give. This is the colonist-side counterpart of Lucius predicting implications.
 - **Users.** Officers (artillery and timing), engineers, and navigators; possibly Constantine and Lucius first.
 - **Printing (LOCKED 2026-09-16).** [[Marcus Hale]] introduces the Gutenberg press **early**.
+- **Three-tier product line (locked — 2026-09-20):**
+  1. **Pocket quire** — 16 pages, twine-bound, ~4–5 place, **trig on the same page**, cheap, mass-distributed (the peasant-grade entry).
+  2. **Bag-sized 5-place volume** with **proportional-parts margins** (~CRC-tables equivalent) — the working professional's tool.
+  3. **8-place scholarly tome** — the precision reference.
+- **All three are [[Aelindoriel|Dori]]/[[Astrassil]]-computed output from the start** — ~~my earlier proposed relay-computer sourcing for the tome is correct~~ → **corrected (locked — 2026-09-20):** the Astrassil computer computes ALL printed tables; the relay computer is **not** the source of any printed table.
+- **Companion primer (locked — 2026-09-20):** a new primer covering **algebra, positional notation, and pen-and-paper computation**, **bundled with the pocket quire** — the concrete payoff of the already-locked "tables become the carrier that spreads positional notation" plan (Book I — Structure Draft §11 below).
+- **Relay computer's real purpose (locked — 2026-09-20):** a **punch-tape IBM-style tabulator for local administration**, and a **pedagogical demonstration of first-principles computation** — not the source of any printed table.
 - **Open:** who produces the slide rules: Sasha's smiths, or a new workshop?
 
 ## 12. Tabletop wargaming (LOCKED 2026-09-16)

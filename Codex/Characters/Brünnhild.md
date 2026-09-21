@@ -48,6 +48,7 @@ The spaceplane itself has nuclear-hybrid jet engines: below ~Mach 2.5 the nuclea
 Personal name locked: Brünnhild (callsign for the Bismarck-style shipgirl AI). “Bismarck” is the visual and cultural archetype only — not the locked callsign. Iron-cross livery is intentional Christian symbolism and is kept out of local sight.
 
 **Orbital logistics (locked — 2026-09-16):** ascent payload is the bottleneck; skyhooks change that — see [[Colonial Side]] § Orbital logistics.
+**MTOW (locked — 2026-09-20):** ~100 tons MTOW; ~120 with runway assist. Ties to the existing skyhook-payload mechanic (see [[Colonial Side]] § Orbital logistics).
 
 ## Engine (locked — 2026-09-17)
 

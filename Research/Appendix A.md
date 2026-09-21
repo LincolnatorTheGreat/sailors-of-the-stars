@@ -51,6 +51,11 @@ tags:
 | Faustina's mother | [[Faustina Aurelian]] / [[Tullia]] |
 | Remaining Kyouka-grafted succubi (~5–6 of ~12) | [[Kyouka]] · census 2026-09-20 |
 | Orithya's daughter | [[Orithya]] · fate OPEN |
+| Constantine's childhood friend (son of the local noble; future imperial consort; navy first mate turned AWOL; first colonial carrier captain) | [[Constantine's childhood friend]] — **name OPEN; do not invent** |
+| Tamamo's successor daughter (working name "Suzu") | [[Suzu — Tamamo's successor daughter]] — **personal name OPEN; do not invent** |
+| Suzu's prank-helper friend | [[Suzu's prank-helper — name OPEN]] — **name OPEN; Cycle-12 suggested \"Hayate\" collides with the locked tanuki-girlfriend Hayate — flag for Lincoln** |
+| Ch. 26 guard captain (duels Sasha) | [[Book I Outline]] ch. 26 — **unnamed; do not invent** |
+| First colonial aircraft carrier hull/class | [[Constantine's childhood friend]] § The carrier — **name OPEN** |
 
 ## Named later on the page — do not invent now
 

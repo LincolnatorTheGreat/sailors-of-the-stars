@@ -20,9 +20,13 @@ tags:
 - Makes little sense as a common engineering material. Its niche is **nearly indestructible blunt-force weapons** for characters with **superhuman strength**.
 - **Edge-holding, small blades (extension, locked — 2026-09-18):** holds a working edge acceptably on small, thick-cross-section blades (dagger/knife scale) — not as good as tungsten carbide, but adequate. Its density is what makes it a poor choice for a full-length sword (balance, not edge retention), so its edged-weapon niche is knives and daggers, not swords. Extension, not contradiction, of the blunt-force framing above.
 
-## Origin — the cosplay arsenal (locked — 2026-09-19)
+## Origin — the cosplay arsenal (locked — 2026-09-19; causality reversed 2026-09-20)
 
-Father Hale cosplayed as TF2's **Sniper** (fitting his Australian nationality) and **originally developed Australium specifically to build himself a real, functional Sniper rifle, SMG, and kukri in the game's cosmetic style** — this explains the alloy's **name** (he was making the game's joke material real, not naming an invention after a game he liked). Also made an **Australium Ambassador revolver and butterfly knife** for [[Marcus Hale]] (*Spy*-class gear, fitting his slender/academic build). Establishes a family pattern: [[Saxton Hale]]'s pan is one surviving piece of a larger cosplay-arsenal tradition.
+**Resolved (locked — 2026-09-20):** ~~Australium was originally developed specifically to build a real, functional TF2-style Sniper rifle, SMG, and kukri (the 2026-09-19 lock's causality)~~ — **wrong order.** **Australium was invented FIRST for a real military barrel-liner problem** (a genuinely practical military metallurgy need), and **only afterward**, seeing its gold color, did Father Hale **name it Australium and build his TF2-cosplay weapons** (Sniper rifle, SMG, kukri — he is Australian; TF2's Sniper is the natural fit). The name comes from the cosplay layer, **not the invention's origin.**
+
+- **Material properties lock cleanly (2026-09-20):** barrel-liner suitability (high-strength, corrosion-resistant, dense), expense/machining difficulty (it is a specialty alloy), blunt-weapon suitability (more tough than hard — the pan and Kurenai's kanabo) — all already locked, all consistent with a liner alloy first, weapons second.
+- The family pattern stands: [[Saxton Hale]]'s pan is one surviving piece of a larger cosplay-arsenal tradition; the Ambassador revolver + butterfly knife for [[Marcus Hale]] (*Spy*-class) also stand.
+- **New (locked — 2026-09-20):** Saxton's **walking-stick blowgun is also Australium** and **doubles as a quarterstaff** (see [[Saxton Hale]] § Walking-stick blowgun).
 
 ## Locked uses
 
