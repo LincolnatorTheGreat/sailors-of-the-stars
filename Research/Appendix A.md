@@ -22,7 +22,7 @@ tags:
 
 | Role | Where the marker lives |
 |---|---|
-| Hayate's tanuki father | [[Hayate]] |
+| Tanuki girlfriend's tanuki father | [[Saxton's tanuki girlfriend]] |
 | Father Hale | [[Saxton Hale]] § Name and family |
 | Kyouka's father (Tetsuyama oni general) | [[Kyouka]] |
 | Kyouka's foster-mother / governess | [[Kyouka]] § Childhood ladder |

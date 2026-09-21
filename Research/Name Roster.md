@@ -78,6 +78,6 @@ Open personal names are **not** listed here. See [[Appendix A]] and [[TODO]].
 | Earth succubus (Tullia's daughter) | Hippodamia (locked — 2026-09-19) | [[Hippodamia]] |
 | Catgirl first mate | Tsubaki (locked — 2026-09-19) | [[Tsubaki]] |
 | Crew lamia | Glyke (locked — 2026-09-19) | [[Glyke]] |
-| Saxton's tanuki love interest (Shizune's daughter) | Hayate (locked — 2026-09-19) | [[Hayate]] |
+| Saxton's tanuki love interest (Shizune's daughter) | personal name OPEN — do not invent | [[Saxton's tanuki girlfriend]] |
 | Air Marshal (Scaevolana; wind succubus) | Orithya (locked — 2026-09-20) | [[Orithya]] |
 Related: [[World Bible]] · [[AI Roster]] · [[Successor States]] · [[Appendix A]]

@@ -13,7 +13,7 @@ tags:
 
 **Role:** Friend/allied prankster to [[Suzu — Tamamo's successor daughter|Suzu]]; helps with her pranks when [[Inari Nao]] visits.
 **Status:** Kitsune-empire youth (personal details OPEN — do not invent beyond this line).
-**Name:** Locked — 2026-09-20: **Hayate** (new name; no collision with any existing vault name).
+**Name:** Locked — 2026-09-20: **Hayate**. *(Clarification 2026-09-20: Hayate is Suzu's Kitsune prank-helper. A brief 2026-09-19 accident in another chat mis-applied this name to Saxton's tanuki girlfriend; vault path corrected — she is [[Saxton's tanuki girlfriend]] with name OPEN.)*
 
 ## Established canon (locked — 2026-09-20)
 

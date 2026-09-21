@@ -23,7 +23,7 @@ tags:
 
 ## Friends and shipper role (locked — 2026-09-20)
 
-- Gets along with a **prank-helper friend** (name OPEN — do not invent; Cycle 12 proposed "Hayate", but that name is already locked as [[Hayate|Saxton's tanuki girlfriend]] on 2026-09-19 — **collision, flagged for Lincoln**, do not reuse or invent a replacement; see [[Suzu's prank-helper — name OPEN]]) who helps with pranks when [[Inari Nao]] visits.
+- Gets along with **[[Hayate]]** (Kitsune prank-helper, name locked — 2026-09-20) who helps with pranks when [[Inari Nao]] visits.
 - **Ships Tamamo/Brandt** — jams their office door shut during a private meeting (the shipping + the pranking in one act).
 
 ## Mechanically minded (locked — 2026-09-20)
@@ -42,4 +42,4 @@ tags:
 
 ## Related
 
-- [[Inari Tamamo]] · [[Inari Haruka]] · [[Kitsune Empire]] · [[Constantine's childhood friend]] · [[Suzu's prank-helper — name OPEN]]
+- [[Inari Tamamo]] · [[Inari Haruka]] · [[Kitsune Empire]] · [[Constantine's childhood friend]] · [[Hayate]]

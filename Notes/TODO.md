@@ -70,7 +70,7 @@ Do not invent these. Ask the user. Hygiene pass 2026-09-20 after Cycles 10–12.
 | Earth succubus (Tullia's daughter) | [[Hippodamia]] | 2026-09-19 |
 | Catgirl first mate | [[Tsubaki]] | 2026-09-19 |
 | Crew lamia | [[Glyke]] | 2026-09-19 |
-| Saxton's tanuki girlfriend | [[Hayate]] (father still OPEN) | 2026-09-19 |
+| Saxton's tanuki girlfriend | personal name OPEN — do not invent (father still OPEN) | 2026-09-20 accident corrected |
 | Air Marshal | [[Orithya]] | 2026-09-20 |
 | Aurelian Secret Society public / inner names | Imperial Nursemaids / Ladies of Our Martyr | 2026-09-19 |
 | Spaceplane hull / AI | still [[Richter]] — no new name | 2026-09-19 |
@@ -84,7 +84,7 @@ Name-hygiene correction 2026-09-20: Mining Base AI **is** [[Mimir]]. Bunny Dayca
 
 | Role | Where the marker lives | Notes |
 |---|---|---|
-| Hayate's tanuki father | [[Hayate]] | Name OPEN |
+| Tanuki girlfriend's tanuki father | [[Saxton's tanuki girlfriend]] | Name OPEN |
 | Father Hale | [[Saxton Hale]] § Name and family | Personal name OPEN; living/dead OPEN |
 | Kyouka's father (Tetsuyama oni general) | [[Kyouka]] | |
 | Kyouka's foster-mother / governess | [[Kyouka]] § Childhood ladder | |
