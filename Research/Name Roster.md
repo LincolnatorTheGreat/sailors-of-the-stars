@@ -3,7 +3,7 @@ type: research
 title: Name Roster
 researchType: worldbuilding
 created: 2026-09-12
-modified: 2026-09-20
+modified: 2026-09-21
 tags:
   - sailors-of-the-stars/Canon/Locked
   - sailors-of-the-stars/Canon/Open
@@ -71,18 +71,17 @@ Open personal names are **not** listed here. See [[Appendix A]] and [[TODO]].
 | The colony's Venus-analog volatiles/propellant world | Aphrodite | [[Aphrodite]] |
 
 
-| Amazon pirate queen | Thalestris (locked — 2026-09-19) | [[Thalestris]] |
+| Amazon pirate queen | Thalestris (locked — 2026-09-19) | [[Thalestris]] (stub: Amazon Pirate Queen) |
 | Primitivist queen consort | Otrera (locked — 2026-09-19) | [[Otrera]] |
 | Lightning berserker succubus (Severiana) | Fulvia (locked — 2026-09-19) | [[Fulvia]] |
 | Fire witch (Occidens) | Vestia (locked — 2026-09-19) | [[Vestia]] |
-| Earth succubus (Tullia's daughter) | Hippodamia (locked — 2026-09-19) | [[Hippodamia]] |
+| Earth succubus (Tullia's daughter) | Hippodamia (locked — 2026-09-19) | [[Hippodamia]] (stub: Earth succubus — Tullia's daughter) |
 | Catgirl first mate | Tsubaki (locked — 2026-09-19) | [[Tsubaki]] |
 | Crew lamia | Glyke (locked — 2026-09-19) | [[Glyke]] |
-| Wind/air succubus (Air Marshal) | Orithya (locked — 2026-09-20) | [[Orithya]] |
+| Air Marshal / wind succubus (Scaevolana) | Orithyia (locked — 2026-09-21; Orithya is typo alias) | [[Orithyia]] |
 | Shipping-mage academy head (Oriens) | Hortensia (locked — 2026-09-21) | [[Hortensia]] |
 | Fortress architect (Severiana) | Vipsania (locked — 2026-09-21) | [[Vipsania]] |
 | Legalist prosecutor (Scaevolana) | Sulpicia (locked — 2026-09-21) | [[Sulpicia]] |
 | Innocent airhead succubus | name OPEN — do not invent | [[Unnamed innocent succubus]] |
-| Saxton's tanuki love interest (Shizune's daughter) | personal name OPEN — do not invent | [[Hayate]] |
-| Air Marshal (Scaevolana; wind succubus) | Orithya (locked — 2026-09-20) | [[Orithya]] |
+| Saxton's tanuki love interest (Shizune's daughter) | Hayate (locked — 2026-09-19; confirmed 2026-09-21) | [[Hayate]] (stub: Saxton's tanuki girlfriend) |
 Related: [[World Bible]] · [[AI Roster]] · [[Successor States]] · [[Appendix A]]
