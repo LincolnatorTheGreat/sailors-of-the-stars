@@ -1,8 +1,10 @@
 ---
 type: character
 title: Hippodamia
+aliases:
+  - Earth succubus — Tullia's daughter
 created: 2026-09-19
-modified: 2026-09-19
+modified: 2026-09-21
 tags:
   - sailors-of-the-stars/Canon/Locked
   - sailors-of-the-stars/Faction/Steppe
@@ -12,7 +14,7 @@ tags:
 
 # Hippodamia (locked — 2026-09-19)
 
-**Personal name locked — 2026-09-19: Hippodamia.** ~~# Earth succubus — Tullia's daughter~~ *(Former path → [[Hippodamia]].)*
+**Personal name locked — 2026-09-19: Hippodamia.** Role alias: **Earth succubus — Tullia's daughter** (stub path kept).
 
 **Status:** Centauress; [[Tullia]]'s daughter; founder of a steppe tribe of earth-witches; an off-page earth war mage's former war mount.
 
