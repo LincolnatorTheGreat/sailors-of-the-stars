@@ -92,7 +92,7 @@ tags:
 - Catgirl first mate — [[Tsubaki]]
 - Crew lamia — [[Glyke]]
 - Air Marshal — [[Orithya]] (locked — 2026-09-20)
-- Suzu's kitsune prank-helper — [[Hayate]] (locked — 2026-09-20; not the tanuki girlfriend)
+- Saxton's tanuki girlfriend — [[Hayate]] (name locked — 2026-09-19; confirmed one character 2026-09-21; also joins Suzu's pranks when visiting with Nao)
 - Society public / inner — Imperial Nursemaids / Ladies of Our Martyr
 - Spaceplane — still [[Richter]]
 - Main pioneer ship *Astrassil*; system runabout *Yumebari*; main colony ship *Lucerna Davidis*
