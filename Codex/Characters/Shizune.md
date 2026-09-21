@@ -27,7 +27,7 @@ Cat-person. They age like people. Kitsune do not. Grey at the temples, first lin
 
 Many Suzuya maids are her daughters. Some grandchildren are still in training. The order is a house, not a collection Nao picked for looking at.
 
-**Daughter (locked — 2026-09-18; accident corrected 2026-09-20):** [[Saxton's tanuki girlfriend]] is her tanuki daughter by an unnamed tanuki father; personal name OPEN — do not invent. *(A 2026-09-19 accident in another chat locked her as "Hayate"; the name belongs to the Kitsune prank-helper [[Hayate]] instead — do not reuse.)*
+**Daughter (locked — 2026-09-19; confirmed 2026-09-21):** [[Hayate]] is her tanuki daughter by an unnamed tanuki father. Hayate is [[Saxton Hale]]'s love interest and also joins [[Suzu — Tamamo's successor daughter|Suzu]]'s pranks when visiting with [[Inari Nao]] — one character.
 
 She follows Nao to Willow's testing site as personal servant. Hands folded. Bells on when she is staff. Bells off when she is working. She taught the others the report-from-nowhere game.
 
@@ -53,4 +53,4 @@ She is the local point of contact for ninja networks. Nao cuts seals. Shizune kn
 
 ## Related
 
-- [[Inari Nao]] · [[Willow]] · [[Suzuya]] · [[Jack Harlan]] · [[Sasha Veld]] · [[Kyouka]] · [[Saxton's tanuki girlfriend]] · [[Saxton Hale]]
+- [[Inari Nao]] · [[Willow]] · [[Suzuya]] · [[Jack Harlan]] · [[Sasha Veld]] · [[Kyouka]] · [[Hayate]] · [[Saxton Hale]]

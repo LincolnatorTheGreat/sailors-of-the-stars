@@ -23,7 +23,7 @@ tags:
 
 ## Friends and shipper role (locked — 2026-09-20)
 
-- Gets along with **[[Hayate]]** (Kitsune prank-helper, name locked — 2026-09-20) who helps with pranks when [[Inari Nao]] visits.
+- Gets along with **[[Hayate]]** (Saxton's tanuki girlfriend; joins Suzu's pranks **only when visiting with [[Inari Nao]]**) — confirmed 2026-09-21 the same character, name locked — 2026-09-19.
 - **Ships Tamamo/Brandt** — jams their office door shut during a private meeting (the shipping + the pranking in one act).
 
 ## Mechanically minded (locked — 2026-09-20)

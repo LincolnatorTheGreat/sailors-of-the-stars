@@ -555,6 +555,13 @@ Consequences (PROPOSED unless noted):
 - **All three are [[Aelindoriel|Dori]]/[[Astrassil]]-computed output from the start** — ~~my earlier proposed relay-computer sourcing for the tome is correct~~ → **corrected (locked — 2026-09-20):** the Astrassil computer computes ALL printed tables; the relay computer is **not** the source of any printed table.
 - **Companion primer (locked — 2026-09-20):** a new primer covering **algebra, positional notation, and pen-and-paper computation**, **bundled with the pocket quire** — the concrete payoff of the already-locked "tables become the carrier that spreads positional notation" plan (Book I — Structure Draft §11 below).
 - **Relay computer's real purpose (locked — 2026-09-20):** a **punch-tape IBM-style tabulator for local administration**, and a **pedagogical demonstration of first-principles computation** — not the source of any printed table.
+- **Expanded content per tier (locked — 2026-09-21):**
+  - **Intermediate 5-place bag volume** — **full usage explanations and worked examples teachable from the book alone**; **hand-derivation methodology**; **masonry structural formulas and stone constants** (the practical engineering volume).
+  - **8-place scholarly tome** — **orbital mechanics of [[Astrassil|Terra]]/[[Aphrodite]]**, **Keplerian/Newtonian law**, **calculus proofs**.
+  - **New companion volume (locked — 2026-09-21):** a rigorous **constants/formula reference**, with **proofs built from Euclid with [[Constantine Aurelian|Constantine]]'s direct help** — the explicit thematic closure of his opening wound (isolated; his tutor killed for going past Euclid — [[Book I Contact]] § Tutor one; now he writes the book properly, passing the door he was once punished for opening).
+  - **Miniature pocket edition of the intermediate volume** — made possible once **small-print** (via the secret Scripture-printing effort, [[Book I Outline]] ch. 31) is mastered.
+  - **New constant (locked — 2026-09-21): pi to 25 digits, with its logarithm.**
+  - **All three main tiers are Dori/Astrassil-computed from the start** (not local-computer output).
 - **Open:** who produces the slide rules: Sasha's smiths, or a new workshop?
 
 ## 12. Tabletop wargaming (LOCKED 2026-09-16)

@@ -22,7 +22,7 @@ tags:
 
 | Role | Where the marker lives |
 |---|---|
-| Tanuki girlfriend's tanuki father | [[Saxton's tanuki girlfriend]] |
+| Tanuki girlfriend's tanuki father | [[Hayate]] |
 | Father Hale | [[Saxton Hale]] § Name and family |
 | Kyouka's father (Tetsuyama oni general) | [[Kyouka]] |
 | Kyouka's foster-mother / governess | [[Kyouka]] § Childhood ladder |
@@ -49,11 +49,11 @@ tags:
 | Villager/patient POV | unnamed |
 | Mercenary POV | unnamed |
 | Faustina's mother | [[Faustina Aurelian]] / [[Tullia]] |
-| Remaining Kyouka-grafted succubi (~4–5 of ~12 after Orithya) | [[Kyouka]] · census 2026-09-20 |
+| Remaining Kyouka-grafted succubi (~5–6 of ~12) | [[Kyouka]] · census 2026-09-20 |
+| Innocent airhead succubus (Tullia's unwitting tool) | [[Unnamed innocent succubus]] — name OPEN; do not invent |
 | Orithya's daughter | [[Orithya]] · fate OPEN |
 | Constantine's childhood friend (son of the local noble; future imperial consort; navy first mate turned AWOL; first colonial carrier captain) | [[Constantine's childhood friend]] — **name OPEN; do not invent** |
 | Tamamo's successor daughter (working name "Suzu") | [[Suzu — Tamamo's successor daughter]] — **personal name OPEN; do not invent** |
-| Suzu's prank-helper friend | [[Hayate]] — kitsune prank-helper; name locked 2026-09-20; do not reuse for the tanuki girlfriend |
 | Ch. 26 guard captain (duels Sasha) | [[Book I Outline]] ch. 26 — **unnamed; do not invent** |
 | First colonial aircraft carrier hull/class | [[Constantine's childhood friend]] § The carrier — **name OPEN** |
 | Saxton's tanuki girlfriend | [[Saxton's tanuki girlfriend]] — **personal name OPEN; do not invent** |

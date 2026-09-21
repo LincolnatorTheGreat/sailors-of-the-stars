@@ -42,9 +42,11 @@ Isolated freed-beastmen enclave. Proud of diverse elected leadership. Loyal to [
 
 First audience: Constantine admires the work and the apparent care for the town. Lookalike-denial (`Narci`). Confirm by sending someone to the town: skeletal mayor.
 
-**Impromptu beheading.** [[Sasha Veld]] is pissed off. She draws, stomps forward, and makes a clean decapitating strike on the laughing woman. Until now they have shot liches until they stopped moving. The headless body picks the head up, puts it back, keeps laughing. That is how they learn the skull rule. Public. Everyone who heard him praise her sees this.
+**Impromptu beheading.** [[Sasha Veld]] is pissed off. She draws, stomps forward, and makes a clean decapitating strike on the laughing woman. Until now they have shot liches until they stopped moving. The headless body picks the head up, puts it back, keeps laughing. That is how they learn the skull rule. Public. Everyone who heard him praise her sees this. **Addition (locked — 2026-09-21):** Sasha's rage was **partly fueled by jealousy** — [[Narcissah]] is a real filial/romantic threat to her given [[Constantine Aurelian|Constantine]]'s admiration of the work and his near-claim of her as family (see [[Constantine Aurelian]] § Pre-bat humiliation). The beheading is Freudian armor: cut the threat off cleanly, in public, before it lands.
 
 Constantine was about to claim her as family. The thought that stops him: *what if she already knew the parentage and this was an act with her father?* Fear of the pointed laugh. Not fear of dying. Full beat: [[Constantine Aurelian]].
+
+**Eligibility addition (locked — 2026-09-21):** II'red'uss and Narcissah were **legally eligible to run for office** under the colonists' **citizenship-for-former-slaves-and-family law** — the concrete content behind Constantine's reign-starting reforms ([[Constantine Aurelian]] § legal reforms / Book II). Not abstract cruelty: they weaponize his own compassionate policy — a sharper villainy.
 
 ### 2. School
 

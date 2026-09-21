@@ -24,6 +24,11 @@ tags:
 - **Missile intercept** — shoots incoming missiles/rockets out of the air with precision lightning; general, not guidance-type-specific.
 - **Disabled by Richter's saturation salvo** (68 rockets, ~2s window) — ship disabled under her, not her; she walks home to Severiana in fury.
 
+## Cuckolding and forced fatherhood (locked — 2026-09-21)
+
+- **Cuckolds noblemen and takes unwilling partners** — and **specifically wants to impregnate them** (no Kyouka-style miscarriage limit; that was always [[Kyouka]]-specific — Fulvia's fathered children survive).
+- **Forces husbands to raise her bastards** — [[Sulpicia]] provides the false paternity proof (see [[Sulpicia]]).
+
 ## Related
 
 - [[Platonic Mage-Witches]] · [[Severiana]] · [[Kyouka]] · [[Vestia]]

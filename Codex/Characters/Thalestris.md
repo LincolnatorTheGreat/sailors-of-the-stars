@@ -25,7 +25,7 @@ Distinct from the first (primitivist) Amazon queen consort — that queen reject
 
 ## Platonic magic, witchery, and fuel (2026-09-19)
 
-- **Water is her primary Platonic specialty** — she is a **skilled mage**, with witchery as an **amplifier**. Also has **wind, fire, lightning**. **No earth, no stone armor.**
+- **Water is her primary Platonic specialty** — she is a **skilled mage**, with witchery as an **amplifier**. Also has **wind, fire, lightning**. ~~**No earth, no stone armor.**~~ **Corrected (locked — 2026-09-21): she has baseline access to every element as a full Platonic mage — water/wind/lightning are just where her witchery amplification is invested; "no earth" is rescinded as an over-lock (she simply does not invest her amplification there, so no stone armor).**
 - **Both power AND control** (rare among the [[Platonic Mage-Witches]] hybrids, who tend to trade power for control or lean on pre-loaded implements).
 - **Offense fuel = conquest-and-seduction,** NOT sadism ([[Magic Systems]] §8.1 — the legal third fuel). Swashbuckling seductive pirate queen.
 - **Her Amazon masochism** is **defense/endurance** flavor: likes taking hits and the pain of strength/athletic training. **Do not merge her with the [[Platonic Mage-Witches|Severiana lightning berserker]].**
@@ -34,7 +34,7 @@ Distinct from the first (primitivist) Amazon queen consort — that queen reject
 
 ## Origin
 
-Daughter of an Amazon tribal, captured as a slave by [[Oriens]] on a punitive raid (a third successor state now getting concrete content), sold as a bed-slave to a **"sellsail" captain** (the origin of her seamanship), eventually captured by a pirate king. She seduced his crew and him, betrayed him, took his ship, made him her bedslave.
+Daughter of an Amazon tribal and a **captured Aurelian prince** (father — locked — 2026-09-21: **Tullia tipped off [[Otrera]] to the prince's convoy, wanting him gone**, so the bloodline ties Thalestris to [[House Aurelian]]; ~150 years old, per the existing succubus longevity mechanism). The prince's capture is the punitive-raid context: an Amazon-raid tribe took her tribe's prize, and she was captured as a slave by [[Oriens]] on a punitive raid (a third successor state now getting concrete content), sold as a bed-slave to a **"sellsail" captain** (the origin of her seamanship), eventually captured by a pirate king. She seduced his crew and him, betrayed him, took his ship, made him her bedslave.
 
 - Being genuinely **tribal-born** (not an outsider) is why other tribes give her real tribute despite her civilized tastes.
 - **Crew:** built partly from her own loins and partly from recruited women turned into Amazon witches.
@@ -144,6 +144,12 @@ Becomes a **recurring villain** for Saxton. He goes on a naval exploration arc l
 - **An active combat construct:** water tentacles, pressurized cutting jets, crushing pressure, and precisely aimed harpoons.
 - **The concrete demonstration of Cycle 8's "has both power AND control" exception** (most hybrid mages must choose one — [[Platonic Mage-Witches]]).
 - **[[K'Har'Inn]] hates fighting her:** caught inside the sphere, he is fighting for his life against a genuinely lethal, multi-front environment, not merely inconvenienced. See [[K'Har'Inn]] § The crew lamia and the denied glory.
+
+### Kraken extensions (locked — 2026-09-21)
+
+- **Pleasure-lightning through the tentacles** — channeled as **contact-only, never ranged** (the precision-pleasure touch, delivered by the kraken's limbs).
+- **Faraday-shell capture trick (locked — 2026-09-21):** during the cargo-ship capture, she raises a **dome of electrified seawater around the vessel as a Faraday shell, blocking radio distress calls** — no mayday gets out.
+- **Weather/storm manipulation (locked — 2026-09-21):** learned via a **Kauai-pattern volcano's low-altitude racloud formation** (a genuine, naturalistic origin — how a witch learns storm-steering from observation), later **sharpened by colonial meteorological textbooks** — another "stolen lessons" instance.
 
 ## Structural payoff and the nuclear arc (locked — 2026-09-19)
 

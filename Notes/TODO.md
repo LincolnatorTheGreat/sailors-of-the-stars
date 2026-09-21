@@ -70,7 +70,7 @@ Do not invent these. Ask the user. Hygiene pass 2026-09-21 after Cycle 13 ([[Ori
 | Earth succubus (Tullia's daughter) | [[Hippodamia]] | 2026-09-19 |
 | Catgirl first mate | [[Tsubaki]] | 2026-09-19 |
 | Crew lamia | [[Glyke]] | 2026-09-19 |
-| Saxton's tanuki girlfriend | personal name OPEN — do not invent (father still OPEN) | 2026-09-20 accident corrected |
+| Saxton's tanuki girlfriend | [[Hayate]] (name locked — 2026-09-19; confirmed 2026-09-21; father still OPEN) | resolved |
 | Air Marshal | [[Orithya]] | 2026-09-20 |
 | Aurelian Secret Society public / inner names | Imperial Nursemaids / Ladies of Our Martyr | 2026-09-19 |
 | Spaceplane hull / AI | still [[Richter]] — no new name | 2026-09-19 |
@@ -84,7 +84,7 @@ Name-hygiene correction 2026-09-20: Mining Base AI **is** [[Mimir]]. Bunny Dayca
 
 | Role | Where the marker lives | Notes |
 |---|---|---|
-| Tanuki girlfriend's tanuki father | [[Saxton's tanuki girlfriend]] | Name OPEN |
+| Tanuki girlfriend's tanuki father | [[Hayate]] | Name OPEN |
 | Father Hale | [[Saxton Hale]] § Name and family | Personal name OPEN; living/dead OPEN |
 | Kyouka's father (Tetsuyama oni general) | [[Kyouka]] | |
 | Kyouka's foster-mother / governess | [[Kyouka]] § Childhood ladder | |
@@ -93,7 +93,8 @@ Name-hygiene correction 2026-09-20: Mining Base AI **is** [[Mimir]]. Bunny Dayca
 | Historical Empress (Caesar Aurelian's wife) | [[Caesar Aurelian]] | |
 | Previous Christian empress | which empress OPEN | |
 | Constantine's childhood friend (future imperial consort; carrier captain) | [[Constantine's childhood friend]] | Name OPEN |
-| Tamamo's successor daughter (working name "Suzu") | [[Suzu — Tamamo's successor daughter]] | Personal name OPEN |
+| Tamamo's successor daughter (working name \"Suzu\") | [[Suzu — Tamamo's successor daughter]] | Personal name OPEN |
+| ~~Earth succubus — Tullia's daughter.md~~ | stale file, superseded by [[Hippodamia]] — delete/retire | 2026-09-21 |
 | Ch. 26 guard captain (duels Sasha) | [[Book I Outline]] ch. 26 | Unnamed; do not invent |
 | First colonial aircraft carrier hull/class | [[Constantine's childhood friend]] § The carrier | Name OPEN |
 | Lucius's first-ally local noble | [[Lucius Aurelian]] § First ally | |

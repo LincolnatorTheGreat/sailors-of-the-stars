@@ -78,6 +78,11 @@ Open personal names are **not** listed here. See [[Appendix A]] and [[TODO]].
 | Earth succubus (Tullia's daughter) | Hippodamia (locked — 2026-09-19) | [[Hippodamia]] |
 | Catgirl first mate | Tsubaki (locked — 2026-09-19) | [[Tsubaki]] |
 | Crew lamia | Glyke (locked — 2026-09-19) | [[Glyke]] |
-| Saxton's tanuki love interest (Shizune's daughter) | personal name OPEN — do not invent | [[Saxton's tanuki girlfriend]] |
+| Wind/air succubus (Air Marshal) | Orithya (locked — 2026-09-20) | [[Orithya]] |
+| Shipping-mage academy head (Oriens) | Hortensia (locked — 2026-09-21) | [[Hortensia]] |
+| Fortress architect (Severiana) | Vipsania (locked — 2026-09-21) | [[Vipsania]] |
+| Legalist prosecutor (Scaevolana) | Sulpicia (locked — 2026-09-21) | [[Sulpicia]] |
+| Innocent airhead succubus | name OPEN — do not invent | [[Unnamed innocent succubus]] |
+| Saxton's tanuki love interest (Shizune's daughter) | personal name OPEN — do not invent | [[Hayate]] |
 | Air Marshal (Scaevolana; wind succubus) | Orithya (locked — 2026-09-20) | [[Orithya]] |
 Related: [[World Bible]] · [[AI Roster]] · [[Successor States]] · [[Appendix A]]

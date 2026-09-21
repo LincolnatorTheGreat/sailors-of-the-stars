@@ -111,6 +111,13 @@ Unchanged from the locked chapter list (Structure Draft §22), plus one proposed
 ### Season 2: Tooling up (months 4–9)
 
 34. **Metrology and bins** ✱01-11 [a local smith (unnamed)] (POV locked 2026-09-16): Sasha begins training the smiths in precision measurement (surface plates; the interchangeable-parts bins).
+    - **The smithing program, full chain (locked — 2026-09-21):**
+      - **Gasifier + gas furnace** — the fuel-supply prerequisite the blast/puddling furnaces (ch. 33) needed but never specified.
+      - **Cast iron → cast-iron surface plates → granite plates → three-plate method extended to squares** (complementary-angle version, produces true rectangular prisms) → **gauge blocks** (lapping demo, handoff propagation) → **root standard: a ceramic meter stick aboard [[Astrassil]]**.
+      - **Flexural indicators** (sheet-metal lever/pivot, ±0.05 mm, limited range) — a deliberate no-clockwork alternative to a dial indicator; **vernier calipers and height gauges** via the same photo-printing process as slide-rule scales.
+      - **Prussian blue as layout fluid** — also the literal chemical prerequisite for the already-locked ch. 45 blueprint machine (cyanotype).
+      - **Sine plates + gauge blocks + the new math tables** for precise angles; **screen-printed protractors**.
+      - **Go/no-go MMC demo (locked — 2026-09-21):** not a way to avoid teaching GD&T — it is what **convinces head smiths it is worth learning**; literacy stays with a few masters, while fixed gauging lets **apprentices do QC with zero GD&T knowledge.**
 35. ⇄ **Saxton's first visit:** bear hugs, samples, the frying-pan sparring match with Sasha, riding lessons begin; ⇄ Bucephalus arrives as a foal [Constantine]
     - **Also carries (locked — 2026-09-20):** the **TF2 comics gift** (proposed placement — see [[Saxton Hale]] § TF2 comics).
     - **Sword-spar mechanism (locked — 2026-09-20, for the already-locked outcome):** Saxton could win via his armored skin, but treats a solid hit as a proper hit — gentleman's rules; the spar lands as already locked.

@@ -42,7 +42,7 @@ By Book II Cloudrunner is Saxton's **openly loyal, playful PET** — comic regis
 
 ## Sunwing (locked — 2026-09-19)
 
-- [[Saxton's tanuki girlfriend]] earns her own wyvern — **provisionally named Sunwing**, golden-scaled (a thematic color echo of the lizardmen's sun-beasts, not the same animal).
+- [[Hayate]] earns her own wyvern — **provisionally named Sunwing**, golden-scaled (a thematic color echo of the lizardmen's sun-beasts, not the same animal).
 - Saxton guides her through the **pursuit-taming method** (see [[Saxton Hale]] § Wyvern pack instincts and taming).
 - Sunwing and Cloudrunner become a **mating pair** — a deliberate Toothless/Light Fury homage, continuing the already-planted comparison — mirroring the human couple.
 - [[K'Har'Inn]] wants Sunwing captured and turned undead rather than earned. See [[K'Har'Inn]] § Saxton, the rival.
