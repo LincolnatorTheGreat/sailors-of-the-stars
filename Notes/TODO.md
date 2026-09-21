@@ -2,7 +2,7 @@
 type: note
 title: TODO
 created: 2026-09-12
-modified: 2026-09-20
+modified: 2026-09-21
 tags:
   - sailors-of-the-stars/Arc/Kitsune_First_Contact
   - sailors-of-the-stars/Arc/Lucius_Realization
@@ -32,7 +32,7 @@ tags:
 
 ## Flag for Lincoln (2026-09-18, Cycle 3)
 
-- ~~Amazon consort-succubus vs the "about twelve" count~~ **RULED — 2026-09-19 (Cycle 4):** the "about twelve" succubi count is **not a hard number, just an order-of-magnitude sense** of Tullia's franchise; the Amazon consort, the [[Thalestris]], and the [[Platonic Mage-Witches|lightning berserker / fire witch]] sit outside it and need no headcount reconciliation.
+- ~~Amazon consort-succubus vs the "about twelve" count~~ **SUPERSEDED — 2026-09-20:** "about twelve" is the order of magnitude for *all* lasting succubi. Limiting factor is [[Kyouka]] — every lasting graft comes from her. Amazon / Platonic lasting grafts count in the same twelve. Named grafts: [[Tullia]], [[Otrera]], [[Thalestris]], [[Fulvia]], [[Vestia]], [[Hippodamia]], [[Orithya]]. Faustina's mother still unnamed. Cycle 4 "sit outside the twelve" is dead.
 
 ## Priority Legend
 
@@ -49,7 +49,7 @@ tags:
 
 ## 1. Open Names (NAME)
 
-Do not invent these. Ask the user. Hygiene pass 2026-09-20 after Cycles 10–12.
+Do not invent these. Ask the user. Hygiene pass 2026-09-21 after Cycle 13 ([[Orithya]]).
 
 ### Locked this cycle window — do not re-list as open
 
@@ -91,10 +91,9 @@ Name-hygiene correction 2026-09-20: Mining Base AI **is** [[Mimir]]. Bunny Dayca
 | The hag (only hag on-page) | [[Hags]] | |
 | Head nurse | Imperial Nursemaids | |
 | Historical Empress (Caesar Aurelian's wife) | [[Caesar Aurelian]] | |
-| Previous Christian empress | which empress OPEN |
-| Air Marshal | [[Saxton Hale]] § Air Marshal duel | Duel locked; name OPEN |
+| Previous Christian empress | which empress OPEN | |
 | Constantine's childhood friend (future imperial consort; carrier captain) | [[Constantine's childhood friend]] | Name OPEN |
-| Tamamo's successor daughter (working name \"Suzu\") | [[Suzu — Tamamo's successor daughter]] | Personal name OPEN |
+| Tamamo's successor daughter (working name "Suzu") | [[Suzu — Tamamo's successor daughter]] | Personal name OPEN |
 | Ch. 26 guard captain (duels Sasha) | [[Book I Outline]] ch. 26 | Unnamed; do not invent |
 | First colonial aircraft carrier hull/class | [[Constantine's childhood friend]] § The carrier | Name OPEN |
 | Lucius's first-ally local noble | [[Lucius Aurelian]] § First ally | |
@@ -103,6 +102,9 @@ Name-hygiene correction 2026-09-20: Mining Base AI **is** [[Mimir]]. Bunny Dayca
 | His replacement | [[Naevius]] § The two assassins | |
 | Successor-state philosopher names | [[Successor States]] | |
 | Trailing main-colony ship names beyond *Lucerna Davidis* | fleet notes | |
+| Faustina's mother | [[Faustina Aurelian]] / [[Tullia]] | Graft not separately locked |
+| Remaining Kyouka-grafted succubi (~4–5 of ~12 after Orithya) | [[Kyouka]] · census 2026-09-20 | Do not invent |
+| Orithya's daughter | [[Orithya]] | Fate OPEN; do not invent |
 
 ### Named later on the page — do not invent now
 

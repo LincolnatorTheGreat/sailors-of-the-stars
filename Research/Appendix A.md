@@ -3,7 +3,7 @@ type: research
 title: Appendix A
 researchType: worldbuilding
 created: 2026-09-12
-modified: 2026-09-20
+modified: 2026-09-21
 tags:
   - sailors-of-the-stars/Book/I
   - sailors-of-the-stars/Book/II
@@ -14,7 +14,7 @@ tags:
 
 # Appendix A — Live Open-Names List
 
-**Single source of truth for what is still unnamed.** Hygiene pass 2026-09-20 after Cycles 10–13. [[Name Roster]] holds locked names; this page holds open ones; the working checklist is [[TODO]].
+**Single source of truth for what is still unnamed.** Hygiene pass 2026-09-21 after Cycle 13. [[Name Roster]] holds locked names; this page holds open ones; the working checklist is [[TODO]].
 
 **Rule:** if a role appears below, **do not invent a name for it.** Propose, get it locked, move the row to [[Name Roster]], delete it here.
 
@@ -49,13 +49,14 @@ tags:
 | Villager/patient POV | unnamed |
 | Mercenary POV | unnamed |
 | Faustina's mother | [[Faustina Aurelian]] / [[Tullia]] |
-| Remaining Kyouka-grafted succubi (~5–6 of ~12) | [[Kyouka]] · census 2026-09-20 |
+| Remaining Kyouka-grafted succubi (~4–5 of ~12 after Orithya) | [[Kyouka]] · census 2026-09-20 |
 | Orithya's daughter | [[Orithya]] · fate OPEN |
 | Constantine's childhood friend (son of the local noble; future imperial consort; navy first mate turned AWOL; first colonial carrier captain) | [[Constantine's childhood friend]] — **name OPEN; do not invent** |
 | Tamamo's successor daughter (working name "Suzu") | [[Suzu — Tamamo's successor daughter]] — **personal name OPEN; do not invent** |
-| Suzu's prank-helper friend | [[Suzu's prank-helper — name OPEN]] — **name OPEN; Cycle-12 suggested \"Hayate\" collides with the locked tanuki-girlfriend Hayate — flag for Lincoln** |
+| Suzu's prank-helper friend | [[Hayate]] — kitsune prank-helper; name locked 2026-09-20; do not reuse for the tanuki girlfriend |
 | Ch. 26 guard captain (duels Sasha) | [[Book I Outline]] ch. 26 — **unnamed; do not invent** |
 | First colonial aircraft carrier hull/class | [[Constantine's childhood friend]] § The carrier — **name OPEN** |
+| Saxton's tanuki girlfriend | [[Saxton's tanuki girlfriend]] — **personal name OPEN; do not invent** |
 
 ## Named later on the page — do not invent now
 
@@ -83,7 +84,6 @@ tags:
 - Snow-elf princess / glacier knight — Isolde / Ansgar
 - First-sculpture witness — Ionas
 - Satyr conversational name — Maia
-- Saxton's tanuki girlfriend — [[Hayate]] (father still OPEN)
 - Amazon pirate queen — [[Thalestris]]
 - Primitivist queen consort — [[Otrera]]
 - Lightning berserker — [[Fulvia]]
@@ -92,6 +92,7 @@ tags:
 - Catgirl first mate — [[Tsubaki]]
 - Crew lamia — [[Glyke]]
 - Air Marshal — [[Orithya]] (locked — 2026-09-20)
+- Suzu's kitsune prank-helper — [[Hayate]] (locked — 2026-09-20; not the tanuki girlfriend)
 - Society public / inner — Imperial Nursemaids / Ladies of Our Martyr
 - Spaceplane — still [[Richter]]
 - Main pioneer ship *Astrassil*; system runabout *Yumebari*; main colony ship *Lucerna Davidis*

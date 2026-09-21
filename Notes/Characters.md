@@ -67,7 +67,6 @@ Master index of all character notes. Obsidian wikilinks throughout.
 - [[Suzu — Tamamo's successor daughter|Suzu]] — Tamamo's successor daughter (working name; personal name OPEN — do not invent)
 - [[Hayate]] — Kitsune prank-helper to Suzu; name locked — 2026-09-20
 - [[Constantine's childhood friend]] — future imperial consort; first colonial carrier captain (name OPEN)
-- [[Orithya]] — the Air Marshal (locked — 2026-09-20)
 - [[Shizune]] — Suzuya head maid
 
 ## Locals – Witch layer
@@ -77,6 +76,7 @@ Master index of all character notes. Obsidian wikilinks throughout.
 - [[Fulvia]] — Lightning berserker succubus (Severiana; locked — 2026-09-19)
 - [[Vestia]] — Fire witch (Occidens; locked — 2026-09-19)
 - [[Hippodamia]] — Earth succubus (Tullia's daughter; locked — 2026-09-19)
+- [[Orithya]] — Air Marshal; Scaevolanan wind/air platonic-mage succubus (locked — 2026-09-20)
 - [[Tsubaki]] — Catgirl first mate to Thalestris (locked — 2026-09-19)
 
 ## Amazon crew (Thalestris's)
