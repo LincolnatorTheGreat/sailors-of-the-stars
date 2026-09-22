@@ -32,7 +32,7 @@ tags:
 
 ## Flag for Lincoln (2026-09-18, Cycle 3)
 
-- ~~Amazon consort-succubus vs the "about twelve" count~~ **SUPERSEDED — 2026-09-20:** "about twelve" is the order of magnitude for *all* lasting succubi. Limiting factor is [[Kyouka]] — every lasting graft comes from her. Named grafts: [[Tullia]], [[Otrera]], [[Thalestris]], [[Fulvia]], [[Vestia]], [[Hippodamia]], [[Orithyia]], [[Hortensia]], [[Vipsania]], [[Sulpicia]], plus the unnamed innocent. Faustina's mother still unnamed. Cycle 4 "sit outside the twelve" is dead.
+- ~~Amazon consort-succubus vs the "about twelve" count~~ **SUPERSEDED — 2026-09-20:** "about twelve" is the order of magnitude for *all* lasting succubi. Limiting factor is [[Kyouka]] — every lasting graft comes from her. Named grafts: [[Tullia]], [[Otrera]], [[Thalestris]], [[Fulvia]], [[Vestia]], [[Hippodamia]], [[Orithyia]], [[Hortensia]], [[Vipsania]], [[Sulpicia]], [[Hilaria]]. Faustina's mother still unnamed. Cycle 4 "sit outside the twelve" is dead.
 
 ## Priority Legend
 
@@ -49,7 +49,7 @@ tags:
 
 ## 1. Open Names (NAME)
 
-Do not invent these. Ask the user. Hygiene pass 2026-09-21 after Cycle 13 ([[Orithyia]]).
+Do not invent these. Ask the user. Hygiene pass 2026-09-21 after Cycle 14 ([[Hilaria]]).
 
 ### Locked this cycle window — do not re-list as open
 
@@ -72,6 +72,7 @@ Do not invent these. Ask the user. Hygiene pass 2026-09-21 after Cycle 13 ([[Ori
 | Crew lamia | [[Glyke]] | 2026-09-19 |
 | Saxton's tanuki girlfriend | [[Hayate]] (name locked — 2026-09-19; confirmed 2026-09-21; father still OPEN) | resolved |
 | Air Marshal | [[Orithyia]] | 2026-09-21 |
+| Innocent airhead succubus | [[Hilaria]] | 2026-09-21 |
 | Aurelian Secret Society public / inner names | Imperial Nursemaids / Ladies of Our Martyr | 2026-09-19 |
 | Spaceplane hull / AI | still [[Richter]] — no new name | 2026-09-19 |
 | Brünnhild repair bots | jumping-spider mascots; bots do not speak or take names | 2026-09-19 |
@@ -103,7 +104,6 @@ Name-hygiene correction 2026-09-20: Mining Base AI **is** [[Mimir]]. Bunny Dayca
 | Successor-state philosopher names | [[Successor States]] | |
 | Trailing main-colony ship names beyond *Lucerna Davidis* | fleet notes | |
 | Faustina's mother | [[Faustina Aurelian]] / [[Tullia]] | Graft not separately locked |
-| Innocent airhead succubus | [[Unnamed innocent succubus]] | Name OPEN |
 | Orithyia's daughter | [[Orithyia]] | Fate OPEN; do not invent |
 
 ### Named later on the page — do not invent now
