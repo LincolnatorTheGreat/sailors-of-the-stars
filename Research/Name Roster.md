@@ -56,12 +56,12 @@ Open personal names are **not** listed here. See [[Appendix A]] and [[TODO]].
 
 | Role | Name | Detailed Note |
 |------|------|---------------|
-| Capital State (formal Latin) | Aurelia | [[Successor States]] · [[House Aurelian]] · [[Local World]] |
-| Cousin-claimant (elder, martial); House of Severus | Severiana | [[Successor States]] · [[Book I]] (mercenary source) |
-| Cousin-claimant (younger, legalist); House of Scaevola | Scaevolana | [[Successor States]] |
-| Sister-marriage, east coast | Oriens | [[Successor States]] |
-| Sister-marriage, inland-sea wedge | Mediterranea | [[Successor States]] · [[The Mountain Kingdom]] |
-| Sister-marriage, NW / west coast (Faustina birth state) | Occidens | [[Successor States]] · [[Faustina Aurelian]] · [[Lucius Aurelian]] · [[Book II]] |
+| Capital State (formal Latin) | Aurelia | [[Aurelia]] · [[Successor States]] · [[House Aurelian]] · [[Local World]] |
+| Cousin-claimant (elder, martial); House of Severus | Severiana | [[Severiana]] · [[Successor States]] · [[Book I]] (mercenary source) |
+| Cousin-claimant (younger, legalist); House of Scaevola | Scaevolana | [[Scaevolana]] · [[Successor States]] |
+| Sister-marriage, east coast | Oriens | [[Oriens]] · [[Successor States]] |
+| Sister-marriage, inland-sea wedge | Mediterranea | [[Mediterranea]] · [[Successor States]] · [[The Mountain Kingdom]] |
+| Sister-marriage, NW / west coast (Faustina birth state) | Occidens | [[Occidens]] · [[Successor States]] · [[Faustina Aurelian]] · [[Lucius Aurelian]] · [[Book II]] |
 | Christian Mountain Kingdom (formal) | Regnum Crucis / Kingdom of the Cross | [[The Mountain Kingdom]] |
 | Mountain Kingdom capital | Jerusalem | [[The Mountain Kingdom]] |
 | Mountain Kingdom pass fortress | Jericho | [[The Mountain Kingdom]] |

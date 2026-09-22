@@ -37,8 +37,10 @@ field on scene pages, so the pointer is for humans reading the sheet.
 
 ## Locations
 
-`Codex/Locations/`, `type: location`. Eleven stubs exist; most need filling from
-[[Geography]]. Scene `location:` fields should be wikilinks to these.
+`Codex/Locations/`, `type: location`. Six successor-state pages
+([[Aurelia]] · [[Occidens]] · [[Severiana]] · [[Scaevolana]] · [[Mediterranea]] ·
+[[Oriens]]) were filled under CO-18; other stubs still need filling from
+[[Geography]] / state pages. Scene `location:` fields should be wikilinks to these.
 
 ## Factions
 
