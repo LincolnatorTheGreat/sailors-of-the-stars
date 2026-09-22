@@ -82,6 +82,6 @@ Open personal names are **not** listed here. See [[Appendix A]] and [[TODO]].
 | Shipping-mage academy head (Oriens) | Hortensia (locked — 2026-09-21) | [[Hortensia]] |
 | Fortress architect (Severiana) | Vipsania (locked — 2026-09-21) | [[Vipsania]] |
 | Legalist prosecutor (Scaevolana) | Sulpicia (locked — 2026-09-21) | [[Sulpicia]] |
-| Innocent airhead succubus | name OPEN — do not invent | [[Unnamed innocent succubus]] |
+| Innocent airhead succubus | Hilaria (locked — 2026-09-21) | [[Hilaria]] (stub: Unnamed innocent succubus) |
 | Saxton's tanuki love interest (Shizune's daughter) | Hayate (locked — 2026-09-19; confirmed 2026-09-21) | [[Hayate]] (stub: Saxton's tanuki girlfriend) |
 Related: [[World Bible]] · [[AI Roster]] · [[Successor States]] · [[Appendix A]]
