@@ -80,7 +80,7 @@ Master index of all character notes. Obsidian wikilinks throughout.
 - [[Hortensia]] — shipping-mage academy head (Oriens; locked — 2026-09-21)
 - [[Vipsania]] — fortress architect (Severiana; locked — 2026-09-21)
 - [[Sulpicia]] — legalist prosecutor (Scaevolana; locked — 2026-09-21)
-- [[Unnamed innocent succubus]] — Tullia's unwitting tool (name OPEN — do not invent)
+- [[Hilaria]] — innocent airhead succubus; Tullia's unwitting tool (locked — 2026-09-21)
 
 ## Amazon crew (Thalestris's)
 - [[Glyke]] — Crew lamia (personal name locked — 2026-09-19); most dangerous boarder
