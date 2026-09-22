@@ -16,7 +16,7 @@ characters:
 location: ""
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Courtyard Bolt - Notes.md
 created: 2026-09-12
-modified: 2026-09-16
+modified: 2026-09-22
 sourceNote: "[[Courtyard Bolt]]"
 wordcount: 404
 ---
@@ -146,6 +146,8 @@ A second conversation, after both men have slept on it. Not the catechism. Not t
 **Infanticide argument, two doors.** Theological: active reduction of future human potential is a sin against the whole enterprise, not a private matter. Demographic: successor-state exposure to make the first living child a son is already locked custom ([[Magic Systems]] §8). The math is damning even if Lucius never accepts the theology. Do not invent a new census. Use the custom already on the sheet.
 
 **Godhood capstone.** One quiet, under-argued sentence near the end: man becomes God. Lucius carries it half-understood through the industrial ladder. Do not spend the conceit here. The full argument is step 3.
+
+**Interrupted — Cycle 17 / 2026-09-22 (supersedes unfinished-sitting assumption above):** [[Saxton Hale]]'s first on-page appearance interrupts this sitting before it finishes. Unvoiced pastoral motive; costume = uninvited wyvern/samples/hug/brotherhood shock. Finish of the argument = ch. 29 Two Catches. Blocking/beats: [[The Courtyard Bolt - Notes]] · [[The Later Sitting - Notes]]. Do not draft manuscript here.
 
 ---
 

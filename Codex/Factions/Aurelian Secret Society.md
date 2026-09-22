@@ -124,7 +124,7 @@ Related: [[Lucius Aurelian]] · [[Ruth the Maid]] · [[Faustina Aurelian]] · [[
 
 Local Jews visit Nursemaid orphanages ostensibly to help the children; they **actually come to read secret Tanakh copies** they often cannot legally own. Same clandestine infrastructure as the Society's Scripture distribution. **Solidarity of two persecuted minority faiths** sharing cover and risk.
 
-## Chain-shirt man's family (locked — 2026-09-22)
+## Chain-shirt man's family (locked — 2026-09-22; extraction hour Cycle 17 / 2026-09-22)
 
-The Imperial Nursemaids **smuggle the household spy's family out of the capital** so Lucius can flip him as a double agent. Same man later foils the killer (first proven loyalty). See [[Lucius Aurelian]] § Chain-shirt man — household spy flipped. Man remains **unnamed**.
+The Imperial Nursemaids extract the household spy's family so Lucius can keep him as a flipped double agent. **Flip** lands Season 2 (ch. 38). **Extraction hour (Cycle 17):** after he gives the [[Naevius]] the juicy morsel (thunder-run day + path — sanctioned true leak) and asks, as a requested reward, that his family be allowed to go to the orphanage to **"help the children,"** the Nursemaids **secrete them away** from the orphanage **right as** the garden drone strike executes (ch. 62) — lost among the panicked noise. Do **not** invent which orphanage city. Same man later foils the killer at the chain-shirt evening (first proven loyalty after the flip). See [[Lucius Aurelian]] § Chain-shirt man — household spy flipped · [[The Drone - Notes]]. Man and family remain **unnamed**.
 

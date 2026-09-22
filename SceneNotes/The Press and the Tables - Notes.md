@@ -1,3 +1,40 @@
+### Scene file — [[01-31 The Press and the Tables]]
+
+> [!NOTE] Scene notes for [[01-31 The Press and the Tables]]. Blocking and beats live here; the scene file is the manuscript.
+
 ### Scene notes — [[01-31 The Press and the Tables]] (locked reference)
 
-> [!NOTE] Full draft/blocking lives in the scene file: [[01-31 The Press and the Tables]]. This file holds extra reference material only. See [[Scene Index]] and [[Locked Scene Timeline]] for current timeline placement.
+> [!NOTE] Blocking and beats live here — the scene file is the manuscript. See [[01-31 The Press and the Tables]] for the page. See [[Scene Index]] and [[Locked Scene Timeline]] for current timeline placement.
+
+### Chapter spine (Cycle 17 — 2026-09-22)
+
+**POV:** [[Ruth the Maid]] · **Setting:** the shop / print work · **Same chapter:** the press **and** the log tables, together. Do **not** move the press earlier than its current Season 1 slot.
+
+### Beats (locked — Cycle 17 / 2026-09-22 — full substance)
+
+**1. [[Sasha Veld]] made the press.**
+
+**2. How the type is made.** She uses a **small 3D printer** to make the **letter blocks**, which she then uses as the **positive master** to make **negative plaster molds** for **zinc or lead** casting of the actual letter blocks. Leave the alloy as **"zinc or lead"**; do not pick one this cycle.
+
+**3. Illustration blocks as well as letters.** Sasha also **prints blocks for the illustrations** — the diagrams in the books — as well as the **movable type letters for generic text**.
+
+**4. The 3D printer** is a tool in her shop, **not** a public wonder lecture.
+
+**5. Log tables = first commercial mass-printed product** of that press.
+
+**6. Book tiers introduced here** (Cycle 12/13 / Structure Draft §11 line — born in the same chapter as the machine):
+- Pocket quire (~4–5 place; trig on the same page; companion primer on algebra / positional notation / pen-and-paper computation bundled).
+- Bag-sized 5-place volume (proportional-parts margins; full usage explanations and worked examples; hand-derivation methodology; masonry structural formulas and stone constants).
+- 8-place scholarly / **orbital** tome (orbital mechanics of Terra/Aphrodite; Keplerian/Newtonian law; calculus proofs).
+- **Euclid companion** — rigorous constants/formula reference, proofs built from Euclid with [[Constantine Aurelian]]'s direct help.
+- Miniature **pocket edition** of the intermediate volume (once small-print is mastered via secret Scripture work).
+- **π to 25 digits, with its logarithm.**
+- All main tiers are [[Aelindoriel|Dori]]/[[Astrassil]]-computed from the start.
+
+**7. Parallel secret job (already locked):** Secret Society Scripture (and [[The Martyrdom of Man]]) from the same shop; Ruth receives her own copy. Paper and ink making as already outlined.
+
+**8. Supersession note for sibling pages:** ~~[[Marcus Hale]] introduces a Gutenberg press without Sasha making the type this way~~ — Marcus may still frame the *historical* importance; **Sasha made the press and the type** as above.
+
+### Pointers
+
+- [[Book I Outline]] ch. 31 · [[Book I Contact]] teaching track · [[Marcus Hale]] § Tables, press, and secret Scripture · [[Aurelian Secret Society]] § Scripture printing · [[Book I — Structure Draft]] §11.
