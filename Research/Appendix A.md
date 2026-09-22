@@ -14,7 +14,7 @@ tags:
 
 # Appendix A — Live Open-Names List
 
-**Single source of truth for what is still unnamed.** Hygiene pass 2026-09-21 after Cycle 13 respell. [[Name Roster]] holds locked names; this page holds open ones; the working checklist is [[TODO]].
+**Single source of truth for what is still unnamed.** Hygiene pass 2026-09-21 after Cycle 14 ([[Hilaria]]). [[Name Roster]] holds locked names; this page holds open ones; the working checklist is [[TODO]].
 
 **Rule:** if a role appears below, **do not invent a name for it.** Propose, get it locked, move the row to [[Name Roster]], delete it here.
 
@@ -49,7 +49,6 @@ tags:
 | Villager/patient POV | unnamed |
 | Mercenary POV | unnamed |
 | Faustina's mother | [[Faustina Aurelian]] / [[Tullia]] |
-| Innocent airhead succubus (Tullia's unwitting tool) | [[Unnamed innocent succubus]] — name OPEN; do not invent |
 | Orithyia's daughter | [[Orithyia]] · fate OPEN |
 | Constantine's childhood friend (son of the local noble; future imperial consort; navy first mate turned AWOL; first colonial carrier captain) | [[Constantine's childhood friend]] — **name OPEN; do not invent** |
 | Tamamo's successor daughter (working name "Suzu") | [[Suzu — Tamamo's successor daughter]] — **personal name OPEN; do not invent** |
@@ -94,6 +93,7 @@ tags:
 - Shipping-mage academy (Oriens) — [[Hortensia]]
 - Fortress architect (Severiana) — [[Vipsania]]
 - Legalist prosecutor (Scaevolana) — [[Sulpicia]]
+- Innocent airhead succubus — [[Hilaria]] (locked — 2026-09-21)
 - Society public / inner — Imperial Nursemaids / Ladies of Our Martyr
 - Spaceplane — still [[Richter]]
 - Main pioneer ship *Astrassil*; system runabout *Yumebari*; main colony ship *Lucerna Davidis*
@@ -101,6 +101,6 @@ tags:
 - Faustina's birth state — Occidens
 - Mountain Kingdom — Regnum Crucis, Jerusalem, Jericho, Capernaum, Galilee
 
-Named lasting grafts (Kyouka-limited ~twelve, order of magnitude): [[Kyouka]], [[Tullia]], [[Otrera]], [[Thalestris]], [[Fulvia]], [[Vestia]], [[Hippodamia]], [[Orithyia]], [[Hortensia]], [[Vipsania]], [[Sulpicia]], plus the unnamed innocent. Faustina aspiring, not yet a member. Faustina's mother still unnamed.
+Named lasting grafts (Kyouka-limited ~twelve, order of magnitude): [[Kyouka]], [[Tullia]], [[Otrera]], [[Thalestris]], [[Fulvia]], [[Vestia]], [[Hippodamia]], [[Orithyia]], [[Hortensia]], [[Vipsania]], [[Sulpicia]], [[Hilaria]]. Faustina aspiring, not yet a member. Faustina's mother still unnamed.
 
 Related: [[Name Roster]] · [[TODO]] · [[World Bible]]
