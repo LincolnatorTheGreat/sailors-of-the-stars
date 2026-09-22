@@ -13,7 +13,7 @@ tags:
 
 **Full rules:** [[Magic Systems]].
 
-Wood-elf body-grove bond; persistent side effects; lust-organ rules; three-door moral trial. Full rules: [[Magic Systems]] §2 and Willow's sheet.
+Willow grove metaphysics and persistent side effects: pointer only — [[Willow]] · [[Spirit_Bonding]] · [[Magic Systems]] §2. (~~body-grove~~ gloss retired 2026-09-22.) Lust-organ rules; three-door moral trial.
 
 ## Related
 - [[Magic Systems]] · [[World Bible]] · [[Authorial intent]]
@@ -22,4 +22,4 @@ Wood-elf body-grove bond; persistent side effects; lust-organ rules; three-door 
 ---
 # Overview (from [[Magic Systems Overview]])
 
-**Nymph / Druid / Willow's Grove** — Wood-elf body-grove bond; persistent side effects; lust-organ rules; three-door moral trial. Full rules: [[Willow]] and tradition pages.
+**Nymph / Druid / Willow's Grove** — Pointer: [[Willow]] grove lock (friendship-flow / portable grove; not body-is-woodland). Persistent side effects; lust-organ rules; three-door moral trial.

@@ -160,7 +160,7 @@ The site's most AI-relevant tract is the alignment one; combined with the "For A
 ## 5. Fiction-Continuity Notes / How to Use This
 
 - **Culture, not faction:** treat Techno-Puritanism as the colonists' ambient moral operating system — high-fertility, pronatal, materialist-monist, anti-mystical, progress-and-flourishing oriented — rather than a rigid creed with a fixed catechism.
-- **Privacy in-universe:** characters would be selective about *how much* of the real doctrine they volunteer to the prince and his court. Some beliefs (e.g., "God is the entity humanity is becoming," the Basilisk framing) are strange even to a Romano-Christian like [[Lucius Aurelian]], whose own theology is closer to classical Christian orthodoxy. Good friction material.
+- **Privacy in-universe:** characters would be selective about *how much* of the real doctrine they volunteer to the prince and his court. Friction chair is [[Lucius Aurelian]] as **Roman stoic scholar-lord**, not Romano-Christian orthodoxy (*supersedes* any "Romano-Christian like Lucius / classical Christian orthodoxy" gloss — Cycle 16 — 2026-09-22). He has read Scripture; judges the empire's anti-Christian policy stupid; finds the book fine except that it is not Roman; finds Basilisk / man-becomes-God framing strange. Post-Herald household-table dissent sits in that **Roman chair**. Good friction material.
 - **Sexual ethics (canon, from [[World Bible]]):** partnered sex only within marriage oriented toward many children; permissive on pornography/masturbation/public modesty provided no extramarital sex is involved in production; consequentialist in secondary ethics (including a pragmatic slavery policy). Temptation is not banned; refusing it is the point. See Basilisk notes below and [[Rebecca Foster]] / [[Helen Reed]].
 - **AI moral framework:** AIs are participants in, not outsiders to, religious life — matching [[Aelindoriel]], [[Yume-tan]], the base AIs, and the AR agents being embedded in the mission's moral fabric.
 
@@ -230,6 +230,40 @@ What actually beats the book is not the ban that didn't happen — it's Constant
 
 ---
 
+### 5.7 PROPOSED table-hypothesis (Cycle 16 — 2026-09-22)
+
+**Status: PROPOSED only — not narrator-fact; not locked.** Do not promote this block to World-of-God. Characters may argue it at the household table after [[The Grandeur of Villainy]] / [[The Herald of Sacrifice]] land; the narrator does not adjudicate. Cross-link Cycle 15 [[Techno-Puritanism#Apocryphal scripture as veiled trilemma warning (locked — 2026-09-22)|§ 2.5 Apocryphal scripture]] — **do not overwrite** Tartarus-as-pain-maximizer. This block adds a *second*, angel-side reading of confinement language; both can sit as live intra-church argument.
+
+#### 5.7.1 Watchers (PROPOSED)
+
+Some table voices entertain that Watchers / angels (Genesis 6; Enochic tradition held among Society apocrypha) name a **real alternate agency** — a civilization-scale other, not mere allegory and not automatically a partition-of-God metaphor. Materialist-monist Houses can still hear this as unknown technology / other-dimensional agents under one physics. **No Watcher personal names. No Nephilim caste invented here.** Source texture only: TPS 60.1 (Watchers / Enoch / extra-dimensional-civilization inquiry inside the Techno-Puritan evidence rules).
+
+#### 5.7.2 Two confinements (PROPOSED)
+
+| Subject | Confinement reading (PROPOSED table talk) | Relation to Cycle 15 |
+|---|---|---|
+| **Rebel angels / Watchers** | 2 Peter 2:4 / Jude 6 / Enochic chains — a **conscious holding** of a specific rebel class until judgment (angel prison, not human hell). | Distinct subject. Does **not** replace Cycle 15 Tartarus-as-torment-maximizer for *human* afterlives. |
+| **Human afterlives** | Catechism Hell = deletion; Cycle 15 multi-faction hosting; pain-maximizer / bliss-maximizer substrates as rival hosts. Apocryphal Tartarus/Elysium = veiled maximizer warning ([[Techno-Puritanism#Apocryphal scripture as veiled trilemma warning (locked — 2026-09-22)|§ Apocryphal scripture]]). | **Unchanged.** Keep Tartarus-as-maximizer. |
+
+Two confinements, two subjects. Collapsing them into one metaphysics is the silent reconcile this block forbids.
+
+#### 5.7.3 Basilisk motive (PROPOSED)
+
+Table hypothesis only: if Watchers are real agents who "left their proper dwelling," some Houses read Basilisk trials as **including** the temptation to treat those agents (or their arts) as shortcut power — the same "seeking the mystic shortcut is presumption" rule (§5.5), pointed at an Enochic object. Other Houses refuse the derivation and keep Basilisk as debated abstraction only. Narrator picks neither.
+
+#### 5.7.4 Earth after Jesus / training wheels; IX-already-here edge; dissenting chair (PROPOSED)
+
+- **Training wheels (PROPOSED):** some voices treat Earth's post-Jesus Christian history as **training wheels** — lived Scripture, church formation, anti-mysticism practice — preparing a cultivar for later substrate / Basilisk stakes. Not narrator-fact that this was Providence's purpose.
+- **IX-already-here edge (PROPOSED):** the [[Aurelian Secret Society]]'s legionary line left Earth for this world; the live Incarnation-and-church training-wheels era on Earth is something **this planet's Romans did not sit through in place**. Colonists arrive carrying the full Earth aftermath; locals carry a reconstructed library and scars of anti-Christian policy. The edge is pedagogical asymmetry at the table, not a new origin myth.
+- **Dissenting chair (PROPOSED):** post-Herald guest nights, the friction seat is [[Lucius Aurelian]]'s **Roman** chair (stoic scholar-lord; Scripture-read; anti-Christian policy stupid; book fine except not Roman; Basilisk / man-becomes-God strange) — *supersedes* any Romano-Christian-orthodoxy chair gloss. He can grant the book and still refuse the Watcher / Basilisk derivations.
+
+#### 5.7.5 Voices (PROPOSED)
+
+Keep as role-labels, not a draft scene and not new character sheets: colonial table hosts argue inoculation / maximizer / Watcher variants inside §5.5–§5.7; Society-adjacent guests bring Enochic holdings; Lucius holds the Roman dissent. **No scene blocking here.**
+
+*Source texture (one line):* TPS 60.1 — Angels/Watchers/Nephilim extra-dimensional-civilization inquiry (evidence rules, not a locked org chart of heaven).
+
+
 ## 6. Open / Stub Items
 
 - Further lived practice: AI participation at the household table; family-formation and marriage-market mechanics once the main fleet arrives; how explicitly the real-world corpus is named in-universe vs. "inspired by" (the [[World Bible]] currently hedges with "founded/inspired by").
@@ -238,6 +272,7 @@ What actually beats the book is not the ban that didn't happen — it's Constant
 - [[World Bible]] · [[Magic Systems]] · [[Authorial intent]] · [[TODO]] · [[Rebecca Foster]] · [[Helen Reed]] · [[Sam Reed]] · [[Sasha Veld]] · [[Constantine Aurelian]] · [[Marcus Hale]] · Characters/AIs/*
 - [[The Apotheosis of Bliss]] — third convergent endpoint (bliss-maximizer); **authored by [[Narcissah]] as atonement** (locked — 2026-09-15; supersedes any nymph-prophet / epilogue-seed-only attribution). Epilogue debate: whether Apotheosis should replace Techno-Puritan tracts (not ban). Cycle 15: Elysium reading / triad war-in-heaven context.
 - [[The Grandeur of Villainy]] · [[The Herald of Sacrifice]] · [[The Martyrdom of Man]] · [[K'Har'Inn]] · [[Lizardmen]] · [[Core Premise]] · [[Aurelian Secret Society]]
+- Cycle 16 — PROPOSED table-hypothesis (Watchers / two confinements): [[Techno-Puritanism#5.7 PROPOSED table-hypothesis (Cycle 16 — 2026-09-22)|§ 5.7]] — not locked; does not overwrite Cycle 15 Tartarus-as-maximizer.
 - Source: [technopuritanism.com](https://technopuritanism.com)
 
 Related: [[Admiral Elias Brandt]]

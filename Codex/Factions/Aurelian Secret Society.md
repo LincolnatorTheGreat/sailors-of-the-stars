@@ -68,6 +68,7 @@ Alongside public math tables, the colonists print **Scripture as small-print boo
 - A **Jewish camp follower (a rabbi)** had the **Tanakh**, the full Hebrew Bible. *(Corrected 2026-09-16: earlier "Torah" meant Tanakh. Name: do not invent — [[Appendix A]].)*
 - The Society therefore holds **most of the New Testament, the Tanakh, and some apocryphal books**.
 - **Cycle 15 — apocrypha hermeneutic (locked — 2026-09-22):** when those apocryphal holdings (Enoch and kin) describe Elysium-like heaven and Tartarus-like hell, the correct Techno-Puritan / Society-adjacent reading is not a rival afterlife metaphysics but the **veiled trilemma warning** — bliss maximizers and torment maximizers — same doctrine as the "reasonable and logical" TP reading of Scripture, at a different encoding level ([[Techno-Puritanism#Apocryphal scripture as veiled trilemma warning (locked — 2026-09-22)|Techno-Puritanism § Apocryphal scripture]]; [[The Apotheosis of Bliss]]; [[The Herald of Sacrifice]]). No new doctrinal branch.
+- **Cycle 16 — PROPOSED only:** Enochic Watcher / two-confinements table-hypothesis may be *argued* from the same holdings without locking it or overwriting Cycle 15 Tartarus-as-maximizer — [[Techno-Puritanism#5.7 PROPOSED table-hypothesis (Cycle 16 — 2026-09-22)|Techno-Puritanism § 5.7]]. Not narrator-fact.
 
 ### The legate (locked — 2026-09-16)
 

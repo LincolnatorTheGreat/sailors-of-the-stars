@@ -37,7 +37,7 @@ She is what the dead friend was, and what Kyouka's face would have been. Willow 
 
 She skipped shrine-maiden lessons, dressed as a boy, and broke into Kamo onmyouji classes. That is how a Tamamo daughter becomes a seal-wright instead of a shrine ornament.
 
-**Prototype, not theory.** Try a seal, see what leaks, cut a new ofuda. [[Inari Haruka]] wants the *why*. Nao wants the thing to *hold*. Onmyouji sealing beats elven bonds ([[Magic Systems]] §6). She is the specialist who leashes Willow's grove so Helen and Haruka can teach control without a thistle field every session.
+**Prototype, not theory.** Try a seal, see what leaks, cut a new ofuda. [[Inari Haruka]] wants the *why*. Nao wants the thing to *hold*. Onmyouji sealing beats elven bonds ([[Magic Systems]] §6). She is the specialist who seals Willow's **new overflow** so Helen and Haruka can teach control without a thistle field every session (grove metaphysics: [[Willow]]; seals do not finish planted extras).
 
 ### Leftovers
 
@@ -88,4 +88,4 @@ If Willow takes door B — names the Satyr a false prophet and the rite as baby-
 
 ## Related
 
-- [[Willow]] · [[Shizune]] · [[Suzuya]] · [[Kamo no Norimasa]] · [[Inari Tamamo]] · [[Inari Haruka]] · [[Kyouka]] · [[Narcissah]] · [[Tullia]] · [[Magic Systems]] §3 · [[Magic Systems]] §8 · [[Techno-Puritanism]] §5.5 · [[Endgame Locks]]
+- [[Willow]] · [[Shizune]] · [[Suzuya]] · [[Kamo no Norimasa]] · [[Inari Tamamo]] · [[Inari Haruka]] · [[Kyouka]] · [[Narcissah]] · [[Tullia]] · [[Magic Systems]] §3 · [[Magic Systems]] §8 · [[Techno-Puritanism]] §5.5 · [[Techno-Puritanism#5.7 PROPOSED table-hypothesis (Cycle 16 — 2026-09-22)|Techno-Puritanism § 5.7]] (PROPOSED only) · [[Endgame Locks]]

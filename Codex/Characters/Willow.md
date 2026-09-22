@@ -42,13 +42,17 @@ Plush short hourglass: heavy chest, soft waist, wide hips. Blonde, working tan, 
 
 [[Aelindoriel]] will say twinsies on hair and ears and tan. Height is not the joke she thinks it is.
 
-## The grove (locked — 2026-09-09; forest recovery 2026-09-12)
+## The grove (locked — 2026-09-09; forest recovery 2026-09-12; metaphysics Cycle 16 — 2026-09-22)
 
-She *is* the domain. The bond lives in her body. That is why a cell sprouts trees and why heals ignore a human template. Life restores *life*, not *shape*.
+*Locked — Cycle 16 — 2026-09-22.* Willow is **not** partner-bonded the way other elves are. Functionally she is a **shrine-maiden-without-ritual**: the spirits are **friends**, not a ladder-partner she married. She never anthropomorphizes the channel as speech or verse — pressure and green, places and weather, never words. That is why the grove was trustworthy when mouths were noise.
 
-**Cast costs:** the asked thing happens, then extra living thing happens with it. Arm grows back; antlers and a tail come with it. Field ripens in a week; the rows become thistle.
+**Elf ladder vs her path.** Wood-elf magic climbs a partner-bond ladder (domain spirit, closeness, home-ground power). Her disability (speech never resolved) kept her off that ladder — no one who kept her also taught the verse-channel the court treats as proof of bonding. What they alienated her for **is** the bonding-ideal they claim to want: friendship-flow with wild spirits without the recited partnership. They punished the genuine article for failing the exam format.
 
-**Leftovers persist.** Side effects do not reliably fade when she walks away. The soldier who got his arm back still has the antlers. The thistle field keeps growing back. Nao's seals stop new growth. They do not remove antlers or existing thistles.
+**~~body-is-grove / "She *is* the domain"~~ — assistant gloss retired 2026-09-22.** Not user-lock. Do not write that her body *is* woodland or that the bond "lives in her body" as metaphysics. **Portable grove = friendship travels** — the friends go with her; that is not body-is-woodland.
+
+**Observed effects (effects only, not the retired gloss):** a cell can sprout trees; heals restore *life*, not a human *shape*. Cost = **imprecision** — extras ride the gift. Arm grows back; antlers and a tail come with it. Field ripens in a week; the rows become thistle.
+
+**Leftovers persist.** Side effects do not reliably fade when she walks away. The soldier who got his arm back still has the antlers. The thistle field keeps growing back. [[Inari Nao]]'s seals stop **new overflow**; they do not finish or remove already-planted extras (antlers, standing thistles).
 
 **Passive only:** lust. A cock grows on her when she wants a woman. Sometimes it grows on the nearby woman she wants to be taken by. [[Helen Reed]] is a predictable trigger. Sample from the organ on Helen: **Helen is the genetic father.** Same rule on Willow. Mundane abortifacients and contraceptives fail on her body **and on children she fathers**. Only the ritual witch abortion ends a Willow-sired pregnancy. [[Magic Systems]] §8.
 

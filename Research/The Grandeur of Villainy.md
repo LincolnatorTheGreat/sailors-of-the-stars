@@ -119,4 +119,4 @@ If this book is ever quoted on the page, the excerpt has to actually carry the w
 - [[Techno-Puritanism]] § Inoculation reading — the theology it escalates
 - [[Constantine Aurelian#The inversion (locked — 2026-09-13)|Constantine Aurelian § The inversion]] — the answer to it, once it's read
 - [[Magic Systems]] §0
-- [[Techno-Puritanism]] § 2.5 (Cycle 15 — war in heaven, Fermi/RKKV substrate readings) · [[Authorial intent]] · [[The Apotheosis of Bliss]] · [[Core Premise]]
+- [[Techno-Puritanism]] § 2.5 (Cycle 15 — war in heaven, Fermi/RKKV substrate readings) · [[Techno-Puritanism#5.7 PROPOSED table-hypothesis (Cycle 16 — 2026-09-22)|Techno-Puritanism § 5.7]] (Cycle 16 PROPOSED — not locked) · [[Authorial intent]] · [[The Apotheosis of Bliss]] · [[Core Premise]]

@@ -71,6 +71,6 @@ Not a clean free-speech absolutism, and not a ban. *Do not interrupt the Basilis
 - [[The Grandeur of Villainy]] — the first book, this one's origin; philosophy/prophecy and RKKV framing
 - [[Lizardmen#The RKKV System — full mechanics (locked — 2026-09-13)|Lizardmen § The RKKV System]] — RKKV tribute/pairing sacrifice (distinct from buyout)
 - [[Narcissah]] · [[IIreduss|II'red'uss]] · [[Constantine Aurelian#The archetype declared, and the fall (locked — 2026-09-13)|Constantine Aurelian § The archetype declared]], and the fall
-- [[Techno-Puritanism]] § 2.5 (incl. Cycle 15 rival-substrate / war-in-heaven), § 5.5, § 5.6
+- [[Techno-Puritanism]] § 2.5 (incl. Cycle 15 rival-substrate / war-in-heaven), § 5.5, § 5.6, § 5.7 (Cycle 16 PROPOSED Watcher table-hypothesis — not locked)
 - [[Authorial intent]] § Structural afterlife · [[The Apotheosis of Bliss]] § Triad as war-in-heaven substrates
 - [[Core Premise]] § This series never goes there

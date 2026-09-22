@@ -39,7 +39,7 @@ Related: [[World Bible]] · [[Authorial intent]] · [[Techno-Puritanism]] · [[W
 
 ## 0. Substrate (stub — full rules moved to [[Reference]])
 
-Magic is an **unknown material process**, not supernatural. Mysticism = shortcut API. Inoculation reading: this planet may exist to make mysticism dangerous again. Confirm physics; do not declare theology as narrator-fact.
+Magic is an **unknown material process**, not supernatural. Mysticism = shortcut API. Inoculation reading: this planet may exist to make mysticism dangerous again. Confirm physics; do not declare theology as narrator-fact. Cycle 16 **PROPOSED** (not locked) Watcher / two-confinements table-hypothesis: [[Techno-Puritanism#5.7 PROPOSED table-hypothesis (Cycle 16 — 2026-09-22)|Techno-Puritanism § 5.7]] — do not promote to narrator-fact.
 
 ---
 
@@ -51,7 +51,7 @@ Geometric sigil tradition (nested 3-D Platonic solids). Slow artillery; limited 
 
 ## 2. Elven Magic (stub — full rules in [[Spirit_Bonding]])
 
-Lifelong spirit-bond; domain-limited; brutal on home ground. Snow-elves freeze armies; wood-elves defend deep forest. Willow = body-is-grove exception.
+Lifelong spirit-bond; domain-limited; brutal on home ground. Snow-elves freeze armies; wood-elves defend deep forest. Willow = shrine-maiden-without-ritual / friendship-flow (not partner-bond; ~~body-is-grove~~ gloss retired 2026-09-22) — full lock [[Willow]] · [[Spirit_Bonding]].
 
 ---
 
