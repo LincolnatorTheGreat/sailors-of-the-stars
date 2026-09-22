@@ -3,7 +3,7 @@ type: codex
 codexCategory: factions
 title: Lizardmen
 created: 2026-09-12
-modified: 2026-09-15
+modified: 2026-09-22
 tags:
   - sailors-of-the-stars/Race/Lizardman
   - sailors-of-the-stars/Theme/Worth
@@ -220,6 +220,10 @@ The RKKV/duel system above is the visible, secondary layer of the threat — a r
 **The reach-vs-optics split, stated as a rule.** Ritual/entanglement reach (the dream-ladder, the swap mechanism, paired communications) is unlimited by distance, intergalactic included, but requires a receiving end to arise independently. Optical/kinetic reach (telescopes, RKKV targeting) is bounded by what light can resolve. This planet is currently outside the second and reachable only via the first, provided it produces something the ritual can resonate with.
 
 **Reserved payoff for a different work, if it ever happens — not a later volume of this series.** A Dyson swarm under construction is a real, physics-only detectable technosignature — anomalous stellar dimming, infrared excess. A patient, telescope-based colonist survey program (the portal-problem research thread, see § Portal origins) could eventually detect it with no mystic sensing involved at all — the colonists' physics-first doctrine's most concrete long-range payoff, in principle. This series does not reach that point — see [[Core Premise]] § "This series never goes there." Do not let this leak into the current arc as foreshadowing for a payoff that isn't coming.
+
+### Cycle 15 — matrioshka as war-in-heaven battlefield (locked — 2026-09-22)
+
+Once multi-faction retrocausal upload is live, the matrioshka brain is not only a torment engine — it is a **host substrate** in the war in heaven. Every historical consciousness can be multi-instantiated across rival substrates; war is destroying or liberating that infrastructure after the fact. The homeworld swarm is one (torment-maximizer) family of hosts; bliss-maximizer and recursive-improvement hosts are the other two legs of the triad ([[The Apotheosis of Bliss]]; [[Techno-Puritanism]] § 2.5). RKKV campaigns are the larval kinetic prelude ([[K'Har'Inn#Two goals, one vehicle, never corrected (locked — 2026-09-13)|K'Har'Inn § Two goals]]). **This series still never resolves the homeworld** ([[Core Premise]] § This series never goes there). Probability that TP-style recursive hosts win long conflict is a structural claim, not narrator certainty over every engagement ([[Authorial intent]]).
 
 ## Ritual Power Projection
 Grand sacrificial rituals, performed on carefully built **stepped pyramids** with intricate ritual carvings, can project terrible **earthquakes and storms at intercontinental distances**. Requirements:

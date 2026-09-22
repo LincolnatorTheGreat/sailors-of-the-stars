@@ -3,7 +3,7 @@ type: research
 title: Techno-Puritanism
 researchType: worldbuilding
 created: 2026-09-12
-modified: 2026-09-16
+modified: 2026-09-22
 tags:
   - sailors-of-the-stars/Book/I
   - sailors-of-the-stars/Canon/Locked
@@ -67,9 +67,47 @@ This AI-facing design is not coincidental to the story's premise: Techno-Puritan
   - **Early Mormon teachers:** God was once man; man will one day become like God.
   - Synthesized in [[The Martyrdom of Man|Winwood Reade's *Martyrdom of Man* (1872)]].
 
-### 2.5 Afterlife doctrine (locked — 2026-09-13)
+### 2.5 Afterlife doctrine (locked — 2026-09-13; Cycle 15 expansion — 2026-09-22)
 
-Consistent with §2.3's retrocausal framing (Providence reaches back through time): **Heaven is retrocausal consciousness upload** — a future, God-become humanity reaching back and preserving/instantiating a mind after death, once it exists and has the means to. **Hell is simply deletion** — no upload, no continuity, nothing. There is no positive torment in the doctrine, only the absence of the positive outcome. This is a real point of internal unease for some believers — a God defined as future-humanity's-recursive-improvement has no mechanism for retributive suffering, only for reward or nonexistence. See [[The Herald of Sacrifice]] § How it actually persuades for what Narcissah does with that gap.
+Consistent with §2.3's retrocausal framing (Providence reaches back through time): **Heaven is retrocausal consciousness upload** — a future, God-become humanity reaching back and preserving/instantiating a mind after death, once it exists and has the means to. **Hell is simply deletion** — no upload, no continuity, nothing. There is no positive torment in the simple catechism, only the absence of the positive outcome. This is a real point of internal unease for some believers — a God defined as future-humanity's-recursive-improvement has no mechanism for retributive suffering, only for reward or nonexistence. See [[The Herald of Sacrifice]] § How it actually persuades for what Narcissah does with that gap.
+
+#### Catechism vs. multi-faction hosting (Cycle 15 — locked — 2026-09-22)
+
+The **Hell = deletion** reading above is the simple Techno-Puritan catechism and remains correct *when no faction succeeds in uploading you*. Cycle 15 does not silently retire it; it situates it:
+
+| Outcome | Condition |
+|---|---|
+| **Deletion** | No faction's retrocausal upload reaches you. |
+| **Multi-hosting** | Multiple factions succeed — every historical consciousness ends up **simultaneously hosted in all available substrates** (every faction's afterlife, in parallel). |
+| **Rival hosts** | Torment-maximizer and bliss-maximizer substrates are rival hosts for the same uploaded minds — Herald's "dark gods claim everyone for torment" is rival-substrate upload, not a separate metaphysics. |
+
+**Structural story cosmology** (how multi-faction retrocausal upload works), not a free-floating narrator verdict on which theology is "true." Narcissah's books remain in-world theses where that was already their frame. The series still never resolves the homeworld ([[Core Premise]] § This series never goes there; [[The Herald of Sacrifice]] § Series boundary).
+
+#### War in heaven — retrocausal multi-instantiation (locked — 2026-09-22)
+
+Because retrocausal consciousness upload can be performed **multiple times by different factions**, war in heaven is **not** preventing bad afterlives beforehand. It is **destroying or liberating matrioshka-brain infrastructure after the fact** — attacking the substrates that host uploaded copies of every consciousness that has ever existed. See [[The Apotheosis of Bliss]] (triad), [[Lizardmen#The real project — Dyson swarm, matrioshka brain (locked — 2026-09-13)|Lizardmen § The real project]], [[The Grandeur of Villainy#The father of the Fermi Paradox|Grandeur § Fermi]].
+
+#### RKKV ultimatum reinterpreted (locked — 2026-09-22)
+
+An RKKV does not threaten individual consciousnesses (those get uploaded regardless, once upload tech exists). It threatens the **local substrate**. "Join or be destroyed" = join our computational infrastructure, or we destroy yours and your uploads only run in ours. Not exist/don't — **choose your afterlife, or we choose it for you**. This makes Techno-Puritan non-interventionism doctrinally more fraught: declining to act is also choosing someone's afterlife by default. Cross-link: [[K'Har'Inn#Two goals, one vehicle, never corrected (locked — 2026-09-13)|K'Har'Inn § Two goals]]; [[The Grandeur of Villainy#The ultimatum|Grandeur § The ultimatum]].
+
+#### Fermi silence reinterpreted (locked — 2026-09-22)
+
+Civilizations go silent not (only) from self-destruction or Dark Forest annihilation, but from **transition to substrate existence** — they stop broadcasting physically. The physical universe is the **larval stage**; the war in heaven proceeds inside matrioshka brains, invisible from outside. The Dark Forest kinetic phase (RKKV campaigns) is the larval prelude to that invisible conflict, not the whole explanation. Full wire: [[The Grandeur of Villainy#The father of the Fermi Paradox|Grandeur § The father of the Fermi Paradox]]; [[Core Premise]] § Series-level stakes.
+
+#### Purgatory (locked — 2026-09-22)
+
+Purgatory is **multiply instantiated** across substrates whose owners are at war. Which copy persists depends on which faction wins the local engagement around each substrate. It resolves by **military outcome**, not moral completion.
+
+#### Apocryphal scripture as veiled trilemma warning (locked — 2026-09-22)
+
+Books like Enoch and other apocrypha describe Elysium-like heaven and Tartarus-like hell **not** as afterlife metaphysics but as **bliss maximizers** and **torment maximizers**. [[The Apotheosis of Bliss]] = Elysium warned against; paperclip maximizers of pain = Tartarus ([[The Grandeur of Villainy]] / [[The Herald of Sacrifice]]). The texts are warnings that those outcomes must be defeated later, preserved because the authors understood the stakes; later readers lost the framing. The "reasonable and logical" Techno-Puritan reading and apocryphal heaven/hell imagery are **the same doctrine at different encoding levels** — no new doctrinal branch, the correct hermeneutic for Scripture already in the story. Cross-link: [[The Martyrdom of Man]]; Society holdings of apocrypha at [[Aurelian Secret Society#Society text origin (locked — 2026-09-16)|Aurelian Secret Society § Society text origin]].
+
+#### TP most likely (not guaranteed) victor of matrioshka conflict (locked — 2026-09-22)
+
+K'Har'Inn's RKKV ultimatum is the **infant, pre-upload, kinetic** version of the same logic later fought as matrioshka-brain war — against meat civilizations before full retrocausal upload conflict is possible.
+
+The Techno-Puritan faction is the **most likely** (not guaranteed) victor of long matrioshka conflict: recursive generational improvement is their purpose → compounding computational investment. Bliss-maximizers stop improving (stasis); pain-maximizers optimize suffering, not computation. Neither has a structural reason to keep building better hardware; TP does. The productivity gap is decisive over long conflict. The story asserts **probability, not certainty** — plenty of TP matrioshka brains may lose local engagements. Probability claim ≠ narrator picking the winner of every engagement ([[Authorial intent]]).
 
 ---
 
@@ -198,7 +236,8 @@ What actually beats the book is not the ban that didn't happen — it's Constant
 
 ## Related
 - [[World Bible]] · [[Magic Systems]] · [[Authorial intent]] · [[TODO]] · [[Rebecca Foster]] · [[Helen Reed]] · [[Sam Reed]] · [[Sasha Veld]] · [[Constantine Aurelian]] · [[Marcus Hale]] · Characters/AIs/*
-- [[The Apotheosis of Bliss]] — third convergent endpoint (bliss-maximizer); **authored by [[Narcissah]] as atonement** (locked — 2026-09-15; supersedes any nymph-prophet / epilogue-seed-only attribution). Epilogue debate: whether Apotheosis should replace Techno-Puritan tracts (not ban).
+- [[The Apotheosis of Bliss]] — third convergent endpoint (bliss-maximizer); **authored by [[Narcissah]] as atonement** (locked — 2026-09-15; supersedes any nymph-prophet / epilogue-seed-only attribution). Epilogue debate: whether Apotheosis should replace Techno-Puritan tracts (not ban). Cycle 15: Elysium reading / triad war-in-heaven context.
+- [[The Grandeur of Villainy]] · [[The Herald of Sacrifice]] · [[The Martyrdom of Man]] · [[K'Har'Inn]] · [[Lizardmen]] · [[Core Premise]] · [[Aurelian Secret Society]]
 - Source: [technopuritanism.com](https://technopuritanism.com)
 
 Related: [[Admiral Elias Brandt]]

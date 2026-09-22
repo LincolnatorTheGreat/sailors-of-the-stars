@@ -7,7 +7,7 @@ tags:
   - sailors-of-the-stars/Theme/Basilisk
   - sailors-of-the-stars/Theme/Contact
 created: 2026-09-13
-modified: 2026-09-13
+modified: 2026-09-22
 ---
 
 # The Martyrdom of Man
@@ -26,6 +26,8 @@ Reade's real 1872 text is a materialist history of humanity told through war, su
 
 Read through Techno-Puritan cosmology, the book's vision of humanity mastering nature and death is the same claim as the church's own core doctrine: God is what humanity becomes through relentless generational improvement (see [[Techno-Puritanism]] § 2.3, § 2.4). Heaven as retrocausal consciousness upload, a future God-become-humanity reaching back to preserve a mind after death, is the theological completion of a prediction the book itself only gestures at in materialist terms. The church holds that Reade saw the shape of the thing without yet having the theology to name it as God.
 
+**Cycle 15 pointer (locked — 2026-09-22).** The same church hermeneutic that reads Reade as incomplete materialist prophecy of retrocausal Heaven also reads apocryphal Elysium/Tartarus imagery as veiled warnings about bliss-maximizer and torment-maximizer substrates — same doctrine, different encoding depth ([[Techno-Puritanism#Apocryphal scripture as veiled trilemma warning (locked — 2026-09-22)|Techno-Puritanism § Apocryphal scripture]]). Recursive-improvement hosts remain the church's preferred afterlife; Cycle 15's probability claim that they win long matrioshka war is structural incentive, not narrator certainty ([[Authorial intent]]).
+
 ## The dark mirror (locked — 2026-09-13)
 
 [[The Grandeur of Villainy]] is deliberately written as this book's opposite number — same structure, same confident register, opposite value. Where this book predicts humanity's rise toward godhood through accumulated suffering turned to progress, *Grandeur* predicts the lizardmen's rise toward their own gods through accumulated suffering turned to cruelty. The technological-ladder section of *Grandeur* is explicitly built as "a second mirror" to this book — see [[The Grandeur of Villainy]] § The technological predictions — a second mirror to *The Martyrdom of Man*. Narcissah and II'red'uss did not invent the shape of their own prophecy. They took it from the colonists' own holy book and ran it through the opposite value, the same way their entire cosmological thesis takes the colonists' "ever-increasing goodness" doctrine and runs it backward (see [[Techno-Puritanism]] § Inoculation reading).
@@ -37,7 +39,8 @@ Read through Techno-Puritan cosmology, the book's vision of humanity mastering n
 Per the same discipline already governing quoted "devastating" material elsewhere in this vault: if this book is ever quoted directly on the page, keep it to real Reade material or clearly-marked paraphrase, and do not let the in-world church's claims about it (chronological predictions, God-shape) read as narrator-confirmed. The church believes this. The vault does not adjudicate whether the church is right.
 
 ## Related
-- [[Techno-Puritanism]] § 2.3, § 2.4, § 2.5, § Lineage in fiction, § Inoculation reading
+- [[Techno-Puritanism]] § 2.3, § 2.4, § 2.5 (Cycle 15 apocrypha / war-in-heaven), § Lineage in fiction, § Inoculation reading
+- [[The Apotheosis of Bliss]] · [[Authorial intent]]
 - [[The Grandeur of Villainy]] § The technological predictions — a second mirror to *The Martyrdom of Man*
 - [[Core Premise]] § Core Themes
 - [[Authorial intent]]

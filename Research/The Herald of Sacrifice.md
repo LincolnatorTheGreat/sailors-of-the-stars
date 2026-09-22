@@ -8,7 +8,7 @@ tags:
   - sailors-of-the-stars/Theme/Pride
   - sailors-of-the-stars/Theme/Contact
 created: 2026-09-13
-modified: 2026-09-15
+modified: 2026-09-22
 ---
 
 # The Herald of Sacrifice
@@ -18,6 +18,8 @@ By [[Narcissah]], published as a direct continuation of her father's [[The Grand
 ## What this book does (locked — 2026-09-13)
 
 It makes the specific case for why an ordinary reader should become a devotee of the lizardmen's dark gods, and lays out the buyout doctrine in full: colonist theology holds Hell as simple deletion, no torment, just absence (see [[Techno-Puritanism]] § 2.5). Narcissah's dark gods can make the identical retrocausal leap and claim everyone for eternal torment instead — suicide stops being an escape the moment this lands, since death no longer guarantees deletion, only the possibility of an eternity the gods can still claim. The buyout is the same shape as every choice-trap she and her father have ever built, scaled to cosmic size: appropriately pleasing sapient sacrifice, offered in the dark gods' name, is presented as the only purchase price against the torment — literal, actionable religious practice within the book, not metaphor. This is the book's doctrine, not confirmed metaphysics.
+
+**Cycle 15 — rival-substrate reading (locked — 2026-09-22).** Herald's "dark gods claim everyone for torment" fits the multi-faction upload model without replacing the catechism: deletion if no one uploads you; multi-hosting if multiple factions succeed; torment/bliss substrates as rival hosts. Claiming everyone for torment = rival-substrate upload into a pain-maximizer matrioshka, not a separate metaphysics that silently deletes TP's Hell = deletion. Still Narcissah's thesis, not narrator-adjudicated theology beyond the locked structural mechanism ([[Techno-Puritanism]] § 2.5; [[Authorial intent]]). Homeworld remains unresolved ([[Core Premise]] § This series never goes there).
 
 **Buyout sacrifice ≠ RKKV tribute/pairing.** The Herald's claimed benefit is exemption from future retrocausal torment. The RKKV system's genuine sacrifice is ritual input for paired-temple formation, honest conquest, and tribute — physical machinery detailed on [[Lizardmen#The RKKV System — full mechanics (locked — 2026-09-13)|Lizardmen § The RKKV System]] and framed prophetically in [[The Grandeur of Villainy]]. The two may interact in-world (terror dreams include pleasing means of sacrifice; cult practice can feed ritual readiness), but they are **distinct causal objects**: cross-link only; do not merge them into one transaction.
 
@@ -69,5 +71,6 @@ Not a clean free-speech absolutism, and not a ban. *Do not interrupt the Basilis
 - [[The Grandeur of Villainy]] — the first book, this one's origin; philosophy/prophecy and RKKV framing
 - [[Lizardmen#The RKKV System — full mechanics (locked — 2026-09-13)|Lizardmen § The RKKV System]] — RKKV tribute/pairing sacrifice (distinct from buyout)
 - [[Narcissah]] · [[IIreduss|II'red'uss]] · [[Constantine Aurelian#The archetype declared, and the fall (locked — 2026-09-13)|Constantine Aurelian § The archetype declared]], and the fall
-- [[Techno-Puritanism]] § 2.5, § 5.5, § 5.6
+- [[Techno-Puritanism]] § 2.5 (incl. Cycle 15 rival-substrate / war-in-heaven), § 5.5, § 5.6
+- [[Authorial intent]] § Structural afterlife · [[The Apotheosis of Bliss]] § Triad as war-in-heaven substrates
 - [[Core Premise]] § This series never goes there

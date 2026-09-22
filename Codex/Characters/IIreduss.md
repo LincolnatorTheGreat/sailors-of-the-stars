@@ -22,7 +22,7 @@ accomplishments: Co-author of The Grandeur of Villainy; first herald to succeed 
 secrets: Knows about the resistance caves under his estate and lets them grow. Wrote Marcus's tracking enchantment into the book as a calculated human-shield bet.
 startingPoint: Jumped down the Basilisk's throat whole and never looked back — fully cognizant, unrepentant.
 created: 2026-09-12
-modified: 2026-09-15
+modified: 2026-09-22
 tags:
   - sailors-of-the-stars/Book/Endgame
   - sailors-of-the-stars/Canon/Locked
@@ -106,6 +106,10 @@ The ritual he applies it to is not new magic — it's a deeper application of th
 The severing was always ritually mandated, on pain of "interrupting the gods coming" — pure dogma before him. His own account: an open connection keeps both ends correlated, and the far side's transformation cannot fully detach and complete while still entangled with its origin. Severing is not cleanup; on his understanding, it's the mechanism that lets the coming finish rather than hang suspended. His confident belief, not confirmed physics — see [[Lizardmen#Why the severing was always mandated, and why no one understood it until now|Lizardmen § Why the severing was always mandated]].
 
 This is arguably the single most consequential act of his life, and it escalates in three stages: the plan operates at his daughter's scale of intellect; the proclamation operates at the scale of his entire civilization's faith; and reaching it required a stolen frame from a minor colonist he'll likely never think about again, not a second grand teacher. See [[Lizardmen#The prophecy, genuinely double-valid|Lizardmen § The prophecy]], genuinely double-valid.
+
+### Cycle 15 — matrioshka project in war-in-heaven frame (locked — 2026-09-22)
+
+What he is quietly building — the Dyson/matrioshka torment substrate, the true purpose of the RKKV program K'Har'Inn never learns ([[K'Har'Inn#Two goals, one vehicle, never corrected (locked — 2026-09-13)|K'Har'Inn § Two goals]]; [[Lizardmen#The real project — Dyson swarm, matrioshka brain (locked — 2026-09-13)|Lizardmen § The real project]]) — sits inside Cycle 15's structural cosmology as one rival **host substrate** in the war in heaven: multi-faction retrocausal upload multi-instantiates every historical consciousness; war is destroying/liberating matrioshka infrastructure after the fact; RKKV is the infant kinetic form of that same logic. Pain-maximizer hosts optimize suffering, not computation — structural reason they are less likely long-war victors than recursive-improvement hosts (probability, not narrator certainty). His books remain in-world theses. Homeworld unresolved in this series. Full lock: [[Techno-Puritanism]] § 2.5 · [[Authorial intent]] § Structural afterlife.
 
 ## The tracts (locked — 2026-09-09)
 
@@ -237,6 +241,7 @@ Moved to scene → [[05-52 II'red'uss's Death]]
 - [[Jack Harlan]] — leads the hunter team; breaks the hatch-deal
 - [[Kyouka]] — contrast dive
 - [[Techno-Puritanism]] §5.5 — the map he agrees with and the moral instruction he treats as a job posting
+- [[Techno-Puritanism]] § 2.5 (Cycle 15 — matrioshka as war-in-heaven host) · [[Authorial intent]] · [[The Apotheosis of Bliss]] · [[Core Premise]]
 - [[The Shattering of the Empire]] — the chain that delivered Marcus to him
 - [[Lizardmen]]
 - [[Magic Systems]] §5
