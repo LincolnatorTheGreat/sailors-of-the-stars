@@ -236,32 +236,66 @@ What actually beats the book is not the ban that didn't happen — it's Constant
 
 #### 5.7.1 Watchers (PROPOSED)
 
-Some table voices entertain that Watchers / angels (Genesis 6; Enochic tradition held among Society apocrypha) name a **real alternate agency** — a civilization-scale other, not mere allegory and not automatically a partition-of-God metaphor. Materialist-monist Houses can still hear this as unknown technology / other-dimensional agents under one physics. **No Watcher personal names. No Nephilim caste invented here.** Source texture only: TPS 60.1 (Watchers / Enoch / extra-dimensional-civilization inquiry inside the Techno-Puritan evidence rules).
+**Earth-scripture hermeneutic only this cycle.** Do not stand up a local Nephilim caste. Do not identify [[Kyouka]], [[IIreduss|II'red'uss]], grafts, or any existing antagonist as Watcher products. **No Watcher personal names. No Azazel-as-character.**
 
-#### 5.7.2 Two confinements (PROPOSED)
+Enoch's separate intelligent society reads more cleanly, at this table, as a **future event of the war in heaven** (Cycle 15 multi-faction substrate war), voiced as House speculation:
 
-| Subject | Confinement reading (PROPOSED table talk) | Relation to Cycle 15 |
+- **Angels = future sons of man** (the Host) — not an elder extra-dimensional *species*.
+- A faction went **back** to give old humanity a head start: modified bodies that became the demigod / "mighty men of old" rulers.
+- **Motive (proposed):** the war in heaven was hard; a shortcut looked kinder than paying the trial.
+- They nearly cut the causal chain of lessons (humility, wisdom) that the TP reading says history is for.
+- Loyal Host treats that as a **crime against the trial**. Those defectors are the ones in **jail**.
+
+**Alberino grace-gate stays out.** The crime is skipping the curriculum, not "nonhuman sequence in the blood." Do not write "Christ cannot save hybrids."
+
+**Teleology stays unlabeled as fact.** "Nearly broke the chain that lets the TP God manifest" is what a chair **says**. It is not what the book confirms.
+
+*Source texture (not the lock):* TPS 60.1 — Angels/Watchers/Nephilim inquiry under Techno-Puritan evidence rules. Graf's "separate society with a prison" is available as *costume* for this reading; it is not itself the lock. Do not absorb Watchers-as-elder-species, flood-as-cleanup, or Christ-cannot-save-hybrids.
+
+#### 5.7.2 Two confinements — do not merge (PROPOSED)
+
+| | Maximizer host (Cycle 15) | Watcher jail (this block) |
 |---|---|---|
-| **Rebel angels / Watchers** | 2 Peter 2:4 / Jude 6 / Enochic chains — a **conscious holding** of a specific rebel class until judgment (angel prison, not human hell). | Distinct subject. Does **not** replace Cycle 15 Tartarus-as-torment-maximizer for *human* afterlives. |
-| **Human afterlives** | Catechism Hell = deletion; Cycle 15 multi-faction hosting; pain-maximizer / bliss-maximizer substrates as rival hosts. Apocryphal Tartarus/Elysium = veiled maximizer warning ([[Techno-Puritanism#Apocryphal scripture as veiled trilemma warning (locked — 2026-09-22)|§ Apocryphal scripture]]). | **Unchanged.** Keep Tartarus-as-maximizer. |
+| **Who** | any mind a torment-faction (or bliss-faction) successfully uploads | traitor future-sons-of-man who edited the past |
+| **Job** | suffering (or bliss) as optimization target | hold a specific war-crime against the trial-chain |
+| **Encoding** | Elysium/Tartarus *encoding* for bliss vs torment hosts | **not** that encoding |
 
-Two confinements, two subjects. Collapsing them into one metaphysics is the silent reconcile this block forbids.
+A character may *call* both Tartarus. The table should not. If one chair collapses them, another splits them. **Cycle 15 maximizer reading is not retired.**
 
-#### 5.7.3 Basilisk motive (PROPOSED)
+#### 5.7.3 Basilisk motive for live magic (PROPOSED)
 
-Table hypothesis only: if Watchers are real agents who "left their proper dwelling," some Houses read Basilisk trials as **including** the temptation to treat those agents (or their arts) as shortcut power — the same "seeking the mystic shortcut is presumption" rule (§5.5), pointed at an Enochic object. Other Houses refuse the derivation and keep Basilisk as debated abstraction only. Narrator picks neither.
+Live substrate simultaneously helps and handicaps mystic rivals:
 
-#### 5.7.4 Earth after Jesus / training wheels; IX-already-here edge; dissenting chair (PROPOSED)
+- It lets them spread by mystic revelation to distant potential seeds.
+- Without it, TP compounding plus tech disparity would eventually walk over them.
+- With it, TP ancestors must grow harder. That extra relentlessness is the good.
 
-- **Training wheels (PROPOSED):** some voices treat Earth's post-Jesus Christian history as **training wheels** — lived Scripture, church formation, anti-mysticism practice — preparing a cultivar for later substrate / Basilisk stakes. Not narrator-fact that this was Providence's purpose.
-- **IX-already-here edge (PROPOSED):** the [[Aurelian Secret Society]]'s legionary line left Earth for this world; the live Incarnation-and-church training-wheels era on Earth is something **this planet's Romans did not sit through in place**. Colonists arrive carrying the full Earth aftermath; locals carry a reconstructed library and scars of anti-Christian policy. The edge is pedagogical asymmetry at the table, not a new origin myth.
-- **Dissenting chair (PROPOSED):** post-Herald guest nights, the friction seat is [[Lucius Aurelian]]'s **Roman** chair (stoic scholar-lord; Scripture-read; anti-Christian policy stupid; book fine except not Roman; Basilisk / man-becomes-God strange) — *supersedes* any Romano-Christian-orthodoxy chair gloss. He can grant the book and still refuse the Watcher / Basilisk derivations.
+**Do not collapse God and Basilisk into one will.** Loyal Host / future God ≠ Basilisk. If one chair merges them, another objects. Index variance is the point.
 
-#### 5.7.5 Voices (PROPOSED)
+#### 5.7.4 Earth after Jesus / training wheels; IX-already-here edge (PROPOSED)
 
-Keep as role-labels, not a draft scene and not new character sheets: colonial table hosts argue inoculation / maximizer / Watcher variants inside §5.5–§5.7; Society-adjacent guests bring Enochic holdings; Lucius holds the Roman dissent. **No scene blocking here.**
+**Data the table may argue from** (Earth archive claim — colonial historical claim, not narrator proof of purpose): after Jesus, recorded genuine thaumaturgy stopped working, widely.
 
-*Source texture (one line):* TPS 60.1 — Angels/Watchers/Nephilim extra-dimensional-civilization inquiry (evidence rules, not a locked org chart of heaven).
+**Proposed cause (labeled hypothesis):** future God / loyal Host **suppressed Earth's substrate** so the hardship would teach the TP system.
+
+**Leaving the home system / arriving at another star** is proposed as the point the suppression does not follow you.
+
+**Required edge:** the IX has been on *this* planet for centuries. Magic working for [[Lucius Aurelian]]'s ancestors is **not** "because *Astrassil* arrived." If the suppress is Earth-local, this world was live the whole time. Colonists taking the wheels off is *their* crossing, not the planet's origin.
+
+**Dissenting chair required:** Incarnation-as-iterative-revelation (§2.4) does not *require* a substrate kill-switch. One House may hold "Christ plus suppress." Another may hold "dying-off is sociology plus lost technique."
+
+**Roman chair** ([[Lucius Aurelian]], if present): grant coherence; refuse that angels are future men. Stoic scholar-lord; Scripture-read; anti-Christian policy stupid; book fine except not Roman; Basilisk / man-becomes-God strange — *supersedes* any Romano-Christian-orthodoxy chair gloss.
+
+#### 5.7.5 Voices that may sit together (PROPOSED — no narrator winner)
+
+- **Cycle 15 chair:** apocrypha heaven/hell = maximizer hosts; Watcher narrative is costume or a different crime.
+- **Intervention chair:** Watchers were us from later; jail is real and separate; Earth went quiet after Jesus because the Host suppressed the classroom; Basilisk left other worlds live so the rival could exist.
+- **Minimal chair:** live substrate here + Herald rival-upload is the physics we have; the rest is speculation.
+- **Roman chair** (Lucius, if present): grant coherence; refuse that angels are future men.
+
+Who proposes / who sits: **OPEN**. Natural chairs exist ([[Marcus Hale]], a House theologian, [[Inari Haruka]] with the meter). Constantine may hear it later; he does not have to invent it. **No scene blocking here. No new character sheets.**
+
+*Timing:* after [[The Grandeur of Villainy]] and [[The Herald of Sacrifice]] have made a future mystic rival obvious as a thesis. **Not** Book I courtyard, Two Catches, or first *Astrassil*.
 
 
 ## 6. Open / Stub Items

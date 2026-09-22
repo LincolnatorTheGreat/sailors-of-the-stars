@@ -32,7 +32,7 @@ A wood elf whose language never resolved speech. Hearing works. Wind, pain, a sn
 
 Sign and writing were always possible. No one who kept her also knew the channel. Ninja sign exists; [[Suzuya]] and the colonists finally put it on her hands. The tragedy is pedagogical, not a missing soul.
 
-Intelligence is high. She thinks in places, faces, weather, obligations. The grove talks in pressure and green, never in words. Of course she trusted it. It was the only channel that was never noise.
+Intelligence is high. She thinks in places, faces, weather, obligations. Her **friends in the flow** talk in pressure and green, never in words. Of course she trusted that channel. It was the only one that was never noise.
 
 ## Body
 
