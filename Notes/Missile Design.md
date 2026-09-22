@@ -174,8 +174,8 @@ Air-to-air / air-defense store for Book II wyvern/aircraft threat. Also feeds [[
 - Aircraft **pre-charges**.
 - [[Fulvia]] precision lightning **fizzles the bridgewire** (needs specific HV fast rise — her bolt can defeat Gen2 initiation).
 - Ceramic cap until thermal battery ready.
-- **NaCl–KCl / Zn / FeS₂** thermal battery aft of motor, ~**0.1 s** → ~**40 m** safe distance.
-- Ceramic buffer/insulation.
+- **NaCl–KCl / Zn / FeS₂** thermal battery on the **forward end of the motor casing** (locked — 2026-09-22; ~~aft of motor / nozzle~~ corrected): it sits between the motor and the forward stack (warhead + electronics), **not** in the nozzle path. Activation ~**0.1 s** → ~**40 m** safe distance before electronics arm.
+- Ceramic buffer/insulation (hot face toward the motor through the shared forward bulkhead).
 
 ### Aluminum supply
 
