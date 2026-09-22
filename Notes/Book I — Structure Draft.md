@@ -4,7 +4,7 @@ title: Book I — Structure Draft
 aliases:
   - Book I Structure
 created: 2026-09-16
-modified: 2026-09-17
+modified: 2026-09-22
 tags:
   - sailors-of-the-stars/Book/I
   - sailors-of-the-stars/Flow/Outline
@@ -266,7 +266,7 @@ Consequences (PROPOSED unless noted):
 
 **D. The remaining contradictions in §1 (#1, #2, #3, #5, #6 ruled 2026-09-16; #4 assumed per the medevac route — Two Catches placement now RULED to Sanctuary Theology step 3).**
 
-**E. The household spy (PROPOSED questions, not locks).** Is the spy ever discovered, and by whom? And why don't the colonists' AR agents catch them early? Book II has an AI panopticon frustrating spies, so the answer might be as simple as only a few pairs of glasses existing in Season 1.
+**E. The household spy (PROPOSED questions, not locks).** Is the spy ever discovered, and by whom? And why don't the colonists' AR agents catch them early? Book II has an AI panopticon frustrating spies, so the answer might be as simple as only a few pairs of glasses existing in Season 1. **RESOLVED in substance (locked — 2026-09-22, Cycle 14):** same man as the unnamed chain-shirt slave; Naevius's embedded spy; family hostage; Marcus → Lucius flip; Nursemaids extract family; Exodus 21:5–6 ear-vow; curated partial misinfo outbound; evening killer-foil = first proven loyalty. AR-glasses miss explained by few glasses + his cover as ordinary household slave (detail may stay light). See [[Lucius Aurelian]] § Chain-shirt man — household spy flipped. Man stays **unnamed**.
 
 ---
 
@@ -455,7 +455,7 @@ Consequences (PROPOSED unless noted):
 - Confirm the order above: legions, then drone.
 - Is the killer's garden in the capital?
 - Why the spymaster himself isn't droned. The legitimacy argument is proposed; not yet on the page.
-- Is the household spy discovered?
+- ~~Is the household spy discovered?~~ **Resolved — 2026-09-22:** flipped as double agent (unnamed chain-shirt man); see [[Lucius Aurelian]] § Chain-shirt man — household spy flipped.
 
 ## 9. Jericho as deterrence (PROPOSED implications)
 
@@ -753,7 +753,7 @@ Lincoln confirmed "the other suppositions." Recorded as confirmed:
 5. **Remaining unlocked beats:**
    - The Helen optimism crack (incident and timing).
    - Which attack triggers Sasha's V-1 fury.
-   - The household spy's fate, and why the glasses miss him.
+   - ~~The household spy's fate, and why the glasses miss him.~~ **Resolved — 2026-09-22:** flipped double agent; glasses miss via scarcity + cover. Unnamed.
 6. **Named-things gaps:**
    - The tutors, the legate, the legionary, the previous Christian empress.
    - The successor states and neutral houses.

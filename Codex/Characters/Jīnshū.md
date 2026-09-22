@@ -11,7 +11,7 @@ aliases:
   - Jinshu
   - Chang'e
 created: 2026-09-12
-modified: 2026-09-17
+modified: 2026-09-22
 tags:
   - sailors-of-the-stars/AI/Base
   - sailors-of-the-stars/AI/Industrial
@@ -67,3 +67,7 @@ Moved to plot → [[Book II#Satcom before ground radio (locked — 2026-09-17)|B
 
 ## Notes
 Name locked as **Jīnshū**. The Chang’e pet-name is used only by the Mimir (and gleefully repeated by the rabbit sub-agents). She is the embodiment of ordered industrial civilization — which is exactly why her first appearance to Constantine is thematically important.
+
+## Aluminum drop pods (locked — 2026-09-22)
+
+Book I rocket/munition aluminum is supplied from Jinshu **drop pods**. Book II shifts toward terrestrial DES electrodeposition of AlCl₃ (see [[Missile Design]] § Aluminum supply).

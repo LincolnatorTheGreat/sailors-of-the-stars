@@ -3,7 +3,7 @@ type: research
 title: Name Roster
 researchType: worldbuilding
 created: 2026-09-12
-modified: 2026-09-21
+modified: 2026-09-22
 tags:
   - sailors-of-the-stars/Canon/Locked
   - sailors-of-the-stars/Canon/Open
@@ -85,3 +85,5 @@ Open personal names are **not** listed here. See [[Appendix A]] and [[TODO]].
 | Innocent airhead succubus | Hilaria (locked — 2026-09-21) | [[Hilaria]] (stub: Unnamed innocent succubus) |
 | Saxton's tanuki love interest (Shizune's daughter) | Hayate (locked — 2026-09-19; confirmed 2026-09-21) | [[Hayate]] (stub: Saxton's tanuki girlfriend) |
 Related: [[World Bible]] · [[AI Roster]] · [[Successor States]] · [[Appendix A]]
+
+| Rabbit-people beastman race | (species; no personal name) | [[Rabbit People]] (locked — 2026-09-22) |

@@ -2,7 +2,7 @@
 type: character
 title: Fulvia
 created: 2026-09-19
-modified: 2026-09-19
+modified: 2026-09-22
 tags:
   - sailors-of-the-stars/Canon/Locked
   - sailors-of-the-stars/Faction/Severiana
@@ -10,7 +10,7 @@ tags:
   - sailors-of-the-stars/Tradition/Witchery
 ---
 
-# Fulvia (locked — 2026-09-19)
+# Fulvia (locked — 2026-09-19; death locked — 2026-09-22)
 
 **Personal name locked — 2026-09-19: Fulvia.** Title/role "the lightning berserker succubus" remains the office. Full profile: [[Platonic Mage-Witches]] § The lightning berserker succubus.
 
@@ -28,6 +28,12 @@ tags:
 
 - **Cuckolds noblemen and takes unwilling partners** — and **specifically wants to impregnate them** (no Kyouka-style miscarriage limit; that was always [[Kyouka]]-specific — Fulvia's fathered children survive).
 - **Forces husbands to raise her bastards** — [[Sulpicia]] provides the false paternity proof (see [[Sulpicia]]).
+
+## Death (locked — 2026-09-22)
+
+Survives the **precision night strike** ([[Platonic Mage-Witches]] § The lightning berserker's full combat arc — Richter's wire-guided night bomb) via **self-healing**, but **does not know celestial navigation** and cannot find shore. She treads water for days until exhaustion and **drowns**.
+
+**Death = consequence of contempt for any knowledge outside physical combat.** Pattern: succubi undone by **narcissistic narrowness** — power without the adjacent competence that would have saved her.
 
 ## Related
 

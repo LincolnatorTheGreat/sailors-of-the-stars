@@ -6,7 +6,7 @@ aliases:
   - Tullia
   - the stallion
 created: 2026-09-12
-modified: 2026-09-17
+modified: 2026-09-22
 tags:
   - sailors-of-the-stars/Book/Endgame
   - sailors-of-the-stars/Book/I
@@ -99,6 +99,17 @@ Pointer: [[Faustina Aurelian]] (birth state **[[Occidens]]**) is **colluding wit
 ## Daughter (2026-09-19)
 
 - A daughter: the [[Hippodamia|earth succubus]] (personal name locked — 2026-09-19: Hippodamia) — a centauress from a single use, physically abused (never sexually) in childhood, sold as a war mount, now founder of a steppe tribe of earth-witches. See [[Platonic Mage-Witches]] § The earth succubus. **Do not stage either the conception or the abuse.**
+
+## Centaur-graft offspring (locked — 2026-09-22)
+
+- **Graft donor = genetic father** of the succubus's offspring (locked rule).
+- **[[Hippodamia]]** is a **full centauress** because Tullia's centaur cock impregnated a **female centaur** — ordinary genetic consistency (see [[Hippodamia]] § Background). That conception remains the one-off "used a centauress slave once; did not like it; never again" beat; **do not stage**.
+- **Umamusume-style horse girls** (humanoid horse-girl hybrids, not full centaurs) are the **typical** outcome when **Tullia** or **[[Vestia]]** (both carrying **centaur grafts**) impregnate **non-centaur women** and the pregnancy is **carried to term**.
+- Do **not** list Hippodamia as a producer of those horse-girl hybrids unless a separate lock says she impregnates humans.
+
+## Coven — Rebecca dark mirror (name OPEN; locked pattern — 2026-09-22)
+
+Particularly fertile **bunny-girl** witch in the coven: same fetish shape as [[Rebecca Foster]], caring core **absent from the start**. Almost never aborts; raises to sacrificial ripeness; orgasms at sacrifice; bred again. New fuel: **inverted maternal instinct / pregnancy-to-sacrifice loop**. **Name OPEN — do not invent** ([[Appendix A]]). See [[Rabbit People]] · [[Witches]].
 
 ## Related
 - [[Narcissah]] — her backstage-court-politician role is one of three things Narcissah's synthesis-seductress archetype combines and exceeds (locked — 2026-09-13; see [[Narcissah]] § The archetype seductress)

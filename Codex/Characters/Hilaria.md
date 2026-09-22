@@ -4,7 +4,7 @@ title: Hilaria
 aliases:
   - Unnamed innocent succubus
 created: 2026-09-21
-modified: 2026-09-21
+modified: 2026-09-22
 tags:
   - sailors-of-the-stars/Book/II
   - sailors-of-the-stars/Canon/Locked
@@ -24,6 +24,12 @@ tags:
 - **Kyouka's favorite specifically because her stupidity is hilarious.**
 - **Rape origin and the unwilling-donor graft (locked — 2026-09-21):** she was **raped by a nobleman**; Kyouka's vengeance was **grafting his own anatomy onto her** — the second **unwilling-donor precedent** (same as the father-graft; see [[Kyouka]] § The grafting of male genitalia). **Do not stage.**
 - **Mobile/itinerant across courts**, with her own coterie.
+
+## Ball / [[Sam Reed]] (locked — 2026-09-22; off-page only)
+
+- [[Helen Reed]] brought [[Sam Reed]] to the ball **specifically to stop the court campaign to pull her from the marriage**.
+- **Hilaria was among the crowd mobbing Sam** — the point she **gives up on Helen**, and the **one time** she questions exclusive attraction to women.
+- **Off-page / anecdotal only** — do not dramatize; preserve Sam's "never on-page" rule (retold, not staged).
 
 ## Related
 

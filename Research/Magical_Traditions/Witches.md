@@ -3,7 +3,7 @@ type: research
 title: Witches
 researchType: worldbuilding
 created: 2026-09-12
-modified: 2026-09-12
+modified: 2026-09-22
 tags:
   - sailors-of-the-stars/Book/I
   - sailors-of-the-stars/Canon/Locked
@@ -20,6 +20,13 @@ tags:
 Witchcraft, hedge witchery, and succubus franchises — same fuel (destroyed pregnancy), different scale. Includes old hags, Tullia's coven franchise, and the hippie-nymph circles. Full rules: [[Magic Systems]] §8.
 
 **Gate (clarified — 2026-09-19):** casting requires **arousal/orgasm** on the graduated scale; sadism→offense and masochism→defense are the **usual** couplings, **not the only legal fuel** — **conquest-and-seduction arousal is a legal third fuel** (e.g. the [[Thalestris]]). Does not require sadism. See [[Magic Systems]] §8.1.
+
+## Centaur-graft offspring & inverted-maternal fuel (locked — 2026-09-22)
+
+- **Graft donor = genetic father** of a succubus's offspring.
+- **Full centaur** ([[Hippodamia]]): Tullia's centaur cock × female centaur — ordinary genetics. See [[Hippodamia]] · [[Tullia]] § Centaur-graft offspring.
+- **Horse-girl hybrids** (umamusume-style): typical when [[Tullia]] or [[Vestia]] impregnate **non-centaur** women and carry to term.
+- **New fuel category — inverted maternal instinct / pregnancy-to-sacrifice loop:** a particularly fertile **bunny-girl** witch in Tullia's coven (same fetish silhouette as [[Rebecca Foster]], caring core absent from the start). Almost never aborts; raises children to sacrificial ripeness; orgasms at the sacrifice; bred again. **Name OPEN — do not invent** ([[Appendix A]]). Pointer only here; no prose draft.
 
 ## Related
 - [[Magic Systems]] · [[World Bible]] · [[Authorial intent]]

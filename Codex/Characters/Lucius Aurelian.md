@@ -20,7 +20,7 @@ formativeMemories: Young Constantine (age 11–12) impressed him at a birthday p
 startingPoint: Stoic scholar-lord on extra-capital estates after the court blocked his attempt to interrupt the figurehead system.
 expectedChange: "Book I: reconstructs what industrial civilization is and why his world sat in the bucket. Endgame: learns the paperclip-maximizer threat; tells Constantine he has completed the philosophical argument from Two Catches Only and that the student has finally surpassed the teacher."
 created: 2026-09-12
-modified: 2026-09-17
+modified: 2026-09-22
 tags:
   - sailors-of-the-stars/Arc/Felix
   - sailors-of-the-stars/Arc/Lucius_Realization
@@ -186,3 +186,18 @@ His political usefulness is that he already believes the two chains on the empir
 
 
 Related: [[The Uncle]]
+
+## Chain-shirt man — household spy flipped (locked — 2026-09-22)
+
+**Same unnamed man** (do **not** invent a name — [[Appendix A]]).
+
+- He is the **[[Naevius|Court Spymaster]]'s embedded household spy** at Lucius's estate; his **family is held hostage** in the capital.
+- **Jewish** (assimilated presence outside the Mountain Kingdom).
+- [[Marcus Hale]] convinces Lucius to **flip him as a double agent**.
+- The **[[Aurelian Secret Society|Imperial Nursemaids]]** **smuggle his family out of the capital**.
+- **Same evening** as the chain-shirt reveal: **foiling the killer** = **first proven loyalty after the flip** (already-locked timing: morning shirt → evening foil).
+- **Vow:** if his family is saved, he will **nail his ear to the door** (Exodus 21:5–6) — voluntary lifelong bond.
+- After the flip he feeds the spymaster **curated partial misinformation**.
+
+Resolves Structure Draft household-spy OPEN questions where this answers them. Beats: [[Book I Outline]] ch. 38 / 47 / 48 · SceneNotes [[The Chain Shirt - Notes]] · [[The Slavery Track Opens - Notes]] · [[Court — The Spy's Report - Notes]].
+

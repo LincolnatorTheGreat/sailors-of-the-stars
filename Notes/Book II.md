@@ -2,7 +2,7 @@
 type: note
 title: Book II
 created: 2026-09-12
-modified: 2026-09-17
+modified: 2026-09-22
 tags:
   - sailors-of-the-stars/Arc/Kyouka_Helen_Faustina
   - sailors-of-the-stars/Book/II
@@ -104,7 +104,7 @@ Worksheet for Horn / Sea Horn / Spearfish masses and galley morale: [[Missile De
 - Book II: **manned fixed-wing PDE aircraft** appear; [[Richter]] is flight instructor. Trainers have **remote-override hardware** (reuses the established remote/radio-control base). Trainees become "his flying circus, his fellow gallant knights of the skies" (WWI Jagdgeschwader echo, extends his chivalric self-image).
 - **Two-stage progression, NOT simultaneous:** (1) initially **single-seat fighters with no transport capacity** — role is **escort only**, reusing Richter's established "ambulance escort" mission in the new context of protecting zeppelin slave-extraction runs from the wyvern orders, who now **systematically hunt zeppelins across other states' airspace** because they have built their own **heliograph-based air-raid warning network**, modeled on the colonists' telegraph system — adversary adaptation, not new invention for them; (2) only once Sasha shifts to **actual strategic bomber airframes** (structural capacity for a winch/reel) do the aircraft gain **skyhook extraction** capability themselves, retiring the zeppelin-plus-escort model.
 - Does not compete with [[Cloudrunner]]'s personal-transport role.
-- **New character — the Air Marshal (name OPEN — do not invent):** face of the wyvern orders' air-defense network AND a recurring personal rival of [[Saxton Hale]]'s wyvern-liberation missions, unifying both threads into one antagonist. A **platonic mage witch succubus specializing in wind/air** — completes a clean elemental set: fire/Occidens, lightning/Severiana, wind/this order. Her order is her coven; first among equals because most of her rank-and-file also use wind magic. Full profile: [[Air Marshal]].
+- **Air Marshal = [[Orithyia]]** (name locked — 2026-09-21; Cycle 14 airfield/rocket path locked — 2026-09-22). Face of the wyvern orders' air-defense network and recurring personal rival of [[Saxton Hale]]'s wyvern-liberation missions.
 - **Major payoff — climactic aerial duel (locked — 2026-09-19):** her mount is **[[Cloudrunner]]'s mother** — a muzzled, dominated wyvern with no genuine bond to her rider. Mid-duel, **maternal instinct lets her betray her master to protect her child** — which is what actually defeats the Air Marshal. Domination fails under real pressure while Saxton/Cloudrunner's genuine bond holds. Saxton **unmuzzles her** afterward; she is released to live wild and free, visited regularly rather than re-captured — resolves the session's central wyvern-taming theme: **genuine loyalty and freedom aren't in conflict; only domination and freedom are.**
 
 ### Wingships (locked — 2026-09-16; trimaran / foils 2026-09-17)
@@ -176,3 +176,12 @@ Inversion of Earth's order: **satellite repeaters exist before any local wireles
 Existing lock above: Book II *opens* with witchery on the page and [[Faustina Aurelian]] clawing the court back. This naval lead-in is also locked as the Book II wartime opening. **Presumably both run together** (external naval crisis + internal court plot); Faustina exploiting the crisis is a natural link. **TO CONFIRM** — do not delete either lock until confirmed.
 
 Related: [[Overview]] · [[Book I]] · [[Books 3-4]] · [[Endgame]] · [[Plot Outline Book II Locks]] · [[Book I — Structure Draft]] · [[TODO]] · [[Faustina Aurelian]] · [[Saxton Hale]] · [[Jīnshū]] · [[Missile Design]]
+
+## Orithyia airfield raids + rockets/SACLOS (locked — 2026-09-22)
+
+- [[Orithyia]]'s orders run **treetop raids** on colonial airfields (upward radar gap).
+- Response: turreted **proximity-fused unguided rockets** → guided missiles when manual aim fails.
+- Full engineering: [[Missile Design]] § Proximity-fused unguided rockets · § SACLOS SAM path.
+- Aluminum: Book I from [[Jīnshū]] drop pods; Book II DES electrodeposition of AlCl₃. Fulvia lightning can fizzle Gen2 EBW bridgewires.
+- Supersedes any lingering "Air Marshal name OPEN" framing — name is [[Orithyia]] (locked — 2026-09-21).
+

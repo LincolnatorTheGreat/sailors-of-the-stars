@@ -3,7 +3,7 @@ type: research
 title: Platonic Mage-Witches
 researchType: worldbuilding
 created: 2026-09-19
-modified: 2026-09-19
+modified: 2026-09-22
 tags:
   - sailors-of-the-stars/Tradition/Platonic_Mages
   - sailors-of-the-stars/Tradition/Witchery
@@ -60,7 +60,8 @@ Second figure, same discipline — the school's **default case**. **Personal nam
 - **How she is finally disabled (Richter's saturation):** 68 rockets dumped **simultaneously at short range (~2 second window)** exceed any point-defense's engagement ceiling, regardless of munition type. She survives the ship sinking under her, not the salvo — **she has to walk home to Severiana in fury** (ship disabled, not her).
 - **The LOS-guidance exposure:** LOS guidance for manned Sea Horn use exposes the launching aircraft to her retaliation **for the whole engagement** — explains why later solutions abandon guidance entirely.
 - **Altitude limits:** can't reach high-altitude aircraft; degraded at medium altitude; but can still **intercept descending munitions regardless of the platform's altitude**.
-- **Eventual defeat:** [[Richter]] drops a **wire-guided, IR-flare-marked, unpowered bomb at night** — denying the visual tracking her intercept ability needs: no launch signature, no powered approach, no visual cue in darkness.
+- **Precision night strike (survived):** [[Richter]] drops a **wire-guided, IR-flare-marked, unpowered bomb at night** — denying the visual tracking her intercept ability needs: no launch signature, no powered approach, no visual cue in darkness. She **survives via self-healing** (ship/platform may be lost; she is not).
+- **Death — drowning (locked — 2026-09-22):** after the strike she is in open water, **does not know celestial navigation**, cannot find shore, treads water for days until exhaustion, and **drowns**. Death = contempt for knowledge outside physical combat; succubus pattern of **narcissistic narrowness**. Detail: [[Fulvia]] § Death.
 
 ## Narrative technique note (locked — 2026-09-19; fire-witch intro corrected 2026-09-19)
 
@@ -77,7 +78,7 @@ Second figure, same discipline — the school's **default case**. **Personal nam
 ## The earth succubus — Tullia's daughter, Hippodamia (name locked — 2026-09-19)
 
 - **Centauress. Person. Personal name locked — 2026-09-19: Hippodamia** ([[Codex/Characters/Hippodamia|sheet]]). She is Tullia's daughter.
-- **Conception (one paragraph, off-stage, never staged):** Tullia used a centauress slave once, did not like it, never again. Not the horse yard. Not yard-as-bedroom.
+- **Conception (one paragraph, off-stage, never staged):** Tullia used a centauress slave once, did not like it, never again. Not the horse yard. Not yard-as-bedroom. **Genetic consistency (locked — 2026-09-22):** graft donor = genetic father; full centauress because mother was a female centaur (ordinary inheritance). Horse-girl hybrids = Tullia/Vestia × non-centaur women carried to term — see [[Tullia]] § Centaur-graft offspring. 
 - **Childhood:** Tullia **physically abused** her, **not sexually**. That is why this branch is masochism-fueled. **Do not stage the abuse.**
 - **Learned witchery by watching Tullia.**
 - **Used Tullia's centaur stallion slaves for foal pregnancies aborted for power** — person-pregnancies on the real fuel ladder, **not** animal knockoff inventory.

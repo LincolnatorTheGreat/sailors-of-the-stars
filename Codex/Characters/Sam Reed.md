@@ -7,7 +7,7 @@ aliases:
   - Sammy
   - sweet little Sammy
 created: 2026-09-12
-modified: 2026-09-12
+modified: 2026-09-22
 tags:
   - sailors-of-the-stars/Race/Human
 ---
@@ -32,7 +32,7 @@ He exists to (UNCHANGED):
 
 ### Backstory (locked — 2026-09-18)
 
-Sam was engaged to Helen since childhood — from a second pornographic-modeling dynasty that raised him as the male genetic-optimization counterpart to Helen: near-perfect athletic body, handsome face, unbelievably skilled in bed. He became a porn actor and fashion designer, spiraling into hedonism **after Helen's break with her family at sixteen** (he genuinely loved her and she genuinely loved him, but she had to leave the business), until a near-fatal drug overdose. ~~Superseded timing — 2026-09-18: previously "after Helen left for the mission," which was impossible (he is already her husband sending gifts via supply drops during the mission).~~ **His entire arc (hedonism → overdose → tracts → conversion → marriage) happens between that break and the mission's launch; they are already happily married by the time it departs.** He then read the Techno-Puritan tracts Helen had spoken of before leaving, converted, and got clean specifically so he could still marry her — became productive (fashion design) rather than a washed-up hedonist. He dislikes crowds and high society. He appeared once as Helen's date at a ball, **off-page/anecdotal only** (preserve the "never on-page" rule — keep this retold, not dramatized) — mobbed by every noble lady present, he refuses to ever go again.
+Sam was engaged to Helen since childhood — from a second pornographic-modeling dynasty that raised him as the male genetic-optimization counterpart to Helen: near-perfect athletic body, handsome face, unbelievably skilled in bed. He became a porn actor and fashion designer, spiraling into hedonism **after Helen's break with her family at sixteen** (he genuinely loved her and she genuinely loved him, but she had to leave the business), until a near-fatal drug overdose. ~~Superseded timing — 2026-09-18: previously "after Helen left for the mission," which was impossible (he is already her husband sending gifts via supply drops during the mission).~~ **His entire arc (hedonism → overdose → tracts → conversion → marriage) happens between that break and the mission's launch; they are already happily married by the time it departs.** He then read the Techno-Puritan tracts Helen had spoken of before leaving, converted, and got clean specifically so he could still marry her — became productive (fashion design) rather than a washed-up hedonist. He dislikes crowds and high society. He appeared once as Helen's date at a ball, **off-page/anecdotal only** (preserve the "never on-page" rule — keep this retold, not dramatized) — mobbed by every noble lady present, he refuses to ever go again. **Purpose (locked — 2026-09-22):** Helen brought him **specifically to stop the court campaign to pull her from the marriage.** **[[Hilaria]]** was among the crowd mobbing him — off-page only (her give-up-on-Helen beat; the one time she questions exclusive attraction to women). See [[Hilaria]] § Ball / Sam Reed · [[Helen Reed]] § Ball.
 
 He personally designs and makes essentially Helen's **entire** wardrobe — not just ballroom gowns but everyday and exercise wear too — all cut to show off and perfectly accentuate her body, including gowns with animated embroidery (micro-electronics/micro-mechanical systems making embroidered flower/bird patterns move as if alive), a colonial-tech showcase Faustina has no way to match.
 

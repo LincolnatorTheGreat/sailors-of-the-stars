@@ -2,7 +2,7 @@
 type: character
 title: Thalestris
 created: 2026-09-19
-modified: 2026-09-19
+modified: 2026-09-22
 tags:
   - sailors-of-the-stars/Character
   - sailors-of-the-stars/Faction/Amazons
@@ -13,6 +13,9 @@ tags:
 **Personal name locked — 2026-09-19: Thalestris.** Title "pirate queen" remains the office; dialogue and later citations use Thalestris. *(Supersedes "Name: OPEN — do not invent".)* ~~# Amazon Pirate Queen~~
 
 **Status:** Daughter of an Amazon tribal; pirate queen of a hidden island base off [[Oriens]]'s coast. Succubus (grafted by [[Kyouka]]). Recurring antagonist-turned-ally to [[Saxton Hale]] and the colonists. Explicitly **not** a genocidal villain.
+
+
+> **Species note (locked — 2026-09-22):** Thalestris is **NOT a bunny-girl**. [[Otrera]] is. See [[Rabbit People]].
 
 ## Position on the spectrum
 

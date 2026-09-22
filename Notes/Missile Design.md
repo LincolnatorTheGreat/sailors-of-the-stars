@@ -2,7 +2,7 @@
 type: note
 title: Missile Design
 created: 2026-09-17
-modified: 2026-09-17
+modified: 2026-09-22
 tags:
   - sailors-of-the-stars/Book/II
   - sailors-of-the-stars/Canon/Locked
@@ -135,3 +135,78 @@ Political payload is the same shape as Jericho: you do not have to sink the whol
 ---
 
 Related: [[Book II]] · [[Saxton Hale]] · [[Sasha Veld]] · [[Name Roster]]
+
+---
+
+## Proximity-fused unguided rockets (locked — 2026-09-22)
+
+Air-to-air / air-defense store for Book II wyvern/aircraft threat. Also feeds [[Orithyia]] airfield-raid escalation and the later SACLOS SAM path.
+
+### Airframe / loadout
+
+- **2.5" folding-fin**, tube-launched.
+- **Sequential fire** 0.1–0.15 s between rounds.
+- **56 rounds / 4 pods** ≈ **5.5 s** total ripple.
+- ~**6 wyverns/aircraft** typical engagement budget per pass (doctrine colour, not a hard kill-claim).
+- **Loadout:** 4×14 hexagonal pods; [[Saberdog]] conformal bay modular.
+- **Total munition:** ~**1.1–1.3 m**, ~**4 kg**.
+
+### Warhead / motor
+
+- Warhead **0.4–0.6 kg nitrostarch**, blast-frag + **continuous rod**, **6–10 m** lethal radius.
+- Motor: AP/pitch star; dims as specified in design notes; aluminum case when Al available.
+
+### Proximity fuze — Doppler radar (Jinshu nuvistors)
+
+- Doppler radar proximity fuze using [[Jīnshū]] **nuvistor** tubes.
+- **Gen1:** multi-nuvistor.
+- **Gen2:** combined + vacuum trigatron.
+
+### Gen1 initiator
+
+- **Burn-wire safety** + dual **impact / proximity**.
+- **Thermal battery** is sole power; **no umbilical**.
+- Burn through string frees firing pin; solenoid in-line; thermal battery ~**0.1 s**.
+- Either path fires the **same** cap — explains [[Richter]]/[[Kyouka]] crash-site: short-range proximity may not arm, but burn wire is done → **impact detonation** still works.
+
+### Gen2 EBW
+
+- Aircraft **pre-charges**.
+- [[Fulvia]] precision lightning **fizzles the bridgewire** (needs specific HV fast rise — her bolt can defeat Gen2 initiation).
+- Ceramic cap until thermal battery ready.
+- **NaCl–KCl / Zn / FeS₂** thermal battery aft of motor, ~**0.1 s** → ~**40 m** safe distance.
+- Ceramic buffer/insulation.
+
+### Aluminum supply
+
+- **Book I:** all aluminum from [[Jīnshū]] **drop pods**.
+- **Book II:** terrestrial **choline chloride/urea DES electrodeposition** of AlCl₃ (lower T than Hall–Héroult; lower purity).
+- Al in motor: Isp ~**210 → 235** when Al case/propellant path is available.
+
+### Related
+
+- [[Book II]] · [[Orithyia]] · [[Air Marshal]] · [[Jīnshū]] · [[Fulvia]] · [[Richter]]
+
+---
+
+## SACLOS SAM path (locked — 2026-09-22)
+
+Escalation after treetop airfield raids and turreted rockets prove manual aim insufficient.
+
+### Why wyvern seekers are hard
+
+- **35–40°C LWIR** signature beyond first-gen practical seekers.
+- **Wing-beat micro-Doppler 1–3 Hz** is workable as a discriminant.
+
+### Guidance ladder
+
+1. **Optical SACLOS**
+2. **Laser semi-active**
+3. **Radar beam-riding**
+
+### SACLOS SAM (dedicated anti-wyvern)
+
+- Evolved from **Spearfish** (20 kg fill, wire MCLOS, ~40–80 kg all-up).
+- Warhead: blast-frag + **continuous rod** + **proximity** inherited from the rocket program.
+- ~**20–30 m** lethal rod radius.
+- Dedicated anti-wyvern SAM; see [[Orithyia]] § Airfield raids · [[Book II]].

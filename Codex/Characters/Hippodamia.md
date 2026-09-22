@@ -4,7 +4,7 @@ title: Hippodamia
 aliases:
   - Earth succubus — Tullia's daughter
 created: 2026-09-19
-modified: 2026-09-21
+modified: 2026-09-22
 tags:
   - sailors-of-the-stars/Canon/Locked
   - sailors-of-the-stars/Faction/Steppe
@@ -21,7 +21,7 @@ tags:
 ## Background (locked — 2026-09-19)
 
 - **Person.** Centauress. She is Tullia's daughter.
-- **Conception (one paragraph, off-stage; never staged):** Tullia used a centauress slave once, did not like it, never again. Not the horse yard. Not yard-as-bedroom.
+- **Conception (one paragraph, off-stage; never staged):** Tullia used a centauress slave once, did not like it, never again. Not the horse yard. Not yard-as-bedroom. **Genetic consistency (locked — 2026-09-22):** the graft donor is the **genetic father** of a succubus's offspring. Hippodamia is a **full centauress** because she was fathered by [[Tullia]]'s **centaur cock** on a **female centaur** — ordinary maternal+paternal inheritance. *(Umamusume-style horse-girl hybrids are the typical outcome when Tullia or [[Vestia]] impregnate **non-centaur** women — see [[Tullia]] § Centaur-graft offspring. Do not list Hippodamia as a producer of those hybrids unless a separate lock says she impregnates humans.)*
 - **Childhood:** Tullia **physically abused** her, **not sexually** — that is why this branch is **masochism-fueled**. **Do not stage the abuse.**
 - **Learned witchery by watching Tullia.**
 - **Used Tullia's centaur stallion slaves for foal pregnancies aborted for power** — person-pregnancies on the real fuel ladder, **not** animal knockoff inventory.

@@ -3,7 +3,7 @@ type: research
 title: Appendix A
 researchType: worldbuilding
 created: 2026-09-12
-modified: 2026-09-21
+modified: 2026-09-22
 tags:
   - sailors-of-the-stars/Book/I
   - sailors-of-the-stars/Book/II
@@ -54,6 +54,7 @@ tags:
 | Tamamo's successor daughter (working name "Suzu") | [[Suzu — Tamamo's successor daughter]] — **personal name OPEN; do not invent** |
 | Ch. 26 guard captain (duels Sasha) | [[Book I Outline]] ch. 26 — **unnamed; do not invent** |
 | First colonial aircraft carrier hull/class | [[Constantine's childhood friend]] § The carrier — **name OPEN** |
+| Particularly fertile bunny-girl witch (Tullia's coven; Rebecca dark mirror; inverted maternal / pregnancy-to-sacrifice fuel) | [[Witches]] · [[Tullia]] · [[Rabbit People]] — **name OPEN; do not invent** |
 
 ## Named later on the page — do not invent now
 

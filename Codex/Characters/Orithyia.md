@@ -7,7 +7,7 @@ aliases:
   - Air Marshal
   - the Air Marshal
 created: 2026-09-19
-modified: 2026-09-21
+modified: 2026-09-22
 tags:
   - sailors-of-the-stars/Book/II
   - sailors-of-the-stars/Canon/Locked
@@ -42,6 +42,13 @@ tags:
 - Saxton **unmuzzles her** afterward; she is released to **live wild and free, visited regularly** rather than re-captured.
 - **Theme resolution:** genuine loyalty and freedom aren't in conflict; only domination and freedom are.
 - **Duel mechanics (locked — 2026-09-19):** she compels her wind-magic-boosted mount with spurs and hard rein-yanks; Saxton/Cloudrunner's bonded coordination doesn't need it — and the coercion is shown **visibly straining throughout the fight** (foreshadowing the betrayal, not a sudden twist). She can track blind via wind currents in principle, but her mount often refuses to trust her enough to do it — the coercion, not her magic, is the limiting factor. Full detail: [[Saxton Hale]] § The Air Marshal duel · [[Cloudrunner]] § The duel.
+
+## Airfield raids and the rocket → SACLOS path (locked — 2026-09-22)
+
+- Runs **treetop raids on colonial airfields**, exploiting the **upward radar gap**.
+- Colonial response ladder: **turreted rocket launchers** (proximity-fused unguided rockets — [[Missile Design]] § Proximity-fused unguided rockets) → **guided missiles** when manual aiming fails.
+- Seeker difficulty: wyvern **35–40°C LWIR** beyond first-gen; **wing-beat micro-Doppler 1–3 Hz** workable.
+- Path: optical **SACLOS** → laser semi-active → radar beam-riding. Dedicated anti-wyvern SACLOS SAM evolved from Spearfish (~20–30 m rod lethal radius). Detail: [[Missile Design]] § SACLOS SAM path · [[Book II]] · [[Air Marshal]].
 
 ## Related
 

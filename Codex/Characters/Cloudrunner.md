@@ -3,7 +3,7 @@ type: character
 name: Cloudrunner
 group: Animals
 created: 2026-09-16
-modified: 2026-09-21
+modified: 2026-09-22
 tags:
   - sailors-of-the-stars/Book/I
   - sailors-of-the-stars/Book/II
@@ -22,6 +22,9 @@ The **albino wyvern** that [[Saxton Hale]] keeps trying (and comically failing) 
 - **One or two interludes** may be told from Saxton's or Cloudrunner's perspective.
 - **Later books:** Saxton becomes a **wyvern rider**, with his **old pal** [[Cloudrunner]].
 
+## Muzzle on the tree (locked — 2026-09-22)
+
+Before the killer's trap ambush: Saxton finds Cloudrunner's **old muzzle** on the tree used for the self-unmuzzle escape; Cloudrunner hisses; Saxton destroys the muzzle; Cloudrunner reads him as **pack-leader, not food-leasher**. That recognition **motivates** the later save in the trap. Full causal chain: [[Saxton Hale]] § Muzzle on the tree · [[Saxton's Trap - Notes]].
 ## The killer's trap (locked — 2026-09-16)
 
 Full beat on [[Saxton Hale]] § The killer's trap. In short:

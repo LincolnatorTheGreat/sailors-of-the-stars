@@ -58,6 +58,13 @@ This is a direct, deliberate explanation for an already-locked trait, previously
 
 **Precise distinction to preserve:** she still disdains courtly **politics** itself; politics is the necessary container for the seduction game, not a pleasure on its own. Don't conflate "likes the game of courtship and seduction" with "likes court politics."
 
+## Rabbit People among Amazons (locked — 2026-09-22)
+
+- [[Rabbit People]] are common in Amazon populations: ~**½** of primitivist Amazons; ~**¼–⅕** of Amazon pirates. GATE warrior-bunny aesthetic.
+- **[[Otrera]] IS a bunny-girl**; graft donor = favorite most virile bunny-man.
+- **[[Thalestris]] is NOT a bunny-girl.**
+- Detail: [[Rabbit People]].
+
 ## Related
 
 - [[Kyouka]] § Amazons and the seduction game

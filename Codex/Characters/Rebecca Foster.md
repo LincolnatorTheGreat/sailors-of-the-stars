@@ -9,7 +9,7 @@ aliases:
   - ob/gyn bunny
 image: StoryLine/Sailors of the Stars/Images/bunny_daycare_doctor.jpg
 created: 2026-09-12
-modified: 2026-09-12
+modified: 2026-09-22
 tags:
   - sailors-of-the-stars/Canon/Locked
   - sailors-of-the-stars/Race/Human
@@ -107,3 +107,8 @@ Visual locked to the provided reference images. Biomods: continuous fertility, b
 
 
 Related: [[Ruth the Maid]] · [[Snow Elves]] · [[Willow]]
+
+## Rabbit People resemblance (locked — 2026-09-22)
+
+Locals often **mistake Rebecca for a [[Rabbit People|rabbit-person]]** (ears, tail, fertility silhouette). Species baseline is usually **less curvy**; her biomods **exceed** that baseline. Dark-mirror coven witch (name OPEN) shares the fetish shape without her caring core — see [[Rabbit People]] · [[Appendix A]] · [[Witches]].
+

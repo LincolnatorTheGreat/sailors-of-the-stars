@@ -3,7 +3,7 @@ type: research
 title: Local World
 researchType: worldbuilding
 created: 2026-09-12
-modified: 2026-09-17
+modified: 2026-09-22
 tags:
   - sailors-of-the-stars/Book/Endgame
   - sailors-of-the-stars/Canon/Locked
@@ -50,6 +50,8 @@ The empire eventually split after the **official, legitimate heir** of the last 
 **Formal name of the Capital State (locked — 2026-09-16):** **[[Aurelia]]**. "The Capital State" remains an informal descriptor. See [[Successor States]].
 
 **Beast-people**: Significant portion of the slave populations of the successor states; very few free citizens inside them. Independent beast kingdoms and tribes exist on the borders and are the usual targets of wars for land, loot, and slaves when the successors are not fighting each other.
+
+**[[Rabbit People]] (locked — 2026-09-22):** beastman race; Rebecca-like visuals (she is often mistaken for one); natural druids; extreme fertility; common in [[Amazons]] (Otrera is bunny-girl; Thalestris is not). Full note: [[Rabbit People]].
 
 **Elves**: Do not maintain national borders in the human sense. They inhabit the deepest forests and jungles throughout the land and defend those territories with total disregard for human kingdoms. Humans largely reciprocate the indifference; sending an army into dense wild forest against elves is madness. Detail pages: [[Wood Elves]] · [[Snow Elves]]. They live-bond with wild spirits as the basis of their magical power. The most militarily terrifying are snow elves bonded to blizzard spirits.
 

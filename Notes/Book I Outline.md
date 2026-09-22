@@ -2,7 +2,7 @@
 type: note
 title: Book I Outline
 created: 2026-09-16
-modified: 2026-09-17
+modified: 2026-09-22
 tags:
   - sailors-of-the-stars/Book/I
   - sailors-of-the-stars/Flow/Outline
@@ -129,7 +129,7 @@ Unchanged from the locked chapter list (Structure Draft §22), plus one proposed
     - **Legion radios (locked — 2026-09-17):**
       - **Centurions** carry **passive rectifier receivers** (crystal-set-style): receive-only, cheap, simple, easy to make.
       - **Only the legate** carries a **transmitter**.
-38. **The slavery track opens:** control groups; Marcus and Lucius argue; Lucius's growing burden → **salaries** [one of Lucius's slaves (unnamed) — **the same man who later buys the chain shirt** (ch. 47)] (POV locked 2026-09-16)
+38. **The slavery track opens:** control groups; Marcus and Lucius argue; Lucius's growing burden → **salaries** [one of Lucius's slaves (unnamed) — **the same man who later buys the chain shirt** (ch. 47)] (POV locked 2026-09-16) **(Cycle 14 lock — 2026-09-22):** POV man = flipped household spy (unnamed; Jewish; family extracted by Nursemaids; curated misinfo). See [[Lucius Aurelian]] § Chain-shirt man — household spy flipped.
 39. ⇄ **Interlude:** Cloudrunner's first escape [Saxton] (POV locked 2026-09-16)
 
 ### Season 3: The knife (months 10–15)
@@ -146,9 +146,9 @@ Unchanged from the locked chapter list (Structure Draft §22), plus one proposed
 
 ### Season 4: The chain shirt (months 16–20)
 
-47. **The chain shirt.** That morning Lucius sees the man at work and his moral turn is complete; **that evening** the man foils the killer on his way home [Lucius → ⇄ the man]
-48. **Lucius begins freeing his slaves quietly;** Constantine's moral pushback, now voiced [the chain-shirt man] (POV locked 2026-09-16)
-49. **Saxton's trap:** the saw; Cloudrunner caught and released; the rescue; Cloudrunner wounded, the killer wounded; Saxton nurses the wyvern [Cloudrunner only] (POV locked 2026-09-16) **Book I arc boundary (locked — 2026-09-20):** Cloudrunner's Book I arc ENDS here (the trap/nursing). Everything built on top since (dominance-taming reveal, wyvern-liberation heist capers, gadget arsenal, Air Marshal duel mechanics, the tanuki girlfriend) is Book II — no Book I placement needed.
+47. **The chain shirt.** That morning Lucius sees the man at work and his moral turn is complete; **that evening** the man foils the killer on his way home [Lucius → ⇄ the man] **(Cycle 14 — 2026-09-22):** evening foil = **first proven loyalty after flip**; same unnamed man.
+48. **Lucius begins freeing his slaves quietly;** Constantine's moral pushback, now voiced [the chain-shirt man] (POV locked 2026-09-16) **(Cycle 14):** chain-shirt man remains unnamed double agent / Exodus ear-vow in play.
+49. **Saxton's trap:** the saw; Cloudrunner caught and released; the rescue; Cloudrunner wounded, the killer wounded; Saxton nurses the wyvern [Cloudrunner only] (POV locked 2026-09-16) **Book I arc boundary (locked — 2026-09-20):** Cloudrunner's Book I arc ENDS here (the trap/nursing). Everything built on top since (dominance-taming reveal, wyvern-liberation heist capers, gadget arsenal, Air Marshal duel mechanics, the tanuki girlfriend) is Book II — no Book I placement needed. **(Cycle 14 — 2026-09-22):** muzzle-destruction beat precedes walking into the already-locked ambush — see [[Saxton Hale]] § Muzzle on the tree.
 50. **Sasha's fury** → she starts building the V-1s [Jack, watching her build] (POV locked 2026-09-16)
 51. **Court:** the spymaster's patience ends and he summons legions; **Faustina's pamphlet reveal** (the dead-man's switch) [Spymaster]
 52. **Slide rules;** Newton deepens; officers compute with them [Constantine] (per the math POV rule)

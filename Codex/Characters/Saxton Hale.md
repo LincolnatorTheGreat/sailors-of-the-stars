@@ -14,7 +14,7 @@ quirks: Has no idea what to do with female attention (running gag shared with Ma
 strengths: Astartes-level biomods (safe bear-wrestling strength); beats Sasha barehanded; better than her at throwing knives and axes; extremely good with a blowgun; veterinarian and animal husbandry; ornithologist; quantum physicist; experienced foiling seaman.
 flaws: ""
 created: 2026-09-16
-modified: 2026-09-21
+modified: 2026-09-22
 tags:
   - sailors-of-the-stars/Book/Endgame
   - sailors-of-the-stars/Book/II
@@ -148,10 +148,21 @@ Saxton is **the ornithologist [[Richter]] helped deploy the bird recorders**. Th
 - **One or two interludes** are told from **Saxton's or [[Cloudrunner]]'s perspective**.
 - Name: **[[Cloudrunner]]** (locked — 2026-09-16).
 
+## Muzzle on the tree (locked — 2026-09-22)
+
+Causal middle beat of the **three-part Saxton–[[Cloudrunner]] bonding arc** (pursuit → muzzle recognition → trap/save):
+
+1. Saxton finds Cloudrunner's **old muzzle** hanging on the **tree Cloudrunner used to free himself**.
+2. Cloudrunner **hisses**.
+3. Saxton **tears the muzzle apart**.
+4. Cloudrunner understands: **pack-leader, not food-leasher**.
+5. **Then** Saxton walks into the **already-locked trap ambush** (see § The killer's trap). Cloudrunner's later save is **motivated** by this recognition — not sudden goodwill.
+
+SceneNotes: [[Saxton's Trap - Notes]]. Outline ch. 49.
 ### The killer's trap (locked — 2026-09-16)
 
 1. The replacement assassin ([[Naevius]] § The replacement) learns that **Marcus's brother is on his own in the wilderness most of the time**, and tries to **trap and kill him**.
-2. **Saxton plays the Road Runner** in this chase, but he is **eventually trapped**.
+2. **Saxton plays the Road Runner** in this chase, but he is **eventually trapped** (**after** the muzzle-destruction beat — § Muzzle on the tree).
 3. This happens **at the same moment he finally traps [[Cloudrunner]]**, the two of them **in view of each other**.
 4. As the assassin **starts trying to cut his body apart with a saw**, Saxton **remotely releases the trap** and lets [[Cloudrunner]] go.
 5. **[[Cloudrunner]] saves Saxton**, so he can keep playing their game of cat and mouse.
@@ -263,6 +274,17 @@ Extends the already-established duel ([[Orithyia]]; colonial handle Air Marshal;
 - **His glasses (locked — 2026-09-19):** Saxton has **multispectral vision via his glasses** — sees through clouds and near-total darkness. Cloudrunner implicitly trusts his guidance to fly blind.
 - **World-rule, retroactively grounds the heist capers (locked — 2026-09-19):** normal wyvern **night-flying is essentially impossible** (or extremely dangerous) for ordinary riders/mounts. Saxton and Cloudrunner's safe night-operation capability is a genuine, rare exception — the concrete mechanical reason their wyvern-liberation capers have been plausible all along.
 
+## Muzzle on the tree (locked — 2026-09-22)
+
+Causal middle beat of the **three-part Saxton–[[Cloudrunner]] bonding arc** (pursuit → muzzle recognition → trap/save):
+
+1. Saxton finds Cloudrunner's **old muzzle** hanging on the **tree Cloudrunner used to free himself**.
+2. Cloudrunner **hisses**.
+3. Saxton **tears the muzzle apart**.
+4. Cloudrunner understands: **pack-leader, not food-leasher**.
+5. **Then** Saxton walks into the **already-locked trap ambush** (see § The killer's trap). Cloudrunner's later save is **motivated** by this recognition — not sudden goodwill.
+
+SceneNotes: [[Saxton's Trap - Notes]]. Outline ch. 49.
 ### The killer's trap — mechanism (locked — 2026-09-18)
 
 For the already-locked, compressed [[01-49 Saxton's Trap]] scene: the killer catches Saxton using a **recovered, abandoned trap — one Sasha built for Saxton's own earlier (failed) attempt to catch Cloudrunner, left in the wilderness, which the killer finds and repurposes.** Saxton's comic failures literally leave the weapon used against him lying in the woods.

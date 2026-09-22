@@ -3,7 +3,7 @@ type: codex
 codexCategory: factions
 title: Aurelian Secret Society
 created: 2026-09-12
-modified: 2026-09-16
+modified: 2026-09-22
 tags:
   - sailors-of-the-stars/Book/I
   - sailors-of-the-stars/Book/II
@@ -117,3 +117,12 @@ They had already suspected Faustina was a witch. After the attempt on [[Helen Re
 - How they have survived crucifixion-level persecution for generations
 
 Related: [[Lucius Aurelian]] · [[Ruth the Maid]] · [[Faustina Aurelian]] · [[House Aurelian]] · [[Book I Contact]]
+
+## Local Jews and the Nursemaid orphanages (locked — 2026-09-22)
+
+Local Jews visit Nursemaid orphanages ostensibly to help the children; they **actually come to read secret Tanakh copies** they often cannot legally own. Same clandestine infrastructure as the Society's Scripture distribution. **Solidarity of two persecuted minority faiths** sharing cover and risk.
+
+## Chain-shirt man's family (locked — 2026-09-22)
+
+The Imperial Nursemaids **smuggle the household spy's family out of the capital** so Lucius can flip him as a double agent. Same man later foils the killer (first proven loyalty). See [[Lucius Aurelian]] § Chain-shirt man — household spy flipped. Man remains **unnamed**.
+

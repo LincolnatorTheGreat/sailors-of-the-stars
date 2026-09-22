@@ -29,7 +29,7 @@ startingPoint: Optimistic Techno-Puritan convert who understands evil in the abs
 goal: Help people be healthy and grow good food; practice medicine and nutrition.
 expectedChange: Optimism cracks as atrocity becomes concrete; growth into competence with horror without losing the caring core. Freeze breaks at the wreck because someone else was on the altar — other-directed courage, not self-rescue.
 created: 2026-09-12
-modified: 2026-09-16
+modified: 2026-09-22
 tags:
   - sailors-of-the-stars/Book/I
   - sailors-of-the-stars/Book/II
@@ -124,6 +124,9 @@ She is proudest of her body for being **all-natural** — no cosmetic surgery, e
 - After Book II: serious personal-weapons practice. The freeze is the remaining problem, not marksmanship.
 - **Court political intuition (locked — 2026-09-12):** her family's dynasty wasn't literally noble politics, but its internal status games and image management were close enough to be familiar. She has the right instincts for court status games — better than [[Marcus Hale]], who has only read about that world. She is genuinely better than him at *convincing* the politicians, even though he outranks her at high-level strategy; it takes him a while to admit this.
 
+## Ball — Sam as proof (locked — 2026-09-22; off-page)
+
+Helen brought [[Sam Reed]] to the ball **specifically to stop the court campaign to pull her from the marriage**. Sam was mobbed by every noble lady present (including [[Hilaria]] — see [[Hilaria]] § Ball / Sam Reed); he refuses to go again. **Off-page / anecdotal only** — do not dramatize.
 ## Marriage & Personal Life
 **Husband: [[Sam Reed]]** (“her sweet little Sammy”)
 - Shy, bashful software engineer
