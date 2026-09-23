@@ -6,44 +6,48 @@
 
 > [!NOTE] Blocking and beats live here — the scene file is the manuscript. See [[01-07 Ruth's Morning]] for the page. See [[Scene Index]] and [[Locked Scene Timeline]] for current timeline placement.
 
-### Ch. 07 opening (locked — 2026-09-17, director)
+### Ch. 07 — POV switch + wrist habit (locked — Cycle 25 — 2026-09-23)
 
-Opens with Ruth searching Constantine's room for the book — and **not finding it**. Realization, to her horror: **he took it to the lesson with him.** (Direct handoff from ch. 06's coda promise — she meant to take it while he was at the tutor so he wouldn't see — and straight into ch. 08's "Well, I have.")
+**POV (locked — Cycle 25; supersedes 2026-09-17 Ruth POV):** [[Constantine Aurelian]]. Ruth's faith, vigilance, and awareness of her role in the [[The Imperial Nursemaids]] / [[Ladies of Our Martyr]] are **observed from outside** — never given as her interior.
 
-### Scene blocking (approved — 2026-09-17)
+**Wrist / heartbeat habit (locked — Cycle 25):** he holds [[Ruth the Maid|Ruth]]'s wrist; she lets him. Long-practiced, unremarkable to both. Contrast with [[Faustina Aurelian]]'s withdrawal in ch. 3 ([[The Planted Book - Notes]] beat 5) becomes legible in hindsight. Ladder: Faustina-flinch → Ruth-habit → escape-practical ([[The Palace Escape - Notes]]) → ch. 16 pulse payoff ([[Book I Forest — Sasha - Notes]]).
 
-**POV:** [[Ruth the Maid]] · **Setting:** the palace — Constantine's room, then the corridor outside the lesson room · **Timeframe:** the lesson-day morning after ch. 06's coda.
+### Ch. 07 opening — facts retained; POV vehicle superseded (Cycle 25)
 
-**Spine:** Ruth goes to retrieve the book in the hour she chose — while he's at his lesson, so he never sees her take it — and finds the room empty of it. The knot is double: she warned him and he half-agreed, then brought it anyway; and she delayed, and the delay was the day it all came due. She stands outside the room where the fuse has just been lit.
+**Locked facts (from 2026-09-17 director; still true):** Ruth went to retrieve the book in the lesson-hour and **did not find it** — realization, to her horror: **he took it to the lesson with him.** Direct handoff from ch. 06's coda promise. Straight into ch. 08's "Well, I Have."
+
+**POV vehicle (superseded — Cycle 25):** the 2026-09-17 "opens with Ruth searching his room" was Ruth-POV staging. Under Constantine POV that search stays **off-page / reader-known** from the ch. 06 promise and from her presence outside the lesson door; do not open inside her head or dramatize the empty hiding place as her interior sequence.
+
+### Scene blocking (Cycle 25 — 2026-09-23; supersedes 2026-09-17 Ruth-POV blocking)
+
+**POV:** [[Constantine Aurelian]] · **Setting:** palace — morning with Ruth, then the corridor outside the lesson room · **Timeframe:** the lesson-day morning after ch. 06's coda.
+
+**Spine:** Constantine takes the book to the lesson. He emerges into the corridor where Ruth is waiting — the reader knows why; he does not fully. The exchange and the walk carry the wrist habit. Her dread and station-powerlessness read only as external signs he half-notices and misreads.
 
 ### Beats
 
-**1. Opening (locked).** Morning, lesson underway. Ruth enters his room with the plan — quietly, out of his sight, exactly as promised. The hiding place among his possessions: **empty**. She searches — under the bed, the clothes, the writing things — nothing. The only remaining inference lands.
+**1. Morning — wrist habit (NEW locked — Cycle 25).** Before the lesson: ordinary contact. He holds Ruth's wrist; she lets him; long-practiced, unremarkable to both. He leaves for the lesson with the book (toga-weight; ch. 08 owns the deposition texture). Any unease on her face he misreads — nerves, fondness, a servant's morning — not Nursemaids mission.
 
-**2. The realization, sharpened.** He took it to the lesson **anyway** — despite yesterday. She hears him, yesterday, shaky: *the authoritative source; proves it once and for all.* Her "don't," her "think about the risks." His noncommittal back-off. Here is the morning with the back-off undone.
+**2. Ellipsis — lesson underway.** Interior deposition / quote / bolt belong to ch. 08 ([[Well, I Have - Notes]]). Do not dramatize the lesson from inside here.
 
-**3. Self-reproach.** If she'd taken it last night — if she hadn't hesitated, at his worth, at her own tenderness — it would be in her hands now. The child she never got to keep, and the empire's machinery in the same room.
+**3. Emergence.** The door; he comes out haunted. Ruth is right outside the door she wasn't supposed to be outside. He does not fully process why a random servant would be there; he's all in his own echo.
 
-**4. Powerlessness by station.** She goes after him. A servant cannot burst in; the Society's cover means she cannot even explain why. Close enough to see the door; never close enough to act.
+**4. The haunted question.** He asks why the tutor seemed terrified of *him*, settling aloud: **it was just a private debate; no real consequences** — spoken to the one person who knows what it cost (reader knows; he does not yet).
 
-**5. The wait — dread texture.** Through the door, tone without words: the lesson's cadence, then a pause, the tutor's voice going higher, then quiet. She knows what he's doing in there — he told her.
+**5. Ruth's answer (locked — 2026-09-17; still spoken here):** *foolishly brave for what he just did — but brave nonetheless.* He hears comfort. Her fear stays inside the word "foolishly" — he receives calm, not her dread.
 
-**6. Private faith / isolation.** She can't reach the Ladies — too fast, too public, too late; the thought of the network arrives and dies unacted. Her Christianity, unspoken, in a palace corridor where open Christians are crucified. She almost prays.
+**6. The walk — wrist habit continues (Cycle 25).** Ruth walks him toward his room. **He holds her wrist; she lets him** — comfort-seeking, automatic. Corridor stretch; he is half-present, re-hearing the room behind them; she guides. From his outside view only: her grip/steadiness, a tightness in her face, maybe the near-gesture of someone who almost prays in a palace where open Christians are crucified — observed signs, no labeled faith, no Society interior, no "Ladies" thought attributed to her.
 
-**7. The lesson through the door (no scriptural words — ch. 08 owns the quote).** Fragments of argument float out — his voice bright, citing, confident; the tutor's replies thinner by the moment. She is increasingly terrified standing there, hearing him win.
+**7. Closer.** The two of them moving down the corridor. Reader carries the foiled retrieval and the tutor's flat run toward the machine; Constantine walks home in the last hour of his old life, holding the wrist that has always let him.
 
-**8. The long silence.** The door muffles everything; the quiet stretches. She knows what silences mean in that room; her terror rises into the absolute still.
+### Off-page / reader-known (not Constantine's interior)
 
-**9. The tutor runs.** The door bursts open; the tutor flees past her — visibly terrified, papers clutched, no eye contact, a flat run, not anger. Ruth reads his face in the instant: that was the look of a man taking the news to the machine. The private debate was never going to save him.
-
-**10. Constantine emerges, haunted.** He finds her there — right outside the door she wasn't supposed to be outside — and does not even process the random servant's presence; he's all in his own echo. He asks why the tutor seemed terrified of *him*, as if trying to convince himself: **it was just a private debate; no real consequences** — his own settlement phrase, spoken aloud to the one person who knows exactly what it cost.
-
-**11. Ruth's answer (locked — 2026-09-17):** *foolishly brave for what he just did — but brave nonetheless.* The comfort that validates without lying to her own dread: "foolishly" carries her fear into the sentence without surfacing it; it keeps him calm and mobile for what's coming.
-
-**12. The walk — closer (revised — 2026-09-17).** Ruth walks him toward his room. His arm through hers, or his hand on her shoulder — steadying; the corridor stretches; he is half-present, re-hearing the room behind them; she guides. In her head runs the tutor's face — the flat run, the direction of it — and the extinguishing knowledge that they were a day too late; her heart hammers against the comfort habit that is his, not hers; and she is likely the only person in the palace who knows what just happened, walking the boy who caused it like the child she never got to keep. The chapter closes on the two of them moving down the corridor.
+- Ruth's empty-room search and the inference that he took the book to the lesson.
+- Her self-reproach, station-powerlessness, private faith, and network thoughts — **cut as interior.** If any residue appears, it is only what Constantine can see from outside.
 
 ### Structure notes
 
 - **Title:** "Ruth's Morning" (was "Ruth's Night" — renamed 2026-09-17 with link propagation; outline + scene page + note file updated).
-- **Boundary (revised — 2026-09-17):** ch. 07 ends with Ruth walking him toward his room. Ch. 08 is the recap of the debate (inside), and ends with the walk back toward his room — the two chapters bookend on the same walk from opposite POVs.
-- **Comfort (moved — 2026-09-17):** the comforting happens in the hallway on the walk back toward his room (ch. 08's coda), not in the library. Her "privately terrified" interior is ch. 07's domain; in ch. 08 he receives the comfort, unaware of her dread.
+- **POV (locked — Cycle 25):** [[Constantine Aurelian]] — supersedes 2026-09-17 Ruth POV.
+- **Boundary (revised — Cycle 25; supersedes 2026-09-17 opposite-POV bookend):** ch. 07 owns corridor emergence, the "foolishly brave" *spoken* exchange, and the walk with the wrist habit — all Constantine POV. Ch. 08 ([[Well, I Have - Notes]]) rewinds into the same morning's lesson interior (deposition → quote → bolt), then catches the walk as his receipt of the first "brave." **Not** opposite character POVs of the same walk — both chapters are Constantine; 07 = corridor/walk, 08 = lesson-interior rewind + brave-rehash.
+- **Comfort (moved — 2026-09-17; wrist locked Cycle 25):** hallway walk toward his room; wrist habit on-page here. Ch. 08 receives the comfort-word without re-staging her dread as interior.

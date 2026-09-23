@@ -8,7 +8,7 @@ aliases:
   - Ruth
   - the prince's maid
 created: 2026-09-12
-modified: 2026-09-16
+modified: 2026-09-23
 tags:
   - sailors-of-the-stars/Book/I
   - sailors-of-the-stars/Canon/Locked
@@ -48,7 +48,7 @@ She is the only person who told him he was worth something. ~~That is why she di
 - Wet nurse and lifelong attendant. Protected by Imperial Nursemaid status.
 - Secret Christian; Society operative — Ladies of Our Martyr / Imperial Nursemaids.
 - **Scripture (revised 2026-09-08):** She did **not** give him the book. [[Faustina Aurelian]] planted it and walked him to that shelf. The Society was too careful to hand an heir Scripture in that house. ~~Ruth refused to confiscate it because taking the book he was learning from, when she was the only adult who had told him he was worth something, would have destroyed him. Lucius interrogates her about *leaving* it.~~ **Corrected 2026-09-16:** Ruth **intended to take it** — quietly, while it was out of his sight — and **put it off** a day; events overtook her. The confiscation was **late, not refused**. Lucius interrogates her about how the prince came to have it (Lucius POV).
-- Comfort habit: she lets him hold her hand and feel her heartbeat.
+- Comfort habit (wrist / heartbeat ladder — Cycle 25): she lets him hold her **wrist** and feel her heartbeat — long-practiced, unremarkable; contrast with [[Faustina Aurelian]]'s ch. 3 flinch; payoff in ch. 16 ([[Book I Forest — Sasha - Notes]]).
 - Smut tease when he is nervous about the hidden "historical treatise."
 - Opening blocking: [[Book I Contact]].
 

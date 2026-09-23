@@ -2,7 +2,7 @@
 
 > [!NOTE] Scene notes for [[01-03 The Planted Book]]. Blocking and beats live here; the scene file is the manuscript.
 
-### Scene blocking (2026-09-22 — Cycle 20; supersedes 2026-09-17)
+### Scene blocking (2026-09-22 — Cycle 20; supersedes 2026-09-17; wrist beat Cycle 25 — 2026-09-23)
 
 **Setting (locked — 2026-09-22):** the palace library. Direct continuation of [[01-01 The Tutor's Proof]] — no time skip. Constantine is already in the library when the scene opens.
 
@@ -18,7 +18,7 @@
 2. Faustina finds him — not summoned, happens on him or ambiguously nearby. Sees his state before he can hide it.
 3. Pure maternal instinct: no interrogation, no "what did the tutor say," just moving toward him gently without demanding explanation.
 4. She proposes a walk, not rescue — just to get him moving. He goes because nowhere else to be.
-5. Walk: small, warm, specific — something unrelated to the tutor (his health, childhood memory). Nothing about Scripture or tutors yet.
+5. Walk: small, warm, specific — something unrelated to the tutor (his health, childhood memory). Nothing about Scripture or tutors yet. **Wrist-reach (locked — Cycle 25 — 2026-09-23):** during the walk itself (this beat; before they return to the library), [[Constantine Aurelian]] reaches for [[Faustina Aurelian]]'s wrist — same instinct, same comfort-seeking — and she pulls her hand away. She recovers quickly, says something warm to smooth it over, but the hand is gone. First read: small oddness, a mother with physical boundaries. Reread after mask-off: the crack — she is performing motherhood rather than inhabiting it, and the one thing she cannot fake is the reflex to let him hold her wrist and feel her pulse. That specific intimacy she cannot sustain. **Craft (locked):** naive Constantine POV only — no authorial tell of deception; do not invent Faustina's warm smoothing line on the page. This beat lives in ch. 3 ([[01-03 The Planted Book]]), not a separate ch. 4 file.
 6. Once calmer she asks gently what happened. His account halting and emotional, not mathematical. She doesn't push.
 7. Something comforting but nonspecific — tutors as small men threatened by larger things. Validating without suspicious precision.
 8. They return to the library mid-conversation, or never left far. The seaman's book still on the table where he left it.

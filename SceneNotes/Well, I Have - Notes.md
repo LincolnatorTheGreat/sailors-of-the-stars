@@ -6,11 +6,11 @@
 
 > [!NOTE] Blocking and beats live here — the scene file is the manuscript. See [[01-08 Well, I Have]] for the page. See [[Scene Index]] and [[Locked Scene Timeline]] for current timeline placement.
 
-### Scene blocking (approved — 2026-09-17)
+### Scene blocking (approved — 2026-09-17; bookend/POV boundary Cycle 25 — 2026-09-23)
 
 **POV:** [[Constantine Aurelian]] · **Setting:** the lesson room; then the corridor walk back · **Timeframe:** immediately after ch. 07's door moment — the same minutes, from inside.
 
-**Spine:** ch. 07 gave the reader the collapse from outside — the fragments, the silence, the fleeing tutor. Ch. 08 re-enters the same minutes from inside: the deposition, the question popped, the quote that breaks the room, pride colliding with primal terror — then the walk back with Ruth, holding the first "brave" anyone ever gave him.
+**Spine:** ch. 07 ([[Ruth's Morning - Notes]]; **Constantine POV — Cycle 25**) gave the corridor — emergence, Ruth waiting, the wrist habit, the walk, the spoken "foolishly brave." Ch. 08 rewinds into the same morning's lesson from inside: the deposition, the question popped, the quote that breaks the room, pride colliding with primal terror — then catches the walk as his receipt of the first "brave" anyone ever gave him. **Not** opposite-character POV bookends (both chapters [[Constantine Aurelian]]).
 
 ### Beats
 
@@ -30,13 +30,13 @@
 
 **8. The door — from his side, minimal.** Ruth is there; his interior only (the exchange itself is ch. 07's; no dialogue replay); he does not process her presence as wrong; the haunted question is already forming.
 
-**9. The walk back toward his room.** His POV of the bookend walk — her steadying presence, the hallway, her quiet comfort; he receives it, does not see the dread she carries (hers is ch. 07's). **The brave-rehash (locked — 2026-09-17):** he replays being called **brave** — Ruth called him brave, the first time anyone ever has — the word lands on the Want and holds him together while the settlement frays at the edges (*just a private debate; no real consequences*).
+**9. The walk back toward his room.** Catches the same corridor walk ch. 07 already owns (wrist habit lives there — Cycle 25); here the beat is receipt — her steadying presence, the hallway, her quiet comfort; he does not fully read the dread in her face. **The brave-rehash (locked — 2026-09-17):** he replays being called **brave** — Ruth called him brave, the first time anyone ever has — the word lands on the Want and holds him together while the settlement frays at the edges (*just a private debate; no real consequences*).
 
 **10. Closer.** Toward his room; the corridor behind them empty; the tutor already running to the machine. Ch. 09's attempt is now inevitable — the reader knows; Constantine walks home in the last hour of his old life, holding the first brave anyone ever gave him.
 
 ### Structure notes
 
-- **Boundary (locked — 2026-09-17):** ch. 08 owns the inside (deposition → quote → bolt), the door-interior, and the walk-back bookend. Ch. 07 owns the outside fragments, the flight seen from the corridor, the emergence exchange (the "foolishly brave" *spoken* there — Ruth's side), and the walk from her side. In ch. 08 "foolishly brave" replays only as Constantine's receipt — the first brave — never re-spoken.
+- **Boundary (revised — Cycle 25; supersedes 2026-09-17 opposite-POV bookend):** ch. 08 owns the lesson interior (deposition → quote → bolt), the door-interior (minimal), and the walk as **brave-rehash receipt**. Ch. 07 owns corridor emergence, the "foolishly brave" *spoken* exchange, and the walk with the wrist habit — both chapters [[Constantine Aurelian]] POV (Cycle 25 POV switch on ch. 07). In ch. 08 "foolishly brave" replays only as Constantine's receipt — the first brave — never re-spoken.
 - **Quote set (locked — 2026-09-17):** live quotes = `John 18:36`, `John 18:20`, `Luke 22:36`. `1 Samuel 15` reserved as the niggle (payoff ch. 63). Draft wording: YLT.
 - **Toga-weight texture (locked — 2026-09-17):** the book tucked in his toga nerves him at every shift through the deposition; relief/void when it leaves at the reveal.
 - **The report:** the tutor's report to the spymaster stays implied — shown later in the spymaster's thread, not on-page here.

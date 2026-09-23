@@ -67,7 +67,7 @@ Current [[Scene Index]] order contradicts the scene files' own placement notes.
 | [[01-16 Book I Forest — Sasha]] | 14–15 (after the terror ladder) — **corrected:** Movement One forest (Incident Two); Cycle 24 notes | Forest→Taillights/Ruth pulse |
 | [[01-20 Jack's Paladin Thread]] | 16 | Endgame material (water tower); not a Book I scene |
 
-**Consolidation candidates** (one scene split across several files): bolt = 01-12 + 01-13 + 01-14; ~~forest = 01-18 + 01-19~~ **Cycle 24:** forest/Taillights = [[01-16 Book I Forest — Sasha]] / [[Book I Forest — Sasha - Notes]]; mask-off = 01-22 + 01-25. **Not scenes** (rules or state notes): [[01-08 The Teaching Split]], [[01-23 The Courtesan]]. **Ch. 9 rename (Cycle 20):** [[01-09 The Palace Escape]] (was Ruth Refuses the Confiscation; resurrected Ruth Refuses pair removed Cycle 21 densify); blocking in [[The Palace Escape - Notes]]. **Chs. 10–14 densify (Cycle 21):** Guard staging correction + Interrogation / Peace Offering / Assassin Leader / Road notes; miscarriage cause locked on [[Faustina Aurelian]]; Terror Ladder + Yields NLB/FFRE. **Ch. 16 densify (Cycle 24):** Forest Sasha notes — Incident Two through Ruth pulse; VR flashback not in ch.16.
+**Consolidation candidates** (one scene split across several files): bolt = 01-12 + 01-13 + 01-14; ~~forest = 01-18 + 01-19~~ **Cycle 24:** forest/Taillights = [[01-16 Book I Forest — Sasha]] / [[Book I Forest — Sasha - Notes]]; mask-off = 01-22 + 01-25. **Not scenes** (rules or state notes): [[01-08 The Teaching Split]], [[01-23 The Courtesan]]. **Ch. 9 rename (Cycle 20):** [[01-09 The Palace Escape]] (was Ruth Refuses the Confiscation; resurrected Ruth Refuses pair removed Cycle 21 densify); blocking in [[The Palace Escape - Notes]]. **Chs. 10–14 densify (Cycle 21):** Guard staging correction + Interrogation / Peace Offering / Assassin Leader / Road notes; miscarriage cause locked on [[Faustina Aurelian]]; Terror Ladder + Yields NLB/FFRE. **Ch. 16 densify (Cycle 24):** Forest Sasha notes — Incident Two through Ruth pulse; VR flashback not in ch.16. **Cycle 25 (2026-09-23):** wrist/heartbeat ladder prep — Faustina flinch ch.3, Ruth habit + POV→Constantine ch.7, escape practical ch.9, palace-feet ch.14; pulse cross-link in Forest notes.
 
 ---
 
@@ -81,12 +81,12 @@ Days to weeks. Tight, fast, the book's hook.
 
 1. Tutor one: the proof (non-Euclidean; [[Book I Contact]] § Tutor one), the martyr-geometer (**unnamed**), door slam. → [[01-01 The Tutor's Proof]]
 2. Tutor reports; spymaster names the dead emperor. → [[01-02 The Spymaster's Validation]]
-3. Faustina's walk; the book that was not there. **Locked Ch1 closer.** → [[01-03 The Planted Book]]
+3. Faustina's walk; the book that was not there; wrist-reach flinch (Cycle 25). **Locked Ch1 closer.** → [[01-03 The Planted Book]] / [[The Planted Book - Notes]]
 4. **NEW** Tutor two; "if the math isn't wrong"; secondary sources; Ruth's smut tease.
 5. **NEW** Money-funded debates; one source left; he reads Scripture.
 6. **NEW** Ruth's decision: he shows her, she does not take it. (The actual "refuses the confiscation" beat.)
 7. **NEW** "Have you read it?" / "…no…" / "Well, I have." Tutor bolts.
-8. **NEW** Palace night: cart, whistle, bedsheets, the wall, dead-drop, Imperial Nursemaids (Shattering on the road). → [[01-09 The Palace Escape]] / [[The Palace Escape - Notes]]
+8. **NEW** Palace night: cart, whistle, bedsheets, the wall, dead-drop (wrist practical pull-away — Cycle 25), Imperial Nursemaids (Shattering on the road). → [[01-09 The Palace Escape]] / [[The Palace Escape - Notes]]
 9. Felix outside Faustina's door. → [[01-12 The Peace Offering]]. PROPOSED single Felix chapter with a nested memory chain: door (present) → the berating and the reward ([[01-12 The Peace Offering]]) → her rage and the offer (years ago) → back to the door → the courtesan arrives, unnamed → private grief over the miscarriage.
 10. *(No colonist-POV chapter here — decision A, 2026-09-16. Capital-side scenes without Constantine, like the spymaster report and the Peace Offering, still count as "his side" of the story.)*
 11. **NEW** Forest — **Constantine POV (locked).** Incident Two: botany-walk away team + search-party confusion, guns, Jack's second blade-catch (no in-scene flashback to first catch — that is ch.22), Sasha and Vespera, eyepatch PTSD hesitation, Valkyries / Taillights, Ruth's pulse and defibrillation. → [[01-16 Book I Forest — Sasha]] / [[Book I Forest — Sasha - Notes]] (Cycle 24; Taillights consolidated)
@@ -937,7 +937,7 @@ Lincoln confirmed "the other suppositions." Recorded as confirmed:
 4. Tutor two; the secondary sources; Ruth's smut tease [Constantine]
 5. Money-funded debates; one source left; he reads Scripture [Constantine]
 6. The Society meeting: the connection to the library report [Head nurse]
-7. Ruth's morning (was night): retrieval foiled; he took the book to the lesson; the tutor flees past her [Ruth]
+7. Ruth's morning (was night): retrieval foiled (reader-known); corridor emergence; foolishly brave; wrist habit [Constantine] ✱01-07 (**POV Cycle 25 — was [Ruth]**; [[Ruth's Morning - Notes]])
 8. "Have you read it?" / "…no…" / "Well, I have." Tutor bolts [Constantine]
 9. The assassination attempt in his room → the escape: cart, whistle, bedsheets, the wall, dead-drop, Imperial Nursemaids (Shattering on the road) [Constantine] ✱01-09 / [[The Palace Escape - Notes]] (Cycle 20)
 10. **The Guard, the Closet, the Bedsheets** — unnamed Praetorian POV; false-flag script fails; assassins trapped in closet (self-inflicted); bedsheets out the window; report to [[Naevius]]; bury-it / runaway-prince spin; guard dead next watch [Guard] ✱01-10 / [[The Guard, the Closet, the Bedsheets - Notes]] **(LOCKED Cycle 21 — 2026-09-22; supersedes thinner 2026-09-16 line)**

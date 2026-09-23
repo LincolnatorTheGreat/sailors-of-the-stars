@@ -15,7 +15,7 @@ characters:
 location: ""
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Planted Book - Notes.md
 created: 2026-09-12
-modified: 2026-09-17
+modified: 2026-09-23
 sourceNote: "[[Faustina Aurelian]]"
 wordcount: 227
 charcount: 1253
@@ -27,7 +27,7 @@ charcount: 1253
 > This is locked canon, not prose. Draft the scene below the rule; keep
 > the locks intact or update the codex entry to match.
 
-She placed the book in the library and took Constantine on a motherly walk through that section so he would be tempted to read. She overhears the tutor telling the [[Naevius]] that the boy broke Euclid. She finds her crying son, cannot grasp the proof, comforts him, walks past the planted shelf. He notices the book because it was not there yesterday. She tells him maybe he would have noticed it earlier if he were not beating himself up; maybe he knows better than the tutors. Hug, kiss, I love you; tears; she flees to a court function she is skipping.
+She placed the book in the library and took Constantine on a motherly walk through that section so he would be tempted to read. She overhears the tutor telling the [[Naevius]] that the boy broke Euclid. She finds her crying son, cannot grasp the proof, comforts him, walks past the planted shelf. **Cycle 25:** during the walk he reaches for her wrist and she pulls away — warm recovery, hand gone; crack on reread (see [[The Planted Book - Notes]] beat 5). Do not invent her smoothing line. He notices the book because it was not there yesterday. She tells him maybe he would have noticed it earlier if he were not beating himself up; maybe he knows better than the tutors. Hug, kiss, I love you; tears; she flees to a court function she is skipping.
 
 On the page this is a warm mother. Tears are the pain of not warning him after the spymaster has just admitted he has killed an emperor. Do not wink the long game in the opening. He leaves believing he found a book. The recording of Kyouka and Ruth's arithmetic are a Book II knife.
 

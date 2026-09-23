@@ -2,7 +2,7 @@
 
 > [!NOTE] Scene notes for [[01-14 The Road]]. Blocking and beats live here; the scene file is the manuscript.
 
-### Scene blocking (2026-09-22 — Cycle 21 densify)
+### Scene blocking (2026-09-22 — Cycle 21 densify; palace-feet Cycle 25 — 2026-09-23)
 
 **POV (locked — 2026-09-22):** [[Constantine Aurelian]].
 
@@ -11,6 +11,10 @@
 **Timeframe (locked — 2026-09-22):** the day or days after the palace escape ([[01-09 The Palace Escape]]).
 
 **Spine:** the journey on foot is the space where Ruth answers the question Constantine asked at the dead-drop in ch. 9 — what was that, who are these people, what is behind all of this? The Shattering history comes from Ruth's perspective, which is personal and devotional rather than academic, and it serves simultaneously as world-history exposition for the reader.
+
+#### Palace feet / shoes (locked — Cycle 25 — 2026-09-23)
+
+He has lived his entire life inside a palace. He has never walked more than the length of a palace corridor for transport. His feet are wrong for this, his shoes are wrong for this, and [[Ruth the Maid|Ruth]] has done more walking in a day than he has in a month. That contrast runs alongside the Shattering exposition without competing with it — physical register for the history: arriving to a boy who has never walked this far, whose feet hurt, who is exhausted and frightened, listening to the woman he trusts most tell him everything he thought he knew about the world is true and worse.
 
 #### Ruth's account — the Imperial Nursemaids and the Shattering
 

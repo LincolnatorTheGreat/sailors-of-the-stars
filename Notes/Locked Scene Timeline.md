@@ -33,13 +33,13 @@ Sequence `#` = corrected index; `file` = filename (`01-NN Title.md`); `lock` = l
 | 0.5 | `01-05 The Performance` (file `01-05`) | `[[Felix Aurelian#Want and Wound (locked — 2026-09-13)\|Felix Aurelian § Want and Wound]]` | **Before the planted book**; Storyline sequence 1 (non-canon order); flashback inside `01-02 The Peace Offering` |
 | 1 | `01-01 The Tutor's Proof` | `Constantine Aurelian#Opening sequence` (locked — 2026-09-11) | Scene 1; opening tutor |
 | 1.5 | `01-07 The Spymaster's Validation` | `Court Spymaster#Validation compulsion` (locked — 2026-09-11) | In the opening tutor sequence (sequence 1); index `#` 1.5 — corrected before 2 |
-| 2 | `01-03 The Planted Book` | `Faustina Aurelian#Scripture and the opening walk` | Scene 2 |
-| 3 | `01-09 The Palace Escape` (was Ruth Refuses the Confiscation; Cycle 20) | `The Palace Escape - Notes` / was `Ruth the Maid#Two incidents` | Scene 3 — palace escape night |
+| 2 | `01-03 The Planted Book` | `The Planted Book - Notes` (Cycle 25 wrist-reach on walk) / was `Faustina Aurelian#Scripture and the opening walk` | Scene 2 — ch.3 walk flinch |
+| 3 | `01-09 The Palace Escape` (was Ruth Refuses the Confiscation; Cycle 20) | `The Palace Escape - Notes` (Cycle 25 wrist practical at dead-drop) / was `Ruth the Maid#Two incidents` | Scene 3 — palace escape night |
 | 3.2 | `01-10 The Guard, the Closet, the Bedsheets` | `The Guard, the Closet, the Bedsheets - Notes` (Cycle 21 densify + staging) | Same night; throat-slit staging of bribed door-guards; unnamed Praetorian → [[Naevius]]; bury-it |
 | 3.25 | `01-11 The Interrogation` | `The Interrogation - Notes` (Cycle 21 densify) | Same night; maid POV; abortifacient lie; handoff screams |
 | 3.3 | `01-12 The Peace Offering` | `The Peace Offering - Notes` (Cycle 21 densify) | After interrogation; WHY NOW scream; flashback reward night |
 | 3.35 | `01-13 Interlude — The Assassin Leader` | `Interlude — The Assassin Leader - Notes` (Cycle 21 densify) | Tracking interlude; no ch. 15 caravan |
-| 3.4 | `01-14 The Road` | `The Road - Notes` (Cycle 21 densify) | Nursemaids / Shattering from Ruth |
+| 3.4 | `01-14 The Road` | `The Road - Notes` (Cycle 21 densify; Cycle 25 palace-feet) | Nursemaids / Shattering from Ruth; feet/shoes register |
 | 3.45 | `01-15 Interlude — The Chess Humiliation` | `Interlude — The Chess Humiliation - Notes` (Cycle 22/23) | Chess humiliation; caravan report (confused/second-hand); before forest; ch.16 = second sword-catch as lived; clear first catch = ch. 22 |
 | 3.5 | `01-02 The Peace Offering` | `Faustina Aurelian#Long game` / `Felix Aurelian#Want and Wound` — **before forest**; sequence 1 (plugin derivation); flashback | Note: the corrected index puts Peace Offering AFTER palace escape and BEFORE forest; the file number (`01-02`) = stable identity, NOT sequence |
 | 3.6 | `01-16 Book I Forest — Sasha` | `Book I Forest — Sasha - Notes` (Cycle 24) / `Sasha Veld#Book I forest` — Incident Two; forest→Taillights/Ruth pulse | Live forest file is 01-16 (not 01-18); 01-18 = Ascent |
