@@ -146,7 +146,7 @@ Helen brought [[Sam Reed]] to the ball **specifically to stop the court campaign
 - **[[Jack Harlan]]**: The reason the first assault does not complete.
 - **[[Inari Haruka]]**: The person on the altar when the freeze finally breaks.
 - **[[Richter]]**: Fires so she and Haruka live.
-- Primary medical support for the [[Away Team]] and assisted locals (notably the life-saving surgery on [[Ruth the Maid]], Constantine’s wet nurse and a member of the Christian [[Aurelian Secret Society]]).
+- Primary medical support for the [[Away Team]] and assisted locals (notably the life-saving surgery on [[Ruth the Maid]], Constantine’s wet nurse and a member of the Christian [[The Imperial Nursemaids]]).
 
 ## Local AR Agent
 **[[Montague Hargreaves]]** – White python wearing a pith helmet and pince-nez. Victorian British naturalist / explorer personality.

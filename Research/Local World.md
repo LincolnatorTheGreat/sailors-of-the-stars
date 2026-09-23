@@ -44,7 +44,7 @@ The empire eventually split after the **official, legitimate heir** of the last 
 
 #### Capital State and the six
 
-**Formal name of the Capital State (locked — 2026-09-16):** **[[Aurelia]]**. "The Capital State" remains an informal descriptor. Ruled by **[[House Aurelian]]** — the converted heir's surviving line. Court, Society, and Aurelian important-people list: **[[Aurelia]]** (location page). Character sheets: [[Constantine Aurelian]] · [[Felix Aurelian]] · [[Lucius Aurelian]] · [[Ruth the Maid]] · [[Faustina Aurelian]] · [[Naevius]] · [[Aurelian Secret Society]].
+**Formal name of the Capital State (locked — 2026-09-16):** **[[Aurelia]]**. "The Capital State" remains an informal descriptor. Ruled by **[[House Aurelian]]** — the converted heir's surviving line. Court, Society, and Aurelian important-people list: **[[Aurelia]]** (location page). Character sheets: [[Constantine Aurelian]] · [[Felix Aurelian]] · [[Lucius Aurelian]] · [[Ruth the Maid]] · [[Faustina Aurelian]] · [[Naevius]] · [[The Imperial Nursemaids]].
 
 **Six successors (index):** compass, naming pattern, and school one-liners on [[Successor States]]; landform on [[Geography]]; state pages [[Aurelia]] · [[Occidens]] · [[Severiana]] · [[Scaevolana]] · [[Mediterranea]] · [[Oriens]].
 

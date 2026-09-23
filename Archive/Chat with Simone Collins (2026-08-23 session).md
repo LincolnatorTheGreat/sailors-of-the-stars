@@ -336,7 +336,7 @@ She leaned back slightly, satisfied that the project had moved from “interesti
 **Status:** Early / fragmented. Living document — expand as plot points are locked.
 **Last Updated:** 2026-08-23 (user edit accepted: court spymaster initiates assassination to bury the Scripture discovery)
 
-Related: [[World Bible]] · [[Characters]] · [[Away Team]] · [[House Aurelian]] · [[Aurelian Secret Society]]
+Related: [[World Bible]] · [[Characters]] · [[Away Team]] · [[House Aurelian]] · [[The Imperial Nursemaids]]
 
 ---
 
@@ -362,7 +362,7 @@ Tone: hard sci-fi competence porn + political drama + culture shock, thematicall
 - [[Constantine Aurelian]], teenage heir of [[House Aurelian]] (the smallest successor state that still holds the old imperial capital), is discovered reading a hidden copy of Scripture.
 - **Lineage lock:** Constantine is a *direct descendant* of the last great emperor’s official heir — the **legitimate successor** who publicly converted to Christianity and whose conversion triggered the civil war that shattered the empire. House Aurelian *is* that line.
 - Court spymaster's panicked reaction to reports of the heir reading Scripture makes him attempt to assassinate Constantine before this information can become known.
-- His lifelong caregiver / wet nurse ([[Ruth the Maid]]) helps him escape. She is a member of the [[Aurelian Secret Society]] — a **Christian** clandestine society that has protected the Aurelian line from the shadows for generations, specifically because it is the legitimate succession of the converted heir, in the hope that this bloodline will finally bring tolerance of Christians.
+- His lifelong caregiver / wet nurse ([[Ruth the Maid]]) helps him escape. She is a member of the [[The Imperial Nursemaids]] — a **Christian** clandestine society that has protected the Aurelian line from the shadows for generations, specifically because it is the legitimate succession of the converted heir, in the hope that this bloodline will finally bring tolerance of Christians.
 - A false-flag assassination attempt is foiled by the Maid by accident; they grab the copy of Scripture as they flee (the Maid had given him that copy).
 - They head toward the country estates of [[Lucius Aurelian]] (paternal uncle; stoic scholar, war mage, former intended tutor).
 - **Court politics lock:** In the Capital State the Aurelian emperor is a figurehead. Courtiers and servants raise heirs to be indolent and unfit to rule. Young Constantine impressed Lucius at a birthday party with intelligence and curiosity; Lucius left his country seat to tutor him personally; courtiers blocked this with “accidental” scheduling conflicts and interruptions until Lucius returned to his estates in frustration. Constantine kept fond memories of a wise, fatherly uncle — which is why he runs *to him*.
@@ -402,7 +402,7 @@ Tone: hard sci-fi competence porn + political drama + culture shock, thematicall
 - Technical assistance and selective knowledge transfer.
 - Deepening relationship between Constantine and [[Sasha Veld]] (from big-sister/mentor dynamic to genuine romance). Court will be horrified when he eventually returns with her.
 - [[Lucius Aurelian]]’s conclusions about Christianity and slavery become politically relevant.
-- The Christian [[Aurelian Secret Society]] (via [[Ruth the Maid]]) becomes a point of contact after the uncle questions why she gave Constantine Scripture. Their goal is not generic intrigue: they want the legitimate Aurelian line restored in a form that can protect Christians.
+- The Christian [[The Imperial Nursemaids]] (via [[Ruth the Maid]]) becomes a point of contact after the uncle questions why she gave Constantine Scripture. Their goal is not generic intrigue: they want the legitimate Aurelian line restored in a form that can protect Christians.
 - Christian Mountain Kingdom: possible cooperation on anti-slavery extraction (VTOL/spaceplane beacon pickups). One such pickup is a natural ambush opportunity for wyvern riders if the network is infiltrated. Loss of a VTOL triggers sharing of simple pulse-detonation transport aircraft designs/tech.
 - Kitsune Empire: peaceful first contact → cooling relations as unification succeeds → industrial espionage (partially foiled by AI panopticon, but textbooks flow freely).
 - Wyvern orders attempt to contest the colonists’ aerial monopoly, primarily during predictable slow-flight windows (close air support or hot extractions).
@@ -425,7 +425,7 @@ Tone: hard sci-fi competence porn + political drama + culture shock, thematicall
 - How much the prince and uncle are told (and when) about the trailing main ships and the nuclear arsenal.
 - Specific land package(s) the colonists ultimately negotiate for.
 - Timeline of industrial milestones vs. political milestones.
-- Formal name, size, hierarchy, and reach of the [[Aurelian Secret Society]].
+- Formal name, size, hierarchy, and reach of the [[The Imperial Nursemaids]].
 - Detailed political map and rival successor-state agendas.
 - Deeper characterization still open for [[Ruth the Maid]] (personal name). [[Lucius Aurelian]] is now named; his AR agent remains undescribed beyond the Oogway brief.
 - When and how the relationship with the Christian Mountain Kingdom and the Kitsune Empire develop in parallel.

@@ -21,7 +21,7 @@ tags:
 
 # Ruth (The Maid / Wet Nurse)
 
-**Role:** Lifelong caregiver and wet nurse to [[Constantine Aurelian]]; secret Christian operative of the [[Aurelian Secret Society]]  
+**Role:** Lifelong caregiver and wet nurse to [[Constantine Aurelian]]; secret Christian operative of the [[The Imperial Nursemaids]]  
 **Affiliation:** [[House Aurelian]] household  
 **Status:** Active (survived near-fatal wounds only through colonial field surgery)  
 **Personal name:** **Ruth**
@@ -34,7 +34,7 @@ She is the only person who told him he was worth something. ~~That is why she di
 ## Background
 - Daughter of a modest noble house with minor lands outside the capital.
 - Her family effectively pawned her off into palace service as a nursemaid.
-- She was hired first; only *after* entering the household was she secretly recruited and converted by the [[Aurelian Secret Society]].
+- She was hired first; only *after* entering the household was she secretly recruited and converted by the [[The Imperial Nursemaids]].
 - While serving, she witnessed the exposure (infanticide) of several newborn daughters who were unwanted.
 - She herself suffered a series of miscarriages with her husband and is childless.
 - Her only live-born child was a daughter; her husband exposed the infant. The marriage has been loveless ever since.
@@ -73,8 +73,8 @@ This is the beat that makes the already-locked payoff possible: after the court 
 - **[[Faustina Aurelian]]**: employer and, later, the woman whose costume of motherhood Ruth can finally name.
 - **[[Felix Aurelian]]**: later husband, after abdication and rescue.
 - **[[Lucius Aurelian]]**: will interrogate her about the book.
-- **[[Aurelian Secret Society]]**: operative.
+- **[[The Imperial Nursemaids]]**: operative.
 - **[[Helen Reed]] / [[Jack Harlan]]**: they saved her life.
 - **Husband (first)**: loveless after he exposed their infant daughter.
 
-Related: [[Lucius Aurelian]] · [[Aurelian Secret Society]] · [[Faustina Aurelian]] · [[Book I Contact]]
+Related: [[Lucius Aurelian]] · [[The Imperial Nursemaids]] · [[Faustina Aurelian]] · [[Book I Contact]]

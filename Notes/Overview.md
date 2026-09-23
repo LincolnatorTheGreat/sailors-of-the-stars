@@ -47,4 +47,4 @@ The story centers on culture clash, technological uplift, moral tension over the
 
 ---
 
-Related: [[World Bible]] · [[Book I Contact]] · [[Characters]] · [[Away Team]] · [[House Aurelian]] · [[Aurelian Secret Society]] · [[Kitsune Empire]] · [[TODO]]
+Related: [[World Bible]] · [[Book I Contact]] · [[Characters]] · [[Away Team]] · [[House Aurelian]] · [[The Imperial Nursemaids]] · [[Kitsune Empire]] · [[TODO]]

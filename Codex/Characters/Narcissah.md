@@ -55,7 +55,7 @@ Lichdom young enough that she is still in the prime of her beauty when made immo
 
 ## Blood-red mane (locked — 2026-09-16)
 
-Her **blood-red mane** traces to [[House Aurelian]] founding: the IX's legate (first Aurelian emperor) married the rabbi's beautiful red-headed daughter (a quarter Scots); that red hair is where Narcissah's mane comes from — she is [[Marcus Aurelian]]'s biological daughter, so an Aurelian. Detail: [[Aurelian Secret Society#The legate (locked — 2026-09-16)|Aurelian Secret Society § The legate]]. Do not invent the legate's or the daughter's names ([[Appendix A]]).
+Her **blood-red mane** traces to [[House Aurelian]] founding: the IX's legate (first Aurelian emperor) married the rabbi's beautiful red-headed daughter (a quarter Scots); that red hair is where Narcissah's mane comes from — she is [[Marcus Aurelian]]'s biological daughter, so an Aurelian. Detail: [[The Imperial Nursemaids#The legate (locked — 2026-09-16)|Aurelian Secret Society § The legate]]. Do not invent the legate's or the daughter's names ([[Appendix A]]).
 
 ## Relationship with II'red'uss
 - II'red'uss is not capable of love. His "doting" is craftsman's pride in his greatest masterpiece. She believed this was love.

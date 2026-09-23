@@ -28,4 +28,4 @@
 
 ### Pointers
 
-- [[Book I Outline]] backbone item 9 / ch. 38 / ch. 62 · [[Lucius Aurelian]] § Chain-shirt man · [[Sasha Veld]] § V-1 · [[Aurelian Secret Society]] · [[Naevius]] · [[Saxton Hale]] § The killer's trap · [[The Slavery Track Opens - Notes]] · [[The Chain Shirt - Notes]].
+- [[Book I Outline]] backbone item 9 / ch. 38 / ch. 62 · [[Lucius Aurelian]] § Chain-shirt man · [[Sasha Veld]] § V-1 · [[The Imperial Nursemaids]] · [[Naevius]] · [[Saxton Hale]] § The killer's trap · [[The Slavery Track Opens - Notes]] · [[The Chain Shirt - Notes]].

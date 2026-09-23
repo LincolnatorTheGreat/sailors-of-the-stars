@@ -217,7 +217,7 @@ Distinct from the Herald / Grandeur open-court ban material above (§ The invers
 ## Lineage (Locked)
 Constantine is a **direct descendant** of the official, **legitimate heir** of the last great emperor — the man who publicly converted to Christianity after reading Scripture following his father’s death. That conversion, and the empire’s violent opposition to it, caused the civil war that shattered the old empire.
 
-[[House Aurelian]] is that heir’s line. They still hold the old capital, but as the smallest successor state. The [[Aurelian Secret Society]] (Christian, clandestine) protects this line from the shadows specifically because it is the legitimate succession of the converted heir, in the hope that an Aurelian emperor will one day make the empire safe for Christians.
+[[House Aurelian]] is that heir’s line. They still hold the old capital, but as the smallest successor state. The [[The Imperial Nursemaids]] (Christian, clandestine) protects this line from the shadows specifically because it is the legitimate succession of the converted heir, in the hope that an Aurelian emperor will one day make the empire safe for Christians.
 
 Constantine himself is not an open convert at story start.
 
@@ -364,7 +364,7 @@ Moved to scene → [[05-44 Pre-bat — Constantine]]
 - **[[Saxton Hale]]**: taught him to ride; gave him [[Bucephalus]], a genetically modified "Astartes" horse, as his kingly steed (locked — 2026-09-16). Also gave him the *Team Fortress 2* comics Saxton's father gave Saxton as a child — while Constantine was learning English; a good, entertaining read that brings him in on the Saxton Hale impersonation joke (locked — 2026-09-16).
 - **[[Felix Aurelian]]**: Father — the figurehead emperor. Fond but distant. Abdication is Felix's one great act.
 - **[[Faustina Aurelian]]**: Mother. In Book I he leaves believing she comforted him and found him a book. The costume is real warmth and a trap at once. Do not brief him in Book I. He learns she was still alive as fuel on the square, not before.
-- **[[Ruth the Maid]]**: Wet nurse and lifelong caregiver; she loves him as a son and nearly died saving him. Pulse habit. Member of the Christian [[Aurelian Secret Society]].
+- **[[Ruth the Maid]]**: Wet nurse and lifelong caregiver; she loves him as a son and nearly died saving him. Pulse habit. Member of the Christian [[The Imperial Nursemaids]].
 - **[[Lucius Aurelian]]**: Paternal uncle. Destination of the flight. First person to tell him, on arrival at the manor, that he was worthy of tutelage and that the spymaster had robbed him of it — true, and not enough to kill the wound on its own. Much later, the one who tells him he has completed the philosophical argument from [[01-29 Two Catches Only]], and that the student has finally surpassed the teacher.
 - **[[Naevius]]**: Executes him personally, at the end of Book I, with a thermal-expansion crown of thorns built from materials science learned from the colonists. See [[01-66 The Crown of Thorns]].
 - **[[Sasha Veld]]**: Mentor → fiancée at end of Book I after late conversion (RULED 2026-09-16); wedding **TO CONFIRM**. Impromptu beheading after the election audience. Faustina's "blacksmith barbarian from the sky."

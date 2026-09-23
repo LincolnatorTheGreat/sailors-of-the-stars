@@ -37,4 +37,4 @@
 
 ### Pointers
 
-- [[Book I Outline]] ch. 31 · [[Book I Contact]] teaching track · [[Marcus Hale]] § Tables, press, and secret Scripture · [[Aurelian Secret Society]] § Scripture printing · [[Book I — Structure Draft]] §11.
+- [[Book I Outline]] ch. 31 · [[Book I Contact]] teaching track · [[Marcus Hale]] § Tables, press, and secret Scripture · [[The Imperial Nursemaids]] § Scripture printing · [[Book I — Structure Draft]] §11.

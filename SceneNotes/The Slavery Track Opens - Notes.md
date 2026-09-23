@@ -16,4 +16,4 @@
 
 ### Pointers
 
-- [[Lucius Aurelian]] § Chain-shirt man — household spy flipped · [[Book I Outline]] ch. 38 / 62 · [[The Drone - Notes]] · [[The Chain Shirt - Notes]] · [[Aurelian Secret Society]] · [[Naevius]].
+- [[Lucius Aurelian]] § Chain-shirt man — household spy flipped · [[Book I Outline]] ch. 38 / 62 · [[The Drone - Notes]] · [[The Chain Shirt - Notes]] · [[The Imperial Nursemaids]] · [[Naevius]].

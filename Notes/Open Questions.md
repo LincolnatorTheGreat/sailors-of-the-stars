@@ -23,7 +23,7 @@ Full working checklist: see [[TODO]]. This page tracks the plot-facing gaps that
 - Exact sequence and locations of the failed first contacts before meeting Constantine.
 - Specific land package(s) the colonists ultimately negotiate for.
 - Timeline of industrial milestones vs. political milestones.
-- Formal name, size, hierarchy, and reach of the [[Aurelian Secret Society]].
+- Formal name, size, hierarchy, and reach of the [[The Imperial Nursemaids]].
 
 ---
 

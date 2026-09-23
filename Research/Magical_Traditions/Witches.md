@@ -103,7 +103,7 @@ Colonists will not grant the local distinction. Flag for the next [[Book I Conta
 
 After the Satyr the circles abort constantly by the youth-ritual and call it birth control that keeps them young as a bonus. They still kill their own children in the womb. Some realize, leave, remain welcome guests. Sometimes one wants a baby, carries to term, raises it in the cult.
 
-Socially they are mostly harmless and often useful — except that sin. They become annoying when they defend a tree that speaks to them in the path of a road. They are commonly taken as slaves; they escape well; sisters try to pull them out. Morally ambiguous railroad beside the [[Aurelian Secret Society]].
+Socially they are mostly harmless and often useful — except that sin. They become annoying when they defend a tree that speaks to them in the path of a road. They are commonly taken as slaves; they escape well; sisters try to pull them out. Morally ambiguous railroad beside the [[The Imperial Nursemaids]].
 
 **[[Willow]] is their messiah**, the mirror of [[Kyouka]] as messiah to the grafted covens. Circles read Willow as the loving mother-half of nature and Kyouka as the hungry wild half. Kyouka sleeps with them and impregnates them; they scold roughness; she is not honored as in covens.
 

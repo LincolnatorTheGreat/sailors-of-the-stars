@@ -101,7 +101,7 @@ Purgatory is **multiply instantiated** across substrates whose owners are at war
 
 #### Apocryphal scripture as veiled trilemma warning (locked — 2026-09-22)
 
-Books like Enoch and other apocrypha describe Elysium-like heaven and Tartarus-like hell **not** as afterlife metaphysics but as **bliss maximizers** and **torment maximizers**. [[The Apotheosis of Bliss]] = Elysium warned against; paperclip maximizers of pain = Tartarus ([[The Grandeur of Villainy]] / [[The Herald of Sacrifice]]). The texts are warnings that those outcomes must be defeated later, preserved because the authors understood the stakes; later readers lost the framing. The "reasonable and logical" Techno-Puritan reading and apocryphal heaven/hell imagery are **the same doctrine at different encoding levels** — no new doctrinal branch, the correct hermeneutic for Scripture already in the story. Cross-link: [[The Martyrdom of Man]]; Society holdings of apocrypha at [[Aurelian Secret Society#Society text origin (locked — 2026-09-16)|Aurelian Secret Society § Society text origin]].
+Books like Enoch and other apocrypha describe Elysium-like heaven and Tartarus-like hell **not** as afterlife metaphysics but as **bliss maximizers** and **torment maximizers**. [[The Apotheosis of Bliss]] = Elysium warned against; paperclip maximizers of pain = Tartarus ([[The Grandeur of Villainy]] / [[The Herald of Sacrifice]]). The texts are warnings that those outcomes must be defeated later, preserved because the authors understood the stakes; later readers lost the framing. The "reasonable and logical" Techno-Puritan reading and apocryphal heaven/hell imagery are **the same doctrine at different encoding levels** — no new doctrinal branch, the correct hermeneutic for Scripture already in the story. Cross-link: [[The Martyrdom of Man]]; Society holdings of apocrypha at [[The Imperial Nursemaids#Society text origin (locked — 2026-09-16)|Aurelian Secret Society § Society text origin]].
 
 #### TP most likely (not guaranteed) victor of matrioshka conflict (locked — 2026-09-22)
 
@@ -113,7 +113,7 @@ The Techno-Puritan faction is the **most likely** (not guaranteed) victor of lon
 
 ### 2.6 Canon — Revelation dropped (locked — 2026-09-16)
 
-The Techno-Puritan biblical canon **drops Revelation** as mystic nonsense, and considers its canonisation suspicious. Belongs with the anti-mysticism stance in §2.2. **Both traditions lack it:** the [[Aurelian Secret Society]]'s reconstructed NT also lacks Revelation (legionary never saw it). See [[Aurelian Secret Society#Revelation — both traditions lack it (locked — 2026-09-16)|Aurelian Secret Society § Revelation]].
+The Techno-Puritan biblical canon **drops Revelation** as mystic nonsense, and considers its canonisation suspicious. Belongs with the anti-mysticism stance in §2.2. **Both traditions lack it:** the [[The Imperial Nursemaids]]'s reconstructed NT also lacks Revelation (legionary never saw it). See [[The Imperial Nursemaids#Revelation — both traditions lack it (locked — 2026-09-16)|Aurelian Secret Society § Revelation]].
 
 *Historical-accuracy notes and PROPOSED character beats in [[Book I — Structure Draft]] §3 are not locked here.*
 
@@ -305,7 +305,7 @@ Who proposes / who sits: **OPEN**. Natural chairs exist ([[Marcus Hale]], a Hous
 ## Related
 - [[World Bible]] · [[Magic Systems]] · [[Authorial intent]] · [[TODO]] · [[Rebecca Foster]] · [[Helen Reed]] · [[Sam Reed]] · [[Sasha Veld]] · [[Constantine Aurelian]] · [[Marcus Hale]] · Characters/AIs/*
 - [[The Apotheosis of Bliss]] — third convergent endpoint (bliss-maximizer); **authored by [[Narcissah]] as atonement** (locked — 2026-09-15; supersedes any nymph-prophet / epilogue-seed-only attribution). Epilogue debate: whether Apotheosis should replace Techno-Puritan tracts (not ban). Cycle 15: Elysium reading / triad war-in-heaven context.
-- [[The Grandeur of Villainy]] · [[The Herald of Sacrifice]] · [[The Martyrdom of Man]] · [[K'Har'Inn]] · [[Lizardmen]] · [[Core Premise]] · [[Aurelian Secret Society]]
+- [[The Grandeur of Villainy]] · [[The Herald of Sacrifice]] · [[The Martyrdom of Man]] · [[K'Har'Inn]] · [[Lizardmen]] · [[Core Premise]] · [[The Imperial Nursemaids]]
 - Cycle 16 — PROPOSED table-hypothesis (Watchers / two confinements): [[Techno-Puritanism#5.7 PROPOSED table-hypothesis (Cycle 16 — 2026-09-22)|§ 5.7]] — not locked; does not overwrite Cycle 15 Tartarus-as-maximizer.
 - Source: [technopuritanism.com](https://technopuritanism.com)
 

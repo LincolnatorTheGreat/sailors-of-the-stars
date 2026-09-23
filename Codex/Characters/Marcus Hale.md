@@ -86,11 +86,11 @@ From [[Book I — Structure Draft]] §§3, 11 (LOCKED only):
 - **Computer-generated log and trig tables**, plus **accurate printing screens for the log scales on slide rules**, change how engineering is done.
 - Marcus teaches the historical importance of log tables to calculating Kepler's orbital laws. He then realizes how useful a **mass-printed set of mathematical tables** would be for this world.
 - **Printing (locked — 2026-09-16; type method Cycle 17 / 2026-09-22).** ~~Marcus introduces the Gutenberg press early~~ *as sole maker is superseded:* [[Sasha Veld]] **made the press**. She uses a **small 3D printer** for letter-block **positive masters** → **negative plaster molds** → **zinc or lead** casting (leave alloy open). She also prints **illustration blocks** and movable type for generic text. Marcus still frames the **historical** importance of mass-printed tables. The 3D printer is a shop tool, not a public wonder lecture. See [[The Press and the Tables - Notes]] / [[Book I Outline]] ch. 31.
-- **Public output:** **log tables** are the **first commercial mass-printed product** of that press; the various book tiers (pocket quire, bag volume, orbital/scholarly tome, Euclid companion, pocket edition, π to 25 digits) are introduced in the same chapter. **At the same time, in secret (locked — 2026-09-16):** the colonists print **Scripture as small-print books** and give them to the [[Aurelian Secret Society]] to distribute to the faithful, many of whom have never seen a copy. Copies of **[[The Martyrdom of Man]]** go with them.
+- **Public output:** **log tables** are the **first commercial mass-printed product** of that press; the various book tiers (pocket quire, bag volume, orbital/scholarly tome, Euclid companion, pocket edition, π to 25 digits) are introduced in the same chapter. **At the same time, in secret (locked — 2026-09-16):** the colonists print **Scripture as small-print books** and give them to the [[The Imperial Nursemaids]] to distribute to the faithful, many of whom have never seen a copy. Copies of **[[The Martyrdom of Man]]** go with them.
 - **Text of the printed Scripture (locked — 2026-09-16):** the press prints the **superset** of the Society's preserved text and the colonists' Bible — **two tables of contents**, a **foreword on the historical differences**, and **commentary and footnotes where appropriate**.
 - **Kepler and Newton (locked — 2026-09-16):** moved earlier — the months-long curriculum starts as soon as the math is understood, because Marcus is so eager to teach its beauty. It runs **alongside** the teaching-track steps rather than after them.
 
-See [[Book I Contact]] § Teaching track order; [[Aurelian Secret Society]] § Scripture printing and text origin.
+See [[Book I Contact]] § Teaching track order; [[The Imperial Nursemaids]] § Scripture printing and text origin.
 
 ## Tabletop wargaming (locked — 2026-09-16)
 
@@ -151,7 +151,7 @@ Much earlier in his mentorship of [[Constantine Aurelian]] — well before any o
 **[[Minerva Quill]]** – Stern but caring female librarian owl.
 
 ## Notes
-Marcus is the natural point person for analyzing the local successor states’ Roman-derived culture, legal traditions, and the historical trauma surrounding Christianity. He will immediately understand the political weight of the locked fact that [[Constantine Aurelian]] is a *direct descendant of the legitimate converted heir*, and that the Christian [[Aurelian Secret Society]] has been protecting that line in hope of eventual tolerance.
+Marcus is the natural point person for analyzing the local successor states’ Roman-derived culture, legal traditions, and the historical trauma surrounding Christianity. He will immediately understand the political weight of the locked fact that [[Constantine Aurelian]] is a *direct descendant of the legitimate converted heir*, and that the Christian [[The Imperial Nursemaids]] has been protecting that line in hope of eventual tolerance.
 
 ## Visual Reference
 ![[marcus_hale.jpg]]

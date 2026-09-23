@@ -31,7 +31,7 @@ The empire is not a primitive or savage state. It has courts, scholarship, law, 
 - **The Empress** rules by divine shrine-spirit authority. The family name **Inari** refers to the fox-spirit tradition the empire is built around; previous empresses left their birth family names behind upon assuming the throne, taking Inari as a sacred office rather than a personal name. Succession is spiritual, not dynastic through the first child — which is why an exiled first daughter does not become Empress and a later daughter can be sent as ambassador.
 - **The Court:** Highly competent and functional by design. The Empress maintains it that way deliberately — not through fear but through selection of capable officials and occasional amusement at their flustered reactions to her presence and her daughter's scientific curiosity.
 - **Kill-on-sight:** [[Kyouka]] is an enemy of the state. Whether that order is public law or a sealed whisper of the Tetsuyama and the shrine-palace is still open. The crew learns the *name* from [[Tetsuyama Kurenai]] after the Empress-arc assembly, not from a briefing packet after Jack's first rifle.
-- **Imperial Nursemaids / Secret Order:** The [[Aurelian Secret Society]] (public name **Imperial Nursemaids**) operates orphanages and charities across the empire's borders and maintains occasional contact with agents in the Christian Mountain Kingdom. See [[Aurelian Secret Society]].
+- **Imperial Nursemaids / Secret Order:** The [[The Imperial Nursemaids]] (public name **Imperial Nursemaids**) operates orphanages and charities across the empire's borders and maintains occasional contact with agents in the Christian Mountain Kingdom. See [[The Imperial Nursemaids]].
 - **Kamo school:** Traditional onmyouji house. [[Kamo no Norimasa]] is the on-page master. Nao broke into his classroom dressed as a boy.
 
 ## Religion & Magic System
@@ -76,4 +76,4 @@ The empire is not a primitive or savage state. It has courts, scholarship, law, 
 - The princess's romantic arc with Marcus: second-book entry; gradual development.
 - The guard (Tetsuyama Kurenai) and her relationship with Jack Harlan: second-book arc; mutual respect of discipline; not sudden.
 - Industrial espionage details (partially foiled by AI panopticon; textbooks flow freely per plot outline): see [[World Bible]] §4.3 / [[Plot Outline]].
-- The underground-railroad / orphanage connection (Imperial Nursemaids): see [[Aurelian Secret Society]].
+- The underground-railroad / orphanage connection (Imperial Nursemaids): see [[The Imperial Nursemaids]].

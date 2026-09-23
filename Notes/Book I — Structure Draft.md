@@ -106,7 +106,7 @@ The thesis-bearing body. Locked rule: interleave, never stack classrooms. PROPOS
 - **NEW** Court side, weeks in: the household spy's panicked report — sky-people at the manor, allied with Lucius, teaching him magic. The replacement assassin now has a target. (PROPOSED: this is the pressure line under Movement Two.)
 - **NEW (LOCKED 2026-09-16):** Local noble's huntsman finds forest bodies; pierced armor to Lucius; noble meets away team → first ally outside Lucius. Cover story unchanged (prince missing; sky-people secret).
 - **NEW** Maps as rent; whole-world-in-a-month terror; mission architecture and the trailing fleet disclosed.
-- **NEW** Lucius interrogates Ruth about leaving the book → the [[Aurelian Secret Society]] reveal.
+- **NEW** Lucius interrogates Ruth about leaving the book → the [[The Imperial Nursemaids]] reveal.
 - **NEW** Rifle and range demos; translation pile-up on *magic*.
 - Courtyard bolt + Satan line. → 01-12 / 01-13 / 01-14
 - Later Sitting. → [[01-28 The Courtyard Bolt]]
@@ -116,7 +116,7 @@ The thesis-bearing body. Locked rule: interleave, never stack classrooms. PROPOS
 **Teaching track — order LOCKED 2026-09-16** (interleave war and character beats between steps; never stack)
 1. **Printing press** (Marcus).
 2. **Log and trig tables**, computer-generated and printed. Marcus's Kepler-history framing and his realization about mass-printed tables happen here.
-   - **At the same time, in secret (LOCKED 2026-09-16):** the colonists print **Scripture as small-print books** and give them to the [[Aurelian Secret Society]] to distribute to the faithful, many of whom have never seen a copy. Copies of **[[The Martyrdom of Man]]** go with them.
+   - **At the same time, in secret (LOCKED 2026-09-16):** the colonists print **Scripture as small-print books** and give them to the [[The Imperial Nursemaids]] to distribute to the faithful, many of whom have never seen a copy. Copies of **[[The Martyrdom of Man]]** go with them.
 3. **Metrology and bins** → [[01-34 Metrology Before Machines]].
 4. **Basic electric circuits and the telegraph (with Morse)** (LOCKED 2026-09-16). Lucius immediately sees the use of sending letters across a continent in moments.
 5. **Relay computer.** Sasha shows him what wired-together relays can do, including recreating the tables locally.

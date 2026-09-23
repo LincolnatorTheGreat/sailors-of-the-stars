@@ -17,7 +17,7 @@ tags:
 
 ## Founding (locked — 2026-09-16)
 
-The IX's **legate** (bibliophile; unnamed — [[Appendix A]]) became the **first Aurelian emperor**. He married the **rabbi's beautiful red-headed daughter (a quarter Scots)**, founding the Aurelian line. Her red hair is the source of [[Narcissah]]'s blood-red mane. The legate and the Christian legionary (photographic memory) are **two men**; the original manuscript the court later tried to burn was written with the legate's ink and parchment. Full lock: [[Aurelian Secret Society#The legate (locked — 2026-09-16)|Aurelian Secret Society § The legate]].
+The IX's **legate** (bibliophile; unnamed — [[Appendix A]]) became the **first Aurelian emperor**. He married the **rabbi's beautiful red-headed daughter (a quarter Scots)**, founding the Aurelian line. Her red hair is the source of [[Narcissah]]'s blood-red mane. The legate and the Christian legionary (photographic memory) are **two men**; the original manuscript the court later tried to burn was written with the legate's ink and parchment. Full lock: [[The Imperial Nursemaids#The legate (locked — 2026-09-16)|Aurelian Secret Society § The legate]].
 
 
 ## Languages and literacy (locked — 2026-09-16)
@@ -41,7 +41,7 @@ The Aurelian emperor in the capital is largely a **figurehead**. Courtiers, advi
 
 ## Related
 - Six successors map: [[Successor States]]
-- Protected in secret by the Christian [[Aurelian Secret Society]]
+- Protected in secret by the Christian [[The Imperial Nursemaids]]
 - Household link: [[Ruth the Maid]]
 - [[Lucius Aurelian]]: paternal uncle of Constantine; scholar / war mage / blocked tutor; holds the family country seat
 - Political goal of both Constantine’s arc and the society: restore a unified empire that can tolerate Christians — now with the unexpected backing of starfaring Christian colonists

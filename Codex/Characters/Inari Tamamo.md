@@ -126,5 +126,5 @@ post-fertility treatment:
 - [[Tullia]] — witch-franchise contrast; not a peer
 - [[Rebecca Foster]] — clinic; the implant call
 - [[World Bible]] §4.3 — Kitsune Empire context
-- [[Aurelian Secret Society]] — orphanage / underground-railroad connections
+- [[The Imperial Nursemaids]] — orphanage / underground-railroad connections
 - [[Plot Outline]] — Book II letters/pout; Books 3–4 saga
