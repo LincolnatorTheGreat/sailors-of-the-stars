@@ -24,9 +24,9 @@
 8. **Dead-drop in the city:** Ruth marks a short charcoal message for the Ladies of Our Martyr — what happened; heading to [[Lucius Aurelian]]'s estate. He asks what the drop is. She explains the Imperial Nursemaids briefly: created by [[Caesar Aurelian]]'s empress to protect imperial children from exposure. Not the Shattering — that history comes on the road.
 9. Chapter ends: they leave the city on foot.
 
-#### Off-page confirmed (belongs to ch. 10's frame)
+#### Off-page confirmed (belongs to ch. 10's frame — now on-page there)
 
-Guards burst in later, find assassins beating a jammed closet and bedsheets out the window. (See [[01-10 The Guard, the Closet, the Bedsheets]].)
+Guards burst in later, find assassins beating a jammed closet and bedsheets out the window. Full blocking: [[01-10 The Guard, the Closet, the Bedsheets]] / [[The Guard, the Closet, the Bedsheets - Notes]] (Cycle 21).
 
 #### Open / proposed (not locked — flag for Lincoln)
 

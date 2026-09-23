@@ -35,6 +35,7 @@ Sequence `#` = corrected index; `file` = filename (`01-NN Title.md`); `lock` = l
 | 1.5 | `01-07 The Spymaster's Validation` | `Court Spymaster#Validation compulsion` (locked — 2026-09-11) | In the opening tutor sequence (sequence 1); index `#` 1.5 — corrected before 2 |
 | 2 | `01-03 The Planted Book` | `Faustina Aurelian#Scripture and the opening walk` | Scene 2 |
 | 3 | `01-09 The Palace Escape` (was Ruth Refuses the Confiscation; Cycle 20) | `The Palace Escape - Notes` / was `Ruth the Maid#Two incidents` | Scene 3 — palace escape night |
+| 3.2 | `01-10 The Guard, the Closet, the Bedsheets` | `The Guard, the Closet, the Bedsheets - Notes` (Cycle 21) | Same night as palace escape; unnamed Praetorian → [[Naevius]]; bury-it / runaway-prince |
 | 3.5 | `01-02 The Peace Offering` | `Faustina Aurelian#Long game` / `Felix Aurelian#Want and Wound` — **before forest**; sequence 1 (plugin derivation); flashback | Note: the corrected index puts Peace Offering AFTER palace escape and BEFORE forest; the file number (`01-02`) = stable identity, NOT sequence |
 | 3.6 | `01-18 Book I Forest — Sasha` | `Sasha Veld#Book I forest` — opening forest ambush (sequence 6 in Storyline plugin) | File number stable |
 | 3.7 | `01-19 Book I Forest — Vespera` | `Vespera#Book I forest` — opening forest ambush (sequence 6) | File number stable |

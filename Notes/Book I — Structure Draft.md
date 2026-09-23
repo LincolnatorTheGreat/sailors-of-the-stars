@@ -939,8 +939,8 @@ Lincoln confirmed "the other suppositions." Recorded as confirmed:
 6. The Society meeting: the connection to the library report [Head nurse]
 7. Ruth's morning (was night): retrieval foiled; he took the book to the lesson; the tutor flees past her [Ruth]
 8. "Have you read it?" / "…no…" / "Well, I have." Tutor bolts [Constantine]
-9. The assassination attempt in his room → the escape: cart, whistle, bedsheets, the wall, dead-drop, Shattering history [Constantine] (blocking in ✱01-04)
-10. **The guard** bursts through Constantine's door, primed with the false-flag script ("Christian spies murdered the prince"). He finds the **assassins still trapped in the closet** and the **bedsheets out the window** [Guard] **(LOCKED 2026-09-16)**
+9. The assassination attempt in his room → the escape: cart, whistle, bedsheets, the wall, dead-drop, Imperial Nursemaids (Shattering on the road) [Constantine] ✱01-09 / [[The Palace Escape - Notes]] (Cycle 20)
+10. **The Guard, the Closet, the Bedsheets** — unnamed Praetorian POV; false-flag script fails; assassins trapped in closet (self-inflicted); bedsheets out the window; report to [[Naevius]]; bury-it / runaway-prince spin; guard dead next watch [Guard] ✱01-10 / [[The Guard, the Closet, the Bedsheets - Notes]] **(LOCKED Cycle 21 — 2026-09-22; supersedes thinner 2026-09-16 line)**
 11. The interrogation: the cover story; the abortifacient lie [Maid]
 12. The door; the Peace Offering flashback; the courtesan arrives [Felix] ✱01-02 (+✱01-05 nested)
 13. Interlude: the assassin leader tracking [Leader]
@@ -959,7 +959,7 @@ Lincoln confirmed "the other suppositions." Recorded as confirmed:
 22. Rebecca's offer ✱01-06
 23. On to the manor → Movement Two
 
-*PROPOSED:* the guard is a nameless, one-chapter POV. His chapter tells the reader the plot's intent through the plot's failure, and the tone can be grimly comic. The guard's reaction also sets up the palace's embarrassment and the "missing, not dead" official story.
+*LOCKED Cycle 21 — 2026-09-22:* the guard is a nameless, one-chapter POV (do not invent a name; [[Appendix A]]). His chapter tells the reader the plot's intent through the plot's failure; tone is dark comedy with dramatic irony. [[Naevius]] buries the forensic mess and spins a missing / runaway prince. Full blocking: [[The Guard, the Closet, the Bedsheets - Notes]].
 
 **Flags:**
 - **Resolved (2026-09-16):** Ruth intended to take the book quietly while it was out of sight; late, not refused. All "refused" lines superseded.

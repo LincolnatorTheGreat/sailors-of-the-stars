@@ -41,7 +41,7 @@ the live version of this; the table is for reading order at a glance.
 
 > **Storyline `sequence` sync (locked — 2026-09-16):** Act 1 scene frontmatter `sequence:` values were renumbered 1–25 to match this reading order (Peace Offering before forest; bolt → Later Sitting → Two Catches). Filenames unchanged. Act 2+ starts at existing sequences ≥26 — not renumbered in this pass. [[01-20 Jack's Paladin Thread]] kept at sequence 25 as endgame mis-file last among Act 1 files.
 >
-> Consolidation candidates (not reordered away): bolt = 01-12+01-13+01-14; forest = 01-18+01-19; mask-off = 01-22+01-25. Non-scenes: [[01-08 The Teaching Split]], [[01-23 The Courtesan]]. Ch. 9 title locked Cycle 20: [[01-09 The Palace Escape]] (was "Ruth Refuses the Confiscation"); full blocking in [[The Palace Escape - Notes]].
+> Consolidation candidates (not reordered away): bolt = 01-12+01-13+01-14; forest = 01-18+01-19; mask-off = 01-22+01-25. Non-scenes: [[01-08 The Teaching Split]], [[01-23 The Courtesan]]. Ch. 9 title locked Cycle 20: [[01-09 The Palace Escape]] (was "Ruth Refuses the Confiscation"); full blocking in [[The Palace Escape - Notes]]. Ch. 10 blocking Cycle 21: [[01-10 The Guard, the Closet, the Bedsheets]] / [[The Guard, the Closet, the Bedsheets - Notes]] (unnamed Praetorian; [[Naevius]] bury-it / runaway-prince).
 
 | # | Act | Scene | Beat notes came from |
 |---|---|---|---|
