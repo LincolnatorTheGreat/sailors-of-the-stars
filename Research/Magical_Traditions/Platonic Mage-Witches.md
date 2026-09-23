@@ -53,6 +53,17 @@ Second figure, same discipline — the school's **default case**. **Personal nam
 - **Vanity visibly (locked — 2026-09-19):** she is vain — centuries old, looks ~18 and petite with a mature mid-20s face — from **over-consuming sacrifices for age-reversal** (the narcissism-selects-witches rule made physically visible).
 - **Personal detail (locked — 2026-09-19):** she is a **dominatrix sadist who uses hot wax, heated irons, and branding on sexual victims** — a precise thematic echo of her sadism-fueled fire magic, the same appetite in two registers.
 
+## The platonic enchantress — Fabia ([[Occidens]]; name locked — 2026-09-22)
+
+**Personal name locked — 2026-09-22: Fabia** ([[Codex/Characters/Fabia|sheet]]; from *faber*, the maker). Not Unnamed; not Lollia / Claudia / Domitia. A third named figure of the school — **does not replace [[Vestia]]**. Occidens now has two named succubi: Vestia (battlefield fire) and Fabia (charms, jewelry, collars, wardstones). Outside Tullia's "about twelve" — no census reconciliation.
+
+- **Platonic enchantress witch.** Specializes in **fusing platonic enchantments with witchery**.
+- She can use the **same sort of battery / ammunition mechanic that witch charms and jewelry already use** ([[Magic Systems]] §8.1 — charms/jewelry as rechargeable batteries / ammunition), and she can load that mechanic with ***platonic* enchantment**, not only with ordinary hedge-charm payloads.
+- She specializes in **magical shock collars for slaves**, with **remote activation by witchery charm**.
+- The collars can be **geo-gated** to give **escalating shock current** as a slave strays farther from the **property wardstone**, eventually applying **fatal electrocution** beyond a certain threshold. They also have **complex tamper-resistance engineering**.
+- **Gate:** arousal / orgasm still gates witchery. Do not write that the collar fires without a charged charm. No new fuel.
+- Staffs and wands stay the school's battlefield default; her specialty is **charms, jewelry, collars, wardstones** — the jeweler / collar-smith of the school's pre-loaded-implements rule, not a new magic system. She does not lead the Occidens academies.
+
 ### The lightning berserker's full combat arc (locked — 2026-09-19)
 
 - **Missile interception:** she survives Ram's Horn/Sea Horn hits by **shooting incoming missiles out of the air with precision lightning** — extends her established fast/accurate long-range attacks; explains her persistence as a recurring threat and sharpens her asymmetry with Kyouka (this is what she does that Kyouka cannot).
@@ -87,4 +98,4 @@ Second figure, same discipline — the school's **default case**. **Personal nam
 
 ## Related
 
-- [[Platonic_Mages]] · [[Magic Systems]] §6 / §8 / §8.1 · [[Witches]] · [[Cross_System]] · [[Kyouka]] · [[Tullia]] · [[Amazons]] · [[Severiana]] · [[Occidens]] · [[Inari Haruka]] · [[Lucius Aurelian]]
+- [[Platonic_Mages]] · [[Magic Systems]] §6 / §8 / §8.1 · [[Witches]] · [[Cross_System]] · [[Kyouka]] · [[Tullia]] · [[Amazons]] · [[Severiana]] · [[Occidens]] · [[Vestia]] · [[Fabia]] · [[Inari Haruka]] · [[Lucius Aurelian]]

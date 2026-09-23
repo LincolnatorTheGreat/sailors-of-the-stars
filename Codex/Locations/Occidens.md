@@ -26,6 +26,7 @@ tags:
 - **[[Faustina Aurelian]]'s birth state** (locked — 2026-09-16). She is a high noble of Occidens; peace-treaty bride after Lucius's war; colludes with [[Tullia]] to destabilise [[Aurelia]] with coastal slave raids ([[Faustina Aurelian]]; [[Successor States]]).
 - **[[Lucius Aurelian|Lucius]]'s "pointless border war"** was fought **against Occidens** — the [[Naevius]] sent him hoping he would die; he returned the conquering general; peace included Faustina's marriage to [[Felix Aurelian]] ([[Lucius Aurelian]] § Border war; [[Successor States]]).
 - Home of the **fire witch** — glass-cannon war mage of the mage-academy slave ports: **[[Vestia]]** (personal name locked — 2026-09-19; office title stays the office, not a second person) ([[Platonic Mage-Witches]]; [[Successor States]] 2026-09-19).
+- Home of the **platonic enchantress** — slave-collar and wardstone craft: **[[Fabia]]** (personal name locked — 2026-09-22; from *faber*, the maker). Does not replace Vestia ([[Platonic Mage-Witches]]).
 - **Signature philosophical schools (one of two states that have them):** Occidens's mage academies — a mix of schools ([[Successor States]]; full school text lives here):
   - **Neoplatonist:** magic proves the Forms, and the incarnation is absurd.
   - **Pragmatic sorcery:** power justifies itself.
@@ -38,6 +39,7 @@ tags:
 - [[Faustina Aurelian]] — **born here**; peace-treaty bride after Lucius's war; consort-empress of [[Aurelia]] by marriage (list her there as consort).
 - [[Tullia]] — colludes with Faustina on coastal slave raids into Aurelia (locked on [[Successor States]] / [[Faustina Aurelian]] / [[Tullia]]). *Flag:* Tullia's character tag is `Faction/Kitsune_Empire`, not Occidens — activity lock is Occidens/Aurelia raids; do not silently retag.
 - [[Vestia]] — the fire witch; glass-cannon war mage of the mage-academy slave ports. Sheet tag already `Faction/Occidens`. Megumin-scale; AOE fire; centaur-slave graft from Tullia's stock; full-term expropriation. Office title "the fire witch — glass cannon" stays as the office.
+- [[Fabia]] — platonic enchantress; slave-collar and wardstone work. Fuses platonic enchantments with witchery; charms/jewelry battery mechanic loaded with *platonic* enchantment; magical shock collars for slaves (remote activation by witchery charm; geo-gated to property wardstone). Does not replace Vestia. Name locked — 2026-09-22.
 
 ## Hooks that touch Book I / II
 
@@ -53,4 +55,4 @@ tags:
 
 ## Related
 
-- [[Geography]] · [[Successor States]] · [[Local World]] · [[Aurelia]] · [[Severiana]] · [[Lizardmen]] · [[Platonic Mage-Witches]] · [[Faustina Aurelian]] · [[Vestia]] · [[Tullia]] · [[House Aurelian]]
+- [[Geography]] · [[Successor States]] · [[Local World]] · [[Aurelia]] · [[Severiana]] · [[Lizardmen]] · [[Platonic Mage-Witches]] · [[Faustina Aurelian]] · [[Vestia]] · [[Fabia]] · [[Tullia]] · [[House Aurelian]]

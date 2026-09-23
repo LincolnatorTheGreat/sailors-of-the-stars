@@ -74,6 +74,7 @@ Master index of all character notes. Obsidian wikilinks throughout.
 - [[Otrera]] — Primitivist Amazon queen consort (personal name locked — 2026-09-19); Kyouka's actual consort
 - [[Fulvia]] — Lightning berserker succubus (Severiana; locked — 2026-09-19)
 - [[Vestia]] — Fire witch (Occidens; locked — 2026-09-19)
+- [[Fabia]] — Platonic enchantress / slave-collar smith (Occidens; locked — 2026-09-22); does not replace Vestia
 - [[Hippodamia]] — Earth succubus (Tullia's daughter; locked — 2026-09-19)
 - [[Orithyia]] — Air Marshal; Scaevolanan wind/air platonic-mage succubus (locked — 2026-09-21)
 - [[Tsubaki]] — Catgirl first mate to Thalestris (locked — 2026-09-19)

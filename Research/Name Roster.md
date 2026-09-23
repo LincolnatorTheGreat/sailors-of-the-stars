@@ -75,6 +75,7 @@ Open personal names are **not** listed here. See [[Appendix A]] and [[TODO]].
 | Primitivist queen consort | Otrera (locked — 2026-09-19) | [[Otrera]] |
 | Lightning berserker succubus (Severiana) | Fulvia (locked — 2026-09-19) | [[Fulvia]] |
 | Fire witch (Occidens) | Vestia (locked — 2026-09-19) | [[Vestia]] |
+| Occidens platonic enchantress / slave-collar smith | Fabia (locked — 2026-09-22) | [[Fabia]] |
 | Earth succubus (Tullia's daughter) | Hippodamia (locked — 2026-09-19) | [[Hippodamia]] (stub: Earth succubus — Tullia's daughter) |
 | Catgirl first mate | Tsubaki (locked — 2026-09-19) | [[Tsubaki]] |
 | Crew lamia | Glyke (locked — 2026-09-19) | [[Glyke]] |

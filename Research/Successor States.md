@@ -46,6 +46,7 @@ Six imperial successors: **1 Aurelian + 2 cousin-claimant + 3 sister-marriage** 
 - Lucius's border war / Faustina peace-treaty bride / Book II fleeing slavers / coastal raids: see [[Occidens]] (and [[Faustina Aurelian]] · [[Lucius Aurelian]]).
 - Lightning berserker / fortress-witch: see [[Severiana]] · [[Platonic Mage-Witches]].
 - Fire witch / mage academies: see [[Occidens]] · [[Platonic Mage-Witches]].
+- Platonic enchantress / slave-collar smith ([[Fabia]]): see [[Occidens]] · [[Platonic Mage-Witches]].
 - Punitive-raid → [[Thalestris]] origin / shipping-mage academy: see [[Oriens]].
 - Mountain Kingdom friction / inland-sea: see [[Mediterranea]] · [[The Mountain Kingdom]].
 - Legalist school / Sulpicia / Orithyia: see [[Scaevolana]].

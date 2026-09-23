@@ -86,6 +86,7 @@ tags:
 - Primitivist queen consort — [[Otrera]]
 - Lightning berserker — [[Fulvia]]
 - Fire witch — [[Vestia]]
+- Occidens platonic enchantress / slave-collar smith — [[Fabia]] (locked — 2026-09-22)
 - Earth succubus — [[Hippodamia]]
 - Catgirl first mate — [[Tsubaki]]
 - Crew lamia — [[Glyke]]
@@ -102,6 +103,6 @@ tags:
 - Faustina's birth state — Occidens
 - Mountain Kingdom — Regnum Crucis, Jerusalem, Jericho, Capernaum, Galilee
 
-Named lasting grafts (Kyouka-limited ~twelve, order of magnitude): [[Kyouka]], [[Tullia]], [[Otrera]], [[Thalestris]], [[Fulvia]], [[Vestia]], [[Hippodamia]], [[Orithyia]], [[Hortensia]], [[Vipsania]], [[Sulpicia]], [[Hilaria]]. Faustina aspiring, not yet a member. Faustina's mother still unnamed.
+Named lasting grafts (Kyouka-limited ~twelve, order of magnitude): [[Kyouka]], [[Tullia]], [[Otrera]], [[Thalestris]], [[Fulvia]], [[Vestia]], [[Fabia]], [[Hippodamia]], [[Orithyia]], [[Hortensia]], [[Vipsania]], [[Sulpicia]], [[Hilaria]]. Faustina aspiring, not yet a member. Faustina's mother still unnamed. Fabia sits outside Tullia's "about twelve" with Fulvia / Vestia / Hortensia / Vipsania / Sulpicia / Hilaria — no census reconciliation.
 
 Related: [[Name Roster]] · [[TODO]] · [[World Bible]]
