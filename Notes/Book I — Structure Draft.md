@@ -67,7 +67,7 @@ Current [[Scene Index]] order contradicts the scene files' own placement notes.
 | [[01-16 Book I Forest — Sasha]], [[01-16 Book I Forest — Sasha]] | 14–15 (after the terror ladder) | The opening forest ambush |
 | [[01-20 Jack's Paladin Thread]] | 16 | Endgame material (water tower); not a Book I scene |
 
-**Consolidation candidates** (one scene split across several files): bolt = 01-12 + 01-13 + 01-14; forest = 01-18 + 01-19; mask-off = 01-22 + 01-25. **Not scenes** (rules or state notes): [[01-08 The Teaching Split]], [[01-23 The Courtesan]]. **Ch. 9 rename (Cycle 20):** [[01-09 The Palace Escape]] (was Ruth Refuses the Confiscation); blocking in [[The Palace Escape - Notes]].
+**Consolidation candidates** (one scene split across several files): bolt = 01-12 + 01-13 + 01-14; forest = 01-18 + 01-19; mask-off = 01-22 + 01-25. **Not scenes** (rules or state notes): [[01-08 The Teaching Split]], [[01-23 The Courtesan]]. **Ch. 9 rename (Cycle 20):** [[01-09 The Palace Escape]] (was Ruth Refuses the Confiscation; resurrected Ruth Refuses pair removed Cycle 21 densify); blocking in [[The Palace Escape - Notes]]. **Chs. 10–14 densify (Cycle 21):** Guard staging correction + Interrogation / Peace Offering / Assassin Leader / Road notes; miscarriage cause locked on [[Faustina Aurelian]]; Terror Ladder + Yields NLB/FFRE.
 
 ---
 

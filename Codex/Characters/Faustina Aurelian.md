@@ -19,7 +19,7 @@ startingPoint: Current Empress; witch; occasional lover of Kyouka after marriage
 goal: Life-extension from a sacrificed child (the nameless girl); drain Felix and take his graft; complete the installation as immortal god-empress of the Capital State (drain Felix, take his graft, become the succubus) — her coven is already founded (locked 2026-09-18). Bait the court into treating Constantine as treason via planted Scripture.
 expectedChange: Fails. Dies as fuel (square).
 created: 2026-09-12
-modified: 2026-09-17
+modified: 2026-09-22
 tags:
   - sailors-of-the-stars/Book/Endgame
   - sailors-of-the-stars/Book/I
@@ -120,8 +120,9 @@ Once the spymaster had **crushed Constantine, Lucius, and the sky-people**, she 
 - An **Imperial Nursemaid** drops one of the small Bibles; Faustina picks it up.
 - Tearful admission that she sympathises with Christians' **love of babies**; asks how letters were made so small; nursemaid tells her about the **press**; visible dawning realisation; calls for a carriage ("has a place to be"). Sets up the pamphlet-crate reveal.
 
-### Abortifacient lie (locked — 2026-09-16)
-- The claim that she **may be secretly poisoned with abortifacients by the spymaster** (explaining miscarriages) is a **lie**, told to make her more sympathetic. True cause of miscarriages still OPEN.
+### Abortifacient lie (locked — 2026-09-16; miscarriage cause locked Cycle 21 — 2026-09-22)
+- The claim that she **may be secretly poisoned with abortifacients by the spymaster** (explaining miscarriages) is a **lie**, told to make her more sympathetic.
+- **True cause of miscarriages (LOCKED — 2026-09-22):** her own **witchery fuel practice with [[Kyouka]]** — she has been deliberately engineering pregnancies and terminating them as a power source, with Kyouka as both supplier of the pregnancies and beneficiary of the ritual energy. Not narratively open; simply not yet revealed to the characters or the reader at the interrogation. See [[The Interrogation - Notes]].
 - **Told in the interrogation (Movement One), not at the Bible drop.**
 
 ### Mask-off detail (locked — 2026-09-16)

@@ -3,7 +3,7 @@ type: research
 title: Fission Fragment Reactors
 researchType: worldbuilding
 created: 2026-09-17
-modified: 2026-09-17
+modified: 2026-09-22
 tags:
   - sailors-of-the-stars/Canon/Locked
 ---
@@ -49,6 +49,18 @@ For pure electrical generation (see each reactor's dual-use note below), the noz
 - **The moderator-as-radiator solution (locked — 2026-09-17):** the carbon-macron dust flows through a moderator blanket around/near the fissile core, picking up its heat load **directly and volumetrically** as a physical consequence of doing its moderating job — then flows straight back out as the **dusty-plasma radiator** stream. This eliminates the heat-exchanger interface that is normally the central engineering problem for dusty/liquid-droplet radiator concepts (how to get heat *into* the radiating medium in the first place): here, the dust's heat generation and its radiating role are the same physical process, with no intermediate transfer step at all.
 - **Dual use:** when not firing the fission-fragment stream as direct thrust, the same reactor is used as an **extremely power-dense electrical generator**, powering Yume-tan's primary centrifugal tether-rocket drive.
 - **Output:** triple-digit GW. Visually: a glowing, sparkly halo of plasma ribbons (the radiator stream itself).
+
+
+## Fuel sublimation — geometry + dusty-plasma radiation (locked — 2026-09-22)
+
+The concern that fission fuel dust particles could absorb enough energy from the fission fragments born inside them to sublimate is substantially addressed by two mechanisms working in combination.
+
+1. **Geometry mitigation (the primary mechanism):** at nanometer-scale thin films or dust particles, the mean free path of fission fragments is larger than the particle itself — most fragments escape the particle before stopping, depositing the majority of their energy into the propellant stream rather than back into the fuel. The fuel is geometrically near-transparent to its own fission products; self-heating is dramatically reduced before radiative cooling even enters the picture.
+2. **Dusty plasma blackbody radiation (the secondary mechanism):** the particles that do get heated have an enormous surface-area-to-volume ratio, and a dusty plasma behaves as a near-blackbody radiator — Stefan-Boltzmann scaling goes as T⁴, so even at high temperatures the radiative cooling rate is substantial. The same property that makes dusty plasmas excellent thermal radiators in astrophysics applies directly here.
+
+The combination of most fragment energy escaping geometrically and the remainder being shed by efficient blackbody radiation makes sublimation a tractable engineering challenge rather than a prohibitive one. This is consistent with real FFRE proposals (Chapline, Forward, and others) which rely on exactly this geometry-plus-radiation combination.
+
+Teaching path: Constantine explains FFRE escalation to Lucius in [[01-60 That Night — the Yields]] / [[That Night — the Yields - Notes]] after the NLB lesson opened at the end of [[01-59 The Terror Ladder]].
 
 ## Notes (not locked)
 

@@ -63,11 +63,11 @@ Unchanged from the locked chapter list (Structure Draft §22), plus one proposed
 7. Ruth's morning (title: was "Ruth's Night" — renamed 2026-09-17): retrieval foiled — she goes to take the book at the lesson-hour and finds his room empty; he took it to the lesson. She hears the lesson collapse from outside; the tutor flees past her; Constantine emerges, haunted, asking why, and she answers: foolishly brave, but brave nonetheless [Ruth]
 8. "Well, I have." The tutor bolts [Constantine]
 9. **The Palace Escape** — the assassination attempt → the escape; the dead-drop; Imperial Nursemaids explained (Shattering history on the road) [Constantine] ✱01-09 (title locked Cycle 20 — 2026-09-22; was "Ruth Refuses the Confiscation")
-10. **The Guard, the Closet, the Bedsheets** — unnamed Praetorian finds trapped assassins + bedsheets; reports to [[Naevius]]; bury-it / runaway-prince spin; guard dead next watch [Guard] ✱01-10 (blocking Cycle 21 — 2026-09-22: [[The Guard, the Closet, the Bedsheets - Notes]])
-11. The interrogation; the abortifacient lie [Maid]
-12. The door → the Peace Offering (with the Performance nested inside) → the courtesan arrives [Felix] ✱01-02 ✱01-05
-13. Interlude: the assassin leader tracking [Leader]
-14. The road [Constantine]
+10. **The Guard, the Closet, the Bedsheets** — unnamed Praetorian slits bribed door-guards at post (staging), finds trapped assassins + bedsheets; reports to [[Naevius]]; bury-it / runaway-prince; bribe unspoken; guard dead next watch [Guard] ✱01-10 (densify Cycle 21 — 2026-09-22: [[The Guard, the Closet, the Bedsheets - Notes]])
+11. **The Interrogation** — maid (Ladies of Our Martyr) closes absurd hypothesis; Latin-not-Greek verified from memory; abortifacient lie; screams → Felix [Maid] ✱01-11 (densify Cycle 21: [[The Interrogation - Notes]])
+12. **The Peace Offering** — corridor scream (locked WHY NOW WHY HIM); present = failed Felix-death plan; flashback reward night → courtesan as slave; Kyouka arrives [Felix] ✱01-12 (densify Cycle 21: [[The Peace Offering - Notes]]; Performance nested)
+13. **Interlude: The Assassin Leader** — unnamed leader tracks on the road; eyepatch caution; forest ahead; no caravan (ch. 15) [Leader] ✱01-13 (densify Cycle 21: [[Interlude — The Assassin Leader - Notes]])
+14. **The Road** — Ruth tells Imperial Nursemaids / Ladies of Our Martyr + Shattering history [Constantine] ✱01-14 (densify Cycle 21: [[The Road - Notes]])
 15. Interlude: the chess humiliation → the caravan report [Spymaster]
 16. The forest [Constantine] ✱01-18 ✱01-19
 17. Taillights: Ruth's pulse [Constantine]

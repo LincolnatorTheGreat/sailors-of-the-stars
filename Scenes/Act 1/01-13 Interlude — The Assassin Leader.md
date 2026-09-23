@@ -6,21 +6,14 @@ act: 1
 chapter: 13
 status: idea
 pov: ""
-synopsis: "Interlude: the assassin leader tracking."
+synopsis: "Assassin leader (unnamed) tracks prince + servant on the road; eyepatch caution oblique; forest ahead. No caravan report (ch. 15)."
 location: ""
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/Interlude — The Assassin Leader - Notes.md
 created: 2026-09-17
-modified: 2026-09-17
+modified: 2026-09-22
 sourceNote: "[[Book I Outline]]"
 ---
 > [!NOTE] Scene notes — [[Interlude — The Assassin Leader - Notes]]
-> [!NOTE] POV (Batch 10 — 2026-09-17)
-> The assassin leader. Unnamed; do not invent a name.
-
-
-> [!NOTE] Beat notes — from [[Book I Outline]] (locked structure — 2026-09-16), chapter 13
-> Locked canon, not prose. Draft the scene below the rule.
-
-Interlude: the assassin leader tracking.
+> Blocking and beats live in the notes file; this page is the manuscript. POV: assassin leader (unnamed; do not invent a name). Ch. 15 caravan report not included here.
 
 ## Draft

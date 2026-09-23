@@ -6,19 +6,17 @@ act: 1
 chapter: 60
 status: idea
 pov: "[[Lucius Aurelian]]"
-synopsis: "That night: the yields, Jack's ground effects, Brünnhild, the PAL; the broken laugh; the next morning."
+synopsis: "Later that night: yields; NLB fridge-horror (Lucius already flew Brünnhild); fused-silica/diamond composite; FFRE escalation; Jack ground effects; broken laugh."
 location: ""
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/That Night — the Yields - Notes.md
 created: 2026-09-17
-modified: 2026-09-17
+modified: 2026-09-22
 sourceNote: "[[Book I Outline]]"
 ---
 > [!NOTE] Scene notes — [[That Night — the Yields - Notes]]
+> Blocking and beats live in the notes file (Cycle 21 densify: NLB / fridge-horror / FFRE); yields/Jack locks also summarized there. This page is the manuscript.
 
-
-> [!NOTE] Beat notes — from [[Book I Outline]] (locked structure — 2026-09-16), chapter 60
-> Locked canon, not prose. Draft the scene below the rule.
-
-That night: the yields, Jack's ground effects, Brünnhild, the PAL; the broken laugh; the next morning.
+> [!NOTE] Continuity — from [[The Terror Ladder - Notes]]
+> Continues the propulsion lesson Marcus opened for Constantine after Lucius fled. Constantine teaches returning Lucius.
 
 ## Draft

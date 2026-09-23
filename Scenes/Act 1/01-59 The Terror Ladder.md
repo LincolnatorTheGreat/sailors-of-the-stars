@@ -6,7 +6,7 @@ act: 1
 chapter: 59
 status: idea
 pov: "[[Lucius Aurelian]]"
-synopsis: Supersedes the shorter Bravo-only note.
+synopsis: "Constantine's chemistry/Tsiolkovsky derivation corners Marcus with Lucius's KKV; Bravo cinema; arsenal; Lucius flees; Constantine opens NLB AR lesson (continues ch. 60)."
 characters:
   - "[[Lucius Aurelian]]"
   - "[[Marcus Hale]]"
@@ -15,11 +15,12 @@ characters:
 location: ""
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Terror Ladder - Notes.md
 created: 2026-09-12
-modified: 2026-09-16
+modified: 2026-09-22
 sourceNote: "[[Lucius Aurelian]]"
 wordcount: 867
 ---
 > [!NOTE] Scene notes — [[The Terror Ladder - Notes]]
+> Cycle 21 densify: chemistry/Tsiolkovsky pre-cinema beat + post-flee NLB AR open live in notes; do not contradict locks below. Later-that-night NLB/FFRE → [[That Night — the Yields - Notes]].
 > [!NOTE] POV (Batch 10 — 2026-09-17)
 > Shifts to [[Constantine Aurelian]] for his deduction about the plate and pistons.
 

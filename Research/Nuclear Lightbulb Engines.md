@@ -3,7 +3,7 @@ type: research
 title: Nuclear Lightbulb Engines
 researchType: worldbuilding
 created: 2026-09-17
-modified: 2026-09-17
+modified: 2026-09-22
 tags:
   - sailors-of-the-stars/Canon/Locked
 ---
@@ -27,6 +27,11 @@ Closed-cycle gas-core design: fissile material is contained as gas/plasma inside
 5. **Plasma / microwave heating stage:** once ionised, the flow couples to a **microwave heater** (same physical principle as electron-cyclotron-resonance heating in real fusion plasma research) for further heating with no wall-contact temperature limit at all.
 6. **Power source for the microwave stage:** **photovoltaics built into the outer wall of the lightbulb chamber**, harvesting the bulb's own radiant output. A closed internal power loop — no separate power source needed for the second heating stage.
 7. **Exhaust:** a **magnetic nozzle** — a physical throat would erode/vaporise at these plasma temperatures, so the magnetic field itself shapes and expands the exhaust (same basic principle as VASIMR's magnetic nozzle).
+
+
+## Enabling bulb material — fused silica + single-crystal diamond (locked — 2026-09-22)
+
+Bulbs are made of **composite layers of actively cooled fused silica and single-crystal diamond**. The diamond layer provides exceptional thermal conductivity for better cooling. This composite is the enabling technology beyond pure fused silica alone — what makes the closed-cycle lightbulb wall survivable at the operating regime Constantine describes to Lucius (continuous fission plasma ~50,000K contained by composite glass). Belongs in Constantine's explanation in [[01-60 That Night — the Yields]] / [[That Night — the Yields - Notes]]; opened at the end of [[01-59 The Terror Ladder]].
 
 ## Notes (not locked)
 
