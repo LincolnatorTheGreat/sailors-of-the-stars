@@ -67,4 +67,4 @@ Cycle 22 beat 4 (clean master-game after the joke, then loses) and Cycle 22's st
 
 #### Handoff
 
-Ch. 16 — the forest, Constantine's POV.
+Ch. 16 — the forest / Taillights / Ruth's pulse, Constantine's POV ([[Book I Forest — Sasha - Notes]]; Cycle 24). Ch.16 is the **second** sword-catch as lived; this chapter's caravan report remains confused-report-first; clear first catch stays ch.22.

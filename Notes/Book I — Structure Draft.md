@@ -64,10 +64,10 @@ Current [[Scene Index]] order contradicts the scene files' own placement notes.
 | [[01-02 The Spymaster's Validation]] | 4 | Inside the opening tutor sequence (right after tutor one) |
 | [[01-29 Two Catches Only]], [[01-29 Two Catches Only]] | 6–7 | After the bolt and the Later Sitting |
 | [[01-34 Metrology Before Machines]] | 8 (before the bolt) | Bolt is week one or two; metrology comes later |
-| [[01-16 Book I Forest — Sasha]], [[01-16 Book I Forest — Sasha]] | 14–15 (after the terror ladder) | The opening forest ambush |
+| [[01-16 Book I Forest — Sasha]] | 14–15 (after the terror ladder) — **corrected:** Movement One forest (Incident Two); Cycle 24 notes | Forest→Taillights/Ruth pulse |
 | [[01-20 Jack's Paladin Thread]] | 16 | Endgame material (water tower); not a Book I scene |
 
-**Consolidation candidates** (one scene split across several files): bolt = 01-12 + 01-13 + 01-14; forest = 01-18 + 01-19; mask-off = 01-22 + 01-25. **Not scenes** (rules or state notes): [[01-08 The Teaching Split]], [[01-23 The Courtesan]]. **Ch. 9 rename (Cycle 20):** [[01-09 The Palace Escape]] (was Ruth Refuses the Confiscation; resurrected Ruth Refuses pair removed Cycle 21 densify); blocking in [[The Palace Escape - Notes]]. **Chs. 10–14 densify (Cycle 21):** Guard staging correction + Interrogation / Peace Offering / Assassin Leader / Road notes; miscarriage cause locked on [[Faustina Aurelian]]; Terror Ladder + Yields NLB/FFRE.
+**Consolidation candidates** (one scene split across several files): bolt = 01-12 + 01-13 + 01-14; ~~forest = 01-18 + 01-19~~ **Cycle 24:** forest/Taillights = [[01-16 Book I Forest — Sasha]] / [[Book I Forest — Sasha - Notes]]; mask-off = 01-22 + 01-25. **Not scenes** (rules or state notes): [[01-08 The Teaching Split]], [[01-23 The Courtesan]]. **Ch. 9 rename (Cycle 20):** [[01-09 The Palace Escape]] (was Ruth Refuses the Confiscation; resurrected Ruth Refuses pair removed Cycle 21 densify); blocking in [[The Palace Escape - Notes]]. **Chs. 10–14 densify (Cycle 21):** Guard staging correction + Interrogation / Peace Offering / Assassin Leader / Road notes; miscarriage cause locked on [[Faustina Aurelian]]; Terror Ladder + Yields NLB/FFRE. **Ch. 16 densify (Cycle 24):** Forest Sasha notes — Incident Two through Ruth pulse; VR flashback not in ch.16.
 
 ---
 
@@ -89,8 +89,8 @@ Days to weeks. Tight, fast, the book's hook.
 8. **NEW** Palace night: cart, whistle, bedsheets, the wall, dead-drop, Imperial Nursemaids (Shattering on the road). → [[01-09 The Palace Escape]] / [[The Palace Escape - Notes]]
 9. Felix outside Faustina's door. → [[01-12 The Peace Offering]]. PROPOSED single Felix chapter with a nested memory chain: door (present) → the berating and the reward ([[01-12 The Peace Offering]]) → her rage and the offer (years ago) → back to the door → the courtesan arrives, unnamed → private grief over the miscarriage.
 10. *(No colonist-POV chapter here — decision A, 2026-09-16. Capital-side scenes without Constantine, like the spymaster report and the Peace Offering, still count as "his side" of the story.)*
-11. **NEW** Forest — **first chapter with any colonist POV (PROPOSED).** Jack's second blade-catch carries the flashback to his first one (failed first contact). The same image triggers the assassin leader's Kyouka memory: botany walk, search-party confusion, guns, Jack's second blade-catch, Sasha and Vespera, the eyepatch hesitation, Valkyries. → [[01-16 Book I Forest — Sasha]] + [[01-16 Book I Forest — Sasha]]
-12. **NEW** Taillights: Ruth's pulse, the defibrillator.
+11. **NEW** Forest — **Constantine POV (locked).** Incident Two: botany-walk away team + search-party confusion, guns, Jack's second blade-catch (no in-scene flashback to first catch — that is ch.22), Sasha and Vespera, eyepatch PTSD hesitation, Valkyries / Taillights, Ruth's pulse and defibrillation. → [[01-16 Book I Forest — Sasha]] / [[Book I Forest — Sasha - Notes]] (Cycle 24; Taillights consolidated)
+12. ~~**NEW** Taillights: Ruth's pulse, the defibrillator.~~ **Struck — Cycle 24:** pulse/defib live in ch.16 notes; outline ch.17 = Heaven wake / colonists flashback start.
 13. **NEW** Ascent: AR glasses, [[Daisy]], Mach 3, 3–4 G.
 14. **NEW** Ruth's Heaven.
 15. Rebecca's offer. → [[01-23 Ruth's Fertility Offer]]
@@ -253,7 +253,7 @@ The thesis-bearing body. Locked rule: interleave, never stack classrooms. PROPOS
 Consequences (PROPOSED unless noted):
 - The failed first contacts ([[TODO]] §2.2) only need to be developed to the depth the flashbacks use. They still have to explain why the VTOL is hidden and why the team is on foot.
 - **Jack's first blade-catch** must land in reading order before or at the second. Proposal: flash back to it *inside* the forest catch, from Jack's POV. The assassin leader's Kyouka memory fires on the same image, so one moment carries two flashbacks, one per side.
-- The locked Sasha VR-arena flashback ([[01-16 Book I Forest — Sasha]]) is the arrival-news carrier. It goes in or right after the forest.
+- ~~The locked Sasha VR-arena flashback ([[01-16 Book I Forest — Sasha]]) is the arrival-news carrier. It goes in or right after the forest.~~ **Struck — Cycle 24:** Marcus/Sasha VR gladiator beat belongs in ch.22 ([[01-22 Marcus's Story]]), not ch.16.
 - The ascent and Daisy (slot 13) become the reader's first sustained look at colonial tech, through Constantine's eyes.
 - The [[Helen Optimism Cracks Beat]], if timed before the rescue, becomes a flashback too. The alternative is moving it to the manor.
 - Risk: the SF genre promise waits until the forest, so Movement One has to hook on court intrigue alone.
@@ -946,8 +946,8 @@ Lincoln confirmed "the other suppositions." Recorded as confirmed:
 13. Interlude: the assassin leader tracking [Leader]
 14. The road [Constantine]
 15. **Interlude: The Chess Humiliation** — chess humiliation → the caravan report [Spymaster] ✱01-15 / [[Interlude — The Chess Humiliation - Notes]] **(LOCKED Cycle 22 — 2026-09-23)**
-16. The forest [Constantine] (✱01-18/01-19 to be merged and re-POV'd)
-17. Taillights: pulse, defibrillator [Constantine]
+16. **Book I Forest — Sasha** through Taillights / Ruth's pulse (Incident Two) [Constantine] ✱01-16 ([[Book I Forest — Sasha - Notes]]; Cycle 24 — Taillights consolidated)
+17. Heaven — Ruth wakes; colonists' POV flashback begins [Ruth] ✱01-20 (Cycle 24 supersedes "17. Taillights: pulse")
 18. The ascent: glasses, Daisy, Mach 3 [Constantine]
 19. Court side [Spymaster] **(content LOCKED 2026-09-16)**
     - He has the assassin leader, **a man he trusted**, liquidated.

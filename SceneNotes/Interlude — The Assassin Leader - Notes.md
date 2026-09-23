@@ -32,4 +32,4 @@ Chs. 13 and 15 can be combined into one interleaved court chapter if Movement On
 
 #### Handoff
 
-Ch. 14 — the road, Constantine's POV, Ruth tells the Shattering history.
+Ch. 14 — the road, Constantine's POV, Ruth tells the Shattering history. (PTSD sword-catch trigger lands as lived in ch.16 — [[Book I Forest — Sasha - Notes]]; Cycle 24. Do not move the caravan report into this chapter.)

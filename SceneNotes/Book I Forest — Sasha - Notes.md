@@ -1,4 +1,62 @@
 ### Scene file — [[01-16 Book I Forest — Sasha]]
 
-> [!NOTE] Scene notes for [[01-16 Book I Forest — Sasha]]. Full blocking lives in the scene file above; these notes hold extra reference material.
+> [!NOTE] Scene notes for [[01-16 Book I Forest — Sasha]]. Blocking and beats live here; the scene file is the manuscript. **Cycle 24 (2026-09-23):** full blocking for forest collision through [[Taillights]] / Ruth's pulse. Former outline ch. 17 ("Taillights: Ruth's pulse") and [[01-17 Taillights — Ruth's Pulse]] consolidate into these notes — do not leave a contradictory second pulse chapter.
 
+### Scene blocking (2026-09-23 — Cycle 24)
+
+**POV (locked — 2026-09-23):** [[Constantine Aurelian]].
+
+**Setting (locked — 2026-09-23):** dense forest → moving vehicle ([[Taillights]]).
+
+**Timeframe (locked — 2026-09-23):** road pursuit convergence.
+
+**Incident Two (locked — 2026-09-23):** this is **Incident Two** — the forest search-party ambush / throat wound / field surgery. Do **not** collapse with the palace closet night (**Incident One** — cart, bedsheets, dead-drop; wit, no blood). See [[Book I Contact]] § Incident one / Incident two; [[Naevius]] § Two attempts on Constantine.
+
+**Spine:** the spymaster's search party and the away team (on a botanical sample run) collide in the forest. Confusion drives the two groups together before either side knows what they are dealing with. The away team wins through combined capability, extracts Constantine and [[Ruth the Maid|Ruth]], and the chapter ends in [[Taillights]] with Ruth dying in the back.
+
+#### The Sasha/Vespera side (locked — 2026-09-11)
+
+[[Sasha Veld]] holds one side of the engagement ring with the zweihander. [[Vespera]] paints arrow trajectories in her AR overlay. This is not precognition — it is an expert human operating on machine-assisted information, who has practiced this exact scenario for hours in VR against real subscriber archers shooting at her on stream. Her Martian anti-atrophy dose was calibrated for ordinary activity; her obsessive training outran the dose; she was too poor to get it checked until streaming revenue paid for a real doctor; it was corrected before the mission. **This backstory is context for the writer, not to be dramatized here.**
+
+#### Jack's sword-catch, second beat (locked — 2026-09-16)
+
+Out of ammunition, [[Jack Harlan]]'s cybernetic hand catches a blade. This is the **second** instance of the motif. The first was the failed first-contact de-escalation before guns. The reader already heard this described as confused second-hand intelligence in ch. 15 (the caravan report: cross tattoo, metal arm catching a sword — [[Interlude — The Chess Humiliation - Notes]]). They will see the first instance clearly in ch. 22 (colonists' POV flashback — [[01-22 Marcus's Story]] / [[Marcus's Story - Notes]]). The ordering — confused report first, clear view second — is deliberate and locked. **Do not reorder.**
+
+#### The assassin leader's PTSD trigger (locked — 2026-09-13)
+
+Grizzled, eyepatch, scars radiating from under it — the same man the spymaster ([[Naevius]]) promoted rather than liquidated after [[Kyouka]]'s threat. Jack's cybernetic hand catching a sword triggers the PTSD from the order to dispose of the pregnant courtesan (Kyouka): she caught his blade, bent it, tore his eye out, kept it as a keepsake rather than destroying it, and laughed with an inhuman gekkering. The eye survives intact — this is what makes it usable as a weapon against him later. He orders stop and regroup. He composes himself. He is angry at his own weakness. He orders the attack again. The hesitation is long enough.
+
+#### Taillights extraction (locked — 2026-09-11 / Cycle 24)
+
+[[Taillights]] crashes through the canopy to *Ride of the Valkyries* — [[Richter]] could not help himself. Taillights donuts the engagement ring, runs over most of the surrounding assassins, doors pop. The team, Ruth, and Constantine pile in. [[Helen Reed|Helen]] and Jack immediately begin working on Ruth.
+
+#### The chase (locked)
+
+The assassin leader: *"AFTER THEM, YOU FOOLS!"* Richter keeps playing and circling as a distracting target, spooking the horses. [[Marcus Hale]] takes Jack's rifle and spare ammunition and shoots at chasing horsemen from the vehicle. Horses beat the truck in dense trees. On the road, Taillights opens the throttle and leaves them behind entirely.
+
+#### Ruth's pulse (locked — 2026-09-11)
+
+Constantine's lifelong comfort habit — he lets Ruth hold his hand and feel her heartbeat. In the truck he holds her hand. They were too busy managing the neck wound to put an EKG on her yet (MARCH: hemorrhage and airway first). His sobbing *Her heart stopped!* is the alert that they need the defibrillator right now. He feels the heartbeat stop and restart several times through his hand until she is stable enough for ascent.
+
+#### The defibrillation (locked — 2026-09-16)
+
+Controlled pulses of electricity into a stopped heart show no visible arc — Constantine does not recognize it as lightning until someone explains it later. He has no category for this; in his world a stopped heart is where hope ends. Let him grieve prematurely for one beat, then the jolt. He was not given a heroic moment. He was terrified, holding a hand that stopped and started, in the back of a vehicle he doesn't understand, while strangers pulled his mother-figure back from death. This is his private courtyard bolt: possibility rewritten through the person he loves, not a stranger's parlor trick.
+
+#### VR training flashback — NOT in this chapter (locked — Cycle 24)
+
+The beat of Marcus jumping into Sasha's VR to find her fighting gladiators belongs in ch. 22 ([[01-22 Marcus's Story]] / colonists' POV flashback on [[Astrassil]]), not here. Ch. 16 runs straight through from the forest collision to Ruth's pulse stabilizing with **no flashback interruption**.
+
+#### Open flags
+
+- Exact dialogue in the truck beyond the locked lines above — do not specify.
+- Whether Constantine speaks during the defibrillation — not specified.
+
+#### Handoff
+
+Ch. 17 — Ruth wakes in Heaven; colonists' POV flashback begins. See [[01-20 Heaven]] / [[Heaven - Notes]]; flashback clear view of first blade-catch and related arrival material in ch. 22 ([[01-22 Marcus's Story]]).
+
+#### Consolidation (Cycle 24 — 2026-09-23)
+
+- Outline formerly split "16. The forest" and "17. Taillights: Ruth's pulse." **Superseded:** forest collision through Ruth pulse stabilizing lives in **this** chapter's notes.
+- [[01-17 Taillights — Ruth's Pulse]] and [[Taillights — Ruth's Pulse - Notes]] point here; do not draft a second pulse chapter.
+- Scene Index / Locked Scene Timeline pointers that still cite ✱01-18 / ✱01-19 as the forest files are stale (those filenames are Ascent / Court liquidated, or archived Vespera merge); live forest scene is [[01-16 Book I Forest — Sasha]].

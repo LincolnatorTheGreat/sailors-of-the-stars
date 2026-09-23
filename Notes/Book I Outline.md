@@ -69,13 +69,13 @@ Unchanged from the locked chapter list (Structure Draft §22), plus one proposed
 13. **Interlude: The Assassin Leader** — unnamed leader tracks on the road; eyepatch caution; forest ahead; no caravan (ch. 15) [Leader] ✱01-13 (densify Cycle 21: [[Interlude — The Assassin Leader - Notes]])
 14. **The Road** — Ruth tells Imperial Nursemaids / Ladies of Our Martyr + Shattering history [Constantine] ✱01-14 (densify Cycle 21: [[The Road - Notes]])
 15. **Interlude: The Chess Humiliation** — Felix king-queen-swap troll; spymaster alone with board; caravan report (metal arm / cross tattoo — Jack) as confused second-hand intel; word to assassin leader; before forest [Spymaster] ✱01-15 (densify Cycle 22 — 2026-09-23: [[Interlude — The Chess Humiliation - Notes]])
-16. The forest [Constantine] ✱01-18 ✱01-19
-17. Taillights: Ruth's pulse [Constantine]
-18. The ascent; Daisy; the plate on stilts (drive clue 1) [Constantine]
-19. Court: the leader liquidated; "fool"; the killer who never fails [Spymaster]
-20. Heaven [Ruth]
+16. **Book I Forest — Sasha** through [[Taillights]] / Ruth's pulse (Incident Two — do not collapse with palace closet) [Constantine] ✱01-16 ([[Book I Forest — Sasha - Notes]]; [[01-17 Taillights — Ruth's Pulse]] consolidated into these notes — Cycle 24)
+17. Heaven — Ruth wakes; colonists' POV flashback begins [Ruth] ✱01-20 ([[Heaven - Notes]]; Cycle 24 supersedes former "17. Taillights: Ruth's pulse" — pulse lives in ch. 16)
+18. The ascent; Daisy; the plate on stilts (drive clue 1) [Constantine] ✱01-18 — *Cycle 24 ordering note:* physical ascent bridges ch. 16 pulse → orbit / Heaven wake (ch. 17); list slot retained; do not invent a new title
+19. Court: the leader liquidated; "fool"; the killer who never fails [Spymaster] ✱01-19
+20. ~~Heaven~~ **Struck — Cycle 24:** Heaven wake is ch. 17; this slot retired (see ch. 17)
 21. ⇄ **Helen explains the defibrillator.** Constantine connects it to the lightning spell privately. This must come before the bolt; orbit is the natural place. [Constantine]
-22. Marcus's story (the VR colosseum; the caravan) → the ship question [Constantine / away-team interludes]
+22. Marcus's story (the VR colosseum; the caravan) → the ship question [Constantine / away-team interludes] ✱01-22 — VR gladiator / arrival flashback belongs **here**, not ch. 16 (Cycle 24)
 23. Rebecca's offer → on to the manor ✱01-06 [Ruth] (POV locked 2026-09-16)
 
 *⇄ Merge option:* chapters 13 and 15 can be one interleaved court chapter if Movement One runs long.
