@@ -816,7 +816,7 @@ Lincoln confirmed "the other suppositions." Recorded as confirmed:
 
 **Interludes** break it up:
 - **The assassin leader tracking him.**
-- **The chess scene.** The spymaster is **trolled at chess by Felix**, leaves angrily, and receives, through his spy network, **the report of the first bad first contact**:
+- **The chess scene (Cycle 22 densify — 2026-09-23; full blocking [[Interlude — The Chess Humiliation - Notes]]).** The spymaster ([[Naevius]]) is **trolled at chess by Felix** (king-queen swap opening); **Felix leaves** with ease; the spymaster remains alone with the board, then receives, through his spy network, **the report of the first bad first contact**:
   - A slave caravan on the road met by **some Christians**.
   - One man had a **cross tattoo** on one arm, and his other arm was **made of metal and caught a sword**.
   - "For some strange reason" they were **not the slavering, John-Brown-style abolitionists most Christians are**, and they **left peacefully**.
@@ -945,7 +945,7 @@ Lincoln confirmed "the other suppositions." Recorded as confirmed:
 12. The door; the Peace Offering flashback; the courtesan arrives [Felix] ✱01-02 (+✱01-05 nested)
 13. Interlude: the assassin leader tracking [Leader]
 14. The road [Constantine]
-15. Interlude: chess humiliation → the caravan report [Spymaster]
+15. **Interlude: The Chess Humiliation** — chess humiliation → the caravan report [Spymaster] ✱01-15 / [[Interlude — The Chess Humiliation - Notes]] **(LOCKED Cycle 22 — 2026-09-23)**
 16. The forest [Constantine] (✱01-18/01-19 to be merged and re-POV'd)
 17. Taillights: pulse, defibrillator [Constantine]
 18. The ascent: glasses, Daisy, Mach 3 [Constantine]

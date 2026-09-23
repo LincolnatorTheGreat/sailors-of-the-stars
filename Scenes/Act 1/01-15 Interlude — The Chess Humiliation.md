@@ -6,19 +6,14 @@ act: 1
 chapter: 15
 status: idea
 pov: "[[Naevius]]"
-synopsis: "Interlude: the chess humiliation; the caravan report."
+synopsis: "Interlude: chess humiliation (Felix king-queen swap); caravan report as confused second-hand intel; word to assassin leader."
 location: ""
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/Interlude — The Chess Humiliation - Notes.md
 created: 2026-09-17
-modified: 2026-09-17
+modified: 2026-09-23
 sourceNote: "[[Book I Outline]]"
 ---
 > [!NOTE] Scene notes — [[Interlude — The Chess Humiliation - Notes]]
-
-
-> [!NOTE] Beat notes — from [[Book I Outline]] (locked structure — 2026-09-16), chapter 15
-> Locked canon, not prose. Draft the scene below the rule.
-
-Interlude: the chess humiliation; the caravan report.
+> Blocking and beats live in the notes file; this page is the manuscript. POV: [[Naevius]]. Confused caravan report before ch. 22 first-hand blade-catch (Jack).
 
 ## Draft

@@ -10,7 +10,7 @@
 
 **Timeframe (locked — 2026-09-22):** after the palace escape (ch. 9 / [[01-09 The Palace Escape]]), before the forest ambush (ch. 16).
 
-**Important:** the caravan report does not appear in this chapter; it belongs in ch. 15. Do not include it here.
+**Important:** the caravan report does not appear in this chapter; it belongs in ch. 15 ([[Interlude — The Chess Humiliation - Notes]]). Do not include it here. Word from the spymaster about something odd on the road arrives from that chapter — do not move the caravan report into ch. 13.
 
 #### Character context for the writer (not to be dramatized directly)
 

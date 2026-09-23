@@ -90,7 +90,7 @@ Source: [[Book I — Structure Draft]] §8 / §20.
 - Spymaster refuses surrender and orders the **gates barred** so no one can leave — that is what makes Felix **denounce him**.
 - **Second motive:** the spymaster announced the gate-barring **as an edict in Felix's name**. The city's people would have torn Felix apart for it. Denouncement is courage and survival at once.
 - **Peace Offering placement:** right after Constantine's escape; flashback while Felix hesitates at Faustina's screaming door; ends when the courtesan arrives. Scene: [[01-12 The Peace Offering]].
-- **Chess interlude (Movement One):** the spymaster is trolled at chess by Felix, leaves angrily, and receives the first-contact caravan report (metal arm catching a sword). See [[Book I Contact#Movement One POV structure (locked — 2026-09-16)|Book I Contact § Movement One POV]].
+- **Chess interlude (Movement One; Cycle 22 — 2026-09-23):** [[Naevius]] is trolled at chess by Felix (king-queen swap); Felix leaves with ease; the spymaster remains alone with the board, then receives the first-contact caravan report (metal arm / cross tattoo — Jack catching a sword) as confused second-hand intel. Full blocking: [[Interlude — The Chess Humiliation - Notes]]. See [[Book I Contact#Movement One POV structure (locked — 2026-09-16)|Book I Contact § Movement One POV]].
 
 ## The courtesan (locked — 2026-09-11)
 

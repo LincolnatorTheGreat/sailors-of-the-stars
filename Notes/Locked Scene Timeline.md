@@ -40,6 +40,7 @@ Sequence `#` = corrected index; `file` = filename (`01-NN Title.md`); `lock` = l
 | 3.3 | `01-12 The Peace Offering` | `The Peace Offering - Notes` (Cycle 21 densify) | After interrogation; WHY NOW scream; flashback reward night |
 | 3.35 | `01-13 Interlude — The Assassin Leader` | `Interlude — The Assassin Leader - Notes` (Cycle 21 densify) | Tracking interlude; no ch. 15 caravan |
 | 3.4 | `01-14 The Road` | `The Road - Notes` (Cycle 21 densify) | Nursemaids / Shattering from Ruth |
+| 3.45 | `01-15 Interlude — The Chess Humiliation` | `Interlude — The Chess Humiliation - Notes` (Cycle 22) | Chess humiliation; caravan report (confused/second-hand); before forest; Jack blade-catch clear view = ch. 22 |
 | 3.5 | `01-02 The Peace Offering` | `Faustina Aurelian#Long game` / `Felix Aurelian#Want and Wound` — **before forest**; sequence 1 (plugin derivation); flashback | Note: the corrected index puts Peace Offering AFTER palace escape and BEFORE forest; the file number (`01-02`) = stable identity, NOT sequence |
 | 3.6 | `01-18 Book I Forest — Sasha` | `Sasha Veld#Book I forest` — opening forest ambush (sequence 6 in Storyline plugin) | File number stable |
 | 3.7 | `01-19 Book I Forest — Vespera` | `Vespera#Book I forest` — opening forest ambush (sequence 6) | File number stable |

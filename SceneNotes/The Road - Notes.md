@@ -24,4 +24,4 @@ Ruth's voice in this account is not a lecture. This is her faith and her vocatio
 
 #### Handoff
 
-Ch. 15 — the chess humiliation / caravan report, spymaster's POV. (Ch. 15 NOT in this order — wait for Lincoln.)
+Ch. 15 — the chess humiliation / caravan report, spymaster's POV ([[Interlude — The Chess Humiliation - Notes]]; Cycle 22).
