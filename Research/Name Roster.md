@@ -82,6 +82,9 @@ Open personal names are **not** listed here. See [[Appendix A]] and [[TODO]].
 | Air Marshal / wind succubus (Scaevolana) | Orithyia (locked — 2026-09-21; Orithya is typo alias) | [[Orithyia]] |
 | Shipping-mage academy head (Oriens) | Hortensia (locked — 2026-09-21) | [[Hortensia]] |
 | Fortress architect (Severiana) | Vipsania (locked — 2026-09-21) | [[Vipsania]] |
+| Severiana strategic planner | Quintus Sertorius (locked — 2026-09-22) | [[Quintus Sertorius]] |
+| Severiana field commander / tactician | Decimus Sertorius (locked — 2026-09-22) | [[Decimus Sertorius]] |
+| Ch. 63 mercenary legionary POV (deniable Severiana centurion) | Gnaeus Petronius (locked — 2026-09-22) | [[Gnaeus Petronius]] — **name not spoken in Book I** |
 | Legalist prosecutor (Scaevolana) | Sulpicia (locked — 2026-09-21) | [[Sulpicia]] |
 | Innocent airhead succubus | Hilaria (locked — 2026-09-21) | [[Hilaria]] (stub: Unnamed innocent succubus) |
 | Saxton's tanuki love interest (Shizune's daughter) | Hayate (locked — 2026-09-19; confirmed 2026-09-21) | [[Hayate]] (stub: Saxton's tanuki girlfriend) |

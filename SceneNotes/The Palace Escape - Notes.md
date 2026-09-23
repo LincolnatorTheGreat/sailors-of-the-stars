@@ -1,0 +1,33 @@
+### Scene file — [[01-09 The Palace Escape]]
+
+> [!NOTE] Scene notes for [[01-09 The Palace Escape]]. Blocking and beats live here; the scene file is the manuscript.
+
+### Scene blocking (2026-09-22 — Cycle 20)
+
+**POV (locked — 2026-09-22):** [[Constantine Aurelian]].
+
+**Setting (locked — 2026-09-22):** palace bedroom → city streets.
+
+**Timeframe (locked — 2026-09-22):** night after ch. 8 ([[01-08 Well, I Have]]).
+
+**Title (locked — 2026-09-22):** formerly "Ruth Refuses the Confiscation" — chapter title is now **The Palace Escape**. Locked hesitation-at-the-book reason retained as beat 6 below (not dropped). Seaman's-knots payoff cross-links to [[The Planted Book - Notes]] beat 12.
+
+#### Beats
+
+1. Ruth arrives with meal cart — normal evening round. Constantine raw, replaying the tutor's face.
+2. She trips. The Scripture he had carelessly thrown off the bed is what she trips over — the object he dismissed as worthless saves them both.
+3. Cart wedges between bed and closet door (assassins inside). Whistle from outside: the signal. Bedroom door barred from outside simultaneously; guards on unreported break. Closet cannot open; door cannot open.
+4. Constantine freezes entirely — not a heroic pause, a complete lock. Ruth dives for the cart herself; her screaming at him specifically breaks his paralysis and gets him moving. Fits her already-locked role as his lifelong caregiver.
+5. Ruth holds the cart. He ties bedsheets into a rope with seaman's knots — the skill from ch. 3's last-book-on-the-shelf payoff ([[The Planted Book - Notes]]). Pillowcases lash the cart so she can let go.
+6. Ruth packs: jewelry, gold, traveling clothes, travel-safe food. He hesitates at the Scripture on the floor. Takes it. The object he discarded saved them; he will not discard it again. This is the reason behind the already-locked "he hesitates, then takes the book."
+7. They climb out the window down a several-story straight wall.
+8. **Dead-drop in the city:** Ruth marks a short charcoal message for the Ladies of Our Martyr — what happened; heading to [[Lucius Aurelian]]'s estate. He asks what the drop is. She explains the Imperial Nursemaids briefly: created by [[Caesar Aurelian]]'s empress to protect imperial children from exposure. Not the Shattering — that history comes on the road.
+9. Chapter ends: they leave the city on foot.
+
+#### Off-page confirmed (belongs to ch. 10's frame)
+
+Guards burst in later, find assassins beating a jammed closet and bedsheets out the window. (See [[01-10 The Guard, the Closet, the Bedsheets]].)
+
+#### Open / proposed (not locked — flag for Lincoln)
+
+- **Exact escape route through the city:** not specified; do not invent.

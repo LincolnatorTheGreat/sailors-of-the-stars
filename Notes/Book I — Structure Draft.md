@@ -67,7 +67,7 @@ Current [[Scene Index]] order contradicts the scene files' own placement notes.
 | [[01-16 Book I Forest — Sasha]], [[01-16 Book I Forest — Sasha]] | 14–15 (after the terror ladder) | The opening forest ambush |
 | [[01-20 Jack's Paladin Thread]] | 16 | Endgame material (water tower); not a Book I scene |
 
-**Consolidation candidates** (one scene split across several files): bolt = 01-12 + 01-13 + 01-14; forest = 01-18 + 01-19; mask-off = 01-22 + 01-25. **Not scenes** (rules or state notes): [[01-08 The Teaching Split]], [[01-23 The Courtesan]]. **Mislabelled:** [[01-09 Ruth Refuses the Confiscation]] actually holds the two-incidents blocking; the refusal itself has no scene.
+**Consolidation candidates** (one scene split across several files): bolt = 01-12 + 01-13 + 01-14; forest = 01-18 + 01-19; mask-off = 01-22 + 01-25. **Not scenes** (rules or state notes): [[01-08 The Teaching Split]], [[01-23 The Courtesan]]. **Ch. 9 rename (Cycle 20):** [[01-09 The Palace Escape]] (was Ruth Refuses the Confiscation); blocking in [[The Palace Escape - Notes]].
 
 ---
 
@@ -86,7 +86,7 @@ Days to weeks. Tight, fast, the book's hook.
 5. **NEW** Money-funded debates; one source left; he reads Scripture.
 6. **NEW** Ruth's decision: he shows her, she does not take it. (The actual "refuses the confiscation" beat.)
 7. **NEW** "Have you read it?" / "…no…" / "Well, I have." Tutor bolts.
-8. **NEW** Palace night: cart, whistle, bedsheets, the wall, dead-drop, Shattering history. → blocking in [[01-09 Ruth Refuses the Confiscation]]
+8. **NEW** Palace night: cart, whistle, bedsheets, the wall, dead-drop, Imperial Nursemaids (Shattering on the road). → [[01-09 The Palace Escape]] / [[The Palace Escape - Notes]]
 9. Felix outside Faustina's door. → [[01-12 The Peace Offering]]. PROPOSED single Felix chapter with a nested memory chain: door (present) → the berating and the reward ([[01-12 The Peace Offering]]) → her rage and the offer (years ago) → back to the door → the courtesan arrives, unnamed → private grief over the miscarriage.
 10. *(No colonist-POV chapter here — decision A, 2026-09-16. Capital-side scenes without Constantine, like the spymaster report and the Peace Offering, still count as "his side" of the story.)*
 11. **NEW** Forest — **first chapter with any colonist POV (PROPOSED).** Jack's second blade-catch carries the flashback to his first one (failed first contact). The same image triggers the assassin leader's Kyouka memory: botany walk, search-party confusion, guns, Jack's second blade-catch, Sasha and Vespera, the eyepatch hesitation, Valkyries. → [[01-16 Book I Forest — Sasha]] + [[01-16 Book I Forest — Sasha]]

@@ -41,7 +41,7 @@ the live version of this; the table is for reading order at a glance.
 
 > **Storyline `sequence` sync (locked — 2026-09-16):** Act 1 scene frontmatter `sequence:` values were renumbered 1–25 to match this reading order (Peace Offering before forest; bolt → Later Sitting → Two Catches). Filenames unchanged. Act 2+ starts at existing sequences ≥26 — not renumbered in this pass. [[01-20 Jack's Paladin Thread]] kept at sequence 25 as endgame mis-file last among Act 1 files.
 >
-> Consolidation candidates (not reordered away): bolt = 01-12+01-13+01-14; forest = 01-18+01-19; mask-off = 01-22+01-25. Non-scenes: [[01-08 The Teaching Split]], [[01-23 The Courtesan]]. Mislabelled: [[01-09 Ruth Refuses the Confiscation]] holds two-incidents blocking; the refusal itself has no scene.
+> Consolidation candidates (not reordered away): bolt = 01-12+01-13+01-14; forest = 01-18+01-19; mask-off = 01-22+01-25. Non-scenes: [[01-08 The Teaching Split]], [[01-23 The Courtesan]]. Ch. 9 title locked Cycle 20: [[01-09 The Palace Escape]] (was "Ruth Refuses the Confiscation"); full blocking in [[The Palace Escape - Notes]].
 
 | # | Act | Scene | Beat notes came from |
 |---|---|---|---|
@@ -49,7 +49,7 @@ the live version of this; the table is for reading order at a glance.
 | 1 | 1 | [[01-01 The Tutor's Proof]] | [[Constantine Aurelian#Opening sequence (locked — 2026-09-11)\|Constantine Aurelian § Opening sequence]] (locked — 2026-09-11) |
 | 1.5 | 1 | [[01-02 The Spymaster's Validation]] | [[Naevius#Validation compulsion (locked — 2026-09-11)\|Court Spymaster § Validation compulsion]] (locked — 2026-09-11) — opening tutor sequence |
 | 2 | 1 | [[01-03 The Planted Book]] | [[Faustina Aurelian#Scripture and the opening walk (locked — 2026-09-11)\|Faustina Aurelian § Scripture and the opening walk]] (locked — 2026-09-11) |
-| 3 | 1 | [[01-09 Ruth Refuses the Confiscation]] | [[Ruth the Maid#Two incidents (locked — 2026-09-11)\|Ruth the Maid § Two incidents]] (locked — 2026-09-11) |
+| 3 | 1 | [[01-09 The Palace Escape]] | [[The Palace Escape - Notes]] (Cycle 20); was Ruth Refuses the Confiscation / [[Ruth the Maid#Two incidents (locked — 2026-09-11)\|Ruth the Maid § Two incidents]] |
 | 3.5 | 1 | [[01-12 The Peace Offering]] | [[Faustina Aurelian#Long game (locked — 2026-09-08)\|Faustina Aurelian § Long game]] / [[Felix Aurelian]] § peace offering (RULED timeline 2026-09-16) — after palace escape | — **before forest**; Storyline sequence 6 (2026-09-16)
 | 3.6 | 1 | [[01-16 Book I Forest — Sasha]] | [[Sasha Veld#Book I forest (locked — 2026-09-11)\|Sasha Veld § Book I forest]] (locked — 2026-09-11) — opening forest ambush |
 | 3.7 | 1 | [[01-16 Book I Forest — Sasha]] | [[Vespera#Book I forest (locked — 2026-09-11)\|Vespera § Book I forest]] (locked — 2026-09-11) — opening forest ambush |

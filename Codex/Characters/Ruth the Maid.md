@@ -60,13 +60,13 @@ She is the only person who told him he was worth something. ~~That is why she di
 
 ## Two incidents (locked — 2026-09-11)
 
-Moved to scene → [[01-09 Ruth Refuses the Confiscation]]
+Moved to scene → [[01-09 The Palace Escape]]
 
 ## Fertility beat — egg extraction (locked — 2026-09-13)
 
 Right after the Heaven misunderstanding clears — before the party moves on to Lucius's estate — [[Rebecca Foster]] learns Ruth's history: the miscarriages, the exposed daughter, the loveless marriage. She offers, gently and not casually, to extract and freeze Ruth's eggs. No obligation to ever use them. Ruth barely understands what is being offered at first — another alien thing stacked on top of the Heaven confusion — and agrees to the extraction itself; whether to ever use the eggs is a question she is not ready to answer, still married, still grieving. They are banked and not spoken of again for years.
 
-This is the beat that makes the already-locked payoff possible: after the court is broken and she marries [[Felix Aurelian]], the eggs banked here are what Rebecca's IVF uses. See [[Felix Aurelian]] § Ruth, [[01-09 Ruth Refuses the Confiscation]]. Full scene → [[01-23 Ruth's Fertility Offer]].
+This is the beat that makes the already-locked payoff possible: after the court is broken and she marries [[Felix Aurelian]], the eggs banked here are what Rebecca's IVF uses. See [[Felix Aurelian]] § Ruth, [[01-09 The Palace Escape]]. Full scene → [[01-23 Ruth's Fertility Offer]].
 
 ## Relationships
 - **[[Constantine Aurelian]]**: the son she never had.

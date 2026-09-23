@@ -20,6 +20,7 @@ tags:
 
 - Learned **full-switch** (sadist and masochist) **from the [[Amazons]], deliberately** — not born to it like [[Kyouka]]. Kept distinct from Amazon masochism and from [[Vestia]].
 - Hamfisted at court intrigue, by contrast with [[Tullia]].
+- **Targeting (locked — 2026-09-22):** [[Quintus Sertorius]] is the strategic director who tells her ("the sledgehammer") which nails need smashing — her flaw (effective but undirected) becomes a force multiplier under his targeting.
 - Lightning/fire offense; **slave-harvest disable-not-kill** (taser-captures at ~100 paces, live capture for Severiana).
 - **Missile intercept** — shoots incoming missiles/rockets out of the air with precision lightning; general, not guidance-type-specific.
 - **Disabled by Richter's saturation salvo** (68 rockets, ~2s window) — ship disabled under her, not her; she walks home to Severiana in fury.
@@ -37,4 +38,4 @@ Survives the **precision night strike** ([[Platonic Mage-Witches]] § The lightn
 
 ## Related
 
-- [[Platonic Mage-Witches]] · [[Severiana]] · [[Kyouka]] · [[Vestia]]
+- [[Platonic Mage-Witches]] · [[Severiana]] · [[Quintus Sertorius]] · [[Kyouka]] · [[Vestia]]

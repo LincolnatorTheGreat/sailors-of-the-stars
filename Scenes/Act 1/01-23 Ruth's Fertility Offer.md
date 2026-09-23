@@ -21,7 +21,7 @@ wordcount: 189
 
 
 > [!NOTE] Beat notes — new material, locked 2026-09-13, from [[Ruth the Maid#Fertility beat — egg extraction (locked — 2026-09-13)|Ruth the Maid § Fertility beat]] — egg extraction
-> Placed immediately after the Heaven misunderstanding clears at the end of [[01-09 Ruth Refuses the Confiscation]], before the party moves on to [[Lucius Aurelian]]'s estate.
+> Placed immediately after the Heaven misunderstanding clears at the end of [[01-09 The Palace Escape]], before the party moves on to [[Lucius Aurelian]]'s estate.
 
 Ruth's intake history — the miscarriages, the exposed daughter, the loveless marriage — reaches [[Rebecca Foster]] the way any patient history would. Rebecca is cheerfully relentless about fertility, but she does not treat this casually; she knows better than most what an offer like this can cost someone unprepared for it.
 

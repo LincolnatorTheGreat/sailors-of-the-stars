@@ -115,4 +115,4 @@ Name-hygiene correction 2026-09-20: Mining Base AI **is** [[Mimir]]. Bunny Dayca
 
 ### Thin / one-scene / optional OPEN
 
-Old flame (lizardmen); captured Roman commander; captured Roman smith; standing third spaceplane at Aphrodite; martyred Christian geometer; IX Legion legate; Christian legionary; Jewish camp follower / rabbi; palace guard; Faustina's maid; villager/patient POV; mercenary POV.
+Old flame (lizardmen); captured Roman commander; captured Roman smith; standing third spaceplane at Aphrodite; martyred Christian geometer; IX Legion legate; Christian legionary; Jewish camp follower / rabbi; palace guard; Faustina's maid; villager/patient POV.

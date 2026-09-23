@@ -14,7 +14,7 @@ tags:
 
 # Appendix A — Live Open-Names List
 
-**Single source of truth for what is still unnamed.** Hygiene pass 2026-09-21 after Cycle 14 ([[Hilaria]]). [[Name Roster]] holds locked names; this page holds open ones; the working checklist is [[TODO]].
+**Single source of truth for what is still unnamed.** Hygiene pass 2026-09-22 after Cycle 20 ([[Gnaeus Petronius]] / Sertorius). [[Name Roster]] holds locked names; this page holds open ones; the working checklist is [[TODO]].
 
 **Rule:** if a role appears below, **do not invent a name for it.** Propose, get it locked, move the row to [[Name Roster]], delete it here.
 
@@ -47,7 +47,6 @@ tags:
 | Palace guard | unnamed |
 | Faustina's maid | unnamed |
 | Villager/patient POV | unnamed |
-| Mercenary POV | unnamed |
 | Faustina's mother | [[Faustina Aurelian]] / [[Tullia]] |
 | Orithyia's daughter | [[Orithyia]] · fate OPEN |
 | Constantine's childhood friend (son of the local noble; future imperial consort; navy first mate turned AWOL; first colonial carrier captain) | [[Constantine's childhood friend]] — **name OPEN; do not invent** |
@@ -94,6 +93,9 @@ tags:
 - Saxton's tanuki girlfriend — [[Hayate]] (name locked — 2026-09-19; confirmed one character 2026-09-21; also joins Suzu's pranks when visiting with Nao)
 - Shipping-mage academy (Oriens) — [[Hortensia]]
 - Fortress architect (Severiana) — [[Vipsania]]
+- Ch. 63 mercenary legionary POV — [[Gnaeus Petronius]] (locked — 2026-09-22; **name not spoken in Book I**)
+- Severiana strategic planner — [[Quintus Sertorius]] (locked — 2026-09-22)
+- Severiana field commander — [[Decimus Sertorius]] (locked — 2026-09-22)
 - Legalist prosecutor (Scaevolana) — [[Sulpicia]]
 - Innocent airhead succubus — [[Hilaria]] (locked — 2026-09-21)
 - Society public / inner — Imperial Nursemaids / Ladies of Our Martyr

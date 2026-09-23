@@ -68,6 +68,10 @@ Additive to existing suppression material; coordinate with other Book I Structur
 - **The border war.** He sent Lucius to a pointless border war hoping he would die. Lucius came back the conquering general (see [[Lucius Aurelian#Border war and the spymaster (locked — 2026-09-16)|Lucius § Border war]]).
 - **Doctrine.** He despises open military strength as weak next to a knife in the dark.
 
+
+## Deniable Severiana asset (locked — 2026-09-22)
+
+[[Gnaeus Petronius]] — one of [[Decimus Sertorius]]'s favorite centurions — was sent as a deniable "mercenary" to the capital to assist the spymaster and potentially position [[Severiana]] for a coup or vassal arrangement. He dies in the colonial combined-arms assault (ch. 63). The deniable cover stripped him of formal combatant protection; the spymaster's fingerprints are on his death. **Book I silence:** Petronius's name is not spoken in Book I.
 ## Validation compulsion (locked — 2026-09-11)
 
 Moved to scene → [[01-02 The Spymaster's Validation]]
@@ -103,4 +107,4 @@ Moved to scene → [[01-02 The Spymaster's Validation]]
 - Detail: [[Lucius Aurelian]] § Chain-shirt man — household spy flipped · [[The Drone - Notes]].
 
 ## Related
-- [[Constantine Aurelian]] · [[Felix Aurelian]] · [[Dominicus Aurelian]] · [[Lucius Aurelian]] · [[Ruth the Maid]] · [[Book I Contact]]
+- [[Constantine Aurelian]] · [[Felix Aurelian]] · [[Dominicus Aurelian]] · [[Lucius Aurelian]] · [[Ruth the Maid]] · [[Gnaeus Petronius]] · [[Book I Contact]]

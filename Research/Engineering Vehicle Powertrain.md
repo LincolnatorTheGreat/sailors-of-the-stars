@@ -99,7 +99,7 @@ The engineering and armoured vehicles carry many attachments in the spirit of **
 - **The Crabs (flails)** and **Bobbins** open paths through the deployed wire.
   - *Engineering note (not locked):* historically, flails cut and cleared wire, while Bobbins laid mat roadways. So flails break the wire, and Bobbins lay a crossing over the flattened wire and soft ground.
 - **Placement (locked — 2026-09-16):** part of the siege chapter ([[Book I Outline]] ch. 63), **before the mole**.
-- **POV (locked — 2026-09-16):** an **unnamed mercenary** ([[Book I Outline]] ch. 63; see [[Appendix A]] — **unnamed; do not invent**).
+- **POV (locked — 2026-09-22 Cycle 20):** [[Gnaeus Petronius]] — the already-locked ch. 63 mercenary legionary POV now named ([[Book I Outline]] ch. 63). **Name not spoken in Book I.** Supersedes Appendix A OPEN "Mercenary POV."
 
 Related: [[Sasha Veld]] · [[Book I]] · [[Book I Outline]] · [[Appendix A]]
 

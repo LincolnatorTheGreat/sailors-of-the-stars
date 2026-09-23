@@ -2,32 +2,37 @@
 
 > [!NOTE] Scene notes for [[01-03 The Planted Book]]. Blocking and beats live here; the scene file is the manuscript.
 
-### Scene blocking (2026-09-17)
+### Scene blocking (2026-09-22 — Cycle 20; supersedes 2026-09-17)
 
-**Setting (locked — 2026-09-17):** the palace library. Direct continuation of [[01-01 The Tutor's Proof]] — no time skip. Constantine is still alone and raw when [[Faustina Aurelian]] finds him.
+**Setting (locked — 2026-09-22):** the palace library. Direct continuation of [[01-01 The Tutor's Proof]] — no time skip. Constantine is already in the library when the scene opens.
 
-**POV discipline (locked — 2026-09-17):** entirely naive Constantine POV. Faustina's warmth reads as completely genuine to him and to the reader. No authorial tell, no hint of deception in the prose.
+**POV discipline (locked — 2026-09-17; unchanged):** entirely naive Constantine POV. Faustina's warmth reads as completely genuine to him and to the reader. No authorial tell, no hint of deception in the prose.
 
-**The book's discovery (locked — 2026-09-17):** Constantine notices the unfamiliar book on the shelf himself during the walk — Faustina does not draw his attention to it. He reaches for it and takes it. Faustina is genuinely glad, in the moment, that he has found something to cheer himself up with. He does not open it in this scene.
+**Resolved (locked — 2026-09-22):** where Faustina finds him is now locked as the library.
+
+**New book's appearance (locked — 2026-09-22):** blank-covered leather-bound tome, no title, no markings. Not identified as Scripture in ch. 3. Identity revealed only in the later chapter where he opens it, shuts it in terror, hides it.
 
 #### Beats
 
-1. Constantine alone, still raw from the door slamming shut on him in [[01-01 The Tutor's Proof]] — confusion curdled into something closer to shame; he doesn't understand what he did wrong.
-2. Faustina finds him — not summoned, happens on him (or ambiguously already nearby) — and sees his state before he can hide it.
-3. Her reaction is pure maternal instinct: no interrogation, no "what did the tutor say," just moving toward him physically and gently, without demanding an explanation first.
-4. She proposes a walk, not as a rescue mission — just to get him moving, breathing, out of that room. He goes because he has nowhere else to be and no one else offering.
-5. The walk is small, warm, and specific — she asks about something unrelated to the tutor (his health, whether he's eating) or reminisces lightly about him as a small child. Nothing about Scripture or tutors yet. Let the reader relax into it alongside him.
-6. Only once he's calmer does she gently ask what happened. His account is halting and emotional rather than mathematical — the tutor was afraid of him, or angry, and he doesn't know why — since he doesn't expect her to follow the proof itself. She doesn't push for detail; she lets him be inarticulate.
-7. She offers something comforting but nonspecific — not a claim he did nothing wrong, but something like tutors being small men threatened by things larger than themselves, or "you have always been more than they know what to do with." Validating without being suspiciously precise.
-8. They arrive at the library mid-conversation, not for any stated reason — just where the walk led. Feels unplanned and incidental.
-9. Constantine notices the book himself — a book on a shelf where he's certain nothing was yesterday, or where a different book usually sits. Precise and plausible: he knows this room's shelves by feel.
-10. He's puzzled, not alarmed — no dramatic beat. He might say it half to himself, more curious than concerned: *that wasn't there before.* The kind of thing his pattern-noticing mind clocks and files rather than investigates on the spot, especially while still emotionally raw.
-11. He reaches for it — curiosity, not suspicion. A reader's reflexive hand toward an unfamiliar book on a familiar shelf. No hesitation.
-12. Faustina is glad — not neutral, not distracted, genuinely pleased in the moment that he's found something new to occupy him, something to pull him out of the morning's misery. Completely sincere warmth, no visible calculation. This is the emotional truth her later cover story (that she only wanted to give her son something to cheer him up) will draw on.
-13. **Closer:** he takes the book with him, still unopened — leaving the library a little lighter, still raw, with a new book under his arm and his mother's approval. He opens it in a later chapter (04 or 05), where the contents (Scripture) first register.
+1. **[NEW] Cold open:** Constantine already in the library reading the seaman's book — the last book on the palace library shelves he hasn't yet read. Reading for completion, not interest; it is dull. Still raw from ch. 1's door-slam; the book is what he reached for. Nearly at the end. He will finish it.
+2. Faustina finds him — not summoned, happens on him or ambiguously nearby. Sees his state before he can hide it.
+3. Pure maternal instinct: no interrogation, no "what did the tutor say," just moving toward him gently without demanding explanation.
+4. She proposes a walk, not rescue — just to get him moving. He goes because nowhere else to be.
+5. Walk: small, warm, specific — something unrelated to the tutor (his health, childhood memory). Nothing about Scripture or tutors yet.
+6. Once calmer she asks gently what happened. His account halting and emotional, not mathematical. She doesn't push.
+7. Something comforting but nonspecific — tutors as small men threatened by larger things. Validating without suspicious precision.
+8. They return to the library mid-conversation, or never left far. The seaman's book still on the table where he left it.
+9. He notices the unfamiliar book on a shelf where nothing was yesterday. Half to himself: *that wasn't there before.* Puzzled, not alarmed — pattern-noticing mind clocks it.
+10. He reaches for it — curiosity, reflexive. Faustina genuinely glad in the moment — pleased he found something new. Completely sincere warmth, no visible calculation.
+11. **[NEW] Faustina leaves:** she came by skipping a court function; the court doesn't wait. Brief, genuine — a touch on his arm, a word — then gone. Passes no one in the corridor.
+12. **[NEW] The choice, alone:** two books. The mysterious new one in his hand. The seaman's book almost finished on the table. He sets the new one down and picks up the seaman's book — not because interesting, because leaving it unfinished would bother him. Reads to the end. This compulsion produces correct knots under pressure in ch. 9 ([[01-09 The Palace Escape]]).
+13. **[NEW] Closer:** takes both books to his room. Seaman's finished; the other still unopened. **New book's appearance (locked):** blank-covered leather-bound tome, no title, no markings. Not identified as Scripture in ch. 3. Identity revealed only in the later chapter where he opens it, shuts it in terror, hides it.
 
 #### Open / proposed (not locked — flag for Lincoln)
 
-- **Where Constantine is when Faustina finds him:** assumed to be still in or very near the study from [[01-01 The Tutor's Proof]], no gap in time or location. Confirm rather than, e.g., him already having fled to his own rooms.
-- **What Constantine tells Faustina about the tutor's reaction:** kept emotional/impressionistic rather than mathematical, since he would not expect her to follow the proof. Flag if he should attempt to explain the actual mathematics to her.
-- **The specific "wasn't there before" staging:** he notices an unfamiliar book in a place he knows well, rather than her walking him past a specific shelf. Open to more specific staging (a particular table, a habitual section) if preferred.
+- **Exact shelf staging for "wasn't there before":** open.
+- **What he tells Faustina about the tutor:** emotional/impressionistic direction, specifics open.
+
+#### Resolved
+
+- **Where Faustina finds him:** locked as the library.

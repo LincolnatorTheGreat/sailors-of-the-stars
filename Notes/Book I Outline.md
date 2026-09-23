@@ -62,7 +62,7 @@ Unchanged from the locked chapter list (Structure Draft §22), plus one proposed
 6. The Society meeting; the library report [Head nurse]
 7. Ruth's morning (title: was "Ruth's Night" — renamed 2026-09-17): retrieval foiled — she goes to take the book at the lesson-hour and finds his room empty; he took it to the lesson. She hears the lesson collapse from outside; the tutor flees past her; Constantine emerges, haunted, asking why, and she answers: foolishly brave, but brave nonetheless [Ruth]
 8. "Well, I have." The tutor bolts [Constantine]
-9. The assassination attempt → the escape; the dead-drop; the Shattering [Constantine] ✱01-04
+9. **The Palace Escape** — the assassination attempt → the escape; the dead-drop; Imperial Nursemaids explained (Shattering history on the road) [Constantine] ✱01-09 (title locked Cycle 20 — 2026-09-22; was "Ruth Refuses the Confiscation")
 10. The guard, the closet, the bedsheets [Guard]
 11. The interrogation; the abortifacient lie [Maid]
 12. The door → the Peace Offering (with the Performance nested inside) → the courtesan arrives [Felix] ✱01-02 ✱01-05
@@ -189,7 +189,7 @@ Unchanged from the locked chapter list (Structure Draft §22), plus one proposed
     - **Same hour:** the **extraction happens right as the drone strike on the replacement killer is executed**. The slave spy's family disappearing into an orphanage is **lost among the panicked noise of a man being turned to chopped meat by a drone strike from hundreds of miles away**.
     - **Supersedes** the outline backbone line "the drone, on the march to the capital," and the earlier Cycle 17 guess that extraction rode ch. 61 tooling.
 63. **The siege** (structure locked 2026-09-16)
-    - **The battle before the walls** [an unnamed mercenary POV]: the mercenary legions defending the capital meet **rocket-laid barbed wire** (Sasha's fire mission), **flails** (Crabs) and **flamethrowers**; flails and Bobbins open lanes through the wire.
+    - **The battle before the walls** [[[Gnaeus Petronius]] POV — locked Cycle 20 / 2026-09-22; **name not spoken in Book I**; reader watches him die without knowing who he is]: the mercenary legions defending the capital meet **rocket-laid barbed wire** (Sasha's fire mission), **flails** (Crabs) and **flamethrowers**; flails and Bobbins open lanes through the wire.
     - **Then** [Constantine]: the mole in hours; the Ram's Horn breach; Richter's megaphones; the evacuation offer; **Jack's "shoot the baby" lesson** (Constantine hates that it is correct).
 64. **The barred gates:** the edict in Felix's name; the denunciation; the praetorians; **the abdication** ✱01-21 [Felix and the spymaster] (POV locked 2026-09-16)
     - **Timing (locked 2026-09-16):** the abdication happens **while the gates are still shut**.

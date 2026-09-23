@@ -91,6 +91,9 @@ Master index of all character notes. Obsidian wikilinks throughout.
 - [[Narcissah]] — Human lich; daughter of [[Marcus Aurelian]]; protégé of II'red'uss
 - [[Kyouka]] — First succubus; Tamamo's nameless first child; Book II threat to Helen
 - [[Faustina Aurelian]] — also listed under household; Book II court antagonist
+- [[Quintus Sertorius]] — Severiana strategic planner (locked — 2026-09-22)
+- [[Decimus Sertorius]] — Severiana field commander; Book II Petronius grief-speech (locked — 2026-09-22)
+- [[Gnaeus Petronius]] — ch. 63 mercenary legionary POV; name not spoken in Book I (locked — 2026-09-22)
 
 ## Colonial – Shipboard
 - [[Rebecca Foster]] — Shipboard ob/gyn / daycare lead; bunny-eared; fertility-goddess (locked: Rebecca Foster)
