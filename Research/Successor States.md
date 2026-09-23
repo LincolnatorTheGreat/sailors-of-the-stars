@@ -3,7 +3,7 @@ type: research
 title: Successor States
 researchType: worldbuilding
 created: 2026-09-17
-modified: 2026-09-17
+modified: 2026-09-22
 tags:
   - sailors-of-the-stars/Canon/Locked
   - sailors-of-the-stars/Theme/Succession
@@ -31,24 +31,25 @@ A schematic compass grid, not a surveyed map. **Revision:** [[Aurelia]] sits **b
 
 Six imperial successors: **1 Aurelian + 2 cousin-claimant + 3 sister-marriage** (see [[The Augustinian Family Tree — Genealogy & The Schism]]). **Some**, not all, have a signature philosophical school, used when Constantine's tutors cite philosophers by state of origin.
 
-| # | Type | Position (working) | Identity (working) | Hooks (working) |
+| # | Type | Position (working) | Identity (working) | Hooks (pointer) |
 |---|---|---|---|---|
-| 1 | Aurelian — the Capital State, **[[Aurelia]]** (locked) | Old capital, W (between Occidens and Severiana) | Court eclecticism; censorship; figurehead rule | [[Constantine Aurelian\|Constantine]], [[Lucius Aurelian\|Lucius]] |
-| 2 | Cousin-claimant (elder son) — **[[Severiana]]** (locked) | SW, shares the southern basin | Martial; largest standing army; "orthodox male line" pride | **Mercenary source** (locked) |
-| 3 | Cousin-claimant (younger son) — **[[Scaevolana]]** (locked) | Shares a wedge with #2 | Senatorial oligarchy; legalists; rival of #2 | Tutor's legal/political arguments |
-| 4 | Sister-marriage — **[[Oriens]]** (locked) | East coast | Mercantile luxury; kitsune trade | — |
-| 5 | Sister-marriage — **[[Mediterranea]]** (locked) | Borders the Mountain Kingdom (inland-sea wedge) | Harshest anti-Christian persecution; scapegoats "sabotage" | Mountain Kingdom friction |
-| 6 | Sister-marriage — **[[Occidens]]** (locked) | **NW** coast, facing the lizardman continent (locked) | Mage academies; wealth from slave ports | Lizardman slave trade; **Book II fleeing slavers go here** (locked); **[[Faustina Aurelian\|Faustina]]'s birth state** (locked); coastal raids on Aurelia with [[Tullia]] (locked); **Lucius's border war** (locked) |
+| 1 | Aurelian — the Capital State, **[[Aurelia]]** (locked) | Old capital, W (between Occidens and Severiana) | Court eclecticism; censorship; figurehead rule | Court / heir: see [[Aurelia]] |
+| 2 | Cousin-claimant (elder son) — **[[Severiana]]** (locked) | SW, shares the southern basin | Martial; largest standing army; "orthodox male line" pride | Mercenaries: see [[Severiana]] |
+| 3 | Cousin-claimant (younger son) — **[[Scaevolana]]** (locked) | Shares a wedge with #2 | Senatorial oligarchy; legalists; rival of #2 | Tutor legalism: see [[Scaevolana]] |
+| 4 | Sister-marriage — **[[Oriens]]** (locked) | East coast | Mercantile luxury; kitsune trade | Punitive-raid / Hortensia: see [[Oriens]] |
+| 5 | Sister-marriage — **[[Mediterranea]]** (locked) | Borders the Mountain Kingdom (inland-sea wedge) | Harshest anti-Christian persecution; scapegoats "sabotage" | Mountain Kingdom friction: see [[Mediterranea]] |
+| 6 | Sister-marriage — **[[Occidens]]** (locked) | **NW** coast, facing the lizardman continent (locked) | Mage academies; wealth from slave ports | Border war / Faustina / fleeing slavers: see [[Occidens]] |
 
-### Hooks (locked — 2026-09-16)
+### Hooks (locked — pointers; full text on state pages)
 
-- **Mercenary legions** (both waves) are bought from **[[Severiana]]**, the martial state with the largest army, which sells its surplus soldiers. Wire: [[Book I]] § Jericho / siege.
-- **[[Lucius Aurelian|Lucius]]'s "pointless border war"** was fought against **[[Occidens]]**. See [[Lucius Aurelian]] § Border war.
-- **[[Faustina Aurelian|Faustina]] was a peace-treaty bride.** Her marriage to [[Felix Aurelian]] was part of the peace after Lucius's war with Occidens. See [[Faustina Aurelian]] § Origin.
-- **Book II:** the fleeing coastal slaving houses go to **[[Occidens]]**. See [[Book II]] § Naval lead-in.
-- **[[Severiana]] (locked — 2026-09-19):** home of the **lightning berserker succubus** war mage (see [[Platonic Mage-Witches]]) — the martial state's slave-harvesting weapon in battle.
-- **[[Occidens]] (locked — 2026-09-19):** home of the **fire witch** — the glass-cannon war mage of the mage-academy slave ports (see [[Platonic Mage-Witches]]).
-- **[[Oriens]] (locked — 2026-09-19):** the punitive-raid slave trade that captured an Amazon tribal's daughter — sold as a bed-slave to a sellsail captain; she later became the [[Thalestris]].
+- Mercenaries (both Book I waves): see [[Severiana]].
+- Lucius's border war / Faustina peace-treaty bride / Book II fleeing slavers / coastal raids: see [[Occidens]] (and [[Faustina Aurelian]] · [[Lucius Aurelian]]).
+- Lightning berserker / fortress-witch: see [[Severiana]] · [[Platonic Mage-Witches]].
+- Fire witch / mage academies: see [[Occidens]] · [[Platonic Mage-Witches]].
+- Punitive-raid → [[Thalestris]] origin / shipping-mage academy: see [[Oriens]].
+- Mountain Kingdom friction / inland-sea: see [[Mediterranea]] · [[The Mountain Kingdom]].
+- Legalist school / Sulpicia / Orithyia: see [[Scaevolana]].
+- Aurelian court: see [[Aurelia]].
 
 ### Naming pattern (locked — 2026-09-16)
 
@@ -58,19 +59,11 @@ Six imperial successors: **1 Aurelian + 2 cousin-claimant + 3 sister-marriage** 
 
 ### Signature philosophical schools (locked — 2026-09-16)
 
-- Only **#3** (the legalist cousin-claimant) and **#6** (the mage-academy slave coast) have them.
-- The other states are differentiated in other ways.
+- Only **#3** ([[Scaevolana]], legalist cousin-claimant) and **#6** ([[Occidens]], mage-academy slave coast) have them. Full school text: [[Scaevolana]] · [[Occidens]].
+- The other states are differentiated in other ways ([[Severiana]]'s engineering wing is not a philosophy school — see [[Vipsania]]).
 - **Tutor citations (locked — 2026-09-16):** Constantine's tutors cite **both individual philosophers and schools**, by state of origin. Individual philosopher names are OPEN; do not invent.
-- **[[Scaevolana]]'s legalist school (locked — 2026-09-16):**
-  - **Legitimacy through procedure:** the Senate never ratified the converted heir, so his claim failed.
-  - **Law is order:** Christianity puts a god above the law.
-- **[[Occidens]]'s mage academies (locked — 2026-09-16):** a mix of schools.
-  - **Neoplatonist:** magic proves the Forms, and the incarnation is absurd.
-  - **Pragmatic sorcery:** power justifies itself.
-  - **Some** academies guard their knowledge; **not all**.
-  - *Notes (not locked):*
-    - The Neoplatonist objection echoes real 2nd–3rd-century critics of Christianity (Celsus, Porphyry), who argued after the IX's crossing, so this world's version developed independently.
-    - The academies teach the same Platonic geometric magic Constantine was banned from.
+- **[[Scaevolana]] (one-line):** legitimacy through procedure; law is order — see [[Scaevolana]] § Description.
+- **[[Occidens]] (one-line):** Neoplatonist + pragmatic sorcery mix among mage academies — see [[Occidens]] § Description.
 
 ### Names locked so far (2026-09-16)
 
@@ -87,4 +80,4 @@ Six imperial successors: **1 Aurelian + 2 cousin-claimant + 3 sister-marriage** 
 
 ## Related
 
-- [[Geography]] · [[Local World]] · [[House Aurelian]] · [[The Mountain Kingdom]] · [[Name Roster]] · [[Appendix A]] · [[TODO]]
+- [[Geography]] · [[Local World]] · [[Aurelia]] · [[Occidens]] · [[Severiana]] · [[Scaevolana]] · [[Mediterranea]] · [[Oriens]] · [[House Aurelian]] · [[The Mountain Kingdom]] · [[Name Roster]] · [[Appendix A]] · [[TODO]]

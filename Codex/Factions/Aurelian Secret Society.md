@@ -67,6 +67,8 @@ Alongside public math tables, the colonists print **Scripture as small-print boo
 - The original Christian **legionary** had a **photographic memory**. He had seen **all four Gospels** and many other New Testament books, but not all of them. *(Name: do not invent — [[Appendix A]].)*
 - A **Jewish camp follower (a rabbi)** had the **Tanakh**, the full Hebrew Bible. *(Corrected 2026-09-16: earlier "Torah" meant Tanakh. Name: do not invent — [[Appendix A]].)*
 - The Society therefore holds **most of the New Testament, the Tanakh, and some apocryphal books**.
+- **Cycle 15 — apocrypha hermeneutic (locked — 2026-09-22):** when those apocryphal holdings (Enoch and kin) describe Elysium-like heaven and Tartarus-like hell, the correct Techno-Puritan / Society-adjacent reading is not a rival afterlife metaphysics but the **veiled trilemma warning** — bliss maximizers and torment maximizers — same doctrine as the "reasonable and logical" TP reading of Scripture, at a different encoding level ([[Techno-Puritanism#Apocryphal scripture as veiled trilemma warning (locked — 2026-09-22)|Techno-Puritanism § Apocryphal scripture]]; [[The Apotheosis of Bliss]]; [[The Herald of Sacrifice]]). No new doctrinal branch.
+- **Cycle 16 — PROPOSED only:** Enochic Watcher / two-confinements table-hypothesis may be *argued* from the same holdings without locking it or overwriting Cycle 15 Tartarus-as-maximizer — [[Techno-Puritanism#5.7 PROPOSED table-hypothesis (Cycle 16 — 2026-09-22)|Techno-Puritanism § 5.7]]. Not narrator-fact.
 
 ### The legate (locked — 2026-09-16)
 
@@ -122,7 +124,7 @@ Related: [[Lucius Aurelian]] · [[Ruth the Maid]] · [[Faustina Aurelian]] · [[
 
 Local Jews visit Nursemaid orphanages ostensibly to help the children; they **actually come to read secret Tanakh copies** they often cannot legally own. Same clandestine infrastructure as the Society's Scripture distribution. **Solidarity of two persecuted minority faiths** sharing cover and risk.
 
-## Chain-shirt man's family (locked — 2026-09-22)
+## Chain-shirt man's family (locked — 2026-09-22; extraction hour Cycle 17 / 2026-09-22)
 
-The Imperial Nursemaids **smuggle the household spy's family out of the capital** so Lucius can flip him as a double agent. Same man later foils the killer (first proven loyalty). See [[Lucius Aurelian]] § Chain-shirt man — household spy flipped. Man remains **unnamed**.
+The Imperial Nursemaids extract the household spy's family so Lucius can keep him as a flipped double agent. **Flip** lands Season 2 (ch. 38). **Extraction hour (Cycle 17):** after he gives the [[Naevius]] the juicy morsel (thunder-run day + path — sanctioned true leak) and asks, as a requested reward, that his family be allowed to go to the orphanage to **"help the children,"** the Nursemaids **secrete them away** from the orphanage **right as** the garden drone strike executes (ch. 62) — lost among the panicked noise. Do **not** invent which orphanage city. Same man later foils the killer at the chain-shirt evening (first proven loyalty after the flip). See [[Lucius Aurelian]] § Chain-shirt man — household spy flipped · [[The Drone - Notes]]. Man and family remain **unnamed**.
 

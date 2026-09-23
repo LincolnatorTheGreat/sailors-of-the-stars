@@ -6,7 +6,7 @@ aliases:
   - K'Har'Inn
   - the head lich-general
 created: 2026-09-13
-modified: 2026-09-13
+modified: 2026-09-22
 tags:
   - sailors-of-the-stars/Book/Endgame
   - sailors-of-the-stars/Canon/Locked
@@ -82,6 +82,10 @@ K'Har'Inn's goal for the RKKV is purely personal and honor-culture-scaled: a sin
 
 II'red'uss never corrects K'Har'Inn's read of what they're building, and this is genuine respect, not manipulation — he sees no reason to take the game away from a friend who impresses him. The vehicle serves both purposes perfectly and simultaneously. K'Har'Inn should never learn the larger purpose, consistent with his established difficulty with anything he cannot personally see or verify.
 
+### Cycle 15 — RKKV as infant war-in-heaven (locked — 2026-09-22)
+
+K'Har'Inn's RKKV ultimatum is the **infant, pre-upload, kinetic** form of the same logic later fought as matrioshka-brain war in heaven. Against meat civilizations, before full retrocausal multi-instantiation conflict is possible, "join or be destroyed" already means: join our infrastructure, or we destroy yours. Once upload is live, that same shape is substrate war — not erasure of consciousnesses (those get uploaded regardless) but choice of which afterlife hosts them. He still experiences it as honor-scaled single combat with a world; II'red'uss still does not correct him. Developmental arc: chariot-dare → Dark Forest larval phase → matrioshka war ([[Techno-Puritanism]] § 2.5; [[The Grandeur of Villainy#The father of the Fermi Paradox|Grandeur § Fermi]]). TP most-likely-victor claim is structural probability about recursive-improvement hosts vs. bliss/pain maximizers — not a promise that every local engagement goes their way, and not something K'Har'Inn would understand or care about.
+
 ## Saxton, the rival (locked — 2026-09-19)
 
 - K'Har'Inn takes [[Saxton Hale]] as his **personal rival** because Saxton is the only hero who will **meet him in honorable single combat** rather than calling in an airstrike — a precise match to K'Har'Inn's core value ("the ask itself, not survival, is the honor"). Saxton is **the only man who can beat him in single combat**.
@@ -121,3 +125,4 @@ He exits as a living character at the height of his own story, believing it is o
 - [[Narcissah]] — the paperclip-maximizer concept he unknowingly helps build
 - [[Marcus Aurelian]] — indirectly, via the shipwreck-books conversations that produced the red-team idea
 - [[Magic Systems]] §5
+- [[Techno-Puritanism]] § 2.5 (Cycle 15 — RKKV→matrioshka arc) · [[The Grandeur of Villainy]] · [[Core Premise]]

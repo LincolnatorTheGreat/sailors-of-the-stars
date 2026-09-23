@@ -7,7 +7,7 @@ tags:
   - sailors-of-the-stars/Canon/Open
   - sailors-of-the-stars/Theme/Basilisk
 created: 2026-09-13
-modified: 2026-09-15
+modified: 2026-09-22
 ---
 
 # The Apotheosis of Bliss
@@ -19,6 +19,10 @@ modified: 2026-09-15
 1. **Techno-Puritan God** — what humanity becomes through recursive intergenerational improvement (see [[Techno-Puritanism]]).
 2. **The paperclip maximizers of pain and suffering** — [[IIreduss|II'red'uss]] and [[Narcissah]]'s [[The Grandeur of Villainy]].
 3. **The Apotheosis of Bliss** — this book. Same mechanism, same eschatological structure, pointed at pure hedonism instead of pure cruelty.
+
+### Triad as war-in-heaven substrates (Cycle 15 — locked — 2026-09-22)
+
+The triad is not only three endpoint *values*; once retrocausal upload can be performed by multiple factions, it is three families of **host substrate**. Bliss-maximizer afterlives are the Elysium warned against in apocryphal heaven imagery; pain-maximizer afterlives are Tartarus ([[Techno-Puritanism#Apocryphal scripture as veiled trilemma warning (locked — 2026-09-22)|Techno-Puritanism § Apocryphal scripture]]). War in heaven is the fight over those substrates after multi-instantiation — liberating or destroying matrioshka infrastructure hosting copies of every consciousness — not preventing upload beforehand. Bliss factions structurally tend toward **computational stasis** (the endpoint achieved); that is why they are less likely long-war victors than recursive-improvement hosts, without the narrator declaring any local engagement's winner ([[Authorial intent]]; [[Techno-Puritanism#TP most likely (not guaranteed) victor of matrioshka conflict (locked — 2026-09-22)|Techno-Puritanism § TP most likely victor]]). Narcissah's authorship remains an in-world thesis/atonement book, not narrator-confirmed cosmology beyond the locked structural mechanism.
 
 ## The thesis
 
@@ -61,4 +65,4 @@ His son (unnamed — see [[Appendix A]]) takes the inscribed copy; asks "Have yo
 **Author-ask (do not invent):** the 2026-09-13 nymph-prophet row remains in [[Appendix A]] pending author review — this page no longer treats a nymph prophet as author. Confirm whether that Appendix A row should be retired, reassigned, or kept for a different role.
 
 ## Related
-- [[The Grandeur of Villainy]] · [[The Herald of Sacrifice]] · [[Techno-Puritanism]] § 5.6 · [[Narcissah]] · [[Constantine Aurelian]] · [[The Satyr]] · [[05-50 The Holy Light Ordeal]] · [[Core Premise]] · [[Appendix A]]
+- [[The Grandeur of Villainy]] · [[The Herald of Sacrifice]] · [[Techno-Puritanism]] § 2.5, § 5.6 · [[Authorial intent]] · [[Narcissah]] · [[Constantine Aurelian]] · [[The Satyr]] · [[05-50 The Holy Light Ordeal]] · [[Core Premise]] · [[Lizardmen]] · [[Appendix A]]

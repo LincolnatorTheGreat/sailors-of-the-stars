@@ -41,7 +41,7 @@ facet tag to a file under `Scenes/`.**
 | `Tradition/` | Which magic? | see hierarchy below |
 | `Faction/` | Which polity/house? | `House_Aurelian`, `Kitsune_Empire`, `Lizardman_Empire/Lich_Generals` |
 | `AI/` | Which machine? | `Agent`, `Main_Ship`, `Main_Colony_Ship`, `Base`, `Industrial`, `Mining`, `Swarm_Admiral`, `Spaceplane`, `VTOL`, `Truck`, `Runabout` |
-| `Location/` | Which place? | the 13 `Codex/Locations` pages, tag = page name with spaces/em-dashes folded to underscores |
+| `Location/` | Which place? | the 19 `Codex/Locations` pages (13 prior + six successors under CO-18), tag = page name with spaces/em-dashes folded to underscores |
 | `Theme/` | Which recurring idea? | see list below |
 | `Arc/` | Which named throughline? | see list below |
 
@@ -92,13 +92,15 @@ them. Verified against self-declared race in body text for every character
 page — only Shizune and two untagged local humans (Court Spymaster, Yume-tan's
 Captain) needed fixing.
 
-## Location/ — the 13 Codex/Locations pages
+## Location/ — the 19 Codex/Locations pages
 
-Two new stubs added to match places `Geography.md` names but nobody had built
-yet: `Beastman_Steppe`, `Coastal_Regions`. Tag applied wherever a page
-substantively names the place — this is a keyword match, so it's recall-heavy;
-if a tag shows up on a page that only mentions a place in passing, that's a
-loose end to trim, not a structural problem.
+Two stubs added earlier to match places `Geography.md` names: `Beastman_Steppe`,
+`Coastal_Regions`. **CO-18 (2026-09-22)** added six successor-state location
+pages: `Aurelia`, `Occidens`, `Severiana`, `Scaevolana`, `Mediterranea`,
+`Oriens`. `The_Imperial_Capital` redirects to [[Aurelia]] § Capital. Tag applied
+wherever a page substantively names the place — this is a keyword match, so it's
+recall-heavy; if a tag shows up on a page that only mentions a place in passing,
+that's a loose end to trim, not a structural problem.
 
 ## Theme/ — grounded in recurring text, one root added this pass
 

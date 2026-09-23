@@ -134,12 +134,21 @@ Saxton is **the ornithologist [[Richter]] helped deploy the bird recorders**. Th
 - Saxton is **not on the away team**, but he is a **regular visitor**.
 - He is **often on his own**, since he is physically capable of taking care of himself.
 
-## First appearance — Lucius's manor (locked — 2026-09-16)
+## First appearance — interrupts the theological session (locked — Cycle 17 / 2026-09-22)
 
-- **First on-page appearance:** at [[Lucius Aurelian]]'s manor.
-- He shows up **uninvited**, to come and **excitedly tell everyone** about the beautiful new undiscovered animal he found in the wild — the **albino wyvern** [[Cloudrunner]] (the start of that running gag).
-- He also **drops off a bunch of interesting botanical samples** he found for [[Helen Reed]].
-- There is **shock** that this **mountain of a man** is [[Marcus Hale]]'s brother — though **their faces make the resemblance obvious**.
+**Supersedes** outline ch. 35 / ~~2026-09-16 "first appearance = uninvited wyvern news only"~~ as the *first* on-page beat, and any reading that the first thing he does at the manor is only "uninvited wyvern news" with no other reason for choosing that hour.
+
+- **First on-page appearance:** he comes to **interrupt the theological session with Lucius, after the courtyard bolt** (ch. 28 Scene 2 — the later sitting after both have slept on the bolt, where Lucius is giving the rundown on local magic and Marcus is explaining the inevitable God).
+- **Unvoiced motive (full substance):** Saxton **heard about the bolt**, and **knew his little brother would be shaken by it**, so he comes over for a **surprise visit** with the **internal motivation of cheering up his brother and getting his mind off of existential theological crises**. **Saxton doesn't voice this.** He simply takes Marcus's mind off the matter by arriving and **being his obnoxiously distracting self**.
+- **The sitting does not finish that night.** Ch. 29 Two Catches is where Marcus finishes the argument. Do not fold Two Catches into this evening.
+- **Cover / costume of the interruption** (already locked material, now costume rather than the whole of it):
+  - He shows up **uninvited**.
+  - Shock that this **mountain of a man** is [[Marcus Hale]]'s brother — though **their faces make the resemblance obvious**.
+  - He excitedly tells everyone about the beautiful new undiscovered animal — the **albino wyvern** [[Cloudrunner]] (the start of that running gag).
+  - He **drops off a bunch of interesting botanical samples** for [[Helen Reed]].
+  - Crushing bear hug and booming laugh for his brother.
+  - He does **not** confess the pastoral motive.
+- **Later manor visit (ch. 35, retitled):** frying-pan sparring with [[Sasha Veld]], [[Bucephalus]] as a foal, riding lessons, TF2 comics gift — **not** dumped into this interruption. See [[Saxton's Later Visit - Notes]].
 
 ## The albino wyvern — [[Cloudrunner]] (locked — 2026-09-16; name locked — 2026-09-16)
 
@@ -170,7 +179,7 @@ SceneNotes: [[Saxton's Trap - Notes]]. Outline ch. 49.
 7. **Saxton gets himself out of the trap** and **nurses [[Cloudrunner]] back to health**.
 8. **Consequence:** Sasha's fury at Saxton's near-dismemberment is what makes her **start building cruise missiles**, the pulse-detonation-engine V-1 analogues, one of which becomes Jack's drone.
 
-The assassin survives, wounded, and dies later by the V-1 drone.
+The assassin survives, wounded, and dies later by the V-1 drone — **garden strike a couple of days before the march**, **300 miles** away; [[Sasha Veld]]'s **razor-wire-mesh warhead** (ironic punishment: cubes him at near-transonic; no nitrostarch in a populated garden). Same hour: Nursemaid extraction of the flipped spy's family via orphanage cover. See [[The Drone - Notes]] / [[Book I Outline]] ch. 62.
 
 **Open:** placement within the Movement Two seasons.
 

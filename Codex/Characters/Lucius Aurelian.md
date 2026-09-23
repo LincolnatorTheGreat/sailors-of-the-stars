@@ -172,7 +172,7 @@ See [[Book I]] § manor / weeks-later; [[Appendix A]].
 
 
 ## Relationships
-- **[[Saxton Hale]]**: first appearance is an uninvited manor visit — wyvern news, samples for Helen, shock at the brotherhood (locked — 2026-09-16).
+- **[[Saxton Hale]]**: first appearance **interrupts the ch. 28 Scene 2 theological session** after the courtyard bolt — unvoiced motive to cheer up Marcus; costume = uninvited wyvern news / samples for Helen / bear hug / shock at the brotherhood (locked — Cycle 17 / 2026-09-22; supersedes 2026-09-16 "wyvern news only" as the whole of first appearance).
 - **[[Constantine Aurelian]]**: Brother’s son; the child who showed promise the court wanted to smother. Destination of the flight. Will resume, in earnest, the education the courtiers stole. In the Bravo room he is the one who may have to explain deterrence to the boy after he understands it himself.
 - **[[Ruth the Maid]]**: Sternly questions her about Constantine and the Scripture; that interrogation — **told from Lucius's POV** (locked — 2026-09-16) — is the reveal of the [[Aurelian Secret Society]].
 - **[[Sasha Veld]]**: The person who will make the industrial difference tactile (plates, bins, relays, microdot). Not a courtier. Worse: a craftsman who thinks like a civilization.
@@ -187,17 +187,19 @@ His political usefulness is that he already believes the two chains on the empir
 
 Related: [[The Uncle]]
 
-## Chain-shirt man — household spy flipped (locked — 2026-09-22)
+## Chain-shirt man — household spy flipped (locked — 2026-09-22; extraction densified — Cycle 17 / 2026-09-22)
 
 **Same unnamed man** (do **not** invent a name — [[Appendix A]]).
 
 - He is the **[[Naevius|Court Spymaster]]'s embedded household spy** at Lucius's estate; his **family is held hostage** in the capital.
 - **Jewish** (assimilated presence outside the Mountain Kingdom).
-- [[Marcus Hale]] convinces Lucius to **flip him as a double agent**.
-- The **[[Aurelian Secret Society|Imperial Nursemaids]]** **smuggle his family out of the capital**.
-- **Same evening** as the chain-shirt reveal: **foiling the killer** = **first proven loyalty after the flip** (already-locked timing: morning shirt → evening foil).
-- **Vow:** if his family is saved, he will **nail his ear to the door** (Exodus 21:5–6) — voluntary lifelong bond.
+- [[Marcus Hale]] convinces Lucius to **flip him as a double agent** (outline ch. 38 — **flip only** in Season 2).
 - After the flip he feeds the spymaster **curated partial misinformation**.
+- **Juicy morsel (Cycle 17):** once the offensive has a real day and path, he is handed — and passes to the [[Naevius]] — a **sanctioned true leak**: **the day the colonists start their thunder run from Lucius's manor to the capital**, **along with the approximate path of advance**, plus essentially a perfectly accurate summary of the war plans and descriptions of the engineering vehicles and new weapons. The colonists know the spymaster can have this entirely accurate information **and not matter at all**, because they are **running straight past the fortified cities**, relying on **airborne logistics** and **advanced engineering vehicles**. Do **not** invent a decoy / false path.
+- **Requested reward / cover:** after giving that morsel, he asks that his family be allowed to go to the orphanage to **"help the children."** Once there, the **[[Aurelian Secret Society|Imperial Nursemaids]]** **secrete them away**. Do **not** invent which orphanage city.
+- **Extraction hour (Cycle 17 — supersedes Season 2 / flip-completion extraction and the ch. 61-tooling guess):** the family move happens **right as the drone strike on the replacement killer is executed** (ch. 62) — lost among the panicked noise of a man being turned to chopped meat by a drone strike from hundreds of miles away. The strike itself precedes the march by a couple of days (garden, 300 miles).
+- **Same evening** as the chain-shirt reveal (ch. 47): **foiling the killer** = **first proven loyalty after the flip** (already-locked timing: morning shirt → evening foil). Family need not yet be extracted for this loyalty proof.
+- **Vow:** if his family is saved, he will **nail his ear to the door** (Exodus 21:5–6) — voluntary lifelong bond.
 
-Resolves Structure Draft household-spy OPEN questions where this answers them. Beats: [[Book I Outline]] ch. 38 / 47 / 48 · SceneNotes [[The Chain Shirt - Notes]] · [[The Slavery Track Opens - Notes]] · [[Court — The Spy's Report - Notes]].
+Resolves Structure Draft household-spy OPEN questions where this answers them. Beats: [[Book I Outline]] ch. 38 / 47 / 48 / 62 · SceneNotes [[The Chain Shirt - Notes]] · [[The Slavery Track Opens - Notes]] · [[The Drone - Notes]] · [[Court — The Spy's Report - Notes]].
 

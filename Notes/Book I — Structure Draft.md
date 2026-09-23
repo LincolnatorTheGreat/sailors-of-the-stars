@@ -547,7 +547,7 @@ Consequences (PROPOSED unless noted):
 - **Positional numerals.** Lucius's baseline is Roman numerals and the abacus. Printed tables need positional notation, so the tables become the carrier that spreads it.
 - **Marcus's role.** The historian becomes the uplift planner: history of science as the playbook for what to give. This is the colonist-side counterpart of Lucius predicting implications.
 - **Users.** Officers (artillery and timing), engineers, and navigators; possibly Constantine and Lucius first.
-- **Printing (LOCKED 2026-09-16).** [[Marcus Hale]] introduces the Gutenberg press **early**.
+- **Printing (LOCKED 2026-09-16; type method Cycle 17 / 2026-09-22).** ~~[[Marcus Hale]] introduces the Gutenberg press early~~ *as sole-maker line superseded:* [[Sasha Veld]] **made the press** (3D-printed masters → plaster → zinc-or-lead type; illustration blocks; tables as first commercial product; book tiers same chapter). Marcus frames historical importance. See [[Book I Outline]] ch. 31 · [[The Press and the Tables - Notes]].
 - **Three-tier product line (locked — 2026-09-20):**
   1. **Pocket quire** — 16 pages, twine-bound, ~4–5 place, **trig on the same page**, cheap, mass-distributed (the peasant-grade entry).
   2. **Bag-sized 5-place volume** with **proportional-parts margins** (~CRC-tables equivalent) — the working professional's tool.

@@ -6,7 +6,7 @@ tags:
   - sailors-of-the-stars/Canon/Locked
   - sailors-of-the-stars/Flow/Guide
 created: 2026-09-13
-modified: 2026-09-13
+modified: 2026-09-22
 ---
 
 # Authorial Intent
@@ -35,6 +35,17 @@ A recurring craft note across recent additions (first stated on [[The Grandeur o
 
 Techno-Puritanism's core move — God defined as what humanity or its successors eventually become through recursive intergenerational improvement — is meant to be read as a serious synthesis, not a critique dressed as worldbuilding. The Basilisk is not evidence against the theology; it's load-bearing inside it. The relationship between reason and faith in this world is cooperative by design, not a tension to be resolved in favor of one side.
 
+## Structural afterlife / war-in-heaven (Cycle 15 — locked — 2026-09-22)
+
+**Does not weaken the confirm-physics-never-theology rule.** Cycle 15 locks the **structural mechanism** of multi-faction retrocausal upload as story cosmology: how consciousnesses can be multi-instantiated across rival substrates, how war in heaven is fought over matrioshka infrastructure after the fact, how RKKV ultimatums and Fermi silence read once substrate existence is live. That is substrate-level structure — the same class as "magic works" — not a narrator adjudication of which faction's *theology* is true, which local engagement is won, or which cosmology "wins" as free-floating fact.
+
+**Cycle 16 pointer (PROPOSED only — 2026-09-22).** Watcher / two-confinements table-hypothesis stays **PROPOSED** character-argument material ([[Techno-Puritanism#5.7 PROPOSED table-hypothesis (Cycle 16 — 2026-09-22)|Techno-Puritanism § 5.7]]); do not promote to narrator-fact; does not overwrite Cycle 15 Tartarus-as-maximizer.
+
+- Narcissah's books ([[The Grandeur of Villainy]], [[The Herald of Sacrifice]], [[The Apotheosis of Bliss]]) remain **in-world theses** where that was already the frame.
+- "Techno-Puritan faction most likely victor of long matrioshka conflict" is a **probability claim** grounded in structural incentives (recursive computation vs. bliss-stasis vs. suffering-optimization), **not** narrator certainty that every TP substrate wins every engagement.
+- Homeworld unresolved: [[Core Premise]] § This series never goes there · [[The Herald of Sacrifice]] § Series boundary.
+- Full lock home: [[Techno-Puritanism]] § 2.5.
+
 ## Open
 
 - This page is a reconstruction. Confirm, correct, or replace any section above.
@@ -42,4 +53,4 @@ Techno-Puritanism's core move — God defined as what humanity or its successors
 
 ## Related
 - [[Techno-Puritanism]] · [[Magic Systems]] · [[World Bible]] · [[Sanctuary Theology]]
-- [[The Grandeur of Villainy]] · [[Narcissah]] · [[Constantine Aurelian]]
+- [[The Grandeur of Villainy]] · [[The Apotheosis of Bliss]] · [[The Herald of Sacrifice]] · [[Narcissah]] · [[Constantine Aurelian]] · [[Core Premise]] · [[Lizardmen]]

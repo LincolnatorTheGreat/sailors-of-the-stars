@@ -164,6 +164,7 @@ Source: [[Book I — Structure Draft]] §20.
 Flashback **inside Marcus's telling** of how they came to this world.
 
 - **Courtyard bolt lead-up (locked — 2026-09-16):** a couple of weeks of "magic" mistranslated as metaphor (from the manor door on) → Lucius discovers Marcus disbelieves magic → Marcus calls it dangerous mysticism with no empirical effect → training yard, lightning bolt. Constantine stays silent about being able to cast (fear of failing). Detail: [[01-28 The Courtyard Bolt]].
+- **Saxton interrupt (locked — Cycle 17 / 2026-09-22):** [[Saxton Hale]]'s first on-page appearance **interrupts** the later theology sitting (ch. 28 Scene 2) after the bolt — unvoiced motive to cheer up Marcus; costume = uninvited wyvern/samples/hug/brotherhood shock. Sitting does not finish that night; Two Catches (ch. 29) finishes the argument. Detail: [[The Courtyard Bolt - Notes]] · [[Saxton Hale]] § First appearance.
 
 ## What the awe is of
 A sufficiently intelligent ancient man can understand a rifle. The revelation is **where the rifle came from**: mines, furnaces, gauges, schools, law, capital, millions of strangers who made parts of a thing they never saw assembled. The rifle is an unremarkable mass-produced object. That is the mind-breaking part.
@@ -189,11 +190,11 @@ Plates/bins, the relay computer, and photo → microdot → die are locked teach
 
 Interleave war and character beats between steps; **never stack** classrooms. Source: [[Book I — Structure Draft]] §3 Movement Two.
 
-1. **Printing press** ([[Marcus Hale]]).
-2. **Log and trig tables**, computer-generated and printed. Marcus's Kepler-history framing and his realization about mass-printed tables happen here. **Three-tier product line locked — 2026-09-20 (pocket quire / 5-place bag volume / 8-place tome; all Astrassil-computed; companion primer bundled with the quire; relay computer = tabulator + pedagogy, not table source) — see [[Book I — Structure Draft]] §11.**
+1. **Printing press** ([[Sasha Veld]] made it — Cycle 17 / 2026-09-22; [[Marcus Hale]] frames historical importance). ~~Marcus introduces a Gutenberg press~~ *as sole-maker line superseded.* Type method: small **3D printer** → letter-block positive masters → negative plaster molds → **zinc or lead** casting (leave alloy open); illustration blocks as well as movable type. Shop tool, not a public wonder lecture.
+2. **Log and trig tables**, computer-generated and printed — **first commercial mass-printed product** of that press; book tiers introduced in the **same chapter** (ch. 31). Marcus's Kepler-history framing and his realization about mass-printed tables happen here. **Three-tier product line locked — 2026-09-20 (pocket quire / 5-place bag volume / 8-place tome; all Astrassil-computed; companion primer bundled with the quire; relay computer = tabulator + pedagogy, not table source) — see [[Book I — Structure Draft]] §11.** Expanded Cycle 12/13 line also includes Euclid companion, miniature pocket edition, **π to 25 digits with its logarithm**.
    - **At the same time, in secret (locked — 2026-09-16):** the colonists print **Scripture as small-print books** and give them to the [[Aurelian Secret Society]] to distribute to the faithful, many of whom have never seen a copy. Copies of **[[The Martyrdom of Man]]** go with them.
-3. **Metrology and bins** → [[01-34 Metrology Before Machines]].
-4. **Basic electric circuits and the telegraph (with Morse)** (locked — 2026-09-16). [[Lucius Aurelian]] immediately sees the use of sending letters across a continent in moments.
+3. **Metrology and bins** → [[01-34 Metrology Before Machines]]. (Gas forge first-light is **earlier**, Season 1 / late ch. 26 — not a ch. 34 prerequisite.)
+4. **Basic electric circuits and the telegraph (with Morse)** (locked — 2026-09-16). [[Lucius Aurelian]] immediately sees the use of sending letters across a continent in moments. **Private spark-gap history demo (Cycle 17 cages the 2026-09-17 exception):** after the telegraph, a **historical, personal, private, secret** demo to **[[Lucius Aurelian]] and [[Constantine Aurelian]]** about the **history of radio**, including why Earth stopped using broadband spark. Not told to anyone else. Not a local spark-gap industry. Issued sets remain tube/transistor; legion pattern unchanged. ~~Lucius alone~~ *superseded — both men in the room.*
 5. **Relay computer.** [[Sasha Veld]] shows him what wired-together relays can do, including recreating the tables locally.
 6. **Photography → microdot → die → fab.**
 7. **Slide rules**, with photo-printed log scales.
