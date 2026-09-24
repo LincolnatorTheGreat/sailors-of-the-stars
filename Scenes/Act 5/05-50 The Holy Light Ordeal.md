@@ -17,7 +17,7 @@ characters:
 location: ""
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Holy Light Ordeal - Notes.md
 created: 2026-09-12
-modified: 2026-09-16
+modified: 2026-09-24
 sourceNote: "[[Narcissah]]"
 wordcount: 1116
 ---
@@ -27,6 +27,8 @@ wordcount: 1116
 > the locks intact or update the codex entry to match.
 
 Weeks, not a montage. Study with clergy in the Christian Mountain Kingdom. It will never work if she is doing it to spite her father. She has to do it out of love for the people she will save. In order to spite him she must learn how to selflessly love strangers enough to die for them — the hardest thing she has ever done.
+
+**Almost-sister beat (LOCKED — CO-26 rev2 / 2026-09-24):** in this later monastery / feigned-repentance arc (not the monologue scene), [[Narcissah]] tells the priests teaching her that the only familial love she has ever known is her adoptive parents that betrayed her — bait for [[Constantine Aurelian|Constantine]]; he first tries to accept her as his almost-sister; she betrays him. Authoritative lock: [[Endgame Locks#Almost-sister beat — monastery feigned repentance (LOCKED — CO-26 rev2 / 2026-09-24)|Endgame Locks § Almost-sister beat — monastery feigned repentance]]. Do not invent further monastery details.
 
 **Supersession notice (2026-09-15):** the 2026-09-13 Constantine-catalyst / accidental-taint / Felix-counsel / without-her-knowledge Apotheosis blocks below those dates are superseded by A9+A10+A11. Use the locked sections that follow.
 

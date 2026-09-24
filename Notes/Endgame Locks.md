@@ -143,11 +143,25 @@ Kyouka is dead for years before the bats. Do not restage her into the puppet cou
 ## Public square (replaces private corner; staging corrected 2026-09-13; A6/A7 pointers 2026-09-15)
 [[Narcissah]] lands on the podium at the end of the victory parade, not a streetlamp, and hijacks Constantine's own microphone. Shield for the monologue only; she is the mosquito conduit **and** plague anchor (A7). Monologue announces the airborne final plague (A6). Daisy's deliberate jumbotron counter interrupts — the hatch's helmet-cam footage played on the same screen the crowd was set up to watch Constantine's speech on — not a tablet from the crowd, and not a hunter interrogation room. Constantine nearly broken by "your worth caused this" and, in the same speech, that the shield is draining [[Faustina Aurelian]] into a husk as she speaks. He does not get a later private reveal of the same fact.
 
-This is not a first meeting. He received her at court, praised the work, ~~almost claimed her~~ *as election almost-sister / about-to-claim-as-family staging superseded — CO-26 / 2026-09-24,* and watched the head go back on. Corrected election motive: he admired her beauty and the good work she was doing representing her town, and the scheme turned that public admiration into humiliation. Where, or whether, the almost-sister beat lands elsewhere is **OPEN** — do not relocate without instruction. Full sequence: [[Narcissah]] · [[05-49 The Public Square]] · [[05-44 Pre-bat — Constantine]] · [[05-46 Pre-bat — Narcissah]].
+This is not a first meeting. He received her at court, praised the work, ~~almost claimed her~~ *as election almost-sister / about-to-claim-as-family staging superseded — CO-26 / 2026-09-24,* and watched the head go back on. Corrected election motive: he admired her beauty and the good work she was doing representing her town, and the scheme turned that public admiration into humiliation. Almost-sister beat relocated → [[Endgame Locks#Almost-sister beat — monastery feigned repentance (LOCKED — CO-26 rev2 / 2026-09-24)|Endgame Locks § Almost-sister beat — monastery feigned repentance]] (LOCKED — CO-26 rev2 / 2026-09-24). Full sequence: [[Narcissah]] · [[05-49 The Public Square]] · [[05-44 Pre-bat — Constantine]] · [[05-46 Pre-bat — Narcissah]].
 
 ## Holy Light ordeal / Apotheosis (A10–A11 pointers — locked 2026-09-15)
 
-- **A10:** deliberate betrayal of Constantine's familial love (supersedes accidental taint / Felix-two-attempts fall). He goes to forgive; arrives mid-spin; she turns to ash in holy light; his fall is believing slow forgiveness birthed a second cosmic horror. [[05-50 The Holy Light Ordeal]] · [[Constantine Aurelian]].
+### Almost-sister beat — monastery feigned repentance (LOCKED — CO-26 rev2 / 2026-09-24)
+
+**Status: LOCKED.** Authoritative home for the almost-sister beat relocated out of pre-bat election staging (CO-26). Chronologically after [[Daisy]]'s reveal at the monologue, but **not** part of that scene.
+
+Lincoln (verbatim):
+
+> "the almost-sister beat is from the endgame, after the reveal by daisy at the monologue, where constantine first tries to accept her as his almost-sister and she betrays him."
+
+> "to clarify, this is NOT part of the monologue scene, this is part of the later arc where narcissah is pretending to be repentant at the monastery in the holy kingdom, and has told the priests teaching her that the only familial love she has ever known is her adoptive parents that betrayed her, specifically as bait for constantine"
+
+**Plain lock:** After [[Daisy]]'s reveal at the monologue ([[05-49 The Public Square]] — Daisy's jumbotron counter), later in the arc where [[Narcissah]] is pretending to be repentant at the [[monastery]] in [[The Mountain Kingdom]] (vault's Christian Mountain Kingdom / Regnum Crucis; existing scene note: study with clergy — [[05-50 The Holy Light Ordeal]]), she has told the priests teaching her that the only familial love she has ever known is her adoptive parents that betrayed her — specifically as bait for [[Constantine Aurelian|Constantine]]. [[Constantine Aurelian|Constantine]] first tries to accept her as his almost-sister; she betrays him. Do **not** re-add this beat to election staging. Do **not** invent further monastery-arc details (priest names; adoptive-parent names beyond the vault's existing adoptive-mother / [[IIreduss|II'red'uss]] framing).
+
+**FLAG:** vault has no named monastery page; [[05-50 The Holy Light Ordeal]] says "Study with clergy in the Christian Mountain Kingdom" without naming a monastery. Wikilink [[monastery]] stands; exact house/name remains unnamed pending Lincoln.
+
+- **A10:** deliberate betrayal of Constantine's familial love (supersedes accidental taint / Felix-two-attempts fall). He goes to forgive; arrives mid-spin; she turns to ash in holy light; his fall is believing slow forgiveness birthed a second cosmic horror. [[05-50 The Holy Light Ordeal]] · [[Constantine Aurelian]]. Almost-sister bait / acceptance → betrayal wires here — see § Almost-sister beat above (LOCKED — CO-26 rev2 / 2026-09-24).
 - **A11:** Narcissah authors and films [[The Apotheosis of Bliss]]; one spin; Constantine in footage; inscribed copy as repenting older sister. Supersedes "without her knowledge" / nymph-prophet accident on the ordeal scene. [[05-50 The Holy Light Ordeal]] · [[The Apotheosis of Bliss]].
 
 ## Faustina fuel (locked — 2026-09-11)

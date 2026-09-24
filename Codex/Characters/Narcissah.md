@@ -152,7 +152,9 @@ While he is still alive and she still loves him, she copies colonial [[Techno-Pu
 
 Moved to scene → [[05-46 Pre-bat — Narcissah]].
 
-**CO-26 election correction:** at the pre-bat election [[Constantine Aurelian]] was **not** about to claim her as family. He admired her beauty and the good work she was doing representing her town, and that public admiration is what the scheme turned into humiliation. ~~Almost-sister / about-to-claim-as-family~~ *removed from election staging.* Where, or whether, the almost-sister beat lands elsewhere is **OPEN** — do not relocate without instruction.
+**CO-26 election correction:** at the pre-bat election [[Constantine Aurelian]] was **not** about to claim her as family. He admired her beauty and the good work she was doing representing her town, and that public admiration is what the scheme turned into humiliation. ~~Almost-sister / about-to-claim-as-family~~ *removed from election staging.* Almost-sister beat relocated → [[Endgame Locks#Almost-sister beat — monastery feigned repentance (LOCKED — CO-26 rev2 / 2026-09-24)|Endgame Locks § Almost-sister beat — monastery feigned repentance]] (LOCKED — CO-26 rev2 / 2026-09-24).
+
+**Endgame note (LOCKED — CO-26 rev2 / 2026-09-24):** almost-sister beat lives in the [[monastery]] / feigned-repentance arc in [[The Mountain Kingdom]] after [[Daisy]]'s monologue reveal — she baits [[Constantine Aurelian|Constantine]] with the claim that her only known familial love was adoptive parents who betrayed her; he first tries to accept her as his almost-sister; she betrays him. See [[Endgame Locks#Almost-sister beat — monastery feigned repentance (LOCKED — CO-26 rev2 / 2026-09-24)|Endgame Locks § Almost-sister beat]].
 
 ## Contracts (locked — 2026-09-11)
 
@@ -182,9 +184,11 @@ Moved to scene → [[05-49 The Public Square]].
 
 **While screaming at the recording-betrayal, she still appreciates the artistry.** She decides to make her father proud one last time: one more scheme — Constantine's genuine forgiveness to save the world, then laugh in his face for the act. That scheme is her foulest betrayal of him; its collapse into real repentance belongs to [[05-50 The Holy Light Ordeal]].
 
-## Holy Light ordeal (locked — 2026-09-11; Constantine's role added 2026-09-13; catalyst supersession locked — 2026-09-15)
+## Holy Light ordeal (locked — 2026-09-11; Constantine's role added 2026-09-13; catalyst supersession locked — 2026-09-15; almost-sister CO-26 rev2 / 2026-09-24)
 
 Moved to scene → [[05-50 The Holy Light Ordeal]].
+
+**Almost-sister bait (LOCKED — CO-26 rev2 / 2026-09-24):** while pretending repentance studying with clergy / at the [[monastery]] in [[The Mountain Kingdom]], she tells the priests the only familial love she has ever known is her adoptive parents that betrayed her — specifically as bait for Constantine. He first tries to accept her as his almost-sister; she betrays him. Authoritative: [[Endgame Locks#Almost-sister beat — monastery feigned repentance (LOCKED — CO-26 rev2 / 2026-09-24)|Endgame Locks § Almost-sister beat]].
 
 **Supersedes the 2026-09-13 "accidental, already-forgiven harm blocks the Light" framing.** The catalyst is deliberate betrayal of Constantine's familial love, not accident.
 

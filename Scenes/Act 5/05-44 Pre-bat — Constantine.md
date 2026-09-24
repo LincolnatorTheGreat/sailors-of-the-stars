@@ -32,7 +32,7 @@ First audience: he admires her beauty and the good work she was doing representi
 
 **Impromptu beheading.** [[Sasha Veld]] is pissed off. She draws, stomps forward, and makes a clean decapitating strike on the laughing woman. They have previously shot liches until they stopped moving. The headless body picks the head up, puts it back, keeps laughing. That is how they learn the skull rule. Public. Everyone who heard him praise her sees this.
 
-~~**Almost-sister.** He was about to claim her as family. The thought that stops him: *what if she already knew the parentage and this was an act with her father?* Fear of the pointed laugh — the tutor-sneer at civilizational scale. Not fear of dying.~~ *Superseded — CO-26 / 2026-09-24: remove from election staging.* Where, or whether, the almost-sister beat lands elsewhere is **OPEN**. Do not relocate without instruction.
+~~**Almost-sister.** He was about to claim her as family. The thought that stops him: *what if she already knew the parentage and this was an act with her father?* Fear of the pointed laugh — the tutor-sneer at civilizational scale. Not fear of dying.~~ *Superseded — CO-26 / 2026-09-24: remove from election staging.* Almost-sister beat relocated → [[Endgame Locks#Almost-sister beat — monastery feigned repentance (LOCKED — CO-26 rev2 / 2026-09-24)|Endgame Locks § Almost-sister beat — monastery feigned repentance]] (LOCKED — CO-26 rev2 / 2026-09-24).
 
 **School** after public schools exist. He does not have to be in the room. Parents keep children home for a month. A large fraction pulled from school.
 
