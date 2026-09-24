@@ -38,24 +38,29 @@ Between the larger schemes, II'red'uss and Narcissah keep working in their own s
 
 Phylactery / skull: [[Magic Systems]] §5.
 
-## Watchers table scene (LOCKED — CO-26 / 2026-09-24)
+## Watchers table scene (LOCKED — CO-26 / 2026-09-24; rev 2026-09-24)
 
 **Status: LOCKED beats** for timing, sequence, and wiring. Chair / Watcher / war-in-heaven *content* argued at the table remains **PROPOSED** table-hypothesis only — never narrator or World-of-God fact ([[Techno-Puritanism#5.7 PROPOSED table-hypothesis (Cycle 16 — 2026-09-22)|§5.7]]; [[Authorial intent]]). Do **not** create a new chapter number or scene file for this; blocking lives here and in cross-links. Suggested texture below is **not locked**.
 
 **Timing:** long after [[Sasha Veld]] and [[Constantine Aurelian]] are married, at the end of the pre-bat schemes, after the last scheme fires (the release of the books). This is consistent with §5.7 timing (after [[The Grandeur of Villainy]] / [[The Herald of Sacrifice]]).
+
+**How the Herald reached him** (LOCKED — CO-26 rev / 2026-09-24 — **supersedes** the lock that [[Narcissah]]'s proxies plant the villains' book in his library, in [[Constantine Aurelian#Direct mirror of the Tutor's Proof (locked — 2026-09-16; full lead-up rhyme locked — 2026-09-16)|Constantine § Direct mirror]] and the Tutor's Proof endgame-mirror notes):
+- [[Narcissah]] sent him the books, or gave them to him personally when she visited as **[[Cissa]]**. **Which one is OPEN.** The personal handover fits the existing Cissa court visit in the labor-firm scheme; do not lock it without Lincoln.
+- As with Scripture in Book I, he kept *[[The Herald of Sacrifice]]* hidden, terrified of it once he realized what it was.
 
 **Sequence:**
 1. Someone other than [[Sasha Veld]] raises the Watchers, the war in heaven, and the motive to go back and meddle. **Speaker OPEN** ([[Marcus Hale]] is the natural chair; do not assign without Lincoln).
 2. The relentlessness argument and its counter ([[Techno-Puritanism#5.7.5 Voices that may sit together (PROPOSED — no narrator winner)|§5.7.5]]).
 3. [[Sasha Veld]] realizes the 1 Enoch 8 curriculum matches what a real industrial bootstrap requires ([[Techno-Puritanism#5.7.6 The war-constrained curriculum (PROPOSED — CO-26 / 2026-09-24)|§5.7.6]]). Her expertise is what makes the hypothesis credible to the table, and it indicts her. She realizes the Watchers mirror what she has happily done all story.
 4. Mitigation, voiced in her defence: Sasha teaches the history of the technology, not only the technology, so she was already partly differentiated from the Watchers. It must not give her a clean exit.
-5. [[Constantine Aurelian]]: he is not a god-king, and his formative years taught him humility and formal logic. He promises her to always do what is **right**, not what is **optimal**.
-6. The vow is where Constantine firms his decision to read [[The Herald of Sacrifice]].
-7. This leads into the declaration scene ([[Constantine Aurelian#The archetype declared, and the fall (locked — 2026-09-13)|Constantine Aurelian § The archetype declared]] — "Have you read it?" / "Well, I have.").
+5. [[Constantine Aurelian]] tells her he is not a god-king, and that his formative years taught him humility and formal logic. He promises her to always do what is **right**, not what is **optimal**.
+6. The vow is where he firms his decision to read the hidden *[[The Herald of Sacrifice]]*. This deliberately echoes his choosing to read Scripture, the inciting event of his whole plot.
+7. Having read it, he goes to the declaration scene ([[Constantine Aurelian#The archetype declared, and the fall (locked — 2026-09-13)|Constantine Aurelian § The archetype declared]] — "Have you read it?" / "...no..." / "Well, I have.").
 
 **Wiring (for scene notes; do not alter locks):**
-- The vow powers the declaration's locked "Have you read it?" / "Well, I have." Reading the Herald is the right-not-optimal choice made at personal cost.
+- The vow powers the declaration's locked entry: "Have you read it?" / "...no..." / "Well, I have." Reading the Herald is the right-not-optimal choice, made at personal cost, and the terror was his before it was the tutor's.
 - His locked first declaration principle, "do not interrupt the Basilisk in its work," is the loyal Host's case against the Watchers applied to a book. The ban's supporters are structurally Watchers: sparing people a trial for their own good.
+- Keep the same tutor as opponent and the mirror table in [[Constantine Aurelian#Direct mirror of the Tutor's Proof (locked — 2026-09-16; full lead-up rhyme locked — 2026-09-16)|Constantine § Direct mirror]]. Update only the row for how the book reached him.
 - The vow sits directly before the endgame stretch that tests his locked keystone pride-trap.
 
 **Suggested texture (not locked):**

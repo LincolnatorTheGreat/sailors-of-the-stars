@@ -24,7 +24,7 @@ startingPoint: On the run after being discovered with Scripture; hidden brillian
 goal: "To be worthy — later declared publicly: to become the archetype every future brave, wise, and great leader and hero will be cut from."
 expectedChange: "Hidden brilliance → sanctuary → conversion late Book I → proposal/acceptance with Sasha (end of Book I; wedding TO CONFIRM) → abdication coda / Crown of Thorns / Faustina mask-off order per RULED 2026-09-16 → restorer who still asks if he is worthy → the Inversion speech → fall after Narcissah's forgive-then-laugh scheme and Apotheosis (A10/A11: believes he forgave too late) → rise OPEN (Felix answer superseded; replacement OPEN) → epilogue: son takes the podium against the Satyr's daughter in the Apotheosis-vs-tracts replacement debate (A12)."
 created: 2026-09-12
-modified: 2026-09-17
+modified: 2026-09-24
 tags:
   - sailors-of-the-stars/Arc/Constantine
   - sailors-of-the-stars/Book/Endgame
@@ -68,7 +68,7 @@ Every mentor on the away team is genuinely excellent in their field and has a pr
 
 ## The inversion (locked — 2026-09-13)
 
-The full, mature expression of the moral-center role above. After [[The Grandeur of Villainy]] and its sequel [[The Herald of Sacrifice]] are in circulation and read — the villains' own books, naming the paperclip-maximizer threat, arguing the lizardmen's gods of horror are as inevitable as the colonists' own God, and laying out the buyout doctrine and documented cult-conversion harm — the heroes who read and understood them are genuinely shaken, exactly as the books intend. Placement tentative: after [[05-52 II'red'uss's Death]], before the Richter epilogue material. **How Constantine himself first confronts a copy for the ban debate is locked below** (planted in his library by [[Narcissah]]'s proxies — mirror of Faustina planting Scripture). Broader recovery/circulation from enemy effects may still coexist; do not collapse them without a later lock.
+The full, mature expression of the moral-center role above. After [[The Grandeur of Villainy]] and its sequel [[The Herald of Sacrifice]] are in circulation and read — the villains' own books, naming the paperclip-maximizer threat, arguing the lizardmen's gods of horror are as inevitable as the colonists' own God, and laying out the buyout doctrine and documented cult-conversion harm — the heroes who read and understood them are genuinely shaken, exactly as the books intend. Placement tentative: after [[05-52 II'red'uss's Death]], before the Richter epilogue material. **How Constantine himself first confronts a copy for the ban debate is locked below.** ~~planted in his library by [[Narcissah]]'s proxies — mirror of Faustina planting Scripture~~ *as library-plant delivery superseded — CO-26 rev / 2026-09-24.* Replacement: [[Narcissah]] sent him the books, or gave them to him personally when she visited as **[[Cissa]]** (**which one is OPEN**; personal handover fits the existing Cissa court visit in the labor-firm scheme — do not lock without Lincoln). As with Scripture in Book I, he kept *[[The Herald of Sacrifice]]* hidden, terrified of it once he realized what it was. See [[Endgame Locks#Watchers table scene (LOCKED — CO-26 / 2026-09-24; rev 2026-09-24)|Endgame Locks § How the Herald reached him]]. Broader recovery/circulation from enemy effects may still coexist; do not collapse them without a later lock.
 
 Constantine is the one who brings them back, and he does it by taking the villains' own argument and inverting it rather than refuting it. He does not dispute that the threat is real or that its shape is now visible — conceding that is what makes the counter land. His answer, close to verbatim:
 
@@ -92,12 +92,12 @@ The opposition puts forward a **prominent thinker** as their champion in the deb
 
 ### Lead-up — full structural rhyme with bringing Scripture (locked — 2026-09-16)
 
-**Watchers table → vow (LOCKED — CO-26 / 2026-09-24):** immediately upstream of this lead-up stretch, the household Watchers / war-in-heaven table ([[Endgame Locks#Watchers table scene (LOCKED — CO-26 / 2026-09-24)|Endgame Locks § Watchers table scene]]; research [[Techno-Puritanism#5.7 PROPOSED table-hypothesis (Cycle 16 — 2026-09-22)|§5.7]]) is where he vows to [[Sasha Veld]] to always do what is **right**, not what is **optimal** — and that vow is where he firms the decision to read [[The Herald of Sacrifice]]. Speaker who raises Watchers: **OPEN** ([[Marcus Hale]] natural; not assigned).
+**Watchers table → vow (LOCKED — CO-26 / 2026-09-24; rev 2026-09-24):** immediately upstream of this lead-up stretch, the household Watchers / war-in-heaven table ([[Endgame Locks#Watchers table scene (LOCKED — CO-26 / 2026-09-24; rev 2026-09-24)|Endgame Locks § Watchers table scene]]; research [[Techno-Puritanism#5.7 PROPOSED table-hypothesis (Cycle 16 — 2026-09-22)|§5.7]]) is where he tells [[Sasha Veld]] he is not a god-king and vows to always do what is **right**, not what is **optimal** — and that vow is where he firms the decision to read the hidden *[[The Herald of Sacrifice]]*, deliberately echoing his choosing to read Scripture. Having read it, he goes to the declaration. Speaker who raises Watchers: **OPEN** ([[Marcus Hale]] natural; not assigned).
 
 The **entire** character-beat structure leading into the declaration reflects the decision in [[01-01 The Tutor's Proof]] to bring Scripture to the tutor. Not only the final quote gesture — the approach path too.
 
-1. **The plant.** [[Narcissah]]'s proxies arrange to **plant the book in Constantine's own library** (inverse of [[Faustina Aurelian]] planting Scripture for him).
-2. **He finds it** — and is **terrified** when he realizes what it is.
+1. **~~The plant.~~ How the Herald reached him (CO-26 rev / 2026-09-24).** ~~[[Narcissah]]'s proxies arrange to **plant the book in Constantine's own library** (inverse of [[Faustina Aurelian]] planting Scripture for him).~~ *Library-plant delivery superseded — CO-26 rev / 2026-09-24.* [[Narcissah]] sent him the books, or gave them to him personally when she visited as **[[Cissa]]**. **Which one is OPEN.** The personal handover fits the existing Cissa court visit in the labor-firm scheme; do not lock it without Lincoln.
+2. **He kept it hidden** — and is **terrified** when he realizes what it is (as with Scripture in Book I).
 3. **Losing while right.** In the open-court / ban-law fights he is **losing debates to the old tutor** when he **knows he is right**, citing **every secondary source** he can to keep the ban from passing — same stall-pattern as secondary sources before Scripture.
 4. **One source left.** Eventually, just as with Scripture, he has **only one source left**.
 5. **Unlike Scripture:** this book is **genuinely just as horrible as it is claimed to be**. Scripture's horror was the court's lie; the Herald's horror is real.
@@ -124,7 +124,7 @@ The declaration, its lead-up, and the live reading/commentary are a **direct str
 
 | | Book I — [[01-01 The Tutor's Proof]] | Endgame — open-court declaration |
 |---|---|---|
-| Who plants the book | [[Faustina Aurelian]] (love / rescue) | [[Narcissah]]'s proxies (trap / setup) |
+| How the book reached him | [[Faustina Aurelian]] plants Scripture (love / rescue) | ~~[[Narcissah]]'s proxies plant in his library (trap / setup)~~ *superseded — CO-26 rev / 2026-09-24:* [[Narcissah]] sent the books **or** gave them personally as **[[Cissa]]** (**OPEN** which); he kept *[[The Herald of Sacrifice]]* hidden, terrified once he knew what it was |
 | He finds it | Scripture in the library | Villains' book in **his** library — **terrified** when he knows what it is |
 | Stall | Secondary sources first | Secondary sources in debate; **losing to the tutor while knowing he is right** |
 | Last resort | Only Scripture left | Only the villains' book left |

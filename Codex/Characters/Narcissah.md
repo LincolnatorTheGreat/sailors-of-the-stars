@@ -104,9 +104,11 @@ She is [[Constantine Aurelian]]'s villainous mirror in the one place it matters 
 
 **Correction, 2026-09-13 — this is not reread-only; I had the timeline wrong.** [[The Herald of Sacrifice]] is already published and spreading by the time of [[05-49 The Public Square]] — the crowd already has the buyout doctrine in their heads when she speaks. She says the fourth knife outright, into Constantine's own hijacked microphone, to an audience who understands immediately: refusing the invasion's demand for submission is not just death, it is death plus forfeited exemption from eternal torment, by the book's own logic. Her real target in that scene is not even Constantine — see [[Daisy#The old enemy (locked — 2026-09-13)|Daisy § The old enemy]].
 
-## The Herald of Sacrifice (locked — 2026-09-13)
+## The Herald of Sacrifice (locked — 2026-09-13; Constantine delivery — CO-26 rev / 2026-09-24)
 
 Her own solo continuation of [[The Grandeur of Villainy]], published as a direct sequel and framed in-world as a proud grandfather's pride: the cosmic horror the first book pronounces is II'red'uss's grandchild, because she is the one who devised the mechanism of its creation. Where the first book is philosophy and pronouncement, this one is the "why you should" and the "how to buy your way out" — the buyout doctrine, the counter-doctrine to colonist Hell-as-deletion, and the documented, ongoing conversion of readers into actual sacrificial cultists. Full detail, including an explicit note on what this vault will not dramatize: [[The Herald of Sacrifice]].
+
+**How Constantine got his copy (LOCKED — CO-26 rev / 2026-09-24):** ~~proxies plant the villains' book in his library~~ *as delivery lock superseded where it lived — CO-26 rev / 2026-09-24.* She sent him the books, or gave them to him personally when she visited as **[[Cissa]]**. **Which one is OPEN.** The personal handover fits the existing Cissa court visit in the labor-firm scheme ([[05-46 Pre-bat — Narcissah]]); do not lock it without Lincoln. See [[Endgame Locks#Watchers table scene (LOCKED — CO-26 / 2026-09-24; rev 2026-09-24)|Endgame Locks § How the Herald reached him]].
 
 ## Signature art (locked — 2026-09-10; willing-blood final phase locked — 2026-09-16; known-betrayal test locked — 2026-09-16)
 
