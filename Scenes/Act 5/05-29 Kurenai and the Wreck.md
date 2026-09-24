@@ -1,7 +1,7 @@
 ---
 type: scene
 title: Kurenai and the Wreck
-sequence: 29
+sequence: 72
 act: 5
 chapter: 5
 status: idea
@@ -18,7 +18,7 @@ characters:
 location: ""
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/Kurenai and the Wreck - Notes.md
 created: 2026-09-12
-modified: 2026-09-15
+modified: 2026-09-24
 sourceNote: "[[Tetsuyama Kurenai]]"
 wordcount: 143
 ---

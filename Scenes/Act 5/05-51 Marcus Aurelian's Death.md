@@ -1,7 +1,7 @@
 ---
 type: scene
 title: Marcus Aurelian's Death
-sequence: 51
+sequence: 95
 act: 5
 chapter: 5
 status: idea
@@ -12,7 +12,7 @@ characters:
 location: ""
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/Marcus Aurelian's Death - Notes.md
 created: 2026-09-12
-modified: 2026-09-15
+modified: 2026-09-24
 sourceNote: "[[Marcus Aurelian]]"
 wordcount: 255
 ---

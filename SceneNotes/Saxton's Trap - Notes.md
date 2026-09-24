@@ -1,6 +1,6 @@
 ### Scene notes — [[01-49 Saxton's Trap]] (locked reference)
 
-> [!NOTE] Full draft/blocking lives in the scene file. Beat locks only — **do not draft prose**.
+> [!NOTE] Blocking and beats live here — the scene file is the manuscript. Beat locks only — **do not draft prose**.
 
 ## Beats (locked — 2026-09-22) — muzzle link in the three-part bonding arc
 

@@ -15,6 +15,10 @@ modified: 2026-09-22
 
 A single combined autobiography, credited to [[IIreduss|II'red'uss]] and [[Narcissah]]. Cover: ordinary business-biography framing, father and daughter, their rise, their success. Inside: a laid-out thesis on how they intend to become the model archetype every future villain is cut from. Deliberately written as a dark mirror of [[The Martyrdom of Man|*The Martyrdom of Man*]], the colonists' holy book — and deliberately seductive rather than merely shocking, written in a disturbingly charming register that means to bring a reader around to actually seeing beauty in artistic sadism, not just conclude intellectually that it exists. Nearly anyone who reads and understands it is genuinely shaken.
 
+## Release and distribution (locked — 2026-09-24; CO-27)
+
+*[[The Grandeur of Villainy]]* and *[[The Herald of Sacrifice]]* are released **at the end of the business (labor-firm) scheme**. This mirrors wealthy, successful entrepreneurs having biographies written about them, or writing their own autobiographies. The labor firm is the **last pre-bat scheme**, so [[05-52 II'red'uss's Death]] comes after the books. They also **"generously" send copies to random people all over the empire** to "help drive sales from the release." **The [[Cissa]] handover stays OPEN:** the mass mailing makes "sent" plausible, but Lincoln has **not** ruled — do not resolve it. See [[Endgame Locks]] § Pre-bat trilogy, item 3.
+
 ## The thesis (locked — 2026-09-13)
 
 The core argument, stated precisely: *if ever-increasing growth of goodness is assumed real — the colonists' own recursive-improvement doctrine — then by the identical logic, ever-increasing evil is destined to grow and match it.* His contribution is this symmetry argument, run from the colonists' own cosmology in the opposite direction. Hers is naming what the matching evil actually is.

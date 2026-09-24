@@ -4,7 +4,7 @@ title: Tag Scheme
 created: 2026-09-12
 modified: 2026-09-13
 tags:
-  - Flow/Guide
+  - sailors-of-the-stars/Flow/Guide
 ---
 
 # Tag Scheme

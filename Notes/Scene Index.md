@@ -18,6 +18,9 @@ modified: 2026-09-16
 
 # Scene Index
 
+> [!WARNING] File numbers were reused on 2026-09-17 and again in CO-27; this page predates both; use [[Book I Outline]] as the Book I index.
+> *(Added 2026-09-24; CO-27. Regenerate vs archive is a Part 4 decision — not taken.)*
+
 Generated at migration. Storyline's Storyline / Corkboard / Timeline views are
 the live version of this; the table is for reading order at a glance.
 
@@ -28,20 +31,20 @@ the live version of this; the table is for reading order at a glance.
 > | Scene | Old index slot | Where its own locks put it |
 > |---|---|---|
 > | [[01-12 The Peace Offering]] | 1.5 (before the planted book) | After the palace escape |
-> | [[01-23 Ruth's Fertility Offer]] | 3.5 (before the spymaster report) | After Heaven clears, before the manor |
+> | [[01-21 Ruth's Fertility Offer]] | 3.5 (before the spymaster report) | After Heaven clears, before the manor |
 > | [[01-02 The Spymaster's Validation]] | 4 | Inside the opening tutor sequence (right after tutor one) |
-> | [[01-29 Two Catches Only]], [[01-29 Two Catches Only]] | 6–7 | After the bolt and the Later Sitting |
-> | [[01-34 Metrology Before Machines]] | 8 (before the bolt) | Bolt is week one or two; metrology comes later |
+> | [[01-28 Two Catches Only]], [[01-28 Two Catches Only]] | 6–7 | After the bolt and the Later Sitting |
+> | [[01-33 Metrology Before Machines]] | 8 (before the bolt) | Bolt is week one or two; metrology comes later |
 > | [[01-16 Book I Forest — Sasha]], [[01-16 Book I Forest — Sasha]] | 14–15 (after the terror ladder) | The opening forest ambush |
 > | [[01-20 Jack's Paladin Thread]] | 16 | Endgame material (water tower); **not a Book I scene** |
 >
-> **Two Catches vs [[Sanctuary Theology]] — RULED (2026-09-16):** Sanctuary Theology **step 3** stands. [[01-29 Two Catches Only]] is **after the Later Sitting** (itself after both men have slept on the bolt), **not** the same sitting as the courtyard bolt. Scene-file “Same sitting…” wording is ~~struck / superseded~~ — see the scene file.
+> **Two Catches vs [[Sanctuary Theology]] — RULED (2026-09-16):** Sanctuary Theology **step 3** stands. [[01-28 Two Catches Only]] is **after the Later Sitting** (itself after both men have slept on the bolt), **not** the same sitting as the courtyard bolt. Scene-file “Same sitting…” wording is ~~struck / superseded~~ — see the scene file.
 >
-> **End-of-Book-I order — RULED (2026-09-16):** proposal → acceptance → Faustina tears exit → [[01-66 The Crown of Thorns]] → Faustina’s reveal ([[01-22]] / [[01-25]]). Index rows below put Crown before Mask Off / Coda.
+> **End-of-Book-I order — RULED (2026-09-16):** proposal → acceptance → Faustina tears exit → [[01-66 The Crown of Thorns]] → Faustina’s reveal ([[01-68 Faustina's Mask Off]] / [[01-25 Book I Coda — First Succubus]] *(archived)*; links retargeted from bare old numbers — CO-27). Index rows below put Crown before Mask Off / Coda.
 
 > **Storyline `sequence` sync (locked — 2026-09-16):** Act 1 scene frontmatter `sequence:` values were renumbered 1–25 to match this reading order (Peace Offering before forest; bolt → Later Sitting → Two Catches). Filenames unchanged. Act 2+ starts at existing sequences ≥26 — not renumbered in this pass. [[01-20 Jack's Paladin Thread]] kept at sequence 25 as endgame mis-file last among Act 1 files.
 >
-> Consolidation candidates (not reordered away): bolt = 01-12+01-13+01-14; ~~forest = 01-18+01-19~~ **Cycle 24:** forest/Taillights pulse = [[01-16 Book I Forest — Sasha]] / [[Book I Forest — Sasha - Notes]] (01-17 Taillights pointer consolidated; archived Vespera merge retained); mask-off = 01-22+01-25. Non-scenes: [[01-08 The Teaching Split]], [[01-23 The Courtesan]]. Ch. 9 title locked Cycle 20: [[01-09 The Palace Escape]] (was "Ruth Refuses the Confiscation"); full blocking in [[The Palace Escape - Notes]]. Ch. 10 densify Cycle 21: [[01-10 The Guard, the Closet, the Bedsheets]] / [[The Guard, the Closet, the Bedsheets - Notes]] (throat-slit staging of bribed door-guards; [[Naevius]] bury-it). Chs. 11–14 densify: [[The Interrogation - Notes]], [[The Peace Offering - Notes]], [[Interlude — The Assassin Leader - Notes]], [[The Road - Notes]]. Ch. 15 densify Cycle 22/23: [[01-15 Interlude — The Chess Humiliation]] / [[Interlude — The Chess Humiliation - Notes]] (chess humiliation; caravan report first as confused intel). Ch. 16 densify Cycle 24: [[01-16 Book I Forest — Sasha]] / [[Book I Forest — Sasha - Notes]] (Incident Two; forest→Taillights/Ruth pulse; VR flashback NOT here). **Cycle 25:** wrist/heartbeat ladder — ch.3 Faustina flinch ([[The Planted Book - Notes]]); ch.7 Ruth's Morning **POV→[[Constantine Aurelian]]** + wrist habit ([[Ruth's Morning - Notes]]); ch.9 escape practical ([[The Palace Escape - Notes]]); ch.14 palace-feet ([[The Road - Notes]]); Forest pulse cross-link. Outline ch. 17 = Heaven wake / colonists flashback start. Ch. 59/60 densify: [[The Terror Ladder - Notes]], [[That Night — the Yields - Notes]] (NLB/FFRE). Ruth Refuses pair removed (Palace Escape canonical).
+> Consolidation candidates (not reordered away): bolt = 01-12+01-13+01-14; ~~forest = 01-18+01-19~~ **Cycle 24:** forest/Taillights pulse = [[01-16 Book I Forest — Sasha]] / [[Book I Forest — Sasha - Notes]] (01-17 Taillights pointer consolidated; archived Vespera merge retained); mask-off = 01-22+01-25. Non-scenes: [[01-08 The Teaching Split]], [[01-23 The Courtesan]]. Ch. 9 title locked Cycle 20: [[01-09 The Palace Escape]] (was "Ruth Refuses the Confiscation"); full blocking in [[The Palace Escape - Notes]]. Ch. 10 densify Cycle 21: [[01-10 The Guard, the Closet, the Bedsheets]] / [[The Guard, the Closet, the Bedsheets - Notes]] (throat-slit staging of bribed door-guards; [[Naevius]] bury-it). Chs. 11–14 densify: [[The Interrogation - Notes]], [[The Peace Offering - Notes]], [[Interlude — The Assassin Leader - Notes]], [[The Road - Notes]]. Ch. 15 densify Cycle 22/23: [[01-15 Interlude — The Chess Humiliation]] / [[Interlude — The Chess Humiliation - Notes]] (chess humiliation; caravan report first as confused intel). Ch. 16 densify Cycle 24: [[01-16 Book I Forest — Sasha]] / [[Book I Forest — Sasha - Notes]] (Incident Two; forest→Taillights/Ruth pulse; VR flashback NOT here). **Cycle 25:** wrist/heartbeat ladder — ch.3 Faustina flinch ([[The Planted Book - Notes]]); ch.7 Ruth's Morning **POV→[[Constantine Aurelian]]** + wrist habit ([[Ruth's Morning - Notes]]); ch.9 escape practical ([[The Palace Escape - Notes]]); ch.14 palace-feet ([[The Road - Notes]]); Forest pulse cross-link. Outline ~~ch. 17~~ ch. 20 = Heaven wake; colonists' flashback = ch. 18 (CO-27). Ch. 59/60 densify: [[The Terror Ladder - Notes]], [[That Night — the Yields - Notes]] (NLB/FFRE). Ruth Refuses pair removed (Palace Escape canonical).
 
 | # | Act | Scene | Beat notes came from |
 |---|---|---|---|
@@ -53,15 +56,15 @@ the live version of this; the table is for reading order at a glance.
 | 3.5 | 1 | [[01-12 The Peace Offering]] | [[Faustina Aurelian#Long game (locked — 2026-09-08)\|Faustina Aurelian § Long game]] / [[Felix Aurelian]] § peace offering (RULED timeline 2026-09-16) — after palace escape | — **before forest**; Storyline sequence 6 (2026-09-16)
 | 3.6 | 1 | [[01-16 Book I Forest — Sasha]] | [[Book I Forest — Sasha - Notes]] (Cycle 24) / [[Sasha Veld#Book I forest (locked — 2026-09-11)\|Sasha Veld § Book I forest]] — Incident Two; forest→Taillights/Ruth pulse |
 | 3.7 | 1 | [[01-16 Book I Forest — Sasha]] | [[Vespera#Book I forest (locked — 2026-09-11)\|Vespera § Book I forest]] (locked — 2026-09-11) — same ch.16 engagement (Vespera AR trajectories); Taillights pulse consolidated Cycle 24 |
-| 4.5 | 1 | [[01-23 Ruth's Fertility Offer]] | [[Ruth the Maid#Fertility beat — egg extraction (locked — 2026-09-13)\|Ruth the Maid § Fertility beat]] — after Heaven, before manor |
+| 4.5 | 1 | [[01-21 Ruth's Fertility Offer]] | [[Ruth the Maid#Fertility beat — egg extraction (locked — 2026-09-13)\|Ruth the Maid § Fertility beat]] — after Heaven, before manor |
 | 5 | 1 | [[01-08 The Teaching Split]] | [[Lucius Aurelian#Teaching split (locked — 2026-09-10)\|Lucius Aurelian § Teaching split]] (locked — 2026-09-10) — rules/state note, not a scene |
-| 6 | 1 | [[01-28 The Courtyard Bolt]] | [[Courtyard Bolt]] § Courtyard Bolt |
-| 7 | 1 | [[01-28 The Courtyard Bolt]] | [[Marcus Hale#Courtyard bolt (locked — 2026-09-11 / theology 2026-09-12)\|Marcus Hale § Courtyard bolt]] (locked — 2026-09-11 / theology 2026-09-12) |
-| 8 | 1 | [[01-28 The Courtyard Bolt]] | [[Sanctuary Theology]] § 1. Same night as the bolt |
-| 9 | 1 | [[01-28 The Courtyard Bolt]] | [[Sanctuary Theology]] § 2. Later sitting (locked — 2026-09-12) |
-| 10 | 1 | [[01-29 Two Catches Only]] | [[Lucius Aurelian#Core conceit — two catches only (locked — 2026-09-10)\|Lucius Aurelian § Core conceit]] — [[Sanctuary Theology]] step 3 **RULED (2026-09-16)**; after Later Sitting, not same sitting; Storyline sequence 15 |
-| 11 | 1 | [[01-29 Two Catches Only]] | [[Lucius Aurelian#First *Astrassil* (locked — 2026-09-10)\|Lucius Aurelian § First *Astrassil*]] (locked — 2026-09-10) — was broken link `01-07 First Astrassil` |
-| 12 | 1 | [[01-34 Metrology Before Machines]] | [[Sasha Veld#Book I teaching (locked — 2026-09-07)\|Sasha Veld § Book I teaching]] (locked — 2026-09-07) — after bolt |
+| 6 | 1 | [[01-27 The Courtyard Bolt]] | [[Courtyard Bolt]] § Courtyard Bolt |
+| 7 | 1 | [[01-27 The Courtyard Bolt]] | [[Marcus Hale#Courtyard bolt (locked — 2026-09-11 / theology 2026-09-12)\|Marcus Hale § Courtyard bolt]] (locked — 2026-09-11 / theology 2026-09-12) |
+| 8 | 1 | [[01-27 The Courtyard Bolt]] | [[Sanctuary Theology]] § 1. Same night as the bolt |
+| 9 | 1 | [[01-27 The Courtyard Bolt]] | [[Sanctuary Theology]] § 2. Later sitting (locked — 2026-09-12) |
+| 10 | 1 | [[01-28 Two Catches Only]] | [[Lucius Aurelian#Core conceit — two catches only (locked — 2026-09-10)\|Lucius Aurelian § Core conceit]] — [[Sanctuary Theology]] step 3 **RULED (2026-09-16)**; after Later Sitting, not same sitting; Storyline sequence 15 |
+| 11 | 1 | [[01-28 Two Catches Only]] | [[Lucius Aurelian#First *Astrassil* (locked — 2026-09-10)\|Lucius Aurelian § First *Astrassil*]] (locked — 2026-09-10) — was broken link `01-07 First Astrassil` |
+| 12 | 1 | [[01-33 Metrology Before Machines]] | [[Sasha Veld#Book I teaching (locked — 2026-09-07)\|Sasha Veld § Book I teaching]] (locked — 2026-09-07) — after bolt |
 | 13 | 1 | [[01-53 The Jericho Demonstration]] | [[Sasha Veld#Current pride and blind spot (locked — 2026-09-12)\|Sasha Veld § Current pride and blind spot]] (locked — 2026-09-12) |
 | 14 | 1 | [[01-59 The Terror Ladder]] | [[Lucius Aurelian#Realization — Terror ladder (locked — 2026-09-07)\|Lucius Aurelian § Realization]] — Terror ladder (locked — 2026-09-07) |
 | 15 | 1 | [[01-64 Book I Closer — Abdication]] | [[Constantine Aurelian#Book I closer (locked — 2026-09-11)\|Constantine Aurelian § Book I closer]] — then proposal/acceptance (RULED) |

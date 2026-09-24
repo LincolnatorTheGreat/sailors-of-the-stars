@@ -18,7 +18,7 @@ He has lived his entire life inside a palace. He has never walked more than the 
 
 #### Ruth's account — the Imperial Nursemaids and the Shattering
 
-The organization: the [[The Imperial Nursemaids|Imperial Nursemaids]], founded by [[Caesar Aurelian]]'s empress to protect imperial children from exposure. The outer layer of ordinary members runs orphanages and believes sincerely that this is their whole purpose and calling. The inner circle — the [[Ladies of Our Martyr]] — knows the true history and the true purpose: the organization exists to preserve the bloodline and wait for the moment to act.
+The organization: the [[The Imperial Nursemaids|Imperial Nursemaids]], founded by [[Caesar Aurelian]]'s empress to protect imperial children from exposure. The outer layer of ordinary members runs orphanages and believes sincerely that this is their whole purpose and calling. The inner circle — the [[The Imperial Nursemaids#Ladies of Our Martyr|Ladies of Our Martyr]] — knows the true history and the true purpose: the organization exists to preserve the bloodline and wait for the moment to act.
 
 The Shattering: the history of what happened from the Nursemaids' own institutional memory. How the Christian heir was real and legitimate — the conversion was genuine, the claim was valid, the persecution was injustice dressed as law. How the organization has maintained itself across generations since then: the recruitment, the secrecy, the patient work of keeping certain people alive who would otherwise have been quietly erased. What they believe they are waiting for.
 

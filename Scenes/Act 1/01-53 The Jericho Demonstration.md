@@ -20,14 +20,14 @@ wordcount: 293
 ---
 > [!NOTE] Scene notes — [[The Jericho Demonstration - Notes]]
 > [!NOTE] POV (Batch 10 — 2026-09-17)
-> The local smith. Unnamed; do not invent a name. Same smith as ch. 33–34, 45.
+> The local smith. Unnamed; do not invent a name. Same smith as ch. 32–33, 45.
 
 > [!NOTE] POV (Batch 6 — 2026-09-16)
 > Unnamed local smith — leave frontmatter `pov` empty.
 
 
 > [!NOTE] Beat notes — new material, locked 2026-09-12, from [[Sasha Veld]] § Current pride and blind spot
-> Placed after [[01-34 Metrology Before Machines]]: local smiths need to have already engaged with real precision metrology, and to have helped hand-build parts themselves, for the ending to land.
+> Placed after [[01-33 Metrology Before Machines]]: local smiths need to have already engaged with real precision metrology, and to have helped hand-build parts themselves, for the ending to land.
 
 Sasha is more enthusiastic about building weapons than shields — it is easier, in both steel blades and modern systems, to make a sword or a missile than a suit of armor or a tank. She is drawn to spectacular explosions the way rednecks are drawn to inadvisable things with tannerite in the backyard. [[Vespera]]'s own personality is a reflection of her partner, and it is Vespera who gives this demonstration its shape.
 

@@ -3,7 +3,7 @@ type: research
 title: Appendix A
 researchType: worldbuilding
 created: 2026-09-12
-modified: 2026-09-22
+modified: 2026-09-24
 tags:
   - sailors-of-the-stars/Book/I
   - sailors-of-the-stars/Book/II
@@ -30,7 +30,6 @@ tags:
 | Head nurse | Imperial Nursemaids |
 | Historical Empress (Caesar Aurelian's wife) | [[Caesar Aurelian]] |
 | Previous Christian empress | which empress OPEN |
-| Lucius's first-ally local noble | [[Lucius Aurelian]] § First ally |
 | That noble's huntsman | [[Lucius Aurelian]] § First ally |
 | Assassin leader | [[Naevius]] § The two assassins |
 | His replacement | [[Naevius]] § The two assassins |
@@ -49,11 +48,19 @@ tags:
 | Villager/patient POV | unnamed |
 | Faustina's mother | [[Faustina Aurelian]] / [[Tullia]] |
 | Orithyia's daughter | [[Orithyia]] · fate OPEN |
-| Constantine's childhood friend (son of the local noble; future imperial consort; navy first mate turned AWOL; first colonial carrier captain) | [[Constantine's childhood friend]] — **name OPEN; do not invent** |
 | Tamamo's successor daughter (working name "Suzu") | [[Suzu — Tamamo's successor daughter]] — **personal name OPEN; do not invent** |
-| Ch. 26 guard captain (duels Sasha) | [[Book I Outline]] ch. 26 — **unnamed; do not invent** |
-| First colonial aircraft carrier hull/class | [[Constantine's childhood friend]] § The carrier — **name OPEN** |
+| Ch. 25 guard captain (duels Sasha) | [[Book I Outline]] ch. 25 — **unnamed; do not invent** |
+| First colonial aircraft carrier hull/class | [[Laelius Terentius]] § The carrier — **name OPEN** |
+| Ruth's first husband | [[Ruth the Maid]] |
 | Particularly fertile bunny-girl witch (Tullia's coven; Rebecca dark mirror; inverted maternal / pregnancy-to-sacrifice fuel) | [[Witches]] · [[Tullia]] · [[Rabbit People]] — **name OPEN; do not invent** |
+
+## Deliberately unnamed — craft choice, do not promote to open
+
+Namelessness here is intentional (see [[Canon Locks and Open Names]]). Do not invent names and do not move these into Still OPEN.
+
+| Role | Where the marker lives |
+|---|---|
+| The cast-night chaperone (the nameless adult who witnesses Constantine's night cast for [[Laelius Terentius\|Laelius]], separates the boys, and reports to the spymaster) | [[Constantine Aurelian]] § The lightning cast night (locked — 2026-09-24; CO-27) |
 
 ## Named later on the page — do not invent now
 
@@ -77,6 +84,8 @@ tags:
 - Figurehead emperor — [[Felix Aurelian]]
 - Constantine's sisters — [[Sabina Aurelian]], [[Lucilla Aurelian]]
 - Tutors — Heliodorus / Quintus
+- Constantine's childhood friend — [[Laelius Terentius]] (locked — 2026-09-24; CO-27)
+- Lucius's first-ally local noble — [[Varro Terentius]] (locked — 2026-09-24; CO-27; [[House Terentius]])
 - Sword of Christ — Gideon
 - Snow-elf princess / glacier knight — Isolde / Ansgar
 - First-sculpture witness — Ionas
@@ -105,6 +114,6 @@ tags:
 - Faustina's birth state — Occidens
 - Mountain Kingdom — Regnum Crucis, Jerusalem, Jericho, Capernaum, Galilee
 
-Named lasting grafts (Kyouka-limited ~twelve, order of magnitude): [[Kyouka]], [[Tullia]], [[Otrera]], [[Thalestris]], [[Fulvia]], [[Vestia]], [[Fabia]], [[Hippodamia]], [[Orithyia]], [[Hortensia]], [[Vipsania]], [[Sulpicia]], [[Hilaria]]. Faustina aspiring, not yet a member. Faustina's mother still unnamed. Fabia sits outside Tullia's "about twelve" with Fulvia / Vestia / Hortensia / Vipsania / Sulpicia / Hilaria — no census reconciliation.
+Named lasting grafts (Kyouka-limited ~twelve, order of magnitude): [[Kyouka]], [[Tullia]], [[Otrera]], [[Thalestris]], [[Fulvia]], [[Vestia]], [[Fabia]], [[Hippodamia]], [[Orithyia]], [[Hortensia]], [[Vipsania]], [[Sulpicia]], [[Hilaria]]. Faustina aspiring, not yet a member. Faustina's mother still unnamed. ~~Fabia sits outside Tullia's "about twelve" with Fulvia / Vestia / Hortensia / Vipsania / Sulpicia / Hilaria — no census reconciliation.~~ *superseded — CO-27 (2026-09-24):* **There are no succubi outside the ~twelve. All of them were made by [[Kyouka]] personally.** "About twelve" is a rough order of magnitude, not a hard number (locked — 2026-09-24; CO-27; reaffirms 2026-09-20).
 
 Related: [[Name Roster]] · [[TODO]] · [[World Bible]]

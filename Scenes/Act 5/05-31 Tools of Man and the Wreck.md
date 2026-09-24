@@ -1,7 +1,7 @@
 ---
 type: scene
 title: Tools of Man and the Wreck
-sequence: 31
+sequence: 74
 act: 5
 chapter: 5
 status: idea
@@ -15,7 +15,7 @@ characters:
 location: ""
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/Tools of Man and the Wreck - Notes.md
 created: 2026-09-12
-modified: 2026-09-15
+modified: 2026-09-24
 sourceNote: "[[Kyouka]]"
 wordcount: 365
 ---

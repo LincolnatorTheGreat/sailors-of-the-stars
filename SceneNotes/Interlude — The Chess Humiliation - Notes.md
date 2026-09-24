@@ -44,7 +44,7 @@ The spymaster is a petty, arrogant man with a deep inferiority complex. Every me
 
 #### Structural note (locked 2026-09-16)
 
-The caravan report in this chapter is how the reader first hears about the away team — as confused, second-hand intelligence from a spy who doesn't understand what he saw. The reader will see Jack's first blade-catch first-hand in the colonists' own flashback later (ch. 22, Marcus's Story). The sequence is deliberate: confused report first, clear view second. (Away-team blade catch = Jack — metal arm / cross tattoo — per this structural note → ch. 22 [[01-22 Marcus's Story]] / [[Marcus's Story - Notes]].)
+The caravan report in this chapter is how the reader first hears about the away team — as confused, second-hand intelligence from a spy who doesn't understand what he saw. The reader will see Jack's first blade-catch first-hand in the colonists' own flashback later (ch. 18, Marcus's Story). The sequence is deliberate: confused report first, clear view second. (Away-team blade catch = Jack — metal arm / cross tattoo — per this structural note → ch. 18 [[01-18 Marcus's Story]] / [[Marcus's Story - Notes]].)
 
 #### Chess mechanics note
 
@@ -67,4 +67,4 @@ Cycle 22 beat 4 (clean master-game after the joke, then loses) and Cycle 22's st
 
 #### Handoff
 
-Ch. 16 — the forest / Taillights / Ruth's pulse, Constantine's POV ([[Book I Forest — Sasha - Notes]]; Cycle 24). Ch.16 is the **second** sword-catch as lived; this chapter's caravan report remains confused-report-first; clear first catch stays ch.22.
+Ch. 16 — the forest / Taillights / Ruth's pulse, Constantine's POV ([[Book I Forest — Sasha - Notes]]; Cycle 24). Ch.16 is the **second** sword-catch as lived; this chapter's caravan report remains confused-report-first; clear first catch stays ch. 18 (renumbered — CO-27; was ch. 22).

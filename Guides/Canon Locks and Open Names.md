@@ -4,9 +4,9 @@ title: Canon Locks and Open Names
 created: 2026-09-12
 modified: 2026-09-12
 tags:
-  - Canon/Locked
-  - Canon/Open
-  - Flow/Guide
+  - sailors-of-the-stars/Canon/Locked
+  - sailors-of-the-stars/Canon/Open
+  - sailors-of-the-stars/Flow/Guide
 ---
 
 # Canon Locks and Open Names

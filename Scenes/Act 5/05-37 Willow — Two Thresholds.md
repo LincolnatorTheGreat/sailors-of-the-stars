@@ -1,7 +1,7 @@
 ---
 type: scene
 title: Willow — Two Thresholds
-sequence: 37
+sequence: 80
 act: 5
 chapter: 5
 status: idea
@@ -13,7 +13,7 @@ characters:
 location: ""
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/Willow — Two Thresholds - Notes.md
 created: 2026-09-12
-modified: 2026-09-15
+modified: 2026-09-24
 sourceNote: "[[Willow]]"
 wordcount: 249
 ---

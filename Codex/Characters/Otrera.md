@@ -1,4 +1,5 @@
 ---
+name: Otrera
 type: character
 title: Otrera
 created: 2026-09-19

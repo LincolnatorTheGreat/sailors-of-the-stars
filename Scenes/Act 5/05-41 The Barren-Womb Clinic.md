@@ -1,7 +1,7 @@
 ---
 type: scene
 title: The Barren-Womb Clinic
-sequence: 41
+sequence: 84
 act: 5
 chapter: 5
 status: idea
@@ -12,7 +12,7 @@ characters:
 location: ""
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Barren-Womb Clinic - Notes.md
 created: 2026-09-12
-modified: 2026-09-15
+modified: 2026-09-24
 sourceNote: "[[Snow Elves]]"
 wordcount: 98
 ---

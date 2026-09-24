@@ -14,6 +14,6 @@ modified: 2026-09-23
 sourceNote: "[[Book I Outline]]"
 ---
 > [!NOTE] Scene notes — [[Interlude — The Chess Humiliation - Notes]]
-> Blocking and beats live in the notes file; this page is the manuscript. POV: [[Naevius]]. Confused caravan report before ch. 22 first-hand blade-catch (Jack).
+> Blocking and beats live in the notes file; this page is the manuscript. POV: [[Naevius]]. Confused caravan report before ch. 18 first-hand blade-catch (Jack).
 
 ## Draft

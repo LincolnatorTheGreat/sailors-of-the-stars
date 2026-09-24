@@ -1,4 +1,5 @@
 ---
+name: Sulpicia
 type: character
 title: Sulpicia
 created: 2026-09-21

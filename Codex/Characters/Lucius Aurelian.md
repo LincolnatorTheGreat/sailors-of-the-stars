@@ -16,11 +16,11 @@ family: Younger brother of Felix (figurehead emperor); brother of Dominicus (dea
 personality: "Inclusive Roman supremacist: jingoistic about Romanitas, inclusive about who can become Roman. Of the capital and not of the court — no patience left for palace manners. Glad to see his nephew alive; grateful to the sky-people who saved him."
 strengths: War mage and general on border wars; already concludes the two chains on the empire are (1) the unjust war on Christianity and (2) slavery — before the colonists arrive. Peer intellect with Marcus on physics, conceit, and the terror ladder.
 belief: Secretly read Scripture and concluded nothing wrong except that it is not Roman — and that the empire's violent opposition to Christianity, not Christianity itself, shattered the state.
-formativeMemories: Young Constantine (age 11–12) impressed him at a birthday party; first offer to tutor → ejected. Not present for the lightning cast; hears the rumors and storms back, nearly using war magic on the guards. Courtiers also blocked with "accidental" scheduling; withdrew to estates in frustration. Spymaster-sent border war he was meant to die in — returned conquering general; began anti-slavery economic experiments with control groups. Constantine kept fond memories of a wise, fatherly uncle — why he flees to him.
+formativeMemories: Young Constantine (age 11–12) impressed him at a birthday party, where Lucius demonstrated the lightning-bolt spell and offered to tutor him — then was carefully maneuvered out of the party and not allowed back in. That night Constantine cast the spell for his friend Laelius; Lucius was not present. The next morning, when word of the cast reached him, he had the palace-door altercation and nearly blasted the guards (locked — 2026-09-24; CO-27; supersedes two trips). Courtiers also blocked with "accidental" scheduling; withdrew to estates in frustration. Spymaster-sent border war he was meant to die in — returned conquering general; began anti-slavery economic experiments with control groups. Constantine kept fond memories of a wise, fatherly uncle — why he flees to him.
 startingPoint: Stoic scholar-lord on extra-capital estates after the court blocked his attempt to interrupt the figurehead system.
 expectedChange: "Book I: reconstructs what industrial civilization is and why his world sat in the bucket. Endgame: learns the paperclip-maximizer threat; tells Constantine he has completed the philosophical argument from Two Catches Only and that the student has finally surpassed the teacher."
 created: 2026-09-12
-modified: 2026-09-22
+modified: 2026-09-24
 tags:
   - sailors-of-the-stars/Arc/Felix
   - sailors-of-the-stars/Arc/Lucius_Realization
@@ -65,10 +65,24 @@ Lucius saw through this and tried to interrupt it.
 
 ## Tutorship History (Locked)
 
-Two trips. Do not collapse them into one visit (locked — 2026-09-17).
+~~Two trips. Do not collapse them into one visit (locked — 2026-09-17).~~ *superseded — CO-27 (2026-09-24):* two rejections a night apart, within one stay in the capital.
 
-1. At a childhood birthday party, young Constantine impressed Lucius with intelligence and curiosity. Lucius left his country seat, offered to tutor the boy personally, and was **ejected from the palace**.
-2. **He was not present when Constantine cast the lightning bolt.** He **hears the rumors** of that cast. That demonstrated talent is why he comes **storming back** and is **refused at the palace gate**, where he **nearly uses war magic on the guards**.
+~~1. At a childhood birthday party, young Constantine impressed Lucius with intelligence and curiosity. Lucius left his country seat, offered to tutor the boy personally, and was **ejected from the palace**.~~
+~~2. **He was not present when Constantine cast the lightning bolt.** He **hears the rumors** of that cast. That demonstrated talent is why he comes **storming back** and is **refused at the palace gate**, where he **nearly uses war magic on the guards**.~~ *superseded — CO-27.*
+
+### The lightning cast night (locked — 2026-09-24; CO-27 — supersedes "cast at the party to impress his tutor")
+
+At a childhood birthday party, young Constantine impressed Lucius with intelligence and curiosity.
+
+- At Constantine's **11–12 birthday party**, [[Lucius Aurelian]] demonstrates the lightning-bolt spell.
+- **At the party** Lucius offers to tutor Constantine. He is then **carefully maneuvered out of the party and not allowed back in**.
+- **That night**, after seeing it once, Constantine figures the spell out. He demonstrates it for his childhood friend **[[Laelius Terentius|Laelius]]** (son of Lucius's scholarly noble friend) **on a wooden target**.
+- A **nameless adult chaperone** is present. His job is to watch, witness it, **immediately separate the boys**, and **report to the spymaster**. He is deliberately unnamed.
+- The [[Naevius|spymaster]] uses this as the excuse to **eject Laelius from the palace permanently**, and tells Constantine that **his friend hates him now for scaring him**.
+- Felix's coerced berating and the magic ban follow, as already locked. Nothing there changes except the trigger.
+- **The next morning**, when word of the cast reaches him, Lucius has the **palace-door altercation** where he nearly blasts the guards.
+- **Supersedes** the Lucius-sheet lock (2026-09-17) "Two trips. Do not collapse them into one visit." The new version is two rejections a night apart, within one stay in the capital. The first is the maneuvering out of the party after his tutoring offer. The second is the door the next morning. "Hears the rumors" becomes "hears word the next morning."
+- **The truth about Laelius** is revealed later: see [[Laelius Terentius]] (ch. 31, [[Varro Terentius|Varro]]'s reveal and letter; ch. 34, Laelius arrives).
 
 Courtiers also blocked the tutorship with “accidental” scheduling conflicts and interruptions. Unable to actually teach him, Lucius eventually left the capital in frustration and returned to his estates.
 
@@ -80,7 +94,7 @@ See [[Constantine Aurelian#The Performance — lightning berating (locked — 20
 
 - **The border war.** The [[Naevius]] sent Lucius to a pointless border war hoping he would die. Lucius came back the conquering general.
 - **Against [[Occidens]] (locked — 2026-09-16).** The war was fought against **[[Occidens]]**. Peace afterward included [[Faustina Aurelian]]'s marriage to [[Felix Aurelian]] as a **peace-treaty bride** (see [[Faustina Aurelian]] § Origin / family).
-- **Nearly war-magic at the gate (locked — 2026-09-16; two-trip 2026-09-17).** Second trip: Lucius hears rumors of Constantine's lightning cast. He was **not an eyewitness**. Refused entry at the palace gate when he storms back, he nearly used war magic on the guards. This **escalates** the scheduling-sabotage blockade — the blockade was not only calendar tricks. *Supersedes* any line that put Lucius in the room for the party cast.
+- **Nearly war-magic at the gate (locked — 2026-09-16; two-trip 2026-09-17; superseded in part — CO-27 / 2026-09-24).** ~~Second trip: Lucius hears rumors of Constantine's lightning cast.~~ *superseded — CO-27:* **The next morning** (same stay in the capital), Lucius hears word of Constantine's night cast for [[Laelius Terentius|Laelius]]. He was **not an eyewitness**. Refused entry at the palace door, he nearly used war magic on the guards. This **escalates** the scheduling-sabotage blockade — the blockade was not only calendar tricks. *Supersedes* any line that put Lucius in the room for the party cast.
 - **Years of patient opposition.** Lucius has been eroding the spymaster's support for years, with slow but steady progress.
 
 ## Anti-slavery experiment and control groups (locked — 2026-09-16)
@@ -114,11 +128,11 @@ Moved to scene → [[01-08 The Teaching Split]]
 
 ## Core conceit — two catches only (locked — 2026-09-10)
 
-Moved to scene → [[01-29 Two Catches Only]]
+Moved to scene → [[01-28 Two Catches Only]]
 
 ## First *Astrassil* (locked — 2026-09-10)
 
-Moved to scene → [[01-29 Two Catches Only]]
+Moved to scene → [[01-28 Two Catches Only]]
 
 ## Realization — Terror ladder (locked — 2026-09-07)
 
@@ -143,7 +157,7 @@ Source: [[Book I — Structure Draft]] §13 / §14 / §16.
 
 ## The argument completed (locked — 2026-09-13; resolved — he does learn)
 
-His actual objection in [[01-29 Two Catches Only]] was never "stability is better" outright — it was that empires fracture from overextension, and Marcus's answer was that relentlessness means compounding capability, not conquest, and that "a relentless actor still sets the tempo; adapters become relentless or lose." Book I leaves it there: Lucius grants the surface logic, laughs at the presumption, does not kneel.
+His actual objection in [[01-28 Two Catches Only]] was never "stability is better" outright — it was that empires fracture from overextension, and Marcus's answer was that relentlessness means compounding capability, not conquest, and that "a relentless actor still sets the tempo; adapters become relentless or lose." Book I leaves it there: Lucius grants the surface logic, laughs at the presumption, does not kneel.
 
 The paperclip-maximizer threat (see [[The Grandeur of Villainy]], its sequel [[The Herald of Sacrifice]], and [[Constantine Aurelian#The archetype declared, and the fall (locked — 2026-09-13)|Constantine Aurelian § The archetype declared]], and the fall) is what turns Marcus's abstract wager into a demonstrated fact, deep in the Endgame. Lucius does learn of it. He is the one who tells Constantine, afterward, that he has completed the philosophical argument, and that the student has finally surpassed the teacher — **the same shape as [[Narcissah]] surpassing [[IIreduss|II'red'uss]] (see her sheet, § Learning without ego), on the opposite side.** See [[Techno-Puritanism]] § 5.6. His Book I laugh was not wrong given what he knew then; the thing that would answer it did not exist yet.
 
@@ -155,31 +169,34 @@ The paperclip-maximizer threat (see [[The Grandeur of Villainy]], its sequel [[T
 ## At the door (locked — 2026-09-16; two-trip 2026-09-17)
 
 - When Constantine arrives at the manor, Lucius tells him at the door that he was **the most worthy student he could have imagined in learning magic**, and that he was **robbed of his tutelage**. This makes specific the manor-arrival sentence locked above (2026-09-13).
-- [[Marcus Hale]] hears this. The translation renders it as teaching Constantine **"the mysteries."** This is the first instance of the magic-as-metaphor mistranslation that leads to [[01-28 The Courtyard Bolt]].
-- Lucius tells Marcus **flatly** that he **nearly attacked the guards in rage** when he came back after the lightning rumors. **Both** "ejected from the palace" (first trip, after the offer) and "refused at the gate" (second trip, after the rumors) are true, **in that order**. Do not collapse them.
+- [[Marcus Hale]] hears this. The translation renders it as teaching Constantine **"the mysteries."** This is the first instance of the magic-as-metaphor mistranslation that leads to [[01-27 The Courtyard Bolt]].
+- Lucius tells Marcus **flatly** that he **nearly attacked the guards in rage** when he came back after the lightning rumors. **Both** "ejected from the palace" (first trip, after the offer) and "refused at the gate" (second trip, after the rumors) are true, **in that order**. Do not collapse them. *("First trip / second trip" superseded — CO-27 / 2026-09-24: both rejections are true, in that order, but a night apart within one stay — maneuvered out of the party after his tutoring offer, then refused at the door the next morning after hearing word of the cast. See § Tutorship History.)*
 
 
-## First ally — the local noble (locked — 2026-09-16)
+## First ally — the local noble (locked — 2026-09-16; name locked — 2026-09-24; CO-27)
 
 The old “bodies found → court learns Constantine lives” beat is **repurposed**. Forest dead are discovered by **other parties** while Constantine stays publicly *missing* and the [[Naevius]] keeps the sky-people secret.
 
-- A **huntsman** of the **local noble** (both unnamed) finds the bodies in the forest.
+**Name (locked — 2026-09-24; CO-27):** the local noble is **[[Varro Terentius|Varro]]** of [[House Terentius]], father of Constantine's childhood friend [[Laelius Terentius|Laelius]].
+
+- A **huntsman** of the **local noble** (~~both unnamed~~ *the huntsman is still unnamed — OPEN; the noble is Varro — CO-27*) finds the bodies in the forest.
 - The noble’s **guards** recover a body and the **pierced armor**.
 - The noble is Lucius’s **scholarly friend**. Curious what the armor is, he brings it to Lucius at the manor — and **meets the away team**.
 - He becomes the **first political ally outside Lucius**.
+- **Ch. 31 reveal and letter (locked — 2026-09-24; CO-27):** When Constantine meets Varro, Varro reveals that **Laelius has wanted to meet him again ever since, and never hated him**. The boy **begged his father for years** to be allowed to go play with Constantine. **At this point Varro sends Laelius a letter.** That letter is what makes Laelius **go AWOL** from the navy and arrive **some time later** (ch. 34).
 
-See [[Book I]] § manor / weeks-later; [[Appendix A]].
+See [[Varro Terentius]] · [[Book I]] § manor / weeks-later; [[Appendix A]].
 
 
 ## Relationships
-- **[[Saxton Hale]]**: first appearance **interrupts the ch. 28 Scene 2 theological session** after the courtyard bolt — unvoiced motive to cheer up Marcus; costume = uninvited wyvern news / samples for Helen / bear hug / shock at the brotherhood (locked — Cycle 17 / 2026-09-22; supersedes 2026-09-16 "wyvern news only" as the whole of first appearance).
+- **[[Saxton Hale]]**: first appearance **interrupts the ch. 27 Scene 2 theological session** after the courtyard bolt — unvoiced motive to cheer up Marcus; costume = uninvited wyvern news / samples for Helen / bear hug / shock at the brotherhood (locked — Cycle 17 / 2026-09-22; supersedes 2026-09-16 "wyvern news only" as the whole of first appearance).
 - **[[Constantine Aurelian]]**: Brother’s son; the child who showed promise the court wanted to smother. Destination of the flight. Will resume, in earnest, the education the courtiers stole. In the Bravo room he is the one who may have to explain deterrence to the boy after he understands it himself.
 - **[[Ruth the Maid]]**: Sternly questions her about Constantine and the Scripture; that interrogation — **told from Lucius's POV** (locked — 2026-09-16) — is the reveal of the [[The Imperial Nursemaids]].
 - **[[Sasha Veld]]**: The person who will make the industrial difference tactile (plates, bins, relays, microdot). Not a courtier. Worse: a craftsman who thinks like a civilization.
 - **[[Marcus Hale]]**: Peer. Physics, conceit, terror ladder.
 - **[[Gregorius]]**: Articles, practices, the library index.
 - **[[Aelindoriel]]**: First visit; the manufactured minor god.
-- **[[Away Team]]**: Grateful host; first nominally friendly noble contact after disastrous first contacts elsewhere. The **local noble** (unnamed) who brings pierced forest armor becomes the first *political* ally outside him (locked — 2026-09-16).
+- **[[Away Team]]**: Grateful host; first nominally friendly noble contact after disastrous first contacts elsewhere. The **local noble**, [[Varro Terentius|Varro]] (name locked — 2026-09-24; CO-27), who brings pierced forest armor becomes the first *political* ally outside him (locked — 2026-09-16).
 
 ## Notes
 His political usefulness is that he already believes the two chains on the empire are (1) the unjust war on Christianity and (2) slavery — *before* the colonists arrive to make those conclusions world-historically obvious. The court that frustrated him is the same court that will later try to seduce Constantine away from [[Sasha Veld]] and keep him a figurehead.

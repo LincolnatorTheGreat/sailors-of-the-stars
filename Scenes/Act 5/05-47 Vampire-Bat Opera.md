@@ -1,7 +1,7 @@
 ---
 type: scene
 title: Vampire-Bat Opera
-sequence: 47
+sequence: 90
 act: 5
 chapter: 5
 status: idea
@@ -16,7 +16,7 @@ characters:
 location: ""
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/Vampire-Bat Opera - Notes.md
 created: 2026-09-12
-modified: 2026-09-15
+modified: 2026-09-24
 sourceNote: "[[Narcissah]]"
 wordcount: 437
 ---

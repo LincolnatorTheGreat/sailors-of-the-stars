@@ -1,6 +1,8 @@
 ---
 type: research
 title: the-augustinian-family-tree-genealogy-the-schism
+aliases:
+  - The Augustinian Family Tree — Genealogy & The Schism
 researchType: worldbuilding
 created: 2026-09-12
 modified: 2026-09-12

@@ -60,10 +60,10 @@ Current [[Scene Index]] order contradicts the scene files' own placement notes.
 | Scene | Index slot | Where its own locks put it |
 |---|---|---|
 | [[01-12 The Peace Offering]] | 1.5 (before the planted book) | After the palace escape |
-| [[01-23 Ruth's Fertility Offer]] | 3.5 (before the spymaster report) | After Heaven clears, before the manor |
+| [[01-21 Ruth's Fertility Offer]] | 3.5 (before the spymaster report) | After Heaven clears, before the manor |
 | [[01-02 The Spymaster's Validation]] | 4 | Inside the opening tutor sequence (right after tutor one) |
-| [[01-29 Two Catches Only]], [[01-29 Two Catches Only]] | 6–7 | After the bolt and the Later Sitting |
-| [[01-34 Metrology Before Machines]] | 8 (before the bolt) | Bolt is week one or two; metrology comes later |
+| [[01-28 Two Catches Only]], [[01-28 Two Catches Only]] | 6–7 | After the bolt and the Later Sitting |
+| [[01-33 Metrology Before Machines]] | 8 (before the bolt) | Bolt is week one or two; metrology comes later |
 | [[01-16 Book I Forest — Sasha]] | 14–15 (after the terror ladder) — **corrected:** Movement One forest (Incident Two); Cycle 24 notes | Forest→Taillights/Ruth pulse |
 | [[01-20 Jack's Paladin Thread]] | 16 | Endgame material (water tower); not a Book I scene |
 
@@ -89,11 +89,11 @@ Days to weeks. Tight, fast, the book's hook.
 8. **NEW** Palace night: cart, whistle, bedsheets, the wall, dead-drop (wrist practical pull-away — Cycle 25), Imperial Nursemaids (Shattering on the road). → [[01-09 The Palace Escape]] / [[The Palace Escape - Notes]]
 9. Felix outside Faustina's door. → [[01-12 The Peace Offering]]. PROPOSED single Felix chapter with a nested memory chain: door (present) → the berating and the reward ([[01-12 The Peace Offering]]) → her rage and the offer (years ago) → back to the door → the courtesan arrives, unnamed → private grief over the miscarriage.
 10. *(No colonist-POV chapter here — decision A, 2026-09-16. Capital-side scenes without Constantine, like the spymaster report and the Peace Offering, still count as "his side" of the story.)*
-11. **NEW** Forest — **Constantine POV (locked).** Incident Two: botany-walk away team + search-party confusion, guns, Jack's second blade-catch (no in-scene flashback to first catch — that is ch.22), Sasha and Vespera, eyepatch PTSD hesitation, Valkyries / Taillights, Ruth's pulse and defibrillation. → [[01-16 Book I Forest — Sasha]] / [[Book I Forest — Sasha - Notes]] (Cycle 24; Taillights consolidated)
-12. ~~**NEW** Taillights: Ruth's pulse, the defibrillator.~~ **Struck — Cycle 24:** pulse/defib live in ch.16 notes; outline ch.17 = Heaven wake / colonists flashback start.
+11. **NEW** Forest — **Constantine POV (locked).** Incident Two: botany-walk away team + search-party confusion, guns, Jack's second blade-catch (no in-scene flashback to first catch — that is ch.18, renumbered CO-27), Sasha and Vespera, eyepatch PTSD hesitation, Valkyries / Taillights, Ruth's pulse and defibrillation. → [[01-16 Book I Forest — Sasha]] / [[Book I Forest — Sasha - Notes]] (Cycle 24; Taillights consolidated)
+12. ~~**NEW** Taillights: Ruth's pulse, the defibrillator.~~ **Struck — Cycle 24:** pulse/defib live in ch.16 notes; outline ~~ch.17~~ = Heaven wake / colonists flashback start. *(CO-27: Heaven = ch. 20; colonists' flashback = ch. 18.)*
 13. **NEW** Ascent: AR glasses, [[Daisy]], Mach 3, 3–4 G.
 14. **NEW** Ruth's Heaven.
-15. Rebecca's offer. → [[01-23 Ruth's Fertility Offer]]
+15. Rebecca's offer. → [[01-21 Ruth's Fertility Offer]]
 16. **NEW** Court side: the leader reports the abduction; the spymaster buries it (Constantine officially missing); the leader is liquidated; the replacement is hired with no destination yet.
 
 ### Movement Two — Sanctuary (the manor; roughly months 1–24)
@@ -109,15 +109,15 @@ The thesis-bearing body. Locked rule: interleave, never stack classrooms. PROPOS
 - **NEW** Lucius interrogates Ruth about leaving the book → the [[The Imperial Nursemaids]] reveal.
 - **NEW** Rifle and range demos; translation pile-up on *magic*.
 - Courtyard bolt + Satan line. → 01-12 / 01-13 / 01-14
-- Later Sitting. → [[01-28 The Courtyard Bolt]]
-- Two Catches → the laugh. → [[01-29 Two Catches Only]]
-- First *Astrassil*. → [[01-29 Two Catches Only]]
+- Later Sitting. → [[01-27 The Courtyard Bolt]]
+- Two Catches → the laugh. → [[01-28 Two Catches Only]]
+- First *Astrassil*. → [[01-28 Two Catches Only]]
 
 **Teaching track — order LOCKED 2026-09-16** (interleave war and character beats between steps; never stack)
 1. **Printing press** (Marcus).
 2. **Log and trig tables**, computer-generated and printed. Marcus's Kepler-history framing and his realization about mass-printed tables happen here.
    - **At the same time, in secret (LOCKED 2026-09-16):** the colonists print **Scripture as small-print books** and give them to the [[The Imperial Nursemaids]] to distribute to the faithful, many of whom have never seen a copy. Copies of **[[The Martyrdom of Man]]** go with them.
-3. **Metrology and bins** → [[01-34 Metrology Before Machines]].
+3. **Metrology and bins** → [[01-33 Metrology Before Machines]].
 4. **Basic electric circuits and the telegraph (with Morse)** (LOCKED 2026-09-16). Lucius immediately sees the use of sending letters across a continent in moments.
 5. **Relay computer.** Sasha shows him what wired-together relays can do, including recreating the tables locally.
 6. **Photography → microdot → die → fab.**
@@ -253,7 +253,7 @@ The thesis-bearing body. Locked rule: interleave, never stack classrooms. PROPOS
 Consequences (PROPOSED unless noted):
 - The failed first contacts ([[TODO]] §2.2) only need to be developed to the depth the flashbacks use. They still have to explain why the VTOL is hidden and why the team is on foot.
 - **Jack's first blade-catch** must land in reading order before or at the second. Proposal: flash back to it *inside* the forest catch, from Jack's POV. The assassin leader's Kyouka memory fires on the same image, so one moment carries two flashbacks, one per side.
-- ~~The locked Sasha VR-arena flashback ([[01-16 Book I Forest — Sasha]]) is the arrival-news carrier. It goes in or right after the forest.~~ **Struck — Cycle 24:** Marcus/Sasha VR gladiator beat belongs in ch.22 ([[01-22 Marcus's Story]]), not ch.16.
+- ~~The locked Sasha VR-arena flashback ([[01-16 Book I Forest — Sasha]]) is the arrival-news carrier. It goes in or right after the forest.~~ **Struck — Cycle 24:** Marcus/Sasha VR gladiator beat belongs in ch.18 ([[01-18 Marcus's Story]]; renumbered CO-27), not ch.16.
 - The ascent and Daisy (slot 13) become the reader's first sustained look at colonial tech, through Constantine's eyes.
 - The [[Helen Optimism Cracks Beat]], if timed before the rescue, becomes a flashback too. The alternative is moving it to the manor.
 - Risk: the SF genre promise waits until the forest, so Movement One has to hook on court intrigue alone.
@@ -272,6 +272,9 @@ Consequences (PROPOSED unless noted):
 
 ## 6. The Performance — new content (LOCKED 2026-09-16)
 
+> [!WARNING] Superseded in part — CO-27 (2026-09-24)
+> The trigger below ("casts it to impress his tutor" at the party; "the tutor who saw the cast"; "Lucius heard about the cast") is superseded by **the lightning cast night**: Lucius demonstrates the spell and offers to tutor at the party, is maneuvered out; **that night** Constantine casts for his childhood friend [[Laelius Terentius|Laelius]] on a wooden target before a nameless chaperone who reports to the spymaster; Laelius is ejected; Lucius hears word the next morning (palace-door altercation). Live text: [[Constantine Aurelian]] § The lightning cast night · [[Lucius Aurelian]] § Tutorship History. This section is kept as a record of rulings.
+
 **Trigger for the berating.**
 1. At the birthday party, [[Lucius Aurelian]] shows Constantine the lightning-bolt spell. It is feared not for wounds but because it often **stops the heart** with little visible damage.
 2. After seeing it **once**, Constantine replicates it and casts it to impress his tutor. His geometry genius is what makes that possible, since Platonic magic is nested 3-D visualization.
@@ -281,7 +284,7 @@ Consequences (PROPOSED unless noted):
 **Payoff chain.**
 - In Taillights, lightning restarts Ruth's stopped heart.
 - Later, Constantine learns a defibrillator is a controlled lightning-pulse generator and connects it to the spell's danger.
-- At the manor he could demonstrate the spell and will not, because he refuses to be that careless again. That is why [[Lucius Aurelian]] is the one who shows the crew ([[01-28 The Courtyard Bolt]]).
+- At the manor he could demonstrate the spell and will not, because he refuses to be that careless again. That is why [[Lucius Aurelian]] is the one who shows the crew ([[01-27 The Courtyard Bolt]]).
 - The result is a trauma-fueled fear of miscasting dangerous magic. He must overcome it to become the great war mage he has the talent to be.
 
 **Clarifications (LOCKED 2026-09-16):**
@@ -485,7 +488,7 @@ Consequences (PROPOSED unless noted):
   - The houses will notice the difference: their men were spared while the hired killers were not. That is plausibly what finally breaks the coalition.
 - **Constantine's battle.** This matches the locked "accomplished leader of men in battle" by 19. The mercy battle is a moral-center action, not a clever or merely pragmatic one, and he fights it without casting.
 - **The armour (LOCKED 2026-09-16): Sasha's insight.** Modern CAD makes it possible to design adjustable full-body plate that does not need to be bespoke. She gives local smiths the blueprints for each plate to hammer out.
-  - This is the metrology and interchangeable-bins lesson ([[01-34 Metrology Before Machines]]) paying off in armour.
+  - This is the metrology and interchangeable-bins lesson ([[01-33 Metrology Before Machines]]) paying off in armour.
   - *PROPOSED grounding:*
     - Historical munition armour (Almain rivets) was mass-produced and adjustable.
     - The Roman lorica segmentata was already segmented plate, so legionaries will find the kit familiar.
@@ -547,7 +550,7 @@ Consequences (PROPOSED unless noted):
 - **Positional numerals.** Lucius's baseline is Roman numerals and the abacus. Printed tables need positional notation, so the tables become the carrier that spreads it.
 - **Marcus's role.** The historian becomes the uplift planner: history of science as the playbook for what to give. This is the colonist-side counterpart of Lucius predicting implications.
 - **Users.** Officers (artillery and timing), engineers, and navigators; possibly Constantine and Lucius first.
-- **Printing (LOCKED 2026-09-16; type method Cycle 17 / 2026-09-22).** ~~[[Marcus Hale]] introduces the Gutenberg press early~~ *as sole-maker line superseded:* [[Sasha Veld]] **made the press** (3D-printed masters → plaster → zinc-or-lead type; illustration blocks; tables as first commercial product; book tiers same chapter). Marcus frames historical importance. See [[Book I Outline]] ch. 31 · [[The Press and the Tables - Notes]].
+- **Printing (LOCKED 2026-09-16; type method Cycle 17 / 2026-09-22).** ~~[[Marcus Hale]] introduces the Gutenberg press early~~ *as sole-maker line superseded:* [[Sasha Veld]] **made the press** (3D-printed masters → plaster → zinc-or-lead type; illustration blocks; tables as first commercial product; book tiers same chapter). Marcus frames historical importance. See [[Book I Outline]] ch. 30 (CO-27) · [[The Press and the Tables - Notes]].
 - **Three-tier product line (locked — 2026-09-20):**
   1. **Pocket quire** — 16 pages, twine-bound, ~4–5 place, **trig on the same page**, cheap, mass-distributed (the peasant-grade entry).
   2. **Bag-sized 5-place volume** with **proportional-parts margins** (~CRC-tables equivalent) — the working professional's tool.
@@ -559,7 +562,7 @@ Consequences (PROPOSED unless noted):
   - **Intermediate 5-place bag volume** — **full usage explanations and worked examples teachable from the book alone**; **hand-derivation methodology**; **masonry structural formulas and stone constants** (the practical engineering volume).
   - **8-place scholarly tome** — **orbital mechanics of [[Astrassil|Terra]]/[[Aphrodite]]**, **Keplerian/Newtonian law**, **calculus proofs**.
   - **New companion volume (locked — 2026-09-21):** a rigorous **constants/formula reference**, with **proofs built from Euclid with [[Constantine Aurelian|Constantine]]'s direct help** — the explicit thematic closure of his opening wound (isolated; his tutor killed for going past Euclid — [[Book I Contact]] § Tutor one; now he writes the book properly, passing the door he was once punished for opening).
-  - **Miniature pocket edition of the intermediate volume** — made possible once **small-print** (via the secret Scripture-printing effort, [[Book I Outline]] ch. 31) is mastered.
+  - **Miniature pocket edition of the intermediate volume** — made possible once **small-print** (via the secret Scripture-printing effort, [[Book I Outline]] ch. 30 (CO-27)) is mastered.
   - **New constant (locked — 2026-09-21): pi to 25 digits, with its logarithm.**
   - **All three main tiers are Dori/Astrassil-computed from the start** (not local-computer output).
 - **Open:** who produces the slide rules: Sasha's smiths, or a new workshop?
@@ -926,6 +929,9 @@ Lincoln confirmed "the other suppositions." Recorded as confirmed:
 
 ## 22. Movement One — chapter list (DRAFT, 2026-09-16)
 
+> [!WARNING] Superseded by [[Book I Outline]] (CO-27, 2026-09-24).
+> This section is kept as a record of rulings; its list is not rewritten. Chapters 16–22 were reordered by CO-27 — use the Outline.
+
 **Locked this pass:**
 - **The Society meeting** with Ruth is told from the **head nurse's POV** (unnamed). She connects the book to an **earlier report that the Empress went to the library just before Constantine arrived after his lesson**.
 - **That night Ruth debates taking the book** and **puts it off until the next day**, while Constantine will be with his tutor.
@@ -964,7 +970,7 @@ Lincoln confirmed "the other suppositions." Recorded as confirmed:
 **Flags:**
 - **Resolved (2026-09-16):** Ruth intended to take the book quietly while it was out of sight; late, not refused. All "refused" lines superseded.
 - **Reader knowledge.** [[Book I]] lists the Scripture truth as "hidden in Book I." Scenes 6 and 11 now show the reader that Faustina planted the book, while the maid accepts her *accidental* explanation.
-  - *Proposed reading:* the planting is known to the reader; the **intent** (bait) stays hidden until the mask-off. Constantine still never learns in Book I (per [[Book II]] notes). TO CONFIRM.
+  - *Proposed reading:* the planting is known to the reader; the **intent** (bait) stays hidden until the mask-off. Constantine still never learns in Book I (per [[Book II]] notes). ~~TO CONFIRM.~~ **RESOLVED (locked — 2026-09-24; CO-27):** ch. 11 (The Interrogation) confirms to the reader that Faustina planted the book; she hides her real motive. Ch. 68 (Mask Off): in her screaming obscenities she specifically says that planting the book was her plan. Constantine does not learn it in Book I. See [[Book I]] §5 · [[The Interrogation - Notes]] · [[Faustina's Mask Off - Notes]].
 - **Order of 13–15.** The interludes can shift around the road chapters.
 
 ## 23. The drive stays hidden from the reader (LOCKED 2026-09-16)
@@ -972,7 +978,7 @@ Lincoln confirmed "the other suppositions." Recorded as confirmed:
 - ***Astrassil*'s propulsion is hidden from the reader** until **Lucius and Constantine** reveal it at the terror ladder.
 - **Fair-play clue:** a rocket-literate reader can work it out early from the descriptions of *Astrassil*'s exterior. The ship has a **thick, flat plate on stilts at one end** (the Orion pusher plate on its shock absorbers).
   - Constantine describes it first, on the ascent or in orbit.
-  - Lucius describes it later, around [[01-29 Two Catches Only]].
+  - Lucius describes it later, around [[01-28 Two Catches Only]].
 - Consistent with canon: the pioneer ship uses Orion plus laser-sail boost ([[Core Premise]], [[Colonial Side]]).
 
 *PROPOSED writing rules and notes:*
@@ -997,7 +1003,7 @@ Lincoln confirmed "the other suppositions." Recorded as confirmed:
 - *PROPOSED notes:*
   - **Roles reverse.** The boy who gibbered at the fireball stays to learn; the general flees. When Lucius returns, the nephew he once wanted to tutor is the one teaching *him*.
   - **Marcus keeps his orbital promise** the same night.
-  - **Two laughs.** Lucius's broken laugh echoes his earlier laugh at Techno-Puritan presumption in [[01-29 Two Catches Only]]. One is amused disbelief; this one is cracked.
+  - **Two laughs.** Lucius's broken laugh echoes his earlier laugh at Techno-Puritan presumption in [[01-28 Two Catches Only]]. One is amused disbelief; this one is cracked.
 - **Check [[Book I Contact]] and the manor-arrival disclosure** for any line that names the drive.
 - **Keep other exterior details plain.** If the laser sail or its rigging is visible, describe it as something neutral.
 

@@ -27,7 +27,7 @@ Locked (2026-09-08): This is when the empress leaves the letter and the pout. Ta
 
 ## Haruka / Marcus
 
-- Haruka may convert and marry Marcus by late Book II or early Book III; she keeps some knowledge back from home.
+- ~~Haruka may convert and marry Marcus by late Book II or early Book III;~~ *superseded — CO-27 (by the 2026-09-18 lock — early proposal; see [[Inari Haruka]]).* She keeps some knowledge back from home.
 - The *empress's* redemption (abdication, conversion, marriage) does not happen until after training a successor — this is a multi-book arc, not a quick resolution.
 
 ---
@@ -41,7 +41,7 @@ Locked (2026-09-08): This is when the empress leaves the letter and the pout. Ta
 This is the core political outcome of Books 3–4, not endgame.
 
 - **Successful (or partial) reunification** of the human empire under Constantine as **legitimate restorer** — not a usurper, but the heir of the converted official successor — with colonial backing. This is the political payload of the society's centuries-long work.
-- **The accession (locked — 2026-09-08):** When Constantine returns able to genuinely rule, the figurehead emperor [[Felix Aurelian]] — his father — finds the courage to voluntarily abdicate in favor of his returning heir, openly denying the ambitions of the courtiers who raised him, and in so doing breaks the cycle of suffocating courtiers controlling the throne. See [[Felix Aurelian]] Character Arc.
+- ~~**The accession (locked — 2026-09-08):** When Constantine returns able to genuinely rule, the figurehead emperor [[Felix Aurelian]] — his father — finds the courage to voluntarily abdicate in favor of his returning heir, openly denying the ambitions of the courtiers who raised him, and in so doing breaks the cycle of suffocating courtiers controlling the throne. See [[Felix Aurelian]] Character Arc.~~ *superseded — CO-27 (2026-09-24):* Felix's abdication is the **Book I closer**, not part of the Books 3–4 reunification — see [[Book I]] and [[01-64 Book I Closer — Abdication]].
 - Growing discontent calls Constantine the "puppet emperor" through Books 2–3. The reveal that the sky-people *could* have trivially conquered the empire and instead spent blood and treasure to *restore* it becomes a central pillar of his legitimacy — this reveal comes with the public nuclear disclosure during the lizardmen invasion (see [[Endgame]]), but the reunification itself is complete by the time that crisis begins.
 
 ---

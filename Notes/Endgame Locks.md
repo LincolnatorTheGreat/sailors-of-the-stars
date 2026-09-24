@@ -31,6 +31,7 @@ Escalation, in this order, because local governance is implemented before public
 1. **Election.** Isolated freed-beastmen town. No one hurt directly. Political disruption. Court audience. Impromptu beheading. Skull rule learned here.
 2. **School.** Children unharmed. Teachers and administrators are sculptures. Parents keep children home.
 3. **Labor firm.** Doorstopper contracts that are valid under the law as written. Living-pose jobs and executed-option stone sculptures. Founders invited to court. Daisy catch. Tuxedo lecture. Financial crisis and stock-market crash. Contract unwind takes a long time.
+   - **Final act — the book release and mass mailing (locked — 2026-09-24; CO-27):** *[[The Grandeur of Villainy]]* and *[[The Herald of Sacrifice]]* are released **at the end of the business (labor-firm) scheme**. This mirrors wealthy, successful entrepreneurs having biographies written about them, or writing their own autobiographies. The labor firm is the **last pre-bat scheme**, so [[05-52 II'red'uss's Death]] comes after the books. They also **"generously" send copies to random people all over the empire** to "help drive sales from the release." **The [[Cissa]] handover stays OPEN:** the mass mailing makes "sent" plausible, but Lincoln has **not** ruled — do not resolve it.
 
 **Between the three, and after storytime:** they outsource a further undermining that does not need their artistry to the **other lich-generals**. Those generals run industrial sabotage and a constant terrorist campaign. [[IIreduss|II'red'uss]] points that campaign at the enshrined right to bear arms: repeated mass-casualty shootings with legally obtained firearms. Do not write purchase, planning, or method. The page is aftermath, the political argument, and the intended erosion of trust in the right itself.
 
@@ -71,7 +72,7 @@ Phylactery / skull: [[Magic Systems]] §5.
 
 ## Book I Enoch foreshadow — pointer (LOCKED beat — CO-26; placement FLAG)
 
-Full locked bullets and suggested ch. 31 / Jude / endgame-payoff flags live on [[The Press and the Tables - Notes#Book I Enoch foreshadow (LOCKED beat — CO-26; placement FLAG)|The Press and the Tables - Notes]]. Do **not** make it a live beat of ch. 31, and do **not** assign [[Marcus Hale]] as answerer, without Lincoln.
+Full locked bullets and suggested ch. 30 (renumbered from ch. 31 — CO-27; still a FLAG) / Jude / endgame-payoff flags live on [[The Press and the Tables - Notes#Book I Enoch foreshadow (LOCKED beat — CO-26; placement FLAG)|The Press and the Tables - Notes]]. Do **not** make it a live beat of ch. 30, and do **not** assign [[Marcus Hale]] as answerer, without Lincoln.
 
 ## Two Richters (locked — 2026-09-11)
 
@@ -167,6 +168,8 @@ Lincoln (verbatim):
 ## Faustina fuel (locked — 2026-09-11)
 
 Imperial custody. Unnamed cell. The sentence is abandonment: no food, no water, deliberately forgotten. Everyone thinks rotting skeleton because they know she was locked in years ago with nothing.
+
+**Sentence intent (locked — 2026-09-24; CO-27):** [[Felix Aurelian|Felix]] and [[Constantine Aurelian|Constantine]] **chose** Faustina's sentence expecting her to **die within a couple of weeks at most**, not survive years of solitary confinement. The endgame reveal that she was alive the whole time is a **gut-punch for both** of them.
 
 [[Narcissah]] reached that cell while Faustina was still early-starving and noticing the first marks on her beauty. Offer: preserve the appearance. Faustina accepted. She was not told she is fuel. Years of solitary delusions of ruling the world. She learns she is the battery the moment she feels the pull. No one except Narcissah knew she was still "alive" until the speech.
 

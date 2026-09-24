@@ -1,4 +1,5 @@
 ---
+name: Thalestris
 type: character
 title: Thalestris
 created: 2026-09-19
@@ -49,7 +50,7 @@ Daughter of an Amazon tribal and a **captured Aurelian prince** (father — lock
 Later and separately, she **captured Kyouka's ship** while Kyouka was traveling on a charter from Tullia for an unrelated witch-empress installation scheme (confirms Tullia runs several such plots in parallel). She herself seduced Kyouka — a genuine rarity, since Kyouka is the expert seductress in nearly every other relationship; hence **delight, not anger, at being captured**.
 
 - **The graft:** Kyouka performed it using the already-enslaved former pirate king as donor, in exchange for **standing free passage on the pirate queen's ships** — Kyouka now travels free on any Amazon pirate ship, toll paid in sex with the crew.
-- *(Succubus headcount note — locked — 2026-09-19: the "about twelve total" count is an order-of-magnitude sense, not a hard number; no headcount reconciliation needed for her, the consort, the lightning berserker, or the fire witch.)*
+- ~~*(Succubus headcount note — locked — 2026-09-19: the "about twelve total" count is an order-of-magnitude sense, not a hard number; no headcount reconciliation needed for her, the consort, the lightning berserker, or the fire witch.)*~~ *superseded — CO-27:* **There are no succubi outside the ~twelve. All of them were made by [[Kyouka]] personally.** "About twelve" is a rough order of magnitude, not a hard number (locked — 2026-09-24; CO-27; reaffirms 2026-09-20). She, the consort ([[Otrera]]), the lightning berserker ([[Fulvia]]) and the fire witch ([[Vestia]]) are all among the ~twelve.
 
 ## Learning shadow magic — the catgirl first mate
 

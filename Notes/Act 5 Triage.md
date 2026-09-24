@@ -103,10 +103,10 @@ Suggested home is the audit recommendation. **OK** = you accept it for Phase B.
 
 ## Fix tickets (Phase A flags — still no moves)
 
-- [ ] Resolve `sequence: 45` collision (Pre-bat II'red'uss vs Square Fuel)
+- [x] ~~Resolve `sequence: 45` collision (Pre-bat II'red'uss vs Square Fuel)~~ *resolved — CO-27 (2026-09-24):* Act 5 resequenced to 72+ (Pre-bat II'red'uss = 88; Square Fuel = 93, after The Public Square). Duplicate `05-45` filename left for Part 4.
 - [ ] Fix SceneNotes typo `II'reb'uss` → `II'red'uss` (two notes files)
-- [ ] Scene Index: `[[01-07 First Astrassil]]` should point at `01-09` (separate from triage moves)
-- [ ] Stale [[Books 3-4]] abdication paragraph (Book I closer owns accession)
+- [x] ~~Scene Index: `[[01-07 First Astrassil]]` should point at `01-09` (separate from triage moves)~~ *resolved — CO-27 (2026-09-24):* First Astrassil was merged into [[01-28 Two Catches Only]]; the Scene Index row points there.
+- [x] ~~Stale [[Books 3-4]] abdication paragraph (Book I closer owns accession)~~ *resolved — CO-27 (2026-09-24):* struck and pointed to [[Book I]].
 
 ---
 

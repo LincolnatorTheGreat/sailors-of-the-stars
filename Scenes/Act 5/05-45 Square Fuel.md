@@ -1,7 +1,7 @@
 ---
 type: scene
 title: Square Fuel
-sequence: 45
+sequence: 93
 act: 5
 chapter: 5
 status: idea
@@ -14,7 +14,7 @@ characters:
 location: ""
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/Square Fuel - Notes.md
 created: 2026-09-12
-modified: 2026-09-12
+modified: 2026-09-24
 sourceNote: "[[Faustina Aurelian]]"
 ---
 > [!NOTE] Beat notes — moved here from [[Faustina Aurelian#Square fuel (locked — 2026-09-11)|Faustina Aurelian § Square fuel]] (locked — 2026-09-11)

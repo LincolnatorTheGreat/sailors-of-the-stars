@@ -1,4 +1,5 @@
 ---
+name: Gnaeus Petronius
 type: character
 title: Gnaeus Petronius
 created: 2026-09-22

@@ -3,7 +3,7 @@ type: research
 title: Name Roster
 researchType: worldbuilding
 created: 2026-09-12
-modified: 2026-09-22
+modified: 2026-09-24
 tags:
   - sailors-of-the-stars/Canon/Locked
   - sailors-of-the-stars/Canon/Open
@@ -44,12 +44,26 @@ Open personal names are **not** listed here. See [[Appendix A]] and [[TODO]].
 | Maid / Wet nurse | Ruth | [[Ruth the Maid]] |
 | Court Spymaster | Naevius (locked — 2026-09-19) | [[Naevius]] |
 | First Pioneer Admiral | Elias Brandt (*Astrassil*) | [[Admiral Elias Brandt]] |
-| Second Pioneer Admiral | Keiko Amundsen (locked — 2026-09-19; female) | [[Keiko Amundsen]] |
+| *Yumebari* captain (not a second pioneer-ship admiral) | Keiko Amundsen (locked — 2026-09-19; female) | [[Keiko Amundsen]] |
 | Confucian Industrial AI | Jīnshū (金淑) | [[Jīnshū]] |
 | Mimir | Living-mine dwarf (locked: Mimir) | [[Mimir]] |
 | Brünnhild | Bismarck archetype (locked: Brünnhild) | [[Brünnhild]] |
 | VTOL AI | Richter | [[Richter]] |
 | Taillights | Stig-successor | [[Taillights]] |
+| Constantine's full sister | Sabina Aurelian (locked — 2026-09-19) | [[Sabina Aurelian]] |
+| Constantine's full sister | Lucilla Aurelian (locked — 2026-09-19) | [[Lucilla Aurelian]] |
+| Tutor one (the failed Euclid-door tutor) | Heliodorus (locked — 2026-09-19) | [[Heliodorus]] · [[Constantine Aurelian]] § Court Politics & Childhood |
+| Tutor two (the replacement / secondary-sources tutor) | Quintus (locked — 2026-09-19) | [[Quintus]] · [[Constantine Aurelian]] § Court Politics & Childhood |
+| Sword of Christ | Gideon (locked — 2026-09-19) | [[Gideon]] |
+| Snow-elf princess | Isolde (locked — 2026-09-19) | [[Isolde]] · [[05-39 The Snow-Elf Princess]] |
+| Glacier knight | Ansgar (locked — 2026-09-19) | [[Ansgar]] · [[05-40 The Glacier Knight]] |
+| Narcissah first-sculpture witness | Ionas (locked — 2026-09-19) | [[Ionas]] · [[Narcissah]] |
+| Satyr conversational name | Maia (locked — 2026-09-19) | [[Maia]] · [[The Satyr]] |
+| Bunny Daycare Doctor | Rebecca Foster | [[Rebecca Foster]] |
+| Security-operator husband (Rebecca's) | Benjamin Foster | [[Benjamin Foster]] |
+| Lucius's AR agent | Gregorius (locked — 2026-09-10) | [[Gregorius]] |
+| Constantine's childhood friend (House Terentius) | Laelius Terentius (locked — 2026-09-24; CO-27) | [[Laelius Terentius]] |
+| Lucius's scholarly noble friend / first ally; Laelius's father (House Terentius) | Varro Terentius (locked — 2026-09-24; CO-27) | [[Varro Terentius]] |
 
 
 ## Place and polity names (locked — Batch 7, 2026-09-16)

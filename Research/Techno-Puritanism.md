@@ -113,7 +113,7 @@ The Techno-Puritan faction is the **most likely** (not guaranteed) victor of lon
 
 ### 2.6 Canon — Revelation dropped (locked — 2026-09-16)
 
-The Techno-Puritan biblical canon **drops Revelation** as mystic nonsense, and considers its canonisation suspicious. Belongs with the anti-mysticism stance in §2.2. **Both traditions lack it:** the [[The Imperial Nursemaids]]'s reconstructed NT also lacks Revelation (legionary never saw it). See [[The Imperial Nursemaids#Revelation — both traditions lack it (locked — 2026-09-16)|Aurelian Secret Society § Revelation]].
+The Techno-Puritan biblical canon **drops Revelation** as mystic nonsense, and considers its canonisation suspicious. Belongs with the anti-mysticism stance in §2.2. **Both traditions lack it:** the [[The Imperial Nursemaids#Ladies of Our Martyr|Ladies of Our Martyr]]'s reconstructed NT also lacks Revelation (legionary never saw it). See [[The Imperial Nursemaids#Revelation — both traditions lack it (locked — 2026-09-16)|Aurelian Secret Society § Revelation]].
 
 *Historical-accuracy notes and PROPOSED character beats in [[Book I — Structure Draft]] §3 are not locked here.*
 

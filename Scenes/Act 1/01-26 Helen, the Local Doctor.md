@@ -10,7 +10,7 @@ synopsis: Helen, the local doctor treats local people and spreads crop rotation 
 location: ""
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/Helen, the Local Doctor - Notes.md
 created: 2026-09-17
-modified: 2026-09-17
+modified: 2026-09-24
 sourceNote: "[[Book I Outline]]"
 ---
 > [!NOTE] Scene notes — [[Helen, the Local Doctor - Notes]]

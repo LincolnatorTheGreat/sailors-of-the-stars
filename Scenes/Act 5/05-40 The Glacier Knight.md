@@ -1,7 +1,7 @@
 ---
 type: scene
 title: The Glacier Knight
-sequence: 40
+sequence: 83
 act: 5
 chapter: 5
 status: idea
@@ -13,7 +13,7 @@ characters:
 location: ""
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Glacier Knight - Notes.md
 created: 2026-09-12
-modified: 2026-09-15
+modified: 2026-09-24
 sourceNote: "[[Snow Elves]]"
 wordcount: 115
 ---

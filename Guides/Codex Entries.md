@@ -4,8 +4,8 @@ title: Codex Entries
 created: 2026-09-12
 modified: 2026-09-12
 tags:
-  - Canon/Locked
-  - Flow/Guide
+  - sailors-of-the-stars/Canon/Locked
+  - sailors-of-the-stars/Flow/Guide
 ---
 
 # Codex Entries
@@ -29,7 +29,7 @@ the scenes themselves:
 ```
 ## Bat crossing (locked — 2026-09-11)
 
-Moved to scene → [[05-43 Bat Crossing]]
+Moved to scene → [[05-48 Bat Crossing]]
 ```
 
 Storyline's character detail view builds the scene list from the `characters:`

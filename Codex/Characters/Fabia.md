@@ -1,4 +1,5 @@
 ---
+name: Fabia
 type: character
 title: Fabia
 created: 2026-09-22
@@ -14,7 +15,7 @@ tags:
 
 **Personal name locked — 2026-09-22: Fabia.** From *faber*, the maker. Title/role "Occidens platonic enchantress / slave-collar smith" remains the office. Not Lollia / Claudia / Domitia; do not file as Unnamed.
 
-**Status:** [[Occidens]] succubus; platonic enchantress witch of the [[Platonic Mage-Witches]] school (outside Tullia's "about twelve" — order-of-magnitude, no reconciliation). Does not replace [[Vestia]].
+**Status:** [[Occidens]] succubus; platonic enchantress witch of the [[Platonic Mage-Witches]] school ~~(outside Tullia's "about twelve" — order-of-magnitude, no reconciliation)~~ *superseded — CO-27:* one of the ~twelve lasting succubi, all made by [[Kyouka]] personally ("about twelve" is order of magnitude, not a hard number — locked 2026-09-24; CO-27). Does not replace [[Vestia]].
 
 ## Established canon (locked — 2026-09-22)
 

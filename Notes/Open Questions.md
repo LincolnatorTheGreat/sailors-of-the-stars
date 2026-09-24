@@ -2,7 +2,7 @@
 type: note
 title: Open Questions
 created: 2026-09-12
-modified: 2026-09-12
+modified: 2026-09-24
 tags:
   - sailors-of-the-stars/Book/Endgame
   - sailors-of-the-stars/Book/I
@@ -23,7 +23,7 @@ Full working checklist: see [[TODO]]. This page tracks the plot-facing gaps that
 - Exact sequence and locations of the failed first contacts before meeting Constantine.
 - Specific land package(s) the colonists ultimately negotiate for.
 - Timeline of industrial milestones vs. political milestones.
-- Formal name, size, hierarchy, and reach of the [[The Imperial Nursemaids]].
+- Size, hierarchy, and reach of the [[The Imperial Nursemaids]]. *(Formal name moved to Resolved — CO-27.)*
 
 ---
 
@@ -39,7 +39,7 @@ Full working checklist: see [[TODO]]. This page tracks the plot-facing gaps that
 
 - Industrial espionage mechanics: what exactly leaks and what the AI panopticon stops.
 - Wyvern order aerial contest schedule: when, where, and whether the VTOL loss triggers the pulse-detonation aircraft share.
-- Constant's maturation timeline: when does the crush fade, when does the mutual attraction with [[Sasha Veld]] begin.
+- Constantine's maturation timeline: when does the crush fade. *(Mutual-attraction timing moved to Resolved — CO-27.)*
 
 ---
 
@@ -50,6 +50,13 @@ Full working checklist: see [[TODO]]. This page tracks the plot-facing gaps that
 - Plague swarm patient-zero sequence: how many, how detected.
 - Final conversion / redemption scenes for [[Inari Tamamo]] and [[Narcissah]]: full scenes or reported?
 - Willow first-kill fork — **RESOLVED (2026-09-12):** two thresholds. House-break is first deliberate harm (not a kill). Palace guards are first kill. Endgame cell is a later reuse. [[Willow]].
+
+---
+
+## Resolved (moved — CO-27, 2026-09-24)
+
+- ~~Formal name… of the [[The Imperial Nursemaids]].~~ **RESOLVED (locked — 2026-09-19):** the names are the names: the **Imperial Nursemaids** (public order) and the **[[The Imperial Nursemaids#Ladies of Our Martyr|Ladies of Our Martyr]]** (the Christian secret order at its leadership; structure locked — 2026-09-24; CO-27). No third formal name.
+- ~~When does the mutual attraction with [[Sasha Veld]] begin.~~ **RESOLVED (locked):** the attraction with Sasha becomes mutual in **ch. 58** ([[Book I Outline]] ch. 58 — Constantine's conversion, late).
 
 ---
 

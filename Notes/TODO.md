@@ -2,7 +2,7 @@
 type: note
 title: TODO
 created: 2026-09-12
-modified: 2026-09-21
+modified: 2026-09-24
 tags:
   - sailors-of-the-stars/Arc/Kitsune_First_Contact
   - sailors-of-the-stars/Arc/Lucius_Realization
@@ -32,7 +32,7 @@ tags:
 
 ## Flag for Lincoln (2026-09-18, Cycle 3)
 
-- ~~Amazon consort-succubus vs the "about twelve" count~~ **SUPERSEDED — 2026-09-20:** "about twelve" is the order of magnitude for *all* lasting succubi. Limiting factor is [[Kyouka]] — every lasting graft comes from her. Named grafts: [[Tullia]], [[Otrera]], [[Thalestris]], [[Fulvia]], [[Vestia]], [[Hippodamia]], [[Orithyia]], [[Hortensia]], [[Vipsania]], [[Sulpicia]], [[Hilaria]]. Faustina's mother still unnamed. Cycle 4 "sit outside the twelve" is dead.
+- ~~Amazon consort-succubus vs the "about twelve" count~~ **SUPERSEDED — 2026-09-20:** "about twelve" is the order of magnitude for *all* lasting succubi. Limiting factor is [[Kyouka]] — every lasting graft comes from her. Named grafts: [[Tullia]], [[Otrera]], [[Thalestris]], [[Fulvia]], [[Vestia]], [[Fabia]], [[Hippodamia]], [[Orithyia]], [[Hortensia]], [[Vipsania]], [[Sulpicia]], [[Hilaria]]. Faustina's mother still unnamed. Cycle 4 "sit outside the twelve" is dead. **Reaffirmed (locked — 2026-09-24; CO-27):** there are no succubi outside the ~twelve; all of them were made by Kyouka personally.
 
 ## Priority Legend
 
@@ -76,6 +76,8 @@ Do not invent these. Ask the user. Hygiene pass 2026-09-21 after Cycle 14 ([[Hil
 | Aurelian Secret Society public / inner names | Imperial Nursemaids / Ladies of Our Martyr | 2026-09-19 |
 | Spaceplane hull / AI | still [[Richter]] — no new name | 2026-09-19 |
 | Brünnhild repair bots | jumping-spider mascots; bots do not speak or take names | 2026-09-19 |
+| Constantine's childhood friend | [[Laelius Terentius]] ([[House Terentius]]) | 2026-09-24 (CO-27) |
+| Lucius's first-ally local noble | [[Varro Terentius]] ([[House Terentius]]) | 2026-09-24 (CO-27) |
 
 Already-locked baseline (do not reopen): [[Ruth the Maid|Ruth]], [[Admiral Elias Brandt|Elias Brandt]], [[Jīnshū]], [[Mimir]], [[Brünnhild]], [[Rebecca Foster]], [[Benjamin Foster]], [[Gregorius]], [[Lucius Aurelian]], [[Felix Aurelian]], *Astrassil*, *Yumebari*, *Lucerna Davidis*.
 
@@ -93,11 +95,9 @@ Name-hygiene correction 2026-09-20: Mining Base AI **is** [[Mimir]]. Bunny Dayca
 | Head nurse | Imperial Nursemaids | |
 | Historical Empress (Caesar Aurelian's wife) | [[Caesar Aurelian]] | |
 | Previous Christian empress | which empress OPEN | |
-| Constantine's childhood friend (future imperial consort; carrier captain) | [[Constantine's childhood friend]] | Name OPEN |
 | Tamamo's successor daughter (working name "Suzu") | [[Suzu — Tamamo's successor daughter]] | Personal name OPEN |
-| Ch. 26 guard captain (duels Sasha) | [[Book I Outline]] ch. 26 | Unnamed; do not invent |
-| First colonial aircraft carrier hull/class | [[Constantine's childhood friend]] § The carrier | Name OPEN |
-| Lucius's first-ally local noble | [[Lucius Aurelian]] § First ally | |
+| Ch. 25 guard captain (duels Sasha) | [[Book I Outline]] ch. 25 | Unnamed; do not invent |
+| First colonial aircraft carrier hull/class | [[Laelius Terentius]] § The carrier | Name OPEN |
 | That noble's huntsman | [[Lucius Aurelian]] § First ally | |
 | Assassin leader | [[Naevius]] § The two assassins | |
 | His replacement | [[Naevius]] § The two assassins | |
@@ -105,6 +105,7 @@ Name-hygiene correction 2026-09-20: Mining Base AI **is** [[Mimir]]. Bunny Dayca
 | Trailing main-colony ship names beyond *Lucerna Davidis* | fleet notes | |
 | Faustina's mother | [[Faustina Aurelian]] / [[Tullia]] | Graft not separately locked |
 | Orithyia's daughter | [[Orithyia]] | Fate OPEN; do not invent |
+| Ruth's first husband | [[Ruth the Maid]] | Name OPEN (locked role — 2026-09-24; CO-27) |
 
 ### Named later on the page — do not invent now
 

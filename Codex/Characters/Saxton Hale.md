@@ -138,9 +138,9 @@ Saxton is **the ornithologist [[Richter]] helped deploy the bird recorders**. Th
 
 **Supersedes** outline ch. 35 / ~~2026-09-16 "first appearance = uninvited wyvern news only"~~ as the *first* on-page beat, and any reading that the first thing he does at the manor is only "uninvited wyvern news" with no other reason for choosing that hour.
 
-- **First on-page appearance:** he comes to **interrupt the theological session with Lucius, after the courtyard bolt** (ch. 28 Scene 2 — the later sitting after both have slept on the bolt, where Lucius is giving the rundown on local magic and Marcus is explaining the inevitable God).
+- **First on-page appearance:** he comes to **interrupt the theological session with Lucius, after the courtyard bolt** (ch. 27 Scene 2 — the later sitting after both have slept on the bolt, where Lucius is giving the rundown on local magic and Marcus is explaining the inevitable God).
 - **Unvoiced motive (full substance):** Saxton **heard about the bolt**, and **knew his little brother would be shaken by it**, so he comes over for a **surprise visit** with the **internal motivation of cheering up his brother and getting his mind off of existential theological crises**. **Saxton doesn't voice this.** He simply takes Marcus's mind off the matter by arriving and **being his obnoxiously distracting self**.
-- **The sitting does not finish that night.** Ch. 29 Two Catches is where Marcus finishes the argument. Do not fold Two Catches into this evening.
+- **The sitting does not finish that night.** Ch. 28 Two Catches is where Marcus finishes the argument. Do not fold Two Catches into this evening. *(chapter numbers updated — CO-27)*
 - **Cover / costume of the interruption** (already locked material, now costume rather than the whole of it):
   - He shows up **uninvited**.
   - Shock that this **mountain of a man** is [[Marcus Hale]]'s brother — though **their faces make the resemblance obvious**.

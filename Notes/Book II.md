@@ -45,8 +45,10 @@ Abdication is **not** in this list. It already happened at the end of Book I.
 2. [[Kyouka]] / [[Helen Reed]] / [[Jack Harlan]] (recording, glamour down). Reader is ahead of the crew: Book I coda already showed the courtesan's cock and the title *first succubus*. Crew still does not know kitsune or the name.
 3. [[Ruth the Maid]] recognizes the courtesan. [[Sasha Veld]] as Q. Pin mics in Faustina's clothes.
 4. Faustina moves the nameless girl's sacrifice date up out of impatience. The girl was six at the Book I coda; about seven or eight at rescue.
-5. Rescue. Felix and Ruth adopt the girl. Someone names her on the page. She was never named before; that is not the same wound as Kyouka having Inari stripped.
+5. Rescue. ~~Felix and Ruth adopt the girl.~~ **Felix adopts the girl; Ruth becomes her nurse** (*superseded — CO-27; locked 2026-09-24*). Someone names her on the page. She was never named before; that is not the same wound as Kyouka having Inari stripped.
 6. Faustina's court-claw fails. She is sentenced to an unnamed imperial cell and deliberately forgotten: no food, no water. That sentence is the setup for the later square fuel. Detail: [[Faustina Aurelian]].
+   - **Sentence intent (locked — 2026-09-24; CO-27):** Felix and Constantine **chose** Faustina's sentence expecting her to **die within a couple of weeks at most**, not survive years of solitary confinement. The endgame reveal that she was alive the whole time is a **gut-punch for both** of them.
+   - **Ruth's husband is hanged for his part in the treason; Felix and Ruth later marry** (locked — 2026-09-24; CO-27). He was cheating on Ruth and actively participated in Faustina's treason; he knew Ruth was an Imperial Nursemaid but not about the Ladies of Our Martyr, and kept his treason secret from her. Name OPEN — see [[Ruth the Maid]].
 7. Ninja report to [[Inari Tamamo]]: a kitsune child of the first succubus has been adopted by the imperial family. **That** is why Haruka (and [[Tetsuyama Kurenai]]) are allowed to go. The pout can still win the room. Science is not the reason Tamamo says yes.
 8. Haruka becomes the loud aunt who knows ears and tails. Kurenai tells the ancestor story when she is in-country.
 9. Tamamo asks Felix, Ruth, and the girl to visit. She sobs; the child looks like Kyouka before the monster. She becomes a cool grandmother every couple of years.

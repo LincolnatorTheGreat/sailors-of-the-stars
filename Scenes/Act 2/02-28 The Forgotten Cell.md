@@ -1,7 +1,7 @@
 ---
 type: scene
 title: The Forgotten Cell
-sequence: 28
+sequence: 71
 act: 2
 chapter: 2
 status: idea
@@ -13,7 +13,7 @@ characters:
 location: ""
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Forgotten Cell - Notes.md
 created: 2026-09-12
-modified: 2026-09-15
+modified: 2026-09-24
 sourceNote: "[[Faustina Aurelian]]"
 wordcount: 152
 ---

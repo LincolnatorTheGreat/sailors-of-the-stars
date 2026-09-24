@@ -32,7 +32,7 @@ Grafted-cock coven heads (true graft from Kyouka = apotheosis; Tullia's knockoff
 - [[Sulpicia]] — legalist prosecutor ([[Scaevolana]]); false paternity for Fulvia.
 - [[Hilaria]] — innocent airhead succubus; genuinely not evil; Tullia's unwitting tool; Kyouka's favorite (locked — 2026-09-21; stub: [[Unnamed innocent succubus]]).
 
-*(Headcount: "about twelve" is order-of-magnitude for Tullia's own franchise; the new succubi sit outside it and need no census reconciliation. Tagging is inconsistent vault-wide — verify by prose, not tags alone.)*
+*(Headcount: ~~"about twelve" is order-of-magnitude for Tullia's own franchise; the new succubi sit outside it and need no census reconciliation.~~ superseded — CO-27: **There are no succubi outside the ~twelve. All of them were made by [[Kyouka]] personally.** "About twelve" is a rough order of magnitude, not a hard number (locked — 2026-09-24; CO-27; reaffirms 2026-09-20). Tagging is inconsistent vault-wide — verify by prose, not tags alone.)*
 
 ## Related
 - [[Magic Systems]] · [[World Bible]] · [[Authorial intent]]

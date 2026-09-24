@@ -70,11 +70,11 @@ The pride beat is load-bearing. It is why a convert this competent was still unm
 
 ## Book I teaching (locked — 2026-09-07; gas forge Cycle 17 / 2026-09-22)
 
-Moved to scene → [[01-34 Metrology Before Machines]]
+Moved to scene → [[01-33 Metrology Before Machines]]
 
-- **Gas forge first-light (locked — Cycle 17 / 2026-09-22):** **much earlier** than blast furnaces — Season 1, after sanctuary is real and she has a room. She builds **her own workshop** in [[Lucius Aurelian]]'s mansion and makes a **gas forge for her own use**. She **explains its construction** as she builds it. **Lucius's house smith** (unnamed; same recurring smith as ch. 33/34/45/53/54/61 — do **not** invent a name) watches in fascination as the furnace lights for the first time, and she brings **bronze** to melt with comparatively **miniscule effort and fuel cost** compared to what he is used to. Ride-along: late ch. 26 ([[Maps as Rent - Notes]]). **Supersedes** starting the smithing chain at blast furnaces / dumping the gasifier as a ch. 34 prerequisite. Do **not** invent a new chapter number.
-- **Bulk steel (locked — 2026-09-16):** before the metrology lessons, Sasha helps the local smiths and demonstrates how to build **blast furnaces** and **puddling furnaces**, to make **cheap bulk steel**. Placement: **its own chapter in Season 1** ([[Book I Outline]] ch. 33; locked 2026-09-16). Ch. 33 is **scale, not revelation** — the house smith has already seen wood-gas work.
-- **Press and type (locked — Cycle 17 / 2026-09-22):** she **made the press** (ch. 31). Small **3D printer** → letter-block **positive masters** → **negative plaster molds** → **zinc or lead** casting (leave alloy as "zinc or lead"). Also prints **illustration blocks** and movable type for generic text. Log tables = first commercial mass-printed product; book tiers born in the same chapter. 3D printer stays a shop tool, not a public wonder lecture. See [[The Press and the Tables - Notes]].
+- **Gas forge first-light (locked — Cycle 17 / 2026-09-22):** **much earlier** than blast furnaces — Season 1, after sanctuary is real and she has a room. She builds **her own workshop** in [[Lucius Aurelian]]'s mansion and makes a **gas forge for her own use**. She **explains its construction** as she builds it. **Lucius's house smith** (unnamed; same recurring smith as ch. 32/33/45/53/54/61 — do **not** invent a name) watches in fascination as the furnace lights for the first time, and she brings **bronze** to melt with comparatively **miniscule effort and fuel cost** compared to what he is used to. Ride-along: late ch. 25 ([[Maps as Rent - Notes]]). **Supersedes** starting the smithing chain at blast furnaces / dumping the gasifier as a ch. 33 prerequisite. Do **not** invent a new chapter number. *(chapter numbers updated — CO-27)*
+- **Bulk steel (locked — 2026-09-16):** before the metrology lessons, Sasha helps the local smiths and demonstrates how to build **blast furnaces** and **puddling furnaces**, to make **cheap bulk steel**. Placement: **its own chapter in Season 1** ([[Book I Outline]] ch. 32; locked 2026-09-16; renumbered CO-27). Ch. 32 is **scale, not revelation** — the house smith has already seen wood-gas work.
+- **Press and type (locked — Cycle 17 / 2026-09-22):** she **made the press** (ch. 30; renumbered CO-27). Small **3D printer** → letter-block **positive masters** → **negative plaster molds** → **zinc or lead** casting (leave alloy as "zinc or lead"). Also prints **illustration blocks** and movable type for generic text. Log tables = first commercial mass-printed product; book tiers born in the same chapter. 3D printer stays a shop tool, not a public wonder lecture. See [[The Press and the Tables - Notes]].
 - **Era labels (locked — 2026-09-16):** she habitually categorises technological paradigms by year ("1830s tech," "1960s tech," "1980s tech"), which gives Lucius a working timeline.
 
 ## Current pride and blind spot (locked — 2026-09-12)
@@ -82,7 +82,7 @@ The youth pride above (fame, hogging credit) is resolved — that is what the co
 
 ### The Jericho demonstration
 
-*Locked — 2026-09-12.* Book I, once local smiths have engaged with real precision metrology (after [[01-34 Metrology Before Machines]]) and helped hand-build the parts themselves. Full scene → [[01-53 The Jericho Demonstration]].
+*Locked — 2026-09-12.* Book I, once local smiths have engaged with real precision metrology (after [[01-33 Metrology Before Machines]]) and helped hand-build the parts themselves. Full scene → [[01-53 The Jericho Demonstration]].
 
 
 ## Book I war kit — armour, watches, industrial rule, Constantine's kit (locked — 2026-09-16)
@@ -90,7 +90,7 @@ The youth pride above (fame, hogging credit) is resolved — that is what the co
 Source: [[Book I — Structure Draft]] §8 / §10 / §14.
 
 ### Armour CAD
-Modern CAD makes adjustable full-body plate that does not need to be bespoke. She gives local smiths the blueprints for each plate to hammer out. Payoff of [[01-34 Metrology Before Machines]].
+Modern CAD makes adjustable full-body plate that does not need to be bespoke. She gives local smiths the blueprints for each plate to hammer out. Payoff of [[01-33 Metrology Before Machines]].
 
 ### Industrial rule (clarified)
 Modern technology is not forbidden. The rule is that the *number of modern precision-manufactured parts is limited in scale*. Pipe fittings, precise nozzles, reactor catalysts into local chambers, and a few bushings for basalt-fibre drawing are valid. The scarcity is precision fabrication capacity, not delivery — parts can be dropped from orbit easily (see [[Colonial Side]] § Orbital logistics).

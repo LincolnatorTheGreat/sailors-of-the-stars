@@ -1,7 +1,7 @@
 ---
 type: scene
 title: Witchery on the Page
-sequence: 26
+sequence: 69
 act: 2
 chapter: 2
 status: idea
@@ -14,7 +14,7 @@ characters:
 location: ""
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/Witchery on the Page - Notes.md
 created: 2026-09-12
-modified: 2026-09-15
+modified: 2026-09-24
 sourceNote: "[[Faustina Aurelian]]"
 wordcount: 136
 ---

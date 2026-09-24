@@ -4,8 +4,8 @@ title: Working With AI Assistants
 created: 2026-09-12
 modified: 2026-09-12
 tags:
-  - Canon/Locked
-  - Flow/Guide
+  - sailors-of-the-stars/Canon/Locked
+  - sailors-of-the-stars/Flow/Guide
 ---
 
 # Working With AI Assistants

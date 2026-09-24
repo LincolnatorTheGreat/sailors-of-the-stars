@@ -32,7 +32,7 @@ Copied from locked sources; do not invent borders or a seventh successor.
 - Capitals sit in defensible northern **corners** with lake-river logistics; riverine logistics dominate; coastal edges are fluid ([[Geography]]).
 - The Capital State — formal Latin name Aurelia — is ruled by **[[House Aurelian]]**, the surviving line of the converted legitimate heir ([[Local World]] §4.1; [[The Shattering of the Empire]]; [[The Augustinian Family Tree — Genealogy & The Schism]]).
 - Open Christians are liable to arrest and crucifixion; tolerance for private/secret practice varies ([[Local World]] §4.1).
-- The [[The Imperial Nursemaids]] (public name: **Imperial Nursemaids** / Ladies of Our Martyr) operates openly through charities and orphanages spread across the central capital state; hidden purpose: save imperial children ordered exposed, preserve Scripture, protect the legitimate Christian succession; orphanage basements as underground-railroad stations; occasional contact with [[The Mountain Kingdom|Mountain Kingdom]] agents ([[Local World]] §4.1; [[The Imperial Nursemaids]]).
+- ~~The [[The Imperial Nursemaids]] (public name: **Imperial Nursemaids** / Ladies of Our Martyr) operates openly~~ *(superseded — CO-27, 2026-09-24)* The [[The Imperial Nursemaids]] (public name: **Imperial Nursemaids**; the **[[The Imperial Nursemaids#Ladies of Our Martyr|Ladies of Our Martyr]]** is the secret Christian order at its leadership and is **not** a public name) operates openly through charities and orphanages spread across the central capital state; hidden purpose (the Ladies of Our Martyr's): save imperial children ordered exposed, preserve Scripture, protect the legitimate Christian succession; orphanage basements as underground-railroad stations; occasional contact with [[The Mountain Kingdom|Mountain Kingdom]] agents ([[Local World]] §4.1; [[The Imperial Nursemaids]]).
 - [[Lucius Aurelian]] is capital-born of House Aurelian; holds the family's **country seat in Aurelia's hinterland** (extra-capital estates), not a foreign prince ([[Lucius Aurelian]]; CO-18).
 - [[Faustina Aurelian]] is consort-empress **by marriage**; she relocated to the capital of Aurelia after marrying [[Felix Aurelian]] and founded her coven there with [[Tullia]]'s blessing ([[Faustina Aurelian]]). She was **born in [[Occidens]]** — see that page for birth-state identity.
 
@@ -50,7 +50,7 @@ The imperial capital — court, palace, library — is the seat of House Aurelia
 - [[Ruth the Maid]] — Imperial Nursemaid; Constantine's lifelong caregiver; [[The Imperial Nursemaids]] operative.
 - [[Naevius]] — court spymaster.
 - [[House Aurelian]] — ruling house.
-- [[The Imperial Nursemaids]] / Imperial Nursemaids / Ladies of Our Martyr — clandestine Christian protectors of the line.
+- ~~[[The Imperial Nursemaids]] / Imperial Nursemaids / Ladies of Our Martyr — clandestine Christian protectors of the line.~~ *(superseded — CO-27, 2026-09-24)* [[The Imperial Nursemaids]] — publicly acknowledged order of nursemaids and orphanages; the [[The Imperial Nursemaids#Ladies of Our Martyr|Ladies of Our Martyr]] at its leadership are the clandestine Christian protectors of the line.
 
 ## Hooks that touch Book I / II
 

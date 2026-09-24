@@ -1,9 +1,9 @@
 ---
 type: scene
 title: Metrology Before Machines
-sequence: 34
+sequence: 33
 act: 1
-chapter: 34
+chapter: 33
 status: idea
 pov: ""
 synopsis: Sasha is how Lucius understands the deepest civilizational difference. Marcus can lecture industrialization. She cannot stop doing recursive tooling i…
@@ -12,13 +12,13 @@ characters:
 location: ""
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/Metrology Before Machines - Notes.md
 created: 2026-09-12
-modified: 2026-09-16
+modified: 2026-09-24
 sourceNote: "[[Sasha Veld]]"
 wordcount: 242
 ---
 > [!NOTE] Scene notes — [[Metrology Before Machines - Notes]]
 > [!NOTE] POV (Batch 10 — 2026-09-17)
-> The local smith. Unnamed; do not invent a name. Same smith as ch. 33.
+> The local smith. Unnamed; do not invent a name. Same smith as ch. 32.
 
 > [!NOTE] POV (Batch 6 — 2026-09-16)
 > Unnamed local smith — leave frontmatter `pov` empty.

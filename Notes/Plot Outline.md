@@ -13,7 +13,7 @@ tags:
 
 # Plot Outline (redirect)
 
-The plot outline has been reorganized into its own folder (`Plot Outline/`) with subpages by book and phase. This file is kept so existing links don't break.
+The plot outline has been reorganized into subpages by book and phase, which live in the `Notes/` folder *(corrected — CO-27; previously said a `Plot Outline/` folder)*. This file is kept so existing links don't break.
 
 ## Subpages
 

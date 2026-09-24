@@ -1,4 +1,5 @@
 ---
+name: Hippodamia
 type: character
 title: Hippodamia
 aliases:

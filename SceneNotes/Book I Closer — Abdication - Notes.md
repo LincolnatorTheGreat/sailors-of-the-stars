@@ -1,4 +1,4 @@
 ### Scene file — [[01-64 Book I Closer — Abdication]]
 
-> [!NOTE] Scene notes for [[01-64 Book I Closer — Abdication]]. Full blocking lives in the scene file above; these notes hold extra reference material.
+> [!NOTE] Scene notes for [[01-64 Book I Closer — Abdication]]. Blocking and beats live here — the scene file is the manuscript.
 

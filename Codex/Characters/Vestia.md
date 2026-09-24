@@ -1,4 +1,5 @@
 ---
+name: Vestia
 type: character
 title: Vestia
 created: 2026-09-19
@@ -14,7 +15,7 @@ tags:
 
 **Personal name locked — 2026-09-19: Vestia.** Title/role "the fire witch — glass cannon" remains the office. Full profile: [[Platonic Mage-Witches]] § The fire witch — glass cannon. *(Alias note: Vestia deliberately avoids any Fausta/Faustina collision.)*
 
-**Status:** [[Occidens]] glass-cannon war mage; mid-tier succubus of the [[Platonic Mage-Witches]] school (outside Tullia's "about twelve" — order-of-magnitude, no reconciliation).
+**Status:** [[Occidens]] glass-cannon war mage; mid-tier succubus of the [[Platonic Mage-Witches]] school ~~(outside Tullia's "about twelve" — order-of-magnitude, no reconciliation)~~ *superseded — CO-27:* one of the ~twelve lasting succubi, all made by [[Kyouka]] personally ("about twelve" is order of magnitude, not a hard number — locked 2026-09-24; CO-27).
 
 ## Established canon (no new biography)
 

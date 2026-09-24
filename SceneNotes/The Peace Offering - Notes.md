@@ -24,13 +24,13 @@ What the present rage actually is (ruled 2026-09-16): the failed Felix-death pla
 
 #### Flashback (years earlier, right after the reward night)
 
-The spymaster ([[Naevius]]) cruelly congratulates Felix on his "performance" — the berating of Constantine — and rewards him with [[Kyouka]]. The reader does not yet know who this courtesan is; she is described only as extraordinarily beautiful and wildly seductive. This is not generosity. It is conditioning, the same instrument used on the tutors, now turned on Felix personally. This encounter is the actual origin of "the incredible night" already locked on ch. 23 — not chance, not Felix's own initiative, but payment for an act of cruelty against his own child, with the nameless courtesan eventually conceiving from an encounter that began as a reward for an act against her own half-brother.
+The spymaster ([[Naevius]]) cruelly congratulates Felix on his "performance" — the berating of Constantine — and rewards him with [[Kyouka]]. The reader does not yet know who this courtesan is; she is described only as extraordinarily beautiful and wildly seductive. This is not generosity. It is conditioning, the same instrument used on the tutors, now turned on Felix personally. This encounter is the actual origin of "the incredible night" already locked on ~~ch. 23~~ [[01-23 The Courtesan]] *(old pre-09-17 file number, now archived — CO-27)* — not chance, not Felix's own initiative, but payment for an act of cruelty against his own child, with ~~the nameless courtesan eventually conceiving~~ the courtesan eventually conceiving the nameless girl *(corrected — CO-27)* from an encounter that began as a reward for an act against her own half-brother.
 
 That night Faustina called him a worthless coward. As a panicked peace offering — Felix not understanding what he is actually apologizing for, unable to name the real thing — he tells her she can have the courtesan as a slave, to use however she likes. Faustina gives a broken, genuinely shocked laugh at this, and calms down. This is the actual origin of her relationship with Kyouka, and the "occasional lover after her marriage" already locked on both her sheet and Kyouka's.
 
 She muses idly, with a gimlet eye, that she may prefer the bedroom company of women to his for the foreseeable future. He nods passively, accepting it as punishment — his established docility, entirely on brand.
 
-As she leaves she looks back once and tells him to stop thinking about having both of them in bed with him at once — the exact daydream already locked on ch. 23 — to his stammered, weak denials and her cruel laugh as she steps away.
+As she leaves she looks back once and tells him to stop thinking about having both of them in bed with him at once — the exact daydream already locked on ~~ch. 23~~ [[01-23 The Courtesan]] *(old pre-09-17 file number, now archived — CO-27)* — to his stammered, weak denials and her cruel laugh as she steps away.
 
 #### Back in the present
 
@@ -51,7 +51,7 @@ Inside the reward-night flashback: Felix, under direct threat of death from [[Na
 
 #### Connection to ch. 16 (forest ambush) — writer note
 
-The reward-night encounter produced the pregnancy that eventually became Kyouka, which became a political liability the spymaster tried to eliminate, which is the direct origin of the assassin leader's PTSD trigger (ordered to dispose of the pregnant courtesan; she caught his blade and tore out his eye).
+The reward-night encounter produced ~~the pregnancy that eventually became Kyouka~~ the pregnancy that became the nameless girl *(corrected — CO-27)*, which became a political liability the spymaster tried to eliminate, which is the direct origin of the assassin leader's PTSD trigger (ordered to dispose of the pregnant courtesan; she caught his blade and tore out his eye).
 
 #### Handoff
 

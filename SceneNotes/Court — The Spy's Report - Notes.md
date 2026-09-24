@@ -1,10 +1,10 @@
-### Scene file — [[01-30 Court — The Spy's Report]]
+### Scene file — [[01-29 Court — The Spy's Report]]
 
-> [!NOTE] Scene notes for [[01-30 Court — The Spy's Report]]. Blocking and beats live here; the scene file is the manuscript.
+> [!NOTE] Scene notes for [[01-29 Court — The Spy's Report]]. Blocking and beats live here; the scene file is the manuscript.
 
-### Scene notes — [[01-30 Court — The Spy's Report]] (locked reference)
+### Scene notes — [[01-29 Court — The Spy's Report]] (locked reference)
 
-> [!NOTE] Blocking and beats live here — the scene file is the manuscript. See [[01-30 Court — The Spy's Report]] for the page. See [[Scene Index]] and [[Locked Scene Timeline]] for current timeline placement.
+> [!NOTE] Blocking and beats live here — the scene file is the manuscript. See [[01-29 Court — The Spy's Report]] for the page. See [[Scene Index]] and [[Locked Scene Timeline]] for current timeline placement.
 
 ### Beats (locked — 2026-09-22; extraction timing Cycle 17 / 2026-09-22)
 

@@ -1,4 +1,5 @@
 ---
+name: Vipsania
 type: character
 title: Vipsania
 created: 2026-09-21

@@ -1,7 +1,7 @@
 ---
 type: scene
 title: Rebecca and the Princess
-sequence: 42
+sequence: 85
 act: 5
 chapter: 5
 status: idea
@@ -13,7 +13,7 @@ characters:
 location: ""
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/Rebecca and the Princess - Notes.md
 created: 2026-09-12
-modified: 2026-09-15
+modified: 2026-09-24
 sourceNote: "[[Rebecca Foster]]"
 wordcount: 112
 ---

@@ -65,7 +65,8 @@ Master index of all character notes. Obsidian wikilinks throughout.
 - [[Tetsuyama Kurenai]] — Hybrid oni samurai guard to Haruka; clan inherits the ruined general; eventual romance with [[Jack Harlan]]
 - [[Hayate]] — [[Shizune]]'s tanuki daughter; [[Saxton Hale]]'s love interest (name locked — 2026-09-19); joins Suzu's pranks when visiting with Nao
 - [[Suzu — Tamamo's successor daughter|Suzu]] — Tamamo's successor daughter (working name; personal name OPEN — do not invent)
-- [[Constantine's childhood friend]] — future imperial consort; first colonial carrier captain (name OPEN)
+- [[Laelius Terentius]] (Constantine's childhood friend; name locked — 2026-09-24; CO-27) — future imperial consort; first colonial carrier captain
+- [[Varro Terentius]] — Lucius's scholarly noble friend / first ally; Laelius's father (name locked — 2026-09-24; CO-27)
 - [[Shizune]] — Suzuya head maid
 
 ## Locals – Witch layer

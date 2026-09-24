@@ -1,4 +1,5 @@
 ---
+name: Hortensia
 type: character
 title: Hortensia
 created: 2026-09-21

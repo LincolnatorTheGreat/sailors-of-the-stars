@@ -4,8 +4,8 @@ title: Vault Structure
 created: 2026-09-12
 modified: 2026-09-12
 tags:
-  - Book/I
-  - Flow/Guide
+  - sailors-of-the-stars/Book/I
+  - sailors-of-the-stars/Flow/Guide
 ---
 
 # Vault Structure

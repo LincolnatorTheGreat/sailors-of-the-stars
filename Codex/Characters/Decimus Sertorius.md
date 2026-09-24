@@ -1,4 +1,5 @@
 ---
+name: Decimus Sertorius
 type: character
 title: Decimus Sertorius
 created: 2026-09-22

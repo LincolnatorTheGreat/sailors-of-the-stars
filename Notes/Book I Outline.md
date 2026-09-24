@@ -2,7 +2,7 @@
 type: note
 title: Book I Outline
 created: 2026-09-16
-modified: 2026-09-23
+modified: 2026-09-24
 tags:
   - sailors-of-the-stars/Book/I
   - sailors-of-the-stars/Flow/Outline
@@ -19,7 +19,7 @@ A clean chapter list that restructures the overloaded parts of [[Book I — Stru
 - **✱** = a scene file already exists.
 - **⇄** = a placement or merge proposed in the restructure and **approved by Lincoln on 2026-09-16**, so now locked. Everything else follows earlier locked canon.
 - **Months** are approximate (not locked)
-- **Recurring minor POV:** one unnamed local smith narrates ch. 33, 34, 45, 53, 54 and 61 (locked 2026-09-16).
+- **Recurring minor POV:** one unnamed local smith narrates ch. 32, 33, 45, 53, 54 and 61 (locked 2026-09-16; renumbered — CO-27).
 - **POV rule (locked 2026-09-16):** math segments use **Constantine's** POV wherever possible; he is the mathematical genius. (Constantine is 16–17 at the start and ~19 at the end, so about 30 months in all).
 
 ---
@@ -50,49 +50,58 @@ These chains force the order of the middle of the book. Their order is locked; o
 
 ---
 
-## Movement One — The Book That Was Not There (chapters 1–23)
+## Movement One — The Book That Was Not There (chapters 1–22)
 
-Unchanged from the locked chapter list (Structure Draft §22), plus one proposed addition.
+~~Unchanged from the locked chapter list (Structure Draft §22), plus one proposed addition.~~ *superseded — CO-27:* **This list is no longer the same as [[Book I — Structure Draft]] §22.** Chapters 16–22 were reordered by CO-27 (2026-09-24); Structure Draft §22 is kept as a record of rulings only. This page is the Book I index.
 
-1. Tutor one: the proof (non-Euclidean; [[Book I Contact]] § Tutor one); the door slams [Constantine] ✱01-01
-2. The spymaster's validation [Spymaster] ✱01-07
-3. Faustina's walk; the book that was not there; **wrist-reach flinch** on the walk (Cycle 25) [Constantine] ✱01-03 ([[The Planted Book - Notes]])
+> [!IMPORTANT] Chronology of chapters 16–22 (locked — 2026-09-24; CO-27) — supersedes the Cycle 24 layout
+> The old layout (17 Heaven, 18 Ascent, 19 Court, 20 struck, 21 Defibrillator, 22 Marcus's story, 23 Rebecca's offer) was out of chronological order. Heaven comes **after** the colonists' flashback. The flashback happens while [[Marcus Hale]] and [[Admiral Elias Brandt]] finally talk with a cooperative, educated local and describe to [[Constantine Aurelian]] where they came from. Those talks, and his introduction to the colonists, take place **while [[Ruth the Maid|Ruth]] is being operated on in *[[Astrassil]]*'s medbay**.
+>
+> **Heaven is ONE chapter.** It contains the reunion with Constantine and **ends with the realization that they are not dead**.
+>
+> The **assassin leader's liquidation** (court chapter) comes **between Rebecca's offer and the manor door**.
+>
+> **File numbers are unsafe.** File numbers were reused on 2026-09-17 and again in CO-27; check any bare file number against what that file is *now*.
+
+1. Tutor one: the proof (non-Euclidean; [[Book I Contact]] § Tutor one); the door slams [Constantine] ✱[[01-01 The Tutor's Proof]]
+2. The spymaster's validation [Spymaster] ✱[[01-02 The Spymaster's Validation]]
+3. Faustina's walk; the book that was not there; **wrist-reach flinch** on the walk (Cycle 25) [Constantine] ✱[[01-03 The Planted Book]] ([[The Planted Book - Notes]])
 4. Tutor two; secondary sources; Ruth's smut tease [Constantine]
 5. Funded debates; one source left; he reads Scripture [Constantine]
 6. The Society meeting; the library report [Head nurse]
-7. Ruth's morning (title: was "Ruth's Night" — renamed 2026-09-17): retrieval foiled (reader-known / off-page under new POV); he took it to the lesson; corridor emergence; tutor flees; she answers foolishly brave; **wrist habit** on the walk [Constantine] ✱01-07 (**POV Cycle 25 — 2026-09-23:** was [Ruth]; [[Ruth's Morning - Notes]])
+7. Ruth's morning (title: was "Ruth's Night" — renamed 2026-09-17): retrieval foiled (reader-known / off-page under new POV); he took it to the lesson; corridor emergence; tutor flees; she answers foolishly brave; **wrist habit** on the walk [Constantine] ✱[[01-07 Ruth's Morning]] (**POV Cycle 25 — 2026-09-23:** was [Ruth]; [[Ruth's Morning - Notes]])
 8. "Well, I have." The tutor bolts [Constantine]
-9. **The Palace Escape** — the assassination attempt → the escape; wrist-hold through the city + **practical** dead-drop pull-away (Cycle 25); Imperial Nursemaids explained (Shattering history on the road) [Constantine] ✱01-09 (title locked Cycle 20 — 2026-09-22; was "Ruth Refuses the Confiscation"; [[The Palace Escape - Notes]])
-10. **The Guard, the Closet, the Bedsheets** — unnamed Praetorian slits bribed door-guards at post (staging), finds trapped assassins + bedsheets; reports to [[Naevius]]; bury-it / runaway-prince; bribe unspoken; guard dead next watch [Guard] ✱01-10 (densify Cycle 21 — 2026-09-22: [[The Guard, the Closet, the Bedsheets - Notes]])
-11. **The Interrogation** — maid (Ladies of Our Martyr) closes absurd hypothesis; Latin-not-Greek verified from memory; abortifacient lie; screams → Felix [Maid] ✱01-11 (densify Cycle 21: [[The Interrogation - Notes]])
-12. **The Peace Offering** — corridor scream (locked WHY NOW WHY HIM); present = failed Felix-death plan; flashback reward night → courtesan as slave; Kyouka arrives [Felix] ✱01-12 (densify Cycle 21: [[The Peace Offering - Notes]]; Performance nested)
-13. **Interlude: The Assassin Leader** — unnamed leader tracks on the road; eyepatch caution; forest ahead; no caravan (ch. 15) [Leader] ✱01-13 (densify Cycle 21: [[Interlude — The Assassin Leader - Notes]])
-14. **The Road** — Ruth tells Imperial Nursemaids / Ladies of Our Martyr + Shattering history; **palace-feet / shoes** physical register (Cycle 25) [Constantine] ✱01-14 ([[The Road - Notes]])
-15. **Interlude: The Chess Humiliation** — Felix king-queen-swap troll; spymaster alone with board; caravan report (metal arm / cross tattoo — Jack) as confused second-hand intel; word to assassin leader; before forest [Spymaster] ✱01-15 (densify Cycle 22 — 2026-09-23: [[Interlude — The Chess Humiliation - Notes]])
-16. **Book I Forest — Sasha** through [[Taillights]] / Ruth's pulse (Incident Two — do not collapse with palace closet) [Constantine] ✱01-16 ([[Book I Forest — Sasha - Notes]]; [[01-17 Taillights — Ruth's Pulse]] consolidated into these notes — Cycle 24)
-17. Heaven — Ruth wakes; colonists' POV flashback begins [Ruth] ✱01-20 ([[Heaven - Notes]]; Cycle 24 supersedes former "17. Taillights: Ruth's pulse" — pulse lives in ch. 16)
-18. The ascent; Daisy; the plate on stilts (drive clue 1) [Constantine] ✱01-18 — *Cycle 24 ordering note:* physical ascent bridges ch. 16 pulse → orbit / Heaven wake (ch. 17); list slot retained; do not invent a new title
-19. Court: the leader liquidated; "fool"; the killer who never fails [Spymaster] ✱01-19
-20. ~~Heaven~~ **Struck — Cycle 24:** Heaven wake is ch. 17; this slot retired (see ch. 17)
-21. ⇄ **Helen explains the defibrillator.** Constantine connects it to the lightning spell privately. This must come before the bolt; orbit is the natural place. [Constantine]
-22. Marcus's story (the VR colosseum; the caravan) → the ship question [Constantine / away-team interludes] ✱01-22 — VR gladiator / arrival flashback belongs **here**, not ch. 16 (Cycle 24)
-23. Rebecca's offer → on to the manor ✱01-06 [Ruth] (POV locked 2026-09-16)
+9. **The Palace Escape** — the assassination attempt → the escape; wrist-hold through the city + **practical** dead-drop pull-away (Cycle 25); Imperial Nursemaids explained (Shattering history on the road) [Constantine] ✱[[01-09 The Palace Escape]] (title locked Cycle 20 — 2026-09-22; was "Ruth Refuses the Confiscation"; [[The Palace Escape - Notes]])
+10. **The Guard, the Closet, the Bedsheets** — unnamed Praetorian slits bribed door-guards at post (staging), finds trapped assassins + bedsheets; reports to [[Naevius]]; bury-it / runaway-prince; bribe unspoken; guard dead next watch [Guard] ✱[[01-10 The Guard, the Closet, the Bedsheets]] (densify Cycle 21 — 2026-09-22: [[The Guard, the Closet, the Bedsheets - Notes]])
+11. **The Interrogation** — maid (Ladies of Our Martyr) closes absurd hypothesis; Latin-not-Greek verified from memory; abortifacient lie; screams → Felix [Maid] ✱[[01-11 The Interrogation]] (densify Cycle 21: [[The Interrogation - Notes]])
+12. **The Peace Offering** — corridor scream (locked WHY NOW WHY HIM); present = failed Felix-death plan; flashback reward night → courtesan as slave; Kyouka arrives [Felix] ✱[[01-12 The Peace Offering]] (densify Cycle 21: [[The Peace Offering - Notes]]; Performance nested)
+13. **Interlude: The Assassin Leader** — unnamed leader tracks on the road; eyepatch caution; forest ahead; no caravan (ch. 15) [Leader] ✱[[01-13 Interlude — The Assassin Leader]] (densify Cycle 21: [[Interlude — The Assassin Leader - Notes]])
+14. **The Road** — Ruth tells Imperial Nursemaids / Ladies of Our Martyr + Shattering history; **palace-feet / shoes** physical register (Cycle 25) [Constantine] ✱[[01-14 The Road]] ([[The Road - Notes]])
+15. **Interlude: The Chess Humiliation** — Felix king-queen-swap troll; spymaster alone with board; caravan report (metal arm / cross tattoo — Jack) as confused second-hand intel; word to assassin leader; before forest [Spymaster] ✱[[01-15 Interlude — The Chess Humiliation]] (densify Cycle 22 — 2026-09-23: [[Interlude — The Chess Humiliation - Notes]])
+16. **Book I Forest — Sasha** through [[Taillights]] / Ruth's pulse (Incident Two — do not collapse with palace closet) [Constantine] ✱[[01-16 Book I Forest — Sasha]] ([[Book I Forest — Sasha - Notes]]; the former `01-17 Taillights — Ruth's Pulse` pointer was consolidated into these notes in Cycle 24 and **moved to Archive — CO-27**)
+17. **The ascent;** Daisy; the plate on stilts (drive clue 1) [Constantine] ✱[[01-17 The Ascent — Daisy and the Plate]] ([[The Ascent — Daisy and the Plate - Notes]])
+18. **Marcus's story:** [[Marcus Hale|Marcus]] and [[Admiral Elias Brandt|Brandt]] talk with Constantine; colonists' flashback (VR colosseum; **clear first blade-catch**; caravan); the ship question. [[Ruth the Maid|Ruth]] is in surgery throughout [Constantine / away-team interludes] ✱[[01-18 Marcus's Story]] ([[Marcus's Story - Notes]]) — VR gladiator / arrival flashback belongs **here**, not ch. 16 (Cycle 24)
+19. ⇄ **Helen explains the defibrillator.** [[Helen Reed|Helen]] comes out of Ruth's surgery and explains the defibrillator; Constantine privately connects it to the lightning spell (still before the bolt). This must come before the bolt; ~~orbit is the natural place~~ after Ruth's surgery, in orbit (*superseded — CO-27*). [Constantine] ✱[[01-19 Helen's Defibrillator]] ([[Helen's Defibrillator - Notes]])
+20. **Heaven:** Ruth wakes; the misunderstanding; reunion with Constantine; **ends with the realization they are not dead** [Ruth] ✱[[01-20 Heaven]] ([[Heaven - Notes]]) — ~~colonists' POV flashback begins~~ *superseded — CO-27:* the colonists' flashback belongs to ch. 18
+21. **Ruth's fertility offer** (Rebecca's offer) [Ruth] (POV locked 2026-09-16) ✱[[01-21 Ruth's Fertility Offer]] ([[Ruth's Fertility Offer - Notes]])
+22. **Court: the leader liquidated;** "fool"; the killer who never fails [Spymaster] ✱[[01-22 Court — The Leader Liquidated]] ([[Court — The Leader Liquidated - Notes]])
+    - **Timing (CO-27):** the assassin leader reports to the spymaster **immediately** after the forest ([[Book I]] §3b); the spymaster's liquidation of him lands **later**, after Ruth's recovery and Rebecca's offer — between ch. 21 and the manor door (ch. 23). The two do not contradict.
 
 *⇄ Merge option:* chapters 13 and 15 can be one interleaved court chapter if Movement One runs long.
 
 ---
 
-## Movement Two — Sanctuary
+## Movement Two — Sanctuary (chapters 23–60)
 
 ### Season 1: Arrival (months 1–3)
 
-24. **The door.** "The most worthy student… in learning magic"; Marcus hears "the mysteries"; "I nearly attacked the guards" [Marcus] (POV locked 2026-09-16: shows the mistranslation)
-25. **Lucius interrogates Ruth** → the Society is revealed. Ruth admits she meant to take the book quietly and was a day too late. [Lucius] (POV locked 2026-09-16)
-26. **Maps as rent;** mission architecture, stopping short of the drive [Lucius] (POV locked 2026-09-16; Constantine repeatedly confirms the unbelievable claims with his own commentary)
+23. **The door.** "The most worthy student… in learning magic"; Marcus hears "the mysteries"; "I nearly attacked the guards" [Marcus] (POV locked 2026-09-16: shows the mistranslation) ✱[[01-23 The Door — The Most Worthy Student]]
+24. **Lucius interrogates Ruth** → the Society is revealed. Ruth admits she meant to take the book quietly and was a day too late. [Lucius] (POV locked 2026-09-16) ✱[[01-24 Lucius Interrogates Ruth]]
+25. **Maps as rent;** mission architecture, stopping short of the drive [Lucius] (POV locked 2026-09-16; Constantine repeatedly confirms the unbelievable claims with his own commentary) ✱[[01-25 Maps as Rent]]
     - **Also carries (locked — 2026-09-20):** the rifle demo; Sasha's dramatized sword duel against a new, unnamed guard captain — *"Only for fun. Wanna spar?"* (guard captain's name OPEN — do not invent); Helen's verbal offer to serve as doctor/healer.
-    - **Gas forge first-light (locked — Cycle 17 / 2026-09-22):** late in this stretch — sanctuary is real and [[Sasha Veld]] has a room — she builds **her own workshop** in [[Lucius Aurelian]]'s mansion and makes a **gas forge for her own use**. She **explains its construction** as she builds it. **Lucius's house smith** (unnamed; **the same recurring smith** who narrates ch. 33, 34, 45, 53, 54, and 61 — do **not** invent a personal name) watches in fascination as the furnace lights for the first time, and she brings **bronze** to melt with comparatively **miniscule effort and fuel cost** compared to what he is used to. **Supersedes** dumping the gasifier as a ch. 34 fuel-supply prerequisite for the blast/puddling furnaces. Industrial blast/puddling remain ch. 33 (scale, not revelation). Metrology ladder remains ch. 34. Do **not** invent a new chapter number for this beat.
-27. **Helen, the local doctor** (~~placement locked 2026-09-16: right after arrival~~ **reorder locked — 2026-09-20: now ch. 27, after Maps as rent; supersedes the 2026-09-16 placement lock on this chapter — new order: 24 the door → 25 Ruth interrogation → 26 Maps as rent → 27 Helen, the local doctor → 28 the bolt, unchanged as culmination**): Helen begins treating local people and spreading **crop rotation and modern farming techniques** [an unnamed local villager / patient] (POV locked 2026-09-16; **later one of the killer's victims**, ch. 41) — **named specifics (locked — 2026-09-18): potatoes (staple), industrial hemp (cash crop; decorticator designs), GM cocoa bred for mild climates (seed bank + onboard GM capacity = Helen; engineered livestock sequences/frozen embryos = Saxton). Cocoa arc: Marcus history lesson → Lucius asks for seeds (Book I back half); chocolate debuts as a luxury at an early Book II court function; the same chocolate is the candy dropped at Constantine's acclamation.**
-28. **The bolt, then the later sitting** [Lucius] (POV and structure locked 2026-09-16) ✱01-12 ✱01-13 ✱01-14 ✱01-15
+    - **Gas forge first-light (locked — Cycle 17 / 2026-09-22):** late in this stretch — sanctuary is real and [[Sasha Veld]] has a room — she builds **her own workshop** in [[Lucius Aurelian]]'s mansion and makes a **gas forge for her own use**. She **explains its construction** as she builds it. **Lucius's house smith** (unnamed; **the same recurring smith** who narrates ch. 32, 33, 45, 53, 54, and 61 — do **not** invent a personal name) watches in fascination as the furnace lights for the first time, and she brings **bronze** to melt with comparatively **miniscule effort and fuel cost** compared to what he is used to. **Supersedes** dumping the gasifier as a ch. 33 fuel-supply prerequisite for the blast/puddling furnaces. Industrial blast/puddling remain ch. 32 (scale, not revelation). Metrology ladder remains ch. 33. Do **not** invent a new chapter number for this beat.
+26. **Helen, the local doctor** (~~placement locked 2026-09-16: right after arrival~~ **reorder locked — 2026-09-20: now ch. 26 (renumbered — CO-27; was ch. 27), after Maps as rent; supersedes the 2026-09-16 placement lock on this chapter — new order (renumbered — CO-27): 23 the door → 24 Ruth interrogation → 25 Maps as rent → 26 Helen, the local doctor → 27 the bolt, unchanged as culmination**) ✱[[01-26 Helen, the Local Doctor]]: Helen begins treating local people and spreading **crop rotation and modern farming techniques** [an unnamed local villager / patient] (POV locked 2026-09-16; **later one of the killer's victims**, ch. 41) — **named specifics (locked — 2026-09-18): potatoes (staple), industrial hemp (cash crop; decorticator designs), GM cocoa bred for mild climates (seed bank + onboard GM capacity = Helen; engineered livestock sequences/frozen embryos = Saxton). Cocoa arc: Marcus history lesson → Lucius asks for seeds (Book I back half); chocolate debuts as a luxury at an early Book II court function; the same chocolate is the candy dropped at Constantine's acclamation.**
+27. **The bolt, then the later sitting** [Lucius] (POV and structure locked 2026-09-16) ✱[[01-27 The Courtyard Bolt]] ([[The Courtyard Bolt - Notes]]; Scene 2: [[The Later Sitting - Notes]])
     - **Scene 1, the yard.** The mistranslation weeks and rifle demos lead into the argument.
       - Lucius **already knows** the colonists consider mystic belief dangerous.
       - Marcus gives that as his reason **not to believe in magic**, which is what prompts the demonstration.
@@ -101,35 +110,38 @@ Unchanged from the locked chapter list (Structure Draft §22), plus one proposed
     - **Scene 2, the later theology discussion** (after both have slept on it).
       - Lucius gives Marcus the **rundown on the types of local magic** (the locked folklore beat, with the legion-slaughter/courtesan hypothesis and the infanticide argument).
       - Then **Marcus** explains **the inevitable God** (confirmed 2026-09-16).
-      - **Interrupted — [[Saxton Hale]]'s first on-page appearance (locked — Cycle 17 / 2026-09-22):** **Supersedes** outline ch. 35 as the *first* on-page appearance, and any reading that Saxton's first manor hour is only "uninvited wyvern news" with no other reason for choosing that hour. Saxton **heard about the bolt**, and **knew his little brother would be shaken by it**, so he comes over for a **surprise visit** with the **internal motivation of cheering up his brother and getting his mind off of existential theological crises**. **Saxton doesn't voice this.** He simply takes Marcus's mind off the matter by arriving and **being his obnoxiously distracting self**. This sitting **does not finish that night**. Cover that can still happen in the same arrival — already locked on Saxton's sheet, now the *costume* of the interruption rather than the whole of it: he shows up uninvited; there is shock that this mountain of a man is Marcus's brother (their faces make the resemblance obvious); he excitedly tells everyone about the albino wyvern [[Cloudrunner]]; he drops botanical samples for [[Helen Reed]]; he greets his brother with a crushing bear hug and a booming laugh. He does not confess the pastoral motive. **Do not dump ch. 35's later cargo into this interruption** (frying-pan sparring with Sasha, Bucephalus as a foal, riding lessons, TF2 comics gift) — those stay on the later manor visit. **Ch. 29 Two Catches, then first *Astrassil*** stays the next teaching night — that is where Marcus actually finishes the argument the sitting did not get to finish. Do **not** fold Two Catches into the interrupted evening. Do **not** insert the Cycle 16 Watcher table-hypothesis into ch. 28.
-29. **Two Catches, then first *Astrassil*** ✱01-10 ✱01-09 [Marcus → Lucius] (POV locked 2026-09-16)
+      - **Interrupted — [[Saxton Hale]]'s first on-page appearance (locked — Cycle 17 / 2026-09-22):** **Supersedes** outline ch. 35 as the *first* on-page appearance, and any reading that Saxton's first manor hour is only "uninvited wyvern news" with no other reason for choosing that hour. Saxton **heard about the bolt**, and **knew his little brother would be shaken by it**, so he comes over for a **surprise visit** with the **internal motivation of cheering up his brother and getting his mind off of existential theological crises**. **Saxton doesn't voice this.** He simply takes Marcus's mind off the matter by arriving and **being his obnoxiously distracting self**. This sitting **does not finish that night**. Cover that can still happen in the same arrival — already locked on Saxton's sheet, now the *costume* of the interruption rather than the whole of it: he shows up uninvited; there is shock that this mountain of a man is Marcus's brother (their faces make the resemblance obvious); he excitedly tells everyone about the albino wyvern [[Cloudrunner]]; he drops botanical samples for [[Helen Reed]]; he greets his brother with a crushing bear hug and a booming laugh. He does not confess the pastoral motive. **Do not dump ch. 35's later cargo into this interruption** (frying-pan sparring with Sasha, Bucephalus as a foal, riding lessons, TF2 comics gift) — those stay on the later manor visit. **Ch. 28 Two Catches, then first *Astrassil*** stays the next teaching night — that is where Marcus actually finishes the argument the sitting did not get to finish. Do **not** fold Two Catches into the interrupted evening. Do **not** insert the Cycle 16 Watcher table-hypothesis into ch. 27.
+28. **Two Catches, then first *Astrassil*** ✱[[01-28 Two Catches Only]] ([[Two Catches Only - Notes]]) [Marcus → Lucius] (POV locked 2026-09-16)
     - **[Marcus]** The full man-becomes-God argument with its two catches; Lucius laughs at the presumption and does not kneel.
     - **[Lucius]** Then Lucius's first ascent: Brünnhild, Richter, Aelindoriel (the "minor god"); the plate on stilts (drive clue 2).
-30. **Court:** the household spy's report; edicts in Felix's name; **Lucius's runaround begins** [Spymaster]
-31. **The press and the tables;** **paper and ink making;** the secret Scripture handed to the Society; Ruth receives her own copy [Ruth] (POV locked 2026-09-16)
+29. **Court:** the household spy's report; edicts in Felix's name; **Lucius's runaround begins** [Spymaster] ✱[[01-29 Court — The Spy's Report]]
+30. **The press and the tables;** **paper and ink making;** the secret Scripture handed to the Society; Ruth receives her own copy [Ruth] (POV locked 2026-09-16) ✱[[01-30 The Press and the Tables]]
     - **How the type is made (locked — Cycle 17 / 2026-09-22):** [[Sasha Veld]] **made the press**. She uses a **small 3D printer** to make the **letter blocks**, which she then uses as the **positive master** to make **negative plaster molds** for **zinc or lead** casting of the actual letter blocks. Leave the alloy as **"zinc or lead"**; do not pick one this cycle. Sasha also **prints blocks for the illustrations** — the diagrams in the books — as well as the **movable type letters for generic text**. The 3D printer is a tool in her shop, not a public wonder lecture.
     - **First commercial mass-printed product:** the **log tables**. **This is when the various tiers of books are introduced** (Cycle 12/13 / Structure Draft §11 line: pocket quire, bag-sized 5-place volume, 8-place scholarly/orbital tome, Euclid-built companion constants/formula volume with Constantine's help, miniature pocket edition of the intermediate volume, **π to 25 digits with its logarithm**). They are the product line that press is for, born in the same chapter as the machine.
     - **Secret Society Scripture** from the same shop remains the locked parallel job already on this chapter. Do **not** move the press earlier than its current Season 1 slot.
-    - **Book I Enoch foreshadow — Suggested — FLAG, awaiting Lincoln (CO-26 / 2026-09-24):** suggested placement for the LOCKED Enoch-not-canon beat (Constantine asks why Enoch is not canon; genuinely good answer; he drops it because it sounded like his tutors). **Not** a live beat of this chapter without Lincoln. Answerer OPEN (Marcus natural). Jude 14–15 / endgame payoff also FLAG. Full text: [[The Press and the Tables - Notes#Book I Enoch foreshadow (LOCKED beat — CO-26; placement FLAG)|The Press and the Tables - Notes]] · [[Endgame Locks#Book I Enoch foreshadow — pointer (LOCKED beat — CO-26; placement FLAG)|Endgame Locks]].
-32. **Weeks later: the local noble** brings the pierced armour and becomes the first ally [Constantine] (POV locked 2026-09-16)
-33. **Furnaces** (own chapter, locked 2026-09-16): Sasha helps the local smiths build **blast furnaces** and **puddling furnaces** for **cheap bulk steel** [the same local smith as ch. 34] (POV locked 2026-09-16)
+    - **Book I Enoch foreshadow — Suggested — FLAG, awaiting Lincoln (CO-26 / 2026-09-24):** suggested placement (now ch. 30 after the CO-27 renumbering; still a FLAG, not live) for the LOCKED Enoch-not-canon beat (Constantine asks why Enoch is not canon; genuinely good answer; he drops it because it sounded like his tutors). **Not** a live beat of this chapter without Lincoln. Answerer OPEN (Marcus natural). Jude 14–15 / endgame payoff also FLAG. Full text: [[The Press and the Tables - Notes#Book I Enoch foreshadow (LOCKED beat — CO-26; placement FLAG)|The Press and the Tables - Notes]] · [[Endgame Locks#Book I Enoch foreshadow — pointer (LOCKED beat — CO-26; placement FLAG)|Endgame Locks]].
+31. **Weeks later: the local noble** — [[Varro Terentius|Varro]] of [[House Terentius]] (name locked — 2026-09-24; CO-27) — brings the pierced armour and becomes the first ally [Constantine] (POV locked 2026-09-16) ✱[[01-31 The Local Noble]] ([[The Local Noble - Notes]])
+    - **Varro's reveal and the letter (locked — 2026-09-24; CO-27):** When Constantine meets Varro, Varro reveals that **[[Laelius Terentius|Laelius]] has wanted to meet him again ever since, and never hated him**. The boy **begged his father for years** to be allowed to go play with Constantine. **At this point Varro sends Laelius a letter.** That letter is what makes Laelius **go AWOL** from the navy and arrive **some time later** (ch. 34).
+32. **Furnaces** (own chapter, locked 2026-09-16): Sasha helps the local smiths build **blast furnaces** and **puddling furnaces** for **cheap bulk steel** [the same local smith as ch. 33] (POV locked 2026-09-16) ✱[[01-32 Furnaces]]
 
 ### Season 2: Tooling up (months 4–9)
 
-34. **Metrology and bins** ✱01-11 [a local smith (unnamed)] (POV locked 2026-09-16): Sasha begins training the smiths in precision measurement (surface plates; the interchangeable-parts bins).
+33. **Metrology and bins** ✱[[01-33 Metrology Before Machines]] [a local smith (unnamed)] (POV locked 2026-09-16): Sasha begins training the smiths in precision measurement (surface plates; the interchangeable-parts bins).
     - **The smithing program, full chain (locked — 2026-09-21; gasifier placement superseded — Cycle 17 / 2026-09-22):**
-      - ~~**Gasifier + gas furnace** — the fuel-supply prerequisite the blast/puddling furnaces (ch. 33) needed but never specified.~~ **Struck — Cycle 17:** first-light of the gasifier + gas forge is **Season 1**, [[Sasha Veld]]'s own workshop in Lucius's mansion (late ch. 26 ride-along). By ch. 33–34 the house smith has already seen wood-gas make a working forge and melt bronze on a joke of fuel. Ch. 33 is scale, not revelation; ch. 34 is the metrology ladder.
+      - ~~**Gasifier + gas furnace** — the fuel-supply prerequisite the blast/puddling furnaces (ch. 32) needed but never specified.~~ **Struck — Cycle 17:** first-light of the gasifier + gas forge is **Season 1**, [[Sasha Veld]]'s own workshop in Lucius's mansion (late ch. 25 ride-along). By ch. 32–33 the house smith has already seen wood-gas make a working forge and melt bronze on a joke of fuel. Ch. 32 is scale, not revelation; ch. 33 is the metrology ladder.
       - **Cast iron → cast-iron surface plates → granite plates → three-plate method extended to squares** (complementary-angle version, produces true rectangular prisms) → **gauge blocks** (lapping demo, handoff propagation) → **root standard: a ceramic meter stick aboard [[Astrassil]]**.
       - **Flexural indicators** (sheet-metal lever/pivot, ±0.05 mm, limited range) — a deliberate no-clockwork alternative to a dial indicator; **vernier calipers and height gauges** via the same photo-printing process as slide-rule scales.
       - **Prussian blue as layout fluid** — also the literal chemical prerequisite for the already-locked ch. 45 blueprint machine (cyanotype).
       - **Sine plates + gauge blocks + the new math tables** for precise angles; **screen-printed protractors**.
       - **Go/no-go MMC demo (locked — 2026-09-21):** not a way to avoid teaching GD&T — it is what **convinces head smiths it is worth learning**; literacy stays with a few masters, while fixed gauging lets **apprentices do QC with zero GD&T knowledge.**
+34. **Laelius arrives** (working title only — do not treat it as a locked title; NEW chapter — locked 2026-09-24; CO-27) [Constantine] ✱[[01-34 Laelius Arrives]] ([[Laelius Arrives - Notes]])
+    - [[Laelius Terentius|Laelius]] arrives, from Constantine's POV, immediately before Saxton's later visit. This is where the [[Naevius|spymaster]]'s lie is fully overturned. Do not invent further beats. Blocking beyond "arrives; the lie is overturned" is **OPEN**.
 35. ⇄ **Saxton's later manor visit** (~~Saxton's first visit~~ **demoted/retitled — Cycle 17 / 2026-09-22**): frying-pan sparring match with Sasha, riding lessons begin; ⇄ Bucephalus arrives as a foal [Constantine]
-    - **First appearance is no longer here.** [[Saxton Hale]]'s first on-page appearance is the **unvoiced-motive interruption of ch. 28 Scene 2** (after the courtyard bolt). This chapter keeps the **later social / tooling cargo** only — do not dump it back into the interruption.
+    - **First appearance is no longer here.** [[Saxton Hale]]'s first on-page appearance is the **unvoiced-motive interruption of ch. 27 Scene 2** (after the courtyard bolt). This chapter keeps the **later social / tooling cargo** only — do not dump it back into the interruption.
     - **Also carries (locked — 2026-09-20):** the **TF2 comics gift** (proposed placement — see [[Saxton Hale]] § TF2 comics).
     - **Sword-spar mechanism (locked — 2026-09-20, for the already-locked outcome):** Saxton could win via his armored skin, but treats a solid hit as a proper hit — gentleman's rules; the spar lands as already locked.
     - **Proposed Scene 2 (guard POV):** the frying-pan duel told from a guard's perspective. [Open for placement]
-    - Bear hugs / samples / wyvern news already played as the *costume* of the ch. 28 interrupt; do not re-stage them as a second "first." 
+    - Bear hugs / samples / wyvern news already played as the *costume* of the ch. 27 interrupt; do not re-stage them as a second "first." 
 36. **Circuits, the telegraph (Morse) and the heliograph** (heliograph placement locked 2026-09-16); Lucius sees letters crossing a continent [Constantine] (POV locked 2026-09-16; Constantine immediately compares it to **Polybius squares**)
     - **Private spark-gap history demo — stays, and is caged (locked — Cycle 17 / 2026-09-22):** **Supersedes** any review suggestion to *strike* this chapter's demo. **Does not supersede** the 2026-09-17 field-comms ban (no spark-gap / Marconi *radios* as issued sets; spark-gap jams the band; that is why Earth banned them; do not teach the countryside that a spark generator can blind satcom). After the telegraph, the private demo is a **historical, personal, and private, secret** demonstration to **[[Lucius Aurelian]] and [[Constantine Aurelian]]** about the **history of radio**. It is **not told to anyone else**. ~~show Lucius alone~~ *as "Lucius alone" is superseded — both men are in the room.* The point of telling the two of them the history includes **why Earth stopped using broadband spark**. Do **not** let the history lesson become a local spark-gap industry.
     - **Issued sets (unchanged legion pattern):** all other radios that get made or issued are **tube radios or transistor radios**, not spark-gap transmitters. Centurions carry passive rectifier (crystal-set-style) **receivers**; only the legate carries a **transmitter** — and that transmitter is **not** a spark-gap set.
@@ -149,7 +161,7 @@ Unchanged from the locked chapter list (Structure Draft §22), plus one proposed
 42. **Attempts during talks with allies;** the glasses foil them ⇄ merged with **the poisoning** (charcoal, stomach pump) [Constantine]
 43. **Photography → microdot → fab** [Lucius] (POV locked 2026-09-16)
 44. **Faustina: the Bible drop** → "I have a place to be" [Maid]
-45. **The mail machine and the blueprint machine:** "Now make one for your shop, too" [the same local smith as ch. 33–34] (POV locked 2026-09-16)
+45. **The mail machine and the blueprint machine:** "Now make one for your shop, too" [the same local smith as ch. 32–33] (POV locked 2026-09-16)
     - **The electric-arc nitrate plant** (Birkeland–Eyde) is introduced here as well (locked 2026-09-16): fertiliser first, and the same plant later feeds the Jericho rockets.
 46. ⇄ **Interlude:** Cloudrunner, second failed capture [Saxton] (POV locked 2026-09-16)
 
@@ -164,7 +176,7 @@ Unchanged from the locked chapter list (Structure Draft §22), plus one proposed
 
 ### Season 5: Jericho and the defensive war (months 21–26)
 
-53. **The Jericho demonstration:** neutral nobles; Sasha's laughter; the poisoned arrow deflected by the "bollocks" dagger; the houses withhold; the mercenaries are bought (from **[[Severiana]]**) ✱01-16 [the local smith who built it] (POV locked 2026-09-16; **the same smith** as ch. 33, 34 and 45)
+53. **The Jericho demonstration:** neutral nobles; Sasha's laughter; the poisoned arrow deflected by the "bollocks" dagger; the houses withhold; the mercenaries are bought (from **[[Severiana]]**) ✱[[01-53 The Jericho Demonstration]] [the local smith who built it] (POV locked 2026-09-16; **the same smith** as ch. 32, 33 and 45)
 54. **Interlude — ploughshares** (placement locked 2026-09-16: right after Jericho): Sasha and the smiths build **mechanical farming equipment**; industry is not only for implements of destruction [the smith] (POV locked 2026-09-16)
 55. **The Ram's Horn prototype:** relay guidance; the inert-kinetic remark → **the KKV** [Lucius]
 56. **Mercenaries destroyed:** artillery, thermobaric clusters, gunships on the march [Constantine] (POV locked 2026-09-16)
@@ -173,7 +185,7 @@ Unchanged from the locked chapter list (Structure Draft §22), plus one proposed
 
 ### The hinge (month ~26)
 
-59. **The terror ladder.** The virtual cinema; Lucius derives MAD from the relay guidance and Sasha's era labels; Constantine's deduction about the plate and pistons; Lucius flees ✱01-17 [Lucius / Constantine]
+59. **The terror ladder.** The virtual cinema; Lucius derives MAD from the relay guidance and Sasha's era labels; Constantine's deduction about the plate and pistons; Lucius flees ✱[[01-59 The Terror Ladder]] [Lucius / Constantine]
 60. **That night:** the yields, Jack's ground effects, Brünnhild, the PAL; the broken laugh → the next morning [Lucius] (POV locked 2026-09-16)
 
 ---
@@ -190,18 +202,18 @@ Unchanged from the locked chapter list (Structure Draft §22), plus one proposed
     - **Same hour:** the **extraction happens right as the drone strike on the replacement killer is executed**. The slave spy's family disappearing into an orphanage is **lost among the panicked noise of a man being turned to chopped meat by a drone strike from hundreds of miles away**.
     - **Supersedes** the outline backbone line "the drone, on the march to the capital," and the earlier Cycle 17 guess that extraction rode ch. 61 tooling.
 63. **The siege** (structure locked 2026-09-16)
-    - **The battle before the walls** [[[Gnaeus Petronius]] POV — locked Cycle 20 / 2026-09-22; **name not spoken in Book I**; reader watches him die without knowing who he is]: the mercenary legions defending the capital meet **rocket-laid barbed wire** (Sasha's fire mission), **flails** (Crabs) and **flamethrowers**; flails and Bobbins open lanes through the wire.
+    - **The battle before the walls** [ [[Gnaeus Petronius]] POV — locked Cycle 20 / 2026-09-22; **name not spoken in Book I**; reader watches him die without knowing who he is]: the mercenary legions defending the capital meet **rocket-laid barbed wire** (Sasha's fire mission), **flails** (Crabs) and **flamethrowers**; flails and Bobbins open lanes through the wire.
     - **Then** [Constantine]: the mole in hours; the Ram's Horn breach; Richter's megaphones; the evacuation offer; **Jack's "shoot the baby" lesson** (Constantine hates that it is correct).
-64. **The barred gates:** the edict in Felix's name; the denunciation; the praetorians; **the abdication** ✱01-21 [Felix and the spymaster] (POV locked 2026-09-16)
+64. **The barred gates:** the edict in Felix's name; the denunciation; the praetorians; **the abdication** ✱[[01-64 Book I Closer — Abdication]] [Felix and the spymaster] (POV locked 2026-09-16)
     - **Timing (locked 2026-09-16):** the abdication happens **while the gates are still shut**.
     - **Resolved (locked 2026-09-16): two moments.**
       1. With the gates shut, Felix denounces the spymaster and abdicates in open court.
       2. **After the gates open**, Felix tells Constantine **face to face** that he always knew he was worthy.
     - This supersedes "in front of Constantine" in [[01-64 Book I Closer — Abdication]].
 65. **The gates open → Felix tells Constantine face to face he always knew he was worthy → Lucius's declaration → the proposal → acceptance → Faustina leaves in tears** [Constantine]
-66. **The crown of thorns** ✱01-24 [the spymaster] (POV locked 2026-09-16)
+66. **The crown of thorns** ✱[[01-66 The Crown of Thorns]] [the spymaster] (POV locked 2026-09-16)
 67. **Constantine asks Lucius to teach him magic** (locked: **after** 66, the crown of thorns, and immediately before the final scene — 2026-09-16). [Constantine] (POV locked 2026-09-16)
-68. **FINAL SCENE — the mask-off** (Greek curses; the courtesan) ✱01-22 ✱01-25 ⇄ merged into one scene file (locked 2026-09-16) [omniscient / external camera] (POV locked 2026-09-16)
+68. **FINAL SCENE — the mask-off** (Greek curses; the courtesan) ✱[[01-68 Faustina's Mask Off]] ⇄ merged into one scene file (locked 2026-09-16) [omniscient / external camera] (POV locked 2026-09-16)
 
 ---
 
@@ -212,10 +224,11 @@ Unchanged from the locked chapter list (Structure Draft §22), plus one proposed
   - The chain shirt, Saxton's trap, Sasha's fury and the pamphlet reveal get their own season (4).
   - Jericho and the KKV move to Season 5, where the defensive war is.
 - **Wargaming and legion drills** move to Season 2, giving Constantine active command training long before the mercy battle.
-- **Consolidations (approved):** the bolt triple (01-12/13/14) plus the Later Sitting (01-15) become chapter 27; Two Catches plus first *Astrassil* (01-10/09) become chapter 28; the mask-off pair (01-22/25) becomes one.
+- **Consolidations (approved):** the bolt triple (pre-2026-09-17 files 01-12/13/14, now archived) plus the Later Sitting (01-15) become **chapter 27** ([[01-27 The Courtyard Bolt]]); Two Catches plus first *Astrassil* (pre-09-17 files 01-10/09) become **chapter 28** ([[01-28 Two Catches Only]]); the mask-off pair (pre-09-17 files 01-22/25) becomes one ([[01-68 Faustina's Mask Off]]).
+- **CO-27 reorder (locked — 2026-09-24):** Movement One chapters 16–22 put in chronological order (17 Ascent → 18 Marcus's story, with Ruth in surgery → 19 Helen's defibrillator → 20 Heaven → 21 Rebecca's offer → 22 court liquidation); Movement Two chapters shift down one (23 door … 33 metrology); **new ch. 34, Laelius arrives**. The bolt is ch. 27; Two Catches is ch. 28.
 - **New proposed placements:**
-  - Helen's defibrillator explanation in orbit.
-  - Saxton's later manor visit in Season 2 (first appearance moved to ch. 28 interrupt — Cycle 17).
+  - Helen's defibrillator explanation after Ruth's surgery, in orbit (ch. 19).
+  - Saxton's later manor visit in Season 2 (first appearance moved to ch. 27 interrupt — Cycle 17; renumbered CO-27).
   - Helen's optimism crack at the villagers' bodies.
   - Two short Cloudrunner interludes.
 - **Chapter count:** 68, down from an effectively uncounted sprawl. Further trims are possible (chapters 13+15, 42, 59+60) to reach about 60.

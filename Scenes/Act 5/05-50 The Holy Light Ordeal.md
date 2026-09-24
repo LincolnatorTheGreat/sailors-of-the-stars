@@ -1,7 +1,7 @@
 ---
 type: scene
 title: The Holy Light Ordeal
-sequence: 50
+sequence: 94
 act: 5
 chapter: 5
 status: idea

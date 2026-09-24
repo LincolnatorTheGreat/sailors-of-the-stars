@@ -10,7 +10,7 @@ synopsis: Maps as rent; mission architecture, stopping short of the drive.
 location: ""
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/Maps as Rent - Notes.md
 created: 2026-09-17
-modified: 2026-09-17
+modified: 2026-09-24
 sourceNote: "[[Book I Outline]]"
 ---
 > [!NOTE] Scene notes — [[Maps as Rent - Notes]]

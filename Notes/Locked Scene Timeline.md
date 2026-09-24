@@ -8,6 +8,9 @@ tags:
 
 # Locked Scene Timeline
 
+> [!WARNING] File numbers were reused on 2026-09-17 and again in CO-27; this page predates both; use [[Book I Outline]] as the Book I index.
+> *(Added 2026-09-24; CO-27. Regenerate vs archive is a Part 4 decision — not taken.)*
+
 **Source only:** [[Scene Index]] (locked — 2026-09-16) · [[Plot Outline]] · locked `type: scene` files (`sequence` / `title` / `act` / tags `sailors-of-the-stars/Book/I`, `Book/II`, `Arc/Lucius_Realization`, `Arc/Theme/Sanctuary` etc.). No invented beats, names, or plot: every entry below is already in the vault's locked frontmatter.
 
 This page is a **working timeline for editing scene pages**, not canon. The live Storyline timeline is the corkboard / sequence view. When renumbering, edit both this summary AND the source `sequence:` frontmatter so they stay in sync.
@@ -40,10 +43,10 @@ Sequence `#` = corrected index; `file` = filename (`01-NN Title.md`); `lock` = l
 | 3.3 | `01-12 The Peace Offering` | `The Peace Offering - Notes` (Cycle 21 densify) | After interrogation; WHY NOW scream; flashback reward night |
 | 3.35 | `01-13 Interlude — The Assassin Leader` | `Interlude — The Assassin Leader - Notes` (Cycle 21 densify) | Tracking interlude; no ch. 15 caravan |
 | 3.4 | `01-14 The Road` | `The Road - Notes` (Cycle 21 densify; Cycle 25 palace-feet) | Nursemaids / Shattering from Ruth; feet/shoes register |
-| 3.45 | `01-15 Interlude — The Chess Humiliation` | `Interlude — The Chess Humiliation - Notes` (Cycle 22/23) | Chess humiliation; caravan report (confused/second-hand); before forest; ch.16 = second sword-catch as lived; clear first catch = ch. 22 |
+| 3.45 | `01-15 Interlude — The Chess Humiliation` | `Interlude — The Chess Humiliation - Notes` (Cycle 22/23) | Chess humiliation; caravan report (confused/second-hand); before forest; ch.16 = second sword-catch as lived; clear first catch = ch. 18 (CO-27) |
 | 3.5 | `01-02 The Peace Offering` | `Faustina Aurelian#Long game` / `Felix Aurelian#Want and Wound` — **before forest**; sequence 1 (plugin derivation); flashback | Note: the corrected index puts Peace Offering AFTER palace escape and BEFORE forest; the file number (`01-02`) = stable identity, NOT sequence |
 | 3.6 | `01-16 Book I Forest — Sasha` | `Book I Forest — Sasha - Notes` (Cycle 24) / `Sasha Veld#Book I forest` — Incident Two; forest→Taillights/Ruth pulse | Live forest file is 01-16 (not 01-18); 01-18 = Ascent |
-| 3.7 | `01-16 Book I Forest — Sasha` (Vespera beat) / `01-17 Taillights` pointer | `Vespera#Book I forest` + Taillights pulse consolidated into Forest notes (Cycle 24) | Former 01-19 Forest Vespera archived; outline ch.17 = Heaven wake |
+| 3.7 | `01-16 Book I Forest — Sasha` (Vespera beat) / `01-17 Taillights` pointer | `Vespera#Book I forest` + Taillights pulse consolidated into Forest notes (Cycle 24) | Former 01-19 Forest Vespera archived; outline ch.20 = Heaven wake (CO-27) |
 | 4.5 | `01-06 Ruth's Fertility Offer` | `Ruth the Maid#Fertility beat` — **after Heaven** (`01-07`), before manor | Sequence corrected |
 | 5 | `01-08 The Teaching Split` | `Lucius Aurelian#Teaching split` (locked — 2026-09-10) — rules/state, not a dramatic scene | Non-scene |
 | 6 | `01-12 The Courtyard Bolt` (compound) | `Courtyard Bolt#Courtyard Bolt` + `Marcus Hale#Courtyard bolt` (compound) | **Bolt event compound** — `01-12` + `01-13` + `01-14` |

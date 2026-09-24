@@ -1,9 +1,9 @@
 ---
 type: scene
 title: The Courtyard Bolt
-sequence: 28
+sequence: 27
 act: 1
-chapter: 28
+chapter: 27
 status: idea
 pov: "[[Lucius Aurelian]]"
 synopsis: First colonial witness of working magic. Week one or two of the sanctuary period.
@@ -16,11 +16,11 @@ characters:
 location: ""
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Courtyard Bolt - Notes.md
 created: 2026-09-12
-modified: 2026-09-22
+modified: 2026-09-24
 sourceNote: "[[Courtyard Bolt]]"
 wordcount: 404
 ---
-> [!NOTE] Scene notes — [[The Courtyard Bolt - Notes]]
+> [!NOTE] Scene notes — [[The Courtyard Bolt - Notes]] · Scene 2 (the later sitting, live blocking): [[The Later Sitting - Notes]]
 
 
 > [!NOTE] Beat notes — moved here from [[Courtyard Bolt]] § Courtyard Bolt
@@ -84,71 +84,3 @@ Structural pair with the terror ladder months later: his secret first, theirs se
 
 ## Draft
 
-
------
-
-> [!NOTE] Merged from `01-13 Marcus and the Bolt.md` — archived 2026-09-17 (canon preserved below)
-
-> [!NOTE] Beat notes — moved here from [[Marcus Hale#Courtyard bolt (locked — 2026-09-11 / theology 2026-09-12)|Marcus Hale § Courtyard bolt]] (locked — 2026-09-11 / theology 2026-09-12)
-> This is locked canon, not prose. Draft the scene below the rule; keep
-> the locks intact or update the codex entry to match.
-
-First colonial witness of working magic. Week one or two of sanctuary. Translation pile-up on the word *magic*. Rifles already demonstrated. *Astrassil* numbers already believed. Constantine's flight already trusted. Lucius stops explaining and shows him.
-
-**Marcus is the only live witness.** Glasses footage goes to the crew immediately. They do not share the room.
-
-He goes pale and shakes. Primal terror. Dual shock: arithmetic stopped working, *and* the theological implication — mysticism has teeth here.
-
-Mid-shake he still catalogues: no ozone before the strike, no visible capacitive buildup, light and crack not separated the way lightning should be at that range, no scorch where physics says there should be one.
-
-Same night: Lucius says he looks like he saw the face of Satan. Marcus: not far from the truth. Then he stops himself and says it properly. No rival devil. Basilisk as subprocess. Basics only — maintenance line, mysticism as civilizational threat. The Earth alibi (it doesn't work) is gone. Full sequence: [[Courtyard Bolt]] · [[Sanctuary Theology]].
-
-This is the night the floor came out. It is the personal wound under the later work with [[Inari Haruka]] on the Narcissah-surge data. Not professional curiosity. Putting the floor back. Confirm physics. Do not confirm theology. [[Magic Systems]] §0 · [[Authorial intent]].
-
-Structural pair: this secret first, the terror ladder months later. [[Book I Contact]].
-
----
-
-## Draft
-
-
-
------
-
-> [!NOTE] Merged from `01-14 Same Night — the Satan Line.md` — archived 2026-09-17 (canon preserved below)
-
-> [!NOTE] Beat notes — moved here from [[Sanctuary Theology]] § 1. Same night as the bolt
-> This is locked canon, not prose. Draft the scene below the rule; keep
-> the locks intact or update the codex entry to match.
-
-Satan line, self-correction, basic Basilisk, spaceship-maintenance, empirical alibi kicked out. Body: [[Courtyard Bolt]].
-
----
-
-## Draft
-
-
-
------
-
-> [!NOTE] Merged from `01-15 The Later Sitting.md` — archived 2026-09-17 (canon preserved below)
-
-> [!NOTE] Beat notes — moved here from [[Sanctuary Theology]] § 2. Later sitting (locked — 2026-09-12)
-> This is locked canon, not prose. Draft the scene below the rule; keep
-> the locks intact or update the codex entry to match.
-
-A second conversation, after both men have slept on it. Not the catechism. Not the two-catch conceit yet.
-
-**Folklore.** Nymph and witch background as Lucius knows it — enough concrete for Marcus's stomach. One sentence that abortion and infanticide are a grave sin, then park the full brief. Same park as [[Book I Contact]] core conceit.
-
-**Legion-slaughter / courtesan-seductress hypothesis.** Lucius, as a scholar working from local lore, offers that the figure who slaughtered a steppe legion and the courtesan-seductress who wrecks courts may be the same woman. Tentative. Not a fact. Seeds [[Kyouka]]'s scale before she is a name on the page. Nobody in the room has confirmed it.
-
-**Infanticide argument, two doors.** Theological: active reduction of future human potential is a sin against the whole enterprise, not a private matter. Demographic: successor-state exposure to make the first living child a son is already locked custom ([[Magic Systems]] §8). The math is damning even if Lucius never accepts the theology. Do not invent a new census. Use the custom already on the sheet.
-
-**Godhood capstone.** One quiet, under-argued sentence near the end: man becomes God. Lucius carries it half-understood through the industrial ladder. Do not spend the conceit here. The full argument is step 3.
-
-**Interrupted — Cycle 17 / 2026-09-22 (supersedes unfinished-sitting assumption above):** [[Saxton Hale]]'s first on-page appearance interrupts this sitting before it finishes. Unvoiced pastoral motive; costume = uninvited wyvern/samples/hug/brotherhood shock. Finish of the argument = ch. 29 Two Catches. Blocking/beats: [[The Courtyard Bolt - Notes]] · [[The Later Sitting - Notes]]. Do not draft manuscript here.
-
----
-
-## Draft

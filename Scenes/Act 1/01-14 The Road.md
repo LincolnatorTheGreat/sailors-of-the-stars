@@ -14,6 +14,6 @@ modified: 2026-09-23
 sourceNote: "[[Book I Outline]]"
 ---
 > [!NOTE] Scene notes — [[The Road - Notes]]
-> Blocking and beats live in the notes file; this page is the manuscript. Shattering history from Ruth; palace-feet / shoes physical register (Cycle 25); use [[The Imperial Nursemaids]] / [[Ladies of Our Martyr]].
+> Blocking and beats live in the notes file; this page is the manuscript. Shattering history from Ruth; palace-feet / shoes physical register (Cycle 25); use [[The Imperial Nursemaids]] / [[The Imperial Nursemaids#Ladies of Our Martyr|Ladies of Our Martyr]].
 
 ## Draft

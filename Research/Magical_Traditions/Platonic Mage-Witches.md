@@ -55,7 +55,7 @@ Second figure, same discipline — the school's **default case**. **Personal nam
 
 ## The platonic enchantress — Fabia ([[Occidens]]; name locked — 2026-09-22)
 
-**Personal name locked — 2026-09-22: Fabia** ([[Codex/Characters/Fabia|sheet]]; from *faber*, the maker). Not Unnamed; not Lollia / Claudia / Domitia. A third named figure of the school — **does not replace [[Vestia]]**. Occidens now has two named succubi: Vestia (battlefield fire) and Fabia (charms, jewelry, collars, wardstones). Outside Tullia's "about twelve" — no census reconciliation.
+**Personal name locked — 2026-09-22: Fabia** ([[Codex/Characters/Fabia|sheet]]; from *faber*, the maker). Not Unnamed; not Lollia / Claudia / Domitia. A third named figure of the school — **does not replace [[Vestia]]**. Occidens now has two named succubi: Vestia (battlefield fire) and Fabia (charms, jewelry, collars, wardstones). ~~Outside Tullia's "about twelve" — no census reconciliation.~~ *superseded — CO-27:* **There are no succubi outside the ~twelve. All of them were made by [[Kyouka]] personally.** "About twelve" is a rough order of magnitude, not a hard number (locked — 2026-09-24; CO-27; reaffirms 2026-09-20).
 
 - **Platonic enchantress witch.** Specializes in **fusing platonic enchantments with witchery**.
 - She can use the **same sort of battery / ammunition mechanic that witch charms and jewelry already use** ([[Magic Systems]] §8.1 — charms/jewelry as rechargeable batteries / ammunition), and she can load that mechanic with ***platonic* enchantment**, not only with ordinary hedge-charm payloads.

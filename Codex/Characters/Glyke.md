@@ -1,4 +1,5 @@
 ---
+name: Glyke
 type: character
 title: Glyke
 created: 2026-09-19

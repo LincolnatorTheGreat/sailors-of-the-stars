@@ -1,4 +1,5 @@
 ---
+name: "Suzu — Tamamo's successor daughter"
 type: character
 title: Suzu — Tamamo's successor daughter
 created: 2026-09-20
@@ -38,8 +39,8 @@ tags:
 
 ## Later (locked — 2026-09-20)
 
-- Marries [[Constantine's childhood friend]] (future imperial consort; name OPEN) — ties into Tamamo's habitual deflection-by-teasing of Suzu about marriage.
+- Marries [[Laelius Terentius|Laelius]] (Constantine's childhood friend; future imperial consort; name locked — 2026-09-24; CO-27) — ties into Tamamo's habitual deflection-by-teasing of Suzu about marriage.
 
 ## Related
 
-- [[Inari Tamamo]] · [[Inari Haruka]] · [[Kitsune Empire]] · [[Constantine's childhood friend]] · [[Hayate]]
+- [[Inari Tamamo]] · [[Inari Haruka]] · [[Kitsune Empire]] · [[Laelius Terentius]] · [[Hayate]]

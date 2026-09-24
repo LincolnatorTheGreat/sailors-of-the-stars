@@ -41,3 +41,10 @@ Update [[Faustina Aurelian]] § Abortifacient lie — miscarriage cause locked: 
 #### Handoff
 
 Ch. 12 — Felix in the corridor, the Peace Offering, the Performance nested inside, the courtesan arrives.
+
+### What the reader knows about Faustina's plant (locked — 2026-09-24; CO-27)
+
+- **Ch. 11 (The Interrogation):** the maid's interrogation of [[Faustina Aurelian|Faustina]] **confirms to the reader that Faustina planted the book**. She hides her **real motive**.
+- **Ch. 68 (Mask Off):** in her screaming obscenities she **specifically says that planting the book was her plan** ([[Faustina's Mask Off - Notes]]).
+- [[Constantine Aurelian|Constantine]] does not learn it in Book I (unchanged).
+- Closes [[Book I — Structure Draft]] §22 "TO CONFIRM" flag.

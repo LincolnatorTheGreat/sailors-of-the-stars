@@ -143,9 +143,11 @@ Moved to scene → [[01-68 Faustina's Mask Off]]
 
 Moved to scene → [[02-26 Witchery on the Page]]
 
-## Forgotten cell (locked — 2026-09-11)
+## Forgotten cell (locked — 2026-09-11; sentence intent — 2026-09-24, CO-27)
 
 Moved to scene → [[02-28 The Forgotten Cell]]
+
+**Sentence intent (locked — 2026-09-24; CO-27):** [[Felix Aurelian|Felix]] and [[Constantine Aurelian|Constantine]] **chose** Faustina's sentence expecting her to **die within a couple of weeks at most**, not survive years of solitary confinement. The endgame reveal that she was alive the whole time is a **gut-punch for both** of them. See [[05-45 Square Fuel]] · [[Endgame Locks]] § Faustina fuel.
 
 ## Square fuel (locked — 2026-09-11)
 

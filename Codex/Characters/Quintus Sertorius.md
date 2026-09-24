@@ -1,4 +1,5 @@
 ---
+name: Quintus Sertorius
 type: character
 title: Quintus Sertorius
 created: 2026-09-22

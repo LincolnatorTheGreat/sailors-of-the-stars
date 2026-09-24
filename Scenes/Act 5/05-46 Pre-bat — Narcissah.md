@@ -1,7 +1,7 @@
 ---
 type: scene
 title: Pre-bat — Narcissah
-sequence: 46
+sequence: 89
 act: 5
 chapter: 5
 status: idea

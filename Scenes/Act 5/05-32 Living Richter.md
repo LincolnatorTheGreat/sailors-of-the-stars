@@ -1,7 +1,7 @@
 ---
 type: scene
 title: Living Richter
-sequence: 32
+sequence: 75
 act: 5
 chapter: 5
 status: idea
@@ -12,7 +12,7 @@ characters:
 location: ""
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/Living Richter - Notes.md
 created: 2026-09-12
-modified: 2026-09-15
+modified: 2026-09-24
 sourceNote: "[[Richter]]"
 wordcount: 211
 ---

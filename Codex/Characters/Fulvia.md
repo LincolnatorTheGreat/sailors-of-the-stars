@@ -1,4 +1,5 @@
 ---
+name: Fulvia
 type: character
 title: Fulvia
 created: 2026-09-19
@@ -14,7 +15,7 @@ tags:
 
 **Personal name locked — 2026-09-19: Fulvia.** Title/role "the lightning berserker succubus" remains the office. Full profile: [[Platonic Mage-Witches]] § The lightning berserker succubus.
 
-**Status:** [[Severiana]] war mage; leader of the [[Platonic Mage-Witches]] school. A succubus (outside Tullia's "about twelve" — order-of-magnitude, no reconciliation).
+**Status:** [[Severiana]] war mage; leader of the [[Platonic Mage-Witches]] school. A succubus ~~(outside Tullia's "about twelve" — order-of-magnitude, no reconciliation)~~ *superseded — CO-27:* one of the ~twelve lasting succubi, all made by [[Kyouka]] personally ("about twelve" is order of magnitude, not a hard number — locked 2026-09-24; CO-27).
 
 ## Established canon (no new biography)
 

@@ -1,4 +1,5 @@
 ---
+name: Hilaria
 type: character
 title: Hilaria
 aliases:

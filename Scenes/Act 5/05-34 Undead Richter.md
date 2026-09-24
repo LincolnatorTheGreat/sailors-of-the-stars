@@ -1,7 +1,7 @@
 ---
 type: scene
 title: Undead Richter
-sequence: 34
+sequence: 77
 act: 5
 chapter: 5
 status: idea
@@ -13,7 +13,7 @@ characters:
 location: ""
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/Undead Richter - Notes.md
 created: 2026-09-12
-modified: 2026-09-15
+modified: 2026-09-24
 sourceNote: "[[Richter]]"
 wordcount: 106
 ---

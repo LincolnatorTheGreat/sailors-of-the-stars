@@ -1,7 +1,7 @@
 ---
 type: scene
 title: Water Tower
-sequence: 43
+sequence: 86
 act: 5
 chapter: 5
 status: idea
@@ -13,7 +13,7 @@ characters:
 location: ""
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/Water Tower - Notes.md
 created: 2026-09-12
-modified: 2026-09-15
+modified: 2026-09-24
 sourceNote: "[[Vito_Costa]]"
 wordcount: 85
 ---

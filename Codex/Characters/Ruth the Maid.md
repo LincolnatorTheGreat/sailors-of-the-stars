@@ -8,7 +8,7 @@ aliases:
   - Ruth
   - the prince's maid
 created: 2026-09-12
-modified: 2026-09-23
+modified: 2026-09-24
 tags:
   - sailors-of-the-stars/Book/I
   - sailors-of-the-stars/Canon/Locked
@@ -21,23 +21,30 @@ tags:
 
 # Ruth (The Maid / Wet Nurse)
 
-**Role:** Lifelong caregiver and wet nurse to [[Constantine Aurelian]]; secret Christian operative of the [[The Imperial Nursemaids]]  
+**Role:** Lifelong caregiver and wet nurse to [[Constantine Aurelian]]; an Imperial Nursemaid (public order — [[The Imperial Nursemaids]]) and secret Christian operative of the [[The Imperial Nursemaids#Ladies of Our Martyr|Ladies of Our Martyr]]  
 **Affiliation:** [[House Aurelian]] household  
 **Status:** Active (survived near-fatal wounds only through colonial field surgery)  
 **Personal name:** **Ruth**
 
 ## Overview
-Ruth has cared for [[Constantine Aurelian]] his entire life and loves him as the son she never had. That personal devotion is inseparable from her second mission: she is a member of the Christian secret society that has protected the Aurelian line from the shadows for generations because they regard it as the legitimate imperial succession of the converted heir.
+Ruth has cared for [[Constantine Aurelian]] his entire life and loves him as the son she never had. That personal devotion is inseparable from her second mission: she is a member of the Christian secret society — the [[The Imperial Nursemaids#Ladies of Our Martyr|Ladies of Our Martyr]] — that has protected the Aurelian line from the shadows for generations because they regard it as the legitimate imperial succession of the converted heir.
 
 She is the only person who told him he was worth something. ~~That is why she did not take the book.~~ **Corrected 2026-09-16:** she **meant to take it** quietly and was a day too late — late, not refused.
 
 ## Background
 - Daughter of a modest noble house with minor lands outside the capital.
 - Her family effectively pawned her off into palace service as a nursemaid.
-- She was hired first; only *after* entering the household was she secretly recruited and converted by the [[The Imperial Nursemaids]].
+- ~~She was hired first; only *after* entering the household was she secretly recruited and converted by the [[The Imperial Nursemaids]].~~ *superseded — CO-27 (2026-09-24):* She was hired as an Imperial Nursemaid ([[The Imperial Nursemaids]], the public order), then secretly recruited and converted by the [[The Imperial Nursemaids#Ladies of Our Martyr|Ladies of Our Martyr]].
 - While serving, she witnessed the exposure (infanticide) of several newborn daughters who were unwanted.
 - She herself suffered a series of miscarriages with her husband and is childless.
 - Her only live-born child was a daughter; her husband exposed the infant. The marriage has been loveless ever since.
+
+**Ruth's first husband (locked — 2026-09-24; CO-27):**
+- He was cheating on her, and in [[Book II]] he **actively participates in [[Faustina Aurelian|Faustina]]'s treason**. He is **hanged**, which leaves Ruth a widow and free to partner with [[Felix Aurelian|Felix]].
+- He knows Ruth is an **Imperial Nursemaid** (public role). He does **not** know about the **[[The Imperial Nursemaids#Ladies of Our Martyr|Ladies of Our Martyr]]**.
+- He keeps his treason secret from her, because he knows she hates him and would report him immediately.
+- **Name: OPEN** — do not invent ([[Appendix A]]).
+
 - Constantine became the child she never got to keep.
 
 ## Appearance
@@ -46,7 +53,7 @@ She is the only person who told him he was worth something. ~~That is why she di
 
 ## Key Facts (Locked)
 - Wet nurse and lifelong attendant. Protected by Imperial Nursemaid status.
-- Secret Christian; Society operative — Ladies of Our Martyr / Imperial Nursemaids.
+- Secret Christian; Society operative — publicly an Imperial Nursemaid; secretly one of the [[The Imperial Nursemaids#Ladies of Our Martyr|Ladies of Our Martyr]].
 - **Scripture (revised 2026-09-08):** She did **not** give him the book. [[Faustina Aurelian]] planted it and walked him to that shelf. The Society was too careful to hand an heir Scripture in that house. ~~Ruth refused to confiscate it because taking the book he was learning from, when she was the only adult who had told him he was worth something, would have destroyed him. Lucius interrogates her about *leaving* it.~~ **Corrected 2026-09-16:** Ruth **intended to take it** — quietly, while it was out of his sight — and **put it off** a day; events overtook her. The confiscation was **late, not refused**. Lucius interrogates her about how the prince came to have it (Lucius POV).
 - Comfort habit (wrist / heartbeat ladder — Cycle 25): she lets him hold her **wrist** and feel her heartbeat — long-practiced, unremarkable; contrast with [[Faustina Aurelian]]'s ch. 3 flinch; payoff in ch. 16 ([[Book I Forest — Sasha - Notes]]).
 - Smut tease when he is nervous about the hidden "historical treatise."
@@ -66,15 +73,15 @@ Moved to scene → [[01-09 The Palace Escape]]
 
 Right after the Heaven misunderstanding clears — before the party moves on to Lucius's estate — [[Rebecca Foster]] learns Ruth's history: the miscarriages, the exposed daughter, the loveless marriage. She offers, gently and not casually, to extract and freeze Ruth's eggs. No obligation to ever use them. Ruth barely understands what is being offered at first — another alien thing stacked on top of the Heaven confusion — and agrees to the extraction itself; whether to ever use the eggs is a question she is not ready to answer, still married, still grieving. They are banked and not spoken of again for years.
 
-This is the beat that makes the already-locked payoff possible: after the court is broken and she marries [[Felix Aurelian]], the eggs banked here are what Rebecca's IVF uses. See [[Felix Aurelian]] § Ruth, [[01-09 The Palace Escape]]. Full scene → [[01-23 Ruth's Fertility Offer]].
+This is the beat that makes the already-locked payoff possible: after the court is broken and she marries [[Felix Aurelian]], the eggs banked here are what Rebecca's IVF uses. See [[Felix Aurelian]] § Ruth, [[01-20 Heaven]]. Full scene → [[01-21 Ruth's Fertility Offer]].
 
 ## Relationships
 - **[[Constantine Aurelian]]**: the son she never had.
 - **[[Faustina Aurelian]]**: employer and, later, the woman whose costume of motherhood Ruth can finally name.
-- **[[Felix Aurelian]]**: later husband, after abdication and rescue.
+- **[[Felix Aurelian]]**: later husband, after abdication and rescue — and after her first husband is hanged for his part in Faustina's treason (CO-27).
 - **[[Lucius Aurelian]]**: will interrogate her about the book.
 - **[[The Imperial Nursemaids]]**: operative.
 - **[[Helen Reed]] / [[Jack Harlan]]**: they saved her life.
-- **Husband (first)**: loveless after he exposed their infant daughter.
+- **Husband (first)**: loveless after he exposed their infant daughter. Cheating on her; in Book II he actively participates in Faustina's treason and is **hanged**, leaving Ruth a widow and free to partner with Felix. Knows she is an Imperial Nursemaid, not about the Ladies of Our Martyr; keeps his treason secret from her (locked — 2026-09-24; CO-27). **Name OPEN.**
 
 Related: [[Lucius Aurelian]] · [[The Imperial Nursemaids]] · [[Faustina Aurelian]] · [[Book I Contact]]

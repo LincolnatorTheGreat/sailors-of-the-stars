@@ -41,7 +41,7 @@ The Aurelian emperor in the capital is largely a **figurehead**. Courtiers, advi
 
 ## Related
 - Six successors map: [[Successor States]]
-- Protected in secret by the Christian [[The Imperial Nursemaids]]
+- ~~Protected in secret by the Christian [[The Imperial Nursemaids]]~~ *(superseded — CO-27, 2026-09-24)* Protected in secret by the Christian [[The Imperial Nursemaids#Ladies of Our Martyr|Ladies of Our Martyr]], the secret order at the leadership of the publicly acknowledged [[The Imperial Nursemaids|Imperial Nursemaids]]
 - Household link: [[Ruth the Maid]]
 - [[Lucius Aurelian]]: paternal uncle of Constantine; scholar / war mage / blocked tutor; holds the family country seat
 - Political goal of both Constantine’s arc and the society: restore a unified empire that can tolerate Christians — now with the unexpected backing of starfaring Christian colonists

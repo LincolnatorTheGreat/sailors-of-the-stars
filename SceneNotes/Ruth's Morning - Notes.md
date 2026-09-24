@@ -8,7 +8,7 @@
 
 ### Ch. 07 — POV switch + wrist habit (locked — Cycle 25 — 2026-09-23)
 
-**POV (locked — Cycle 25; supersedes 2026-09-17 Ruth POV):** [[Constantine Aurelian]]. Ruth's faith, vigilance, and awareness of her role in the [[The Imperial Nursemaids]] / [[Ladies of Our Martyr]] are **observed from outside** — never given as her interior.
+**POV (locked — Cycle 25; supersedes 2026-09-17 Ruth POV):** [[Constantine Aurelian]]. Ruth's faith, vigilance, and awareness of her role in the [[The Imperial Nursemaids]] / [[The Imperial Nursemaids#Ladies of Our Martyr|Ladies of Our Martyr]] are **observed from outside** — never given as her interior.
 
 **Wrist / heartbeat habit (locked — Cycle 25):** he holds [[Ruth the Maid|Ruth]]'s wrist; she lets him. Long-practiced, unremarkable to both. Contrast with [[Faustina Aurelian]]'s withdrawal in ch. 3 ([[The Planted Book - Notes]] beat 5) becomes legible in hindsight. Ladder: Faustina-flinch → Ruth-habit → escape-practical ([[The Palace Escape - Notes]]) → ch. 16 pulse payoff ([[Book I Forest — Sasha - Notes]]).
 
