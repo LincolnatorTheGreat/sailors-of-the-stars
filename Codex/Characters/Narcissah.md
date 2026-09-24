@@ -146,9 +146,11 @@ The first sculpture watches. His slave-father, now dead, told him II'red'uss too
 
 While he is still alive and she still loves him, she copies colonial [[Techno-Puritanism]] tracts as a fly on the wall. She brings them to him. He is delighted. She thinks she has pleased a parent.
 
-## Pre-bat humiliation (locked — 2026-09-11)
+## Pre-bat humiliation (locked — 2026-09-11; election almost-sister superseded — CO-26 / 2026-09-24)
 
-Moved to scene → [[05-46 Pre-bat — Narcissah]]
+Moved to scene → [[05-46 Pre-bat — Narcissah]].
+
+**CO-26 election correction:** at the pre-bat election [[Constantine Aurelian]] was **not** about to claim her as family. He admired her beauty and the good work she was doing representing her town, and that public admiration is what the scheme turned into humiliation. ~~Almost-sister / about-to-claim-as-family~~ *removed from election staging.* Where, or whether, the almost-sister beat lands elsewhere is **OPEN** — do not relocate without instruction.
 
 ## Contracts (locked — 2026-09-11)
 

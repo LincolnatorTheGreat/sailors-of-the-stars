@@ -15,7 +15,7 @@ characters:
 location: ""
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/Pre-bat — Constantine - Notes.md
 created: 2026-09-12
-modified: 2026-09-15
+modified: 2026-09-24
 sourceNote: "[[Constantine Aurelian]]"
 wordcount: 335
 ---
@@ -28,11 +28,11 @@ Colonial local governance is implemented before public schools. That is why the 
 
 **Election.** Isolated freed-beastmen enclave. Proud of diverse elected leadership. Loyal to him for the manumission. Line they believe: if they turn out evil they will not survive the next election. **No one is hurt directly.** Thralls delay news of who the candidates are — not "they do not read papers." He is mayor (skeletal, charming, obviously smart). She is representative. She does not disguise. She looks like a beautiful court lady.
 
-First audience: he admires the work and the apparent care for the town. Lookalike-denial (`Narci`). Confirm by sending someone to the town: skeletal mayor.
+First audience: he admires her beauty and the good work she was doing representing her town — and the apparent care for the town. Lookalike-denial (`Narci`). Confirm by sending someone to the town: skeletal mayor. **Corrected motive (CO-26 / 2026-09-24):** that public admiration is what the scheme turns into humiliation. He was **not** about to claim her as family at this election.
 
 **Impromptu beheading.** [[Sasha Veld]] is pissed off. She draws, stomps forward, and makes a clean decapitating strike on the laughing woman. They have previously shot liches until they stopped moving. The headless body picks the head up, puts it back, keeps laughing. That is how they learn the skull rule. Public. Everyone who heard him praise her sees this.
 
-**Almost-sister.** He was about to claim her as family. The thought that stops him: *what if she already knew the parentage and this was an act with her father?* Fear of the pointed laugh — the tutor-sneer at civilizational scale. Not fear of dying.
+~~**Almost-sister.** He was about to claim her as family. The thought that stops him: *what if she already knew the parentage and this was an act with her father?* Fear of the pointed laugh — the tutor-sneer at civilizational scale. Not fear of dying.~~ *Superseded — CO-26 / 2026-09-24: remove from election staging.* Where, or whether, the almost-sister beat lands elsewhere is **OPEN**. Do not relocate without instruction.
 
 **School** after public schools exist. He does not have to be in the room. Parents keep children home for a month. A large fraction pulled from school.
 

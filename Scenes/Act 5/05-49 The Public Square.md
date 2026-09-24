@@ -27,7 +27,7 @@ wordcount: 1016
 
 They do not have the chair as a tracker for her. They are hunting blind. **Corrected staging, 2026-09-13:** she lands on the podium itself, not a streetlamp, at the very end of the victory parade — the elven resistance to intervention has collapsed, the breeding pits are being burned, and Constantine is moments from giving his victory speech. She takes his own microphone to speak. Constantine and Sasha are beloved. She has already won: self-breeding mosquitoes are seeded across the continent; the colonists are only just noticing the new insects are not coming from the pits.
 
-This is not a first meeting. He received her at court, praised the work, almost claimed her, and watched the head go back on.
+This is not a first meeting. He received her at court, praised the work, ~~almost claimed her~~ *as election almost-sister / about-to-claim-as-family staging superseded — CO-26 / 2026-09-24,* and watched the head go back on. Corrected election motive: he admired her beauty and the good work she was doing representing her town; the scheme turned that public admiration into humiliation. Where, or whether, the almost-sister beat lands elsewhere is **OPEN**. See [[05-44 Pre-bat — Constantine]] · [[05-46 Pre-bat — Narcissah]].
 
 Single-use enchanted **air-shield talisman** — Roman platonic magic (nested solids / enchantment matrix in conductive metal). Fuel: souls of her thrall network. Immobile inviolable sphere. About five minutes. She *will* finish the monologue. She does not choose to drop the shield. The last thrall's soul is consumed while she is still screaming and the shield dies under her.
 

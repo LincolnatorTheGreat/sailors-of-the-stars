@@ -57,11 +57,11 @@ To be worthy. Trauma: told he was unworthy as a child and believed it. Impostor 
 
 The mechanism of the wound on page one: he notices a book that was not in the library yesterday and talks himself out of trusting his own correct perception.
 
-**Endgame square:** after the elven collapse and the pit-burn he thinks the war is won and the cheering people have finally made him worthy. [[Narcissah]]'s monologue grants the premise and poisons it: proving that worth caused the mosquito apocalypse. In the same speech she tells him the shield is draining his mother into a husk *as she speaks* — the woman he still thinks died a rotting skeleton in a forgotten cell. Three knives, one street: worth-wound, almost-sister, mother-as-battery. He is nearly destroyed. He does not answer her on that street. He does not get a private later reveal of the same fact.
+**Endgame square:** after the elven collapse and the pit-burn he thinks the war is won and the cheering people have finally made him worthy. [[Narcissah]]'s monologue grants the premise and poisons it: proving that worth caused the mosquito apocalypse. In the same speech she tells him the shield is draining his mother into a husk *as she speaks* — the woman he still thinks died a rotting skeleton in a forgotten cell. Three knives, one street: worth-wound, ~~almost-sister~~ *election almost-sister / about-to-claim-as-family staging superseded — CO-26 / 2026-09-24 (where/whether that beat lands elsewhere is OPEN — do not relocate)*, mother-as-battery. He is nearly destroyed. He does not answer her on that street. He does not get a private later reveal of the same fact.
 
 **Correction, 2026-09-13 — this is not reread-only; I had the timeline wrong.** [[The Herald of Sacrifice]] is already published and spreading by the time of this scene — the bat saga happens after the book, not before it. The crowd, Constantine, and everyone present already know exactly what the buyout doctrine means when Narcissah invokes it. This is not subtext discovered later; it is the actual content of her live monologue, heard and understood in real time by everyone present. See [[05-49 The Public Square]] for the corrected scene. It was never just "you will all die for refusing slavery" — by the book's own logic, refusing the sacrifice economy that would have bought exemption means dying *and* being condemned to eternal torment for it, and she says so, to a crowd who already has the book's cosmology in their heads to make the threat land immediately.
 
-This is not a first meeting. He received her at court as a town's representative, admired the work, almost claimed her as family, and watched [[Sasha Veld]] take her head and the body put it back. See [[Narcissah]], [[Faustina Aurelian]], and [[Book I Contact]].
+This is not a first meeting. He received her at court as a town's representative, admired her beauty and the good work she was doing representing her town, ~~almost claimed her as family~~ *as election almost-sister staging superseded — CO-26 / 2026-09-24,* and watched [[Sasha Veld]] take her head and the body put it back. The scheme turned that public admiration into humiliation. Where, or whether, the almost-sister beat lands elsewhere is **OPEN**. See [[Narcissah]], [[Faustina Aurelian]], [[Book I Contact]], [[05-44 Pre-bat — Constantine]], [[05-46 Pre-bat — Narcissah]].
 
 ## Moral center (locked — 2026-09-12)
 Every mentor on the away team is genuinely excellent in their field and has a pride-shaped blind spot next to it — see [[Marcus Hale]], [[Sasha Veld]], [[Jack Harlan]], [[Helen Reed]]. Constantine's niche runs the other direction: compared to all of them, he consistently has the best sense of what is *right* — not what is cleverest, not what is most pragmatic. At first this does not come out as an opinion voiced aloud; the same impostor syndrome that makes him distrust his own correct perception on page one keeps him quiet here too. As his confidence grows he starts actually pushing back when the pragmatic option and the right one diverge. This is the specific sense in which he is the story's moral center — not wiser than his mentors, and not more clever, just less willing, once he can say so, to let the pragmatic answer stand in for the right one.
@@ -91,6 +91,8 @@ The opposition puts forward a **prominent thinker** as their champion in the deb
 **What the interests behind him want:** a **surveillance and censorship state**, ostensibly to stop the book from spreading — and, under that cover, to **seize power from the shadows** the way the old [[Naevius]] did.
 
 ### Lead-up — full structural rhyme with bringing Scripture (locked — 2026-09-16)
+
+**Watchers table → vow (LOCKED — CO-26 / 2026-09-24):** immediately upstream of this lead-up stretch, the household Watchers / war-in-heaven table ([[Endgame Locks#Watchers table scene (LOCKED — CO-26 / 2026-09-24)|Endgame Locks § Watchers table scene]]; research [[Techno-Puritanism#5.7 PROPOSED table-hypothesis (Cycle 16 — 2026-09-22)|§5.7]]) is where he vows to [[Sasha Veld]] to always do what is **right**, not what is **optimal** — and that vow is where he firms the decision to read [[The Herald of Sacrifice]]. Speaker who raises Watchers: **OPEN** ([[Marcus Hale]] natural; not assigned).
 
 The **entire** character-beat structure leading into the declaration reflects the decision in [[01-01 The Tutor's Proof]] to bring Scripture to the tutor. Not only the final quote gesture — the approach path too.
 
@@ -333,9 +335,11 @@ Ties together several threads as a major scene:
 - **The exit (2026-09-19):** the lamps are **too bright for a darkness cloak — that is NOT the exit.** She **detaches her own skin**, steps from **the shadow of that hide**, and **regrows** the skin (see [[Kyouka]] § Lamps, skin-shed, fake death). A hard-won, specific escape, not an anticlimactic failure.
 - **Confirmed (locked — 2026-09-19):** this is the **direct trigger for her fake-death arc ([[05-36 Kyouka's Fake Death]], already locked)** — the closest she's ever come to dying, the natural catalyst for deciding disappearance is necessary. **Skin-shed is NOT the fake death** — it is the narrow escape that convinces her fake death is necessary (war mages now have a total counter even behind civilians), and the **idea-source for a later head-detach** (idea only, not the mechanism of 05-36; the 05-36 mechanism is head-severing via graft principle). See [[Kyouka]] § Lamps, skin-shed, fake death.
 
-## Pre-bat humiliation (locked — 2026-09-11)
+## Pre-bat humiliation (locked — 2026-09-11; election almost-sister superseded — CO-26 / 2026-09-24)
 
-Moved to scene → [[05-44 Pre-bat — Constantine]]
+Moved to scene → [[05-44 Pre-bat — Constantine]].
+
+**CO-26 election correction:** at the pre-bat election he was **not** about to claim [[Narcissah]] as family. He admired her beauty and the good work she was doing representing her town, and that public admiration is what the scheme turned into humiliation. ~~Almost-sister / about-to-claim-as-family~~ *removed from election staging.* Where, or whether, the almost-sister beat lands elsewhere is **OPEN** — do not relocate without instruction.
 
 ## Physical Description
 - Age: 16–17 at opening; ~19 at abdication

@@ -35,6 +35,25 @@
 
 **8. Supersession note for sibling pages:** ~~[[Marcus Hale]] introduces a Gutenberg press without Sasha making the type this way~~ — Marcus may still frame the *historical* importance; **Sasha made the press and the type** as above.
 
+
+
+### Book I Enoch foreshadow (LOCKED beat — CO-26; placement FLAG)
+
+**Status: LOCKED beat** (substance). **Placement and answerer are FLAG / OPEN.** Do **not** make this a live beat of ch. 31 without Lincoln. Do **not** assign [[Marcus Hale]] as answerer.
+
+**LOCKED:**
+- [[Constantine Aurelian]] asks why the Book of Enoch is not canon.
+- The answer: it doesn't fit observed history or TP doctrine, plus historical and textual justifications for keeping it apocrypha. Central doctrinal point: if God is a unitary entity, angels rebelling is nonsensical.
+- The answer must be genuinely good, not a strawman.
+- Constantine privately thinks it sounded a bit too much like his tutors, and drops it. This is his page-one mechanism: talking himself out of his own correct perception.
+
+**Suggested — FLAG, awaiting Lincoln:**
+- **Placement:** ch. 31, the superset Scripture print run ([[01-31 The Press and the Tables]]). The locked two tables of contents and foreword on historical differences expose Enoch as present in the Society's holdings and absent from the colonists' Bible. He is pre-conversion here.
+- **Answerer OPEN** ([[Marcus Hale]] is the natural choice).
+- **Jude 14–15** (a canonical book quoting Enoch) as the concrete snag he drops. This only works if Jude survived in the legionary's memory, which the vault leaves open.
+- **Endgame payoff:** the partial-apotheosis reading answers the unitary objection (rebellion is only incoherent if the Host is already finished). Constantine recognizes he was right to be uneasy, and the vow gains a second meaning: stop dropping things that sound like his tutors. Enoch stays apocrypha; the objection just wasn't final. Cross-ref: [[Endgame Locks#Watchers table scene (LOCKED — CO-26 / 2026-09-24)|Endgame Locks § Watchers table scene]] · [[Techno-Puritanism#5.7 PROPOSED table-hypothesis (Cycle 16 — 2026-09-22)|§5.7]].
+
 ### Pointers
 
 - [[Book I Outline]] ch. 31 · [[Book I Contact]] teaching track · [[Marcus Hale]] § Tables, press, and secret Scripture · [[The Imperial Nursemaids]] § Scripture printing · [[Book I — Structure Draft]] §11.
+- Book I Enoch foreshadow (LOCKED beat; placement FLAG — CO-26): see section above · [[Endgame Locks#Watchers table scene (LOCKED — CO-26 / 2026-09-24)|Endgame Locks § Watchers table scene]] · [[Techno-Puritanism#5.7 PROPOSED table-hypothesis (Cycle 16 — 2026-09-22)|§5.7]].

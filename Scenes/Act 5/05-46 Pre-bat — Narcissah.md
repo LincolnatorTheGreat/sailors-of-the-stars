@@ -15,7 +15,7 @@ characters:
 location: ""
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/Pre-bat — Narcissah - Notes.md
 created: 2026-09-12
-modified: 2026-09-15
+modified: 2026-09-24
 sourceNote: "[[Narcissah]]"
 wordcount: 658
 ---
@@ -40,11 +40,11 @@ Isolated freed-beastmen enclave. Proud of diverse elected leadership. Loyal to [
 
 [[IIreduss|II'red'uss]] is mayor: skeletal, charming, obviously smart. She is representative. She does not disguise. She looks like a beautiful court lady.
 
-First audience: Constantine admires the work and the apparent care for the town. Lookalike-denial (`Narci`). Confirm by sending someone to the town: skeletal mayor.
+First audience: Constantine admires her beauty and the good work she was doing representing her town — and the apparent care for the town. Lookalike-denial (`Narci`). Confirm by sending someone to the town: skeletal mayor. **Corrected motive (CO-26 / 2026-09-24):** that public admiration is what the scheme turns into humiliation. He was **not** about to claim her as family at this election.
 
-**Impromptu beheading.** [[Sasha Veld]] is pissed off. She draws, stomps forward, and makes a clean decapitating strike on the laughing woman. Until now they have shot liches until they stopped moving. The headless body picks the head up, puts it back, keeps laughing. That is how they learn the skull rule. Public. Everyone who heard him praise her sees this. **Addition (locked — 2026-09-21):** Sasha's rage was **partly fueled by jealousy** — [[Narcissah]] is a real filial/romantic threat to her given [[Constantine Aurelian|Constantine]]'s admiration of the work and his near-claim of her as family (see [[Constantine Aurelian]] § Pre-bat humiliation). The beheading is Freudian armor: cut the threat off cleanly, in public, before it lands.
+**Impromptu beheading.** [[Sasha Veld]] is pissed off. She draws, stomps forward, and makes a clean decapitating strike on the laughing woman. Until now they have shot liches until they stopped moving. The headless body picks the head up, puts it back, keeps laughing. That is how they learn the skull rule. Public. Everyone who heard him praise her sees this. **Addition (locked — 2026-09-21; near-claim clause superseded — CO-26 / 2026-09-24):** Sasha's rage was **partly fueled by jealousy** — [[Narcissah]] is a real romantic/filial-adjacent threat to her given [[Constantine Aurelian|Constantine]]'s public admiration of her beauty and the work she was doing representing her town (see [[Constantine Aurelian]] § Pre-bat humiliation · [[05-44 Pre-bat — Constantine]]). ~~and his near-claim of her as family~~ *superseded — CO-26.* The beheading is Freudian armor: cut the threat off cleanly, in public, before it lands.
 
-Constantine was about to claim her as family. The thought that stops him: *what if she already knew the parentage and this was an act with her father?* Fear of the pointed laugh. Not fear of dying. Full beat: [[Constantine Aurelian]].
+~~Constantine was about to claim her as family. The thought that stops him: *what if she already knew the parentage and this was an act with her father?* Fear of the pointed laugh. Not fear of dying. Full beat: [[Constantine Aurelian]].~~ *Superseded — CO-26 / 2026-09-24: remove from election staging.* Where, or whether, the almost-sister beat lands elsewhere is **OPEN**. Do not relocate without instruction.
 
 **Eligibility addition (locked — 2026-09-21):** II'red'uss and Narcissah were **legally eligible to run for office** under the colonists' **citizenship-for-former-slaves-and-family law** — the concrete content behind Constantine's reign-starting reforms ([[Constantine Aurelian]] § legal reforms / Book II). Not abstract cruelty: they weaponize his own compassionate policy — a sharper villainy.
 

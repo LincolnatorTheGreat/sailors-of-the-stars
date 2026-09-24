@@ -165,6 +165,7 @@ By the square she and Constantine (and Daisy and Vespera) are beloved public fig
 ## Relationships
 - **[[Saxton Hale]]**: beats her barehanded; she is the better knife fighter; he is better at throwing knives and axes (locked — 2026-09-16). Sword against his Australium frying pan, she wins, but he gives her a good sparring workout; manor onlookers are shocked (locked — 2026-09-16).
 - **[[Constantine Aurelian]]**: mentor → fiancée at Book I end after his late conversion; wedding on the acclamation day (locked — 2026-09-18). [[Daisy]] ships them.
+- **Watchers table (LOCKED — CO-26 / 2026-09-24):** she is the one whose expertise makes the 1 Enoch 8 industrial-bootstrap hypothesis credible — and indicts her; mitigation (she teaches history of the tech, not only the tech) must not give a clean exit. Full beats: [[Endgame Locks#Watchers table scene (LOCKED — CO-26 / 2026-09-24)|Endgame Locks § Watchers table scene]] · [[Techno-Puritanism#5.7.6 The war-constrained curriculum (PROPOSED — CO-26 / 2026-09-24)|§5.7.6]].
 - **[[Vespera]]**: local AR agent; arrow overlay; the personality-surgery refusal.
 - Works closely with the rest of the [[Away Team]].
 

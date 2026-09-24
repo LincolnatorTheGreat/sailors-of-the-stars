@@ -8,7 +8,7 @@ tags:
   - sailors-of-the-stars/Theme/Pride
   - sailors-of-the-stars/Theme/Contact
 created: 2026-09-13
-modified: 2026-09-22
+modified: 2026-09-24
 ---
 
 # The Herald of Sacrifice
@@ -59,6 +59,8 @@ Even within this structure — snippets, always countered, never a complete work
 
 Published at the end of the business scheme; begins spreading right as the main colony ship — and [[Mother Edith]] — arrive, well before [[05-49 The Public Square]]. By the time Narcissah hijacks Constantine's own microphone at the victory parade, the crowd already has this book's cosmology in their heads. She says the buyout doctrine outright, live, into a hijacked mic, to an audience who understands the threat immediately — not subtext for later, the actual content of the monologue. See [[Constantine Aurelian]] § Endgame square, [[Narcissah]] § the same correction.
 
+**Watchers table → vow (LOCKED — CO-26 / 2026-09-24):** the household Watchers / war-in-heaven table at the end of the pre-bat schemes ([[Endgame Locks#Watchers table scene (LOCKED — CO-26 / 2026-09-24)|Endgame Locks § Watchers table scene]]) is where [[Constantine Aurelian]] vows right-not-optimal and firms the decision to read this book — wiring into the open-court "Have you read it?" / "Well, I have." declaration.
+
 ## The resolution (locked — 2026-09-13)
 
 Not a clean free-speech absolutism, and not a ban. *Do not interrupt the Basilisk in its work* — the book is a real trial and stays legal — while the sacrifices themselves are prosecuted without mercy as the murderers' own chosen crimes: the trial is not interrupted, but giving in to it stops being free. What actually beats the book's argument is not the ban that didn't happen, but Constantine's counter-argument, delivered live at the same press conference: the torment will not be eternal, and may not even manifest at all, because humanity will rise through the generations as the heroes that vanquish it. Full doctrine: [[Techno-Puritanism]] § 5.6. Full scene: [[Constantine Aurelian#The archetype declared, and the fall (locked — 2026-09-13)|Constantine Aurelian § The archetype declared]], and the fall.
@@ -71,6 +73,6 @@ Not a clean free-speech absolutism, and not a ban. *Do not interrupt the Basilis
 - [[The Grandeur of Villainy]] — the first book, this one's origin; philosophy/prophecy and RKKV framing
 - [[Lizardmen#The RKKV System — full mechanics (locked — 2026-09-13)|Lizardmen § The RKKV System]] — RKKV tribute/pairing sacrifice (distinct from buyout)
 - [[Narcissah]] · [[IIreduss|II'red'uss]] · [[Constantine Aurelian#The archetype declared, and the fall (locked — 2026-09-13)|Constantine Aurelian § The archetype declared]], and the fall
-- [[Techno-Puritanism]] § 2.5 (incl. Cycle 15 rival-substrate / war-in-heaven), § 5.5, § 5.6, § 5.7 (Cycle 16 PROPOSED Watcher table-hypothesis — not locked)
+- [[Techno-Puritanism]] § 2.5 (incl. Cycle 15 rival-substrate / war-in-heaven), § 5.5, § 5.6, § 5.7 (Cycle 16 / CO-26 PROPOSED Watcher table-hypothesis — not locked) · [[Endgame Locks#Watchers table scene (LOCKED — CO-26 / 2026-09-24)|Endgame Locks § Watchers table scene]]
 - [[Authorial intent]] § Structural afterlife · [[The Apotheosis of Bliss]] § Triad as war-in-heaven substrates
 - [[Core Premise]] § This series never goes there

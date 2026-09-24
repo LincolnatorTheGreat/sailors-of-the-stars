@@ -4,7 +4,7 @@ title: Book I — Structure Draft
 aliases:
   - Book I Structure
 created: 2026-09-16
-modified: 2026-09-22
+modified: 2026-09-24
 tags:
   - sailors-of-the-stars/Book/I
   - sailors-of-the-stars/Flow/Outline
@@ -179,7 +179,7 @@ The thesis-bearing body. Locked rule: interleave, never stack classrooms. PROPOS
           - **The Aurelian line is Jewish-descended from its founding.** Is that known in-world, remembered, or hidden?
           - **Hebrew literacy** survives mainly in the Mountain Kingdom (see below).
           - **Terminology.** Around 100 AD, "Scots" is anachronistic; the Scoti were later Irish raiders. In-world, the grandmother's people would be Caledonians or Britons. Keep "Scots" for colonial or meta description.
-          - **Recognition device.** Red hair is recessive, so it would resurface occasionally as a known "Aurelian red." That could be part of why Constantine almost claims Narcissah as family (locked).
+          - **Recognition device.** Red hair is recessive, so it would resurface occasionally as a known "Aurelian red." ~~That could be part of why Constantine almost claims Narcissah as family (locked).~~ *Election almost-sister / about-to-claim-as-family staging superseded — CO-26 / 2026-09-24.* Where, or whether, the almost-sister beat lands elsewhere is **OPEN** — do not relocate without instruction. Corrected election motive: he admired her beauty and the good work she was doing representing her town ([[05-44 Pre-bat — Constantine]] · [[05-46 Pre-bat — Narcissah]]).
           - ~~Open: is the legionary a separate man from the legate?~~ Answered below.
         - **The original manuscript (LOCKED 2026-09-16).**
           - The legionary and the legate are **two men**. The legate was delighted that a man in his legion was asking for parchment to write down books he remembered, and gave him all the ink and parchment he needed.

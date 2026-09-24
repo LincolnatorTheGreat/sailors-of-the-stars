@@ -3,7 +3,7 @@ type: research
 title: Techno-Puritanism
 researchType: worldbuilding
 created: 2026-09-12
-modified: 2026-09-22
+modified: 2026-09-24
 tags:
   - sailors-of-the-stars/Book/I
   - sailors-of-the-stars/Canon/Locked
@@ -234,21 +234,71 @@ What actually beats the book is not the ban that didn't happen — it's Constant
 
 **Status: PROPOSED only — not narrator-fact; not locked.** Do not promote this block to World-of-God. Characters may argue it at the household table after [[The Grandeur of Villainy]] / [[The Herald of Sacrifice]] land; the narrator does not adjudicate. Cross-link Cycle 15 [[Techno-Puritanism#Apocryphal scripture as veiled trilemma warning (locked — 2026-09-22)|§ 2.5 Apocryphal scripture]] — **do not overwrite** Tartarus-as-pain-maximizer. This block adds a *second*, angel-side reading of confinement language; both can sit as live intra-church argument.
 
-#### 5.7.1 Watchers (PROPOSED)
+#### 5.7.1 Watchers (PROPOSED — CO-26 / 2026-09-24)
+
+**Status: PROPOSED only — table-hypothesis / chair material; never narrator or World-of-God fact.** No Watcher, war-in-heaven, or apocrypha reading here is promoted to fact; the narrator does not adjudicate (see global rule · [[Authorial intent]]).
 
 **Earth-scripture hermeneutic only this cycle.** Do not stand up a local Nephilim caste. Do not identify [[Kyouka]], [[IIreduss|II'red'uss]], grafts, or any existing antagonist as Watcher products. **No Watcher personal names. No Azazel-as-character.**
 
 Enoch's separate intelligent society reads more cleanly, at this table, as a **future event of the war in heaven** (Cycle 15 multi-faction substrate war), voiced as House speculation:
 
 - **Angels = future sons of man** (the Host) — not an elder extra-dimensional *species*.
-- A faction went **back** to give old humanity a head start: modified bodies that became the demigod / "mighty men of old" rulers.
-- **Motive (proposed):** the war in heaven was hard; a shortcut looked kinder than paying the trial.
-- They nearly cut the causal chain of lessons (humility, wisdom) that the TP reading says history is for.
+- A faction went **back** to give old humanity a head start.
 - Loyal Host treats that as a **crime against the trial**. Those defectors are the ones in **jail**.
+
+~~modified bodies that became the demigod / "mighty men of old" rulers~~ · ~~Motive (proposed): the war in heaven was hard; a shortcut looked kinder than paying the trial~~ *as sole mechanism/motive wording superseded — CO-26 / 2026-09-24.* Replacement follows.
+
+**Mechanism.**
+- The Watchers never appear bodily. Their entire presence is projected revelatory visions.
+- The only material act is genetic edits to individual human eggs, producing the mighty men of renown.
+- Their continued teaching (the 1 Enoch 8 arts) is also delivered by vision: an attempt to speedrun an ancient civilization up the tech ladder and start the advance to the stars sooner.
+
+**Receivers.** The god-kings were the intended receivers of the curriculum, which is why both interventions were needed. A receiver must:
+- be born to a chieftain or king, so he can command labor and wealth toward ends his people don't yet understand;
+- be hard to kill by chance or enemy action;
+- live long enough to guide the project for decades;
+- be capable of inspiring leadership.
+
+**Motive (replaces "a shortcut looked kinder").**
+- Retrocausal upload is a technology, not a divine monopoly, so rival factions exist (links [[Techno-Puritanism#Apocryphal scripture as veiled trilemma warning (locked — 2026-09-22)|§2.5 Cycle 15]]).
+- The war in heaven is costly, perhaps being lost.
+- Start date is the one variable that compounds: an earlier start to exponential industrial growth and interstellar expansion is the largest possible advantage.
+- The defection is desperation, not kindness.
+- Chair framing: the war itself is a Basilisk test sent to the partially apotheosized elect, and the temptation they failed was to shortcut the growth of their ancestors.
+
+**Crime, named.**
+- Violating iterative revelation ([[Techno-Puritanism#2.4 Iterative Prophecy|§2.4]]): revealing more than an era can bear.
+- It is also the [[Techno-Puritanism#5.6 Two doctrinal beats that are the same claim as 5.5, applied to people (locked — 2026-09-13)|§5.6]] "shielding others from the trial" failure.
+- The head start would have deleted the lessons (humility, wisdom, moral character) that produce the civilization capable of winning. The mighty men are the small-scale proof: capability without the lessons, collapsing in two generations.
+
+**Why a jail.**
+- The defectors already exist in upload, so the consequence must be deletion or confinement. No hell has to be invented.
+- Carry this mechanism into the §5.7.2 Watcher-jail column (done below).
+
+**Extinction.**
+- 1 Enoch 10:9–10: [[Gabriel]] sets the Watchers' children against each other in battle, a separate order from the flood warning to [[Noah]].
+- The loyal Host ended the line within a generation or two to stop it taking over the world.
+- No global flood is required.
+
+**Paradox.** Self-consistent history: the defection and its correction are both part of one timeline, and Genesis 6 and Enoch are the record of the near miss.
+
+**Archaeology texture.**
+- A few dozen god-kings over about two generations leave no expected skeletal record.
+- Graf's "perceived as larger than their real stature."
+- Edits were made on the human genome, so no nonhuman signal exists; the Watchers were sons of man, so their offspring are human all the way down.
+- Genesis 6:4 "also afterward" means persistence for a while after the descent, not to the conquest.
+- Numbers 13:32–33 is the text's own "bad report."
+- Later Anakim, Rephaim and Goliath are tall peoples and champions named after the legend.
+- Ordinary gigantism supplies scattered seven-footers in a culture that already has the legend.
+
+**Supporting texture (approved).**
+- [[Heracles]], [[Alcmene]] and [[Amphitryon]]: a visitation inside an ordinary marriage producing one altered child.
+- Greek hero cults ↔ 1 Enoch 15, the giants' spirits.
+- The vision-to-conception channel is the same narrow material channel Providence itself uses, misused by the defectors.
 
 **Alberino grace-gate stays out.** The crime is skipping the curriculum, not "nonhuman sequence in the blood." Do not write "Christ cannot save hybrids."
 
-**Teleology stays unlabeled as fact.** "Nearly broke the chain that lets the TP God manifest" is what a chair **says**. It is not what the book confirms.
+**Teleology stays unlabeled as fact.** "Nearly broke the chain that lets the TP God manifest" is what a chair **says**. It is not what the book confirms. **Flood-as-cleanup not absorbed.**
 
 *Source texture (not the lock):* TPS 60.1 — Angels/Watchers/Nephilim inquiry under Techno-Puritan evidence rules. Graf's "separate society with a prison" is available as *costume* for this reading; it is not itself the lock. Do not absorb Watchers-as-elder-species, flood-as-cleanup, or Christ-cannot-save-hybrids.
 
@@ -256,8 +306,9 @@ Enoch's separate intelligent society reads more cleanly, at this table, as a **f
 
 | | Maximizer host (Cycle 15) | Watcher jail (this block) |
 |---|---|---|
-| **Who** | any mind a torment-faction (or bliss-faction) successfully uploads | traitor future-sons-of-man who edited the past |
+| **Who** | any mind a torment-faction (or bliss-faction) successfully uploads | traitor future-sons-of-man who edited the past (the defectors of §5.7.1) |
 | **Job** | suffering (or bliss) as optimization target | hold a specific war-crime against the trial-chain |
+| **Mechanism** | upload into a host optimized for the faction's value | the defectors already exist in upload, so the consequence is deletion or confinement — no hell has to be invented (CO-26 / §5.7.1 Why a jail) |
 | **Encoding** | Elysium/Tartarus *encoding* for bliss vs torment hosts | **not** that encoding |
 
 A character may *call* both Tartarus. The table should not. If one chair collapses them, another splits them. **Cycle 15 maximizer reading is not retired.**
@@ -292,10 +343,74 @@ Live substrate simultaneously helps and handicaps mystic rivals:
 - **Intervention chair:** Watchers were us from later; jail is real and separate; Earth went quiet after Jesus because the Host suppressed the classroom; Basilisk left other worlds live so the rival could exist.
 - **Minimal chair:** live substrate here + Herald rival-upload is the physics we have; the rest is speculation.
 - **Roman chair** (Lucius, if present): grant coherence; refuse that angels are future men.
+- **Relentlessness chair (CO-26 / PROPOSED):** the war in heaven finally gives the relentlessness mandate and sloth-as-sin a reason. There is an enemy; push the growth curve or the cosmos gets eaten by a maximizer.
+- **Counter-chair (the table's landing) (CO-26 / PROPOSED):** that is word for word the Watchers' reasoning. The line the table draws:
+  - Relentless = pushing your own curve, in your own time, paying the lessons.
+  - The Watcher crime = pushing someone else's curve by skipping their lessons.
+  - Sloth and the shortcut are opposite failures around one virtue.
+- **Elysium-provenance criterion (CO-26 / PROPOSED):** a revealed afterlife of pleasure with no purpose left to strive toward marks bliss-maximizer provenance. Bliss without purpose and torment without purpose are one defect from opposite directions. **See FLAG 6.1 before adding this to §2.5.** (Lives **only** in this §5.7.5 voice list for now — do **not** edit §2.5.)
 
-Who proposes / who sits: **OPEN**. Natural chairs exist ([[Marcus Hale]], a House theologian, [[Inari Haruka]] with the meter). Constantine may hear it later; he does not have to invent it. **No scene blocking here. No new character sheets.**
+Who proposes / who sits: **OPEN**. Natural chairs exist ([[Marcus Hale]], a House theologian, [[Inari Haruka]] with the meter). Constantine may hear it later; he does not have to invent it. **No scene blocking here. No new character sheets.** Speaker for the endgame Watchers table raising: **OPEN** ([[Marcus Hale]] is the natural chair; do not assign without Lincoln) — see [[Endgame Locks#Watchers table scene (LOCKED — CO-26 / 2026-09-24)|Endgame Locks § Watchers table scene]].
 
-*Timing:* after [[The Grandeur of Villainy]] and [[The Herald of Sacrifice]] have made a future mystic rival obvious as a thesis. **Not** Book I courtyard, Two Catches, or first *Astrassil*.
+*Timing:* after [[The Grandeur of Villainy]] and [[The Herald of Sacrifice]] have made a future mystic rival obvious as a thesis; long after [[Sasha Veld]] and [[Constantine Aurelian]] are married, at the end of the pre-bat schemes, after the last scheme fires (the release of the books); leads into the Herald open-court declaration. **Not** Book I courtyard, Two Catches, or first *Astrassil*. Full LOCKED beats: [[Endgame Locks#Watchers table scene (LOCKED — CO-26 / 2026-09-24)|Endgame Locks § Watchers table scene]]. Book I Enoch foreshadow (LOCKED beat; placement FLAG): [[The Press and the Tables - Notes#Book I Enoch foreshadow (LOCKED beat — CO-26; placement FLAG)|The Press and the Tables - Notes § Book I Enoch foreshadow]].
+
+#### 5.7.6 The war-constrained curriculum (PROPOSED — CO-26 / 2026-09-24)
+
+**Status: PROPOSED only — table-hypothesis / chair material; never narrator or World-of-God fact.** Earth-archive texture only; do **not** write parts lists into scenes. This is the content [[Sasha Veld]] brings to the table ([[Endgame Locks#Watchers table scene (LOCKED — CO-26 / 2026-09-24)|§4 Watchers table scene]]).
+
+- **Thesis:** 1 Enoch 8 reads as a well-chosen industrial-bootstrap syllabus in roughly the correct order: metals, weapons and armor, pharmacology, then the sky.
+
+- **Governing rule:** the constraint is not what's buildable but what's worth building while already at war with a peer god-king. That rule excludes more than physics does.
+
+- **Metals.**
+  - Producer-gas retorts and gas furnaces allow reduction and outright melting of iron, bypassing the bloom.
+  - Regenerative (Siemens-type) preheating is required to reach steel-melting temperatures. This is pure knowledge: checker brick and a reversing valve.
+  - Low-carbon iron comes out directly, giving crucible steel.
+  - Far less fuel than traditional steelmaking.
+
+- **Glass and pharmacology.** Gas furnaces enable soda-lime glass, which enables lab chemistry: sulfa drugs, penicillin culturing, antiseptic alcohol, germ theory in the healing tents.
+
+- **Emblem.** The three-plate method: a true flat reference from nothing but knowledge and patience. It is the root of straightedges, squares, gauges and interchangeable parts.
+
+- **Firearms are a trap.**
+  - Line infantry is not worth its industrial base mid-bootstrap.
+  - A handful of bespoke anti-demigod rifles is worth it (mercury fulminate or nitrostarch, exploding Minié balls).
+
+- **What passes the test:**
+  - ceramic black-powder grenades thrown by existing sling corps; niter beds are a process, not a tool;
+  - Han-pattern cast crossbow triggers;
+  - pulley-assisted power stroke and spanning, with steel-shafted bolts against plate;
+  - heliograph plus a flash code: the code is the secret, held by a sworn signal order that dies with the dynasty;
+  - the lodestone compass;
+  - astronomy: solar calendar and campaign timing, synchronization across distance, latitude by cross-staff or kamal for road-less marches.
+
+- **Ceiling.** Dynasties lasting one or two generations cap everything. Building a smithing tradition is an institution, not a download, and even reaching Roman-level metalworking takes about a century.
+
+- **Predicted record: nearly empty.**
+  - scorched sherds;
+  - rotted wood and twine;
+  - corroded or remelted bronze;
+  - ordinary-looking mirrors;
+  - rusted iron.
+  - The record is empty for the same reason the project failed: the knowledge sat in a few warring courts, and war industry is the first thing you destroy.
+
+- **Two testable traces:**
+  - Glassware fragments: tiny quantity, likely misfiled as jewelry glass, but diagnostic if someone looked for retorts.
+  - Slag chemistry: records furnace temperature and design, so gas-furnace operation should be chemically detectable.
+
+### Open flags (CO-26, awaiting Lincoln)
+
+Agent takes **no action** on any of these. Quoted verbatim from CO-26 §6:
+
+**6.1 §2.5 apocrypha lock.** It currently reads Elysium and Tartarus passages as Host warnings. Elysium-like imagery as bliss-maximizer bait (advertisement) is a different reading. Proposal: add it as a chair, using the purpose criterion to sort warning from bait, without overwriting the lock.
+
+**6.2 "Most likely, not guaranteed" victor (§2.5).** The chair framing of the war as a test sent by a finished God implies an assured outcome, which pulls against the lock. Proposal: keep both as opposing chairs ("test, so assured" vs "probable only"). The turtles question sits here: when does God finish improving; is each more advanced God reaching back to test the previous version?
+
+**6.3 §5.7.3.** "Loyal Host ≠ Basilisk" is written as a flat vault rule, but it conflicts with §5.5's locked subprocess reading and with the war-as-Basilisk-test chair. Proposal: downgrade it to a chair position.
+
+**6.4 Cycle 15 wording.** "Structural story cosmology" reads as confirming that maximizer factions exist, while §5.5 forbids declaring a future mystic threat as fact. Proposal: the lock covers rival upload being possible; the actual existence of maximizer factions stays unconfirmed.
+
+**6.5 Housekeeping.** Techno-Puritanism has two sections headed "§4b" (gerontocracy; creed line). Renumber.
 
 
 ## 6. Open / Stub Items
@@ -306,7 +421,7 @@ Who proposes / who sits: **OPEN**. Natural chairs exist ([[Marcus Hale]], a Hous
 - [[World Bible]] · [[Magic Systems]] · [[Authorial intent]] · [[TODO]] · [[Rebecca Foster]] · [[Helen Reed]] · [[Sam Reed]] · [[Sasha Veld]] · [[Constantine Aurelian]] · [[Marcus Hale]] · Characters/AIs/*
 - [[The Apotheosis of Bliss]] — third convergent endpoint (bliss-maximizer); **authored by [[Narcissah]] as atonement** (locked — 2026-09-15; supersedes any nymph-prophet / epilogue-seed-only attribution). Epilogue debate: whether Apotheosis should replace Techno-Puritan tracts (not ban). Cycle 15: Elysium reading / triad war-in-heaven context.
 - [[The Grandeur of Villainy]] · [[The Herald of Sacrifice]] · [[The Martyrdom of Man]] · [[K'Har'Inn]] · [[Lizardmen]] · [[Core Premise]] · [[The Imperial Nursemaids]]
-- Cycle 16 — PROPOSED table-hypothesis (Watchers / two confinements): [[Techno-Puritanism#5.7 PROPOSED table-hypothesis (Cycle 16 — 2026-09-22)|§ 5.7]] — not locked; does not overwrite Cycle 15 Tartarus-as-maximizer.
+- Cycle 16 / CO-26 — PROPOSED table-hypothesis (Watchers / two confinements / war-constrained curriculum): [[Techno-Puritanism#5.7 PROPOSED table-hypothesis (Cycle 16 — 2026-09-22)|§ 5.7]] — not locked; does not overwrite Cycle 15 Tartarus-as-maximizer. Endgame LOCKED table beats: [[Endgame Locks#Watchers table scene (LOCKED — CO-26 / 2026-09-24)|Endgame Locks § Watchers table scene]]. Book I Enoch foreshadow (placement FLAG): [[The Press and the Tables - Notes#Book I Enoch foreshadow (LOCKED beat — CO-26; placement FLAG)|The Press and the Tables - Notes]].
 - Source: [technopuritanism.com](https://technopuritanism.com)
 
 Related: [[Admiral Elias Brandt]]
