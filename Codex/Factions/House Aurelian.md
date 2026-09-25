@@ -3,7 +3,7 @@ type: codex
 codexCategory: factions
 title: House Aurelian
 created: 2026-09-12
-modified: 2026-09-17
+modified: 2026-09-24
 tags:
   - sailors-of-the-stars/Race/Human
 ---
@@ -44,7 +44,7 @@ The Aurelian emperor in the capital is largely a **figurehead**. Courtiers, advi
 - ~~Protected in secret by the Christian [[The Imperial Nursemaids]]~~ *(superseded — CO-27, 2026-09-24)* Protected in secret by the Christian [[The Imperial Nursemaids#Ladies of Our Martyr|Ladies of Our Martyr]], the secret order at the leadership of the publicly acknowledged [[The Imperial Nursemaids|Imperial Nursemaids]]
 - Household link: [[Ruth the Maid]]
 - [[Lucius Aurelian]]: paternal uncle of Constantine; scholar / war mage / blocked tutor; holds the family country seat
-- Political goal of both Constantine’s arc and the society: restore a unified empire that can tolerate Christians — now with the unexpected backing of starfaring Christian colonists
+- Political goal of both Constantine’s arc and the society: ~~restore a unified empire~~ *superseded — CO-28:* restore a Commonwealth under the legitimate heir that can tolerate Christians — now with the unexpected backing of starfaring Christian colonists. *(Commonwealth model — locked — 2026-09-24; CO-28: the other successor states regard [[Constantine Aurelian|Constantine]] as their monarch the way the British Commonwealth regards the King. They swear to him and are allied to him, as allies, tributaries or protectorates. Settled by the end of [[Book IV]].)*
 
 
 Related: [[Naevius]]

@@ -8,7 +8,7 @@ aliases:
   - The Empress of Foxes
 image: StoryLine/Sailors of the Stars/Images/Inari Tamamo.jpg
 created: 2026-09-12
-modified: 2026-09-12
+modified: 2026-09-24
 tags:
   - sailors-of-the-stars/Book/I
   - sailors-of-the-stars/Book/II
@@ -30,11 +30,11 @@ tags:
 **Public name:** Her previous family name was left behind upon assuming the throne; she rules as **Inari Tamamo**, taking the sacred office name of the empire's founding fox-spirit tradition.
 
 ## Book placement (locked — 2026-09-08)
-See [[Plot Outline]] Book II+ / Books 3–4.
+See [[Plot Outline]] Book II+ / ~~Books 3–4~~ [[Book III]] · [[Book IV]] · [[Book V]] (CO-28).
 
 - **Book I:** Offstage. Map and rumor only.
 - **Book II:** Stays on the main island. On-page presence is her giving in to Haruka's weaponized pouting to let her go play ambassador — *she learned from the best* — plus her reactions to ninja reports and to Haruka's letters. She does not meet the crew. She does not start the Brandt hunt or ask for fertility mods. A ninja report after Jack's rifle may be how she learns her first daughter touched the sky-people; that is still a letter, not a visit.
-- **Books 3–4:** She enters the diplomatic picture in person. Brandt pursuit, fertility mods, Rebecca's warning, the fall, the pull-back, clinic, abdication, conversion, marriage.
+- ~~**Books 3–4:** She enters the diplomatic picture in person. Brandt pursuit, fertility mods, Rebecca's warning, the fall, the pull-back, clinic, abdication, conversion, marriage.~~ *superseded — CO-28 (locked — 2026-09-24):* **[[Book III]]:** she enters the diplomatic picture in person — **meets [[Admiral Elias Brandt|Brandt]] on the first formal visit to the [[Kitsune Empire]], once steamships are operational**; Brandt pursuit. **Tamamo's fertility arc starts late in Book III** (fertility mods, Rebecca's warning, the fall, the pull-back, clinic) and **resolves in [[Book V]]**. Abdication, conversion and marriage in the epilogue stay as locked.
 
 ## First child — [[Kyouka]] (locked — 2026-09-08; exile-night 2026-09-11)
 
@@ -73,7 +73,7 @@ Haruka's father was not a court noble or another kitsune prince, but an imperial
 
 She wears scandalously revealing, nearly indecent silk kimonos casually, fully aware of the effect on others and finding it amusing as well as seductive as performance. She is a responsible and capable ruler despite — or because of — her personal debauchery. She has carefully maintained a highly competent court for centuries. She finds genuine amusement in flustering officials with her appearance, but never lets amusement interfere with governance.
 
-She bought books for Haruka's scientific curiosity partly out of strategic interest in the colonists, partly because she genuinely enjoys seeing her daughter excited about ideas, and partly because she recognizes a similar intellectual hunger to the scholar she once seduced. **Books 3–4:** she hears from Haruka's letters about [[Rebecca Foster]] and wants that level of immense fertility — hedonism and strategy both. More pregnancy deepens her bond to the island and lifts the land's fertility. That trade is not a Book II plot.
+She bought books for Haruka's scientific curiosity partly out of strategic interest in the colonists, partly because she genuinely enjoys seeing her daughter excited about ideas, and partly because she recognizes a similar intellectual hunger to the scholar she once seduced. **~~Books 3–4~~ late Book III (CO-28 — fertility arc starts late in [[Book III]]):** she hears from Haruka's letters about [[Rebecca Foster]] and wants that level of immense fertility — hedonism and strategy both. More pregnancy deepens her bond to the island and lifts the land's fertility. That trade is not a Book II plot.
 
 She has been empress for centuries. She has no plans to change, until she finds herself enamored by [[Admiral Elias Brandt|Elias Brandt]]. She loves fried tofu.
 
@@ -84,6 +84,8 @@ She has been empress for centuries. She has no plans to change, until she finds 
 - **New timeline beat (locked — 2026-09-20):** her successor daughter [[Suzu — Tamamo's successor daughter|Suzu]] was **ready long before Tamamo could actually let go**. The limitation is Tamamo's flaw, not the heir's readiness. See [[Suzu — Tamamo's successor daughter]] § Succession timeline.
 
 ## Character Arc (Books 3–4)
+
+*Book placement (locked — 2026-09-24; CO-28): heading kept for inbound links. The meeting with Brandt is [[Book III]]; the fertility arc runs from late Book III to its resolution in [[Book V]]; abdication, conversion and marriage in the epilogue stay as locked.*
 - **The pursuit of Brandt:** She tries to seduce the admiral of the first pioneer ship ([[Admiral Elias Brandt]]) — he is a widower who steadfastly refuses her advances no matter how scandalously lewd her clothing becomes. She pouts, which only makes him a more delicious target; so few men resist her charms, and his refusal proves his honor. She does not coerce him (no political favors, no physical force, no hostages) because she has honor herself and understands honor's importance in a leader — she is fascinated and aroused precisely by his resistance being for duty and faith. They both admit she is the most attractive woman he has ever known, but accept no relationship is possible while she remains Empress. She eventually offers marriage (shocking her court), and even monogamy; he refuses, because she cannot convert while being Empress — she has a religious duty to embody the island's spirit.
   - **The temptation she resists:** At the height of wish — dangle the communication-mirror link (see Political Function) in exchange for a single night with Elias. Doing so would violate their honor and the unwritten, unspoken rules of the game of seduction they are playing; it would also finally give her what she wants. She does not. She resists even in the depths of her fertility-modded breeding frenzy. **This refusal is what makes Elias come to truly respect her strength of character** — her desire for him is genuine, but her honor runs deeper than her hunger.
 - **The fertility fall (locked — 2026-09-09):** After acquiring engineered extreme-fertility biomods from the colonists, she spends the next decade personally raising the kitsune birthrate with abandon. This arc is not just her personal failure — it is a **deliberate thematic demonstration of the Basilisk** (see [[Techno-Puritanism]] §5.3). The colonists, and especially Rebecca, tell her repeatedly — every step of the way — that she should not do this. They do not take the temptation away from her; they do not interrupt her; they do not try to make the choice impossible (the religion explicitly forbids that approach). They treat her like an adult capable of refusal: she is warned, she is advised, she is shown Rebecca's own history. She ignores all of it and proceeds anyway — nearly ruining her life, her health, and her governance, before Brandt's revulsion pulls her back. **She is a live, public demonstration of Rebecca's backstory**, played out in real time for anyone who watches: the Basilisk of unrestrained pregnancy-fetish, the refusal to listen, the refusal to use the available alternative (surrogacy, moderation), and the near-destruction of everything that mattered before redemption. The colonists do not stop it — they witness it. That is the point. [[Rebecca Foster]] warns her personally of the cost (neglect, overproduction, loss of control); Tamamo ignores the warning and proceeds anyway.
@@ -101,7 +103,7 @@ She has been empress for centuries. She has no plans to change, until she finds 
 - Deeply affectionate toward Haruka; proud of her beauty, intelligence, and magical talent. Haruka's pout is her own technique turned around on her. The first daughter is the thing she failed to stop becoming. The implant child is the vow that failure will not be repeated.
 - Not cruel, not naive; a ruler who understands that her empire's survival depends on adapting to new realities while preserving core shrine traditions
 - Genuinely hedonistic and debauched; takes pleasure in pregnancy, seduction, and the exercise of her beauty; this is not a facade or performance but her authentic nature, sustained over centuries of rule. She gains significantly whenever she becomes pregnant: her spiritual connection to the island deepens measurably, and her pregnancy produces a small but noticeable material increase in the land's fertility and agricultural productivity — a strategic benefit she does not ignore. She has no consort; the imperial line is spiritual (connection to the island's spirit), not dynastic through marriage, which allows her freedom to fuck whoever she likes, whenever she likes.
-- Pursues [[Admiral Elias Brandt]] relentlessly but honorably in Books 3–4 (see Character Arc)
+- Pursues [[Admiral Elias Brandt]] relentlessly but honorably in ~~Books 3–4~~ Books III–V *(CO-28)* (see Character Arc)
 
 ## Haruka's behavioral template (locked — 2026-09-18)
 
@@ -113,7 +115,7 @@ She has been empress for centuries. She has no plans to change, until she finds 
 - Strategic observer of the colonists' industrial and magical capabilities; aware of the underground-railroad / orphanage connections through the Aurelian Secret Society's interactions with her realm
 - Potential negotiation partner for land, anti-slavery cooperation, and technology exchange
 - **The communication-mirror bargaining chip (locked — 2026-09-07):** The empire's linked-mirror communication has **no range limit**, including interstellar — a mirror carried to Earth or the trailing colony fleet becomes a true FTL communication link for the colonists (instant optical relay with no light-lag). This is a very large card Tamamo holds in negotiation: the colonists want the link badly (real-time contact with the home system, institutional memory, emergency channels), and she controls the access to the mirrors. It warms relations even as it gives her leverage. Canon: [[Magic Systems]] §3 / [[Kitsune Empire]] §Communication Mirrors
-- **Strategic fertility trade (Books 3–4):** If she acquires engineered extreme fertility (like [[Rebecca Foster]]'s biomods), the empire faces a massive population explosion of kitsune — a species almost universally magically powerful with historically very low birthrates. This could fundamentally alter the military, magical, and economic balance of the region within a generation.
+- **Strategic fertility trade (~~Books 3–4~~ late Book III → Book V — CO-28):** If she acquires engineered extreme fertility (like [[Rebecca Foster]]'s biomods), the empire faces a massive population explosion of kitsune — a species almost universally magically powerful with historically very low birthrates. This could fundamentally alter the military, magical, and economic balance of the region within a generation.
 
 ## visual reference
 ![[Inari Tamamo.jpg]]
@@ -127,4 +129,4 @@ post-fertility treatment:
 - [[Rebecca Foster]] — clinic; the implant call
 - [[World Bible]] §4.3 — Kitsune Empire context
 - [[The Imperial Nursemaids]] — orphanage / underground-railroad connections
-- [[Plot Outline]] — Book II letters/pout; Books 3–4 saga
+- [[Plot Outline]] — Book II letters/pout; ~~Books 3–4 saga~~ Books III–V saga (CO-28: [[Book III]] · [[Book IV]] · [[Book V]])

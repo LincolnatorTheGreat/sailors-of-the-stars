@@ -3,7 +3,7 @@ name: Fabia
 type: character
 title: Fabia
 created: 2026-09-22
-modified: 2026-09-22
+modified: 2026-09-24
 tags:
   - sailors-of-the-stars/Canon/Locked
   - sailors-of-the-stars/Faction/Occidens
@@ -12,6 +12,8 @@ tags:
 ---
 
 # Fabia (locked — 2026-09-22)
+
+*Book label (CO-28, 2026-09-24): the fall of [[Severiana]] and [[Occidens]] is **[[Book III]]** (offensive campaigns). How she falls is not specified here — do not invent.*
 
 **Personal name locked — 2026-09-22: Fabia.** From *faber*, the maker. Title/role "Occidens platonic enchantress / slave-collar smith" remains the office. Not Lollia / Claudia / Domitia; do not file as Unnamed.
 

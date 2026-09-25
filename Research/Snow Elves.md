@@ -39,7 +39,7 @@ Inhabiting protected valleys of the northern mountain range, where glaciers and 
 
 ## The princess — Isolde (locked — 2026-09-12; name locked — 2026-09-19)
 
-Moved to scene → [[05-39 The Snow-Elf Princess]]
+Moved to scene → [[05-39 The Snow-Elf Princess]] (arrival, Book VII) · origin split to [[04-79 The Snow-Elf Princess — Origin]] (Book IV) *(split — CO-28, 2026-09-24)*
 
 ## The glacier knight — Ansgar (locked — 2026-09-12; name locked — 2026-09-19)
 

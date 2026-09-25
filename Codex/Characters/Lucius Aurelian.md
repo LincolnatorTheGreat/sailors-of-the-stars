@@ -49,7 +49,7 @@ He made his name as a **war mage and general** on the border wars against beast-
 
 He is therefore both *of the capital* and *not of the court*: Aurelian blood, Roman education, independent territorial power, and no patience left for palace manners.
 
-His relationship with his elder brother **[[Felix Aurelian]]** — the figurehead on the throne — is cordial and thin: Lucius long ago accepted that their other brother [[Dominicus Aurelian]] died resisting the court, and that Felix chose survival-through-cooperation instead. Their story resolves when Felix finally finds the courage to abdicate in favor of the returning Constantine and break the courtiers' cycle (see [[Felix Aurelian]] Character Arc).
+His relationship with his elder brother **[[Felix Aurelian]]** — the figurehead on the throne — is cordial and thin: Lucius long ago accepted that their other brother [[Dominicus Aurelian]] ~~died resisting the court~~ *superseded — CO-28:* was **killed in Naevius's coup, just as the old spymaster was considering letting him rule** (locked — 2026-09-24; CO-28), and that Felix chose survival-through-cooperation instead. Their story resolves when Felix finally finds the courage to abdicate in favor of the returning Constantine and break the courtiers' cycle (see [[Felix Aurelian]] Character Arc).
 
 ## Overview
 Inclusive Roman supremacist: jingoistic about *Romanitas*, but inclusive about who can and should *become* Roman. He has secretly read Scripture and concluded there is nothing wrong with it except that it is not Roman — and, more damningly, that it was the empire’s violent opposition to Christianity, not Christianity itself, that shattered the state. He also identifies slavery as the second great chain holding the empire back.
@@ -93,6 +93,7 @@ See [[Constantine Aurelian#The Performance — lightning berating (locked — 20
 ## Border war and the spymaster (locked — 2026-09-16)
 
 - **The border war.** The [[Naevius]] sent Lucius to a pointless border war hoping he would die. Lucius came back the conquering general.
+  - **(derived — CO-28)** The previous spymaster favoured the Aurelians, so this war falls **after [[Dominicus Aurelian|Dominicus]]'s death, under [[Naevius]]**. See [[Naevius#Rise (locked — 2026-09-24; CO-28)|Naevius § Rise]].
 - **Against [[Occidens]] (locked — 2026-09-16).** The war was fought against **[[Occidens]]**. Peace afterward included [[Faustina Aurelian]]'s marriage to [[Felix Aurelian]] as a **peace-treaty bride** (see [[Faustina Aurelian]] § Origin / family).
 - **Nearly war-magic at the gate (locked — 2026-09-16; two-trip 2026-09-17; superseded in part — CO-27 / 2026-09-24).** ~~Second trip: Lucius hears rumors of Constantine's lightning cast.~~ *superseded — CO-27:* **The next morning** (same stay in the capital), Lucius hears word of Constantine's night cast for [[Laelius Terentius|Laelius]]. He was **not an eyewitness**. Refused entry at the palace door, he nearly used war magic on the guards. This **escalates** the scheduling-sabotage blockade — the blockade was not only calendar tricks. *Supersedes* any line that put Lucius in the room for the party cast.
 - **Years of patient opposition.** Lucius has been eroding the spymaster's support for years, with slow but steady progress.

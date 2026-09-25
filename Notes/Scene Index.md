@@ -5,6 +5,11 @@ tags:
   - sailors-of-the-stars/Arc/Lucius_Realization
   - sailors-of-the-stars/Book/I
   - sailors-of-the-stars/Book/II
+  - sailors-of-the-stars/Book/III
+  - sailors-of-the-stars/Book/IV
+  - sailors-of-the-stars/Book/V
+  - sailors-of-the-stars/Book/VI
+  - sailors-of-the-stars/Book/VII
   - sailors-of-the-stars/Canon/Locked
   - sailors-of-the-stars/Flow/Index
   - sailors-of-the-stars/Location/Astrassil
@@ -13,13 +18,15 @@ tags:
   - sailors-of-the-stars/Theme/Pride
   - sailors-of-the-stars/Theme/Sanctuary
   - sailors-of-the-stars/Theme/Validation
-modified: 2026-09-16
+modified: 2026-09-24
 ---
 
 # Scene Index
 
 > [!WARNING] File numbers were reused on 2026-09-17 and again in CO-27; this page predates both; use [[Book I Outline]] as the Book I index.
 > *(Added 2026-09-24; CO-27. Regenerate vs archive is a Part 4 decision — not taken.)*
+>
+> **CO-28 (2026-09-24):** the Act 5 rows below are the pre-CO-28 layout. Those scenes were re-sorted into Acts 3–7 (sequence 72–101) and three were split (new [[03-72 Willow — First Threshold]], [[04-79 The Snow-Elf Princess — Origin]], [[05-81 Kyouka — Wandering, Surrender, Seppuku]]). Current per-book scene lists: [[Book III]] · [[Book IV]] · [[Book V]] · [[Book VI]] · [[Book VII]]. The old order below also wrongly put 05-51/05-52 after the square and the Holy Light ordeal.
 
 Generated at migration. Storyline's Storyline / Corkboard / Timeline views are
 the live version of this; the table is for reading order at a glance.
@@ -84,7 +91,7 @@ the live version of this; the table is for reading order at a glance.
 | 29 | 5 | [[05-34 Undead Richter]] | [[Richter#Undead Richter (locked — 2026-09-11)\|Richter § Undead Richter]] (locked — 2026-09-11) |
 | 30 | 5 | [[05-35 Elves and the Long Hunt]] | [[Kyouka#Elves and the long hunt (locked — 2026-09-09)\|Kyouka § Elves and the long hunt]] (locked — 2026-09-09) |
 | 31 | 5 | [[05-36 Kyouka's Fake Death]] | [[Kyouka#Fake death, wandering, surrender, seppuku (locked — 2026-09-09; womb/lock 2026-09-12)\|Kyouka § Fake death]], wandering, surrender, seppuku (locked — 2026-09-09; womb/lock 2026-09-12) |
-| 32 | 5 | [[05-37 Willow — Two Thresholds]] | [[Willow]] § Pacifism — two thresholds (locked — 2026-09-12) |
+| 32 | 5 | [[05-37 Willow — Second Threshold]] (was `Two Thresholds`; T1 split to [[03-72 Willow — First Threshold]] — CO-28) | [[Willow]] § Pacifism — two thresholds (locked — 2026-09-12) |
 | 33 | 5 | [[05-38 Willow at the Wood-Elf Court]] | [[Willow#Diplomacy approach (locked — 2026-09-12)\|Willow § Diplomacy approach]] (locked — 2026-09-12) |
 | 34 | 5 | [[05-39 The Snow-Elf Princess]] | [[Snow Elves#The princess (locked — 2026-09-12)\|Snow Elves § The princess]] (locked — 2026-09-12) |
 | 35 | 5 | [[05-40 The Glacier Knight]] | [[Snow Elves#The glacier knight (locked — 2026-09-12)\|Snow Elves § The glacier knight]] (locked — 2026-09-12) |
@@ -103,5 +110,42 @@ the live version of this; the table is for reading order at a glance.
 | 48 | 5 | [[05-52 II'red'uss's Death]] | [[IIreduss#Death scene (locked — 2026-09-09 / dialogue 2026-09-10; hatch 2026-09-11)\|IIreduss § Death scene]] (locked — 2026-09-09 / dialogue 2026-09-10; hatch 2026-09-11) |
 | 49 | 5 | [[05-53 Dead-Man's Doves]] | [[Richter#Dead-man's doves (locked — 2026-09-11)\|Richter § Dead-man's doves]] (locked — 2026-09-11) |
 | 50 | 5 | [[05-54 Richter — Epilogue]] | [[Richter]] § Epilogue (locked — 2026-09-11) |
+
+## Acts 3–7 — current order (CO-28, 2026-09-24)
+
+Sequence 72–101 per CO-28 §2.2 (Act 1 = 1–68, Act 2 = 69–71). Act N = Book N. The Act 5 table above is the pre-CO-28 layout, kept for history.
+
+| Seq | Act | Scene | Book |
+|---|---|---|---|
+| 72 | 3 | [[03-72 Willow — First Threshold]] | [[Book III]] |
+| 73 | 3 | [[05-29 Kurenai and the Wreck]] | [[Book III]] |
+| 74 | 3 | [[05-30 Richter's Wreck]] | [[Book III]] |
+| 75 | 3 | [[05-31 Tools of Man and the Wreck]] | [[Book III]] |
+| 76 | 4 | [[05-32 Living Richter]] | [[Book IV]] |
+| 77 | 4 | [[05-34 Undead Richter]] | [[Book IV]] |
+| 78 | 4 | [[05-35 Elves and the Long Hunt]] | [[Book IV]] |
+| 79 | 4 | [[04-79 The Snow-Elf Princess — Origin]] | [[Book IV]] |
+| 80 | 4 | [[05-36 Kyouka's Fake Death]] | [[Book IV]] |
+| 81 | 5 | [[05-81 Kyouka — Wandering, Surrender, Seppuku]] | [[Book V]] |
+| 82 | 5 | [[05-44 Pre-bat — Constantine]] | [[Book V]] |
+| 83 | 5 | [[05-45 Pre-bat — II'red'uss]] | [[Book V]] |
+| 84 | 5 | [[05-46 Pre-bat — Narcissah]] | [[Book V]] |
+| 85 | 6 | [[05-33 Third Living Body — Spaceplane]] | [[Book VI]] |
+| 86 | 6 | [[05-47 Vampire-Bat Opera]] | [[Book VI]] |
+| 87 | 6 | [[05-48 Bat Crossing]] | [[Book VI]] |
+| 88 | 7 | [[05-39 The Snow-Elf Princess]] | [[Book VII]] |
+| 89 | 7 | [[05-40 The Glacier Knight]] | [[Book VII]] |
+| 90 | 7 | [[05-41 The Barren-Womb Clinic]] | [[Book VII]] |
+| 91 | 7 | [[05-42 Rebecca and the Princess]] | [[Book VII]] |
+| 92 | 7 | [[05-38 Willow at the Wood-Elf Court]] | [[Book VII]] |
+| 93 | 7 | [[05-37 Willow — Second Threshold]] | [[Book VII]] |
+| 94 | 7 | [[05-43 Water Tower]] | [[Book VII]] |
+| 95 | 7 | [[05-51 Marcus Aurelian's Death]] | [[Book VII]] |
+| 96 | 7 | [[05-52 II'red'uss's Death]] | [[Book VII]] |
+| 97 | 7 | [[05-53 Dead-Man's Doves]] | [[Book VII]] |
+| 98 | 7 | [[05-45 Square Fuel]] | [[Book VII]] |
+| 99 | 7 | [[05-49 The Public Square]] | [[Book VII]] |
+| 100 | 7 | [[05-50 The Holy Light Ordeal]] | [[Book VII]] |
+| 101 | 7 | [[05-54 Richter — Epilogue]] | [[Book VII]] |
 
 Related: [[Plot Outline]] · [[TODO]] · [[Characters]]

@@ -26,7 +26,7 @@ startingPoint: Techno-Puritan convert, young and still unmatched when the pionee
 goal: Teach and build — climbing the ladder of mechanical precision; later, a people rather than an audience.
 expectedChange: Mentor → admirer over ~2 years; fiancée at end of Book I after his late conversion (RULED 2026-09-16); wedding on the acclamation day (locked — 2026-09-18); he lands a hero-consort role. Pride lesson is why she can teach him without being worshipped.
 created: 2026-09-12
-modified: 2026-09-16
+modified: 2026-09-24
 tags:
   - sailors-of-the-stars/Arc/Constantine
   - sailors-of-the-stars/Book/Endgame
@@ -129,7 +129,7 @@ By the square she and Constantine (and Daisy and Vespera) are beloved public fig
 ## The arsenal she built (locked — 2026-09-19)
 
 - **MRBMs, MIRV-style, 4 × 30 kt warheads each** (Trident-scale), RVs **unguidied/clustered** rather than independently targeted (realistic scoping for a young industrial base); ground-based **radio guidance** — no EW-capable enemies exist to jam it, and it keeps all colonial guided-weapon systems on one unified radio/guidance backbone (drone zeppelins, Sea Horns).
-- **Trigger (Book 3):** after the **elf-mass-rape revelation** (the campaign on [[05-35 Elves and the Long Hunt]]), she is friends with [[Willow]], and the horror of what was done gave her a **personal motive** to build something able to finally permanently kill [[Kyouka]] (established near-unkillable: survived decapitation, castration, repeated grievous wounds).
+- **Trigger (~~Book 3~~ Book IV — derived — CO-28; first used at the start of Book V):** after the **elf-mass-rape revelation** (the campaign on [[05-35 Elves and the Long Hunt]]), she is friends with [[Willow]], and the horror of what was done gave her a **personal motive** to build something able to finally permanently kill [[Kyouka]] (established near-unkillable: survived decapitation, castration, repeated grievous wounds).
 - She asked [[Admiral Elias Brandt|Brandt]] for warheads **specifically to end Kyouka on the next clean 15–20 minute position fix**. Brandt demanded a real **authorization chain and PAL systems** — which Sasha had **already built in**.
 - **Silos are aboveground, sited around the continent** for shorter response time.
 - **This exact system — built for a personal vendetta — is what is used against the lizardman parade before it can disperse.** See [[Endgame Locks]] § Nuclear reveal — the arsenal.

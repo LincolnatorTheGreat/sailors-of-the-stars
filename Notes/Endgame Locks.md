@@ -6,6 +6,9 @@ modified: 2026-09-24
 tags:
   - sailors-of-the-stars/Arc/Salting_Clock
   - sailors-of-the-stars/Book/Endgame
+  - sailors-of-the-stars/Book/V
+  - sailors-of-the-stars/Book/VI
+  - sailors-of-the-stars/Book/VII
   - sailors-of-the-stars/Canon/Locked
   - sailors-of-the-stars/Canon/Open
   - sailors-of-the-stars/Flow/Outline
@@ -19,10 +22,15 @@ tags:
 
 Canon detail lives on the character sheets. This page is the synchronization note so three files do not drift again.
 
+> [!NOTE] CO-28 (2026-09-24) — seven books
+> The series is now **seven books** (**Act N = Book N**); "endgame" no longer means Act 5. The material on this page now spans **[[Book V]]–[[Book VII]]** (with the nuclear arsenal built in [[Book IV]] and Willow's first threshold in [[Book III]]). Each section below carries a book-placement line; headings are unchanged so inbound `#` links keep working.
+
 ## Chair tracking
 [[Marcus Aurelian]]'s enchantment only locks and tracks inside the same geographic region. Nightly debates do not imply global lock-on. That is why the lich evaded so long, and why a stationary high-value trap is fatal.
 
 ## Pre-bat trilogy (locked — 2026-09-11)
+
+*Book placement (locked — 2026-09-24; CO-28): **[[Book V]]**.*
 
 Before the bat ritual. They are still liches. Capture is theater. Detail: [[Narcissah]] · [[IIreduss]] · [[Constantine Aurelian]].
 
@@ -41,9 +49,13 @@ Phylactery / skull: [[Magic Systems]] §5.
 
 ## Watchers table scene (LOCKED — CO-26 / 2026-09-24; rev 2026-09-24)
 
+*Book placement (locked — 2026-09-24; CO-28): **[[Book V]], final third**.*
+
 **Status: LOCKED beats** for timing, sequence, and wiring. Chair / Watcher / war-in-heaven *content* argued at the table remains **PROPOSED** table-hypothesis only — never narrator or World-of-God fact ([[Techno-Puritanism#5.7 PROPOSED table-hypothesis (Cycle 16 — 2026-09-22)|§5.7]]; [[Authorial intent]]). Do **not** create a new chapter number or scene file for this; blocking lives here and in cross-links. Suggested texture below is **not locked**.
 
-**Timing:** long after [[Sasha Veld]] and [[Constantine Aurelian]] are married, at the end of the pre-bat schemes, after the last scheme fires (the release of the books). This is consistent with §5.7 timing (after [[The Grandeur of Villainy]] / [[The Herald of Sacrifice]]).
+**Timing:** long after [[Sasha Veld]] and [[Constantine Aurelian]] are married, ~~at the end of the pre-bat schemes~~ *superseded — CO-28:* at the end of the pre-bat schemes, final third of Book V, after the last scheme fires (the release of the books).
+
+**Declaration placement (locked — 2026-09-24; CO-28):** **"Book V, final third — after the book release that closes the labour-firm scheme, after the Watchers table and the vow; long before the bats (Book VI finale)."** Mirrors [[Constantine Aurelian]] § The inversion and [[The Herald of Sacrifice]]. This is consistent with §5.7 timing (after [[The Grandeur of Villainy]] / [[The Herald of Sacrifice]]).
 
 **How the Herald reached him** (LOCKED — CO-26 rev / 2026-09-24 — **supersedes** the lock that [[Narcissah]]'s proxies plant the villains' book in his library, in [[Constantine Aurelian#Direct mirror of the Tutor's Proof (locked — 2026-09-16; full lead-up rhyme locked — 2026-09-16)|Constantine § Direct mirror]] and the Tutor's Proof endgame-mirror notes):
 - [[Narcissah]] sent him the books, or gave them to him personally when she visited as **[[Cissa]]**. **Which one is OPEN.** The personal handover fits the existing Cissa court visit in the labor-firm scheme; do not lock it without Lincoln.
@@ -80,6 +92,12 @@ The wreck cooks the mobile core. A bit-for-bit maintenance copy wakes on *Astras
 
 Separately, [[Narcissah]] recovers what can be raised, incognito in the empire. Resurrection works. Gift to her father. Talking head in a private lab.
 
+**Undead Richter — placement (locked — 2026-09-24; CO-28):** **early in [[Book IV]]** she takes Richter (the head) from the wreck and brings it back to [[IIreduss|II'red'uss]] **on the same ship as the slave traders [[Thalestris]] sold [[Restituta]] to**. See [[05-34 Undead Richter]] · [[Narcissah#First appearances (locked — 2026-09-24; CO-28)|Narcissah § First appearances]].
+
+**Raid model (locked — 2026-09-24; CO-28):** the living spaceplane's extraction of [[Marcus Aurelian|Marcus the chair]] and [[Restituta]] is a **[[Book VI]]** raid. Model: [[Richter#Raid model (locked — 2026-09-24; CO-28)|Richter § Raid model]].
+
+*Crossing — book placement (locked — 2026-09-24; CO-28): **[[Book VI]] finale**.*
+
 **Crossing:** II'red'uss slings the head under himself for the flight to the continent. Conversation partner. Richter is not told Narcissah is the other bat. Chirp is a signed text through field bird-recorders. Heroes know who and what. They do not find the cave before the last-book epilogue.
 
 **Crossing mirror (A5, locked — 2026-09-15):** Narcissah flies with the adoptive mother's head slung under her as conversation partner; mother's phylactery in Narcissah's headdress. Mirror of the Richter sling. Whether Richter perceives the second head = OPEN on [[05-48 Bat Crossing]].
@@ -93,6 +111,9 @@ Separately, [[Narcissah]] recovers what can be raised, incognito in the empire. 
 Scene end. No reunion speech. Detail: [[Richter]].
 
 ## Water tower (replaces storm drain)
+
+*Book placement (locked — 2026-09-24; CO-28): **[[Book VII]]** ([[05-43 Water Tower]] and its duplicates [[05-51 Marcus Aurelian's Death]] / [[05-52 II'red'uss's Death]] — duplicate question open, CO-28 Part 6 item 3; Act 7 per CO-28 §2.2).*
+
 [[IIreduss|II'red'uss]] does not know the chair is with the hunters. He thinks he can still slip away after leaving a bladder of infected urine in a city's water tower. [[Helen Reed]]'s trap pins him in one place long enough for living [[Richter]]'s suborbital special-forces body to deliver the team into range. He braces over the open hatch at the top of the tower, gleeful, offering a deal: last words properly witnessed, then he gets off the hatch and surrenders.
 
 Locked dialogue is unchanged (monologue refused; daughter sentence; Marcus sobs; *I can see it. You are a fucking monster.*; *Yes, Marcus, the very worst and greatest kind there is.*). They shoot him on the hatch. He never steps off. Containment and disinfection after. The recording is what hits [[Narcissah]] in the square.
@@ -104,6 +125,9 @@ internal monologue. He imagines the infinite terrible grandeur of future villain
 [[Jack Harlan]]'s volley is a partial Basilisk fail (paladin fury standing in for the Kurenai lie). [[Vito_Costa]]: *you done fucked up, boss.* Sheets: [[Jack Harlan]], [[IIreduss]], [[Marcus Aurelian]].
 
 ## Two bats
+
+*Book placement (locked — 2026-09-24; CO-28): the bat ritual is the **[[Book VI]] finale** (bat ritual and crossing close Book VI); the plague swarm / bat saga is [[Book VII]].*
+
 The bat-creation ritual consumes the lich-generals to make two vampire bats. The pragmatic general picks II'red'uss and Narcissah as the artists of last cruelty. He is one of the two. Close the old "whether he participates" open item: he does. Phylacteries are sacrificed in the ritual. After that, a crushed skull is annihilation.
 
 ### Bats / plague craft and airborne (A4 / A6 / A7 — locked 2026-09-15)
@@ -116,9 +140,13 @@ Pointers only — detail on the scene files:
 
 ## Snow-elf princess — Isolde (locked — 2026-09-12; name locked — 2026-09-19)
 
+*Book placement (locked — 2026-09-24; CO-28): origin **[[Book IV]]** ([[04-79 The Snow-Elf Princess — Origin]]), arrival **[[Book VII]]** ([[05-39 The Snow-Elf Princess]]).*
+
 **Name locked — 2026-09-19: Isolde.** Her glacier knight: **Ansgar** (name locked — 2026-09-19). [[Kyouka]] rape victim. Miscarriage left her barren. Leaves against the queen with her glacier knight. Bitten on the arm on that road. He amputates cleanly with the pykrete/ice-composite sword. Arrives **early** in the bat arc, one arm gone. Blizzard remains a hard counter to swarms. [[Rebecca Foster]] takes the womb as a challenge: repair if she can; if not, her own womb for surrogacy; eggs frozen. Full origin: [[Snow Elves]].
 
 ## Forest salting clock (locked — 2026-09-12)
+
+*Book placement (locked — 2026-09-24; CO-28): **[[Book VII]]**.*
 
 Late bat-arc. Every attempt to destroy the wood-elf mosquito pits is interrupted by Narcissah's court. The colonists seriously consider salting the forest: high-altitude detonations; short-lived neutron-activated gold (hours-to-days half-life; decays toward mercury) as the salt; irradiate canopy and shallow soil; not a burn, not a crater. Theme from [[World Bible]] §1: solve a problem permanently versus live with the people who would inherit the dead woods. Do not write a device manual.
 
@@ -127,6 +155,8 @@ Late bat-arc. Every attempt to destroy the wood-elf mosquito pits is interrupted
 Willow can restore the forest given time and can heal acute radiation sickness. She does not get that said through [[Inari Nao]] before the arrest.
 
 ## Willow thresholds and the wood-elf court (locked — 2026-09-12)
+
+*Book placement (locked — 2026-09-24; CO-28): Threshold 1 **[[Book III]]** ([[03-72 Willow — First Threshold]]); Threshold 2 **[[Book VII]]** ([[05-37 Willow — Second Threshold]]).*
 
 Two thresholds, not one. Detail: [[Willow]].
 
@@ -142,11 +172,16 @@ Translator: the glacier knight — **Ansgar** (name locked — 2026-09-19); the 
 Kyouka is dead for years before the bats. Do not restage her into the puppet court.
 
 ## Public square (replaces private corner; staging corrected 2026-09-13; A6/A7 pointers 2026-09-15)
+
+*Book placement (locked — 2026-09-24; CO-28): **[[Book VII]]**.*
+
 [[Narcissah]] lands on the podium at the end of the victory parade, not a streetlamp, and hijacks Constantine's own microphone. Shield for the monologue only; she is the mosquito conduit **and** plague anchor (A7). Monologue announces the airborne final plague (A6). Daisy's deliberate jumbotron counter interrupts — the hatch's helmet-cam footage played on the same screen the crowd was set up to watch Constantine's speech on — not a tablet from the crowd, and not a hunter interrogation room. Constantine nearly broken by "your worth caused this" and, in the same speech, that the shield is draining [[Faustina Aurelian]] into a husk as she speaks. He does not get a later private reveal of the same fact.
 
 This is not a first meeting. He received her at court, praised the work, ~~almost claimed her~~ *as election almost-sister / about-to-claim-as-family staging superseded — CO-26 / 2026-09-24,* and watched the head go back on. Corrected election motive: he admired her beauty and the good work she was doing representing her town, and the scheme turned that public admiration into humiliation. Almost-sister beat relocated → [[Endgame Locks#Almost-sister beat — monastery feigned repentance (LOCKED — CO-26 rev2 / 2026-09-24)|Endgame Locks § Almost-sister beat — monastery feigned repentance]] (LOCKED — CO-26 rev2 / 2026-09-24). Full sequence: [[Narcissah]] · [[05-49 The Public Square]] · [[05-44 Pre-bat — Constantine]] · [[05-46 Pre-bat — Narcissah]].
 
 ## Holy Light ordeal / Apotheosis (A10–A11 pointers — locked 2026-09-15)
+
+*Book placement (locked — 2026-09-24; CO-28): **[[Book VII]]**.*
 
 ### Almost-sister beat — monastery feigned repentance (LOCKED — CO-26 rev2 / 2026-09-24)
 
@@ -167,6 +202,8 @@ Lincoln (verbatim):
 
 ## Faustina fuel (locked — 2026-09-11)
 
+*Book placement (locked — 2026-09-24; CO-28): **[[Book VII]]**.*
+
 Imperial custody. Unnamed cell. The sentence is abandonment: no food, no water, deliberately forgotten. Everyone thinks rotting skeleton because they know she was locked in years ago with nothing.
 
 **Sentence intent (locked — 2026-09-24; CO-27):** [[Felix Aurelian|Felix]] and [[Constantine Aurelian|Constantine]] **chose** Faustina's sentence expecting her to **die within a couple of weeks at most**, not survive years of solitary confinement. The endgame reveal that she was alive the whole time is a **gut-punch for both** of them.
@@ -177,10 +214,14 @@ Detail: [[Faustina Aurelian]].
 
 ## Invasion discovery — the ISR review (locked — 2026-09-19)
 
+*Book placement (locked — 2026-09-24; CO-28): **[[Book V]]**.*
+
 - The heroes don't grasp the invasion's scale until **orbital ISR review** reveals a **"parade" from months earlier was the actual mobilization**.
 - When the army marches ashore and **sacrifices villagers on palace-chariots**, ISR review reveals the red **"sheets" on festival pyramids were never fabric — literal rivers of blood** — the visual payoff of the already-locked "real, power-producing blood sacrifice" culture ([[Lizardmen]]), not new lore. Nothing here is new lore about the lizardmen; it is the colonists finally *reading* what was always true.
 
 ## Nuclear reveal — the arsenal (locked — 2026-09-19)
+
+*Book placement (locked — 2026-09-24; CO-28): built in **[[Book IV]]**, used at the start of **[[Book V]]**.*
 
 **The dramatized line — Admiral Brandt:**
 
@@ -191,11 +232,11 @@ This is the dramatization of the vault's biggest planted secret: the colonists' 
 **Full hardware and origin (locked — 2026-09-19):**
 - **MRBMs, MIRV-style, 4 × 30 kt warheads each** (Trident-scale). **RVs are unguided/clustered rather than independently targeted** — realistic scoping for a young industrial base.
 - **Guidance by ground-based radio** — no EW-capable enemies exist to jam it (the same simplification logic as the RV clustering), and it keeps the colonists' guided-weapon systems on **one unified radio/guidance backbone** with the drone zeppelins and Sea Horns (see [[Book II]] § Naval lead-in).
-- **Built by [[Sasha Veld]] after the elf-mass-rape revelation (Book 3 — the campaign on [[05-35 Elves and the Long Hunt]]).** She is friends with [[Willow]]; the horror of what was done ([[Kyouka]]'s elf campaign — mass-rape as warfare, the intervention line) gave her a **personal motive** to build something able to finally permanently kill Kyouka (established near-unkillable: survived decapitation, castration, repeated grievous wounds).
+- **Built by [[Sasha Veld]] after the elf-mass-rape revelation (~~Book 3~~ *superseded — CO-28:* **Book IV** (derived — CO-28) — the campaign on [[05-35 Elves and the Long Hunt]]; first used at the start of **Book V**).** She is friends with [[Willow]]; the horror of what was done ([[Kyouka]]'s elf campaign — mass-rape as warfare, the intervention line) gave her a **personal motive** to build something able to finally permanently kill Kyouka (established near-unkillable: survived decapitation, castration, repeated grievous wounds).
 - She asked [[Admiral Elias Brandt|Brandt]] for warheads specifically **to end Kyouka on the next clean 15–20 minute position fix**. Brandt demanded a real **authorization chain and PAL systems** — which Sasha had already built in.
 - **Silos are aboveground, sited around the continent** for shorter response time.
 - **This exact system — built for a personal vendetta — is what's used against the lizardman parade before it can disperse.**
-- **Kyouka's psychological beat (lands later, once she fully understands the weapon's scale — see [[05-36 Kyouka's Fake Death]]):** learning this system existed specifically to end her, and was never used even at her full power, retroactively reframes every past survival as **her enemies' restraint rather than her own invincibility**. This lands AFTER her seppuku-era wandering (she doesn't immediately grasp the weapons' actual scale even once literate — the fuller horror comes later, on top of the "built for me" reframe).
+- **Kyouka's psychological beat (lands later, once she fully understands the weapon's scale — see [[05-81 Kyouka — Wandering, Surrender, Seppuku]] — split from [[05-36 Kyouka's Fake Death]], CO-28):** learning this system existed specifically to end her, and was never used even at her full power, retroactively reframes every past survival as **her enemies' restraint rather than her own invincibility**. This lands AFTER her seppuku-era wandering (she doesn't immediately grasp the weapons' actual scale even once literate — the fuller horror comes later, on top of the "built for me" reframe).
 
 ## Open
 - ~~Snow-elf princess name.~~ **Locked — 2026-09-19: Isolde.**

@@ -305,6 +305,7 @@ Consequences (PROPOSED unless noted):
 ## 7. Lucius and the spymaster — new backstory (LOCKED 2026-09-16)
 
 - **The border war.** The spymaster sent Lucius to a pointless border war hoping he would die. Lucius came back the conquering general.
+  - *Note (derived — CO-28):* "the spymaster" here is [[Naevius]]. The previous spymaster favoured the Aurelians, so this war falls **after [[Dominicus Aurelian|Dominicus]]'s death, under Naevius**. See [[Naevius#Rise (locked — 2026-09-24; CO-28)|Naevius § Rise]].
 - **The spymaster's doctrine.** He despises open military strength as weak next to a knife in the dark.
   - **Payoff:** the colonists flatten the mercenary legions he sends. Sasha's rocket artillery breaks them in the field. VTOL gunships rout them on the march, wrecking their baggage trains with napalm rockets and strafing runs.
 - **Years of patient opposition.** Lucius has been eroding the spymaster's support for years, with slow but steady progress.
@@ -1011,7 +1012,7 @@ Lincoln confirmed "the other suppositions." Recorded as confirmed:
 
 - Broken link `01-07 First Astrassil` (file is 01-09) in [[Scene Index]] and [[Lucius Aurelian]].
 - Link display text "01-17 Book I Closer" on [[Constantine Aurelian]] and [[Felix Aurelian]] (file is 01-21).
-- `[[Dominicus Aurelian]]` is linked widely but has no codex file.
+- `[[Dominicus Aurelian]]` is linked widely but has no codex file. *(Resolved — CO-28: [[Dominicus Aurelian]] created 2026-09-24.)*
 - [[Plot Outline]] redirect lists "Felix abdication" under Book II; it is Book I.
 - [[Lucius Aurelian]] § Origin says the throne passed to "his elder brother (Constantine's father)," skipping Dominicus's month.
 - All SceneNotes files are empty (0 bytes).

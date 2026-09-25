@@ -18,11 +18,11 @@ flaws: Complicity by docility. Learned the lesson the spymaster taught with Domi
 fears: 'Fear is not secondhand: Dominicus was crowned emperor for about a month before an "unfortunate accident." Felix inherited knowing exactly what the crown had just done.'
 misbelief: 'Was forced under threat of death to personally berate Constantine as a failure — a lie he never believed. From outside: "fond, distant"; from inside: watching himself do to his son exactly what he knew was false.'
 formativeMemories: Forced berating of Constantine (age 11–12) after the boy replicated Lucius's lightning-bolt spell the night of his birthday party, for his friend Laelius (CO-27); under Court Spymaster threat Felix bans him from magic (reward afterward was Kyouka). Dominicus's murder as demonstration that resisting the court is fatal.
-startingPoint: Emperor in name only; courtiers raised him to be pleasant and irrelevant after Dominicus died resisting them.
+startingPoint: Emperor in name only; courtiers raised him to be pleasant and irrelevant after Dominicus was killed in Naevius's coup, just as the old spymaster was considering letting him rule (CO-28; supersedes "died resisting them").
 goal: Become, by degrees, the father he was forced to fail.
 expectedChange: "Abdication is first real courage (still closer to withdrawal). Book II: raising the nameless girl with Ruth is actual fatherhood rehearsal. Endgame post-declaration moment remains; Holy Light reach beat superseded 2026-09-15 (A10) — replacement OPEN. Marries Ruth after the court is broken."
 created: 2026-09-12
-modified: 2026-09-16
+modified: 2026-09-24
 tags:
   - sailors-of-the-stars/Book/I
   - sailors-of-the-stars/Book/II
@@ -39,7 +39,7 @@ tags:
 **Status:** Living. Cowardly, not stupid. Redemptive abdication is his one great act. A second act follows: raising a daughter he did not know he had.
 
 ## Overview
-Felix is emperor in name only. Courtiers raised him to be pleasant and irrelevant after [[Dominicus Aurelian]] died trying to resist them.
+Felix is emperor in name only. Courtiers raised him to be pleasant and irrelevant after [[Dominicus Aurelian]] ~~died trying to resist them~~ *superseded — CO-28:* was **killed in Naevius's coup, just as the old spymaster was considering letting him rule** (locked — 2026-09-24; CO-28; see [[Naevius#Rise (locked — 2026-09-24; CO-28)|Naevius § Rise]]).
 
 ### Succession
 

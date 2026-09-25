@@ -2,14 +2,18 @@
 type: note
 title: The Educated Slave — Viewpoint Character
 created: 2026-09-12
-modified: 2026-09-12
+modified: 2026-09-24
 tags:
   - sailors-of-the-stars/Arc/Lizardman_Invasion
+  - sailors-of-the-stars/Canon/Locked
   - sailors-of-the-stars/Canon/Open
   - sailors-of-the-stars/Flow/Fleeting
 ---
 
 # The Educated Slave — Viewpoint Character (DRAFT IDEA)
+
+> [!IMPORTANT] Name locked — Restituta; see [[Restituta]]
+> *(locked — 2026-09-24; CO-28)* Locked facts live on [[Restituta]]: adoptive mother [[Galla]]; exposed firstborn of [[Dominicus Aurelian]]; Book IV side story in [[IIreduss|II'red'uss]]'s household; extracted with [[Marcus Aurelian|Marcus the chair]] in Book VI. Everything below that is not marked locked stays **banked, not locked**.
 
 This is a planned character page, not yet locked. The concept: a girl from the first generation of children educated under the colonists' public education initiative. She learns Morse, basic science, reading, mathematics, and the colonists' values. Her capture and sale to lizardmen slave traders is meant to be a gut-wrenching tragedy for the reader.
 
@@ -26,11 +30,11 @@ She eventually becomes part of [[Marcus Aurelian]]'s resistance network (see [[M
 - She is the human bridge between the colonists' education and Marcus's resistance.
 
 ## Open questions (before locking)
-- Age at capture? (Probably young adolescent, old enough to have absorbed significant education but young enough that the loss feels most cruel.)
-- Name? (Still open — needs to feel real, not symbolic.)
+- Age at capture? ~~(Probably young adolescent, old enough to have absorbed significant education but young enough that the loss feels most cruel.)~~ *superseded — CO-28: her age is now derived as older than [[Constantine Aurelian|Constantine]] — at least 17–18 in Book I (derived — CO-28). See [[Restituta]].*
+- ~~Name? (Still open — needs to feel real, not symbolic.)~~ *superseded — CO-28: name locked — **[[Restituta]]** (locked — 2026-09-24; CO-28).*
 - Does she survive the invasion arc, or is her survival tied to Marcus's network and the eventual Holy Light / plague resolution?
 - How does she react to Marcus's rocking-chair state? 
-- potentially an orphan who was raised in an Imperial Nursery orphanage, and is a secret member of the imperial line: she was an "exposed" imperial daughter that was secretly transferred to the orphanage.  explains her brilliance and intelligence.
+- ~~potentially an orphan who was raised in an Imperial Nursery orphanage, and is a secret member of the imperial line: she was an "exposed" imperial daughter that was secretly transferred to the orphanage.  explains her brilliance and intelligence.~~ *superseded — CO-28: now locked — she is the **exposed firstborn child of [[Dominicus Aurelian]]**, rescued into an Imperial Nursemaid orphanage, later adopted by [[Galla]] (locked — 2026-09-24; CO-28). See [[Restituta]].*
 
 ## Pirate-queen origin connection (locked — 2026-09-19)
 
@@ -50,11 +54,11 @@ She eventually becomes part of [[Marcus Aurelian]]'s resistance network (see [[M
 
 ## Development session — banked research (2026-09-18; NOT locked canon)
 
-*Developed at length this session; deliberately not condensed. Research notes only — do not write into `Codex/Characters/` as a locked sheet until further direction. Name and age at capture remain OPEN — do not invent.*
+*Developed at length this session; deliberately not condensed. Research notes only — do not write into `Codex/Characters/` as a locked sheet until further direction. ~~Name and age at capture remain OPEN — do not invent.~~ *superseded — CO-28: name locked ([[Restituta]]); age derived (older than Constantine). Only the locked facts went into [[Restituta]]; the rest of this section stays banked.**
 
-**Working subject:** the unnamed Educated Slave viewpoint character (the girl from the draft-idea above).
+**Working subject:** the ~~unnamed~~ Educated Slave viewpoint character (the girl from the draft-idea above) — now named [[Restituta]] (CO-28).
 
-**Origin.** She is the daughter of Helen's unnamed ch. 26 patient ("Helen, the Local Doctor") — the same villager already locked as one of the replacement killer's victims in ch. 41 ("Helen's Optimism Cracks"). After her parent's death, Helen takes her in. This gives the optimism-crack scene a forward consequence it currently lacks on its own.
+**Origin.** ~~She is the daughter of Helen's unnamed ch. 26 patient~~ *superseded — CO-28:* She is the **adopted daughter of [[Galla]]**, Helen's ch. 26 patient ("Helen, the Local Doctor") — the same villager already locked as one of the replacement killer's victims in ch. 41 ("Helen's Optimism Cracks"). After her parent's death, Helen takes her in. This gives the optimism-crack scene a forward consequence it currently lacks on its own.
 
 **Medical training.** She eagerly learns to be a nurse under [[Helen Reed]], and later a doctor and surgeon.
 
@@ -70,12 +74,12 @@ She eventually becomes part of [[Marcus Aurelian]]'s resistance network (see [[M
 
 **She founds an order** of traveling healers — a vaguely Doctors Without Borders-style order that helps common people in remote areas, and that she personally teaches.
 
-**Capture.** She is eventually captured and sold into the lizardmen's slave trade — no raid required; this runs through the already-locked mechanism that II'red'uss's people buy slaves legally through imperial ports. A healer traveling alone between remote, thinly-patrolled villages — specifically because that's where the gap in outreach is — is a plausible, tragic target through the ordinary market. The same quality that makes her valuable to the mission is what exposes her.
+**Capture.** ~~She is eventually captured and sold into the lizardmen's slave trade — no raid required; this runs through the already-locked mechanism that II'red'uss's people buy slaves legally through imperial ports. A healer traveling alone between remote, thinly-patrolled villages — specifically because that's where the gap in outreach is — is a plausible, tragic target through the ordinary market. The same quality that makes her valuable to the mission is what exposes her.~~ *superseded — CO-28: the capture route is [[Thalestris]]'s sale (locked 2026-09-19) — see § Pirate-queen origin connection above and [[Restituta]].*
 
 **Presumed dead; near-canonization.** After her disappearance, she becomes a martyr in the early-Christian sense. Her followers and her order nearly declare her a saint. The colonists explain the doctrine of idolatry (already locked as a Techno-Puritan tract topic — "why monotheisms prohibit idolatry"), which stops formal sainthood, though she is still honored as a martyr for future generations and held up as the moral example of what a true martyr looks like. This ties directly to Techno-Puritanism's central good-is-defined-as-expanding-the-potentiality-of-man doctrine (§2.3 of [[Techno-Puritanism]]) — she embodies it without ever having been catechized in it, in the mold of early Christian martyrs who worked themselves to death nursing plague victims abandoned by their own families.
 
-**Recovery.** She is recovered alive alongside Marcus "the chair" ([[Marcus Aurelian]]), in the same raid, to cheers of adulation at home — returning after being presumed dead for years. This lines up with the existing lock that Marcus is recovered in the climactic raid on II'red'uss ("the hunters walking in with the chair"), and with her already-drafted role feeding Marcus's resistance network from inside.
+**Recovery.** *(Locked part — CO-28: she and Marcus the chair are extracted in **[[Book VI]]** by [[Richter]]'s raid.)* She is recovered alive alongside Marcus "the chair" ([[Marcus Aurelian]]), in the same raid, to cheers of adulation at home — returning after being presumed dead for years. This lines up with the existing lock that Marcus is recovered in the climactic raid on II'red'uss ("the hunters walking in with the chair"), and with her already-drafted role feeding Marcus's resistance network from inside.
 
 **Open dramatic question, not resolved, worth preserving:** her order and followers will have spent years building a martyr cult around her before she's recovered alive — whether that veneration curdles into something she has to push back against, or whether it validates the church's earlier doctrinal correction in hindsight, is undecided.
 
-**Still open per the existing draft file:** her name, her age at capture. Do not invent either.
+**Still open per the existing draft file:** ~~her name, her age at capture. Do not invent either.~~ *superseded — CO-28: name locked ([[Restituta]]); age derived (older than Constantine; at least 17–18 in Book I).*

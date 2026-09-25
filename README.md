@@ -5,7 +5,7 @@ aliases:
   - README
   - Vault README
 created: 2026-09-12
-modified: 2026-09-15
+modified: 2026-09-24
 tags:
   - sailors-of-the-stars/Book/Endgame
   - sailors-of-the-stars/Book/I
@@ -50,8 +50,9 @@ StoryLine/Sailors of the Stars/
 Rename a folder and the matching Storyline view goes blank. Full reasoning:
 [[Vault Structure]].
 
-**Acts are books.** Act 1 = Book I, Act 2 = Book II, Acts 3–4 = Books 3–4,
-Act 5 = Endgame. `sequence` is continuous across the whole project, not
+**Acts are books.** ~~Act 1 = Book I, Act 2 = Book II, Acts 3–4 = Books 3–4,
+Act 5 = Endgame.~~ *superseded — CO-28 (2026-09-24):* seven books, **Act N = Book N**
+(Acts 1–7 = Books I–VII); Act 5 no longer means "endgame". `sequence` is continuous across the whole project, not
 restarted per act.
 
 ---

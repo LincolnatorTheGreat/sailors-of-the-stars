@@ -1,7 +1,7 @@
 ---
 type: scene
 title: Pre-bat — II'red'uss
-sequence: 88
+sequence: 83
 act: 5
 chapter: 5
 status: idea

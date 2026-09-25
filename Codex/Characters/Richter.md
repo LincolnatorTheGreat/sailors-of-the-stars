@@ -8,7 +8,7 @@ aliases:
   - the VTOL
   - undead Richter
 created: 2026-09-12
-modified: 2026-09-16
+modified: 2026-09-24
 tags:
   - sailors-of-the-stars/AI/Agent
   - sailors-of-the-stars/AI/VTOL
@@ -64,9 +64,22 @@ Moved to scene → [[05-32 Living Richter]]
 
 Moved to scene → [[05-33 Third Living Body — Spaceplane]]
 
+## Raid model (locked — 2026-09-24; CO-28)
+
+**Richter is an XCOM spaceplane doing special-forces operations** in [[Book VI]]. This is the template for the raid that extracts **[[Marcus Aurelian|Marcus the chair]] and [[Restituta]]** (Book VI):
+
+1. **Suborbital** on long hops.
+2. After reentry, flies like a **hypersonic glide vehicle** on final approach: low and terrain-hugging at hypersonic speed.
+3. Then turns his body **broadside to the direction of travel as a massive airbrake**, decelerating until the special-forces team in **power armour** can **eject from the roof and land on jetpacks**.
+4. Richter then **lands at the LZ to wait for extraction**. This matches his locked LZ-only self-defence armament.
+
+[[Jack Harlan]] leads the special-forces team per his existing lock. Blocking pointer: [[Third Living Body — Spaceplane - Notes]].
+
 ## Undead Richter (locked — 2026-09-11)
 
 Moved to scene → [[05-34 Undead Richter]]
+
+**Placement (locked — 2026-09-24; CO-28):** **early in [[Book IV]]** [[Narcissah]] takes Richter (the head) from the wreck and brings it back to [[IIreduss|II'red'uss]] **on the same ship as the slave traders [[Thalestris]] sold [[Restituta]] to**.
 
 ## Bat crossing (locked — 2026-09-11)
 

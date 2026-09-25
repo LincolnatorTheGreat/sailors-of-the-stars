@@ -19,7 +19,7 @@ startingPoint: Current Empress; witch; occasional lover of Kyouka after marriage
 goal: Life-extension from a sacrificed child (the nameless girl); drain Felix and take his graft; complete the installation as immortal god-empress of the Capital State (drain Felix, take his graft, become the succubus) — her coven is already founded (locked 2026-09-18). Bait the court into treating Constantine as treason via planted Scripture.
 expectedChange: Fails. Dies as fuel (square).
 created: 2026-09-12
-modified: 2026-09-22
+modified: 2026-09-24
 tags:
   - sailors-of-the-stars/Book/Endgame
   - sailors-of-the-stars/Book/I
@@ -43,6 +43,7 @@ tags:
 
 - **Birth state (locked — 2026-09-16):** **[[Occidens]]**.
 - **Peace-treaty bride (locked — 2026-09-16):** her marriage to [[Felix Aurelian]] was part of the peace after [[Lucius Aurelian|Lucius]]'s border war with Occidens.
+  - **Path to empress (pointer — locked 2026-09-24; CO-28):** her path to empress was cleared by [[Tullia]]'s part in [[Dominicus Aurelian|Dominicus]]'s death — **Dominicus's death was partly arranged by Tullia, so that Faustina could become empress.** See [[Tullia]] · [[Naevius#Rise (locked — 2026-09-24; CO-28)|Naevius § Rise]].
   - *Timeline consequences (not locked):* the war ended at least ~17 years before Book I opens (Constantine is 16–17); Lucius's slave control groups have run for well over a decade; the spymaster's scheme to get Lucius killed produced both a conquering general and an Occidens-born witch inside the palace.
 - **Coastal raids (locked — 2026-09-16):** she is **colluding with [[Tullia]]** to **destabilise [[Aurelia]] with coastal slave raids**. Connects to [[Book II]] § Naval lead-in.
 

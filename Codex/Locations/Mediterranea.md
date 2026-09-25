@@ -2,7 +2,7 @@
 type: location
 name: Mediterranea
 created: 2026-09-22
-modified: 2026-09-22
+modified: 2026-09-24
 tags:
   - sailors-of-the-stars/Canon/Locked
   - sailors-of-the-stars/Location/Mediterranea
@@ -38,6 +38,10 @@ tags:
 
 - Mountain Kingdom friction / "sabotage" scapegoating ([[Successor States]]; [[The Mountain Kingdom]]).
 - Pass fortress [[Jericho]] and first meaningful Mountain Kingdom contact remain on the Mountain Kingdom / [[TODO]] track — not invented here.
+
+## Tullia's fall — Book IV (locked — 2026-09-24; CO-28)
+
+**[[Tullia]]'s agents and witches in the other nations' courts are exposed and removed one by one** until she has no allies left. **Her fall is the fall of [[Mediterranea]] as resistance.** By the end of [[Book IV]] every other successor state is **allied, tributary or a protectorate** — the Commonwealth model: the other successor states regard [[Constantine Aurelian|Constantine]] as their monarch the way the British Commonwealth regards the King. See [[Book IV]].
 
 ## Open
 

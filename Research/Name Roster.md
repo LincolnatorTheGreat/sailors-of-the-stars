@@ -55,7 +55,9 @@ Open personal names are **not** listed here. See [[Appendix A]] and [[TODO]].
 | Tutor one (the failed Euclid-door tutor) | Heliodorus (locked — 2026-09-19) | [[Heliodorus]] · [[Constantine Aurelian]] § Court Politics & Childhood |
 | Tutor two (the replacement / secondary-sources tutor) | Quintus (locked — 2026-09-19) | [[Quintus]] · [[Constantine Aurelian]] § Court Politics & Childhood |
 | Sword of Christ | Gideon (locked — 2026-09-19) | [[Gideon]] |
-| Snow-elf princess | Isolde (locked — 2026-09-19) | [[Isolde]] · [[05-39 The Snow-Elf Princess]] |
+| Snow-elf princess | Isolde (locked — 2026-09-19) | [[Isolde]] · [[05-39 The Snow-Elf Princess]] · [[04-79 The Snow-Elf Princess — Origin]] |
+| The Educated Slave | Restituta (locked — 2026-09-24; CO-28) | [[Restituta]] · [[The Educated Slave — Viewpoint Character]] |
+| Ch. 26 villager/patient POV; Restituta's adoptive mother | Galla (locked — 2026-09-24; CO-28) | [[Galla]] · [[01-26 Helen, the Local Doctor]] |
 | Glacier knight | Ansgar (locked — 2026-09-19) | [[Ansgar]] · [[05-40 The Glacier Knight]] |
 | Narcissah first-sculpture witness | Ionas (locked — 2026-09-19) | [[Ionas]] · [[Narcissah]] |
 | Satyr conversational name | Maia (locked — 2026-09-19) | [[Maia]] · [[The Satyr]] |

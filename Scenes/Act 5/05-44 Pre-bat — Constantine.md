@@ -1,7 +1,7 @@
 ---
 type: scene
 title: Pre-bat — Constantine
-sequence: 87
+sequence: 82
 act: 5
 chapter: 5
 status: idea

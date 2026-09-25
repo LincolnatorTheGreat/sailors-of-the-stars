@@ -8,7 +8,7 @@ aliases:
   - the rocking chair
   - the philosopher-chair
 created: 2026-09-12
-modified: 2026-09-15
+modified: 2026-09-24
 tags:
   - sailors-of-the-stars/Book/Endgame
   - sailors-of-the-stars/Canon/Locked
@@ -92,7 +92,7 @@ Marcus does **not** know that II'red'uss knows the extent of the network Marcus 
 - II'red'uss placed a tracking enchantment on Marcus so the chair would know and dread its master’s return for evening conversation. Marcus subverted it: instead of dreading, he used it to signal household slave collaborators, letting them know when the master was returning. Over centuries he built a network of escaped slaves living in hidden caves, arranged covert sabotage of II'red'uss's household defenses against assassination and intrusion, and eventually made contact with the colonists by flashing Morse code at an overflying aircraft with a signaling mirror. The signal was received. A slave captured and taught by the colonists' early public education program — who learned Morse, basic science, and more — had ended up as one of II'red'uss's household slaves and was folded into Marcus's resistance network. He is the reason the colonists eventually learn about Marcus and his ability to track II'red'uss. The enchantment that was meant to bind Marcus to his tormentor becomes the mechanism of his resistance — and ultimately of the lich's defeat. The lich permitted the nest. He did not permit the ending.
 - **The network is not confined to one household (locked — 2026-09-13).** II'red'uss himself publishes the extent of it in [[The Grandeur of Villainy]] — his network of escaped human slaves has spread and hidden in secretly excavated caves under most lizardman strongholds and palaces across the empire, not just his own. He reveals this specifically to deter the colonists' strategic bombing campaign against the lizardman empire itself: any bombing run risks a cave-in that crushes a resistance cell, killing the colonists' own allies by their own hand, unknowingly. See [[IIreduss#The published hostage, not vanity|II'red'uss § The published hostage]], not vanity. This turns "don't kill my hostage" into "every bomb you drop on us might kill your own people instead," and makes the colonists' eventual extraction of Marcus an operation with empire-wide stakes riding on it, not just one life.
 
-This enchantment becomes the lich's downfall in the plague arc: a special-forces team recovers the chair and uses Marcus to track II'red'uss.
+This enchantment becomes the lich's downfall in the plague arc: a special-forces team recovers the chair and uses Marcus to track II'red'uss. *(Book placement — locked 2026-09-24; CO-28: the chair raid that recovers Marcus — together with [[Restituta]] — is **[[Book VI]]**, by [[Richter]]'s raid ([[Richter#Raid model (locked — 2026-09-24; CO-28)|Richter § Raid model]]); [[Jack Harlan]] leads the special-forces team per his existing lock. The water-tower hunt is Act 7 / [[Book VII]].)*
 
 ## Death scene (locked — 2026-09-09 / 2026-09-10)
 

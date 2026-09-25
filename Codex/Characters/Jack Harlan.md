@@ -25,7 +25,7 @@ startingPoint: Harsh protector doctrine — believes the best way to keep people
 goal: Keep the people he is charged to protect and train alive.
 expectedChange: Warming to Constantine; romance with Kurenai; the lie under the fury and the admission that restores the magic; word given, word broken at the hatch.
 created: 2026-09-12
-modified: 2026-09-16
+modified: 2026-09-24
 tags:
   - sailors-of-the-stars/Book/Endgame
   - sailors-of-the-stars/Book/I
@@ -76,6 +76,7 @@ Jack Harlan is the primary security officer and field trauma medic for the away 
 - **The wreck (locked — 2026-09-09):** Well after the Empress arc. He is in [[Taillights]]. He arrives only in time to put tourniquets on [[Tetsuyama Kurenai]]. Afterward he does not want her in battle again. He must accept she is an oni samurai. She must learn to put family before the oath if they are ever to marry.
 - **Book I — yield brief (locked — 2026-09-10; all three classes — 2026-09-16):** After Bravo, that night, Jack describes practical effects including the **minimum modified warhead** and gives **ground effects for all three** device classes (~1 kt modified, 30 kt, 5–10 Mt). “Quarter-mile inside the fireball” comes with the thermonuclear charges. **Supersedes** "small end only; Lucius or Marcus scales up." See [[Book I Contact#The drive stays hidden from the reader (locked — 2026-09-16)|Book I Contact § The drive stays hidden]].
 - **Endgame — the chair hunt (locked — 2026-09-10 / staging 2026-09-11):** He leads the special-forces team that carries [[Marcus Aurelian]] in to [[IIreduss|II'red'uss]] at the **water-tower hatch**, not a storm drain. Regional tracking only; Helen's trap is what pins the lich long enough. After a beat of genuine horror they shoot him on the infected hatch and damn the last-words bargain. Afterward: containment and disinfection. Full lines: [[IIreduss|II'red'uss]]. [[Richter]] is still the extract bird (suborbital SF body by then).
+- **The chair raid (locked — 2026-09-24; CO-28):** the raid that extracts [[Marcus Aurelian|Marcus the chair]] and [[Restituta]] is **[[Book VI]]**; Jack leads the special-forces team per the lock above, delivered by Richter's raid model (power armour, roof ejection, jetpacks — [[Richter#Raid model (locked — 2026-09-24; CO-28)|Richter § Raid model]]).
 
 
 ## Book I — soldier training (locked — 2026-09-16)

@@ -3,9 +3,10 @@ name: Glyke
 type: character
 title: Glyke
 created: 2026-09-19
-modified: 2026-09-19
+modified: 2026-09-24
 tags:
   - sailors-of-the-stars/Book/II
+  - sailors-of-the-stars/Book/IV
   - sailors-of-the-stars/Canon/Locked
   - sailors-of-the-stars/Faction/Amazons
   - sailors-of-the-stars/Race/Lamia
@@ -52,6 +53,12 @@ tags:
 ## The coil vs the sub lock (locked — 2026-09-19)
 
 - Flying-cavalry rescue cadence is unchanged; she is why a boarding can hold Saxton until extraction — **except** the submarine (the tracker-through-water lock stands; [[Thalestris]] § The final capture of Saxton).
+
+## The kidnapping — end of Book IV (locked — 2026-09-24; CO-28)
+
+- **End of [[Book IV]]:** Glyke **teleport-kidnaps** [[Saxton Hale|Saxton]] into [[Thalestris]]'s submarine. This is the book's loose thread. The existing lock still applies: his tracker can't broadcast through the ocean surface, so no rescue is possible.
+- Earlier Thalestris–Saxton cat-and-mouse in Book IV consists of boarding captures ending in rescues, per this page's lock ("except the submarine").
+- [[Book V]] opens with the organ room, the lunch, the romantic seafloor cruise and the sighting of the undead army ([[Thalestris#The final capture of Saxton — where she lets him go (locked — 2026-09-19)|Thalestris § The final capture]]).
 
 ## Related
 

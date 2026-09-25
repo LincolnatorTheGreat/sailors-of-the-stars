@@ -22,7 +22,7 @@ accomplishments: Co-author of The Grandeur of Villainy; first herald to succeed 
 secrets: Knows about the resistance caves under his estate and lets them grow. Wrote Marcus's tracking enchantment into the book as a calculated human-shield bet.
 startingPoint: Jumped down the Basilisk's throat whole and never looked back — fully cognizant, unrepentant.
 created: 2026-09-12
-modified: 2026-09-22
+modified: 2026-09-24
 tags:
   - sailors-of-the-stars/Book/Endgame
   - sailors-of-the-stars/Canon/Locked
@@ -148,6 +148,8 @@ Do not have him “secretly rooting” for Marcus. He is keeping a garden of oth
 ## Disaster projection as trap craft (locked — 2026-09-15)
 
 Master of long-distance disaster projection via pyramid-ritual storms/earthquakes.
+
+**His pyramid (locked — 2026-09-24; CO-28):** II'red'uss has **one of the smallest, least impressive pyramids**, to humiliate his enemies more thoroughly when he beats them in exchanges of projected disasters. **Targeting the larger pyramids spares his until last.** See [[Lizardmen#Strategic bombing — prerequisites, pyramids, phasing (locked — 2026-09-24; CO-28)|Lizardmen § Strategic bombing]].
 
 **Why this craft.** Ordinary lizardmen don't care about spouses like humans; torturing a lizardman's wife isn't important. Therefore he connects disaster rituals to saw-trap choices: the victim chooses which part of the fief **and** which part of the clan house is destroyed.
 

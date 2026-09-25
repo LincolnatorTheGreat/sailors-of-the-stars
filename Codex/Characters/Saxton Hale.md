@@ -14,7 +14,7 @@ quirks: Has no idea what to do with female attention (running gag shared with Ma
 strengths: Astartes-level biomods (safe bear-wrestling strength); beats Sasha barehanded; better than her at throwing knives and axes; extremely good with a blowgun; veterinarian and animal husbandry; ornithologist; quantum physicist; experienced foiling seaman.
 flaws: ""
 created: 2026-09-16
-modified: 2026-09-22
+modified: 2026-09-24
 tags:
   - sailors-of-the-stars/Book/Endgame
   - sailors-of-the-stars/Book/II
@@ -259,6 +259,7 @@ See [[Thalestris]]. She becomes a **recurring villain** for him. **Motor for his
 - **Rescue cadence:** she can never hold him long before flying cavalry (usually including [[Hayate]], who despises her) rescues him; she finds the girlfriend adorable and roots for the couple — the generous detail that earns her fan-favorite status.
 - **Three pursuers, three distinct tones (locked — 2026-09-19):** horror-tinged comedy ([[Kyouka]]), earnest romance ([[Hayate]]), swashbuckling mutual-respect adventure-pastiche (the pirate queen).
 - **One line (2026-09-19):** the pirate queen's [[Glyke]] is the coil answer to his Astartes strength + Australium pan — once coiled, the pan cannot drop her before the coil finishes.
+- **The kidnapping and the final capture (locked — 2026-09-24; CO-28):** **end of [[Book IV]]:** [[Glyke]] **teleport-kidnaps** Saxton into Thalestris's submarine — the book's loose thread; his tracker can't broadcast through the ocean surface, so no rescue is possible. **[[Book V]] opens** with the organ room (the **first time** he is brought bound there), the lunch, the romantic seafloor cruise, and the sighting of the undead army. Earlier Book IV cat-and-mouse = boarding captures ending in rescues (Glyke's "except the submarine"). **Book IV ends on Glyke's kidnapping of Saxton. The army is seen only through Restituta in II'red'uss's household; the sighting from the seafloor cruise opens Book V.** See [[Thalestris#The final capture of Saxton — where she lets him go (locked — 2026-09-19)|Thalestris § The final capture]].
 
 ## The serial liberator (locked — 2026-09-18)
 
@@ -275,6 +276,8 @@ Names a pattern already built three times this session without being stated as a
   - **[[Hayate]] joins later (locked — 2026-09-20):** fits her established ninja stealth/maneuverability precisely. She uses **her Australium butterfly knife** — the same knife from Saxton's declaration-of-feelings gift ([[Saxton Hale#Relationships|§ Relationships]]) — for stealth kills on wyvern-knight guards, giving the knife dual significance as romantic symbol and signature weapon. She also **booby-traps order-head offices** with a chair-triggered combination of stink bombs and barbed wire — non-lethal, humiliating, reserved specifically for **named leadership** — a deliberate tonal split from the lethal stealth-combat used against rank-and-file guards (the same comedic/serious balance maintained elsewhere in the arc, e.g. Kyouka's comic-pursuit thread beside her horror material).
 
 ### The Air Marshal duel — full mechanics (locked — 2026-09-19)
+
+*Book placement (locked — 2026-09-24; CO-28): **late in [[Book III]]'s air war.***
 
 Extends the already-established duel ([[Orithyia]]; colonial handle Air Marshal; [[Book II]] § Manned fixed-wing aircraft and the wyvern-order air war) and its wind-magic-boosted mount speed:
 
@@ -304,7 +307,8 @@ For the already-locked, compressed [[01-49 Saxton's Trap]] scene: the killer cat
 - **Independent air transport:** Cloudrunner provides quiet, logistically independent air transport within the lizardman continent — no fuel supply chain needed in hostile territory.
 - **[[Hayate]] joins every mission** "to keep that hussy off of him" — motivated by her established jealousy plus her ninja combat training. The pirate queen's heart-to-heart with her (including the godmother offer, and her recognition of the Tamamo/Brandt parallel) is on [[Thalestris]] § Post-invasion.
 - **The serial liberator, fourth instance:** his animal-liberation crusade extends to the lizardmen's already-locked **sun-beasts** (golden-scaled chariot-draft animals) and slaves, extracted via the pirate queen's submarine. (Instances: escaped slaves via the zeppelin network; muzzled wyverns from the orders; Amazon breeding-captives; now lizardman sun-beasts and slaves.)
-- **Ongoing resistance contact (locked — 2026-09-19):** he and [[Hayate]] become the prime **ONGOING** operational contact with the lizardman resistance — distinct from the banked [[The Educated Slave — Viewpoint Character|Educated Slave]] material, which is the **origin spark** of contact, not the ongoing liaison.
+- **Strategic-bombing prerequisite (locked — 2026-09-24; CO-28):** Saxton and [[Hayate]]'s wyvern adventures on the lizardman continent earn enough trust from the resistance to let them **build a teleport circle in the resistance's underground base beneath the lizardman capital**. This is a prerequisite for the **full** strategic bombing campaign. See [[Lizardmen#Strategic bombing — prerequisites, pyramids, phasing (locked — 2026-09-24; CO-28)|Lizardmen § Strategic bombing]].
+- **Ongoing resistance contact (locked — 2026-09-19):** he and [[Hayate]] become the prime **ONGOING** operational contact with the lizardman resistance — distinct from the banked [[The Educated Slave — Viewpoint Character|Educated Slave]] material (now named [[Restituta]] — CO-28), which is the **origin spark** of contact, not the ongoing liaison.
 
 ## Open
 

@@ -3,8 +3,12 @@ type: codex
 codexCategory: factions
 title: Lizardmen
 created: 2026-09-12
-modified: 2026-09-22
+modified: 2026-09-24
 tags:
+  - sailors-of-the-stars/Book/IV
+  - sailors-of-the-stars/Book/V
+  - sailors-of-the-stars/Book/VI
+  - sailors-of-the-stars/Book/VII
   - sailors-of-the-stars/Race/Lizardman
   - sailors-of-the-stars/Theme/Worth
   - sailors-of-the-stars/Theme/Contact
@@ -237,6 +241,18 @@ Grand sacrificial rituals, performed on carefully built **stepped pyramids** wit
 
 After colonial bombing campaigns begin, the lizardmen frantically build **underground pyramids**. These are smaller, less powerful, and only come online later.
 
+### Strategic bombing — prerequisites, pyramids, phasing (locked — 2026-09-24; CO-28)
+
+**The strategic bombing campaign's prerequisites:**
+1. **[[Saxton Hale|Saxton]] and [[Hayate]]'s wyvern adventures on the lizardman continent** earn enough trust from the resistance to let them **build a teleport circle in the resistance's underground base beneath the lizardman capital**. This is a prerequisite for the **full** campaign.
+2. **[[Thalestris]]'s bathysphere relay** provides the **intelligence network** that supplies **targeting information** for strategic bombing.
+
+- **Surface pyramids** are hit **from ISR alone**, once they are identified as the source of the projected storms and earthquakes. It **takes a little time** to connect grand sacrificial rituals with the unusual earthquakes and storms that follow.
+- **[[IIreduss|II'red'uss]] has one of the smallest, least impressive pyramids**, to humiliate his enemies more thoroughly when he beats them in exchanges of projected disasters. **Targeting the larger pyramids spares his until last.**
+- **Phasing (derived — CO-28):** [[Book V]] is the ISR-only surface-pyramid phase (it accelerates under [[Curt Lemon]]). The relay-enabled campaign against underground targets reaches full scale by [[Book VI]]. This fits this page's "unknown to targeting planners at first" (the risk of crushing resistance cells) and "underground pyramids… only come online later".
+- Whether the relay is running by late Book V or first in Book VI is **open** (CO-28 Part 6 item 11).
+
+
 ## Underground industry — zombie labor and bunkers
 
 Zombie labor force used for deep underground mining in conditions impossible for the living:
@@ -249,6 +265,9 @@ This has produced a **deep network of subterranean bunkers** into which producti
 ## Course of the War (Locked Sequence)
 
 ### Phase 1 — Pioneer era (pre–main fleet)
+
+*Book placement (CO-28, 2026-09-24):* [[Book V]] — the invasion is discovered on the seafloor cruise that opens Book V; **Book IV ends on Glyke's kidnapping of Saxton. The army is seen only through Restituta in II'red'uss's household; the sighting from the seafloor cruise opens Book V.** The nuclear release on the parade opens the war ([[Endgame Locks]] § Nuclear reveal).
+
 - One or more invasion waves across the ocean floor
 - Roughly **80% of the invasion force is vaporized on contact** with the pioneers' nuclear weapons — the centuries of red-team preparation (see [[K'Har'Inn]], § The Red-Team Legion above) solved the legion-tactics problem, not the nuclear-weapons problem
 - Rebuffed by a combination of **holy magic** (especially from the Christian Mountain Kingdom and converted legions) and **nuclear weapons** used by the pioneers
@@ -257,6 +276,9 @@ This has produced a **deep network of subterranean bunkers** into which producti
 - Nuclear winter constraint prevents the pioneers from simply glassing the subterranean system
 
 ### Phase 2 — Main colony ships arrive
+
+*Book placement (CO-28, 2026-09-24):* main colony ship arrival → [[Book V]] (*[[Lucerna Davidis]]* arrives before the declaration); boost-laser / Death Star of David campaign → [[Book VI]] (finale: the last underground fortresses drilled and breached; open slave revolt).
+
 - Arrive after several failed lizardman invasions
 - Bring the **boost laser** used to accelerate the pioneer ships: tens of gigawatts minimum continuous power
 - At sustained output, the laser can vaporize rock at **>100 m³/s** — enough to carve valleys through mountain ranges in weeks
@@ -264,6 +286,9 @@ This has produced a **deep network of subterranean bunkers** into which producti
 - The war becomes finishable
 
 ### Phase 3 — Final gambit: vampire-bat liches
+
+*Book placement (CO-28, 2026-09-24):* the bat ritual and crossing close [[Book VI]]; the plague swarm / bat saga is [[Book VII]].
+
 - Lich-generals sacrifice their phylacteries, pouring themselves into the forms of **necromantic vampire bats**
 - No phylactery remains: their deaths are final
 - They carry a **necromantic contagious zombie plague** spread by blood and saliva (not airborne; waterborne and bloodborne only) — **bat plague remains non-airborne** (locked)
@@ -273,6 +298,9 @@ This has produced a **deep network of subterranean bunkers** into which producti
 - **Distinct later creation (locked — 2026-09-15):** Narcissah's greatest masterpiece after arrival is a separate **airborne** necromantic plague (podium monologue in [[05-49 The Public Square]]); mother sacrifices herself and phylactery to empower it. Not a retcon of the bat vector — a second plague. See § The old flame · Final plague airborne; [[Narcissah]] § Crossing mirror and the plague workshop.
 
 ### Phase 4 — Final conflict character
+
+*Book placement (CO-28, 2026-09-24):* [[Book VII]].
+
 - Not a problem that can be nuked out of existence
 - Continent-wide **medical mobilization** and search of unprecedented scale
 - Holy magic, quarantine doctrine, colonial medicine and logistics, and hunting the remaining bat-liches become the decisive tools

@@ -6,7 +6,7 @@ aliases:
   - Court Spymaster
   - the spymaster
 created: 2026-09-12
-modified: 2026-09-22
+modified: 2026-09-24
 tags:
   - sailors-of-the-stars/Book/I
   - sailors-of-the-stars/Canon/Locked
@@ -33,6 +33,16 @@ The court’s senior intelligence operative. He ordered Constantine’s tutors t
 ### The order, and its real motive
 
 *Locked — 2026-09-13.* When Kyouka turns up pregnant, he orders her disposed of — he expected her to be on contraceptives like every other courtesan. His real motive is not political liability; it is his own established inferiority complex, already locked on this sheet: every Aurelian possesses something he lacks, and one more insufferably capable bastard in the world was more than he could stand. The assassin sent to do it loses an eye and his sanity to her instead. See [[Kyouka#The reward, the pregnancy, and the assassination attempt|Kyouka § The reward]], the pregnancy, and the assassination attempt, [[Book I Contact]] § forest ambush.
+
+## Rise (locked — 2026-09-24; CO-28)
+
+- **Dominicus's assassination is when Naevius took over from the previous spymaster.**
+  - The **previous spymaster** was highly competent. He **built the intelligence infrastructure Naevius still uses**, was **sympathetic to the Aurelian line**, and was **considering letting [[Dominicus Aurelian|Dominicus]] actually rule properly**.
+  - **Naevius was his scheming subordinate.** He **killed his superior, took his place, and had Dominicus killed**: the ham-fisted assassination the court calls an "unfortunate accident".
+- **[[Tullia]]'s part:** she was **already cursing the previous spymaster** to stop him letting the Aurelian line take power again. The **curse manifested as bad luck** that let Naevius's takeover succeed. Whether Naevius ever knew about the curse: **OPEN**.
+- The previous spymaster's name: **OPEN — do not invent** ([[Appendix A]]).
+- This explains the locked "protected by court machinery, has never needed subtlety" line in [[Book I]]: he inherited a working machine he did not build.
+- **(derived — CO-28)** [[Lucius Aurelian]]'s pointless border war falls **after Dominicus's death, under Naevius** (the previous spymaster favoured the Aurelians). See [[Book I — Structure Draft]] §7.
 
 ## The office (locked — 2026-09-13)
 

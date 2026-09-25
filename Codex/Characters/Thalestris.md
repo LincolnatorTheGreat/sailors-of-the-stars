@@ -3,7 +3,7 @@ name: Thalestris
 type: character
 title: Thalestris
 created: 2026-09-19
-modified: 2026-09-22
+modified: 2026-09-24
 tags:
   - sailors-of-the-stars/Character
   - sailors-of-the-stars/Faction/Amazons
@@ -86,13 +86,27 @@ Becomes a **recurring villain** for Saxton. He goes on a naval exploration arc l
 - **Genuinely raises the stakes beyond his other pursuers:** Saxton likes her **MORE** than Kyouka (her playful tomboy personality matches his own — a real fidelity test, not a safe comic non-starter). She wants **genuine seduction, not force**, because she wants his **willing loyalty as a defector**, not just his body. A third axis of attraction beyond personality and physical type: she's drawn to him as a **fellow engineer** — she thinks like one herself, relentlessly trains her crew, runs experimental shipyard designs.
 - **Shared performance:** they come to mutually enjoy their cat-and-mouse game, playing up "seductive villainess" vs. "dashing hero resisting her wiles" — fits his established deliberate-cartoon-hero persona.
 - **The rescue cadence:** she can never hold him long before flying cavalry (usually including his tanuki girlfriend, who **despises** her) rescues him; she finds the girlfriend adorable and **roots for the couple** even while pursuing him — the generous-rather-than-spiteful detail that earns her fan-favorite status.
-- **The Nemo-homage organ:** first on-page use — Saxton is secretly giddy the first time he's brought bound to her organ room, carried in to a dramatic villainous piece. They share a peaceful lunch after he gives his word he'll be retied peacefully after — both characters' honor codes (his gentlemanly, her pirate-code) working together in one scene.
+- **The Nemo-homage organ:** first on-page use *(CO-28: this first time is inside the final capture, opening [[Book V]] — see § The final capture of Saxton)* — Saxton is secretly giddy the first time he's brought bound to her organ room, carried in to a dramatic villainous piece. They share a peaceful lunch after he gives his word he'll be retied peacefully after — both characters' honor codes (his gentlemanly, her pirate-code) working together in one scene.
 - **Three pursuers, three distinct tones (locked — 2026-09-19):** horror-tinged comedy ([[Kyouka]]), earnest romance (the tanuki girlfriend), swashbuckling mutual-respect adventure-pastiche (the pirate queen).
 - **Heart-to-heart with the tanuki girlfriend (locked — 2026-09-19):** in the post-invasion period (girlfriend joins every mission "to keep that hussy off of him"), the queen has a genuine heart-to-heart with her: admits she's mostly seducing Saxton **for love of the game at this point**, wants the two of them to **marry**, and offers to be **godmother**. She recognizes her dynamic with Saxton as a dramatic version of [[Inari Tamamo]]/[[Admiral Elias Brandt|Brandt]]'s romance — she'd be **disappointed in him if he ever caved**, has accepted she'll never have him, but still finds him wonderfully fun to tease. The girlfriend still despises her. See [[Saxton Hale]] § Post-invasion — lizardman continent.
 
 ## The final capture of Saxton — where she lets him go (locked — 2026-09-19)
 
 **This is the dramatized test of her resolution, not a restatement of it.** Sequence:
+
+**Entry and book placement (locked — 2026-09-24; CO-28):**
+- **End of [[Book IV]]:** [[Glyke]] **teleport-kidnaps** Saxton into Thalestris's submarine. This is the book's loose thread. The existing lock still applies: his tracker can't broadcast through the ocean surface, so no rescue is possible.
+- **[[Book V]] opening:**
+  1. Organ room.
+  2. The lunch: Saxton gives his word that he'll be retied peacefully afterwards. This is existing lock text on [[Thalestris]].
+  3. Romantic seafloor cruise.
+  4. They spot the undead army and raise the alarm.
+  5. **(derived — CO-28)** The orbital ISR review shows the earlier "parade" was the mobilization ([[Endgame Locks]] § Invasion discovery).
+  6. The nuclear release on the lizardman parade before it can disperse ([[Endgame Locks]] § Nuclear reveal).
+- This is the **first time** Saxton is brought bound to the organ room. The organ-room lock stands; it now sits inside the final capture.
+- Earlier Thalestris–Saxton cat-and-mouse in Book IV consists of boarding captures ending in rescues, per Glyke's lock ("except the submarine").
+- **Book IV ends on Glyke's kidnapping of Saxton. The army is seen only through Restituta in II'red'uss's household; the sighting from the seafloor cruise opens Book V.** (locked — 2026-09-24; CO-28 Part 5)
+
 
 - **The trap actually works:** his tracking implant **cannot broadcast through the ocean surface once he's on her submarine** — grounded reason: real radio attenuates heavily underwater — so no rescue is possible.
 - **She seriously considers catching him for real** — then realizes she **values their ongoing cat-and-mouse game and his happiness with his girlfriend more than actually having him**.
@@ -103,7 +117,7 @@ Becomes a **recurring villain** for Saxton. He goes on a naval exploration arc l
 
 - She reveals she once **sold a captured druid — the banked [[The Educated Slave — Viewpoint Character|Educated Slave]] — to the lizardmen**, asking for payment in **cultural information rather than gold**, out of curiosity.
 - **She is the one who unknowingly seeded the resistance network** that later helps defeat her own buyers.
-- **Flag:** this connection must travel with the Educated Slave material whenever it's promoted off the banked list (see [[The Educated Slave — Viewpoint Character]] § Pirate-queen origin connection).
+- **Flag:** this connection must travel with the Educated Slave material whenever it's promoted off the banked list (see [[The Educated Slave — Viewpoint Character]] § Pirate-queen origin connection). *CO-28: promoted — the druid is **[[Restituta]]** (name locked — 2026-09-24); this section is carried on her page.*
 
 ## The submarine (locked — 2026-09-19)
 
@@ -137,7 +151,8 @@ Becomes a **recurring villain** for Saxton. He goes on a naval exploration arc l
 - The **catgirl first mate builds a fixed teleport circle in an underground coastal resistance base** for the submarine's transfers.
 - The lizardman continent has an **inner sea connected to the ocean by a wide, deep river**; the **lizardman capital sits on a water-surrounded island in a lake**, deliberately modeled on **Tenochtitlan** — payoff of the already-locked Mesoamerican cultural framing.
 - **Late in the war**, once the resistance is established, a **second circle goes into a base under the capital itself**, and the pirate queen builds a **chain of bathysphere teleport-relay stations along the riverbed to open ocean** — each hop under a mile, with the bathyspheres physically crawling significant distances between hops via a **two-anchor-point winching system** (keeps the system properly scoped, not an unlimited magic pipeline). **She needs colonial diving gear to install these.**
-- **Flag, strong connection worth keeping in mind (locked — 2026-09-20):** this reads as close to **ideal infrastructure for the eventual extraction of Marcus "the chair" and the Educated Slave character** from II'red'uss's household, **if that household sits at or near the capital**. See [[Endgame Locks]] § Chair tracking and [[The Educated Slave — Viewpoint Character]].
+- ~~**Flag, strong connection worth keeping in mind (locked — 2026-09-20):** this reads as close to **ideal infrastructure for the eventual extraction of Marcus "the chair" and the Educated Slave character** from II'red'uss's household, **if that household sits at or near the capital**. See [[Endgame Locks]] § Chair tracking and [[The Educated Slave — Viewpoint Character]].~~ *superseded — CO-28 (2026-09-24).* **The bathysphere relay can only extract people from the lizardman capital** (locked — 2026-09-24; CO-28). Marcus the chair and [[Restituta]] are extracted in [[Book VI]] by [[Richter]]'s raid ([[Richter#Raid model (locked — 2026-09-24; CO-28)|Richter § Raid model]]).
+- **Relay as targeting intelligence (locked — 2026-09-24; CO-28):** the bathysphere relay provides the **intelligence network** that supplies **targeting information** for strategic bombing. The circle in the resistance's underground base **beneath the lizardman capital** is built on the trust earned by [[Saxton Hale|Saxton]] and [[Hayate]]'s wyvern adventures — a prerequisite for the **full** campaign. The relay can only extract people from the lizardman capital. See [[Lizardmen#Strategic bombing — prerequisites, pyramids, phasing (locked — 2026-09-24; CO-28)|Lizardmen § Strategic bombing]]. Relay go-live (late Book V vs Book VI) is **open** (CO-28 Part 6 item 11).
 - **Colonial mining/tunnel-boring hardware (UUGVs)** also expands the resistance base itself, giving it **active sabotage capability** (collapsing important buildings) and broader tunnel access to the city — a natural late-war escalation.
 
 **The organ:** a slave who was an organist helped her build and learn to play a full organ aboard the sub — "just like Captain Nemo," deepening her Verne inspiration from purely functional into genuinely aesthetic/emotional.
@@ -156,6 +171,8 @@ Becomes a **recurring villain** for Saxton. He goes on a naval exploration arc l
 - **Weather/storm manipulation (locked — 2026-09-21):** learned via a **Kauai-pattern volcano's low-altitude racloud formation** (a genuine, naturalistic origin — how a witch learns storm-steering from observation), later **sharpened by colonial meteorological textbooks** — another "stolen lessons" instance.
 
 ## Structural payoff and the nuclear arc (locked — 2026-09-19)
+
+**Book placement (locked — 2026-09-24; CO-28 Part 5):** **Book IV ends on Glyke's kidnapping of Saxton. The army is seen only through Restituta in II'red'uss's household; the sighting from the seafloor cruise opens Book V.**
 
 **The lizardman alarm:** she and Saxton become the first to sound the alarm on the lizardman invasion, having spotted an army of zombies walking across the seafloor — made possible specifically by the sub's **remote underwater viewing**. This turns the subplot load-bearing for the main endgame plot: this relationship is how the war's opening moment gets discovered at all. She becomes an invaluable ally afterward — her invisible, teleport-capable submarine is used for **inserting/recovering special-operations teams on the lizardman coastline**. Every piece of submarine capability built gets a concrete strategic payoff here.
 

@@ -6,7 +6,7 @@ aliases:
   - Tullia
   - the stallion
 created: 2026-09-12
-modified: 2026-09-22
+modified: 2026-09-24
 tags:
   - sailors-of-the-stars/Book/Endgame
   - sailors-of-the-stars/Book/I
@@ -41,7 +41,7 @@ Centaurs pass the Harkness Test. They are people. What follows is slavery and co
 
 Callsign **stallion** is branding: she is the one who deals in grafts. Not a personal-taste joke.
 
-**Home state (locked — 2026-09-19):** she is from **[[Mediterranea]]** — already locked as the successor state with the harshest anti-Christian persecution, scapegoating its own dysfunction as sabotage — which explains how she ended up kidnapped onto the beastman steppe by the mercenary captain (already locked above). She personally hates Christians and **weaponizes Mediterranea's persecution culture for political ends**: misfortune curses expose Christians, and she frequently frames rivals — especially sensible reformers — as hidden Christians to get them crucified. She is a product of Mediterranea's dysfunction *continuing* the exact scapegoating culture she grew up in, not an aberration from it.
+**Home state (locked — 2026-09-19):** she is from **[[Mediterranea]]** — already locked as the successor state with the harshest anti-Christian persecution, scapegoating its own dysfunction as sabotage — which explains how she ended up kidnapped onto the beastman steppe by the mercenary captain (already locked above). She personally hates Christians and **weaponizes Mediterranea's persecution culture for political ends**: misfortune curses expose Christians, and she frequently frames rivals — especially sensible reformers — as hidden Christians to get them crucified. **The previous spymaster and Dominicus's death (locked — 2026-09-24; CO-28):** she was **already cursing the previous spymaster** to stop him letting the Aurelian line take power again. The **curse manifested as bad luck** that let [[Naevius]]'s takeover succeed. **[[Dominicus Aurelian|Dominicus]]'s death was partly arranged by Tullia, so that [[Faustina Aurelian|Faustina]] could become empress.** Whether Naevius ever knew about the curse: **OPEN**. See [[Naevius#Rise (locked — 2026-09-24; CO-28)|Naevius § Rise]]. She is a product of Mediterranea's dysfunction *continuing* the exact scapegoating culture she grew up in, not an aberration from it.
 
 The hag who first bullshitted Kyouka later bullshitted Tullia too, then was glad when they left. Tullia's real theology is her own. See Franchise.
 
@@ -110,6 +110,10 @@ Pointer: [[Faustina Aurelian]] (birth state **[[Occidens]]**) is **colluding wit
 ## Coven — Rebecca dark mirror (name OPEN; locked pattern — 2026-09-22)
 
 Particularly fertile **bunny-girl** witch in the coven: same fetish shape as [[Rebecca Foster]], caring core **absent from the start**. Almost never aborts; raises to sacrificial ripeness; orgasms at sacrifice; bred again. New fuel: **inverted maternal instinct / pregnancy-to-sacrifice loop**. **Name OPEN — do not invent** ([[Appendix A]]). See [[Rabbit People]] · [[Witches]].
+
+## Fall — Book IV (locked — 2026-09-24; CO-28)
+
+**[[Tullia]]'s agents and witches in the other nations' courts are exposed and removed one by one** until she has no allies left. **Her fall is the fall of [[Mediterranea]] as resistance.** By the end of [[Book IV]] every other successor state is **allied, tributary or a protectorate** — the Commonwealth model: the other successor states regard [[Constantine Aurelian|Constantine]] as their monarch the way the British Commonwealth regards the King. See [[Book IV]].
 
 ## Related
 - [[Narcissah]] — her backstage-court-politician role is one of three things Narcissah's synthesis-seductress archetype combines and exceeds (locked — 2026-09-13; see [[Narcissah]] § The archetype seductress)

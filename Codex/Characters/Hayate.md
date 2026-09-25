@@ -2,7 +2,7 @@
 type: character
 name: Hayate
 created: 2026-09-18
-modified: 2026-09-19
+modified: 2026-09-24
 aliases:
   - Hayate
   - Saxton's tanuki girlfriend
@@ -53,7 +53,8 @@ Saxton Hale's love interest — [[Shizune]]'s tanuki daughter. **Personal name l
 - **Enemy interest in Sunwing:** [[K'Har'Inn]] tries to capture Sunwing specifically (he plans to simply make it undead rather than earn its loyalty), which puts a real personal stake on the wyvern-taming arc — the same wyvern she is earning is the one K'Har'Inn wants to turn into a puppet. See [[K'Har'Inn]] § Saxton, the rival.
 - **Pirate queen heart-to-heart (locked — 2026-09-19):** [[Thalestris]] admits she's mostly seducing Saxton for love of the game at this point, wants the two of them to **marry**, and offers to be **godmother**. She recognizes her dynamic with Saxton as a dramatic version of [[Inari Tamamo]]/[[Admiral Elias Brandt|Brandt]]'s romance — she'd be disappointed in him if he ever caved, has accepted she'll never have him, but still finds him wonderfully fun to tease. Hayate still **despises** her at that moment. See [[Thalestris]] § Post-invasion.
 - **Arc completion (locked — 2026-09-19):** the heart-to-heart **completes her arc from hostility toward the queen into presumable real warmth** — the despising softens into something closer to fond exasperation, without ever becoming trust.
-- **Prime ongoing resistance liaison (locked — 2026-09-19):** she and Saxton are the ongoing operational contact with the lizardman resistance — distinct from the banked [[The Educated Slave — Viewpoint Character|Educated Slave]] material (the origin spark).
+- **Strategic-bombing prerequisite (locked — 2026-09-24; CO-28):** [[Saxton Hale|Saxton]] and Hayate's wyvern adventures on the lizardman continent earn enough trust from the resistance to let them **build a teleport circle in the resistance's underground base beneath the lizardman capital**. This is a prerequisite for the **full** strategic bombing campaign. See [[Lizardmen#Strategic bombing — prerequisites, pyramids, phasing (locked — 2026-09-24; CO-28)|Lizardmen § Strategic bombing]].
+- **Prime ongoing resistance liaison (locked — 2026-09-19):** she and Saxton are the ongoing operational contact with the lizardman resistance — distinct from the banked [[The Educated Slave — Viewpoint Character|Educated Slave]] material (now named [[Restituta]] — CO-28) (the origin spark).
 - **Wyvern-liberation heists (locked — 2026-09-20):** joins later, fitting her ninja stealth/maneuverability. Uses **her Australium butterfly knife** (the declaration-gift knife — [[Saxton Hale]] § Relationships) for stealth kills on wyvern-knight guards — the knife as both romantic symbol and signature weapon. Also booby-traps **order-head offices** with a chair-triggered stink-bomb/barbed-wire combination — non-lethal, humiliating, reserved specifically for **named leadership**, a deliberate tonal split from the lethal stealth-combat used on rank-and-file guards. See [[Saxton Hale]] § The heist toolkit.
 
 ## Development note (not a locked beat — flag for the director)

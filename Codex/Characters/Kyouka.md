@@ -42,7 +42,7 @@ secrets: Inward shadow magic conceals the constitutive question from conscious t
 startingPoint: Active on the human continent; kill-on-sight in the Kitsune Empire. Book I on-page as nameless glamoured courtesan; Book II as the threat.
 goal: Tamamo's love / power enough to be loved; hunt the type; once known, Haruka.
 created: 2026-09-12
-modified: 2026-09-15
+modified: 2026-09-24
 tags:
   - sailors-of-the-stars/Book/Endgame
   - sailors-of-the-stars/Book/I
@@ -242,6 +242,8 @@ Kyouka herself knows Haruka exists after the Helen escape. Dramatic irony lives 
 
 ## Book II contact with the crew (locked)
 
+*Book placement (locked — 2026-09-24; CO-28): **[[Book II]]**: the Helen operation (02-27); the Empress assembly (derived, late II).*
+
 Moved to scene → [[02-27 Kyouka Contacts the Crew]]
 
 ### The Helen operation — how it started and how it fell apart (locked — 2026-09-18)
@@ -249,7 +251,7 @@ Moved to scene → [[02-27 Kyouka Contacts the Crew]]
 - **The premise:** Faustina and Kyouka originally believed Helen used **real healing MAGIC** (not knowledge) — that premise is what starts the operation. Kyouka quickly realizes it's secular knowledge (a direct echo of [[Inari Haruka]]'s identical "thought it was magic, was just engineering" realization about Marcus) but continues anyway once mundane knowledge proves worth having, with her own reproductive-biology motive taking over.
 - **The satellite coven:** reading Helen as a selfless, gullible ingenue, Kyouka invites a whole small satellite coven — posing as nymphs and druids, distinct from Faustina's own capital coven, consistent with the already-locked ~12-coven Tullia network — to join the lessons.
 - **Background masked rapes** run by the coven (under Kyouka's cover) while embedded — structurally echoing the Book I serial-killer mystery thread (same shape, different crime).
-- **Rebecca Foster:** [[Helen Reed]] calls in [[Rebecca Foster]] to investigate the resulting miscarriage epidemic — **this is how Kyouka first learns of Rebecca's fertility modifications, in person**, well before Tamamo ever hears of them secondhand via Haruka's letters (already locked, Books 3–4 material).
+- **Rebecca Foster:** [[Helen Reed]] calls in [[Rebecca Foster]] to investigate the resulting miscarriage epidemic — **this is how Kyouka first learns of Rebecca's fertility modifications, in person**, well before Tamamo ever hears of them secondhand via Haruka's letters (already locked, ~~Books 3–4~~ late Book III material — CO-28).
 - **Keystone causal tie-in:** had Faustina not run out of patience over Helen's social ruin, Kyouka could have completed acquiring Rebecca's fertility mods and become nearly unstoppable — a **second major consequence of Faustina's one blind spot** (beyond costing her the throne and accidentally saving her sacrifice-child from puberty blockers). Treat this as close to the thematic spine of the whole arc.
 - **Discovery/capture:** the coven subtly covers for Kyouka's assault attempt on Helen — not caught live, only obvious in hindsight on AI security footage. What actually triggers the investigation is a coven member caught **contaminating Helen's penicillin/antibiotic vats with fecal matter** — by Book II this is nation-state-scale engineered-strain production (escalated from the Book I workshop batches), making it real sabotage of strategic infrastructure. Pure samples of the new strain remain safe on [[Astrassil]], but the production batch is **wasted and the equipment needs full cleaning/disinfection** before the next run. **Sequencing:** the sabotage is caught red-handed and opens the case; the assault-cover footage is what a subsequent review then reveals. Coven captured after Kyouka flees.
 
@@ -261,21 +263,31 @@ See the system itself at [[Magic Systems]] §8 (expansion). Her position:
 
 ## First attempt on Haruka (locked — 2026-09-16)
 
+*Book placement (locked — 2026-09-24; CO-28): **[[Book III]]** (default placement; Book III vs late Book II is open — CO-28 Part 6 item 6).*
+
 - **First attempt on Haruka (locked — 2026-09-16):** a separate encounter **before** the wreck; [[Tetsuyama Kurenai]] and [[Saxton Hale]] rescue Haruka from her; Kurenai's swords fail against her ki-reinforced skin; afterwards Saxton gives Kurenai an Australium kanabo, whose blunt force carries through [[Tullia]]'s 300 lb plate. She wears **no plate** in this fight (the plate is for the wreck). Saxton's Australium pan upswing to her deployed graft lifts her off the ground; Kurenai and Saxton flee with Haruka over his shoulder. Kyouka calls Haruka "sister" in this encounter (timing vs Kurenai's assembly: OPEN).
 
 ## The Nao attack — attempted rape (locked — 2026-09-18)
+
+*Book placement (locked — 2026-09-24; CO-28): **[[Book III]]** (the Nao attack at the house-break).*
 
 Kyouka's attack on [[Inari Nao]] at the house-break is an **attempted rape, not an assassination** (corrected motive — see [[Inari Nao]]): she sees Nao as *another sister she can rape for power* — literally accurate (another of [[Inari Tamamo]]'s daughters, sharing Kyouka's silhouette) — and Nao is a genuinely valuable **magical-blooded target** per the fuel mechanic, not just a menaced bystander. This is also where she first turns away from "tools of man" (claws only) until driven off and finally armed for the Saxton pursuit — see [[Willow]] § Desire and Kyouka, and [[Saxton Hale]] § Second comically failing pursuer.
 
 ## Tools of man and the wreck (locked — 2026-09-09)
 
+*Book placement (locked — 2026-09-24; CO-28): **[[Book III]]** — tools of man; the wreck; Book III ends with Kyouka disappeared after the wreck.*
+
 Moved to scene → [[05-31 Tools of Man and the Wreck]]
 
 ## Elves and the long hunt (locked — 2026-09-09)
 
+*Book placement (locked — 2026-09-24; CO-28): **[[Book IV]]** — the off-page elf campaign → the plea; the long hunt; the hag's death; the refused 30 kt shot.*
+
 Moved to scene → [[05-35 Elves and the Long Hunt]]
 
 ## Lamps, skin-shed, fake death (2026-09-19)
+
+*Book placement (locked — 2026-09-24; CO-28): **[[Book IV]]** — Constantine's near-capture in the capital; the fake death.*
 
 - **Lamps too bright for a darkness cloak** — that is **not** the exit ([[Constantine Aurelian]] § The Kyouka near-capture).
 - **The narrow escape:** she **detaches her own skin**, steps from **the shadow of that hide**, then **regrows** the skin.
@@ -284,7 +296,9 @@ Moved to scene → [[05-35 Elves and the Long Hunt]]
 
 ## Fake death, wandering, surrender, seppuku (locked — 2026-09-09; womb/lock 2026-09-12; elaboration 2026-09-19)
 
-Moved to scene → [[05-36 Kyouka's Fake Death]]. **Trigger (locked — 2026-09-19):** the **Kyouka near-capture** — Constantine's ~~air-shield suffocation~~ **water orb with continuous current** *(superseded 2026-09-19; stale text corrected — CO-27)* + arc-lamp shadow-denial city scene ([[Constantine Aurelian]] § The Kyouka near-capture) is the closest she has ever come to dying, and the direct catalyst for deciding disappearance is necessary. **Beats — 2026-09-19:** the wreck includes her father's graft as evidence; centuries of stored power on a bone-deep disguise that runs out before the womb finishes; years wandering as an illiterate prostitute still secretly training oni ki; learns to read for newspapers, and grasps the nuclear arsenal's true scale only later — meaning the "this was built for me, and never used" reframe ([[Endgame Locks]] § Nuclear reveal) lands AFTER the seppuku-era wandering, as the final horror on top of the surrender. She sees the main colony ship ***Lucerna Davidis*** arrive and understands her ambition was hopeless. No contradiction with the 2026-09-12 lock; precision only.
+*Book placement (locked — 2026-09-24; CO-28): fake death **[[Book IV]]**; wandering, *[[Lucerna Davidis]]*, surrender, seppuku **[[Book V]]**.*
+
+Moved to scene → [[05-36 Kyouka's Fake Death]] (Book IV half: trigger, fake death, disguise, unfinished womb, lock breaking) · [[05-81 Kyouka — Wandering, Surrender, Seppuku]] (Book V half: wandering, learning to read, the newspaper photograph, *[[Lucerna Davidis]]*, surrender, the "built for me" realization, seppuku) *(split — CO-28, 2026-09-24)*. **Trigger (locked — 2026-09-19):** the **Kyouka near-capture** — Constantine's ~~air-shield suffocation~~ **water orb with continuous current** *(superseded 2026-09-19; stale text corrected — CO-27)* + arc-lamp shadow-denial city scene ([[Constantine Aurelian]] § The Kyouka near-capture) is the closest she has ever come to dying, and the direct catalyst for deciding disappearance is necessary. **Beats — 2026-09-19:** the wreck includes her father's graft as evidence; centuries of stored power on a bone-deep disguise that runs out before the womb finishes; years wandering as an illiterate prostitute still secretly training oni ki; learns to read for newspapers, and grasps the nuclear arsenal's true scale only later — meaning the "this was built for me, and never used" reframe ([[Endgame Locks]] § Nuclear reveal) lands AFTER the seppuku-era wandering, as the final horror on top of the surrender. She sees the main colony ship ***Lucerna Davidis*** arrive and understands her ambition was hopeless. No contradiction with the 2026-09-12 lock; precision only.
 
 ## Visual reference
 Standing / unglamoured:

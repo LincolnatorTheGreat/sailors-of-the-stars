@@ -45,14 +45,17 @@ tags:
 | Jewish camp follower / rabbi | unnamed |
 | Palace guard | unnamed |
 | Faustina's maid | unnamed |
-| Villager/patient POV | unnamed |
 | Faustina's mother | [[Faustina Aurelian]] / [[Tullia]] |
+| Previous court spymaster | [[Naevius]] § Rise · [[Dominicus Aurelian]] — **OPEN; do not invent** (CO-28) |
+| Dominicus's wife (Restituta's birth mother) | [[Dominicus Aurelian]] · [[Restituta]] — **unnamed** (CO-28). Not [[Caesar Aurelian]]'s wife; not the previous Christian empress |
 | Orithyia's daughter | [[Orithyia]] · fate OPEN |
 | Tamamo's successor daughter (working name "Suzu") | [[Suzu — Tamamo's successor daughter]] — **personal name OPEN; do not invent** |
 | Ch. 25 guard captain (duels Sasha) | [[Book I Outline]] ch. 25 — **unnamed; do not invent** |
 | First colonial aircraft carrier hull/class | [[Laelius Terentius]] § The carrier — **name OPEN** |
 | Ruth's first husband | [[Ruth the Maid]] |
 | Particularly fertile bunny-girl witch (Tullia's coven; Rebecca dark mirror; inverted maternal / pregnancy-to-sacrifice fuel) | [[Witches]] · [[Tullia]] · [[Rabbit People]] — **name OPEN; do not invent** |
+
+*Removed — CO-28 (2026-09-24): "Villager/patient POV — unnamed" → named **[[Galla]]** (moved to [[Name Roster]]).*
 
 ## Deliberately unnamed — craft choice, do not promote to open
 

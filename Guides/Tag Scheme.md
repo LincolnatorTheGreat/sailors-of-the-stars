@@ -36,7 +36,7 @@ facet tag to a file under `Scenes/`.**
 |---|---|---|
 | `Canon/` | Is this settled? | `Locked`, `Open` (`Contested` reserved, unused) |
 | `Flow/` | Where in the workflow? | `Fleeting`, `Outline`, `Index`, `Guide`, `Archive`, `Meta` |
-| `Book/` | Which book? (non-scene pages only) | `I`, `II`, `Endgame` — **`III`/`IV` still empty**, see below |
+| `Book/` | Which book? (non-scene pages only) | `I`, `II`, `III`, `IV`, `V`, `VI`, `VII`, `Endgame` — ~~**`III`/`IV` still empty**, see below~~ *superseded — CO-28 (2026-09-24):* seven books, Act N = Book N; `V`/`VI`/`VII` added. `Endgame` stays on codex/research pages for now (CO-28 Part 6 item 5) |
 | `Race/` | Which people? | `Human`, `Kitsune`, `Oni`, `Lizardman`, `Wood_Elf`, `Snow_Elf`, `Cat_Person`, `Tanuki` |
 | `Tradition/` | Which magic? | see hierarchy below |
 | `Faction/` | Which polity/house? | `House_Aurelian`, `Kitsune_Empire`, `Lizardman_Empire/Lich_Generals` |
@@ -125,9 +125,16 @@ lifted from headings or phrases already in `Notes/`, not invented.
 
 ## Known gaps after this pass
 
-- **`Book/III` and `Book/IV` are still empty.** The outline page is titled
+- ~~**`Book/III` and `Book/IV` are still empty.** The outline page is titled
   `Books 3-4`; nothing contains the literal string `Book III` or `Book IV`.
-  Tag by hand once that material exists.
+  Tag by hand once that material exists.~~ *superseded — CO-28 (2026-09-24):*
+  the series is seven books. [[Book III]], [[Book IV]], [[Book V]], [[Book VI]]
+  and [[Book VII]] now exist and carry `sailors-of-the-stars/Book/III` …
+  `sailors-of-the-stars/Book/VII`; [[Books 3-4]] and [[Endgame]] are redirect
+  stubs. Scene files still carry no facet tags (their book is `act:`), so the
+  CO-28 "replace `Book/Endgame` on moved scene files" step found nothing to
+  replace. Retagging `Book/Endgame` across codex/research pages is deferred
+  (CO-28 Part 6 item 5).
 - **`Canon/Contested`** is declared, unused. Apply if a real contradiction ever
   needs marking as unresolved rather than just open.
 - **Theme/Arc precision** — see above. Spot-check before trusting a narrow

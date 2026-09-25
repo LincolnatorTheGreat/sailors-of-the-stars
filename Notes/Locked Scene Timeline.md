@@ -17,7 +17,7 @@ This page is a **working timeline for editing scene pages**, not canon. The live
 
 ## Key locked rules (from [[Scene Index]])
 
-- **Sequence is continuous across the whole project** (not restarted per act). Book I = Act 1; Book II = Act 2; Endgame = Act 5; Books 3–4 = Acts 3–4.
+- **Sequence is continuous across the whole project** (not restarted per act). ~~Book I = Act 1; Book II = Act 2; Endgame = Act 5; Books 3–4 = Acts 3–4.~~ *superseded — CO-28 (2026-09-24):* seven books, **Act N = Book N** (Acts 1–7 = [[Book I]] … [[Book VII]]). Current order: Act 1 seq 1–68, Act 2 69–71, Acts 3–7 72–101 (see [[Scene Index]]).
 - **Filenames are NOT renumbered.** Index `#` = corrected reading order. The file number (`01-NN`) is stable.
 - **Book I closer — RULED 2026-09-16:** `01-24 The Crown of Thorns` (proposal / acceptance sequence) → Faustina's tear/exhibit → `01-22 Faustina's Mask Off` (reveal) → `01-25 Book I Coda — First Succubus` (with mask-off and `[[01-22]]` linked). `01-23 The Courtesan` is a state/origin note; `01-20 Jack's Paladin Thread` is endgame material (mis-filed as Act 1 by the plugin's derivation).
 - **Bolt is a compound event (Rule — 2026-09-16):** `01-12 The Courtyard Bolt` + `01-13 Marcus and the Bolt` + `01-14 Same Night — the Satan Line` (bolt + Satan line = same compound scene).
@@ -74,7 +74,7 @@ Notes on #20: file number `01-20` and plugin sequence 20 derive from the origina
 | 21 | `02-26 Witchery on the Page` | `Faustina Aurelian#Book II` |
 | 22 | `02-27 Kyouka Contacts the Crew` | `Kyouka#Book II contact with the crew` (locked) |
 | 23 | `02-28 The Forgotten Cell` | `Faustina Aurelian#Forgotten cell` (locked — 2026-09-11) |
-| 24+ | Acts 3–5 / Endgame | `05-29` through `05-54` (Act 5); see Scene Index rows 29–50 |
+| 24+ | ~~Acts 3–5 / Endgame~~ Acts 3–7 (CO-28) | ~~`05-29` through `05-54` (Act 5); see Scene Index rows 29–50~~ *superseded — CO-28 (2026-09-24):* `05-29` … `05-54` plus the split halves `03-72`, `04-79`, `05-81` now run seq **72–101** across `Scenes/Act 3`–`Act 7`; see [[Scene Index]] and [[Book III]] … [[Book VII]] |
 
 The `sequence` values in scene files were renumbered (locked — 2026-09-16) to match this reading order. **File numbers (`01-NN` / `02-NN` / `05-NN`) remain unchanged** — only the `sequence` property was corrected.
 

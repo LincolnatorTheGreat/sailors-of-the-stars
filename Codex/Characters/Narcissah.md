@@ -23,7 +23,7 @@ secrets: "Does not know Uncle Marcus is her father (and he does not know until t
 startingPoint: "Authentic monster for centuries — gleefully filled the mold; molded in, not a secret good girl. Inverted basilisk: wants you to fail; sculpture betrayal is a known test; open mockery then praise for passing; some pass and she breaks them again; greatest glaring lie — honest truth actively refused."
 expectedChange: "Third pole of the Basilisk-dive: looks back when the love-lie collapses. Square: appreciates artistry while screaming; one last scheme — extract Constantine's world-saving forgiveness, then laugh in his face. When he forgives, sees herself in his eyes; actual repentance (not an act). Holy Light ladder (A9); ash / Apotheosis filming."
 created: 2026-09-12
-modified: 2026-09-16
+modified: 2026-09-24
 tags:
   - sailors-of-the-stars/Book/Endgame
   - sailors-of-the-stars/Canon/Locked
@@ -47,6 +47,12 @@ tags:
 Daughter of [[Marcus Aurelian]] and his wife, who died in one of II'red'uss' early choice-traps. II'red'uss kept the infant as a slave of one of his more useless and cruel sons, intending to use her later to break Marcus's will. When she displayed extraordinary natural talent for necromantic magic, II'red'uss "saved" her from his son’s cruelties and took her as his own protégé, raising her as a daughter.
 
 She does not know that the rocking-chair “Uncle Marcus” is her biological father. Marcus does not know she is his daughter until the hatch.
+
+## First appearances (locked — 2026-09-24; CO-28)
+
+- **Narcissah first appears to the reader at the end of [[Book II]] as the undead crow.** She is a **mysterious observer in [[Book III]]**.
+- **Early in [[Book IV]]** she takes [[Richter]] (the head) from the wreck and brings it back to [[IIreduss|II'red'uss]] **on the same ship as the slave traders [[Thalestris]] sold [[Restituta]] to**. Scene: [[05-34 Undead Richter]].
+- In the Book IV side story, [[Restituta]] (a household servant in II'red'uss's home) introduces the lizardmen to the reader, along with Narcissah, II'red'uss and [[Marcus Aurelian|Marcus the chair]] as characters. See [[Book IV]].
 
 ## Appearance (locked — 2026-09-10)
 

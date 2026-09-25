@@ -7,7 +7,7 @@ aliases:
   - Air Marshal
   - the Air Marshal
 created: 2026-09-19
-modified: 2026-09-22
+modified: 2026-09-24
 tags:
   - sailors-of-the-stars/Book/II
   - sailors-of-the-stars/Canon/Locked
@@ -35,6 +35,8 @@ tags:
 - She is the face of the network Saxton's wyvern-liberation heists ([[Saxton Hale]] § Wyvern pack instincts and taming) keep punching holes in — so their cat-and-mouse is the recurring spine of his liberation subplot.
 
 ## The climactic duel — her mount (locked — 2026-09-19)
+
+*Book placement (locked — 2026-09-24; CO-28): **late in [[Book III]]'s air war.***
 
 - Her mount is **[[Cloudrunner]]'s mother** — a muzzled, dominated wyvern with **no genuine bond** to her rider (the orders' starvation/domination method, [[Saxton Hale]] § Wyvern pack instincts and taming).
 - **Cloudrunner was meant to be her own daughter's mount** before he escaped alone — the mother never got free and remains her mount. Her drive is "**trying to recover what she failed to give her own child**," not just "wants a good mount" — well past simple tactical value. The daughter's fate: **OPEN — do not invent**.

@@ -3,7 +3,7 @@ name: Hortensia
 type: character
 title: Hortensia
 created: 2026-09-21
-modified: 2026-09-21
+modified: 2026-09-24
 tags:
   - sailors-of-the-stars/Book/II
   - sailors-of-the-stars/Canon/Locked
@@ -13,6 +13,8 @@ tags:
 ---
 
 # Hortensia (locked — 2026-09-21)
+
+*Book label (CO-28, 2026-09-24): falls in the **[[Book IV]]** purges of [[Tullia]]'s agents and witches in the other nations' courts. How she falls is not specified — do not invent.*
 
 **Status:** Succubus; heads a practical **wind/water shipping-mage academy** in [[Oriens]] (the mercantile luxury east-coast state).
 

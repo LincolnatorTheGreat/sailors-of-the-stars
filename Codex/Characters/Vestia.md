@@ -3,7 +3,7 @@ name: Vestia
 type: character
 title: Vestia
 created: 2026-09-19
-modified: 2026-09-22
+modified: 2026-09-24
 tags:
   - sailors-of-the-stars/Canon/Locked
   - sailors-of-the-stars/Faction/Occidens
@@ -12,6 +12,8 @@ tags:
 ---
 
 # Vestia (locked — 2026-09-19)
+
+*Book label (CO-28, 2026-09-24): the fall of [[Severiana]] and [[Occidens]] is **[[Book III]]** (offensive campaigns). How she falls is not specified here — do not invent.*
 
 **Personal name locked — 2026-09-19: Vestia.** Title/role "the fire witch — glass cannon" remains the office. Full profile: [[Platonic Mage-Witches]] § The fire witch — glass cannon. *(Alias note: Vestia deliberately avoids any Fausta/Faustina collision.)*
 

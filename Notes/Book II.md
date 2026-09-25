@@ -2,7 +2,7 @@
 type: note
 title: Book II
 created: 2026-09-12
-modified: 2026-09-22
+modified: 2026-09-24
 tags:
   - sailors-of-the-stars/Arc/Kyouka_Helen_Faustina
   - sailors-of-the-stars/Book/II
@@ -12,7 +12,29 @@ tags:
   - sailors-of-the-stars/Theme/Contact
 ---
 
-# Book II — Kitsune Ambassador & Court Politics
+# Book II — The Faustina Arc, the Naval War, and the Industrialization of Aurelia
+
+*Retitled and reframed — CO-28 (2026-09-24). Old title: ~~Book II — Kitsune Ambassador & Court Politics~~ (superseded — CO-28). The Kitsune ambassador sequence and court politics below stay Book II content.*
+
+## Spine (locked — 2026-09-24; CO-28)
+
+**The Faustina antagonist arc; the naval war; military modernization and industrialization of all of [[Aurelia]].** Mostly defense and internal bootstrapping to true industrial-scale manufacturing, while dealing with Faustina's internal plots. Offensive but **limited strategic air campaigns** against the immediate neighbours [[Severiana]] and [[Occidens]]. **First fighter jets**, flown by [[Richter]]'s students. **Slave extractions begin**, by drone zeppelins escorted by fighters. Severiana presses the border with **raiding parties, not a full invasion**. Raiding ships come mostly from Occidens, some from Severiana. **[[Fulvia]] is introduced** here, but she is more of a Book III antagonist. **Ends with [[Narcissah]]'s first appearance to the reader, as the undead crow.**
+
+The series is **seven books**; **Act N = Book N**. Next: [[Book III]]. Overview spine: [[Overview#The seven-book spine (locked — 2026-09-24; CO-28)|Overview § The seven-book spine]].
+
+## Book II additions (locked — 2026-09-24; CO-28)
+
+- **Severiana presses the border with raiding parties, not a full invasion.** ([[Severiana]])
+- **Raiding ships come mostly from [[Occidens]], some from [[Severiana]].**
+- **Offensive but limited strategic air campaigns** against the immediate neighbours [[Severiana]] and [[Occidens]]. (The strategic air campaign only begins to accelerate in [[Book V]], under [[Curt Lemon]].)
+- **First fighter jets**, flown by [[Richter]]'s students (see § Manned fixed-wing aircraft below).
+- **Slave extractions begin**, by drone zeppelins escorted by fighters.
+- **[[Fulvia]] is introduced** here, but she is more of a [[Book III]] antagonist.
+- **Book II ends with [[Narcissah]]'s first appearance to the reader, as the undead crow.** See [[Narcissah#First appearances (locked — 2026-09-24; CO-28)|Narcissah § First appearances]].
+- [[Inari Haruka]] and [[Tetsuyama Kurenai]] **still arrive in Book II** (their arrival is tied to the girl's rescue).
+- **The Empress assembly** ([[Tetsuyama Kurenai]] names [[Kyouka]] once [[Faustina Aurelian|Faustina]]'s arc has played out) is **late Book II** (derived — CO-28).
+- Kyouka's thread in Book II: the Helen operation ([[02-27 Kyouka Contacts the Crew]]); the Empress assembly (derived, late II). Later books: [[Book III]] (first attempt on Haruka, default placement; Nao attack; tools of man; the wreck) · [[Book IV]] · [[Book V]].
+- **Moved out (CO-28):** steps 9–10 of the Kyouka / Helen / Faustina arc (Tamamo's invitation; Brandt first meets Tamamo) → [[Book III]], rewritten: the meeting happens on the **first formal visit to the [[Kitsune Empire]], once steamships are operational**.
 
 Locked gate (2026-09-08): Peaceful official first contact happens **after** the Lucius book — once the pioneers have a political footprint and unification is starting. No named kitsune on the page in Book I; Book I may mention an eastern fox-empire as an offstage polity.
 
@@ -51,8 +73,8 @@ Abdication is **not** in this list. It already happened at the end of Book I.
    - **Ruth's husband is hanged for his part in the treason; Felix and Ruth later marry** (locked — 2026-09-24; CO-27). He was cheating on Ruth and actively participated in Faustina's treason; he knew Ruth was an Imperial Nursemaid but not about the Ladies of Our Martyr, and kept his treason secret from her. Name OPEN — see [[Ruth the Maid]].
 7. Ninja report to [[Inari Tamamo]]: a kitsune child of the first succubus has been adopted by the imperial family. **That** is why Haruka (and [[Tetsuyama Kurenai]]) are allowed to go. The pout can still win the room. Science is not the reason Tamamo says yes.
 8. Haruka becomes the loud aunt who knows ears and tails. Kurenai tells the ancestor story when she is in-country.
-9. Tamamo asks Felix, Ruth, and the girl to visit. She sobs; the child looks like Kyouka before the monster. She becomes a cool grandmother every couple of years.
-10. [[Admiral Elias Brandt]] first meets Tamamo on those visits. Composure in the room, shake in private, Dori, Basilisk line, navy/Musashi confession, gift-phone, cosplay, wedding-skin proposal (greatest temptation; Dori proud), personal mirror, FTL noticed in orbit. Fertility-mod fall stays Books 3–4.
+9. ~~Tamamo asks Felix, Ruth, and the girl to visit. She sobs; the child looks like Kyouka before the monster. She becomes a cool grandmother every couple of years.~~ *superseded — CO-28: moved to [[Book III]] and rewritten (first formal visit to the [[Kitsune Empire]], once steamships are operational).*
+10. ~~[[Admiral Elias Brandt]] first meets Tamamo on those visits. Composure in the room, shake in private, Dori, Basilisk line, navy/Musashi confession, gift-phone, cosplay, wedding-skin proposal (greatest temptation; Dori proud), personal mirror, FTL noticed in orbit. Fertility-mod fall stays Books 3–4.~~ *superseded — CO-28: moved to [[Book III]] and rewritten (Brandt first meets Tamamo on the first formal visit to the Kitsune Empire, once steamships are operational; fertility arc late Book III → resolves Book V).*
 
 ---
 
@@ -95,7 +117,7 @@ Worksheet for Horn / Sea Horn / Spearfish masses and galley morale: [[Missile De
 
 ~~**Sea Horn, first blood (locked — 2026-09-19):** when the Sea Horn first erases a galley, the watching second ship's captain's first thought should be the Occidens fire witch...~~ **Corrected (locked — 2026-09-19):** the fire witch's introduction beat attaches to the **first ground-launched Ram's Horn anti-ship kill** (a stopgap measure below), not to Sea Horn's first galley-erasure — the witnessing captain's flashback to her own fiery destruction is her actual introduction beat. See [[Platonic Mage-Witches]] § Narrative technique note.
 
-**Amazon pirate queen & the submarine (locked — 2026-09-19):** full arc on [[Thalestris]]. Load-bearing for the endgame: she and Saxton are the first to sound the alarm on the lizardman invasion (zombie army walking across the seafloor, spotted via the sub's remote underwater viewing); afterward her invisible, teleport-capable submarine inserts/recover special-ops teams on the lizardman coastline. Her SEP-field-plus-glamor fleet defeats the colonists' orbital ISR advantage at first — a genuine capability gap, not colonial self-restraint.
+**Amazon pirate queen & the submarine (locked — 2026-09-19):** full arc on [[Thalestris]]. Load-bearing for the endgame: she and Saxton are the first to sound the alarm on the lizardman invasion (zombie army walking across the seafloor, spotted via the sub's remote underwater viewing) *(CO-28 Part 5, locked — 2026-09-24: **Book IV ends on Glyke's kidnapping of Saxton. The army is seen only through Restituta in II'red'uss's household; the sighting from the seafloor cruise opens Book V.** See [[Book IV]] · [[Book V]] · [[Glyke]] · [[Restituta]] · [[IIreduss]])*; afterward her invisible, teleport-capable submarine inserts/recover special-ops teams on the lizardman coastline. Her SEP-field-plus-glamor fleet defeats the colonists' orbital ISR advantage at first — a genuine capability gap, not colonial self-restraint.
 
 **Two nation-state antagonists, introduced in parallel through the raiding arc (locked — 2026-09-19):**
 - **The lightning berserker ([[Severiana]] — see [[Platonic Mage-Witches]]):** personally raids **aboard ship** — her established non-lethal disable ability lets her effectively **taser captives at ~100 paces for live capture**, giving Severiana a real strategic reason to deploy her.
@@ -103,11 +125,13 @@ Worksheet for Horn / Sea Horn / Spearfish masses and galley morale: [[Missile De
 
 ### Manned fixed-wing aircraft and the wyvern-order air war (locked — 2026-09-19)
 
+*Book placement (locked — 2026-09-24; CO-28):* the fighters and zeppelin-escort work start in Book II; **[[Orithyia]]'s climactic duel below comes late in [[Book III]]'s air war.*
+
 - Book II: **manned fixed-wing PDE aircraft** appear; [[Richter]] is flight instructor. Trainers have **remote-override hardware** (reuses the established remote/radio-control base). Trainees become "his flying circus, his fellow gallant knights of the skies" (WWI Jagdgeschwader echo, extends his chivalric self-image).
 - **Two-stage progression, NOT simultaneous:** (1) initially **single-seat fighters with no transport capacity** — role is **escort only**, reusing Richter's established "ambulance escort" mission in the new context of protecting zeppelin slave-extraction runs from the wyvern orders, who now **systematically hunt zeppelins across other states' airspace** because they have built their own **heliograph-based air-raid warning network**, modeled on the colonists' telegraph system — adversary adaptation, not new invention for them; (2) only once Sasha shifts to **actual strategic bomber airframes** (structural capacity for a winch/reel) do the aircraft gain **skyhook extraction** capability themselves, retiring the zeppelin-plus-escort model.
 - Does not compete with [[Cloudrunner]]'s personal-transport role.
 - **Air Marshal = [[Orithyia]]** (name locked — 2026-09-21; Cycle 14 airfield/rocket path locked — 2026-09-22). Face of the wyvern orders' air-defense network and recurring personal rival of [[Saxton Hale]]'s wyvern-liberation missions.
-- **Major payoff — climactic aerial duel (locked — 2026-09-19):** her mount is **[[Cloudrunner]]'s mother** — a muzzled, dominated wyvern with no genuine bond to her rider. Mid-duel, **maternal instinct lets her betray her master to protect her child** — which is what actually defeats the Air Marshal. Domination fails under real pressure while Saxton/Cloudrunner's genuine bond holds. Saxton **unmuzzles her** afterward; she is released to live wild and free, visited regularly rather than re-captured — resolves the session's central wyvern-taming theme: **genuine loyalty and freedom aren't in conflict; only domination and freedom are.**
+- **Major payoff — climactic aerial duel (locked — 2026-09-19):** her mount is **[[Cloudrunner]]'s mother** — a muzzled, dominated wyvern with no genuine bond to her rider. Mid-duel, **maternal instinct lets her betray her master to protect her child** — which is what actually defeats the Air Marshal. *(Book placement — CO-28: late in [[Book III]]'s air war.)* Domination fails under real pressure while Saxton/Cloudrunner's genuine bond holds. Saxton **unmuzzles her** afterward; she is released to live wild and free, visited regularly rather than re-captured — resolves the session's central wyvern-taming theme: **genuine loyalty and freedom aren't in conflict; only domination and freedom are.**
 
 ### Wingships (locked — 2026-09-16; trimaran / foils 2026-09-17)
 
@@ -177,7 +201,9 @@ Inversion of Earth's order: **satellite repeaters exist before any local wireles
 ### Reconciliation with existing Book II opening — TO CONFIRM (dual-track)
 Existing lock above: Book II *opens* with witchery on the page and [[Faustina Aurelian]] clawing the court back. This naval lead-in is also locked as the Book II wartime opening. **Presumably both run together** (external naval crisis + internal court plot); Faustina exploiting the crisis is a natural link. **TO CONFIRM** — do not delete either lock until confirmed.
 
-Related: [[Overview]] · [[Book I]] · [[Books 3-4]] · [[Endgame]] · [[Plot Outline Book II Locks]] · [[Book I — Structure Draft]] · [[TODO]] · [[Faustina Aurelian]] · [[Saxton Hale]] · [[Jīnshū]] · [[Missile Design]]
+*CO-28 note (2026-09-24):* the Book II spine names both — "the Faustina antagonist arc; the naval war" — as Book II's core, so both are Book II content. How the opening interleaves them is still to confirm.
+
+Related: [[Overview]] · [[Book I]] · [[Book III]] · [[Book IV]] · [[Book V]] · [[Book VI]] · [[Book VII]] · [[Books 3-4]] (stub) · [[Endgame]] (stub) · [[Plot Outline Book II Locks]] · [[Book I — Structure Draft]] · [[TODO]] · [[Faustina Aurelian]] · [[Saxton Hale]] · [[Jīnshū]] · [[Missile Design]]
 
 ## Orithyia airfield raids + rockets/SACLOS (locked — 2026-09-22)
 
