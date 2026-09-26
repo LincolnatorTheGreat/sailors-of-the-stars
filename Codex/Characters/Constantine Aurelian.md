@@ -24,7 +24,7 @@ startingPoint: On the run after being discovered with Scripture; hidden brillian
 goal: "To be worthy — later declared publicly: to become the archetype every future brave, wise, and great leader and hero will be cut from."
 expectedChange: "Hidden brilliance → sanctuary → conversion late Book I → proposal/acceptance with Sasha (end of Book I; wedding TO CONFIRM) → abdication coda / Crown of Thorns / Faustina mask-off order per RULED 2026-09-16 → restorer who still asks if he is worthy → the Inversion speech → fall after Narcissah's forgive-then-laugh scheme and Apotheosis (A10/A11: believes he forgave too late) → rise OPEN (Felix answer superseded; replacement OPEN) → epilogue: son takes the podium against the Satyr's daughter in the Apotheosis-vs-tracts replacement debate (A12)."
 created: 2026-09-12
-modified: 2026-09-24
+modified: 2026-09-25
 tags:
   - sailors-of-the-stars/Arc/Constantine
   - sailors-of-the-stars/Book/Endgame
@@ -346,6 +346,12 @@ Ties together several threads as a major scene:
 - **Arc lamps remain** — he uses lightning as **arc-lamp illumination** to deny her any shadow to teleport through — a consistent application of the base spell family.
 - **The exit (2026-09-19):** the lamps are **too bright for a darkness cloak — that is NOT the exit.** She **detaches her own skin**, steps from **the shadow of that hide**, and **regrows** the skin (see [[Kyouka]] § Lamps, skin-shed, fake death). A hard-won, specific escape, not an anticlimactic failure.
 - **Confirmed (locked — 2026-09-19):** this is the **direct trigger for her fake-death arc ([[05-36 Kyouka's Fake Death]], already locked)** — the closest she's ever come to dying, the natural catalyst for deciding disappearance is necessary. **Skin-shed is NOT the fake death** — it is the narrow escape that convinces her fake death is necessary (war mages now have a total counter even behind civilians), and the **idea-source for a later head-detach** (idea only, not the mechanism of 05-36; the 05-36 mechanism is head-severing via graft principle). See [[Kyouka]] § Lamps, skin-shed, fake death.
+
+## Who knows about the warheads (locked — 2026-09-25; CO-29)
+
+- **Constantine and [[Lucius Aurelian|Lucius]] know** about the colonists' nuclear warheads, from the Book I terror ladder ([[01-59 The Terror Ladder]]).
+- **He tells [[Laelius Terentius|Laelius]]** **when Laelius is promoted to admiral**, because Laelius needs the **ship lockdown procedures for a nearby nuclear detonation**. Laelius is told **before** his harbor entrance in the [[Kitsune Empire]].
+- Context: the warheads are **classified, but an open secret among the pioneers**. A number of [[Longinus]] missiles (the MRBM system) have **extremely high security** and are kept at **permanent operational status**; **at least two missiles at each launch site** carry warheads on a bus that looks identical from outside. The carrier also carries a **small magazine of nuclear gravity bombs**. Full text: [[Endgame Locks#Who knows about the warheads (locked — 2026-09-25; CO-29)|Endgame Locks § Who knows about the warheads]] · [[Longinus]].
 
 ## Pre-bat humiliation (locked — 2026-09-11; election almost-sister superseded — CO-26 / 2026-09-24)
 

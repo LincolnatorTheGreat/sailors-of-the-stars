@@ -8,7 +8,7 @@ aliases:
   - Elias Brandt
   - Admiral Brandt
 created: 2026-09-12
-modified: 2026-09-24
+modified: 2026-09-25
 tags:
   - sailors-of-the-stars/Book/I
   - sailors-of-the-stars/Book/II
@@ -43,6 +43,17 @@ tags:
 
 - **His line, the dramatization of the colonists' hidden nuclear arsenal:** *"Let us disabuse these primitive cultists of the notion that the power of the sun is on their side. ... Get me the football."* See [[Endgame Locks]] § Nuclear reveal — the arsenal.
 - He authorized [[Sasha Veld]]'s warheads **only under a real authorization chain with PAL systems** (already built in by Sasha) — his standing resistance to the arsenal, and the discipline behind the reveal. See [[Sasha Veld]] § The arsenal she built.
+
+### Longinus and Dragonfly (locked — 2026-09-25; CO-29)
+
+The MRBM system is **[[Longinus]]**; its drone payload is **[[Dragonfly]]**. Its **public, non-nuclear role is rapid drone deployment**: on a report of [[Kyouka]], a Longinus launch puts Dragonfly drones with thermal cameras overhead within a few minutes, anywhere on the continent. **At least two missiles at each launch site** carry warheads on a **different payload bus that looks identical from outside**, so every Longinus site is also a nuclear site. *(derived — CO-29)* The [[Book V]] nuclear release comes from these same silos. Full specifications: [[Longinus]] · [[Dragonfly]].
+
+### Who knows about the warheads (locked — 2026-09-25; CO-29)
+
+- **Classified, but an open secret among the pioneers.** A number of Longinus missiles have **extremely high security** and are kept at **permanent operational status**, so almost everyone on the site crews knows. The **pioneer crew** knows they have nuclear warheads and knows how [[Astrassil]]'s engine works (see CO-29 Part 6, item 2). They know it would not be hard to put a nuclear RV in the tip of this missile. The guess is obvious, but **officially they aren't supposed to know**.
+- **Locals who know:** **[[Constantine Aurelian|Constantine]] and [[Lucius Aurelian|Lucius]]**, from the Book I terror ladder; **[[Laelius Terentius|Laelius]]**, told by Constantine **when he is promoted to admiral**, because he needs the **ship lockdown procedures for a nearby nuclear detonation** — told **before** his harbor entrance in the [[Kitsune Empire]].
+- **The carrier** also carries a **small magazine of nuclear gravity bombs** its aircraft can drop. Some **locals aboard** know there are secret, very special bombs that must be kept absolutely secret. They **don't know what a nuke is** or how destructive these are. *(derived — CO-29)* The Book V reveal hits these sailors personally.
+- Full text: [[Endgame Locks#Who knows about the warheads (locked — 2026-09-25; CO-29)|Endgame Locks § Who knows about the warheads]].
 
 ## Character Arc
 He refuses because of doctrine, command example, and a dead wife's memory. Tamamo's honor (not dangling the *imperial* backbone for a night, even in full breeding frenzy) is when he starts to respect her as more than a picture. Epilogue remains: she abdicates, converts, marries him, large family.

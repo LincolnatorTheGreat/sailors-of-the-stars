@@ -2,7 +2,7 @@
 type: note
 title: Book I
 created: 2026-09-12
-modified: 2026-09-24
+modified: 2026-09-25
 tags:
   - sailors-of-the-stars/Arc/Lucius_Realization
   - sailors-of-the-stars/Book/I
@@ -220,7 +220,7 @@ Source: [[Book I — Structure Draft]] §14 (S4 order).
 - **Name (locked — 2026-09-16):** **Ram's Horn** / plural **Ram's Horns** (~~Horn of Jacob~~). Functional replacement for a **battering ram**, with a biblical nod to the **rams' horns** blown at Jericho under **Joshua** (Joshua 6) — not Jacob; that misattribution is why it was renamed.
 - The **Ram's Horn** prototype (wall-buster) comes **after** the Jericho demonstration.
 - It also shows Lucius that **telegraph relays can guide a weapon** to hit a specific target accurately, in contrast to unguided rocket artillery.
-- **Refinement, not supersession,** of [[Book I Contact]]'s "Lucius derives kinetic kill from Newton": the Horn prototype is the spark. Detail: [[Lucius Aurelian]].
+- **Refinement, not supersession,** of [[Book I Contact]]'s "Lucius derives kinetic kill from Newton": the Ram's Horn prototype is the spark. Detail: [[Lucius Aurelian]].
 
 ---
 

@@ -4,7 +4,7 @@ title: Book IV
 aliases:
   - Book 4
 created: 2026-09-24
-modified: 2026-09-24
+modified: 2026-09-25
 tags:
   - sailors-of-the-stars/Book/IV
   - sailors-of-the-stars/Canon/Locked
@@ -22,7 +22,7 @@ tags:
 
 Lincoln's words, condensed (CO-28 Part 1):
 
-**The elves' desperate plea for help, and the hunt for Kyouka.** Gunboat diplomacy with the **aircraft carrier**, with [[Saxton Hale]]; **[[Laelius Terentius|Laelius]] becomes an admiral**; his **Commodore Perry harbour entrance in the Kitsune Empire**; his **romance with Tamamo's successor** ([[Suzu — Tamamo's successor daughter|Suzu]]). **[[Thalestris]] and her submarine.** **[[Tullia]]'s agents and witches in the other nations' courts are exposed and removed one by one** until she has no allies left. **Her fall is the fall of [[Mediterranea]] as resistance.** By the end of Book IV every other successor state is **allied, tributary or a protectorate** (see 3.1). Early in Book IV, the **Restituta side story** introduces the lizardmen (see 4.2). **The undead army is not shown in Book IV** except through Restituta's view from inside [[IIreduss|II'red'uss]]'s household. **Ends on a loose thread:** Saxton is kidnapped into Thalestris's submarine by a **teleporting [[Glyke]]**.
+**The elves' desperate plea for help, and the hunt for Kyouka.** ~~Gunboat diplomacy with the **aircraft carrier**~~ **carrier air-show visit, reminiscent of Perry** *(superseded — CO-29, as applied to the Kitsune visit; see § The Kitsune visit below)*, with [[Saxton Hale]]; **[[Laelius Terentius|Laelius]] becomes an admiral**; his ~~**Commodore Perry harbour entrance in the Kitsune Empire**~~ **harbour entrance in the Kitsune Empire, a showy air show only reminiscent of Perry** *(superseded — CO-29)*; his **romance with Tamamo's successor** ([[Suzu — Tamamo's successor daughter|Suzu]]). **[[Thalestris]] and her submarine.** **[[Tullia]]'s agents and witches in the other nations' courts are exposed and removed one by one** until she has no allies left. **Her fall is the fall of [[Mediterranea]] as resistance.** By the end of Book IV every other successor state is **allied, tributary or a protectorate** (see 3.1). Early in Book IV, the **Restituta side story** introduces the lizardmen (see 4.2). **The undead army is not shown in Book IV** except through Restituta's view from inside [[IIreduss|II'red'uss]]'s household. **Ends on a loose thread:** Saxton is kidnapped into Thalestris's submarine by a **teleporting [[Glyke]]**.
 
 ## Scenes (Act 4 — CO-28 Part 2)
 
@@ -59,6 +59,15 @@ Detail and beat order: [[Kyouka]] · [[Tullia]] · [[Richter]].
 
 [[Sasha Veld]] begins building the MRBM arsenal after the **elf-mass-rape revelation** ([[05-35 Elves and the Long Hunt]]) — her friendship with [[Willow]] and the horror of what was done to the elves give her a personal motive to build something able to finally kill [[Kyouka]]. Full detail: [[Sasha Veld]] § The arsenal she built · [[Endgame Locks]] § Nuclear reveal.
 
+### Longinus and Dragonfly in Book IV (locked — 2026-09-25; CO-29)
+
+- The MRBM system is **[[Longinus]]**; its drone payload is **[[Dragonfly]]** (ISR / loitering drone). Full specifications: [[Longinus]] · [[Dragonfly]].
+- **Public, non-nuclear role: rapid drone deployment.** On a report of [[Kyouka]], a Longinus launch puts Dragonfly drones with thermal cameras overhead **within a few minutes, anywhere on the continent**. This is the public reason for the locked siting: above-ground silos spread around the continent for short response times.
+- **Warhead missiles hidden in plain sight.** **At least two missiles at each launch site** carry warheads, on a **different payload bus that looks identical from outside**. Every Longinus site is therefore also a nuclear site.
+- **Timing** *(derived — CO-29)*. Longinus is built in Book IV together with the arsenal (CO-28 §3.3). It is used throughout the Book IV hunt. The [[Book V]] nuclear release comes from these same silos.
+- *(derived — CO-29)* The mid-hunt refusal of the ~30 kt shot is now concrete: the drones that found her came from a site where the missile in the next silo could have ended her.
+- **[[Laelius Terentius|Laelius]] is told about the warheads** by [[Constantine Aurelian|Constantine]] **when he is promoted to admiral**, **before** his harbor entrance in the Kitsune Empire (locked — 2026-09-25; CO-29). See [[Endgame Locks#Who knows about the warheads (locked — 2026-09-25; CO-29)|Endgame Locks § Who knows about the warheads]].
+
 ## Political Payload — Reunification (Books 3–4)
 
 *Moved from [[Books 3-4]] (CO-28).*
@@ -79,9 +88,16 @@ This is the core political outcome of ~~Books 3–4~~ **Book IV** *(superseded �
 
 - **Restituta side story (early Book IV):** [[Restituta]], a household servant in [[IIreduss|II'red'uss]]'s home, introduces the lizardmen to the reader, along with [[Narcissah]], II'red'uss and [[Marcus Aurelian|Marcus the chair]] as characters. **The reader learns of the invasion planning through Marcus's conversations with her.** **The undead army is not shown in Book IV** except through Restituta's view from inside II'red'uss's household.
 - **Early in Book IV** [[Narcissah]] takes [[Richter]] (the head) from the wreck and brings it back to II'red'uss **on the same ship as the slave traders [[Thalestris]] sold Restituta to** ([[05-34 Undead Richter]]).
-- Gunboat diplomacy with the **aircraft carrier**, with [[Saxton Hale]]; **[[Laelius Terentius|Laelius]] becomes an admiral**; his **Commodore Perry harbour entrance in the [[Kitsune Empire]]**; his **romance with Tamamo's successor** ([[Suzu — Tamamo's successor daughter|Suzu]]). Carrier timing (commissioned end of Book III vs arrives in Book IV) is CO-28 Part 6 item 7 — open.
+- ~~Gunboat diplomacy with the **aircraft carrier**~~ **carrier air-show visit, reminiscent of Perry** *(superseded — CO-29, as applied to the Kitsune visit)*, with [[Saxton Hale]]; **[[Laelius Terentius|Laelius]] becomes an admiral**; his ~~**Commodore Perry harbour entrance in the [[Kitsune Empire]]**~~ **harbour entrance in the [[Kitsune Empire]], a showy air show only reminiscent of Perry** *(superseded — CO-29)*; his **romance with Tamamo's successor** ([[Suzu — Tamamo's successor daughter|Suzu]]). Carrier timing (commissioned end of Book III vs arrives in Book IV) is CO-28 Part 6 item 7 — open.
 - **[[Thalestris]] and her submarine.** Earlier Thalestris–Saxton cat-and-mouse in Book IV consists of boarding captures ending in rescues, per [[Glyke]]'s lock ("except the submarine").
 - **Ends on a loose thread:** Saxton is kidnapped into Thalestris's submarine by a **teleporting [[Glyke]]**. The existing lock still applies: his tracker can't broadcast through the ocean surface, so no rescue is possible.
+
+## The Kitsune visit (RULED — 2026-09-25; CO-29)
+
+- **The [[Kitsune Empire]] visit is not gunboat diplomacy.** By then the Kitsune Empire are **mostly allies**.
+  - It is a **showy air show**: aircraft do overflights shooting **flares and fireworks**.
+  - The performance is only **reminiscent** of Commodore Perry.
+- The CO-28 wording "gunboat diplomacy with the aircraft carrier", as applied to this visit, is amended above to "carrier air-show visit, reminiscent of Perry" (CO-29). Same amendment on [[Laelius Terentius]].
 
 ## Book IV ending (locked — 2026-09-24; CO-28 Part 5)
 

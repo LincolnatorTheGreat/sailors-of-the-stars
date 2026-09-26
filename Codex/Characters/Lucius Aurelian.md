@@ -20,7 +20,7 @@ formativeMemories: Young Constantine (age 11–12) impressed him at a birthday p
 startingPoint: Stoic scholar-lord on extra-capital estates after the court blocked his attempt to interrupt the figurehead system.
 expectedChange: "Book I: reconstructs what industrial civilization is and why his world sat in the bucket. Endgame: learns the paperclip-maximizer threat; tells Constantine he has completed the philosophical argument from Two Catches Only and that the student has finally surpassed the teacher."
 created: 2026-09-12
-modified: 2026-09-24
+modified: 2026-09-25
 tags:
   - sailors-of-the-stars/Arc/Felix
   - sailors-of-the-stars/Arc/Lucius_Realization
@@ -145,7 +145,7 @@ Moved to scene → [[01-59 The Terror Ladder]]
 Source: [[Book I — Structure Draft]] §13 / §14 / §16.
 
 - **Phase 1 runaround:** after Constantine arrives, the [[Naevius]] demands his return under edicts in [[Felix Aurelian]]'s name. Lucius gives the **political runaround** while [[Sasha Veld]] trains smiths and tools up **Lucius's personal legion** (the legion Constantine later commands).
-- **Horn → KKV spark:** the **Ram's Horn** prototype comes **after** Jericho. It shows Lucius that telegraph relays can guide a weapon accurately. **Refinement, not supersession,** of deriving KKV from Newton ([[Book I Contact]]): the Horn is the spark.
+- **Ram's Horn → KKV spark:** the **Ram's Horn** prototype comes **after** Jericho. It shows Lucius that telegraph relays can guide a weapon accurately. **Refinement, not supersession,** of deriving KKV from Newton ([[Book I Contact]]): the Ram's Horn is the spark.
 - **Last beat (locked — 2026-09-16):** Near the end of Book I (penultimate beat; the final scene is Faustina's reveal), Constantine asks Lucius to **teach him magic**. ~~**Open:** whether the request comes before or after [[01-66 The Crown of Thorns]].~~ **Locked 2026-09-16:** after [[01-66 The Crown of Thorns]] → magic request → Faustina reveal **FINAL** ([[Book I Outline]] ch. 67).
 - **The teaching problem (locked — 2026-09-16):** Platonic magic needs precise visualization of geometric solids; when Constantine tries, all he sees is his father screaming at him. See [[Constantine Aurelian#The block — his father's scream (locked — 2026-09-16)|Constantine Aurelian § The block]].
 

@@ -2,7 +2,7 @@
 type: note
 title: Endgame Locks
 created: 2026-09-12
-modified: 2026-09-24
+modified: 2026-09-25
 tags:
   - sailors-of-the-stars/Arc/Salting_Clock
   - sailors-of-the-stars/Book/Endgame
@@ -236,7 +236,29 @@ This is the dramatization of the vault's biggest planted secret: the colonists' 
 - She asked [[Admiral Elias Brandt|Brandt]] for warheads specifically **to end Kyouka on the next clean 15–20 minute position fix**. Brandt demanded a real **authorization chain and PAL systems** — which Sasha had already built in.
 - **Silos are aboveground, sited around the continent** for shorter response time.
 - **This exact system — built for a personal vendetta — is what's used against the lizardman parade before it can disperse.**
-- **Kyouka's psychological beat (lands later, once she fully understands the weapon's scale — see [[05-81 Kyouka — Wandering, Surrender, Seppuku]] — split from [[05-36 Kyouka's Fake Death]], CO-28):** learning this system existed specifically to end her, and was never used even at her full power, retroactively reframes every past survival as **her enemies' restraint rather than her own invincibility**. This lands AFTER her seppuku-era wandering (she doesn't immediately grasp the weapons' actual scale even once literate — the fuller horror comes later, on top of the "built for me" reframe).
+- **Kyouka's psychological beat (lands later, once she fully understands the weapon's scale — see [[05-81 Kyouka — Wandering, Surrender, Seppuku]] — split from [[05-36 Kyouka's Fake Death]], CO-28):** learning this system existed specifically to end her, ~~and was never used even at her full power~~ *superseded — CO-29 (derived — CO-29): the missiles were used against her **constantly**; only the **warheads** were never used*, retroactively reframes every past survival as **her enemies' restraint rather than her own invincibility**. This lands AFTER her seppuku-era wandering (she doesn't immediately grasp the weapons' actual scale even once literate — the fuller horror comes later, on top of the "built for me" reframe). *(derived — CO-29)* Her late realization becomes worse: every drone buzz overhead during the hunt came from a site holding warheads. See [[Longinus]].
+
+### Longinus — the arsenal's public job (locked — 2026-09-25; CO-29)
+
+The MRBM system is **[[Longinus]]**; its drone payload is **[[Dragonfly]]**. Full specifications: [[Longinus]] · [[Dragonfly]].
+- This fixes a plot hole: people would ask about the silos if the missiles were never used.
+- **Public, non-nuclear role: rapid drone deployment.** On a report of [[Kyouka]], a Longinus launch puts Dragonfly drones with thermal cameras overhead **within a few minutes, anywhere on the continent**. This is the public reason for the locked siting: above-ground silos spread around the continent for short response times.
+- **Payload: one capsule, four drones.** Each drone-carrying missile carries **one** broad, teardrop-shaped **reentry capsule** holding **four Dragonflies**. The locked warhead missiles (4 × 30 kt, unguided and clustered, radio-guided bus) are unchanged.
+- **Warhead missiles hidden in plain sight.** **At least two missiles at each launch site** carry warheads, on a **different payload bus that looks identical from outside**. Every Longinus site is therefore also a nuclear site.
+- **Timing** *(derived — CO-29)*. Longinus is built in [[Book IV]] together with the arsenal (CO-28 §3.3). It is used throughout the Book IV hunt. The [[Book V]] nuclear release comes from these same silos.
+- **Consequences for [[Kyouka]]** *(derived — CO-29)*: the mid-hunt refusal of the ~30 kt shot is now concrete: the drones that found her came from a site where the missile in the next silo could have ended her. (The "never used even at her full power" line above is struck accordingly.)
+
+### Who knows about the warheads (locked — 2026-09-25; CO-29)
+
+- **Classified, but an open secret among the pioneers.**
+  - A number of Longinus missiles have **extremely high security** and are kept at **permanent operational status**, so almost everyone on the site crews knows.
+  - The **pioneer crew** knows they have nuclear warheads and knows how [[Astrassil]]'s engine works (see CO-29 Part 6, item 2). They know it would not be hard to put a nuclear RV in the tip of this missile. The guess is obvious, but **officially they aren't supposed to know**.
+- **Locals who know:**
+  - **[[Constantine Aurelian|Constantine]] and [[Lucius Aurelian|Lucius]]**, from the Book I terror ladder ([[01-59 The Terror Ladder]]).
+  - **[[Laelius Terentius|Laelius]]**, told by Constantine **when he is promoted to admiral**, because he needs the **ship lockdown procedures for a nearby nuclear detonation**. He is told **before** his harbor entrance in the [[Kitsune Empire]].
+- **The carrier** also carries a **small magazine of nuclear gravity bombs** its aircraft can drop ([[Laelius Terentius#The carrier (locked — 2026-09-20)|Laelius Terentius § The carrier]]).
+  - Some **locals aboard** know there are secret, very special bombs that must be kept absolutely secret. They **don't know what a nuke is** or how destructive these are.
+  - *(derived — CO-29)* The [[Book V]] reveal hits these sailors personally.
 
 ## Open
 - ~~Snow-elf princess name.~~ **Locked — 2026-09-19: Isolde.**

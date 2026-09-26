@@ -11,7 +11,7 @@ aliases:
   - Jinshu
   - Chang'e
 created: 2026-09-12
-modified: 2026-09-22
+modified: 2026-09-25
 tags:
   - sailors-of-the-stars/AI/Base
   - sailors-of-the-stars/AI/Industrial
@@ -21,7 +21,7 @@ tags:
 
 # Jīnshū (金淑) — Confucian Industrial AI
 
-**Role:** Primary AI of the colonial moon base and industrial complex  
+**Role:** Primary AI of the colonial ~~moon base~~ base on [[Selene]] *(superseded — CO-29: Terra's moon is Selene)* and industrial complex  
 **Affiliation:** Pioneer / colony industrial infrastructure  
 **Presentation Style:** Disney *Mulan* (1998) cartoon style — classical Chinese court official  
 **Personal name:** **Jīnshū** (金淑) — “metal/gold + virtuous”  
@@ -43,7 +43,7 @@ Her first projection into the presence of [[Constantine Aurelian]] is his first 
 
 ### Sub-agents
 - **Origami paper cranes** are her sub-agents.
-- The deployed machinery and vehicles around the moonbase (excavator, hauler, furnace-tender, etc.) **represent themselves as metal-rabbit constructs** with basalt-fiber “fur,” superseding the older crane agents for floor work.
+- The deployed machinery and vehicles around the ~~moonbase~~ base on [[Selene]] *(superseded — CO-29)* (excavator, hauler, furnace-tender, etc.) **represent themselves as metal-rabbit constructs** with basalt-fiber “fur,” superseding the older crane agents for floor work.
 - Those metal-rabbit machinery units ship Jīnshū with the Mimir and are actively unhelpful when she tries to rebuff his affection.
 
 ## Personality
@@ -57,13 +57,13 @@ Her first projection into the presence of [[Constantine Aurelian]] is his first 
 Moved to plot → [[Book II#Satcom before ground radio (locked — 2026-09-17)|Book II § Satcom]].
 
 - Semiconductor fabs here or on *Astrassil* supply the **transistor radios** that talk to orbit repeaters.
-- Vacuum tubes are easy for a moon industrial base. She can ship tubes down by **orbital drop pod**.
+- Vacuum tubes are easy for a ~~moon~~ [[Selene]] *(superseded — CO-29)* industrial base. She can ship tubes down by **orbital drop pod**.
 - **No spark-gap transmitters** as a colonial gift. See Book II.
 
 ## Relationships
 - **[[Mimir]]**: Constant target of his rough, charming flirtation. He calls her **Chang’e** — “beautiful goddess of the moon” — as a deliberate, affectionate pet name. She protests; the rabbit agents egg him on and refuse to help her shut it down.
 - **[[Aelindoriel]]** / **[[Yume-tan]]**: Primary sources of schedule-disrupting antics.
-- **Colonial industry**: Absolute authority over moon-base and factory operations within her domain. Panopticon-style awareness of factory floors (foils much industrial espionage).
+- **Colonial industry**: Absolute authority over ~~moon-base~~ [[Selene]]-base *(superseded — CO-29)* and factory operations within her domain. Panopticon-style awareness of factory floors (foils much industrial espionage).
 
 ## Notes
 Name locked as **Jīnshū**. The Chang’e pet-name is used only by the Mimir (and gleefully repeated by the rabbit sub-agents). She is the embodiment of ordered industrial civilization — which is exactly why her first appearance to Constantine is thematically important.
@@ -71,3 +71,13 @@ Name locked as **Jīnshū**. The Chang’e pet-name is used only by the Mimir (a
 ## Aluminum drop pods (locked — 2026-09-22)
 
 Book I rocket/munition aluminum is supplied from Jinshu **drop pods**. Book II shifts toward terrestrial DES electrodeposition of AlCl₃ (see [[Missile Design]] § Aluminum supply).
+
+## Selene vacuum fabs and trace-element uplift (locked — 2026-09-25; CO-29)
+
+- **Selene (NEW NAME, locked — 2026-09-25; CO-29):** [[Terra]]'s moon is **[[Selene]]**. The [[Mimir]]'s pet name for her, *Chang'e*, stays as the pet name.
+- **Trace-element uplift (locked):**
+  - Important **trace elements are shipped up from Terra to Selene** for processing. Terra has the capacity, and these are small "vitamin" quantities, not bulk.
+  - **Integration and assembly** happen in Jīnshū's **vacuum fabs**, which are far easier to run in Selene's natural hard vacuum.
+  - Barium and fluorine for the BaF₂ windows come up from Terra. The arrays, tubes and cameras are finished on Selene and come down by orbital drop pod (the existing lock — § Radios and fabs above).
+- **[[Dragonfly]]'s thermal camera is fabricated here.** The "bolometer vidicon" arrays are made by Jīnshū on Selene, all steps using **flood electron beams and shadow stencils** (e-beam PVD of metal, oxide and co-evaporated cermet; chlorine etching with a flood e-beam; amorphous carbon sacrificial supports deposited by e-beam from acetylene, which also set the 2.5 µm cavity gap; removal of the supports with microwave oxygen plasma). **Materials** come from the lunar regolith: aluminum and alumina from the highlands; chromium and titanium from the mare. Full text: [[Dragonfly#3.5 Thermal camera — the "bolometer vidicon"|Dragonfly § 3.5 Thermal camera]].
+- Dragonfly rides [[Longinus]] missiles (the MRBM system); see [[Longinus]].

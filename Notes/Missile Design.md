@@ -2,14 +2,14 @@
 type: note
 title: Missile Design
 created: 2026-09-17
-modified: 2026-09-22
+modified: 2026-09-25
 tags:
   - sailors-of-the-stars/Book/II
   - sailors-of-the-stars/Canon/Locked
   - sailors-of-the-stars/Flow/Outline
 ---
 
-# Missile Design — Horn family
+# Missile Design — Ram's Horn family
 
 Worksheet behind the locked loads on [[Book II]]. Point designs and names live there. This page keeps the arithmetic and the morale effect so the plot page stays thin.
 
@@ -25,7 +25,7 @@ Related plot: [[Book II#Ram's Horn — what the wall round is (locked — 2026-0
 | **Sea Horn** | First-gen anti-ship; port raids | ~50 kg thermobaric | First-gen **wingships** |
 | **Spearfish** | Second-gen anti-ship; magazine depth | 20 kg thermobaric | Later wingships / navy |
 
-All three are **wire-guided MCLOS**, flown like an ATGM. The Horn is **not** an ATGM and **not** a bunker-buster whose object is what sits behind the wall. The object of the Horn **is the wall**.
+All three are **wire-guided MCLOS**, flown like an ATGM. The Ram's Horn is **not** an ATGM and **not** a bunker-buster whose object is what sits behind the wall. The object of the Ram's Horn **is the wall**.
 
 **Earth-cavalry as the ATGM driver (2026-09-19):** the steppe earth-witch centaur tribe ([[Platonic Mage-Witches]] § Earth golem mage-witches; [[Kyouka]] § The earth-witch steppe tribe) — stone-armor strength, steel bows at heavy-/siege-crossbow draw, rapid fire, shock charge, hardened against bullets — is the **primary in-setting reason for later tandem-charge and shaped-charge ATGMs**. **Ram's Horn is UNCHANGED:** it collapses a thick stone-and-earth city wall; it is still **not** an ATGM.
 
@@ -48,7 +48,7 @@ US Army breaching formula: P = R^3 K C
 
 Embed then burst (C ≈ 1): R = 3.5 m = 11.5 ft, R^3 ≈ 1520. P ≈ 1520 × 0.27 × 1.0 ≈ 410 lb TNT ≈ 185 kg. One such charge opens on the order of 2R ≈ 7 m of curtain.
 
-Face-slap without embed: ~330 kg TNT. If the Horn is a wall-wrecker it should **bury the charge**.
+Face-slap without embed: ~330 kg TNT. If the Ram's Horn is a wall-wrecker it should **bury the charge**.
 
 Nitrostarch RE vs TNT for this purpose: ~0.9–1.0. Treat fill mass ≈ TNT mass.
 
@@ -56,7 +56,7 @@ Nitrostarch RE vs TNT for this purpose: ~0.9–1.0. Treat fill mass ≈ TNT mass
 
 **Launch (locked — 2026-09-17):** on land, from a **heavy cart or dedicated launch vehicle** (Book I siege). **At sea**, only the **first ironclads** carry the full Ram's Horn; the wingships do not.
 
-**Penetration and fusing (locked — 2026-09-17):** the Horn **kinetically penetrates** the wall before exploding.
+**Penetration and fusing (locked — 2026-09-17):** the Ram's Horn **kinetically penetrates** the wall before exploding.
 - **Primary fuse:** a **contact fuse on the rear control fins**. It fires when the fins reach the wall face, i.e. once the body is buried. It is not a timed delay.
 - **Time fuse:** a **self-destruct**, in case the round goes completely off course.
 
@@ -66,9 +66,9 @@ Nitrostarch RE vs TNT for this purpose: ~0.9–1.0. Treat fill mass ≈ TNT mass
 - A terminal boost, or a hardened nose, helps a slow wire-guided round get its body in.
 
 
-Fatter earth rampart (5–6 m mixed fill, still embedded) climbs toward ~500 kg TNT — a different missile or a two-round volley. Do not use that as the default Horn unless the Capital curtain is specified that thick.
+Fatter earth rampart (5–6 m mixed fill, still embedded) climbs toward ~500 kg TNT — a different missile or a two-round volley. Do not use that as the default Ram's Horn unless the Capital curtain is specified that thick.
 
-Inert kinetic / back-face spall remains an **alternate store**. That remark is what gives [[Lucius Aurelian]] the KKV. It is not the Horn's job.
+Inert kinetic / back-face spall remains an **alternate store**. That remark is what gives [[Lucius Aurelian]] the KKV. It is not the Ram's Horn's job.
 
 ---
 
@@ -87,11 +87,11 @@ A 2.1 kg RPO-A-class thermobaric already wrecks rooms. Delay-fuse (punch the hul
 
 "Wreck the keel" is the right *operational* sentence even when the keel baulk does not crack like a matchstick. These hulls already live near hogging failure. Destroy the midship shell, frames, and hypozoma and the backbone has nothing left to carry. Fire (pitch, dry fir, oil, fuel-rich fireball) is a second kill.
 
-**Sea Horn ~50 kg TB** is still hilarious overkill on a trireme or a five. One functioning interior detonation is a structural kill. A first-gen wingship carries **4–6 Sea Horns** (locked — 2026-09-17). A Sea Horn port raid still wrecks wooden quays, packed slips, warehouses, mast-forests, and ordinary gates. It is not the 3.5 m earth-and-stone curtain; that is the ironclad Horn.
+**Sea Horn ~50 kg TB** is still hilarious overkill on a trireme or a five. One functioning interior detonation is a structural kill. A first-gen wingship carries **4–6 Sea Horns** (locked — 2026-09-17). A Sea Horn port raid still wrecks wooden quays, packed slips, warehouses, mast-forests, and ordinary gates. It is not the 3.5 m earth-and-stone curtain; that is the ironclad Ram's Horn.
 
 **Spearfish 20 kg TB** is built a little fat on purpose (primitive manufacture, future-proofing) and is still a guaranteed one-hit wreck on wooden warships. Later wingships carry **a couple dozen Spearfish** (locked — 2026-09-17).
 
-**A full 200 kg thermobaric inside a 47 t trireme erases the ship.** That is why the Sea Horn is the quarter-scale cousin and why the full Horn stays off the foiler. Cube-root scaling on a 200 kg TNT-class bloom *inside* a wooden boat: the next ship in a tight line (20–40 m) takes broken oars, stove planking, mass casualties; a loose formation (80–100 m) takes concussion and possible fire; beyond that, a flash.
+**A full 200 kg thermobaric inside a 47 t trireme erases the ship.** That is why the Sea Horn is the quarter-scale cousin and why the full Ram's Horn stays off the foiler. Cube-root scaling on a 200 kg TNT-class bloom *inside* a wooden boat: the next ship in a tight line (20–40 m) takes broken oars, stove planking, mass casualties; a loose formation (80–100 m) takes concussion and possible fire; beyond that, a flash.
 
 Sea Horn all-up, same chemistry and one-mile shot: **~120–180 kg, around 2 m.** Spearfish all-up, same chemistry: **~40–80 kg.**
 
@@ -128,7 +128,7 @@ What you get, in order, if they are contemporary and not yet briefed:
 
 A few men will still want to close. Ram culture produces those. They die first or they die stupid, and that does not stiffen the rest.
 
-What it does **not** do, the first time: teach them to fight it. There is no counter they can invent on the bench. After they have *seen* it, the next fleet either stays in port, hugs forts (which is why ironclads still throw Horns at walls), or tries to swamp the thing in a night mass — and night is exactly when a foiler with charts, a spirit compass, and a satcom set is still the adult.
+What it does **not** do, the first time: teach them to fight it. There is no counter they can invent on the bench. After they have *seen* it, the next fleet either stays in port, hugs forts (which is why ironclads still throw Ram's Horns at walls), or tries to swamp the thing in a night mass — and night is exactly when a foiler with charts, a spirit compass, and a satcom set is still the adult.
 
 Political payload is the same shape as Jericho: you do not have to sink the whole navy. You sink **one** in front of the others and let the idea finish the rest. The alien boat is half the weapon. The empty patch of water is the other half.
 
@@ -210,3 +210,12 @@ Escalation after treetop airfield raids and turreted rockets prove manual aim in
 - Warhead: blast-frag + **continuous rod** + **proximity** inherited from the rocket program.
 - ~**20–30 m** lethal rod radius.
 - Dedicated anti-wyvern SAM; see [[Orithyia]] § Airfield raids · [[Book II]].
+
+---
+
+## Longinus and Dragonfly — pointer (locked — 2026-09-25; CO-29)
+
+Separate systems from the Ram's Horn family; full specifications live on their own pages.
+
+- **[[Longinus]]** — the MRBM system. **Public, non-nuclear role: rapid drone deployment** — on a report of [[Kyouka]], a Longinus launch puts [[Dragonfly]] drones with thermal cameras overhead **within a few minutes, anywhere on the continent**. Each drone-carrying missile carries **one** broad, teardrop-shaped, flat-bottomed, blunt **reentry capsule** holding **four Dragonflies**; the capsule is completely dumb (all guidance on the payload bus), opened by a **literal delay fuse** lit at separation by an **EBW detonator**. **At least two missiles at each launch site** carry warheads (the locked 4 × 30 kt, unguided and clustered, radio-guided bus) on a **different payload bus that looks identical from outside**, so every Longinus site is also a nuclear site. Full text: [[Longinus]].
+- **[[Dragonfly]]** — the ISR / loitering drone. **Pulse detonation engine** in a top nacelle; wings unfold after release; parachute recovery; **thermal battery** on release, then a tail **ram air turbine**; **simple analog autopilot built on nuvistors**; chin gimbal with **CRT (vidicon) TV camera**, **image intensifier tube**, **contrast tracker** and the **"bolometer vidicon"** thermal camera; TV and thermal share **one channel**; **no semiconductors at all**. **Loitering-munition variant:** the parachute is swapped for a small warhead, with **simple proportional guidance driven by the gimbal on its contrast-tracking optics**. Full text: [[Dragonfly]].

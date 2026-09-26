@@ -14,7 +14,7 @@ quirks: Has no idea what to do with female attention (running gag shared with Ma
 strengths: Astartes-level biomods (safe bear-wrestling strength); beats Sasha barehanded; better than her at throwing knives and axes; extremely good with a blowgun; veterinarian and animal husbandry; ornithologist; quantum physicist; experienced foiling seaman.
 flaws: ""
 created: 2026-09-16
-modified: 2026-09-24
+modified: 2026-09-25
 tags:
   - sailors-of-the-stars/Book/Endgame
   - sailors-of-the-stars/Book/II
@@ -323,7 +323,7 @@ For the already-locked, compressed [[01-49 Saxton's Trap]] scene: the killer cat
 - **[[Bommie]]**: local AR agent (chibi yeti; roars).
 - **[[Marcus Hale]]**: younger brother; loving rivalry. First-appearance shock: mountain of a man, but the faces make the brotherhood obvious (locked — 2026-09-16).
 - **[[Richter]]**: fast friend; gentleman explorer and gentleman knight.
-- **[[Sasha Veld]]**: he wins barehanded; she wins with knives and with the sword. His frying pan gives her a good sparring workout. She builds the Horn family; he skippers the first boat that fires Sea Horns.
+- **[[Sasha Veld]]**: he wins barehanded; she wins with knives and with the sword. His frying pan gives her a good sparring workout. She builds the Ram's Horn family; he skippers the first boat that fires Sea Horns.
 - **[[Helen Reed]]**: animal-side counterpart to her botany and farming; first appearance includes botanical samples for her (locked — 2026-09-16).
 - **[[Constantine Aurelian]]**: ~~riding teacher~~ **correction (locked — 2026-09-18): the direction on the sheet was reversed — Saxton teaches Constantine equestrianism**; gave him [[Bucephalus]] and the childhood TF2 comics while he was learning English, bringing him in on the impersonation joke (locked — 2026-09-16). Book II: trains the first wingship cadre for Constantine's navy.
 - **[[Hayate]] (tanuki; daughter of [[Shizune]]):** his love interest. Deliberately/aggressively pursues him; the first thing to break his already-locked "has no idea what to do with female attention" running gag. **Butterfly-knife beat, FINAL VERSION (locked — 2026-09-19; supersedes):** [[Marcus Hale]], seeing Saxton paralyzed over whether to confess his feelings, gives Saxton **his own Australium butterfly knife** — fraternal reconciliation — and Saxton then gives **that knife** to her himself as his declaration gift (plus a pantsuit and a balaclava), restoring Saxton as the one who ultimately gives it, now with real inherited weight. Marcus does separately teach her butterfly-knife tricks, and — to needle Saxton — the most obnoxious French accent possible (Spy's nationality in TF2), with her as a willing co-conspirator. ~~Earlier framing: Saxton gifts her a butterfly knife he simply had.~~ Sheet: [[Hayate]].

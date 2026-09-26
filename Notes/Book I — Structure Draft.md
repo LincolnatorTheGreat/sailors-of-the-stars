@@ -651,7 +651,7 @@ Consequences (PROPOSED unless noted):
 | **S4: the demonstration** | **Slide rules**; wargaming; **the mail machine**; Newton deepens | **Phase 3 (defensive)**: legions summoned → **Jericho** (the arrow) → houses withhold → mercenaries bought; **Ram's Horn prototype** (after Jericho) → **KKV derivation** | Sasha's fury; mutual attraction; Lucius's slaves become slaves in name only |
 | **S5: the defensive war → the hinge** | — | Mercenaries destroyed (thermobaric clusters); proud houses spared (baggage-train strikes, leaflets, **the mercy battle**); captives | Constantine's command; the chain shirt → quiet freeing; conversion (late) |
 | **Hinge: the terror ladder** | **Terror ladder**; the next morning | Ends the defensive phase; the offensive begins | — |
-| **S6: the offensive and the capital** | — | Horn production and engineering vehicles (prerequisites) → the march → **drone** → mole → Ram's Horn → ultimatum → Jack's lesson → barred gates → Felix → praetorians | Abdication → Lucius's declaration → proposal → crown of thorns → magic request → Faustina reveal FINAL (locked 2026-09-16; §16) |
+| **S6: the offensive and the capital** | — | Ram's Horn production and engineering vehicles (prerequisites) → the march → **drone** → mole → Ram's Horn → ultimatum → Jack's lesson → barred gates → Felix → praetorians | Abdication → Lucius's declaration → proposal → crown of thorns → magic request → Faustina reveal FINAL (locked 2026-09-16; §16) |
 
 **The mail machine (LOCKED 2026-09-16).**
 - Sasha's design breaks the normal economics of chainmail: a **chainmail-making machine using an electric spot welder**.
@@ -686,8 +686,8 @@ Consequences (PROPOSED unless noted):
   - A wall-buster round at a few hundred m/s, compared with an orbital object at roughly 7.8 km/s, gives on the order of **a thousand times the energy per kilogram**.
   - An orbital-speed mass carries roughly seven or eight times its own weight in TNT-equivalent energy.
   - That is a single ratio Lucius can compute **on his new slide rule** (step 6 payoff).
-- **Refinement, not supersession.** [[Book I Contact]]'s "Lucius derives kinetic kill from Newton" stands; the Horn prototype is the spark.
-- **Order within S4 (LOCKED 2026-09-16).** The Horn prototype comes **after** the Jericho demonstration.
+- **Refinement, not supersession.** [[Book I Contact]]'s "Lucius derives kinetic kill from Newton" stands; the Ram's Horn prototype is the spark.
+- **Order within S4 (LOCKED 2026-09-16).** The Ram's Horn prototype comes **after** the Jericho demonstration.
   - It also shows Lucius that **telegraph relays can guide a weapon** to hit a specific target accurately, in contrast to the wide-scale destruction of the unguided rocket artillery.
   - *PROPOSED:* precision plus kinetics is what makes the KKV realisation so terrifying. It is not just vast energy; it can be *aimed at a chosen city*. It also seeds the drone and Jack's "sharper tools" stance.
 - **Pacing.** The terror ladder is both the last lesson and the war's turning point.

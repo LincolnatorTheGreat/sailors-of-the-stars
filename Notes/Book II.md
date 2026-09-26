@@ -2,7 +2,7 @@
 type: note
 title: Book II
 created: 2026-09-12
-modified: 2026-09-24
+modified: 2026-09-25
 tags:
   - sailors-of-the-stars/Arc/Kyouka_Helen_Faustina
   - sailors-of-the-stars/Book/II
@@ -102,7 +102,7 @@ Source: [[Book I — Structure Draft]] §19. Book II opens with the lead-in to t
 **Coastal patrol (locked — 2026-09-18):**
 - **Orbital ISR gives coastal-raid warning**; capacity expands as the already-locked telegraph-with-Morse network grows in physical reach (heliograph stays backup for cut lines).
 - New coastal-patrol platform for the **already-locked Sea Horn missile** (no new weapon): **drone zeppelins airdrop Sea Horns**, engines ignited clear of the flammable hydrogen airframe, guided by **TV camera**.
-- **Guidance sequencing — keep distinct:** ground/naval Horn/Sea Horn/Spearfish stay **wire-guided MCLOS** (unchanged); the zeppelin-delivered Sea Horn gets a separate, **LATER SACLOS** (contrast-tracking) upgrade, since remote camera-based employment doesn't work well on pure MCLOS. Zeppelin employment comes only after that SACLOS electronics work is done — sequence, don't front-load.
+- **Guidance sequencing — keep distinct:** ground/naval Ram's Horn / Sea Horn / Spearfish stay **wire-guided MCLOS** (unchanged); the zeppelin-delivered Sea Horn gets a separate, **LATER SACLOS** (contrast-tracking) upgrade, since remote camera-based employment doesn't work well on pure MCLOS. Zeppelin employment comes only after that SACLOS electronics work is done — sequence, don't front-load.
 - **Two-stage upgrade path, explained by Sasha herself after the MCLOS demo (locked — 2026-09-19) — Lucius does NOT derive it on his own:** (1) **TOW-type system** — quadrant IR detectors track a flare on the missile's own tail, automating missile-position correction while the operator still manually tracks the target; (2) a **separate contrast-tracker upgrade** that automates target-tracking too. **Confirmed (locked — 2026-09-19):** the contrast-tracker is specifically what lets zeppelins use Sea Horn in Book II.
 - **Clarified (locked — 2026-09-19):** Sea Horn is usable on **manned platforms** ([[Richter]]'s VTOL, wingship crews) **well before** the contrast-tracker exists — a co-located gunner can track manually; only **fully-unmanned zeppelin delivery** is gated behind the contrast-tracker.
 - **Sasha escalates Lucius's education (locked — 2026-09-19):** relay computer → thermionic vacuum tubes → building the zeppelin drone brain **alongside the technicians being trained to maintain them**. The radio demo plus the zeppelins' **radar altimeter/terrain-avoidance system** gives Lucius (***this* piece IS his own synthesis**) the final conceptual piece for grasping the **minimum tech threshold for an ICBM**, assembled while watching a **Trinity-and-beyond history lesson** — the same "teach via real Earth history" device as the TF2 comics and the annotated Mein Kampf. **Sanctioned capability-building for a trusted ally** — explicitly distinct in moral valence from the [[K'Har'Inn]]/RKKV "stolen lesson" pattern. See [[Lucius Aurelian]] § Sasha's escalation.
@@ -113,7 +113,7 @@ Source: [[Book I — Structure Draft]] §19. Book II opens with the lead-in to t
 
 - **This drives the naval battle arcs.**
 
-Worksheet for Horn / Sea Horn / Spearfish masses and galley morale: [[Missile Design]].
+Worksheet for Ram's Horn / Sea Horn / Spearfish masses and galley morale: [[Missile Design]].
 
 ~~**Sea Horn, first blood (locked — 2026-09-19):** when the Sea Horn first erases a galley, the watching second ship's captain's first thought should be the Occidens fire witch...~~ **Corrected (locked — 2026-09-19):** the fire witch's introduction beat attaches to the **first ground-launched Ram's Horn anti-ship kill** (a stopgap measure below), not to Sea Horn's first galley-erasure — the witnessing captain's flashback to her own fiery destruction is her actual introduction beat. See [[Platonic Mage-Witches]] § Narrative technique note.
 
@@ -155,9 +155,9 @@ The **[[Name Roster|Ram's Horn]]** is **not an ATGM** and **not a bunker-buster 
 
 - Warhead: **high explosive**, **likely nitrostarch**, sized to collapse a **significant section** of that curtain (~6–8 m slump as a practicable breach).
 - Point design: **~200 kg nitrostarch** fill if the charge **embeds** then detonates (tamped). Face-slap without embed roughly doubles the fill. All-up round on the order of **450–600 kg**, ~3 m, ~350–400 mm, pitch + ammonium perchlorate motor, **~1 mile** range.
-- An **inert kinetic / back-face spall** payload remains a mentioned **alternate store** — that remark is what gives [[Lucius Aurelian]] the KKV. It is **not** what the Horn is *for*.
+- An **inert kinetic / back-face spall** payload remains a mentioned **alternate store** — that remark is what gives [[Lucius Aurelian]] the KKV. It is **not** what the Ram's Horn is *for*.
 - **Launch:** on land, from a **heavy cart or dedicated launch vehicle** (Book I siege). **At sea**, only the **first ironclads** carry the full Ram's Horn; the wingships do not (locked — 2026-09-17).
-- **Penetration and fusing (locked — 2026-09-17):** the Horn **kinetically penetrates** the wall before exploding.
+- **Penetration and fusing (locked — 2026-09-17):** the Ram's Horn **kinetically penetrates** the wall before exploding.
   - **Primary fuse:** a **contact fuse on the rear control fins**. It fires when the fins reach the wall face, i.e. once the body is buried. It is not a timed delay.
   - **Time fuse:** a **self-destruct**, in case the round goes completely off course, or the contact fuse fails to detonate, and the rocket is still embedded in the target wall.
 - *Engineering note (not locked):*
@@ -169,14 +169,14 @@ Arithmetic: [[Missile Design]].
 
 ### Sea Horn (locked — 2026-09-17)
 
-First anti-ship missiles are **modified, partial-scale** Horns named **Sea Horns**. A full Horn is too big and unwieldy for a first-gen foiler.
+First anti-ship missiles are **modified, partial-scale** Ram's Horns named **Sea Horns**. A full Ram's Horn is too big and unwieldy for a first-gen foiler.
 
 - **~50 kg thermobaric** warhead (~quarter of the wall charge).
-- **Wire-guided MCLOS**, same control idea as the Horn.
+- **Wire-guided MCLOS**, same control idea as the Ram's Horn.
 - **Delay fuse:** kinetically penetrate the hull, then bloom **inside**.
-- Inside a wooden warship the charge is still **hilarious overkill**. A functioning interior detonation on a trireme or quinquereme is a **structural kill** (shell blows outward; the long hull hog-breaks). A *full* 200 kg Horn-class thermobaric inside a 47 t trireme would **erase the ship**; that is why the Sea Horn is the quarter-scale cousin.
+- Inside a wooden warship the charge is still **hilarious overkill**. A functioning interior detonation on a trireme or quinquereme is a **structural kill** (shell blows outward; the long hull hog-breaks). A *full* 200 kg Ram's Horn-class thermobaric inside a 47 t trireme would **erase the ship**; that is why the Sea Horn is the quarter-scale cousin.
 - A first-gen wingship carries **4–6 Sea Horns** (locked — 2026-09-17).
-- A Sea Horn **port raid** can still do horrific damage to **wharves, sheds, packed hulls, and ordinary gatehouses** — not a 3.5 m earth-and-stone curtain, which is the ironclad Horn's job.
+- A Sea Horn **port raid** can still do horrific damage to **wharves, sheds, packed hulls, and ordinary gatehouses** — not a 3.5 m earth-and-stone curtain, which is the ironclad Ram's Horn's job.
 - After [[Saxton Hale]] reports how comically oversized even 50 kg is against galleys, the smaller **[[Spearfish]]** is designed.
 
 ### Spearfish (locked — 2026-09-17)

@@ -6,7 +6,7 @@ aliases:
   - Constantine's childhood friend
 group: Local
 created: 2026-09-24
-modified: 2026-09-24
+modified: 2026-09-25
 tags:
   - sailors-of-the-stars/Book/I
   - sailors-of-the-stars/Book/II
@@ -44,7 +44,7 @@ tags:
 ## Later career (locked — 2026-09-20)
 
 - **Captains the first colonial aircraft carrier** (see § The carrier).
-- **Does a Commodore Perry harbor-entrance bit** (the famous "sail the black ships into the harbor" entrance).
+- ~~**Does a Commodore Perry harbor-entrance bit** (the famous "sail the black ships into the harbor" entrance).~~ *superseded — CO-29 (RULED — 2026-09-25):* **carrier air-show visit, reminiscent of Perry.** The [[Kitsune Empire]] visit is **not gunboat diplomacy**; by then the Kitsune Empire are **mostly allies**. It is a **showy air show**: aircraft do overflights shooting **flares and fireworks**. The performance is only **reminiscent** of Commodore Perry. See [[Book IV#The Kitsune visit (RULED — 2026-09-25; CO-29)|Book IV § The Kitsune visit]].
 - **Corrected (locked — 2026-09-20): he is a LOCAL, not a colonist.**
 - **Marries Suzu, becomes imperial consort** — ties into [[Inari Tamamo]]'s habitual deflection-by-teasing of Suzu about marriage ([[Suzu — Tamamo's successor daughter]] § Later).
 
@@ -54,6 +54,14 @@ tags:
 - **Seawater carbon capture + catalytic synthesis** for **onboard jet fuel**.
 - **Arrives Book 3.**
 - **Hull/class name: OPEN** — do not invent ([[Appendix A]]).
+
+### Nuclear gravity bombs and the lockdown procedures (locked — 2026-09-25; CO-29)
+
+- **The carrier** also carries a **small magazine of nuclear gravity bombs** its aircraft can drop.
+  - Some **locals aboard** know there are secret, very special bombs that must be kept absolutely secret. They **don't know what a nuke is** or how destructive these are.
+  - *(derived — CO-29)* The [[Book V]] reveal hits these sailors personally.
+- **When Laelius is told.** [[Constantine Aurelian|Constantine]] tells him about the warheads **when he is promoted to admiral**, because he needs the **ship lockdown procedures for a nearby nuclear detonation**. He is told **before** his harbor entrance in the [[Kitsune Empire]].
+- Context: the warheads are classified but an open secret among the pioneers; the MRBM system is [[Longinus]]. Full text: [[Endgame Locks#Who knows about the warheads (locked — 2026-09-25; CO-29)|Endgame Locks § Who knows about the warheads]].
 
 ## Related
 

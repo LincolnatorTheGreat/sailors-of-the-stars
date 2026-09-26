@@ -3,7 +3,7 @@ type: research
 title: Aphrodite
 researchType: worldbuilding
 created: 2026-09-17
-modified: 2026-09-17
+modified: 2026-09-25
 tags:
   - sailors-of-the-stars/Book/II
   - sailors-of-the-stars/Canon/Locked
@@ -73,12 +73,13 @@ Collectors draw from the cloud deck the way a solar-powered air-liquefaction pla
 
 - **Terra** — the colonists' name (Latin for Earth) for the inhabited world where [[Sailors of the Stars]] takes place.
 - **Aphrodite** — this page's planet.
+- **[[Selene]]** — [[Terra]]'s moon (NEW NAME, locked — 2026-09-25; CO-29). [[Jīnshū]]'s base and vacuum fabs are on Selene; the [[Mimir]]'s pet name for Jīnshū, *Chang'e*, stays as the pet name.
 - Add both to `Research/Name Roster.md`.
 
 ## Open
 
 - Exact star-system layout / orbital positions of Terra and Aphrodite relative to each other and their star.
-- Whether Jīnshū's moon is Terra's own natural satellite or a separate body. Proposed: Terra's own moon (referenced with a definite article, "the moon," elsewhere in [[Core Premise]]). **Not locked — confirm.**
+- ~~Whether Jīnshū's moon is Terra's own natural satellite or a separate body. Proposed: Terra's own moon (referenced with a definite article, "the moon," elsewhere in [[Core Premise]]). **Not locked — confirm.**~~ *superseded — CO-29 (derived — CO-29):* Terra's moon is **[[Selene]]** (locked — 2026-09-25; CO-29), and CO-29 places Jīnshū's fabs on Selene, so Jīnshū's moon is Terra's own natural satellite.
 - What Terra itself exports upstream into this system economy, beyond the biosphere volatiles already covered under [[Core Premise]] § Why the surface matters.
 - Whether/how this biosphere is ever shown on the page, versus staying background texture (current default: background texture, not a plot thread).
 

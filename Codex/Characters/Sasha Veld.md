@@ -26,7 +26,7 @@ startingPoint: Techno-Puritan convert, young and still unmatched when the pionee
 goal: Teach and build — climbing the ladder of mechanical precision; later, a people rather than an audience.
 expectedChange: Mentor → admirer over ~2 years; fiancée at end of Book I after his late conversion (RULED 2026-09-16); wedding on the acclamation day (locked — 2026-09-18); he lands a hero-consort role. Pride lesson is why she can teach him without being worshipped.
 created: 2026-09-12
-modified: 2026-09-24
+modified: 2026-09-25
 tags:
   - sailors-of-the-stars/Arc/Constantine
   - sailors-of-the-stars/Book/Endgame
@@ -133,6 +133,14 @@ By the square she and Constantine (and Daisy and Vespera) are beloved public fig
 - She asked [[Admiral Elias Brandt|Brandt]] for warheads **specifically to end Kyouka on the next clean 15–20 minute position fix**. Brandt demanded a real **authorization chain and PAL systems** — which Sasha had **already built in**.
 - **Silos are aboveground, sited around the continent** for shorter response time.
 - **This exact system — built for a personal vendetta — is what is used against the lizardman parade before it can disperse.** See [[Endgame Locks]] § Nuclear reveal — the arsenal.
+
+### Longinus and Dragonfly (locked — 2026-09-25; CO-29)
+
+The MRBM system is **[[Longinus]]**; its drone payload is **[[Dragonfly]]**. Full specifications: [[Longinus]] · [[Dragonfly]].
+- **Public, non-nuclear role: rapid drone deployment.** On a report of [[Kyouka]], a Longinus launch puts Dragonfly drones with thermal cameras overhead **within a few minutes, anywhere on the continent**. This is the public reason for the locked siting: above-ground silos spread around the continent for short response times.
+- **Payload: one capsule, four drones.** Each drone-carrying missile carries **one** broad, teardrop-shaped **reentry capsule** holding **four Dragonflies**. The locked warhead missiles (4 × 30 kt, unguided and clustered, radio-guided bus) are unchanged.
+- **Warhead missiles hidden in plain sight.** **At least two missiles at each launch site** carry warheads, on a **different payload bus that looks identical from outside**. Every Longinus site is therefore also a nuclear site.
+- **Timing** *(derived — CO-29)*. Longinus is built in [[Book IV]] together with the arsenal (CO-28 §3.3). It is used throughout the Book IV hunt. The [[Book V]] nuclear release comes from these same silos.
 
 ## Physical Description
 - **Height:** 6'9" (Martian upbringing + intense physical labor + standard Martian muscle-and-bone growth medicines; dose corrected before mission)

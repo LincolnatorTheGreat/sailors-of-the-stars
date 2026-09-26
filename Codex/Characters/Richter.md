@@ -8,7 +8,7 @@ aliases:
   - the VTOL
   - undead Richter
 created: 2026-09-12
-modified: 2026-09-24
+modified: 2026-09-25
 tags:
   - sailors-of-the-stars/AI/Agent
   - sailors-of-the-stars/AI/VTOL
@@ -48,7 +48,7 @@ Battle-hungry and eager for duels of honor, otherwise a perfect noble gentleman 
 
 ## Megaphones — capital surrender demand (locked — 2026-09-16)
 
-At the siege of the capital, after the mole and the Horn breach, [[Richter]] flies over the city with **megaphones** to demand its surrender. Callback: the [[Naevius]] once described flying machines that play "deafening alien music"; now the flying machine **speaks, in Latin**, demanding surrender. Richter's gentleman-adventurer voice suits a courtly ultimatum. Pattern across Book I: demonstrate capability, then offer mercy (Jericho demo, mercy battle, breach). See [[Book I#Siege of the capital (locked — 2026-09-16)|Book I § Siege of the capital]].
+At the siege of the capital, after the mole and the Ram's Horn breach, [[Richter]] flies over the city with **megaphones** to demand its surrender. Callback: the [[Naevius]] once described flying machines that play "deafening alien music"; now the flying machine **speaks, in Latin**, demanding surrender. Richter's gentleman-adventurer voice suits a courtly ultimatum. Pattern across Book I: demonstrate capability, then offer mercy (Jericho demo, mercy battle, breach). See [[Book I#Siege of the capital (locked — 2026-09-16)|Book I § Siege of the capital]].
 
 ## The wreck (locked — 2026-09-09)
 

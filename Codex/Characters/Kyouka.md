@@ -42,7 +42,7 @@ secrets: Inward shadow magic conceals the constitutive question from conscious t
 startingPoint: Active on the human continent; kill-on-sight in the Kitsune Empire. Book I on-page as nameless glamoured courtesan; Book II as the threat.
 goal: Tamamo's love / power enough to be loved; hunt the type; once known, Haruka.
 created: 2026-09-12
-modified: 2026-09-24
+modified: 2026-09-25
 tags:
   - sailors-of-the-stars/Book/Endgame
   - sailors-of-the-stars/Book/I
@@ -284,6 +284,13 @@ Moved to scene → [[05-31 Tools of Man and the Wreck]]
 *Book placement (locked — 2026-09-24; CO-28): **[[Book IV]]** — the off-page elf campaign → the plea; the long hunt; the hag's death; the refused 30 kt shot.*
 
 Moved to scene → [[05-35 Elves and the Long Hunt]]
+
+### Longinus and Dragonfly in the hunt (locked — 2026-09-25; CO-29)
+
+- **[[Longinus]]** (the MRBM system) has a **public, non-nuclear role: rapid drone deployment.** On a report of Kyouka, a Longinus launch puts **[[Dragonfly]]** drones with thermal cameras overhead **within a few minutes, anywhere on the continent**. **At least two missiles at each launch site** carry warheads on an identical-looking bus; every Longinus site is also a nuclear site.
+- *(derived — CO-29)* The mid-hunt refusal of the ~30 kt shot is now concrete: the drones that found her came from a site where the missile in the next silo could have ended her.
+- *(derived — CO-29)* The missiles were used against her **constantly**; only the **warheads** were never used. Her late realization becomes worse: every drone buzz overhead during the hunt came from a site holding warheads ([[Endgame Locks#Nuclear reveal — the arsenal (locked — 2026-09-19)|Endgame Locks § Nuclear reveal]]).
+- **Sensors against her magic (locked — 2026-09-25; CO-29):** thermal imaging generally sees through glamour and shadow magic, unless a shadow-augmented glamour has been specifically adapted to beat thermal; glamour and shadow concealment are not complete invisibility but behave like adaptive camouflage that gets better in the dark; heat-sealing glamour seals in body heat and cannot be held long without causing heatstroke. **Search method:** the thermal camera flags human-sized body-heat spots, then zooms in with TV and thermal to see whether a visible person is present where the heat is. Full text: [[Dragonfly#3.7 Sensors against magic; search method (locked — 2026-09-25; CO-29)|Dragonfly § 3.7 Sensors against magic]].
 
 ## Lamps, skin-shed, fake death (2026-09-19)
 

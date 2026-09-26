@@ -3,7 +3,7 @@ type: research
 title: Name Roster
 researchType: worldbuilding
 created: 2026-09-12
-modified: 2026-09-24
+modified: 2026-09-25
 tags:
   - sailors-of-the-stars/Canon/Locked
   - sailors-of-the-stars/Canon/Open
@@ -24,8 +24,10 @@ Open personal names are **not** listed here. See [[Appendix A]] and [[TODO]].
 | Constantine's horse (gift from Saxton) | Bucephalus | [[Bucephalus]] |
 | Albino wyvern (Saxton's running quarry → mount) | Cloudrunner | [[Cloudrunner]] |
 | Sasha's wall-buster rocket | Ram's Horn(s) | [[Book II#Ram's Horn — what the wall round is (locked — 2026-09-17)\|Book II § Ram's Horn]] · ironclads, not wingships |
-| First-gen anti-ship missile (partial-scale Horn; ~50 kg TB) | Sea Horn | [[Book II#Sea Horn (locked — 2026-09-17)\|Book II § Sea Horn]] |
+| First-gen anti-ship missile (partial-scale Ram's Horn; ~50 kg TB) | Sea Horn | [[Book II#Sea Horn (locked — 2026-09-17)\|Book II § Sea Horn]] |
 | Second-gen anti-ship missile (~20 kg TB; magazine depth) | Spearfish | [[Book II#Spearfish (locked — 2026-09-17)\|Book II § Spearfish]] |
+| MRBM system | Longinus (locked — 2026-09-25; CO-29) | [[Longinus]] |
+| ISR / loitering drone | Dragonfly (locked — 2026-09-25; CO-29) | [[Dragonfly]] |
 | Father Hale's alloy | Australium | [[Australium]] · [[Saxton Hale]] § Name and family |
 | Historian's agent | Minerva Quill | [[Minerva Quill]] |
 | Security veteran | Jack Harlan | [[Jack Harlan]] |
@@ -85,6 +87,7 @@ Open personal names are **not** listed here. See [[Appendix A]] and [[TODO]].
 | Inland sea (Christian name) | Galilee | [[The Mountain Kingdom]] · [[Mediterranea]] |
 | The inhabited world where the novel takes place | Terra | [[Aphrodite]] § Naming |
 | The colony's Venus-analog volatiles/propellant world | Aphrodite | [[Aphrodite]] |
+| Terra's moon | Selene (locked — 2026-09-25; CO-29) | [[Selene]] · [[Aphrodite]] § Naming · [[Jīnshū]] |
 
 
 | Amazon pirate queen | Thalestris (locked — 2026-09-19) | [[Thalestris]] (stub: Amazon Pirate Queen) |
