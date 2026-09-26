@@ -88,10 +88,29 @@ Abdication is **not** in this list. It already happened at the end of Book I.
 - **Medium-term beats from Book I bleeding into Book II:**
   - Gradual construction of basic industrial capacity and self-replicating growth curve. **Dramatized centerpiece (locked — 2026-09-20):** Mimir's ~1000-ton meteor-fall arrival (single-use inflatable reentry shield/parachute + retrorockets; Yume-tan never enters atmosphere to deliver him) is the on-page embodiment of this beat — see [[Mimir]] / [[Yume-tan]] § Bases.
     - **Steel and fasteners at industrial scale (locked — 2026-09-26; CO-31):** **mild steel** is produced in **open-hearth furnaces** at **truly industrial scale in Book II**. *(derived — CO-31)* It uses the same Siemens regenerative principle as the Book I ch. 32 crucible furnace: a shallow hearth in place of pots (Siemens–Martin process). **Only mild steel gets rolled threads**, so **rolled threads become the bulk fastener process** once the open hearths arrive; Book I wrought-iron fasteners got cut threads. See [[Book I Industry#Part 1 — Crucible steel (locked — 2026-09-26; CO-31)|Book I Industry § Part 1 — Crucible steel]] · [[Book I Industry#Part 3 — Fastener bolts and thread rolling (locked — 2026-09-26; CO-31)|Book I Industry § Part 3 — Fastener bolts]].
+    - **Open hearth first, electric reduction second (locked — 2026-09-26; CO-32):** see [[#Industrialization track — SEMTECH and the steel timeline (locked — 2026-09-26; CO-32)|§ Industrialization track]] below.
   - Technical assistance and selective knowledge transfer.
   - Christian Mountain Kingdom cooperation; ~~possible VTOL ambush by wyvern riders; loss triggers pulse-detonation aircraft sharing~~ **REPLACED (locked — 2026-09-18): wyverns only ever target the zeppelins, never Richter/the VTOL.** The wyvern-order contest is on the thunder run itself (see [[Colonial Side]] § Book I — the march on the capital, and [[Richter]] § Thunder-run medevac escort).
   - Communication-mirror reveal (locked): mirrors have no range limit. A mirror planted in the home system gives true FTL interstellar communication. [[Inari Tamamo]] holds the bargaining card.
   - [[Lucius Aurelian]]'s conclusions about Christianity and slavery become politically relevant.
+
+---
+
+## Industrialization track — SEMTECH and the steel timeline (locked — 2026-09-26; CO-32)
+
+Full text: [[SEMTECH]].
+
+- **SEMTECH metal refining** is scaled up in **Book II**. It gives **efficient electrochemical leaching and reduction of bulk metals**. It first appears in Book I at small scale ([[SEMTECH#Part 1b — SEMTECH in Book I, and Lucius's mine (locked — 2026-09-26; CO-32 rev. 4)|SEMTECH § Part 1b]]).
+- **The Book II steel timeline** ([[SEMTECH#Part 2 — The Book II steel timeline (locked — 2026-09-26; CO-32)|SEMTECH § Part 2]]):
+  1. **Open hearth first.** The **open-hearth regenerative gas furnace** and **producer-gas retorts** come first. They are **much easier to build than electrical power stations**, and at first they are **more efficient at turning fuel into steel**. This is the industrial-scale mild steel of CO-31 Part 1 (see § Key Book II Beats above).
+  2. **Electric reduction second.** As **scaled electrical power** comes online, **bulk iron becomes easier to make by electric reduction from the leaching solution**.
+  3. The crossover happens **once electrical generation starts scaling efficiently**.
+  - *(derived — CO-32)* Why the order holds: electrowinning iron takes roughly **3 kWh of electricity per kg** at the cell. Generating that from fuel at early power-plant efficiencies burns more fuel per tonne than a regenerative furnace does. Electricity only wins once it is cheap, from efficient large plants or water power.
+  - *(derived — CO-32)* Electrolytic iron is **very pure** (low phosphorus and sulfur). To become steel it is still **melted and carburised**, so the regenerative furnace stays in use as the **melter** after electric reduction takes over.
+- **Copper, zinc and the high-value noble metals come before iron** (locked — 2026-09-26; CO-32 rev. 4). *(derived — CO-32)* They electrowin more easily than iron and connect to locked demand: copper for power wiring and the locked **copper-coated hulls** (§ Naval lead-in → Wingships below); zinc for the locked **galvanised mail** ([[Book I#The mail machine (locked — 2026-09-16)|Book I § The mail machine]]).
+- *(derived — CO-32)* **Power competition.** Electrowinning competes for electricity with the locked **Birkeland–Eyde nitrate plant** ([[Colonial Side#Nitrates (locked — 2026-09-16)|Colonial Side § Nitrates]]). Historical precedent: Norway built its early electrochemical industry, starting with Birkeland–Eyde (Norsk Hydro), on hydropower.
+- *(derived — CO-32)* **Polymers and membranes:** local production of the membrane materials (styrene–divinylbenzene resin beads sulfonated with sulfuric acid; PVC from salt-cell chlorine, dissolved as cement) follows in Book II; a **local membrane shop** keeps plants supplied ([[SEMTECH#Part 3 — Knock-on effects (derived — CO-32, unless noted)|SEMTECH § Part 3]]).
+- **OPEN (CO-32 Part 4):** the **power source** for scaled generation (hydro dams, Tesla-turbine stations, or both — flag 2), and **where SEMTECH scales up and when the iron crossover happens** (flag 4). See [[SEMTECH#Part 4 — Open flags (CO-32, awaiting Lincoln)|SEMTECH § Part 4]]. Suspending gold convertibility to pay for the naval war is a derived story lever ([[SEMTECH#Part 1c — The treasury, paper money and central banking (locked — 2026-09-26; CO-32 rev. 5)|SEMTECH § Part 1c]]).
 
 ---
 
@@ -157,6 +176,7 @@ Local shipbuilding meets modern ideas. *Supersedes* "hydrofoil catamaran" (2026-
 - Practical upper size limit; right tool to stop coastal raiding while colonists upgrade shipyards for **steamships and ironclads**.
 - **Blast deflectors**; growing **vinylon** textile industry (more fire- and rot-resistant than pitch-covered rope and oiled canvas).
 - Hull sealed with pitch and **copper-coated**.
+  - *(derived — CO-32)* SEMTECH electrowins copper ahead of iron; see [[SEMTECH#Part 3 — Knock-on effects (derived — CO-32, unless noted)|SEMTECH § Part 3 — Metals beyond iron]].
 - **Foils:** not steel — **copper-clad** over an internal structure of **treated, engineered wood** (weight trade-off accepted to keep production **fully local**). Fastenings should still be copper-alloy.
 
 Cadre and skipper: [[Saxton Hale]] § Book II — seaman and first wingship.

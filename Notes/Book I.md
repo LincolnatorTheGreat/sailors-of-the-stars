@@ -181,6 +181,11 @@ Source: [[Book I — Structure Draft]] §8 / §13.
 - It works, which **forces the spymaster to buy mercenaries**.
 - **Source (locked — 2026-09-16):** both mercenary waves are bought from **[[Severiana]]**, the martial cousin-claimant with the largest army, which sells its surplus soldiers (see [[Successor States]]).
 - **The spymaster drains the treasury** paying for them.
+  - **The refill (locked — 2026-09-26; CO-32 rev. 5):** the gold mined from [[Lucius Aurelian]]'s mine with SEMTECH is used to **refill the treasury** after the spymaster **emptied it buying mercenaries**. The **gold and silver in the treasury** become the **basis for promissory notes and paper money**, on a **gold/silver standard**. This is the **beginning of a central banking system**.
+  - **Coinage (locked — 2026-09-26; CO-32 rev. 6):** **silver is still used for coinage.** The **gold backing the paper currency is held in reserve**.
+  - **The currency arc (locked — 2026-09-26; CO-32 rev. 7):** **first, two parallel currencies with no fixed exchange rate** (silver coin and gold-backed paper); **later**, as the central bank matures, **silver coins alongside gold-backed notes** at a fixed relationship.
+  - **The debasement taboo holds throughout (locked — 2026-09-26; CO-32 rev. 7):** the common person is **still paid in precious-metal coin that is not debased, even if it is devalued** ([[Local World#4.1 Human Continent & Successor States|Local World § 4.1]]).
+  - **OPEN (CO-32 Part 4, flag 7):** when the refill and the first notes happen (end of Book I after the capital falls, or Book II). Full text: [[SEMTECH#Part 1c — The treasury, paper money and central banking (locked — 2026-09-26; CO-32 rev. 5)|SEMTECH § Part 1c]].
 - Full scene file: [[01-53 The Jericho Demonstration]].
 
 ---
@@ -213,6 +218,7 @@ Source: [[Book I — Structure Draft]] §14.
 - Culmination of **many months of work with the local smiths**; **they build it themselves**.
 - **Waterwheel-powered**; does the most gruelling part of armouring a legion.
 - **Civilian mail.** Cheap mail can be **galvanised with zinc**. Surplus is **freely sold to people in Lucius's lands** as vests and shirts (colonists' right-to-bear-arms philosophy) — armour cheap enough for common people against **bandits**.
+  - *(derived — CO-32)* **SEMTECH zinc.** SEMTECH electrowins zinc directly, answering the Structure Draft's PROPOSED note that metallic zinc needs retort distillation. It can also **electrogalvanise** the mail in the same kind of cell, as an alternative to hot-dipping. See [[SEMTECH#Part 1b — SEMTECH in Book I, and Lucius's mine (locked — 2026-09-26; CO-32 rev. 4)|SEMTECH § Part 1b]].
 - Enemies think them fools (proxy purchase arms the enemy too). It does not matter: the mercy battle is almost pure **blunt force** from Constantine's side; mail does nothing against **thermobaric cluster warheads** used on the mercenary legions.
 
 ### The forge line, bolts and crossbows (locked — 2026-09-26; CO-31)

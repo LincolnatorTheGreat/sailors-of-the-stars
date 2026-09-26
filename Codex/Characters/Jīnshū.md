@@ -82,6 +82,14 @@ Book I rocket/munition aluminum is supplied from Jinshu **drop pods**. Book II s
 - **[[Dragonfly]]'s thermal camera is fabricated here.** The "bolometer vidicon" arrays are made by Jīnshū on Selene, all steps using **flood electron beams and shadow stencils** (e-beam PVD of metal, oxide and co-evaporated cermet; chlorine etching with a flood e-beam; amorphous carbon sacrificial supports deposited by e-beam from acetylene, which also set the 2.5 µm cavity gap; removal of the supports with microwave oxygen plasma). **Materials** come from the lunar regolith: aluminum and alumina from the highlands; chromium and titanium from the mare. Full text: [[Dragonfly#3.5 Thermal camera — the "bolometer vidicon"|Dragonfly § 3.5 Thermal camera]].
 - Dragonfly rides [[Longinus]] missiles (the MRBM system); see [[Longinus]].
 
+## SEMTECH membrane materials (locked — 2026-09-26; CO-32)
+
+Full text: [[SEMTECH]].
+
+- **Fibreglass fabric from Jīnshū** is the **structural backbone** of SEMTECH's ion-exchange membranes (polystyrene, PVC and PVC cement) ([[SEMTECH#Part 1 — What SEMTECH is (locked — 2026-09-26; CO-32)|SEMTECH § Part 1]]).
+  - **Membrane construction (locked — 2026-09-26; CO-32 rev. 2):** ground water-softener resin beads mixed with PVC cement, spread onto a **fibreglass or basalt-fibre backing**.
+- *(derived — CO-32)* **Book I membrane materials** come from colonial stores and Jīnshū (resin beads, PVC, fibre), consistent with the Book I industrial rule. Local polymer production follows in Book II ([[SEMTECH#Part 1b — SEMTECH in Book I, and Lucius's mine (locked — 2026-09-26; CO-32 rev. 4)|SEMTECH § Part 1b]]).
+
 ## Laser rods, seeker tubes and Gee receivers (locked — 2026-09-26; CO-30)
 
 Full specifications: [[Air Arm#Part 8 — Lasers, detectors, cartridges (locked — 2026-09-26; CO-30)|Air Arm § Part 8]].

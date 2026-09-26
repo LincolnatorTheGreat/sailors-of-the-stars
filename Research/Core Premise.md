@@ -3,7 +3,7 @@ type: research
 title: Core Premise
 researchType: worldbuilding
 created: 2026-09-12
-modified: 2026-09-22
+modified: 2026-09-26
 tags:
   - sailors-of-the-stars/Canon/Locked
   - sailors-of-the-stars/Location/Astrassil
@@ -32,6 +32,8 @@ The mission architecture is central:
 ### Why the surface matters
 
 *Locked — 2026-09-06.* The pioneers can and do extract metals, silicon, and water from the moon and captured asteroids. What orbital mining cannot cheaply supply is **volatiles**: nitrogen and hydrocarbons. On the planet below both are effectively free — concentrate N₂ out of a breathable atmosphere, gasify standing timber into methane (the same ISRU ladder that already refuels the spaceplane). The spaceborne alternatives — carbonaceous-asteroid capture or ammonia-ice comet capture and mining — cost vastly more effort, energy, and mission risk for the same reagents. Nitrogen and carbon feed propellant, explosives, fertilizer, plastics, and the entire hydrocarbon industrial chain; minerals are free in space, **a biosphere is not**. This is the hard technical reason the colony needs a land grant at all.
+
+*See also (CO-32):* the same hydrocarbon route (gasified timber) supplies styrene and ethylene for SEMTECH's membrane polymers ([[SEMTECH#Part 3 — Knock-on effects (derived — CO-32, unless noted)|SEMTECH § Part 3 — Polymers]]).
 
 **The fallback (locked — 2026-09-06): the O'Neill cylinder program.** In parallel with the land negotiations, the pioneers begin the long industrial buildup toward a crewed O'Neill-class cylinder — **sized for the main fleet's complement (tens of thousands, effective floor)** — a place to live other than a pod, capable of hosting families, if no land grant is secured in time. The cylinder is the strategic hedge that lets the pioneers negotiate from strength: they strongly prefer a planet with a working biosphere, but they are not compelled to accept ruinous terms.
 

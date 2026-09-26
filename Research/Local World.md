@@ -3,7 +3,7 @@ type: research
 title: Local World
 researchType: worldbuilding
 created: 2026-09-12
-modified: 2026-09-22
+modified: 2026-09-26
 tags:
   - sailors-of-the-stars/Book/Endgame
   - sailors-of-the-stars/Canon/Locked
@@ -37,6 +37,8 @@ tags:
   - *Note (not locked):* Latin *liber* originally meant the inner bark of a tree, then "book." The Vindolanda tablets, thin wooden leaf-tablets from Roman Britain in the IX Legion's era, are a real precedent. **Tree name (locked — 2026-09-16): the "papyrus tree".** Papyrus does not exist in this world, so the Roman name was transferred to the bark tree. *(Note, not locked: Earth's paper mulberry is formally* Broussonetia papyrifera, *"papyrus-bearing", and its bark was used for paper and bark cloth, so there is a real precedent. An in-world Latin form such as* arbor papyri *is optional.)*
 
 The original New World empire was founded by a lost Roman legion transported through an ancient portal millennia ago. Latin remains a common educated language. The founders had witnessed the early debasement of the denarius and hated it; that cultural distaste for currency debasement was inherited and helped the empire last longer than its terrestrial counterpart.
+
+*See also (CO-32):* the taboo holds through the SEMTECH currency arc — the common person is still paid in precious-metal coin that is **not debased, even if it is devalued** ([[SEMTECH#Part 1c — The treasury, paper money and central banking (locked — 2026-09-26; CO-32 rev. 5)|SEMTECH § Part 1c — The treasury, paper money and central banking]]).
 
 #### Shattering (brief)
 

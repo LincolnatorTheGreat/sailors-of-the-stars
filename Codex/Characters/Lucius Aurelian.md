@@ -20,7 +20,7 @@ formativeMemories: Young Constantine (age 11–12) impressed him at a birthday p
 startingPoint: Stoic scholar-lord on extra-capital estates after the court blocked his attempt to interrupt the figurehead system.
 expectedChange: "Book I: reconstructs what industrial civilization is and why his world sat in the bucket. Endgame: learns the paperclip-maximizer threat; tells Constantine he has completed the philosophical argument from Two Catches Only and that the student has finally surpassed the teacher."
 created: 2026-09-12
-modified: 2026-09-25
+modified: 2026-09-26
 tags:
   - sailors-of-the-stars/Arc/Felix
   - sailors-of-the-stars/Arc/Lucius_Realization
@@ -188,6 +188,16 @@ The old “bodies found → court learns Constantine lives” beat is **repurpos
 
 See [[Varro Terentius]] · [[Book I]] § manor / weeks-later; [[Appendix A]].
 
+
+## The silver and gold mine (locked — 2026-09-26; CO-32)
+
+Full text: [[SEMTECH#Part 1b — SEMTECH in Book I, and Lucius's mine (locked — 2026-09-26; CO-32 rev. 4)|SEMTECH § Part 1b]].
+
+- [[Lucius Aurelian]] has a **mined-out silver and gold mine** in his lands. The colonists' new mining and extraction technology (SEMTECH, set up by [[Sasha Veld]]) lets them start extracting **tons of precious metals from the remaining lower-grade ore**.
+  - *(derived — CO-32)* Precedent: **heap leaching** and **solvent-extraction electrowinning (SX-EW)**. Gold dissolves in chlorine-bearing salt solutions, which SEMTECH's salt cells produce (the **Plattner chlorination process**, 1840s).
+  - *(derived — CO-32)* Scale check: tons of **silver** is readily reachable; tons of **gold** means leaching roughly a million tonnes of ore or more — multi-year, earth-moving work, realistic for "starts extracting" in Book I, with the tonnage arriving over time.
+- **The treasury (locked — 2026-09-26; CO-32 rev. 5):** the mined gold **refills the treasury** the spymaster emptied buying mercenaries, and the treasury's gold and silver back **promissory notes and paper money** — the **beginning of a central banking system** ([[SEMTECH#Part 1c — The treasury, paper money and central banking (locked — 2026-09-26; CO-32 rev. 5)|SEMTECH § Part 1c]]).
+  - *(derived — CO-32)* The **state owns the main silver source** (Lucius's mine), which protects the gold by **state-only minting**.
 
 ## Relationships
 - **[[Saxton Hale]]**: first appearance **interrupts the ch. 27 Scene 2 theological session** after the courtyard bolt — unvoiced motive to cheer up Marcus; costume = uninvited wyvern news / samples for Helen / bear hug / shock at the brotherhood (locked — Cycle 17 / 2026-09-22; supersedes 2026-09-16 "wyvern news only" as the whole of first appearance).

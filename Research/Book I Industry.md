@@ -38,6 +38,7 @@ The Book I forge line and its products: crucible steel, flywheel crank press-for
 - *(derived — CO-31)* Crucibles are fireclay pots of a few tens of kilograms each, poured into ingot moulds. The ingots become billets for the forge line.
 - **Open-hearth mild steel (locked rev. 1).** **Mild steel** is produced in **open-hearth furnaces** at **truly industrial scale in [[Book II]]**.
   - *(derived — CO-31)* It uses the same Siemens regenerative principle as the ch. 33 *[vault ch. 32]* crucible furnace: a shallow hearth in place of pots (Siemens–Martin process).
+  - **Forward (locked — 2026-09-26; CO-32):** open hearth comes **first** in the Book II steel timeline; **electric reduction** from the SEMTECH leaching solution takes over bulk iron once electrical generation scales. See [[SEMTECH#Part 2 — The Book II steel timeline (locked — 2026-09-26; CO-32)|SEMTECH § Part 2 — The Book II steel timeline]].
 
 *Vault context:* this is **scale, not revelation**. The house smith has already seen wood-gas make a working forge in Season 1 ([[Sasha Veld]]'s own workshop gas forge, late ch. 25 — [[Maps as Rent - Notes]]); the crucible furnace is the industrial gas furnace, not a second first-light. See [[Furnaces - Notes]].
 

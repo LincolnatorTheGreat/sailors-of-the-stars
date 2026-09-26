@@ -4,7 +4,7 @@ title: Book I — Structure Draft
 aliases:
   - Book I Structure
 created: 2026-09-16
-modified: 2026-09-24
+modified: 2026-09-26
 tags:
   - sailors-of-the-stars/Book/I
   - sailors-of-the-stars/Flow/Outline
@@ -675,6 +675,7 @@ Consequences (PROPOSED unless noted):
     - Mail does nothing against the **shockwaves of the thermobaric cluster warheads** used on the mercenary legions.
   - *PROPOSED notes:*
     - **Zinc.** The Romans knew zinc ore only through brass-making. Metallic zinc needs retort distillation, which arrived historically much later, so it is an industrial-ladder step (a few precision parts and a lesson).
+      - *(derived — CO-32)* *Answered by SEMTECH:* SEMTECH electrowins zinc directly and can also **electrogalvanise** the mail in the same kind of cell, as an alternative to hot-dipping. See [[SEMTECH#Part 1b — SEMTECH in Book I, and Lucius's mine (locked — 2026-09-26; CO-32 rev. 4)|SEMTECH § Part 1b]].
     - **Politics.** An armoured free peasantry shifts the balance against the noble houses and bandit lords. Nobles may read it as a threat; Lucius accepts that cost.
     - **Slavery tension.** *Answered in §15:* salaried slaves can buy.
     - **Thermobaric cluster warheads** are new canon for the mercenary battles.
