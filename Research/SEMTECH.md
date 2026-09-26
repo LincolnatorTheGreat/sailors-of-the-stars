@@ -73,7 +73,7 @@ SEMTECH electrochemical metal refining: salt-electrolysis membrane cells that le
   - takes in **many kinds of bulk low-grade ore**;
   - **concentrates all the metals** in them;
   - reduces them **separately by selective electrowinning**.
-  - *(The Book I chapter where Sasha sets this up is **OPEN** — see Part 4, flag 6.)*
+  - ~~*(The Book I chapter where Sasha sets this up is **OPEN** — see Part 4, flag 6.)*~~ *superseded — CO-32 (per CO-33)*: the chapter is **resolved per CO-33 rev. 4:** SEMTECH gets its own chapter, **ch. 36.5 "Electrochemistry"**, immediately after the telegraph chapter ([[01-36 Circuits, Telegraph, Heliograph]]). See Part 4, flag 6. *(CO-33 is not yet applied to the vault; ch. 36.5 is not yet in the [[Book I Outline]].)*
 - **What it makes:** useful **small volumes** of rare and useful metals:
   - **rare earths**, **precious metals**, **platinum-group metals**, **zinc** and **pure copper**.
 - **Lucius's mine.** [[Lucius Aurelian]] has a **mined-out silver and gold mine** in his lands. The colonists' new mining and extraction technology lets them start extracting **tons of precious metals from the remaining lower-grade ore**.
@@ -138,7 +138,9 @@ SEMTECH electrochemical metal refining: salt-electrolysis membrane cells that le
 
 - *(derived — CO-32)* Why the order holds: electrowinning iron takes roughly **3 kWh of electricity per kg** at the cell. Generating that from fuel at early power-plant efficiencies burns more fuel per tonne than a regenerative furnace does. Electricity only wins once it is cheap, from efficient large plants or water power.
 - *(derived — CO-32)* Electrolytic iron is **very pure**: low phosphorus and sulfur, the impurities that make steel brittle. As deposited it holds hydrogen and needs annealing. To become steel it is still **melted and carburised**, so the regenerative furnace stays in use as the **melter** after electric reduction takes over.
-- *Where in Book II SEMTECH scales up, when the iron crossover happens, and the power source for scaled generation are **OPEN** — see Part 4, flags 2 and 4.*
+- ~~*Where in Book II SEMTECH scales up, when the iron crossover happens, and the power source for scaled generation are **OPEN** — see Part 4, flags 2 and 4.*~~ *superseded — CO-32 (per CO-33)*:
+  - *Where in Book II SEMTECH scales up and when the iron crossover happens remain **OPEN** — see Part 4, flag 4.*
+  - The power source for scaled generation is **answered per CO-33:** [[Jīnshū]] **PV panels in ground concentrators**, supplemented by **orbital sunlight mirrors** (Part 4, flag 2).
 
 ## Part 3 — Knock-on effects (derived — CO-32, unless noted)
 
@@ -164,7 +166,7 @@ SEMTECH electrochemical metal refining: salt-electrolysis membrane cells that le
 - [[Book I — Structure Draft#14. PROPOSED season layout (second pass)|Book I — Structure Draft § Civilian mail]] — the PROPOSED zinc-retort note annotated as answered by SEMTECH (derived).
 - [[Book I#Jericho demonstration (locked — 2026-09-16)|Book I § Jericho demonstration]] — "the spymaster drains the treasury": the refill, paper money, central banking, the currency arc and the debasement taboo (Part 1c).
 - [[Lucius Aurelian#The silver and gold mine (locked — 2026-09-26; CO-32)|Lucius Aurelian § The silver and gold mine]] — the mined-out mine and the extraction of tons of precious metals from the remaining lower-grade ore.
-- [[Sasha Veld#Book I teaching (locked — 2026-09-07; gas forge Cycle 17 / 2026-09-22)|Sasha Veld § Book I teaching]] — she sets up the Book I SEMTECH system (chapter OPEN).
+- [[Sasha Veld#Book I teaching (locked — 2026-09-07; gas forge Cycle 17 / 2026-09-22)|Sasha Veld § Book I teaching]] — she sets up the Book I SEMTECH system (~~chapter OPEN~~ *superseded — CO-32 (per CO-33)*: ch. 36.5 "Electrochemistry", right after [[01-36 Circuits, Telegraph, Heliograph]], per CO-33 rev. 4).
 - [[Local World#4.1 Human Continent & Successor States|Local World § 4.1]] — see-also from the debasement taboo to Part 1c.
 - [[Book I Industry#Part 1 — Crucible steel (locked — 2026-09-26; CO-31)|Book I Industry § Part 1]] — the open-hearth line linked forward to Part 2.
 - [[Colonial Side#2.2 Weapons & Production Limits|Colonial Side § 2.2]] (production capacity) and [[Colonial Side#Nitrates (locked — 2026-09-16)|Colonial Side § Nitrates]] (power competition).
@@ -175,19 +177,19 @@ SEMTECH electrochemical metal refining: salt-electrolysis membrane cells that le
 
 ## Part 4 — Open flags (CO-32, awaiting Lincoln)
 
-Agent takes **no action** on any of these. Quoted verbatim from CO-32 Part 4 (numbering as in the CO):
+Agent takes **no action** on any of these. Quoted verbatim from CO-32 Part 4 (rev. 7, updated version of 2026-09-26; numbering as in the CO):
 
 1. *(Resolved in rev. 2: the backing is fibreglass or basalt fibre. Both are acceptable, and the fibre is embedded in the PVC matrix.)* ~~**Fibre backbone chemistry.** Ordinary E-glass fibre is attacked by acids. The membrane backbone needs an **acid-resistant glass** from Jīnshū (ECR- or C-glass type). The alternative is locally drawn **basalt fibre**, which is already locked for Book I and resists acid better than E-glass. Which one?~~
-2. **Power source** for scaled generation in Book II: hydro dams, Tesla-turbine stations, or both.
+2. *(Answered in CO-33: Jīnshū PV panels in ground concentrators, supplemented by orbital sunlight mirrors.)*
 3. *(Resolved in rev. 4: copper, zinc and noble metals before iron.)*
-6. **The Book I chapter** where Sasha sets up SEMTECH. Lincoln is undecided. His idea: the telegraph or computer chapter, as a different application of electricity and the beginning of practical chemistry lessons.
-   - **Claude's recommendation: ch. 36** (circuits, the telegraph and the heliograph; Constantine's POV).
-     - The telegraph needs **copper wire** by the mile and **batteries**. The classic telegraph battery (the Daniell or gravity cell) is **zinc and copper sulfate**.
-     - SEMTECH makes exactly those two metals. The lesson line: *a battery turns metal into electricity; run it backwards and electricity turns ore into metal.*
-     - It comes before ch. 45, where the mail needs zinc.
-     - Caveat: ch. 36 is already full (circuits, telegraph, heliograph, the caged spark-gap demo), so SEMTECH may be a short closing beat.
-   - **Alternative: ch. 40** (the relay computer, also Constantine's POV). The relay coils are copper too.
-   - Power for Book I SEMTECH (colonial generator or early waterwheel dynamo) depends on which chapter.
+6. *(Resolved in CO-33 rev. 4: SEMTECH gets its own chapter, ch. 36.5 "Electrochemistry", immediately after the telegraph chapter.)* ~~**The Book I chapter** where Sasha sets up SEMTECH. Lincoln is undecided. His idea: the telegraph or computer chapter, as a different application of electricity and the beginning of practical chemistry lessons.~~
+   - ~~**Claude's recommendation: ch. 36** (circuits, the telegraph and the heliograph; Constantine's POV).~~
+     - ~~The telegraph needs **copper wire** by the mile and **batteries**. The classic telegraph battery (the Daniell or gravity cell) is **zinc and copper sulfate**.~~
+     - ~~SEMTECH makes exactly those two metals. The lesson line: *a battery turns metal into electricity; run it backwards and electricity turns ore into metal.*~~
+     - ~~It comes before ch. 45, where the mail needs zinc.~~
+     - ~~Caveat: ch. 36 is already full (circuits, telegraph, heliograph, the caged spark-gap demo), so SEMTECH may be a short closing beat.~~
+   - ~~**Alternative: ch. 40** (the relay computer, also Constantine's POV). The relay coils are copper too.~~
+   - ~~Power for Book I SEMTECH (colonial generator or early waterwheel dynamo) depends on which chapter.~~
 7. *(Resolved in rev. 5: the gold refills the treasury and backs paper money and central banking. See Part 1c.)* Still open:
    - when the refill and the first notes happen (end of Book I after the capital falls, or Book II);
    - *(Coin-to-note link resolved in rev. 7: floating first, fixed later, with no debasement. See Part 1c.)* Analysis kept for reference: **coin-to-note link** (Gresham's law). Silver coinage and gold reserves are locked; how the two relate is not. Claude's analysis:
@@ -204,7 +206,9 @@ Agent takes **no action** on any of these. Quoted verbatim from CO-32 Part 4 (nu
 4. **Book II placement:** where SEMTECH scales up, and when the iron crossover happens.
 5. *(Resolved in rev. 3: the colonists keep SEMTECH as an homage. See Part 1.)*
 
-> *Chapter note on flag 6:* the chapter numbers in flag 6 (ch. 36 [[01-36 Circuits, Telegraph, Heliograph]], ch. 40 [[01-40 The Relay Computer]], ch. 45 mail machine) match the current [[Book I Outline]]. *Reference note on flag 7:* the "Possible arc" (b) → (a) predates rev. 7. Part 1c (locked rev. 7) keeps the coins at full weight and fineness in stage 2 rather than adopting Britain-style lightweight token coinage.
+> *Update (2026-09-26):* Part 4 above follows the updated CO-32 rev. 7, in which only flags 2 and 6 changed. The flag 6 strike is applied line by line so that it renders across the list items; the wording is unchanged. The earlier text of flag 2 was: ~~**Power source** for scaled generation in Book II: hydro dams, Tesla-turbine stations, or both.~~ *superseded — CO-32 (per CO-33)*.
+>
+> *Chapter note on flag 6:* the chapter numbers in the struck flag 6 text (ch. 36 [[01-36 Circuits, Telegraph, Heliograph]], ch. 40 [[01-40 The Relay Computer]], ch. 45 mail machine) match the current [[Book I Outline]]. The resolution's ch. 36.5 "Electrochemistry" comes from CO-33 rev. 4, which is not yet applied to the vault, so ch. 36.5 has no outline entry, scene file or SceneNotes yet. *Reference note on flag 7:* the "Possible arc" (b) → (a) predates rev. 7. Part 1c (locked rev. 7) keeps the coins at full weight and fineness in stage 2 rather than adopting Britain-style lightweight token coinage.
 
 ---
 
