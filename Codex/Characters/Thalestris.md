@@ -3,7 +3,7 @@ name: Thalestris
 type: character
 title: Thalestris
 created: 2026-09-19
-modified: 2026-09-24
+modified: 2026-09-26
 tags:
   - sailors-of-the-stars/Character
   - sailors-of-the-stars/Faction/Amazons
@@ -153,6 +153,9 @@ Becomes a **recurring villain** for Saxton. He goes on a naval exploration arc l
 - **Late in the war**, once the resistance is established, a **second circle goes into a base under the capital itself**, and the pirate queen builds a **chain of bathysphere teleport-relay stations along the riverbed to open ocean** — each hop under a mile, with the bathyspheres physically crawling significant distances between hops via a **two-anchor-point winching system** (keeps the system properly scoped, not an unlimited magic pipeline). **She needs colonial diving gear to install these.**
 - ~~**Flag, strong connection worth keeping in mind (locked — 2026-09-20):** this reads as close to **ideal infrastructure for the eventual extraction of Marcus "the chair" and the Educated Slave character** from II'red'uss's household, **if that household sits at or near the capital**. See [[Endgame Locks]] § Chair tracking and [[The Educated Slave — Viewpoint Character]].~~ *superseded — CO-28 (2026-09-24).* **The bathysphere relay can only extract people from the lizardman capital** (locked — 2026-09-24; CO-28). Marcus the chair and [[Restituta]] are extracted in [[Book VI]] by [[Richter]]'s raid ([[Richter#Raid model (locked — 2026-09-24; CO-28)|Richter § Raid model]]).
 - **Relay as targeting intelligence (locked — 2026-09-24; CO-28):** the bathysphere relay provides the **intelligence network** that supplies **targeting information** for strategic bombing. The circle in the resistance's underground base **beneath the lizardman capital** is built on the trust earned by [[Saxton Hale|Saxton]] and [[Hayate]]'s wyvern adventures — a prerequisite for the **full** campaign. The relay can only extract people from the lizardman capital. See [[Lizardmen#Strategic bombing — prerequisites, pyramids, phasing (locked — 2026-09-24; CO-28)|Lizardmen § Strategic bombing]]. Relay go-live (late Book V vs Book VI) is **open** (CO-28 Part 6 item 11).
+- **The air-power counterpart (locked — 2026-09-26; CO-30):** air power **drops bomb casings filled with supplies and gear** to the lizardman resistance, and uses **skyhooks to extract slaves where possible** ([[Air Arm#Part 4 — Strategic bombers and skyhook (locked — 2026-09-26; CO-30)|Air Arm § Part 4]]).
+  - *(derived — CO-30)* This continues the Book II zeppelin extractions. It is the air-power counterpart to the Book VI bathysphere relay, which can only reach the capital.
+  - *Flag (not resolved here):* CO-30 calls it "the Book VI bathysphere relay"; when the relay goes live (late Book V or first in Book VI) stays **open** (CO-28 Part 6 item 11).
 - **Colonial mining/tunnel-boring hardware (UUGVs)** also expands the resistance base itself, giving it **active sabotage capability** (collapsing important buildings) and broader tunnel access to the city — a natural late-war escalation.
 
 **The organ:** a slave who was an organist helped her build and learn to play a full organ aboard the sub — "just like Captain Nemo," deepening her Verne inspiration from purely functional into genuinely aesthetic/emotional.

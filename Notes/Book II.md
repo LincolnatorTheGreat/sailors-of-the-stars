@@ -2,7 +2,7 @@
 type: note
 title: Book II
 created: 2026-09-12
-modified: 2026-09-25
+modified: 2026-09-26
 tags:
   - sailors-of-the-stars/Arc/Kyouka_Helen_Faustina
   - sailors-of-the-stars/Book/II
@@ -27,7 +27,10 @@ The series is **seven books**; **Act N = Book N**. Next: [[Book III]]. Overview 
 - **Severiana presses the border with raiding parties, not a full invasion.** ([[Severiana]])
 - **Raiding ships come mostly from [[Occidens]], some from [[Severiana]].**
 - **Offensive but limited strategic air campaigns** against the immediate neighbours [[Severiana]] and [[Occidens]]. (The strategic air campaign only begins to accelerate in [[Book V]], under [[Curt Lemon]].)
+  - **How it is flown (locked — 2026-09-26; CO-30):** in Book II there is **no strategic bomber yet**, so the **V-1 analogues** ([[Sasha Veld]]'s pulse-detonation-engine cruise missiles from Book I) are **adapted to use the hyperbolic navigation system** ([[Air Arm#4b.1 The radio navigation system|Gee]]) for **strategic bombing of area targets**. The **Courser pilots work out dive bombing with [[Richter]]'s help**, for **targets that need more precision** than the V-1s can give. **The division of labour:** Gee-guided V-1s for **area targets**, Courser dive bombing for **precision targets**. The Valiant later takes over strategic bombing. See [[Air Arm#Part 4b — Gee — hyperbolic radio navigation and the Book II bombing campaign (locked — 2026-09-26; CO-30 rev. 5–6)|Air Arm § Part 4b]].
+  - *Flag (CO-30, not resolved here):* CO-30 Part 4 lists the [[Air Arm#Part 4 — Strategic bombers and skyhook (locked — 2026-09-26; CO-30)|Valiant]] as "**Books II–III**", while Part 4b.2 says "In Book II there is **no strategic bomber yet**". Both are copied as written. The Book II target set, and where the Gee chains are sited to reach it, is **OPEN** (CO-30 Part 9.9).
 - **First fighter jets**, flown by [[Richter]]'s students (see § Manned fixed-wing aircraft below).
+  - *CO-30 (locked — 2026-09-26):* the **first available aircraft** is the [[Air Arm#3.2 The fighter line|Palfrey]], a PDE-powered **biplane**; the [[Air Arm#3.2 The fighter line|Courser]] is the **first transonic fighter** (Books II–III). See [[#Manned fixed-wing aircraft and the wyvern-order air war (locked — 2026-09-19)|§ Manned fixed-wing aircraft]].
 - **Slave extractions begin**, by drone zeppelins escorted by fighters.
 - **[[Fulvia]] is introduced** here, but she is more of a [[Book III]] antagonist.
 - **Book II ends with [[Narcissah]]'s first appearance to the reader, as the undead crow.** See [[Narcissah#First appearances (locked — 2026-09-24; CO-28)|Narcissah § First appearances]].
@@ -133,6 +136,16 @@ Worksheet for Ram's Horn / Sea Horn / Spearfish masses and galley morale: [[Miss
 - **Air Marshal = [[Orithyia]]** (name locked — 2026-09-21; Cycle 14 airfield/rocket path locked — 2026-09-22). Face of the wyvern orders' air-defense network and recurring personal rival of [[Saxton Hale]]'s wyvern-liberation missions.
 - **Major payoff — climactic aerial duel (locked — 2026-09-19):** her mount is **[[Cloudrunner]]'s mother** — a muzzled, dominated wyvern with no genuine bond to her rider. Mid-duel, **maternal instinct lets her betray her master to protect her child** — which is what actually defeats the Air Marshal. *(Book placement — CO-28: late in [[Book III]]'s air war.)* Domination fails under real pressure while Saxton/Cloudrunner's genuine bond holds. Saxton **unmuzzles her** afterward; she is released to live wild and free, visited regularly rather than re-captured — resolves the session's central wyvern-taming theme: **genuine loyalty and freedom aren't in conflict; only domination and freedom are.**
 
+**The Book II air arm (locked — 2026-09-26; CO-30).** Full specifications: [[Air Arm]].
+
+- **Naming.** Manned fighters and attack aircraft are named after **horses and other rideable land animals** — the "knights of the skies" esprit de corps Richter instils in his students. Drones are named after flying animals and insects ([[Air Arm#Part 1 — Naming conventions (locked — 2026-09-26; CO-30)|Air Arm § Part 1]]).
+- **[[Air Arm#3.2 The fighter line|Palfrey]]** (Book II): the **first available aircraft**. PDE-powered and slow: a **biplane** for short, rough strips. Essentially a **WWI aircraft with better aerodynamics and a PDE**. Its gentle low-speed handling makes it the **trainer**. Rockets. *(derived — CO-30)* Its low speed also suits dogfighting wyverns.
+- **[[Air Arm#Part 5b — The Mule (locked — 2026-09-26; CO-30 rev. 2)|Mule]]** (early Book II, **after the Palfrey**): an **An-2 equivalent** — a **light transport and crop-dusting** aircraft with a **turbine-driven propeller** and a simple **constant-rpm propeller** (centrifugal weights change the blade pitch). *(derived — CO-30)* Crop-dusting ties it to [[Helen Reed]]'s agriculture program and the nitrate fertilizer plant.
+- **[[Air Arm#3.2 The fighter line|Courser]]** (Books II–III): the **first transonic fighter**, with **dive brakes**. Its pilots develop **dive bombing** with Richter's help. *(derived — CO-30)* The weakness to record: a dive bomber pulling out is **low, slow and predictable** — exactly when Richter's sheet says wyverns can realistically intercept.
+- **Rockets only until the Charger.** Mass-producing cartridges is an industrial headache; cartridge factories are **first built in [[Book IV]]** ([[Air Arm#Part 8 — Lasers, detectors, cartridges (locked — 2026-09-26; CO-30)|Air Arm § Part 8]]).
+- **Skyhook airframes.** *(derived — CO-30)* The "actual strategic bomber airframes" in the two-stage progression above are the [[Air Arm#Part 4 — Strategic bombers and skyhook (locked — 2026-09-26; CO-30)|Valiant]] (B-17/B-29 class with Tesla-turbine propeller engines). **Skyhook** is for the **strategic bombers and cargo aircraft**, as the real Fulton system was ([[Air Arm#Part 4 — Strategic bombers and skyhook (locked — 2026-09-26; CO-30)|Air Arm § Part 4]]).
+- **Wyvern orders and zeppelins — the Owl clarification.** **The Owl is a later, higher-altitude generation** (Book III). This Book II lock that wyvern orders hunt zeppelins still applies to the lower-flying **extraction and cargo zeppelins**. Owls fly **generally higher than wyverns can fly**; wyverns helped by wind magic can climb **just close enough** for their wind-magic riders to **send blades of wind at an Owl**, which is **extremely difficult** ([[Air Arm#2.1 Owl — high-altitude ISR drone zeppelin (Book III)|Air Arm § 2.1 Owl]]).
+
 ### Wingships (locked — 2026-09-16; trimaran / foils 2026-09-17)
 
 Local shipbuilding meets modern ideas. *Supersedes* "hydrofoil catamaran" (2026-09-16).
@@ -198,17 +211,25 @@ Inversion of Earth's order: **satellite repeaters exist before any local wireles
 - ~~**Open (flag for Lincoln):** § Satcom says "satellite repeaters exist before any local wireless net." Book I's legate transmitter broadcasting to the centurions' receivers is a **local** wireless link.~~ **Resolved (locked — 2026-09-18):** remote control of the drone zeppelins beams down from orbit via the comm sats — a genuine satellite-to-ground remote link, distinct from the legate's local net. *Suggested wording:* "no **locally made transmitters** and no spark sets; the only local transmitters are colonial-made (e.g. the legate's); orbital command uplinks reach the zeppelins' tube-computers."
   - *Security note:* any captured receive-only set can overhear the legate's broadcasts.
 
+- **Gee — hyperbolic radio navigation (locked — 2026-09-26; CO-30).** A close copy of the WWII British Gee system: paired transmitter stations send synchronized pulses; a receiver measures the difference in arrival time from each pair, and the intersection of two hyperbolas from two station pairs gives an accurate fix within range of the beacons. It lets the Book II V-1 analogues fly **autonomously** against area targets.
+  - *(derived — CO-30)* The stations are **colonial-made local transmitters**, consistent with this section: no spark sets, and the only local transmitters are colonial-made.
+  - *(derived — CO-30)* The receivers are **receive-only, all-tube sets**, built on the Book II vacuum-tube production (the [[Jīnshū]] tube line). No semiconductors.
+  - *(derived — CO-30)* **Why hyperbolic navigation rather than satellites or satcom:** the comm sats are repeaters, and there is no navigation constellation. Flying every missile by hand over satcom, as in the Book I garden strike, needs one link and one controller per missile.
+  - **Jamming by magic:** lightning magic **could** jam Gee in theory, **if the enemy understood how it worked**. They don't, the pulse pattern is too specific for manual casting, and **enemies do not practically attempt it**. Full text: [[Air Arm#4b.1 The radio navigation system|Air Arm § 4b.1 The radio navigation system]].
+
 ### Reconciliation with existing Book II opening — TO CONFIRM (dual-track)
 Existing lock above: Book II *opens* with witchery on the page and [[Faustina Aurelian]] clawing the court back. This naval lead-in is also locked as the Book II wartime opening. **Presumably both run together** (external naval crisis + internal court plot); Faustina exploiting the crisis is a natural link. **TO CONFIRM** — do not delete either lock until confirmed.
 
 *CO-28 note (2026-09-24):* the Book II spine names both — "the Faustina antagonist arc; the naval war" — as Book II's core, so both are Book II content. How the opening interleaves them is still to confirm.
 
-Related: [[Overview]] · [[Book I]] · [[Book III]] · [[Book IV]] · [[Book V]] · [[Book VI]] · [[Book VII]] · [[Books 3-4]] (stub) · [[Endgame]] (stub) · [[Plot Outline Book II Locks]] · [[Book I — Structure Draft]] · [[TODO]] · [[Faustina Aurelian]] · [[Saxton Hale]] · [[Jīnshū]] · [[Missile Design]]
+Related: [[Overview]] · [[Book I]] · [[Book III]] · [[Book IV]] · [[Book V]] · [[Book VI]] · [[Book VII]] · [[Books 3-4]] (stub) · [[Endgame]] (stub) · [[Plot Outline Book II Locks]] · [[Book I — Structure Draft]] · [[TODO]] · [[Faustina Aurelian]] · [[Saxton Hale]] · [[Jīnshū]] · [[Missile Design]] · [[Air Arm]]
 
 ## Orithyia airfield raids + rockets/SACLOS (locked — 2026-09-22)
 
 - [[Orithyia]]'s orders run **treetop raids** on colonial airfields (upward radar gap).
 - Response: turreted **proximity-fused unguided rockets** → guided missiles when manual aim fails.
+  - *Timing (locked — 2026-09-26; CO-30):* proximity-fuzed air-to-air rockets are designed in response to the open wyvern attacks on the zeppelins during the thunder run and become operational **after** Book I ([[Air Arm#Part 7 — Thunder-run air combat — proximity fuzes retimed (locked — 2026-09-26; CO-30)|Air Arm § Part 7]]).
+  - *(derived — CO-30)* In [[Book III]], the [[Air Arm#2.1 Owl — high-altitude ISR drone zeppelin (Book III)|Owl]]'s radar (ground scanning and detecting low-flying air targets) closes this upward radar gap.
 - Full engineering: [[Missile Design]] § Proximity-fused unguided rockets · § SACLOS SAM path.
 - Aluminum: Book I from [[Jīnshū]] drop pods; Book II DES electrodeposition of AlCl₃. Fulvia lightning can fizzle Gen2 EBW bridgewires.
 - Supersedes any lingering "Air Marshal name OPEN" framing — name is [[Orithyia]] (locked — 2026-09-21).

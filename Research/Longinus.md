@@ -5,7 +5,7 @@ researchType: technology
 aliases:
   - Longinus MRBM
 created: 2026-09-25
-modified: 2026-09-25
+modified: 2026-09-26
 tags:
   - sailors-of-the-stars/Book/IV
   - sailors-of-the-stars/Book/V
@@ -65,6 +65,13 @@ This fixes a plot hole: people would ask about the silos if the missiles were ne
 
 Classified, but an open secret among the pioneers; the locals who know ([[Constantine Aurelian|Constantine]], [[Lucius Aurelian|Lucius]], [[Laelius Terentius|Laelius]]); the carrier's small magazine of nuclear gravity bombs. Full text: [[Endgame Locks#Nuclear reveal — the arsenal (locked — 2026-09-19)|Endgame Locks § Nuclear reveal]].
 
+## Longinus in the swarm hunt (locked — 2026-09-26; CO-30)
+
+Full specifications: [[Air Arm#2.6 How the swarm hunts Kyouka|Air Arm § 2.6 How the swarm hunts Kyouka]].
+
+- **Step 1 of the hunt.** **Longinus-delivered [[Dragonfly|Dragonflies]]** (or Dragonflies dropped from an [[Air Arm#2.1 Owl — high-altitude ISR drone zeppelin (Book III)|Owl]] already on station) get **positive ID and position**, and keep tracking.
+- Then **[[Air Arm#2.3 Peregrine — fast ISR and light strike jet (Books III–IV)|Peregrines]]** arrive; some drop **small bombs to keep her busy**. The strike comes from **manned multirole tactical aircraft** or an **[[Air Arm#2.2 Albatross — loitering bomber (Books III–IV)|Albatross]]**. *(derived — CO-30)* Also from Kestrels and Hummingbirds once in service, and from the [[Air Arm#3.2 The fighter line|Incitatus]] scramble interceptor.
+
 ---
 
-Related: [[Dragonfly]] · [[Sasha Veld]] · [[Endgame Locks]] · [[Admiral Elias Brandt]] · [[Kyouka]] · [[05-35 Elves and the Long Hunt]] · [[Book IV]] · [[Book V]] · [[Missile Design]] · [[Name Roster]]
+Related: [[Dragonfly]] · [[Sasha Veld]] · [[Endgame Locks]] · [[Admiral Elias Brandt]] · [[Kyouka]] · [[05-35 Elves and the Long Hunt]] · [[Book IV]] · [[Book V]] · [[Missile Design]] · [[Name Roster]] · [[Air Arm]]

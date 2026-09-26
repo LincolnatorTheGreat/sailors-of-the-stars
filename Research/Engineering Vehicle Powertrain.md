@@ -3,7 +3,7 @@ type: research
 title: Engineering Vehicle Powertrain
 researchType: worldbuilding
 created: 2026-09-16
-modified: 2026-09-16
+modified: 2026-09-26
 tags:
   - sailors-of-the-stars/Book/I
   - sailors-of-the-stars/Canon/Locked
@@ -105,6 +105,19 @@ Related: [[Sasha Veld]] · [[Book I]] · [[Book I Outline]] · [[Appendix A]]
 
 ## Trucks and cargo zeppelins (locked — 2026-09-18)
 
-- **Trucks** are built with this powertrain for transport and logistics (the already-locked line, now dramatised in the march on the capital — see [[Colonial Side]] § Book I — the march on the capital).
+- **Trucks** are built with this powertrain for transport and logistics (the already-locked line~~, now dramatised in the march on the capital — see [[Colonial Side]] § Book I — the march on the capital~~ — superseded — CO-30).
+  - **The thunder run uses land trains, not trucks (locked — 2026-09-26; CO-30).** Engines can't yet be mass-produced, so the colonists build a few bigger engines and land trains. See [[Land Trains#Land trains and the thunder run (locked — 2026-09-26; CO-30)|Land Trains § Land trains and the thunder run]].
+  - *(derived — CO-30)* Individual trucks follow once engines are mass-produced, in [[Book II]].
 - **Unmanned hydrogen cargo zeppelins** use the same Tesla-turbine/PDE engine family — lightweight, gearbox-free, a natural fit for airships (no new engine invented). They carry the logistics chain that sustains 100 mi/day on the thunder run.
 - Hydrogen-lifted; the envelope is the vulnerability (see [[Richter]] § Thunder-run medevac escort and the wyvern-order contest).
+
+## Land trains — pointer (locked — 2026-09-26; CO-30)
+
+- A **tractor** at the head supplies **3-phase power** to about **a dozen trailing wagons** with **electrically powered wheels**. One engine powers a dozen vehicles for strategic transport.
+  - *(derived — CO-30)* It uses this powertrain (PDE → Tesla turbine → AC generator → 3-phase induction motors) with the cables run further back. Precedent: the LeTourneau Overland Train.
+- Wagons carry **lead-acid batteries** for **limited movement when uncoupled**. The tractor recharges them when coupled.
+- The wagon's electrical system powers **ignition coils for arc lighters** and the swivel gun's **electric soldering-iron** touchhole igniter.
+- The specialist engineering vehicles (Crabs, Bobbins, dozers, bridgelayers) keep their own engines ([[Book I Outline]] ch. 61).
+- The **Albatross** loitering bomber's powerplant is the same family: a Tesla turbine driven by PDEs, direct-driving the propeller shaft through one gear reduction ([[Air Arm#2.2 Albatross — loitering bomber (Books III–IV)|Air Arm § 2.2 Albatross]]).
+
+Full lock: [[Land Trains#Land trains and the thunder run (locked — 2026-09-26; CO-30)|Land Trains § Land trains and the thunder run]].

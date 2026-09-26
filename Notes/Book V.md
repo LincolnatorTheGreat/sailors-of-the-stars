@@ -4,7 +4,7 @@ title: Book V
 aliases:
   - Book 5
 created: 2026-09-24
-modified: 2026-09-24
+modified: 2026-09-26
 tags:
   - sailors-of-the-stars/Book/V
   - sailors-of-the-stars/Canon/Locked
@@ -64,6 +64,16 @@ Sources: the organ room and the lunch — [[Thalestris#Saxton relationship (lock
 - [[Kyouka]], wandering after the fake death, has her break here: newspaper of Tamamo with the granddaughter, then the first main-ship arrival visible in the sky a few years after first nuclear use. She understands she never had a chance. Surrender follows that arrival. Womb/lock detail: [[Kyouka]].
 
 **Strategic air campaign — phasing (derived — CO-28):** Book V is the ISR-only surface-pyramid phase (it accelerates under [[Curt Lemon]]). The relay-enabled campaign against underground targets reaches full scale by [[Book VI]]. Prerequisites and pyramids: [[Lizardmen#Ritual Power Projection|Lizardmen § Ritual Power Projection]] · [[Lizardmen#Strategic bombing — prerequisites, pyramids, phasing (locked — 2026-09-24; CO-28)|Lizardmen § Strategic bombing — prerequisites, pyramids, phasing]]. Whether the bathysphere relay is running by late Book V is CO-28 Part 6 item 11 — open.
+
+## The air arm in Book V (locked — 2026-09-26; CO-30)
+
+Full specifications: [[Air Arm]]. Book labels are CO-30's own.
+
+- **Swarm admiral.** [[Curt Lemon]] commands the swarm from Book V (after [[Richter]]'s fat-core copy in [[Book IV]]).
+- **[[Air Arm#Part 4 — Strategic bombers and skyhook (locked — 2026-09-26; CO-30)|Victor]]** (Book V): **B-52 class**, with **oceanic range** for the lizardman campaign. The strategic bombers are **manned** (precise flying is needed for mid-air refueling). The Albatross cannot cross the ocean.
+- *(derived — CO-30)* Curt Lemon's Book V strategic campaign uses **human-crewed** Victors under an AI admiral.
+- **[[Air Arm#3.2 The fighter line|Destrier]]** (Book V): **heavy, long-range strike and escort** aircraft for the lizardman war.
+- **The lizardman resistance campaign.** Air power **drops bomb casings filled with supplies and gear**, and uses **skyhooks to extract slaves where possible**. *(derived — CO-30)* This continues the Book II zeppelin extractions; it is the air-power counterpart to the Book VI bathysphere relay, which can only reach the capital. (Relay go-live stays open — CO-28 Part 6 item 11, above.) See [[Lizardmen#The bombers and the resistance campaign (locked — 2026-09-26; CO-30)|Lizardmen § The bombers and the resistance campaign]].
 
 ## Main Colony Ships & Boost Laser — the arrival
 

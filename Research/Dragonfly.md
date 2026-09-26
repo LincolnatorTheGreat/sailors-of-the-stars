@@ -6,7 +6,7 @@ aliases:
   - Dragonflies
   - Dragonfly drone
 created: 2026-09-25
-modified: 2026-09-25
+modified: 2026-09-26
 tags:
   - sailors-of-the-stars/Book/IV
   - sailors-of-the-stars/Canon/Locked
@@ -100,6 +100,20 @@ tags:
 - **Search method:** the thermal camera flags **human-sized body-heat spots**, then zooms in with **TV and thermal** to see whether a visible person is present where the heat is.
 - *(derived — CO-29)* Heat with no visible person means active concealment.
 
+## Dragonfly in the air arm (locked — 2026-09-26; CO-30)
+
+Full specifications: [[Air Arm]].
+
+- **Naming convention.** **Drones** (remotely piloted) are named after **flying animals and insects**: Dragonfly (CO-29), Owl, Albatross, Peregrine, Kestrel, Hummingbird ([[Air Arm#Part 1 — Naming conventions (locked — 2026-09-26; CO-30)|Air Arm § Part 1]]).
+- **Owl magazine.** The [[Air Arm#2.1 Owl — high-altitude ISR drone zeppelin (Book III)|Owl]] carries a deployable magazine of **~12–24 Dragonflies**, dropped to investigate. Some carry warheads.
+- **Ground launch.** **Ground-launched Dragonflies** can use the same built-in oxygen boost as the [[Air Arm#2.3 Peregrine — fast ISR and light strike jet (Books III–IV)|Peregrine]] (a separate pressurized oxygen tank supplies oxidizer to the PDE at zero airspeed).
+- **Recovery.** **Dragonflies are never recovered by skyhook.** They come down by parachute or are lost.
+- **The hunt.** Longinus-delivered Dragonflies (or Dragonflies dropped from an Owl already on station) get **positive ID and position** on [[Kyouka]], and keep tracking ([[Air Arm#2.6 How the swarm hunts Kyouka|Air Arm § 2.6 How the swarm hunts Kyouka]]).
+- **The thermal tube in a missile seeker.** The [[Air Arm#3.2 The fighter line|Incitatus]]'s **contrast-tracking missile** like the **Maverick** uses the **microbolometer vidicon** (the Dragonfly thermal tube) as its image sensor.
+  - *(derived — CO-30)* It follows the thermal-versus-glamour rules from CO-29 §3.7 ([[#3.7 Sensors against magic; search method (locked — 2026-09-25; CO-29)|§ 3.7]]).
+  - *(derived — CO-30)* Every shot expends a [[Selene]]-made thermal tube.
+- **Principle (Part 8).** Avoid anything that needs **silicon-level material purity** or semiconductor-grade manufacturing fussiness. Simple materials like lead sulfide are acceptable (the **lead sulfide quadrant detectors** of the laser-guided bomb seekers — [[Air Arm#Part 8 — Lasers, detectors, cartridges (locked — 2026-09-26; CO-30)|Air Arm § Part 8]]).
+
 ---
 
-Related: [[Longinus]] · [[Jīnshū]] · [[Selene]] · [[Kyouka]] · [[05-35 Elves and the Long Hunt]] · [[Thalestris]] · [[Glyke]] · [[Missile Design]] · [[Sasha Veld]] · [[Endgame Locks]] · [[Book IV]] · [[Name Roster]]
+Related: [[Longinus]] · [[Jīnshū]] · [[Selene]] · [[Kyouka]] · [[05-35 Elves and the Long Hunt]] · [[Thalestris]] · [[Glyke]] · [[Missile Design]] · [[Sasha Veld]] · [[Endgame Locks]] · [[Book IV]] · [[Name Roster]] · [[Air Arm]]

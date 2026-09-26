@@ -3,7 +3,7 @@ type: character
 name: Cloudrunner
 group: Animals
 created: 2026-09-16
-modified: 2026-09-24
+modified: 2026-09-26
 tags:
   - sailors-of-the-stars/Book/I
   - sailors-of-the-stars/Book/II
@@ -65,6 +65,15 @@ By Book II Cloudrunner is Saxton's **openly loyal, playful PET** — comic regis
 - [[Saxton Hale]] has **multispectral vision via his glasses** (sees through clouds and near-total darkness); Cloudrunner **implicitly trusts his guidance to fly blind**.
 - **Precise mirror on Orithyia's side:** she can sense wind currents well enough to track blind in principle, but her mount (Cloudrunner's own mother) often **refuses to trust her enough to do it** — her magic isn't the limiting factor, **the coercion is**. Every strain in the duel ([[Saxton Hale]] § The Air Marshal duel) foreshadows the mother's eventual betrayal.
 - **World-rule (locked — 2026-09-19):** normal wyvern night-flying is essentially impossible or extremely dangerous for ordinary riders/mounts. Saxton and Cloudrunner's safe night-operation is a genuine, rare exception — the mechanical reason the liberation capers were always plausible.
+
+## Wyverns and the colonial air arm (locked — 2026-09-26; CO-30)
+
+*Pointer section added by CO-30. Nothing here changes Cloudrunner's own role.* Full specifications: [[Air Arm]].
+
+- **Owls.** The [[Air Arm#2.1 Owl — high-altitude ISR drone zeppelin (Book III)|Owl]] high-altitude ISR drone zeppelin (Book III) flies **generally higher than wyverns can fly**, so Owls are mostly safe from them while loitering. **The Owl is a later, higher-altitude generation**; the Book II lock that wyvern orders hunt zeppelins still applies to the lower-flying **extraction and cargo zeppelins**.
+- **Wind-magic exception.** Wyverns helped by wind magic can climb **just close enough** for their wind-magic riders to **send blades of wind at an Owl**. It is **extremely difficult**, and works only if the attackers **find an Owl and track it long enough for a wind-witch to get there** ([[Orithyia]]'s order is mostly wind-magic users).
+- **Wyvern hunters.** The [[Air Arm#3.2 The fighter line|Camel]] (Book III) is a **slow, agile wyvern hunter and light attack aircraft**. *(derived — CO-30)* The [[Air Arm#3.2 The fighter line|Palfrey]]'s low speed also suits dogfighting wyverns.
+- *(derived — CO-30)* A dive bomber pulling out is **low, slow and predictable** — exactly when wyverns can realistically intercept.
 
 ## Open
 

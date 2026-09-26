@@ -14,7 +14,7 @@ quirks: Has no idea what to do with female attention (running gag shared with Ma
 strengths: Astartes-level biomods (safe bear-wrestling strength); beats Sasha barehanded; better than her at throwing knives and axes; extremely good with a blowgun; veterinarian and animal husbandry; ornithologist; quantum physicist; experienced foiling seaman.
 flaws: ""
 created: 2026-09-16
-modified: 2026-09-25
+modified: 2026-09-26
 tags:
   - sailors-of-the-stars/Book/Endgame
   - sailors-of-the-stars/Book/II
@@ -309,6 +309,8 @@ For the already-locked, compressed [[01-49 Saxton's Trap]] scene: the killer cat
 - **The serial liberator, fourth instance:** his animal-liberation crusade extends to the lizardmen's already-locked **sun-beasts** (golden-scaled chariot-draft animals) and slaves, extracted via the pirate queen's submarine. (Instances: escaped slaves via the zeppelin network; muzzled wyverns from the orders; Amazon breeding-captives; now lizardman sun-beasts and slaves.)
 - **Strategic-bombing prerequisite (locked — 2026-09-24; CO-28):** Saxton and [[Hayate]]'s wyvern adventures on the lizardman continent earn enough trust from the resistance to let them **build a teleport circle in the resistance's underground base beneath the lizardman capital**. This is a prerequisite for the **full** strategic bombing campaign. See [[Lizardmen#Strategic bombing — prerequisites, pyramids, phasing (locked — 2026-09-24; CO-28)|Lizardmen § Strategic bombing]].
 - **Ongoing resistance contact (locked — 2026-09-19):** he and [[Hayate]] become the prime **ONGOING** operational contact with the lizardman resistance — distinct from the banked [[The Educated Slave — Viewpoint Character|Educated Slave]] material (now named [[Restituta]] — CO-28), which is the **origin spark** of contact, not the ongoing liaison.
+- **The air-power resistance campaign (locked — 2026-09-26; CO-30):** air power **drops bomb casings filled with supplies and gear** to the lizardman resistance, and uses **skyhooks to extract slaves where possible** ([[Air Arm#Part 4 — Strategic bombers and skyhook (locked — 2026-09-26; CO-30)|Air Arm § Part 4]]). The long-range bombers are the [[Air Arm#Part 4 — Strategic bombers and skyhook (locked — 2026-09-26; CO-30)|Victors]] (Book V; B-52 class, oceanic range).
+  - *(derived — CO-30)* This continues the Book II zeppelin extractions (see [[#The serial liberator (locked — 2026-09-18)|§ The serial liberator]]) and is the air-power counterpart to the Book VI bathysphere relay ([[Thalestris]]), which can only reach the capital.
 
 ## Open
 

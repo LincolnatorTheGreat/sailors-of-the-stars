@@ -4,7 +4,7 @@ title: Book III
 aliases:
   - Book 3
 created: 2026-09-24
-modified: 2026-09-24
+modified: 2026-09-26
 tags:
   - sailors-of-the-stars/Book/III
   - sailors-of-the-stars/Canon/Locked
@@ -91,6 +91,19 @@ Book label only (CO-28 Part 4.6; how each one falls is not invented): the Book I
 - **[[Narcissah]]** is a **mysterious observer** in Book III (first seen by the reader at the end of [[Book II]] as the undead crow). See [[Narcissah#First appearances (locked — 2026-09-24; CO-28)|Narcissah § First appearances]].
 - **[[Fulvia]]** is introduced in [[Book II]] but is more of a Book III antagonist.
 - **[[Inari Tamamo|Tamamo]]'s fertility arc starts late in Book III.**
+
+## The air arm in Book III (locked — 2026-09-26; CO-30)
+
+Full specifications: [[Air Arm]]. Book labels are CO-30's own.
+
+- **[[Air Arm#2.1 Owl — high-altitude ISR drone zeppelin (Book III)|Owl]]** (Book III): high-altitude ISR drone zeppelin — weeks on station, large-aperture gimbaled optics, signal repeater, often radar, a magazine of **~12–24 [[Dragonfly|Dragonflies]]**, refuelled and topped up with hydrogen in the air by cargo tanker zeppelins. **The Owl is a later, higher-altitude generation**; the Book II lock that wyvern orders hunt zeppelins still applies to the lower-flying **extraction and cargo zeppelins**. *(derived — CO-30)* Its radar closes the "upward radar gap" that [[Orithyia]]'s treetop airfield raids exploit.
+  - **Wind-magic exception:** wyverns helped by wind magic can climb **just close enough** for their wind-magic riders to **send blades of wind at an Owl** — **extremely difficult**, and only if the attackers **find an Owl and track it long enough for a wind-witch to get there**.
+- **[[Air Arm#2.2 Albatross — loitering bomber (Books III–IV)|Albatross]]**, **[[Air Arm#2.3 Peregrine — fast ISR and light strike jet (Books III–IV)|Peregrine]]** and **[[Air Arm#2.4 Kestrel — multirole strike and ISR RPV (Books III–IV)|Kestrel]]** (Books III–IV): the loitering bomber (laser-guided bombs on targets designated by other platforms; no oceanic range), the fast ISR and light strike jet, and the multirole strike and ISR RPV.
+- **[[Air Arm#3.2 The fighter line|Courser]]** (Books II–III): the **first transonic fighter**, with dive brakes; dive bombing for precision targets.
+- **[[Air Arm#3.2 The fighter line|Camel]]** (Book III): **slow, agile wyvern hunter and light attack aircraft**. Answers the transonic overshoot problem. *(Book III's air war ends with Orithyia's climactic duel, above.)*
+- **[[Air Arm#3.2 The fighter line|Charger]]** (**late Book III**): **multirole fighter-bomber** with a **modular internal rocket launcher**, swapped for a gun system in [[Book IV]].
+- **[[Air Arm#Part 4 — Strategic bombers and skyhook (locked — 2026-09-26; CO-30)|Valiant]]** (Books II–III): **B-17/B-29 class** strategic bomber with **Tesla-turbine propeller engines**; manned, for **mid-air refueling**. *(derived — CO-30)* The "strategic bomber airframes" of the Book II skyhook lock. *(CO-30 also says "In Book II there is **no strategic bomber yet**" — flagged on [[Book II]], not resolved.)*
+- **Rockets only until the Charger.**
 
 ---
 

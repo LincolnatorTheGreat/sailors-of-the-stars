@@ -4,7 +4,7 @@ title: Book IV
 aliases:
   - Book 4
 created: 2026-09-24
-modified: 2026-09-25
+modified: 2026-09-26
 tags:
   - sailors-of-the-stars/Book/IV
   - sailors-of-the-stars/Canon/Locked
@@ -91,6 +91,21 @@ This is the core political outcome of ~~Books 3–4~~ **Book IV** *(superseded �
 - ~~Gunboat diplomacy with the **aircraft carrier**~~ **carrier air-show visit, reminiscent of Perry** *(superseded — CO-29, as applied to the Kitsune visit)*, with [[Saxton Hale]]; **[[Laelius Terentius|Laelius]] becomes an admiral**; his ~~**Commodore Perry harbour entrance in the [[Kitsune Empire]]**~~ **harbour entrance in the [[Kitsune Empire]], a showy air show only reminiscent of Perry** *(superseded — CO-29)*; his **romance with Tamamo's successor** ([[Suzu — Tamamo's successor daughter|Suzu]]). Carrier timing (commissioned end of Book III vs arrives in Book IV) is CO-28 Part 6 item 7 — open.
 - **[[Thalestris]] and her submarine.** Earlier Thalestris–Saxton cat-and-mouse in Book IV consists of boarding captures ending in rescues, per [[Glyke]]'s lock ("except the submarine").
 - **Ends on a loose thread:** Saxton is kidnapped into Thalestris's submarine by a **teleporting [[Glyke]]**. The existing lock still applies: his tracker can't broadcast through the ocean surface, so no rescue is possible.
+
+## The air arm in Book IV (locked — 2026-09-26; CO-30)
+
+Full specifications: [[Air Arm]]. Book labels are CO-30's own.
+
+- **The long hunt — how the swarm hunts [[Kyouka]]** ([[Air Arm#2.6 How the swarm hunts Kyouka|Air Arm § 2.6]]):
+  1. **[[Longinus]]-delivered Dragonflies** (or Dragonflies dropped from an [[Air Arm#2.1 Owl — high-altitude ISR drone zeppelin (Book III)|Owl]] already on station) get **positive ID and position**, and keep tracking.
+  2. **[[Air Arm#2.3 Peregrine — fast ISR and light strike jet (Books III–IV)|Peregrines]]** arrive. Some drop **small bombs to keep her busy**.
+  3. The strike comes from **manned multirole tactical aircraft** or an **[[Air Arm#2.2 Albatross — loitering bomber (Books III–IV)|Albatross]]**. *(derived — CO-30)* Also from **[[Air Arm#2.4 Kestrel — multirole strike and ISR RPV (Books III–IV)|Kestrels]]** and **Hummingbirds** once in service, and from the **Incitatus** scramble interceptor.
+- **Swarm admiral.** Command and targeting intelligence stay with remote controllers: the human crews and the swarm admirals — [[Richter]]'s **fat-core copy in Book IV**, then [[Curt Lemon]] from [[Book V]].
+- **[[Air Arm#2.5 Hummingbird — attack helicopter drone (early Book IV)|Hummingbird]]** (attack helicopter drone) and **[[Air Arm#Part 5 — The Banshee (locked — 2026-09-26; CO-30)|Banshee]]** (its manned, Hind-like, troop-carrying big sibling) **enter service together in early Book IV**. Gun turrets (from Book IV, when cartridges arrive), rocket pods and missile launchers.
+- **[[Air Arm#3.2 The fighter line|Incitatus]]** (Book IV): **supersonic scramble interceptor**, built to launch fast and dash to a Kyouka sighting, with **two new missiles** — a **radio-guided SACLOS air-to-ground missile** (Bullpup-equivalent) and a **Maverick-like contrast-tracking missile** whose image sensor is the **microbolometer vidicon** ([[Air Arm#3.3 The Incitatus missiles (Book IV)|Air Arm § 3.3 The Incitatus missiles]]).
+- **[[Air Arm#3.2 The fighter line|Charger]]** gun pack: the modular internal rocket launcher is **swapped for a gun system** in Book IV, making it the **first gun-armed fighter**.
+- **Cartridges.** Cartridge factories are **first built in Book IV** (the long hunt): **rimmed, smokeless-powder** cartridges for **Gatling-type weapons** and **rolling-block rifles**, the Charger gun pack, and the Hummingbird's and Banshee's guns ([[Air Arm#Part 8 — Lasers, detectors, cartridges (locked — 2026-09-26; CO-30)|Air Arm § Part 8]]).
+- **The carrier's air wing** ([[Laelius Terentius]]): mostly **navalized Peregrines**, plus a couple of dozen manned aircraft — **Banshees** and **naval Chargers**. The hull/class name stays **OPEN**.
 
 ## The Kitsune visit (RULED — 2026-09-25; CO-29)
 

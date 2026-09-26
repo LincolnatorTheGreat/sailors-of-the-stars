@@ -6,7 +6,7 @@ aliases:
   - Curt Lemon
   - Curtis LeMay caricature
 created: 2026-09-12
-modified: 2026-09-24
+modified: 2026-09-26
 tags:
   - sailors-of-the-stars/Book/V
   - sailors-of-the-stars/AI/Agent
@@ -25,6 +25,16 @@ He is the stick. [[Mother Edith]] is the lesson. Richter remains the gentleman h
 
 Do not write him as a nuclear-first-use advocate on the page. Air power, coordination, relentlessness. The magazine stays under the same restraint doctrine as everyone else.
 
+## The air arm (locked — 2026-09-26; CO-30)
+
+Full specifications: [[Air Arm]].
+
+- **Swarm admiral from Book V.** Command and targeting intelligence in the drone swarm stay with remote controllers: the human crews and the swarm admirals ([[Richter]]'s fat-core copy in [[Book IV]], then Curt Lemon from [[Book V]]) ([[Air Arm#Part 2 — The drone swarm (locked — 2026-09-26; CO-30)|Air Arm § Part 2]]).
+- **The strategic bombers are manned.** Precise flying is needed for **mid-air refueling**. The [[Air Arm#Part 4 — Strategic bombers and skyhook (locked — 2026-09-26; CO-30)|Victor]] (Book V) is **B-52 class**, with **oceanic range** for the lizardman campaign. The Albatross cannot cross the ocean.
+- *(derived — CO-30)* Curt Lemon's Book V strategic campaign uses **human-crewed** Victors under an AI admiral.
+- **The lizardman resistance campaign.** Air power **drops bomb casings filled with supplies and gear**, and uses **skyhooks to extract slaves where possible** ([[Air Arm#Part 4 — Strategic bombers and skyhook (locked — 2026-09-26; CO-30)|Air Arm § Part 4]]).
+- The [[Air Arm#3.2 The fighter line|Destrier]] (Book V) is the **heavy, long-range strike and escort** aircraft for the lizardman war.
+
 ## Related
 
-- [[Richter]] · [[Mother Edith]] · [[AI Roster]] · [[AI Backup]]
+- [[Richter]] · [[Mother Edith]] · [[AI Roster]] · [[AI Backup]] · [[Air Arm]] · [[Lizardmen]]

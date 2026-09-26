@@ -3,7 +3,7 @@ type: research
 title: Name Roster
 researchType: worldbuilding
 created: 2026-09-12
-modified: 2026-09-25
+modified: 2026-09-26
 tags:
   - sailors-of-the-stars/Canon/Locked
   - sailors-of-the-stars/Canon/Open
@@ -28,6 +28,22 @@ Open personal names are **not** listed here. See [[Appendix A]] and [[TODO]].
 | Second-gen anti-ship missile (~20 kg TB; magazine depth) | Spearfish | [[Book II#Spearfish (locked — 2026-09-17)\|Book II § Spearfish]] |
 | MRBM system | Longinus (locked — 2026-09-25; CO-29) | [[Longinus]] |
 | ISR / loitering drone | Dragonfly (locked — 2026-09-25; CO-29) | [[Dragonfly]] |
+| High-altitude ISR drone zeppelin (Book III) | Owl (locked — 2026-09-26; CO-30) | [[Air Arm#2.1 Owl — high-altitude ISR drone zeppelin (Book III)\|Air Arm § 2.1 Owl]] |
+| Loitering bomber drone; laser-guided bombs on designated targets (Books III–IV) | Albatross (locked — 2026-09-26; CO-30) | [[Air Arm#2.2 Albatross — loitering bomber (Books III–IV)\|Air Arm § 2.2 Albatross]] |
+| Fast ISR and light strike jet drone, Firebee-class (Books III–IV) | Peregrine (locked — 2026-09-26; CO-30) | [[Air Arm#2.3 Peregrine — fast ISR and light strike jet (Books III–IV)\|Air Arm § 2.3 Peregrine]] |
+| Multirole strike and ISR RPV with a self-contained kill chain (Books III–IV) | Kestrel (locked — 2026-09-26; CO-30) | [[Air Arm#2.4 Kestrel — multirole strike and ISR RPV (Books III–IV)\|Air Arm § 2.4 Kestrel]] |
+| Attack helicopter drone, tip-jet PDE rotor (early Book IV) | Hummingbird (locked — 2026-09-26; CO-30) | [[Air Arm#2.5 Hummingbird — attack helicopter drone (early Book IV)\|Air Arm § 2.5 Hummingbird]] |
+| First manned aircraft: PDE biplane and trainer (Book II) | Palfrey (locked — 2026-09-26; CO-30) | [[Air Arm#3.2 The fighter line\|Air Arm § 3.2 The fighter line]] |
+| First transonic fighter; dive brakes, dive bombing (Books II–III) | Courser (locked — 2026-09-26; CO-30) | [[Air Arm#3.2 The fighter line\|Air Arm § 3.2 The fighter line]] |
+| Slow, agile wyvern hunter and light attack aircraft (Book III) | Camel (locked — 2026-09-26; CO-30) | [[Air Arm#3.2 The fighter line\|Air Arm § 3.2 The fighter line]] |
+| Multirole fighter-bomber; first gun-armed fighter; naval Charger (late Book III / IV) | Charger (locked — 2026-09-26; CO-30) | [[Air Arm#3.2 The fighter line\|Air Arm § 3.2 The fighter line]] |
+| Heavy, long-range strike and escort aircraft for the lizardman war (Book V) | Destrier (locked — 2026-09-26; CO-30) | [[Air Arm#3.2 The fighter line\|Air Arm § 3.2 The fighter line]] |
+| Supersonic scramble interceptor with two new missiles (Book IV) | Incitatus (locked — 2026-09-26; CO-30) | [[Air Arm#3.2 The fighter line\|Air Arm § 3.2 The fighter line]] · [[Air Arm#3.3 The Incitatus missiles (Book IV)\|Air Arm § 3.3 The Incitatus missiles]] |
+| Manned strategic bomber, B-17/B-29 class (Books II–III) | Valiant (locked — 2026-09-26; CO-30) | [[Air Arm#Part 4 — Strategic bombers and skyhook (locked — 2026-09-26; CO-30)\|Air Arm § Part 4]] |
+| Manned strategic bomber, B-52 class, oceanic range (Book V) | Victor (locked — 2026-09-26; CO-30) | [[Air Arm#Part 4 — Strategic bombers and skyhook (locked — 2026-09-26; CO-30)\|Air Arm § Part 4]] |
+| Hyperbolic radio navigation system, WWII Gee homage (Book II; rev. 6) | Gee (locked — 2026-09-26; CO-30) | [[Air Arm#4b.1 The radio navigation system\|Air Arm § 4b.1 The radio navigation system]] |
+| Manned Hind-class attack/transport helicopter (early Book IV) | Banshee (locked — 2026-09-26; CO-30) | [[Air Arm#Part 5 — The Banshee (locked — 2026-09-26; CO-30)\|Air Arm § Part 5]] |
+| An-2-equivalent light transport and crop-duster (early Book II, after the Palfrey) | Mule (locked — 2026-09-26; CO-30) | [[Air Arm#Part 5b — The Mule (locked — 2026-09-26; CO-30 rev. 2)\|Air Arm § Part 5b]] |
 | Father Hale's alloy | Australium | [[Australium]] · [[Saxton Hale]] § Name and family |
 | Historian's agent | Minerva Quill | [[Minerva Quill]] |
 | Security veteran | Jack Harlan | [[Jack Harlan]] |
@@ -69,6 +85,18 @@ Open personal names are **not** listed here. See [[Appendix A]] and [[TODO]].
 | Constantine's childhood friend (House Terentius) | Laelius Terentius (locked — 2026-09-24; CO-27) | [[Laelius Terentius]] |
 | Lucius's scholarly noble friend / first ally; Laelius's father (House Terentius) | Varro Terentius (locked — 2026-09-24; CO-27) | [[Varro Terentius]] |
 
+
+## Aircraft naming conventions (locked — 2026-09-26; CO-30)
+
+Full text: [[Air Arm#Part 1 — Naming conventions (locked — 2026-09-26; CO-30)|Air Arm § Part 1 — Naming conventions]].
+
+- **Drones** (remotely piloted): flying animals and insects — Dragonfly (CO-29), Owl, Albatross, Peregrine, Kestrel, Hummingbird.
+- **Manned fighters and attack aircraft:** horses and other **rideable land animals** — Palfrey, Courser, Camel, Charger, Destrier, Incitatus. Separates them from the drones and feeds the "knights of the skies" esprit de corps [[Richter]] instils in his students.
+- **Manned strategic bombers:** British naming, **V-bomber style** — Valiant, Victor.
+- **Manned helicopters:** *(derived — CO-30)* mythical creatures — Banshee.
+- The **Mule** is a manned transport; *(derived — CO-30)* it fits the land-animal convention for manned aircraft.
+- *(Supersedes the interim rule ~~"manned aircraft do not use animal names"~~ for fighters — superseded — CO-30.)*
+- *(derived — CO-30)* **Names to avoid,** because they collide with existing canon: **Vampire** (the [[Book VII]] bat plague) · **Lightning** ([[Fulvia]]; Constantine's spell) · **Stallion** ([[Kyouka]]'s callsign for [[Tullia]]) · **Bucephalus** (Constantine's horse — [[Bucephalus]]).
 
 ## Place and polity names (locked — Batch 7, 2026-09-16)
 

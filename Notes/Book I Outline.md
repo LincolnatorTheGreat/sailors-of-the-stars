@@ -2,7 +2,7 @@
 type: note
 title: Book I Outline
 created: 2026-09-16
-modified: 2026-09-24
+modified: 2026-09-26
 tags:
   - sailors-of-the-stars/Book/I
   - sailors-of-the-stars/Flow/Outline
@@ -193,6 +193,8 @@ These chains force the order of the middle of the book. Their order is locked; o
 ## Movement Three — Restoration (months 27–30)
 
 61. **Tooling for the offensive:** Ram's Horn production, engineering vehicles **and their engine designs** (PDE-driven Tesla-turbine generators feeding AC traction motors — see [[Engineering Vehicle Powertrain]], locked 2026-09-16), **the march** [the smith] (POV locked 2026-09-16)
+    - **Land trains (locked — 2026-09-26; CO-30):** engines can't yet be mass-produced, so the colonists build a few bigger engines and **[[Land Trains|land trains]]** — a tractor supplying 3-phase power to about a dozen driven, steerable wagons — to carry the thunder run (mostly troops; supplies arrive by air; three days). They **supersede "trucks" on the thunder run** ([[Colonial Side#Book I — the march on the capital (locked — 2026-09-18)|Colonial Side § Book I — the march on the capital]]). The specialist engineering vehicles (Crabs, Bobbins, dozers, bridgelayers) keep their own engines. On the run, **anyone who fights them gets blasted**.
+    - **The march in the air (locked — 2026-09-26; CO-30):** [[Richter]] flies the climactic ambulance escort with **contact-fuzed rockets and his gun turrets only**; proximity-fuzed air-to-air rockets are designed in response to the open wyvern attacks on the zeppelins during the thunder run and become operational **after** Book I. See [[Air Arm#Part 7 — Thunder-run air combat — proximity fuzes retimed (locked — 2026-09-26; CO-30)|Air Arm § Part 7]].
 62. **The drone — pre-march garden strike, razor-wire warhead, same-hour extraction** [Jack] **(Cycle 17 / 2026-09-22 densifies Cycle 14 hole):**
     - **When:** the **drone strike precedes the start of the march by a couple of days**. Part of the shock is that they could reach out and **smite one man in his garden, 300 miles away, before they had even begun their march on the capitol**. ~~on the march to the capital~~ *as backbone timing is superseded.*
     - **Targeting / debate / sign-off** (already locked): the targeting window, the neutral-fear debate, Jack gets sign-off; Jack flies the V-1.

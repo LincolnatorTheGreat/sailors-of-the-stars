@@ -26,7 +26,7 @@ startingPoint: Techno-Puritan convert, young and still unmatched when the pionee
 goal: Teach and build — climbing the ladder of mechanical precision; later, a people rather than an audience.
 expectedChange: Mentor → admirer over ~2 years; fiancée at end of Book I after his late conversion (RULED 2026-09-16); wedding on the acclamation day (locked — 2026-09-18); he lands a hero-consort role. Pride lesson is why she can teach him without being worshipped.
 created: 2026-09-12
-modified: 2026-09-25
+modified: 2026-09-26
 tags:
   - sailors-of-the-stars/Arc/Constantine
   - sailors-of-the-stars/Book/Endgame
@@ -113,8 +113,14 @@ Chainmail-making machine using an **electric spot welder**; waterwheel-powered; 
 - **Trigger (locked — 2026-09-16):** her fury at [[Saxton Hale]]'s near-dismemberment by the replacement assassin is what makes her start building the cruise missiles (the V-1 analogues).
 - Weapons are **catharsis** when she or people she cares about are genuinely threatened; she builds spectacular destructive power. Everyday frustration is milder (dojo/VR).
 - **She was never going to launch** without approval. Her rage-built **pulse-detonation-engine V-1 analogue** (remote video + control) becomes the scalpel Jack flies. **Warhead (Cycle 17 densifies):** she **replaced the warhead** with a **precise kinetic payload of ironic punishment** — a **released net of weighted razor wire**. The net hits the killer at **near transonic speeds** and **cubes him**, just like how he cut apart his victims; it also **avoids the collateral damage of several hundred kilos of nitrostarch going off in a populated area**. Do **not** write a parts list. Timing: garden strike **a couple of days before** the march, **300 miles** away (ch. 62). *(Supersedes "drone pre-empts unauthorized Sasha launch."; densifies "lead-weighted razor-wire mesh.")*
+- **The Book II V-1 area bombing campaign (locked — 2026-09-26; CO-30):** in [[Book II]] there is **no strategic bomber yet**, so the **V-1 analogues** (her pulse-detonation-engine cruise missiles from Book I) are **adapted to use the hyperbolic navigation system** ([[Air Arm#4b.1 The radio navigation system|Gee]]) for **strategic bombing of area targets**.
+  - *(derived — CO-30)* Guidance concept, recorded at concept level only: the missile **holds the time difference from one station pair constant**, so it flies along the hyperbola that passes through the target. When the time difference from the **second pair** reaches a preset value, it **dives**.
+  - *(derived — CO-30)* Contrast with the Book I garden strike: that V-1 was **flown by hand** over a video link for one precise kill. The Book II V-1s are **autonomous** and fired in numbers, like the historical V-1 campaign.
+  - *(derived — CO-30)* Because range depends on line of sight, the V-1s must **cruise higher** than the historical V-1, or the chains must be **pushed forward**, to reach deep targets.
+  - The Valiant later takes over strategic bombing. Full text: [[Air Arm#4b.2 The Book II V-1 area bombing campaign|Air Arm § 4b.2 The Book II V-1 area bombing campaign]].
 - **Ram's Horn** (plural **Ram's Horns**; ~~Horn of Jacob~~ renamed 2026-09-16): sideways self-propelled bunker-buster inversion; **wire-guided (MCLOS)**. Name = battering-ram replacement + nod to Joshua's rams' horns at Jericho (Joshua 6), not Jacob. Prototype **after** Jericho. Engineering vehicles with dozer blades build the capital **mole** in hours. Powertrain and Hobart-style attachments: [[Engineering Vehicle Powertrain]] (locked 2026-09-16).
 - First locally produced armoured vehicles: high-pressure **water cannons** / **flamethrowers** for the mercy battle (disk pumps and traction on [[Engineering Vehicle Powertrain]]).
+- **[[Land Trains|Land trains]] for the thunder run (locked — 2026-09-26; CO-30):** engines can't yet be **mass-produced**, so the colonists build a few **bigger engines** and land trains — a **tractor** (also an armoured infantry-support vehicle with rocket turrets and flamethrowers) supplying **3-phase power** to about **a dozen trailing wagons** with electrically powered wheels. They **supersede "trucks" on the thunder run**. *(derived — CO-30)* Individual trucks follow once engines are mass-produced, in Book II.
 - At Jericho: poisoned arrow from the treeline; [[Vespera]] warns; she **deflects with the "bollocks" dagger**; assassin escapes.
 
 Future reversal: the grave military threat neighbouring nations must not provoke is the **empress**, not the emperor.

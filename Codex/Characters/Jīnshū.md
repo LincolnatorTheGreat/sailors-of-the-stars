@@ -11,7 +11,7 @@ aliases:
   - Jinshu
   - Chang'e
 created: 2026-09-12
-modified: 2026-09-25
+modified: 2026-09-26
 tags:
   - sailors-of-the-stars/AI/Base
   - sailors-of-the-stars/AI/Industrial
@@ -81,3 +81,12 @@ Book I rocket/munition aluminum is supplied from Jinshu **drop pods**. Book II s
   - Barium and fluorine for the BaF₂ windows come up from Terra. The arrays, tubes and cameras are finished on Selene and come down by orbital drop pod (the existing lock — § Radios and fabs above).
 - **[[Dragonfly]]'s thermal camera is fabricated here.** The "bolometer vidicon" arrays are made by Jīnshū on Selene, all steps using **flood electron beams and shadow stencils** (e-beam PVD of metal, oxide and co-evaporated cermet; chlorine etching with a flood e-beam; amorphous carbon sacrificial supports deposited by e-beam from acetylene, which also set the 2.5 µm cavity gap; removal of the supports with microwave oxygen plasma). **Materials** come from the lunar regolith: aluminum and alumina from the highlands; chromium and titanium from the mare. Full text: [[Dragonfly#3.5 Thermal camera — the "bolometer vidicon"|Dragonfly § 3.5 Thermal camera]].
 - Dragonfly rides [[Longinus]] missiles (the MRBM system); see [[Longinus]].
+
+## Laser rods, seeker tubes and Gee receivers (locked — 2026-09-26; CO-30)
+
+Full specifications: [[Air Arm#Part 8 — Lasers, detectors, cartridges (locked — 2026-09-26; CO-30)|Air Arm § Part 8]].
+
+- **Nd:YAG rods** for the laser designators are grown on [[Selene]]: Czochralski method, iridium crucible, oxide feedstock at about **four to five nines** purity. This is far below semiconductor purity. The designators use **xenon flashlamp** pumping and a **rotating-prism Q-switch**.
+- **Principle** (Lincoln): avoid anything that needs **silicon-level material purity** or semiconductor-grade manufacturing fussiness. Simple materials like lead sulfide are acceptable (the **lead sulfide quadrant detectors** in the bomb seekers and the Albatross code receiver).
+- *(derived — CO-30)* Every shot of the [[Air Arm#3.2 The fighter line|Incitatus]]'s Maverick-type contrast-tracking missile expends a Selene-made thermal tube (its image sensor is the microbolometer vidicon — [[Dragonfly]]'s thermal tube, fabricated here).
+- *(derived — CO-30)* The [[Air Arm#4b.1 The radio navigation system|Gee]] receivers are **receive-only, all-tube sets**, built on the Book II vacuum-tube production (the Jīnshū tube line). No semiconductors.

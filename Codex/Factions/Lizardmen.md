@@ -3,7 +3,7 @@ type: codex
 codexCategory: factions
 title: Lizardmen
 created: 2026-09-12
-modified: 2026-09-24
+modified: 2026-09-26
 tags:
   - sailors-of-the-stars/Book/IV
   - sailors-of-the-stars/Book/V
@@ -251,6 +251,17 @@ After colonial bombing campaigns begin, the lizardmen frantically build **underg
 - **[[IIreduss|II'red'uss]] has one of the smallest, least impressive pyramids**, to humiliate his enemies more thoroughly when he beats them in exchanges of projected disasters. **Targeting the larger pyramids spares his until last.**
 - **Phasing (derived — CO-28):** [[Book V]] is the ISR-only surface-pyramid phase (it accelerates under [[Curt Lemon]]). The relay-enabled campaign against underground targets reaches full scale by [[Book VI]]. This fits this page's "unknown to targeting planners at first" (the risk of crushing resistance cells) and "underground pyramids… only come online later".
 - Whether the relay is running by late Book V or first in Book VI is **open** (CO-28 Part 6 item 11).
+
+#### The bombers and the resistance campaign (locked — 2026-09-26; CO-30)
+
+Full specifications: [[Air Arm#Part 4 — Strategic bombers and skyhook (locked — 2026-09-26; CO-30)|Air Arm § Part 4 — Strategic bombers and skyhook]].
+
+- **The strategic bombers are manned.** Precise flying is needed for **mid-air refueling**. The [[Air Arm#Part 4 — Strategic bombers and skyhook (locked — 2026-09-26; CO-30)|Victor]] (Book V) is **B-52 class**, with **oceanic range** for the lizardman campaign. The [[Air Arm#2.2 Albatross — loitering bomber (Books III–IV)|Albatross]] cannot cross the ocean.
+- *(derived — CO-30)* [[Curt Lemon]]'s Book V strategic campaign uses **human-crewed** Victors under an AI admiral.
+- The [[Air Arm#3.2 The fighter line|Destrier]] (Book V) is the **heavy, long-range strike and escort** aircraft for the lizardman war.
+- **The lizardman resistance campaign.** Air power **drops bomb casings filled with supplies and gear**, and uses **skyhooks to extract slaves where possible**.
+  - *(derived — CO-30)* This continues the Book II zeppelin extractions. It is the air-power counterpart to the Book VI bathysphere relay, which can only reach the capital.
+  - *Flag (not resolved here):* CO-30 calls it "the Book VI bathysphere relay"; whether the relay is running by late Book V or first in Book VI stays **open** (CO-28 Part 6 item 11, above).
 
 
 ## Underground industry — zombie labor and bunkers

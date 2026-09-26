@@ -2,7 +2,7 @@
 type: character
 name: Hayate
 created: 2026-09-18
-modified: 2026-09-24
+modified: 2026-09-26
 aliases:
   - Hayate
   - Saxton's tanuki girlfriend
@@ -55,6 +55,8 @@ Saxton Hale's love interest — [[Shizune]]'s tanuki daughter. **Personal name l
 - **Arc completion (locked — 2026-09-19):** the heart-to-heart **completes her arc from hostility toward the queen into presumable real warmth** — the despising softens into something closer to fond exasperation, without ever becoming trust.
 - **Strategic-bombing prerequisite (locked — 2026-09-24; CO-28):** [[Saxton Hale|Saxton]] and Hayate's wyvern adventures on the lizardman continent earn enough trust from the resistance to let them **build a teleport circle in the resistance's underground base beneath the lizardman capital**. This is a prerequisite for the **full** strategic bombing campaign. See [[Lizardmen#Strategic bombing — prerequisites, pyramids, phasing (locked — 2026-09-24; CO-28)|Lizardmen § Strategic bombing]].
 - **Prime ongoing resistance liaison (locked — 2026-09-19):** she and Saxton are the ongoing operational contact with the lizardman resistance — distinct from the banked [[The Educated Slave — Viewpoint Character|Educated Slave]] material (now named [[Restituta]] — CO-28) (the origin spark).
+- **The air-power resistance campaign (locked — 2026-09-26; CO-30):** air power **drops bomb casings filled with supplies and gear** to the lizardman resistance, and uses **skyhooks to extract slaves where possible** ([[Air Arm#Part 4 — Strategic bombers and skyhook (locked — 2026-09-26; CO-30)|Air Arm § Part 4]]). The long-range bombers are the [[Air Arm#Part 4 — Strategic bombers and skyhook (locked — 2026-09-26; CO-30)|Victors]] (Book V; B-52 class, oceanic range).
+  - *(derived — CO-30)* This continues the Book II zeppelin extractions and is the air-power counterpart to the Book VI bathysphere relay ([[Thalestris]]), which can only reach the capital.
 - **Wyvern-liberation heists (locked — 2026-09-20):** joins later, fitting her ninja stealth/maneuverability. Uses **her Australium butterfly knife** (the declaration-gift knife — [[Saxton Hale]] § Relationships) for stealth kills on wyvern-knight guards — the knife as both romantic symbol and signature weapon. Also booby-traps **order-head offices** with a chair-triggered stink-bomb/barbed-wire combination — non-lethal, humiliating, reserved specifically for **named leadership**, a deliberate tonal split from the lethal stealth-combat used on rank-and-file guards. See [[Saxton Hale]] § The heist toolkit.
 
 ## Development note (not a locked beat — flag for the director)

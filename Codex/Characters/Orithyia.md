@@ -7,7 +7,7 @@ aliases:
   - Air Marshal
   - the Air Marshal
 created: 2026-09-19
-modified: 2026-09-24
+modified: 2026-09-26
 tags:
   - sailors-of-the-stars/Book/II
   - sailors-of-the-stars/Canon/Locked
@@ -51,6 +51,18 @@ tags:
 - Colonial response ladder: **turreted rocket launchers** (proximity-fused unguided rockets — [[Missile Design]] § Proximity-fused unguided rockets) → **guided missiles** when manual aiming fails.
 - Seeker difficulty: wyvern **35–40°C LWIR** beyond first-gen; **wing-beat micro-Doppler 1–3 Hz** workable.
 - Path: optical **SACLOS** → laser semi-active → radar beam-riding. Dedicated anti-wyvern SACLOS SAM evolved from Spearfish (~20–30 m rod lethal radius). Detail: [[Missile Design]] § SACLOS SAM path · [[Book II]] · [[Air Marshal]].
+
+### The air arm against the wyvern orders (locked — 2026-09-26; CO-30)
+
+Full specifications: [[Air Arm]].
+
+- **Proximity fuzes retimed.** Proximity-fuzed air-to-air rockets are designed **in response to the open wyvern attacks on the zeppelins during the thunder run**, and become operational **after** Book I. They lead into the locked Book II turreted proximity-rocket response to her treetop raids ([[Air Arm#Part 7 — Thunder-run air combat — proximity fuzes retimed (locked — 2026-09-26; CO-30)|Air Arm § Part 7]]).
+- **The Owl closes the radar gap.** The [[Air Arm#2.1 Owl — high-altitude ISR drone zeppelin (Book III)|Owl]] (Book III, a high-altitude ISR drone zeppelin) often carries radar for **ground scanning and detecting low-flying air targets**. *(derived — CO-30)* This closes the "upward radar gap" that her treetop airfield raids exploit.
+- **Owls and wyverns.** Owls fly **generally higher than wyverns can fly**. **The Owl is a later, higher-altitude generation**; the Book II lock that wyvern orders hunt zeppelins still applies to the lower-flying **extraction and cargo zeppelins**.
+  - **Wind-magic exception.** Wyverns helped by wind magic can climb **just close enough** for their wind-magic riders to **send blades of wind at an Owl**. It is **extremely difficult**. It works only if the attackers **find an Owl and track it long enough for a wind-witch to get there**.
+  - *(derived — CO-30)* The Owl's own radar sees them climbing. Their tracking can come from her order's heliograph air-raid warning network.
+- **Fighters against wyverns.** The [[Air Arm#3.2 The fighter line|Palfrey]] biplane (Book II) is slow; *(derived — CO-30)* its low speed also suits dogfighting wyverns. The [[Air Arm#3.2 The fighter line|Camel]] (Book III) is a **slow, agile wyvern hunter and light attack aircraft** that answers the transonic overshoot problem.
+- *(derived — CO-30)* **The dive-bomber weakness:** a [[Air Arm#3.2 The fighter line|Courser]] pulling out of a dive-bombing run is **low, slow and predictable** — exactly when [[Richter]]'s sheet says wyverns can realistically intercept ([[Air Arm#4b.3 Courser dive bombing (Book II)|Air Arm § 4b.3 Courser dive bombing]]).
 
 ## Related
 

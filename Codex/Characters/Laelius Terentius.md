@@ -6,7 +6,7 @@ aliases:
   - Constantine's childhood friend
 group: Local
 created: 2026-09-24
-modified: 2026-09-25
+modified: 2026-09-26
 tags:
   - sailors-of-the-stars/Book/I
   - sailors-of-the-stars/Book/II
@@ -62,6 +62,14 @@ tags:
   - *(derived — CO-29)* The [[Book V]] reveal hits these sailors personally.
 - **When Laelius is told.** [[Constantine Aurelian|Constantine]] tells him about the warheads **when he is promoted to admiral**, because he needs the **ship lockdown procedures for a nearby nuclear detonation**. He is told **before** his harbor entrance in the [[Kitsune Empire]].
 - Context: the warheads are classified but an open secret among the pioneers; the MRBM system is [[Longinus]]. Full text: [[Endgame Locks#Who knows about the warheads (locked — 2026-09-25; CO-29)|Endgame Locks § Who knows about the warheads]].
+
+### The air wing (locked — 2026-09-26; CO-30)
+
+- **The carrier's air wing** is mostly **navalized [[Air Arm#2.3 Peregrine — fast ISR and light strike jet (Books III–IV)|Peregrines]]**, plus a couple of dozen manned aircraft: **[[Air Arm#Part 5 — The Banshee (locked — 2026-09-26; CO-30)|Banshees]]** and **naval [[Air Arm#3.2 The fighter line|Chargers]]** ([[Air Arm#2.3 Peregrine — fast ISR and light strike jet (Books III–IV)|Air Arm § 2.3 Peregrine]]).
+  - **Peregrine:** a Firebee-class high-subsonic small jet for fast ISR and light strike, launched from **rocket rails** with a built-in oxygen boost and recovered by **parachute** or by a **tailhook** catching a **horizontal line strung between two booms**, guided by **radio homing beacons**.
+  - **Banshee:** a **manned**, somewhat larger version of the Hummingbird attack helicopter, loosely comparable to the **Mi-24 Hind**, with **troop transport capacity**; enters service in **early [[Book IV]]**.
+  - **Naval Charger:** the multirole fighter-bomber; a **naval Charger** serves among the carrier's manned aircraft in **Book IV**.
+- The hull/class name stays **OPEN**.
 
 ## Related
 

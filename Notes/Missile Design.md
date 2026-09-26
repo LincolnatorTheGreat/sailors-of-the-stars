@@ -2,7 +2,7 @@
 type: note
 title: Missile Design
 created: 2026-09-17
-modified: 2026-09-25
+modified: 2026-09-26
 tags:
   - sailors-of-the-stars/Book/II
   - sailors-of-the-stars/Canon/Locked
@@ -142,6 +142,8 @@ Related: [[Book II]] · [[Saxton Hale]] · [[Sasha Veld]] · [[Name Roster]]
 
 Air-to-air / air-defense store for Book II wyvern/aircraft threat. Also feeds [[Orithyia]] airfield-raid escalation and the later SACLOS SAM path.
 
+**Timing (locked — 2026-09-26; CO-30):** proximity-fuzed air-to-air rockets are designed **in response to the open wyvern attacks on the zeppelins during the thunder run**, and become operational **after** Book I. They are **not** on the thunder run itself: there [[Richter]] flies with contact-fuzed rockets and his gun turrets only. See [[#Air Arm — pointer (locked — 2026-09-26; CO-30)|§ Air Arm — pointer]] · [[Air Arm#Part 7 — Thunder-run air combat — proximity fuzes retimed (locked — 2026-09-26; CO-30)|Air Arm § Part 7]].
+
 ### Airframe / loadout
 
 - **2.5" folding-fin**, tube-launched.
@@ -219,3 +221,40 @@ Separate systems from the Ram's Horn family; full specifications live on their o
 
 - **[[Longinus]]** — the MRBM system. **Public, non-nuclear role: rapid drone deployment** — on a report of [[Kyouka]], a Longinus launch puts [[Dragonfly]] drones with thermal cameras overhead **within a few minutes, anywhere on the continent**. Each drone-carrying missile carries **one** broad, teardrop-shaped, flat-bottomed, blunt **reentry capsule** holding **four Dragonflies**; the capsule is completely dumb (all guidance on the payload bus), opened by a **literal delay fuse** lit at separation by an **EBW detonator**. **At least two missiles at each launch site** carry warheads (the locked 4 × 30 kt, unguided and clustered, radio-guided bus) on a **different payload bus that looks identical from outside**, so every Longinus site is also a nuclear site. Full text: [[Longinus]].
 - **[[Dragonfly]]** — the ISR / loitering drone. **Pulse detonation engine** in a top nacelle; wings unfold after release; parachute recovery; **thermal battery** on release, then a tail **ram air turbine**; **simple analog autopilot built on nuvistors**; chin gimbal with **CRT (vidicon) TV camera**, **image intensifier tube**, **contrast tracker** and the **"bolometer vidicon"** thermal camera; TV and thermal share **one channel**; **no semiconductors at all**. **Loitering-munition variant:** the parachute is swapped for a small warhead, with **simple proportional guidance driven by the gimbal on its contrast-tracking optics**. Full text: [[Dragonfly]].
+
+---
+
+## Air Arm — pointer (locked — 2026-09-26; CO-30)
+
+Full specifications: [[Air Arm]].
+
+### Thunder-run retiming
+
+- **Proximity-fuzed air-to-air rockets** are designed **in response to the open wyvern attacks on the zeppelins during the thunder run**. They become operational **after** Book I, and lead into the locked Book II turreted proximity-rocket response to [[Orithyia]]'s treetop raids (§ Proximity-fused unguided rockets above). On the thunder run itself, [[Richter]] flies with **contact-fuzed rockets and his gun turrets only** ([[Air Arm#Part 7 — Thunder-run air combat — proximity fuzes retimed (locked — 2026-09-26; CO-30)|Air Arm § Part 7]]).
+
+### The Incitatus missiles (Book IV)
+
+The [[Air Arm#3.2 The fighter line|Incitatus]] supersonic scramble interceptor comes with **two new missiles**:
+
+- **Radio-guided SACLOS air-to-ground missile**, equivalent to the **Bullpup**.
+  - *(derived — CO-30)* It uses the locked [[Book II]] TOW-type IR flare tracker, with a radio link instead of wire.
+- **Contrast-tracking missile** like the **Maverick**. Its image sensor is the **microbolometer vidicon** (the [[Dragonfly]] thermal tube).
+  - *(derived — CO-30)* It follows the thermal-versus-glamour rules from CO-29 §3.7 ([[Dragonfly#3.7 Sensors against magic; search method (locked — 2026-09-25; CO-29)|Dragonfly § 3.7]]).
+  - *(derived — CO-30)* Every shot expends a [[Selene]]-made thermal tube.
+
+See [[Air Arm#3.3 The Incitatus missiles (Book IV)|Air Arm § 3.3 The Incitatus missiles]].
+
+### Laser designators and seekers (the "laser semi-active" rung)
+
+- **Laser designators.** **Nd:YAG rods** grown on [[Selene]] (Czochralski method, iridium crucible, oxide feedstock at about **four to five nines** purity — far below semiconductor purity); **xenon flashlamp** pumping; a **rotating-prism Q-switch**.
+- **Bomb seekers and the Albatross code receiver.** **Lead sulfide quadrant detectors** (a polycrystalline film, chemically deposited or evaporated, oxygen-sensitized) behind a **1.06 µm PVD interference filter**. *(derived — CO-30)* Precedent: the AIM-9B Sidewinder's uncooled lead sulfide detector.
+- **Optional:** **erbium-glass lasers** (1.54 µm, eye-safe, slow firing rate) for handheld and vehicle **rangefinders only**.
+- **Principle** (Lincoln): avoid anything that needs **silicon-level material purity** or semiconductor-grade manufacturing fussiness. Simple materials like lead sulfide are acceptable.
+- The [[Air Arm#2.2 Albatross — loitering bomber (Books III–IV)|Albatross]] drops **laser-guided bombs** on targets **designated by other platforms**; its **laser-designator receiver** confirms the bombs can see the designated target **with the right laser code** before release.
+
+See [[Air Arm#Part 8 — Lasers, detectors, cartridges (locked — 2026-09-26; CO-30)|Air Arm § Part 8]].
+
+### Other missile carriers
+
+- The [[Air Arm#2.5 Hummingbird — attack helicopter drone (early Book IV)|Hummingbird]] (early Book IV) and the manned [[Air Arm#Part 5 — The Banshee (locked — 2026-09-26; CO-30)|Banshee]] carry **gun turrets**, **rocket pods** and **missile launchers**.
+- **Rockets only until the Charger.** Mass-producing cartridges is an industrial headache; the [[Air Arm#3.2 The fighter line|Charger]]'s **modular internal rocket launcher** is swapped for a gun system in Book IV ([[Air Arm#3.2 The fighter line|Air Arm § 3.2 The fighter line]]).
