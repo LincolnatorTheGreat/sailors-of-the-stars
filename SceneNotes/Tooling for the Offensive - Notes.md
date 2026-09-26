@@ -11,3 +11,8 @@ Full lock: [[Land Trains#Land trains and the thunder run (locked — 2026-09-26;
 - The tractor is also an **armoured infantry-support vehicle**, with **rocket turrets** (contact-fuzed in Book I) and **flamethrowers**. Wagons carry swivel guns firing canister, light ballistae with motorized reloading that throw grenades, and staff slings.
 - The specialist engineering vehicles (Crabs, Bobbins, dozers, bridgelayers) keep their own engines.
 - Thunder-run air combat: [[Air Arm#Part 7 — Thunder-run air combat — proximity fuzes retimed (locked — 2026-09-26; CO-30)|Air Arm § Part 7]].
+
+### Crossbow combat debut (locked — 2026-09-26; CO-31)
+
+- The thunder run (ch. 61–63) is the compound crossbows' **combat debut**, fired from the land-train wagons under the "anyone who fights them gets blasted" doctrine. Legion bolts are steel-tube, crucible-steel-pointed armour-piercing loads.
+- See [[Book I Industry#Part 4 — Steel-shafted crossbow bolts and compound crossbows (locked — 2026-09-26; CO-31)|Book I Industry § Part 4 — Crossbows]] · [[Land Trains]].

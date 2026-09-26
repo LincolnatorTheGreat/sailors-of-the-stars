@@ -3,7 +3,7 @@ type: research
 title: Techno-Puritanism
 researchType: worldbuilding
 created: 2026-09-12
-modified: 2026-09-24
+modified: 2026-09-26
 tags:
   - sailors-of-the-stars/Book/I
   - sailors-of-the-stars/Canon/Locked
@@ -397,6 +397,8 @@ Who proposes / who sits: **OPEN**. Natural chairs exist ([[Marcus Hale]], a Hous
 - **Two testable traces:**
   - Glassware fragments: tiny quantity, likely misfiled as jewelry glass, but diagnostic if someone looked for retorts.
   - Slag chemistry: records furnace temperature and design, so gas-furnace operation should be chemically detectable.
+
+*See also (CO-31):* Book I now builds this — producer gas with Siemens regeneration for crucible steel, and steel-shafted bolts against plate from compound crossbows ([[Book I Industry]]). This does not promote §5.7.6.
 
 ### Open flags (CO-26, awaiting Lincoln)
 

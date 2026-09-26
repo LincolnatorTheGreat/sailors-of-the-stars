@@ -14,3 +14,8 @@
 - **Same evening:** foils the killer → **first proven loyalty after the flip**.
 - Jewish (assimilated); Exodus 21:5–6 ear-to-door vow if family saved.
 - Pointers: [[Lucius Aurelian]] § Chain-shirt man — household spy flipped · [[Book I Outline]] ch. 47–48 / 62 · [[The Drone - Notes]] · [[The Slavery Track Opens - Notes]].
+
+### The saber (derived — CO-31)
+
+- The saber the chain-shirt man uses comes off the ch. 45 **forge line** (flywheel-driven crank press-forges with progressive dies; crucible blade steel), sold alongside the cheap galvanised mail. This beat is what forces sabers into mass production by ch. 47. See [[Book I Industry#Part 2 — The forge line, ch. 45 (locked — 2026-09-26; CO-31)|Book I Industry § Part 2 — The forge line]] · [[Sasha Veld]] § Saber.
+- Compound crossbows and ordinary bolts are also on public sale by now (from ch. 45).

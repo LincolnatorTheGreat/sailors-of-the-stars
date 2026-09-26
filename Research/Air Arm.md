@@ -269,6 +269,7 @@ Thunder run and land trains: [[Land Trains]].
   - Cartridge factories are **first built in Book IV** (the long hunt).
   - **Rimmed, smokeless-powder** cartridges.
   - Used in **Gatling-type weapons** and **rolling-block rifles**, the Charger gun pack, and the Hummingbird's and Banshee's guns.
+  - *(derived — CO-31)* Until the Book IV cartridge factories, the ground forces' mass missile weapon is the **compound crossbow** with steel-shafted bolts ([[Book I Industry#Part 4 — Steel-shafted crossbow bolts and compound crossbows (locked — 2026-09-26; CO-31)|Book I Industry § Part 4 — Crossbows]]).
 
 ---
 

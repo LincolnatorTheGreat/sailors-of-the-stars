@@ -2,7 +2,7 @@
 type: note
 title: Book I
 created: 2026-09-12
-modified: 2026-09-25
+modified: 2026-09-26
 tags:
   - sailors-of-the-stars/Arc/Lucius_Realization
   - sailors-of-the-stars/Book/I
@@ -88,7 +88,7 @@ Book I body: nearly the full first book is the sanctuary period with [[Lucius Au
 - Peaceful, intellectually serious contact begins. The away team offers to pay for their residence with modern topographical and photographically accurate terrain maps of the area, to Lucius' amazement at the incredible quality and accuracy of the maps: he also is quietly terrified that they claim to have mapped the **entire surface of the world** with similar quality in *less than a month* from their arrival. This is a relatively trivial exercise for the colonists, with a small constellation of low orbit hyperspectral imaging and SAR satellites.
 - The Away Team are open and honest with the mission architecture and the timeline of the oncoming colony ships, and freely describe the trailing main colony vessels once peaceful sanctuary allows. They conceal the propulsion details (Medusa drive / laser-boost mechanics) and the presence and nature of the nuclear arsenal — until the private terror-ladder breach below.
 - [[Lucius Aurelian]] also receives AR glasses.
-- **Helen as local doctor / farming (locked — 2026-09-16):** ~~right after arrival~~ after Maps as rent (ch. 25) (*superseded — 2026-09-20 reorder; CO-27*), [[Helen Reed]] treats locals and spreads **crop rotation and modern farming** ([[Book I Outline]] ch. 26); her optimism later cracks when one of those patients is among the Phase 2 dismembered victims (ch. 41). Nitrate fertiliser (Birkeland–Eyde) arrives with the mail machine (ch. 45); ploughshares interlude after Jericho (ch. 54). See [[Colonial Side]] § Nitrates.
+- **Helen as local doctor / farming (locked — 2026-09-16):** ~~right after arrival~~ after Maps as rent (ch. 25) (*superseded — 2026-09-20 reorder; CO-27*), [[Helen Reed]] treats locals and spreads **crop rotation and modern farming** ([[Book I Outline]] ch. 26); her optimism later cracks when one of those patients is among the Phase 2 dismembered victims (ch. 41). Nitrate fertiliser (Birkeland–Eyde) arrives with the mail machine (ch. 45); ploughshares interlude after Jericho (ch. 54). See [[Colonial Side]] § Nitrates. **Ch. 54 machines (locked — 2026-09-26; CO-31):** the animal-drawn **reaper** (Virginia Reaper type; one design for horses and oxen), the **pedal thresher** (the Japanese paddy thresher adapted for cereal grains), the **pedal-powered winnowing blower** and **seed drills** — see [[Book I Industry#Part 5 — Farm machinery, ch. 54 (locked — 2026-09-26; CO-31)|Book I Industry § Part 5 — Farm machinery]].
 - [[Daisy]] starts her tentative shipping campaign in an attempt to get Constantine to stop lusting after [[Helen Reed|Helen]], a happily married woman. Constantine is exposed to colonial meme culture via group chat and DMs; most of it remains incomprehensible, but he slowly acquires partial literacy with Daisy's help.
 
 ---
@@ -96,6 +96,8 @@ Book I body: nearly the full first book is the sanctuary period with [[Lucius Au
 ### 4a. Industry on the ground (do not stack with 4b/4c)
 
 - **Bulk steel (locked — 2026-09-16):** before the metrology lessons, Sasha helps the local smiths and demonstrates how to build **blast furnaces** and **puddling furnaces**, to make **cheap bulk steel**. Placement: **its own chapter in Season 1** ([[Book I Outline]] ch. 32; locked 2026-09-16; renumbered — CO-27).
+  - **Crucible steel (locked — 2026-09-26; CO-31):** in the same chapter (ch. 32, "Furnaces"; CO-31 cites it as "ch. 33", the pre-CO-27 number), alongside the blast and puddling furnaces. **Blade steel is crucible steel.** Puddled steel is **remelted in crucibles** in a **gas-fired furnace** with **Siemens regenerative heat recovery**: exhaust heat is stored in brick chambers, and the flow is switched periodically so incoming air (and gas) is preheated by the stored heat. *(derived — CO-31)* Fuel is **producer gas** from a gas producer; producer gas burns too cool for steel melting without regenerative preheat, so the regenerator is what makes the furnace work at all. Crucibles are fireclay pots of a few tens of kilograms each, poured into ingot moulds; the ingots become billets for the ch. 45 forge line.
+  - **Open-hearth mild steel (locked — 2026-09-26; CO-31):** **mild steel** is produced in **open-hearth furnaces** at **truly industrial scale in [[Book II]]**. Full text: [[Book I Industry#Part 1 — Crucible steel (locked — 2026-09-26; CO-31)|Book I Industry § Part 1 — Crucible steel]].
 
 Sasha teaches local smiths **metrology before machines**: Whitworth three-plate scraping, surface plates as the foundation sentence, gauge blocks, micrometers. Scarce colonial machine-time makes measurement tools; local hands make the parts. The demonstration is **interchangeability of bins**, not two fitted parts. Any acceptable A from bin A mates with any acceptable B from bin B. GD&T so files and chisels can hold functional tolerances. This outsources pioneer capacity while the growth curve is still building. Detail: [[Sasha Veld]].
 
@@ -191,6 +193,7 @@ Source: [[Book I — Structure Draft]] §8 / §10.
 - **Captives.** Rank-and-file legionaries are stripped of their equipment and sent home with their personal belongings and money. Officers are held prisoner in reasonable conditions for possible demotion after the war.
 - [[Sasha Veld]] fields the **first locally produced armoured vehicles**. High-pressure **water cannons** knock formations apart and double as **flamethrowers**, laying impassable burning terrain that funnels the enemy and breaks formation.
 - The enemy fights **humiliated not only by strength, but by mercy.**
+- **No crossbows in the mercy battles (locked — 2026-09-26; CO-31).** The defensive battles before the thunder run stay blunt-force. *(derived — CO-31)* A steel bolt through plate kills. Holding the crossbows back is part of the mercy. See [[Book I Industry#Part 4 — Steel-shafted crossbow bolts and compound crossbows (locked — 2026-09-26; CO-31)|Book I Industry § Part 4 — Crossbows]].
 
 ### Armour, C2, kit (detail on sheets)
 - **Armour (Sasha's insight):** modern CAD designs adjustable full-body plate that does not need to be bespoke; local smiths hammer plates from her blueprints. See [[Sasha Veld]].
@@ -211,6 +214,14 @@ Source: [[Book I — Structure Draft]] §14.
 - **Waterwheel-powered**; does the most gruelling part of armouring a legion.
 - **Civilian mail.** Cheap mail can be **galvanised with zinc**. Surplus is **freely sold to people in Lucius's lands** as vests and shirts (colonists' right-to-bear-arms philosophy) — armour cheap enough for common people against **bandits**.
 - Enemies think them fools (proxy purchase arms the enemy too). It does not matter: the mercy battle is almost pure **blunt force** from Constantine's side; mail does nothing against **thermobaric cluster warheads** used on the mercenary legions.
+
+### The forge line, bolts and crossbows (locked — 2026-09-26; CO-31)
+
+Full text: [[Book I Industry]].
+
+- **The forge line (ch. 45, alongside the mail machine).** **Flywheel-driven crank forging presses** (press-forges), not hammers, with **progressive dies**: one die block carries several impressions in sequence, and the hot part steps along one impression per stroke, from raw billet to finished shape. *(derived — CO-31)* They run from the locked waterwheel/dynamo base; the **dies** are cut with colonial machine time and the **locals run the presses**. This is forced by the locked Saber beat: the saber is sold alongside the cheap galvanised mail and the chain-shirt man uses one in ch. 47, so sabers must be in mass production by ch. 47. *(derived — CO-31)* Swords: billet → roll-forged taper → progressive die finish → trim flash → harden and temper → grind; the real bottleneck is **grinding** on water-powered wheels. See [[Book I Industry#Part 2 — The forge line, ch. 45 (locked — 2026-09-26; CO-31)|Book I Industry § Part 2 — The forge line]].
+- **Fastener bolts and thread rolling.** The forge line makes **fastener bolts**, with **thread rollers**. **Only mild steel gets rolled threads**; rolled threads become the bulk fastener process once open-hearth mild steel arrives at industrial scale in [[Book II]]. *(derived — CO-31)* Book I wrought-iron fasteners get **cut threads**; heads are formed by **electric upsetting**, extending the mail-machine **spot welder**; the thread form is **Whitworth's**. Some bolts are made of **higher-strength crucible steel** where the extra strength is worth the expense and effort. See [[Book I Industry#Part 3 — Fastener bolts and thread rolling (locked — 2026-09-26; CO-31)|Book I Industry § Part 3 — Fastener bolts]].
+- **Compound crossbows and steel-shafted bolts.** **Mass-produced steel-shafted bolts for armour penetration**, shot from **compound crossbows**. **Legion bolt bodies are steel tube.** The **legion** carries compound crossbows; they are also **sold to the public**, for **hunting** and **home defence**, with **normal crossbow bolts**. **Steel-shafted bolts are not sold.** Others make their own armour-piercing bolts, but **not at the scale or quality** of [[Constantine Aurelian|Constantine]]'s legions, and with **solid iron shafts**, since they **cannot make steel tube cheaply**. Staging: prototype ch. 37 → mass production and public sale ch. 45 → **not used in the mercy battles** → combat debut on the thunder run (ch. 61–63) → a **supporting** weapon at the capital. See [[Book I Industry#Part 4 — Steel-shafted crossbow bolts and compound crossbows (locked — 2026-09-26; CO-31)|Book I Industry § Part 4 — Crossbows]].
 
 ---
 
@@ -246,6 +257,7 @@ Source: [[Book I — Structure Draft]] §8.
 - **The breach.** One of the **"Ram's Horns"** collapses a section of wall.
 - **The demand.** [[Richter]] flies over with **megaphones** to demand surrender.
 - **Inversion of Roman doctrine:** traditionally, once the ram touched the walls, surrender time had passed. Here they **breach first, then demand surrender.**
+- **Crossbows at the capital (locked — 2026-09-26; CO-31):** compound crossbows are a **supporting** weapon. The main battle belongs to the flamethrowers, rocket launchers and Crabs, used at full strength against the [[Severiana|Severianan]] mercenary legions (this is not a mercy battle). **Optional beat:** mercenaries with proxy-bought public crossbows shoot hand-forged solid-iron bolts that **dent legion plate without penetrating**. Their combat debut is the thunder run, fired from the [[Land Trains|land-train]] wagons. See [[Book I Industry#Part 4 — Steel-shafted crossbow bolts and compound crossbows (locked — 2026-09-26; CO-31)|Book I Industry § Part 4 — Crossbows]].
 
 ---
 
