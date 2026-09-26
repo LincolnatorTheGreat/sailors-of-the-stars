@@ -12,7 +12,7 @@
 
 ### Gasifier placement (superseded — Cycle 17 / 2026-09-22)
 
-~~Gasifier + gas furnace as the fuel-supply prerequisite the blast/puddling furnaces (ch. 32) needed but never specified.~~ **Struck.** First-light of the gasifier + gas forge is **Season 1**, [[Sasha Veld]]'s own workshop in Lucius's mansion (late ch. 25). This chapter keeps the **metrology ladder only**.
+~~Gasifier + gas furnace as the fuel-supply prerequisite the blast/puddling furnaces (ch. 32) needed but never specified.~~ **Struck.** First-light of the gasifier + gas forge is **Season 1**, [[Sasha Veld]]'s own workshop in Lucius's mansion (~~late ch. 25~~ *superseded — CO-33*: ch. 25.5, [[01-25.5 The Workshop]]). This chapter keeps the **metrology ladder only**.
 
 ### Pointers
 

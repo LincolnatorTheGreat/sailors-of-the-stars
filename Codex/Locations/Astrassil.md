@@ -2,7 +2,7 @@
 type: location
 name: Astrassil
 created: 2026-09-12
-modified: 2026-09-12
+modified: 2026-09-26
 ---
 
 Main pioneer ship. Holds the arsenal; the magazine is the engine.
@@ -13,3 +13,11 @@ Main pioneer ship. Holds the arsenal; the magazine is the engine.
 
 - **Unnamed microbiology specialists** aboard (no named characters needed) — Helen works with them to engineer a new antibiotic culture species in her penicillin vats ([[Helen Reed]] § Penicillin program).
 - The only live penicillin culture aboard was earmarked for the planned colony-infrastructure **history museum**; her program repurposes it as the founding strain. Optional connective tissue: the museum as planned colony infrastructure fits [[Marcus Hale]]'s already-locked university-founding dream.
+
+## Workshop preparation in orbit (locked — 2026-09-26; CO-33)
+
+- [[Sasha Veld]] prepares the first concentrator aboard *Astrassil* **while [[Ruth the Maid|Ruth]] is in Heaven**, specifically for setting up a local workshop (locked — 2026-09-26; CO-33 rev. 3).
+- The ship carries a **modern CNC machine** (Sasha machines the cooling block on it, **demonstrating it to [[Constantine Aurelian]]**) and a **Directed Energy Deposition (DED) metal 3D printer** (she prints the **titanium water-heater tank**). The load goes down on [[Brünnhild]].
+- *(derived — CO-33)* Per the Book II lock, semiconductors come from the [[Jīnshū]] and *Astrassil* fabs, used sparingly.
+- See [[Orbital Mirrors and Solar Power#Preparation in orbit (locked — 2026-09-26; CO-33 rev. 3)|Orbital Mirrors and Solar Power § Preparation in orbit]].
+

@@ -12,20 +12,22 @@
 
 ### Gas forge first-light (locked — Cycle 17 / 2026-09-22)
 
-**Placement:** late in this Season 1 stretch — sanctuary is real and [[Sasha Veld]] has a room. Natural ride-along here; **do not** invent a new chapter number; **do not** leave first-light inside ch. 33.
+> [!NOTE] *superseded — CO-33 (2026-09-26):* this beat has **moved in full** to its own chapter, **ch. 25.5** — [[01-25.5 The Workshop]] ([[The Workshop - Notes]]). The instruction "do not invent a new chapter number" is superseded by CO-33 Part 4. Ch. 25 keeps maps as rent, the rifle demo, the sword duel and Helen's offer. The struck text below is kept for the record.
 
-**Beats (full substance — do not chop):**
+~~**Placement:** late in this Season 1 stretch — sanctuary is real and [[Sasha Veld]] has a room. Natural ride-along here; **do not** invent a new chapter number; **do not** leave first-light inside ch. 33.~~
 
-1. [[Sasha Veld]] builds **her own workshop** in [[Lucius Aurelian]]'s mansion.
-2. She makes a **gas forge for her own use**.
-3. She **explains its construction** as she builds it.
-4. **Lucius's house smith** watches in fascination as the furnace lights for the first time.
-5. She brings **bronze** to melt with comparatively **miniscule effort and fuel cost** compared to what he is used to.
+~~**Beats (full substance — do not chop):**~~
 
-**Identity (do not invent a name):** the house smith is the **same unnamed recurring smith** who narrates ch. 32, 33, 45, 53, 54, and 61. Confirm on the outline; do **not** give him a personal name.
+1. ~~[[Sasha Veld]] builds **her own workshop** in [[Lucius Aurelian]]'s mansion.~~
+2. ~~She makes a **gas forge for her own use**.~~
+3. ~~She **explains its construction** as she builds it.~~
+4. ~~**Lucius's house smith** watches in fascination as the furnace lights for the first time.~~
+5. ~~She brings **bronze** to melt with comparatively **miniscule effort and fuel cost** compared to what he is used to.~~
 
-**Supersession:** **Supersedes** the ch. 33 dump that treated the gasifier as "the fuel-supply prerequisite the blast/puddling furnaces (ch. 32) needed but never specified," and the review option to fold that sentence into ch. 32. Industrial blast furnaces and puddling furnaces remain ch. 32. The metrology ladder remains ch. 33. By then the house smith has already seen wood-gas make a working forge and melt bronze on a joke of fuel. **Ch. 32 is scale, not revelation.**
+~~**Identity (do not invent a name):** the house smith is the **same unnamed recurring smith** who narrates ch. 32, 33, 45, 53, 54, and 61. Confirm on the outline; do **not** give him a personal name.~~
+
+~~**Supersession:** **Supersedes** the ch. 33 dump that treated the gasifier as "the fuel-supply prerequisite the blast/puddling furnaces (ch. 32) needed but never specified," and the review option to fold that sentence into ch. 32. Industrial blast furnaces and puddling furnaces remain ch. 32. The metrology ladder remains ch. 33. By then the house smith has already seen wood-gas make a working forge and melt bronze on a joke of fuel. **Ch. 32 is scale, not revelation.**~~
 
 ### Pointers
 
-- [[Book I Outline]] ch. 25 / 32 / 33 · [[Sasha Veld]] § Book I teaching · [[Furnaces - Notes]].
+- [[Book I Outline]] ch. 25 / 25.5 / 32 / 33 · [[Sasha Veld]] § Book I teaching · [[Furnaces - Notes]] · [[The Workshop - Notes]] (gas forge first light, moved — CO-33).

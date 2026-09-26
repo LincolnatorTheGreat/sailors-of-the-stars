@@ -4,6 +4,7 @@ title: Locked Scene Timeline — Derived (2026-09-16)
 tags:
   - sailors-of-the-stars/Flow/Outline
   - sailors-of-the-stars/Canon/Locked
+modified: 2026-09-26
 ---
 
 # Locked Scene Timeline
@@ -14,6 +15,11 @@ tags:
 **Source only:** [[Scene Index]] (locked — 2026-09-16) · [[Plot Outline]] · locked `type: scene` files (`sequence` / `title` / `act` / tags `sailors-of-the-stars/Book/I`, `Book/II`, `Arc/Lucius_Realization`, `Arc/Theme/Sanctuary` etc.). No invented beats, names, or plot: every entry below is already in the vault's locked frontmatter.
 
 This page is a **working timeline for editing scene pages**, not canon. The live Storyline timeline is the corkboard / sequence view. When renumbering, edit both this summary AND the source `sequence:` frontmatter so they stay in sync.
+
+> [!NOTE] **CO-33 (2026-09-26): two new Book I chapters** (locked — 2026-09-26; CO-33 rev. 4). Decimal sequences per [[Adding a Scene]]; nothing renumbered.
+> - **[[01-25.5 The Workshop]]** — `sequence: 25.5`, outline **ch. 25.5** (CO-33's "ch. 26.5"; placed by title): after [[01-25 Maps as Rent]], before [[01-26 Helen, the Local Doctor]]. Gas forge first light (moved from ch. 25), the solar concentrator, hot showers, iron-salt batteries. POV OPEN. Notes: [[The Workshop - Notes]].
+> - **[[01-36.5 Electrochemistry]]** — `sequence: 36.5`, outline **ch. 36.5**: after [[01-36 Circuits, Telegraph, Heliograph]], before [[01-37 The Legion Forms]]. SEMTECH's own chapter; practical chemistry lessons. POV OPEN. Notes: [[Electrochemistry - Notes]].
+> - Source: [[Orbital Mirrors and Solar Power]] § Part 4 · [[Book I Outline]].
 
 ## Key locked rules (from [[Scene Index]])
 

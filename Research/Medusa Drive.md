@@ -3,7 +3,7 @@ type: research
 title: Medusa Drive
 researchType: worldbuilding
 created: 2026-09-17
-modified: 2026-09-17
+modified: 2026-09-26
 tags:
   - sailors-of-the-stars/Canon/Locked
   - sailors-of-the-stars/Canon/Open
@@ -57,6 +57,7 @@ Resolves the naming already reserved on [[Mother Edith]]'s sheet ("the laser is 
 - **Function as a weapon:** when *Lucerna Davidis* is in line of sight of a target on the ground, King David can **vaporise a fortress in short order** directly. The mirror constellation relays the beam to **any point on the world, at any point in time**, regardless of *Lucerna Davidis*'s own orbital position — pinpoint-accurate, global-range, near-instantaneous orbital fire support.
 - **Doctrine use:** against buried [[Lizardmen]] fortresses, the laser drills a tunnel down to the target, then a nuclear device is dropped through the hole — the laser does precision excavation no blast weapon can match; the nuclear device does the actual kill a laser alone cannot.
 - *Engineering note (not locked):* the final atmospheric leg of any strike plausibly uses adaptive optics to compensate for atmospheric distortion, keeping the beam coherent enough at the surface to drill rather than scatter — real, mature technique from ground-based astronomy and directed-energy research. Not asserted as locked detail; flag before dramatising the mechanism.
+*See also (CO-33):* the colonists' **orbital sunlight mirrors** (unnamed) are an area-burning and blinding weapon; sunlight cannot be focused to a small spot from orbit, which is why the Death Star of David's relayed laser is the precision weapon. Their relationship to the Death Star of David is **OPEN** ([[Orbital Mirrors and Solar Power#2.2 Weapon use (derived — CO-33)|Orbital Mirrors and Solar Power § 2.2 Weapon use]]; [[Orbital Mirrors and Solar Power#Part 5 — Open flags (CO-33, awaiting Lincoln)|Orbital Mirrors and Solar Power § Part 5]], flag 4).
 
 ## Historical context — the home-system panic (locked — 2026-09-17)
 

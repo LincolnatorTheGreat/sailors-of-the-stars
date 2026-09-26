@@ -18,7 +18,7 @@ tags:
   - sailors-of-the-stars/Theme/Pride
   - sailors-of-the-stars/Theme/Sanctuary
   - sailors-of-the-stars/Theme/Validation
-modified: 2026-09-24
+modified: 2026-09-26
 ---
 
 # Scene Index
@@ -27,6 +27,11 @@ modified: 2026-09-24
 > *(Added 2026-09-24; CO-27. Regenerate vs archive is a Part 4 decision — not taken.)*
 >
 > **CO-28 (2026-09-24):** the Act 5 rows below are the pre-CO-28 layout. Those scenes were re-sorted into Acts 3–7 (sequence 72–101) and three were split (new [[03-72 Willow — First Threshold]], [[04-79 The Snow-Elf Princess — Origin]], [[05-81 Kyouka — Wandering, Surrender, Seppuku]]). Current per-book scene lists: [[Book III]] · [[Book IV]] · [[Book V]] · [[Book VI]] · [[Book VII]]. The old order below also wrongly put 05-51/05-52 after the square and the Holy Light ordeal.
+
+> [!NOTE] **CO-33 (2026-09-26): two new Book I chapters** (locked — 2026-09-26; CO-33 rev. 4). Decimal sequences per [[Adding a Scene]]; nothing renumbered.
+> - **[[01-25.5 The Workshop]]** — `sequence: 25.5`, outline **ch. 25.5** (CO-33's "ch. 26.5"; placed by title): after [[01-25 Maps as Rent]], before [[01-26 Helen, the Local Doctor]]. Gas forge first light (moved from ch. 25), the solar concentrator, hot showers, iron-salt batteries. POV OPEN. Notes: [[The Workshop - Notes]].
+> - **[[01-36.5 Electrochemistry]]** — `sequence: 36.5`, outline **ch. 36.5**: after [[01-36 Circuits, Telegraph, Heliograph]], before [[01-37 The Legion Forms]]. SEMTECH's own chapter; practical chemistry lessons. POV OPEN. Notes: [[Electrochemistry - Notes]].
+> - Source: [[Orbital Mirrors and Solar Power]] § Part 4 · [[Book I Outline]].
 
 Generated at migration. Storyline's Storyline / Corkboard / Timeline views are
 the live version of this; the table is for reading order at a glance.

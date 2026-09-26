@@ -98,3 +98,13 @@ Full specifications: [[Air Arm#Part 8 — Lasers, detectors, cartridges (locked 
 - **Principle** (Lincoln): avoid anything that needs **silicon-level material purity** or semiconductor-grade manufacturing fussiness. Simple materials like lead sulfide are acceptable (the **lead sulfide quadrant detectors** in the bomb seekers and the Albatross code receiver).
 - *(derived — CO-30)* Every shot of the [[Air Arm#3.2 The fighter line|Incitatus]]'s Maverick-type contrast-tracking missile expends a Selene-made thermal tube (its image sensor is the microbolometer vidicon — [[Dragonfly]]'s thermal tube, fabricated here).
 - *(derived — CO-30)* The [[Air Arm#4b.1 The radio navigation system|Gee]] receivers are **receive-only, all-tube sets**, built on the Book II vacuum-tube production (the Jīnshū tube line). No semiconductors.
+
+## PV cells and orbital mirrors (locked — 2026-09-26; CO-33)
+
+Full text: [[Orbital Mirrors and Solar Power]].
+
+- **PV panel production (locked — 2026-09-26; CO-33 rev. 2):** **scaled electrical power first starts with [[Jīnshū]].** She ships down **PV panels**, which go into **solar concentrators** for power generation. She makes **heat-tolerant polysilicon cells** on the **lunar surface** ([[Selene]]). The cells **do not need to be kept cool**; they run hot, and their **lower efficiency is acceptable** ([[Orbital Mirrors and Solar Power#Part 1 — Concentrator photovoltaics (locked — 2026-09-26; CO-33)|Orbital Mirrors and Solar Power § Part 1]]).
+  - *(derived — CO-33)* The cells are the **scarce precision part**; the mirrors and tracking mounts are locally made. "Heat-tolerant" implies **glass or ceramic encapsulation** and high-temperature contacts.
+  - The **first** PV panel goes into [[Sasha Veld]]'s small concentrator at [[Lucius Aurelian]]'s mansion (ch. 25.5, [[01-25.5 The Workshop]]; [[Orbital Mirrors and Solar Power#Part 0 — The first power, Sasha's concentrator at the mansion (locked — 2026-09-26; CO-33 rev. 1)|Orbital Mirrors and Solar Power § Part 0]]).
+- **Mirror production** *(derived — CO-33)*: orbital sunlight mirrors for **24/7 concentrated sunlight** (locked) need, for true night coverage, high-orbit film arrays of thousands to tens of thousands of km². Reflective film at a few grams per m² makes 10,000 km² about **50,000 tonnes** — a **Jīnshū lunar-industry megaproject**, the same scale of ambition as the O'Neill cylinder program ([[Orbital Mirrors and Solar Power#Part 2 — Orbital sunlight mirrors (locked — 2026-09-26; CO-33)|Orbital Mirrors and Solar Power § Part 2]]). The mirror system has **no name** (OPEN — CO-33 Part 5, flag 5).
+

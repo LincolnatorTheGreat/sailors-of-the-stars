@@ -7,7 +7,7 @@ aliases:
   - Bismarck
   - the spaceplane
 created: 2026-09-12
-modified: 2026-09-12
+modified: 2026-09-26
 tags:
   - sailors-of-the-stars/AI/Agent
   - sailors-of-the-stars/AI/Spaceplane
@@ -61,5 +61,9 @@ Nuclear lightbulb engine, detailed in [[Nuclear Lightbulb Engines]]. Propellant 
 - **A flex of wealth, not a leak of method:** keep consistent with the existing selective-knowledge-transfer posture; never explain how the dye is made on the page. Causes panic among textile merchants (and, if Aurelia has sumptuary law reserving purple for nobility, undercuts that legal privilege in front of the crowd — author's call whether to add that law).
 - The candy is the same genetically modified cocoa/chocolate from [[Helen Reed]] § The wonder crops — the acclamation payoff of the cocoa arc: two exclusivity symbols (imperial-coded dye, noble-coded food) given away free to street urchins in the same gesture, in Faustina's direct view.
 - *(A dedicated scene is anticipated; canon lives here until one exists.)*
+
+## The first workshop load (locked — 2026-09-26; CO-33)
+
+- **Everything is loaded onto Brünnhild for the descent** (locked — 2026-09-26; CO-33 rev. 3): the first concentrator [[Sasha Veld]] prepared in orbit for setting up a local workshop at [[Lucius Aurelian]]'s mansion — the **PV panel** ([[Jīnshū]] heat-tolerant polysilicon), the CNC-machined **cooling block**, **hoses**, **basalt-fibre insulation**, the DED-printed **titanium water-heater tank**, and the **SEMTECH membranes** for iron-salt batteries. See [[Orbital Mirrors and Solar Power#Preparation in orbit (locked — 2026-09-26; CO-33 rev. 3)|Orbital Mirrors and Solar Power § Preparation in orbit]]; the workshop goes up in ch. 25.5 ([[01-25.5 The Workshop]]).
 
 Related: [[Away Team]]

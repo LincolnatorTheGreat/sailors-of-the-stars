@@ -12,7 +12,7 @@
 
 ### Scale, not revelation (Cycle 17 — 2026-09-22)
 
-By this chapter the house smith has **already** seen wood-gas make a working forge and melt **bronze** on a joke of fuel — [[Sasha Veld]]'s **own workshop gas forge** first-light in Season 1 (late ch. 25 / [[Maps as Rent - Notes]]). Ch. 32 is **industrial scale** (blast + puddling), not the first lighting of a gas forge. Do **not** re-stage first-light here. Do **not** invent a personal name for the smith.
+By this chapter the house smith has **already** seen wood-gas make a working forge and melt **bronze** on a joke of fuel — [[Sasha Veld]]'s **own workshop gas forge** first-light in Season 1 (~~late ch. 25 / [[Maps as Rent - Notes]]~~ *superseded — CO-33*: ch. 25.5 / [[01-25.5 The Workshop]], [[The Workshop - Notes]]). Ch. 32 is **industrial scale** (blast + puddling), not the first lighting of a gas forge. Do **not** re-stage first-light here. Do **not** invent a personal name for the smith.
 
 ### Crucible steel (locked — 2026-09-26; CO-31)
 

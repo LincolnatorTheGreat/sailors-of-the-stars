@@ -24,7 +24,7 @@ startingPoint: On the run after being discovered with Scripture; hidden brillian
 goal: "To be worthy — later declared publicly: to become the archetype every future brave, wise, and great leader and hero will be cut from."
 expectedChange: "Hidden brilliance → sanctuary → conversion late Book I → proposal/acceptance with Sasha (end of Book I; wedding TO CONFIRM) → abdication coda / Crown of Thorns / Faustina mask-off order per RULED 2026-09-16 → restorer who still asks if he is worthy → the Inversion speech → fall after Narcissah's forgive-then-laugh scheme and Apotheosis (A10/A11: believes he forgave too late) → rise OPEN (Felix answer superseded; replacement OPEN) → epilogue: son takes the podium against the Satyr's daughter in the Apotheosis-vs-tracts replacement debate (A12)."
 created: 2026-09-12
-modified: 2026-09-25
+modified: 2026-09-26
 tags:
   - sailors-of-the-stars/Arc/Constantine
   - sailors-of-the-stars/Book/Endgame
@@ -234,9 +234,16 @@ Moved to scene → [[01-01 The Tutor's Proof]]
 
 - **The proof (locked — 2026-09-16):** non-Euclidean geometry (independence of the parallel postulate), supported by the martyred Christian geometer's part-equals-whole argument about the infinite. Full ruling: [[Book I Contact#The proof (locked — 2026-09-16)|Book I Contact § The proof]]. Geometer **unnamed** — see [[Appendix A]].
 
+## Orbit — the CNC demonstration (locked — 2026-09-26; CO-33)
+
+- Aboard *[[Astrassil]]*, while Ruth is in Heaven, [[Sasha Veld]] **machines the concentrator's cooling block on a modern CNC machine**, **demonstrating the CNC machine to Constantine** as she works (locked — 2026-09-26; CO-33 rev. 3).
+- *(derived — CO-33)* Foreshadowing: this is Constantine's first sight of modern machine tools. The locked metrology rule later rests on how *scarce* colonial machine time is.
+- **Placement OPEN** (CO-33 Part 5, flag 6): CO-33's "ch. 21", "ch. 22", or a new orbit chapter before "ch. 23" — vault ch. 19 ([[01-19 Helen's Defibrillator]]), ch. 18 ([[01-18 Marcus's Story]]), or before ch. 21 ([[01-21 Ruth's Fertility Offer]]). See [[Orbital Mirrors and Solar Power#Preparation in orbit (locked — 2026-09-26; CO-33 rev. 3)|Orbital Mirrors and Solar Power § Preparation in orbit]].
+
 ## Book I — telegraph lesson (locked — 2026-09-16)
 
 - **Telegraph lesson (locked — 2026-09-16):** he immediately compares Morse/telegraph signalling to Polybius squares ([[Book I Outline]] ch. 36).
+- *(CO-33)* The next chapter, **ch. 36.5 "Electrochemistry"** ([[01-36.5 Electrochemistry]]), is SEMTECH's own chapter; its POV is **OPEN** (CO-33 Part 5, flag 6). Constantine's POV would match ch. 36 and ch. 40 (a note, not a ruling).
 
 ## Book I war — mercy battle kit and Jack's lesson (locked — 2026-09-16)
 

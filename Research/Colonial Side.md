@@ -82,6 +82,7 @@ Local AR agents (when bandwidth is limited or for personal use):
 
 Nitrate production is used for **fertiliser as much as explosives**.
 - **First:** the **Birkeland–Eyde electric-arc process**, fixing nitrogen from air with electricity (it suits the waterwheel/dynamo base).
+  - *(CO-33: the waterwheel dynamo stays, but it is **no longer the first power source** — [[Sasha Veld]]'s small solar concentrator at [[Lucius Aurelian]]'s mansion came first, ch. 25.5 [[01-25.5 The Workshop]]; see [[Orbital Mirrors and Solar Power#Part 0 — The first power, Sasha's concentrator at the mansion (locked — 2026-09-26; CO-33 rev. 1)|Orbital Mirrors and Solar Power § Part 0]].)* Scaled generation later comes from [[Jīnshū]] PV concentrators and orbital mirrors ([[Orbital Mirrors and Solar Power]]).
 - **Later:** **Haber–Bosch**, with scarce catalysts (and high-pressure parts) supplied under the industrial rule.
 - *(derived — CO-32)* **Power competition.** SEMTECH electrowinning competes for electricity with the Birkeland–Eyde plant. Historical precedent: Norway built its early electrochemical industry, starting with Birkeland–Eyde (Norsk Hydro), on hydropower. See [[SEMTECH#Part 3 — Knock-on effects (derived — CO-32, unless noted)|SEMTECH § Part 3]].
 - **Placement (locked — 2026-09-16):** the arc plant is introduced in the **mail-machine chapter** ([[Book I Outline]] ch. 45), in the smith's workshop world; it later feeds the Jericho rockets (ch. 53).

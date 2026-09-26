@@ -40,7 +40,7 @@ The Book I forge line and its products: crucible steel, flywheel crank press-for
   - *(derived — CO-31)* It uses the same Siemens regenerative principle as the ch. 33 *[vault ch. 32]* crucible furnace: a shallow hearth in place of pots (Siemens–Martin process).
   - **Forward (locked — 2026-09-26; CO-32):** open hearth comes **first** in the Book II steel timeline; **electric reduction** from the SEMTECH leaching solution takes over bulk iron once electrical generation scales. See [[SEMTECH#Part 2 — The Book II steel timeline (locked — 2026-09-26; CO-32)|SEMTECH § Part 2 — The Book II steel timeline]].
 
-*Vault context:* this is **scale, not revelation**. The house smith has already seen wood-gas make a working forge in Season 1 ([[Sasha Veld]]'s own workshop gas forge, late ch. 25 — [[Maps as Rent - Notes]]); the crucible furnace is the industrial gas furnace, not a second first-light. See [[Furnaces - Notes]].
+*Vault context:* this is **scale, not revelation**. The house smith has already seen wood-gas make a working forge in Season 1 ([[Sasha Veld]]'s own workshop gas forge, ~~late ch. 25 — [[Maps as Rent - Notes]]~~ *superseded — CO-33*: ch. 25.5 — [[01-25.5 The Workshop]], [[The Workshop - Notes]]); the crucible furnace is the industrial gas furnace, not a second first-light. See [[Furnaces - Notes]].
 
 ## Part 2 — The forge line, ch. 45 (locked — 2026-09-26; CO-31)
 
@@ -48,6 +48,7 @@ The Book I forge line and its products: crucible steel, flywheel crank press-for
   - *(derived — CO-31)* This is forced by the locked Saber beat: Sasha's saber is **sold alongside the cheap galvanised mail**, and the chain-shirt man uses one in **ch. 47**. So sabers must be in mass production by ch. 47.
 - **Machine: flywheel-driven crank forging presses** (press-forges), not hammers.
   - *(derived — CO-31)* They run from the locked waterwheel/dynamo base. The flywheel stores the waterwheel's steady torque and delivers it in one squeeze per stroke.
+    - *(CO-33: the waterwheel dynamo stays, but it is **no longer the first power source** — [[Sasha Veld]]'s small solar concentrator at [[Lucius Aurelian]]'s mansion came first, ch. 25.5 [[01-25.5 The Workshop]]; see [[Orbital Mirrors and Solar Power#Part 0 — The first power, Sasha's concentrator at the mansion (locked — 2026-09-26; CO-33 rev. 1)|Orbital Mirrors and Solar Power § Part 0]].)*
   - *(derived — CO-31)* Frames are cast iron from the ch. 33 *[vault ch. 32]* blast furnace.
 - **Progressive dies.** One die block carries several impressions in sequence. The hot part steps along one impression per stroke, from raw billet to finished shape.
   - *(derived — CO-31)* Transfer is by hand with tongs at first. A **cam-driven transfer** off the press crankshaft is a later candidate, in the same automaton spirit as the mail machine.

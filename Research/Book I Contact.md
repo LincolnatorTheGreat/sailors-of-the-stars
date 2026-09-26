@@ -3,7 +3,7 @@ type: research
 title: Book I Contact
 researchType: worldbuilding
 created: 2026-09-12
-modified: 2026-09-17
+modified: 2026-09-26
 tags:
   - sailors-of-the-stars/Arc/Lucius_Realization
   - sailors-of-the-stars/Book/Endgame
@@ -193,7 +193,7 @@ Interleave war and character beats between steps; **never stack** classrooms. So
 1. **Printing press** ([[Sasha Veld]] made it — Cycle 17 / 2026-09-22; [[Marcus Hale]] frames historical importance). ~~Marcus introduces a Gutenberg press~~ *as sole-maker line superseded.* Type method: small **3D printer** → letter-block positive masters → negative plaster molds → **zinc or lead** casting (leave alloy open); illustration blocks as well as movable type. Shop tool, not a public wonder lecture.
 2. **Log and trig tables**, computer-generated and printed — **first commercial mass-printed product** of that press; book tiers introduced in the **same chapter** (ch. 30). *(chapter numbers updated — CO-27)* Marcus's Kepler-history framing and his realization about mass-printed tables happen here. **Three-tier product line locked — 2026-09-20 (pocket quire / 5-place bag volume / 8-place tome; all Astrassil-computed; companion primer bundled with the quire; relay computer = tabulator + pedagogy, not table source) — see [[Book I — Structure Draft]] §11.** Expanded Cycle 12/13 line also includes Euclid companion, miniature pocket edition, **π to 25 digits with its logarithm**.
    - **At the same time, in secret (locked — 2026-09-16):** the colonists print **Scripture as small-print books** and give them to the [[The Imperial Nursemaids]] to distribute to the faithful, many of whom have never seen a copy. Copies of **[[The Martyrdom of Man]]** go with them.
-3. **Metrology and bins** → [[01-33 Metrology Before Machines]]. (Gas forge first-light is **earlier**, Season 1 / late ch. 25 — not a ch. 33 prerequisite.) *(chapter numbers updated — CO-27)*
+3. **Metrology and bins** → [[01-33 Metrology Before Machines]]. (Gas forge first-light is **earlier**, Season 1 / ~~late ch. 25~~ *superseded — CO-33*: ch. 25.5, [[01-25.5 The Workshop]] — not a ch. 33 prerequisite.) *(chapter numbers updated — CO-27)*
 4. **Basic electric circuits and the telegraph (with Morse)** (locked — 2026-09-16). [[Lucius Aurelian]] immediately sees the use of sending letters across a continent in moments. **Private spark-gap history demo (Cycle 17 cages the 2026-09-17 exception):** after the telegraph, a **historical, personal, private, secret** demo to **[[Lucius Aurelian]] and [[Constantine Aurelian]]** about the **history of radio**, including why Earth stopped using broadband spark. Not told to anyone else. Not a local spark-gap industry. Issued sets remain tube/transistor; legion pattern unchanged. ~~Lucius alone~~ *superseded — both men in the room.*
 5. **Relay computer.** [[Sasha Veld]] shows him what wired-together relays can do, including recreating the tables locally.
 6. **Photography → microdot → die → fab.**

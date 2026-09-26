@@ -199,6 +199,15 @@ Full text: [[SEMTECH#Part 1b — SEMTECH in Book I, and Lucius's mine (locked �
 - **The treasury (locked — 2026-09-26; CO-32 rev. 5):** the mined gold **refills the treasury** the spymaster emptied buying mercenaries, and the treasury's gold and silver back **promissory notes and paper money** — the **beginning of a central banking system** ([[SEMTECH#Part 1c — The treasury, paper money and central banking (locked — 2026-09-26; CO-32 rev. 5)|SEMTECH § Part 1c]]).
   - *(derived — CO-32)* The **state owns the main silver source** (Lucius's mine), which protects the gold by **state-only minting**.
 
+## The mansion concentrator (locked — 2026-09-26; CO-33)
+
+Full text: [[Orbital Mirrors and Solar Power#Part 0 — The first power, Sasha's concentrator at the mansion (locked — 2026-09-26; CO-33 rev. 1)|Orbital Mirrors and Solar Power § Part 0]].
+
+- **The first local electrical power is a small solar concentrator** that [[Sasha Veld]] sets up at **Lucius's mansion** ([[Lucius' Country Seat]]), in ch. 25.5 ([[01-25.5 The Workshop]]), alongside her workshop and gas forge. **Waterwheels come later** (the ch. 45 dynamo).
+- **The mansion concentrator also heats water in a water heater**, so the **away team can take hot showers** — a bubble-pump loop with a **titanium** tank she 3D-printed in orbit. *(derived — CO-33)* It is a delightful overkill heater tank for a Roman-style villa.
+- **SEMTECH-membrane iron-salt batteries** store the day's solar power for night use (locked — 2026-09-26; CO-33 rev. 4).
+- *(derived — CO-33, candidate)* Silvering the later ground mirrors uses silver from Lucius's mine through SEMTECH (see § The silver and gold mine above).
+
 ## Relationships
 - **[[Saxton Hale]]**: first appearance **interrupts the ch. 27 Scene 2 theological session** after the courtyard bolt — unvoiced motive to cheer up Marcus; costume = uninvited wyvern news / samples for Helen / bear hug / shock at the brotherhood (locked — Cycle 17 / 2026-09-22; supersedes 2026-09-16 "wyvern news only" as the whole of first appearance).
 - **[[Constantine Aurelian]]**: Brother’s son; the child who showed promise the court wanted to smother. Destination of the flight. Will resume, in earnest, the education the courtiers stole. In the Bravo room he is the one who may have to explain deterrence to the boy after he understands it himself.
