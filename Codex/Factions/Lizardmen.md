@@ -117,7 +117,7 @@ The old flame is Narcissah's adoptive mother (married-couple bit with II'red'uss
 
 ### Crossing mirror (locked — 2026-09-15)
 
-Mirror of II'red'uss slinging [[Richter]]'s head under himself on flight: Narcissah flies with mother's head slung under her as conversation partner; mother's phylactery in Narcissah's headdress. Scene note: [[05-48]].
+Mirror of II'red'uss slinging [[Richter]]'s head under himself on flight: Narcissah flies with mother's head slung under her as conversation partner; mother's phylactery in Narcissah's headdress. Scene note: [[05-48 Bat Crossing]].
 
 ### Final plague airborne; mother's fate resolved (locked — 2026-09-15)
 

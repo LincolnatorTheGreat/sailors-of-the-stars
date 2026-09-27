@@ -29,6 +29,9 @@ wordcount: 293
 > [!NOTE] Beat notes — new material, locked 2026-09-12, from [[Sasha Veld]] § Current pride and blind spot
 > Placed after [[01-35 Metrology Before Machines]]: local smiths need to have already engaged with real precision metrology, and to have helped hand-build parts themselves, for the ending to land.
 
+> [!NOTE] CO-34 additions (locked — 2026-09-26; CO-34 Part 6 rev. 6, Part 7 rev. 7)
+> "Newton deepens" and the officers computing firing angles and observer distances with slide rules; and the neutral houses' reaction to the demonstration. Full beats: [[The Jericho Demonstration - Notes]].
+
 Sasha is more enthusiastic about building weapons than shields — it is easier, in both steel blades and modern systems, to make a sword or a missile than a suit of armor or a tank. She is drawn to spectacular explosions the way rednecks are drawn to inadvisable things with tannerite in the backyard. [[Vespera]]'s own personality is a reflection of her partner, and it is Vespera who gives this demonstration its shape.
 
 **The demonstration.** Nearly beat-for-beat the Jericho missile test from the opening of the first *Iron Man* film — Sasha in the Tony Stark role, cackling mad-genius energy, showing off a weapon she is proud of to a crowd that has no framework for what it is about to see. The weapon is an MLRS system firing thermobaric cluster munitions. The target is a quarter-mile circle of forest on a distant hilltop.

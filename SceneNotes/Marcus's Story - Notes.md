@@ -12,3 +12,14 @@
 - **Clear first blade-catch ([[Jack Harlan]]):** the reader first heard it as confused second-hand intel in ch. 15 ([[Interlude — The Chess Humiliation - Notes]]) and saw the second catch lived in ch. 16 ([[Book I Forest — Sasha - Notes]]); this chapter is the clear view of the first. Do not reorder.
 - **VR colosseum:** Marcus jumping into [[Sasha Veld|Sasha]]'s VR to find her fighting gladiators belongs here, not ch. 16.
 - Next: ch. 19, [[01-19 Helen's Defibrillator]] (Helen comes out of Ruth's surgery); ch. 20, [[01-20 Heaven]].
+
+### The CNC demonstration and packing (locked — 2026-09-26; CO-33 rev. 3; placement resolved — CO-34 flag 20)
+
+- **Placement ruled:** Lincoln accepted Claude's placement of this beat in **this chapter** (CO-33's "old ch. 22 Marcus's Story", CO-34 Part 10 table row 21 — vault ch. 18), resolving the CO-33 Part 5 flag 6 "Placement OPEN" note (see [[Book I Outline]] § Orbital preparation — the first workshop) and CO-34 flag 20.
+- **The beat:** [[Sasha Veld|Sasha]] prepares the first concentrator **while Ruth is in Heaven** (aboard *[[Astrassil]]*), specifically to set up a local workshop before the away team descends to meet [[Lucius Aurelian]]:
+  - the **PV panel** ([[Jīnshū]] heat-tolerant polysilicon);
+  - the **cooling block**, machined on a **modern CNC machine** — Sasha **demonstrates the CNC machine to [[Constantine Aurelian]]** as she works it;
+  - **hoses**, **basalt-fibre insulation**, and a **titanium water-heater tank** (3D-printed on a DED metal printer).
+  - **Everything is loaded onto [[Brünnhild]]** for the descent.
+- Full technical detail: [[Orbital Mirrors and Solar Power#Preparation in orbit (locked — 2026-09-26; CO-33 rev. 3)|Orbital Mirrors and Solar Power § Preparation in orbit]].
+- *(derived)* This sits naturally alongside the chapter's existing away-team interludes and Constantine's POV: the CNC demonstration is one more thing he watches and doesn't yet have the framework to be impressed by correctly.

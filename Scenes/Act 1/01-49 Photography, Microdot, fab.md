@@ -18,7 +18,8 @@ sourceNote: "[[Book I Outline]]"
 
 > [!NOTE] Beat notes — from [[Book I Outline]] (locked structure — 2026-09-16), chapter 49
 > Locked canon, not prose. Draft the scene below the rule.
+> **CO-34 addition (locked — 2026-09-26; CO-34 Part 6):** slide rules, made by a screen-printing demonstration. Full beat: [[Photography, Microdot, fab - Notes]].
 
-Photography; microdot; fab.
+Photography; microdot; fab. Slide rules, made by a demonstration of screen printing (CO-34 Part 6): a master drawing of the scales is photographically reduced or enlarged onto a photo-emulsion screen stencil, then screen-printed onto the rule faces — one master, many identical rules, the interchangeable-parts lesson again.
 
 ## Draft

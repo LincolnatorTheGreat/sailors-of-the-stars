@@ -20,7 +20,8 @@ sourceNote: "[[Book I Outline]]"
 
 > [!NOTE] Beat notes — from [[Book I Outline]] (locked structure — 2026-09-16), chapter 18 (renumbered — CO-27)
 > Locked canon, not prose. Draft the scene below the rule.
+> **CO-33/CO-34 addition (locked — 2026-09-26; placement resolved — CO-34 flag 20):** the CNC demonstration and packing beat. Full text: [[Marcus's Story - Notes]] § The CNC demonstration and packing.
 
-Marcus's story (the VR colosseum; the caravan); the ship question.
+Marcus's story (the VR colosseum; the caravan); the ship question. In orbit, in parallel, Sasha machines the cooling block on a CNC machine, demonstrating it to Constantine, and packs the first workshop kit onto Brünnhild (CO-33 rev. 3).
 
 ## Draft

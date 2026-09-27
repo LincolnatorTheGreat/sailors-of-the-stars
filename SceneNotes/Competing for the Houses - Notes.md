@@ -15,7 +15,7 @@
   - **Lucius** courts the same houses as **neutral observers**, inviting them to watch the demonstration.
   - Both men court the same houses at once. The houses weigh the spymaster's pressure (edicts in Felix's name) against Lucius's invitation.
   - *(derived — CO-34)* Dramatic function: the spymaster's pitch must be **tempting and plausible**, so the houses are genuinely close to releasing their legions. That makes Jericho's turn land.
-- **POV: OPEN** (flag 6). Claude suggests splitting it between Lucius and the spymaster.
+- **POV: split, Lucius and the spymaster** (flag 6, resolved 2026-09-26: Lincoln accepted Claude's suggested split). Frontmatter `pov` is set to [[Lucius Aurelian]], since StoryLine's field takes only one link; the spymaster's half of the split is recorded here.
 
 ### Jericho's effect on the houses (locked — 2026-09-26; CO-34 rev. 7)
 
