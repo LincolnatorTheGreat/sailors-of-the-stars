@@ -16,6 +16,8 @@ gallery:
     caption: Without glasses
   - path: StoryLine/Sailors of the Stars/Images/helen_reed_glasses.jpg
     caption: Field glasses (thin wire rims)
+  - path: StoryLine/Sailors of the Stars/Images/helen palace gala.jpg
+    caption: ""
 appearance: Extremely physically attractive — full, very well-endowed and perfectly proportioned figure (genetic enhancement + natural lottery) and a gorgeous face that does not require makeup. Summer field clothing often daisy dukes and tight bikini tops (work clothes plus craftsman's pride). Wide-brim field hat; hiking boots and slouch socks. Peak-human health and fitness.
 distinguishingFeatures: AR glasses with thin gold/wire rims (field kit, not always on); passively, unconsciously sensual posture from childhood beauty optimization — not intent.
 quirks: Unsolicited health advice is her tell; regular yoga and workouts in form-fitting gear; openly platonic physical affection (face-first hugs) without romantic intent.
@@ -29,7 +31,7 @@ startingPoint: Optimistic Techno-Puritan convert who understands evil in the abs
 goal: Help people be healthy and grow good food; practice medicine and nutrition.
 expectedChange: Optimism cracks as atrocity becomes concrete; growth into competence with horror without losing the caring core. Freeze breaks at the wreck because someone else was on the altar — other-directed courage, not self-rescue.
 created: 2026-09-12
-modified: 2026-09-26
+modified: 2026-09-27
 tags:
   - sailors-of-the-stars/Book/I
   - sailors-of-the-stars/Book/II
@@ -38,6 +40,7 @@ tags:
   - sailors-of-the-stars/Theme/Basilisk
   - sailors-of-the-stars/Theme/Contact
   - sailors-of-the-stars/Theme/Pride
+caseSensitive: false
 ---
 
 # Helen Reed
@@ -173,5 +176,7 @@ Field glasses (thin wire rims):
 
 ![[helen_reed_glasses.jpg]]
 
+palace gala:
+![[helen palace gala.jpg]]
 
 Related: [[Fertilisers]] · [[Away Team]]

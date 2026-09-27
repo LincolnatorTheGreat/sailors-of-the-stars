@@ -9,11 +9,15 @@ aliases:
   - Main Ship AI
 image: StoryLine/Sailors of the Stars/Images/aelindoriel.jpg
 created: 2026-09-12
-modified: 2026-09-12
+modified: 2026-09-27
 tags:
   - sailors-of-the-stars/AI/Main_Ship
   - sailors-of-the-stars/Book/I
   - sailors-of-the-stars/Canon/Locked
+gallery:
+  - path: StoryLine/Sailors of the Stars/Images/aelindoriel.jpg
+    caption: ""
+caseSensitive: false
 ---
 
 # Aelindoriel

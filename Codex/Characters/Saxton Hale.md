@@ -12,9 +12,8 @@ distinguishingFeatures: Australia-shaped chest hair; Aussie accent; Saxton Hale 
 personality: Steve Irwin in personality and ambition. Boisterous gentleman adventurer and explorer; loves teaching children to be responsible gardeners of the world around them. Gracious, loving older brother who needles and teases Marcus.
 quirks: Has no idea what to do with female attention (running gag shared with Marcus). The only non-agent who understands [[Bommie]]'s roars.
 strengths: Astartes-level biomods (safe bear-wrestling strength); beats Sasha barehanded; better than her at throwing knives and axes; extremely good with a blowgun; veterinarian and animal husbandry; ornithologist; quantum physicist; experienced foiling seaman.
-flaws: ""
 created: 2026-09-16
-modified: 2026-09-26
+modified: 2026-09-27
 tags:
   - sailors-of-the-stars/Book/Endgame
   - sailors-of-the-stars/Book/II
@@ -22,6 +21,10 @@ tags:
   - sailors-of-the-stars/Canon/Open
   - sailors-of-the-stars/Race/Human
 caseSensitive: false
+gallery:
+  - path: StoryLine/Sailors of the Stars/Images/Saxton Hale.jpg
+    caption: ""
+image: StoryLine/Sailors of the Stars/Images/Saxton Hale.jpg
 ---
 
 # Saxton Hale
@@ -336,6 +339,8 @@ Full text: [[Air Arm#Part 14 — "Door knocking", Saxton's capers, and wyvern sp
 - **The air-power resistance campaign (locked — 2026-09-26; CO-30):** air power **drops bomb casings filled with supplies and gear** to the lizardman resistance, and uses **skyhooks to extract slaves where possible** ([[Air Arm#Part 4 — Strategic bombers and skyhook (locked — 2026-09-26; CO-30)|Air Arm § Part 4]]). The long-range bombers are the [[Air Arm#Part 4 — Strategic bombers and skyhook (locked — 2026-09-26; CO-30)|Victors]] (Book V; B-52 class, oceanic range).
   - *(derived — CO-30)* This continues the Book II zeppelin extractions (see [[#The serial liberator (locked — 2026-09-18)|§ The serial liberator]]) and is the air-power counterpart to the Book VI bathysphere relay ([[Thalestris]]), which can only reach the capital.
 
+## visual reference
+![[Saxton Hale.jpg]]
 ## Open
 
 - Age (older than Marcus, who reads mid-to-late 30s / early 40s).
