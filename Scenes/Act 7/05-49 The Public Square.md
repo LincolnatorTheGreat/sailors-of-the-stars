@@ -1,7 +1,7 @@
 ---
 type: scene
 title: The Public Square
-sequence: 99
+sequence: 113
 act: 7
 chapter: 7
 status: idea
@@ -16,7 +16,7 @@ characters:
 location: ""
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Public Square - Notes.md
 created: 2026-09-12
-modified: 2026-09-24
+modified: 2026-09-26
 sourceNote: "[[Narcissah]]"
 wordcount: 1016
 ---

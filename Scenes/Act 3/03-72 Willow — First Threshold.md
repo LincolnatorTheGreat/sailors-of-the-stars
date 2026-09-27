@@ -1,7 +1,7 @@
 ---
 type: scene
 title: Willow — First Threshold
-sequence: 72
+sequence: 86
 act: 3
 chapter: 3
 status: idea
@@ -14,7 +14,7 @@ characters:
 location: ""
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/Willow — First Threshold - Notes.md
 created: 2026-09-24
-modified: 2026-09-24
+modified: 2026-09-26
 sourceNote: "[[Willow]]"
 wordcount: 168
 ---

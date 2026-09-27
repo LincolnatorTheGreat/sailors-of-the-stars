@@ -1,7 +1,7 @@
 ---
 type: scene
 title: Pre-bat — Narcissah
-sequence: 84
+sequence: 98
 act: 5
 chapter: 5
 status: idea
@@ -15,7 +15,7 @@ characters:
 location: ""
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/Pre-bat — Narcissah - Notes.md
 created: 2026-09-12
-modified: 2026-09-24
+modified: 2026-09-26
 sourceNote: "[[Narcissah]]"
 wordcount: 658
 ---

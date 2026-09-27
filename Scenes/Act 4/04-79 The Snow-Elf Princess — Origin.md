@@ -1,7 +1,7 @@
 ---
 type: scene
 title: The Snow-Elf Princess — Origin
-sequence: 79
+sequence: 93
 act: 4
 chapter: 4
 status: idea
@@ -13,7 +13,7 @@ characters:
 location: ""
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Snow-Elf Princess — Origin - Notes.md
 created: 2026-09-24
-modified: 2026-09-24
+modified: 2026-09-26
 sourceNote: "[[Snow Elves]]"
 wordcount: 26
 ---

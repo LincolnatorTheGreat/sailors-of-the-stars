@@ -2,7 +2,7 @@
 type: location
 name: Severiana
 created: 2026-09-22
-modified: 2026-09-22
+modified: 2026-09-26
 tags:
   - sailors-of-the-stars/Canon/Locked
   - sailors-of-the-stars/Location/Severiana
@@ -35,11 +35,11 @@ tags:
 - [[Vipsania]] — fortress-witch; engineering-wing head; sheet tag already `Faction/Severiana`. Thematic parallel to [[Decimus Sertorius]] (two Severanian military professionals made obsolete by colonial air power).
 - [[Quintus Sertorius]] — Severiana strategic planner; tells Fulvia which nails need smashing (locked — 2026-09-22).
 - [[Decimus Sertorius]] — Severiana field commander and tactician; Quintus's son; Book II grief-speech naming [[Gnaeus Petronius]] (locked — 2026-09-22).
-- [[Gnaeus Petronius]] — Decimus's favorite centurion; deniable "mercenary" sent to the capital; ch. 63 combined-arms death; name not spoken in Book I (locked — 2026-09-22).
+- [[Gnaeus Petronius]] — Decimus's favorite centurion; deniable "mercenary" sent to the capital; ch. 77 combined-arms death; name not spoken in Book I (locked — 2026-09-22).
 
 ## Hooks that touch Book I / II
 
-- **Mercenary legions** (both waves) bought from Severiana ([[Successor States]]; [[Book I]] § Jericho / siege). Ch. 63 capital defense includes deniable Severiana centurion [[Gnaeus Petronius]] (name silent in Book I).
+- **Mercenary legions** (both waves) bought from Severiana ([[Successor States]]; [[Book I]] § Jericho / siege). Ch. 77 capital defense includes deniable Severiana centurion [[Gnaeus Petronius]] (name silent in Book I).
 - Lightning-berserker as martial-state slave-harvesting weapon in battle ([[Successor States]] 2026-09-19; [[Platonic Mage-Witches]] / [[Fulvia]] combat arc — Book II naval / air threats).
 
 ## Open

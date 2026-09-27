@@ -1,6 +1,6 @@
-### Scene file — [[01-60 That Night — the Yields]]
+### Scene file — [[01-73 That Night — the Yields]]
 
-> [!NOTE] Scene notes for [[01-60 That Night — the Yields]]. Blocking and beats live here; the scene file is the manuscript. Continues the propulsion lesson opened at the end of [[01-59 The Terror Ladder]] / [[The Terror Ladder - Notes]].
+> [!NOTE] Scene notes for [[01-73 That Night — the Yields]]. Blocking and beats live here; the scene file is the manuscript. Continues the propulsion lesson opened at the end of [[01-72 The Terror Ladder]] / [[The Terror Ladder - Notes]].
 
 ### Scene blocking (2026-09-22 — Cycle 21 densify — later that night / off Terror Ladder chapter boundary)
 

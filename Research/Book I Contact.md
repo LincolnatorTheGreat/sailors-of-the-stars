@@ -163,8 +163,8 @@ Source: [[Book I — Structure Draft]] §20.
 ### Sasha's VR-colosseum arrival (locked — 2026-09-16)
 Flashback **inside Marcus's telling** of how they came to this world.
 
-- **Courtyard bolt lead-up (locked — 2026-09-16):** a couple of weeks of "magic" mistranslated as metaphor (from the manor door on) → Lucius discovers Marcus disbelieves magic → Marcus calls it dangerous mysticism with no empirical effect → training yard, lightning bolt. Constantine stays silent about being able to cast (fear of failing). Detail: [[01-27 The Courtyard Bolt]].
-- **Saxton interrupt (locked — Cycle 17 / 2026-09-22):** [[Saxton Hale]]'s first on-page appearance **interrupts** the later theology sitting (ch. 27 Scene 2) after the bolt — unvoiced motive to cheer up Marcus; costume = uninvited wyvern/samples/hug/brotherhood shock. Sitting does not finish that night; Two Catches (ch. 28) finishes the argument. Detail: [[The Courtyard Bolt - Notes]] · [[Saxton Hale]] § First appearance. *(chapter numbers updated — CO-27)*
+- **Courtyard bolt lead-up (locked — 2026-09-16):** a couple of weeks of "magic" mistranslated as metaphor (from the manor door on) → Lucius discovers Marcus disbelieves magic → Marcus calls it dangerous mysticism with no empirical effect → training yard, lightning bolt. Constantine stays silent about being able to cast (fear of failing). Detail: [[01-28 The Courtyard Bolt]].
+- **Saxton interrupt (locked — Cycle 17 / 2026-09-22):** [[Saxton Hale]]'s first on-page appearance **interrupts** the later theology sitting (ch. 28 Scene 2) after the bolt — unvoiced motive to cheer up Marcus; costume = uninvited wyvern/samples/hug/brotherhood shock. Sitting does not finish that night; Two Catches (ch. 29) finishes the argument. Detail: [[The Courtyard Bolt - Notes]] · [[Saxton Hale]] § First appearance. *(chapter numbers updated — CO-27)*
 
 ## What the awe is of
 A sufficiently intelligent ancient man can understand a rifle. The revelation is **where the rifle came from**: mines, furnaces, gauges, schools, law, capital, millions of strangers who made parts of a thing they never saw assembled. The rifle is an unremarkable mass-produced object. That is the mind-breaking part.
@@ -191,16 +191,16 @@ Plates/bins, the relay computer, and photo → microdot → die are locked teach
 Interleave war and character beats between steps; **never stack** classrooms. Source: [[Book I — Structure Draft]] §3 Movement Two.
 
 1. **Printing press** ([[Sasha Veld]] made it — Cycle 17 / 2026-09-22; [[Marcus Hale]] frames historical importance). ~~Marcus introduces a Gutenberg press~~ *as sole-maker line superseded.* Type method: small **3D printer** → letter-block positive masters → negative plaster molds → **zinc or lead** casting (leave alloy open); illustration blocks as well as movable type. Shop tool, not a public wonder lecture.
-2. **Log and trig tables**, computer-generated and printed — **first commercial mass-printed product** of that press; book tiers introduced in the **same chapter** (ch. 30). *(chapter numbers updated — CO-27)* Marcus's Kepler-history framing and his realization about mass-printed tables happen here. **Three-tier product line locked — 2026-09-20 (pocket quire / 5-place bag volume / 8-place tome; all Astrassil-computed; companion primer bundled with the quire; relay computer = tabulator + pedagogy, not table source) — see [[Book I — Structure Draft]] §11.** Expanded Cycle 12/13 line also includes Euclid companion, miniature pocket edition, **π to 25 digits with its logarithm**.
+2. **Log and trig tables**, computer-generated and printed — **first commercial mass-printed product** of that press; book tiers introduced in the **same chapter** (ch. 31). *(chapter numbers updated — CO-27)* Marcus's Kepler-history framing and his realization about mass-printed tables happen here. **Three-tier product line locked — 2026-09-20 (pocket quire / 5-place bag volume / 8-place tome; all Astrassil-computed; companion primer bundled with the quire; relay computer = tabulator + pedagogy, not table source) — see [[Book I — Structure Draft]] §11.** Expanded Cycle 12/13 line also includes Euclid companion, miniature pocket edition, **π to 25 digits with its logarithm**.
    - **At the same time, in secret (locked — 2026-09-16):** the colonists print **Scripture as small-print books** and give them to the [[The Imperial Nursemaids]] to distribute to the faithful, many of whom have never seen a copy. Copies of **[[The Martyrdom of Man]]** go with them.
-3. **Metrology and bins** → [[01-33 Metrology Before Machines]]. (Gas forge first-light is **earlier**, Season 1 / ~~late ch. 25~~ *superseded — CO-33*: ch. 25.5, [[01-25.5 The Workshop]] — not a ch. 33 prerequisite.) *(chapter numbers updated — CO-27)*
+3. **Metrology and bins** → [[01-35 Metrology Before Machines]]. (Gas forge first-light is **earlier**, Season 1 / ~~late ch. 25~~ *superseded — CO-33*: ch. 26, [[01-26 The Workshop]] — not a ch. 35 prerequisite.) *(chapter numbers updated — CO-27)*
 4. **Basic electric circuits and the telegraph (with Morse)** (locked — 2026-09-16). [[Lucius Aurelian]] immediately sees the use of sending letters across a continent in moments. **Private spark-gap history demo (Cycle 17 cages the 2026-09-17 exception):** after the telegraph, a **historical, personal, private, secret** demo to **[[Lucius Aurelian]] and [[Constantine Aurelian]]** about the **history of radio**, including why Earth stopped using broadband spark. Not told to anyone else. Not a local spark-gap industry. Issued sets remain tube/transistor; legion pattern unchanged. ~~Lucius alone~~ *superseded — both men in the room.*
 5. **Relay computer.** [[Sasha Veld]] shows him what wired-together relays can do, including recreating the tables locally.
 6. **Photography → microdot → die → fab.**
 7. **Slide rules**, with photo-printed log scales.
 8. **Kepler and Newton** (the months-long curriculum). **Moved earlier (locked — 2026-09-16):** starts as soon as the math is understood, because Marcus is so eager to teach its beauty. Runs **alongside** the steps above rather than after them.
 9. **KKV** (Lucius derives it; the silence in months of talk). **Trigger (locked — 2026-09-16):** Lucius sees the **first Ram's Horn prototype** demonstrated; Sasha mentions that **inert kinetic warheads** are also a possible payload (spalling/fragmentation of a wall's back face); Lucius applies that to orbital mechanics and Newton and reaches the terrifying conclusion.
-10. **Terror ladder** → [[01-59 The Terror Ladder]]; the next morning, same breakfast, same pump.
+10. **Terror ladder** → [[01-72 The Terror Ladder]]; the next morning, same breakfast, same pump.
 
 *Supersedes 2026-09-16:* ~~the first thing printed is a math table, not a Bible~~ — tables are the **public** output; Scripture is printed alongside them in **secret**.
 
@@ -265,7 +265,7 @@ Source: [[Book I — Structure Draft]] §23.
 - ***Astrassil*'s propulsion is hidden from the reader** until **Lucius and Constantine** reveal it at the terror ladder.
 - **Fair-play clue:** a rocket-literate reader can work it out early from exterior descriptions. The ship has a **thick, flat plate on stilts at one end** (the Orion pusher plate on its shock absorbers).
   - Constantine describes it first, on the ascent or in orbit.
-  - Lucius describes it later, around [[01-28 Two Catches Only]].
+  - Lucius describes it later, around [[01-29 Two Catches Only]].
 - Consistent with canon: Orion plus laser-sail boost ([[Core Premise]], [[Colonial Side]]). Manor-arrival disclosure of mission architecture (including the trailing fleet) must **stop short of the drive physics**.
 
 ### The reveal (locked — 2026-09-16)
@@ -273,7 +273,7 @@ Source: [[Book I — Structure Draft]] §23.
 - **Constantine's deduction:** once he gets past the gibbering terror of Bravo's fireball, **Constantine realises what the plate and the pistons are for**.
 - **The final blow:** Lucius is at the end of his shaken, sweating horror at MAD. **Constantine quietly asks whether his guess about the plate and pistons is correct, and Marcus confirms it.**
 - **What breaks Lucius:** learning that the colonists **actually have** a nuclear arsenal, not just facing the abstract terror of one under MAD. He **flees the room in a cold sweat**.
-- *Supersedes in [[01-59 The Terror Ladder]]:* the colonists *telling* the drive as step 7, and Lucius's "Do you have one?" as the sole arsenal reveal. Constantine's question now does the drive reveal work. (The arsenal answer and civil-engineering purpose remain; see below for that night.)
+- *Supersedes in [[01-72 The Terror Ladder]]:* the colonists *telling* the drive as step 7, and Lucius's "Do you have one?" as the sole arsenal reveal. Constantine's question now does the drive reveal work. (The arsenal answer and civil-engineering purpose remain; see below for that night.)
 
 ### Later that night (locked — 2026-09-16)
 1. Lucius composes himself and **comes back to Marcus asking for details**.
@@ -284,7 +284,7 @@ Source: [[Book I — Structure Draft]] §23.
 6. **Lucius laughs hysterically, almost brokenly**, at the idea of 10 Mt devices meant for **civil engineering**, excavating mountain ranges on a world expected to be lifeless.
 7. Then the next morning: same breakfast, same pump.
 
-*Supersedes:* [[01-59 The Terror Ladder]] and [[Jack Harlan]] ("Jack gives ground-effect numbers for the *small* end only; Lucius or Marcus scales up"). Jack now covers all three.
+*Supersedes:* [[01-72 The Terror Ladder]] and [[Jack Harlan]] ("Jack gives ground-effect numbers for the *small* end only; Lucius or Marcus scales up"). Jack now covers all three.
 
 ## Still open (do not invent)
 - Tutor names.

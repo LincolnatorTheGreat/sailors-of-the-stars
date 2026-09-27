@@ -1,6 +1,6 @@
-### Scene file — [[01-59 The Terror Ladder]]
+### Scene file — [[01-72 The Terror Ladder]]
 
-> [!NOTE] Scene notes for [[01-59 The Terror Ladder]]. Blocking and beats live here; the scene file is the manuscript. Extend, do not contradict, already-locked blocking in the scene file and [[Lucius Aurelian]] § Realization.
+> [!NOTE] Scene notes for [[01-72 The Terror Ladder]]. Blocking and beats live here; the scene file is the manuscript. Extend, do not contradict, already-locked blocking in the scene file and [[Lucius Aurelian]] § Realization.
 
 ### Scene blocking (2026-09-22 — Cycle 21 densify; extends existing locks)
 
@@ -8,7 +8,7 @@
 
 **Setting:** [[Lucius Aurelian]]'s estate; Marcus builds a virtual home cinema via AR glasses.
 
-**Cross-links:** [[Nuclear Lightbulb Engines]] · [[Fission Fragment Reactors]] · [[01-60 That Night — the Yields]] / [[That Night — the Yields - Notes]] (later-that-night teaching continues off this chapter boundary).
+**Cross-links:** [[Nuclear Lightbulb Engines]] · [[Fission Fragment Reactors]] · [[01-73 That Night — the Yields]] / [[That Night — the Yields - Notes]] (later-that-night teaching continues off this chapter boundary).
 
 #### New beat — before the virtual cinema sequence (locked Cycle 21 — 2026-09-22)
 
@@ -30,4 +30,4 @@ Lucius leaves the room trembling after grasping the arsenal. Constantine, who st
 
 #### Handoff
 
-Ch. 60 — [[01-60 That Night — the Yields]]: Lucius returns; Constantine teaches yields + NLB + FFRE; Jack ground effects; broken laugh.
+Ch. 73 — [[01-73 That Night — the Yields]]: Lucius returns; Constantine teaches yields + NLB + FFRE; Jack ground effects; broken laugh.

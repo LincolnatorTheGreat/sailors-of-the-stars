@@ -2,7 +2,7 @@
 type: note
 title: Endgame Locks
 created: 2026-09-12
-modified: 2026-09-25
+modified: 2026-09-26
 tags:
   - sailors-of-the-stars/Arc/Salting_Clock
   - sailors-of-the-stars/Book/Endgame
@@ -84,7 +84,7 @@ Phylactery / skull: [[Magic Systems]] §5.
 
 ## Book I Enoch foreshadow — pointer (LOCKED beat — CO-26; placement FLAG)
 
-Full locked bullets and suggested ch. 30 (renumbered from ch. 31 — CO-27; still a FLAG) / Jude / endgame-payoff flags live on [[The Press and the Tables - Notes#Book I Enoch foreshadow (LOCKED beat — CO-26; placement FLAG)|The Press and the Tables - Notes]]. Do **not** make it a live beat of ch. 30, and do **not** assign [[Marcus Hale]] as answerer, without Lincoln.
+Full locked bullets and suggested ch. 31 (renumbered from ch. 31 — CO-27; still a FLAG) / Jude / endgame-payoff flags live on [[The Press and the Tables - Notes#Book I Enoch foreshadow (LOCKED beat — CO-26; placement FLAG)|The Press and the Tables - Notes]]. Do **not** make it a live beat of ch. 31, and do **not** assign [[Marcus Hale]] as answerer, without Lincoln.
 
 ## Two Richters (locked — 2026-09-11)
 
@@ -254,7 +254,7 @@ The MRBM system is **[[Longinus]]**; its drone payload is **[[Dragonfly]]**. Ful
   - A number of Longinus missiles have **extremely high security** and are kept at **permanent operational status**, so almost everyone on the site crews knows.
   - The **pioneer crew** knows they have nuclear warheads and knows how [[Astrassil]]'s engine works (see CO-29 Part 6, item 2). They know it would not be hard to put a nuclear RV in the tip of this missile. The guess is obvious, but **officially they aren't supposed to know**.
 - **Locals who know:**
-  - **[[Constantine Aurelian|Constantine]] and [[Lucius Aurelian|Lucius]]**, from the Book I terror ladder ([[01-59 The Terror Ladder]]).
+  - **[[Constantine Aurelian|Constantine]] and [[Lucius Aurelian|Lucius]]**, from the Book I terror ladder ([[01-72 The Terror Ladder]]).
   - **[[Laelius Terentius|Laelius]]**, told by Constantine **when he is promoted to admiral**, because he needs the **ship lockdown procedures for a nearby nuclear detonation**. He is told **before** his harbor entrance in the [[Kitsune Empire]].
 - **The carrier** also carries a **small magazine of nuclear gravity bombs** its aircraft can drop ([[Laelius Terentius#The carrier (locked — 2026-09-20)|Laelius Terentius § The carrier]]).
   - Some **locals aboard** know there are secret, very special bombs that must be kept absolutely secret. They **don't know what a nuke is** or how destructive these are.

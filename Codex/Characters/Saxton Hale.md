@@ -109,7 +109,7 @@ caseSensitive: false
 - **Teaching split between the brothers:**
   - [[Marcus Hale]] loves teaching **young adults and adults** sophisticated topics.
   - Saxton loves teaching **children** to be **responsible gardeners of the world around them**.
-- **Crew role:** the **veterinarian and animal-husbandry** counterpart to [[Helen Reed]]'s botany and farming. In Book I, Helen's crop rotation and local doctoring ([[Book I Outline]] ch. 26) are the **plant** side of the same uplift; Saxton's animal husbandry is the livestock side (locked — 2026-09-16).
+- **Crew role:** the **veterinarian and animal-husbandry** counterpart to [[Helen Reed]]'s botany and farming. In Book I, Helen's crop rotation and local doctoring ([[Book I Outline]] ch. 27) are the **plant** side of the same uplift; Saxton's animal husbandry is the livestock side (locked — 2026-09-16).
 
 ## The brothers (locked — 2026-09-16)
 
@@ -136,11 +136,11 @@ Saxton is **the ornithologist [[Richter]] helped deploy the bird recorders**. Th
 
 ## First appearance — interrupts the theological session (locked — Cycle 17 / 2026-09-22)
 
-**Supersedes** outline ch. 35 / ~~2026-09-16 "first appearance = uninvited wyvern news only"~~ as the *first* on-page beat, and any reading that the first thing he does at the manor is only "uninvited wyvern news" with no other reason for choosing that hour.
+**Supersedes** outline ch. 37 / ~~2026-09-16 "first appearance = uninvited wyvern news only"~~ as the *first* on-page beat, and any reading that the first thing he does at the manor is only "uninvited wyvern news" with no other reason for choosing that hour.
 
-- **First on-page appearance:** he comes to **interrupt the theological session with Lucius, after the courtyard bolt** (ch. 27 Scene 2 — the later sitting after both have slept on the bolt, where Lucius is giving the rundown on local magic and Marcus is explaining the inevitable God).
+- **First on-page appearance:** he comes to **interrupt the theological session with Lucius, after the courtyard bolt** (ch. 28 Scene 2 — the later sitting after both have slept on the bolt, where Lucius is giving the rundown on local magic and Marcus is explaining the inevitable God).
 - **Unvoiced motive (full substance):** Saxton **heard about the bolt**, and **knew his little brother would be shaken by it**, so he comes over for a **surprise visit** with the **internal motivation of cheering up his brother and getting his mind off of existential theological crises**. **Saxton doesn't voice this.** He simply takes Marcus's mind off the matter by arriving and **being his obnoxiously distracting self**.
-- **The sitting does not finish that night.** Ch. 28 Two Catches is where Marcus finishes the argument. Do not fold Two Catches into this evening. *(chapter numbers updated — CO-27)*
+- **The sitting does not finish that night.** Ch. 29 Two Catches is where Marcus finishes the argument. Do not fold Two Catches into this evening. *(chapter numbers updated — CO-27)*
 - **Cover / costume of the interruption** (already locked material, now costume rather than the whole of it):
   - He shows up **uninvited**.
   - Shock that this **mountain of a man** is [[Marcus Hale]]'s brother — though **their faces make the resemblance obvious**.
@@ -148,7 +148,7 @@ Saxton is **the ornithologist [[Richter]] helped deploy the bird recorders**. Th
   - He **drops off a bunch of interesting botanical samples** for [[Helen Reed]].
   - Crushing bear hug and booming laugh for his brother.
   - He does **not** confess the pastoral motive.
-- **Later manor visit (ch. 35, retitled):** frying-pan sparring with [[Sasha Veld]], [[Bucephalus]] as a foal, riding lessons, TF2 comics gift — **not** dumped into this interruption. See [[Saxton's Later Visit - Notes]].
+- **Later manor visit (ch. 37, retitled):** frying-pan sparring with [[Sasha Veld]], [[Bucephalus]] as a foal, riding lessons, TF2 comics gift — **not** dumped into this interruption. See [[Saxton's Later Visit - Notes]].
 
 ## The albino wyvern — [[Cloudrunner]] (locked — 2026-09-16; name locked — 2026-09-16)
 
@@ -167,7 +167,7 @@ Causal middle beat of the **three-part Saxton–[[Cloudrunner]] bonding arc** (p
 4. Cloudrunner understands: **pack-leader, not food-leasher**.
 5. **Then** Saxton walks into the **already-locked trap ambush** (see § The killer's trap). Cloudrunner's later save is **motivated** by this recognition — not sudden goodwill.
 
-SceneNotes: [[Saxton's Trap - Notes]]. Outline ch. 49.
+SceneNotes: [[Saxton's Trap - Notes]]. Outline ch. 58.
 ### The killer's trap (locked — 2026-09-16)
 
 1. The replacement assassin ([[Naevius]] § The replacement) learns that **Marcus's brother is on his own in the wilderness most of the time**, and tries to **trap and kill him**.
@@ -179,7 +179,7 @@ SceneNotes: [[Saxton's Trap - Notes]]. Outline ch. 49.
 7. **Saxton gets himself out of the trap** and **nurses [[Cloudrunner]] back to health**.
 8. **Consequence:** Sasha's fury at Saxton's near-dismemberment is what makes her **start building cruise missiles**, the pulse-detonation-engine V-1 analogues, one of which becomes Jack's drone.
 
-The assassin survives, wounded, and dies later by the V-1 drone — **garden strike a couple of days before the march**, **300 miles** away; [[Sasha Veld]]'s **razor-wire-mesh warhead** (ironic punishment: cubes him at near-transonic; no nitrostarch in a populated garden). Same hour: Nursemaid extraction of the flipped spy's family via orphanage cover. See [[The Drone - Notes]] / [[Book I Outline]] ch. 62.
+The assassin survives, wounded, and dies later by the V-1 drone — **garden strike a couple of days before the march**, **300 miles** away; [[Sasha Veld]]'s **razor-wire-mesh warhead** (ironic punishment: cubes him at near-transonic; no nitrostarch in a populated garden). Same hour: Nursemaid extraction of the flipped spy's family via orphanage cover. See [[The Drone - Notes]] / [[Book I Outline]] ch. 76.
 
 **Open:** placement within the Movement Two seasons.
 
@@ -296,10 +296,10 @@ Causal middle beat of the **three-part Saxton–[[Cloudrunner]] bonding arc** (p
 4. Cloudrunner understands: **pack-leader, not food-leasher**.
 5. **Then** Saxton walks into the **already-locked trap ambush** (see § The killer's trap). Cloudrunner's later save is **motivated** by this recognition — not sudden goodwill.
 
-SceneNotes: [[Saxton's Trap - Notes]]. Outline ch. 49.
+SceneNotes: [[Saxton's Trap - Notes]]. Outline ch. 58.
 ### The killer's trap — mechanism (locked — 2026-09-18)
 
-For the already-locked, compressed [[01-49 Saxton's Trap]] scene: the killer catches Saxton using a **recovered, abandoned trap — one Sasha built for Saxton's own earlier (failed) attempt to catch Cloudrunner, left in the wilderness, which the killer finds and repurposes.** Saxton's comic failures literally leave the weapon used against him lying in the woods.
+For the already-locked, compressed [[01-58 Saxton's Trap]] scene: the killer catches Saxton using a **recovered, abandoned trap — one Sasha built for Saxton's own earlier (failed) attempt to catch Cloudrunner, left in the wilderness, which the killer finds and repurposes.** Saxton's comic failures literally leave the weapon used against him lying in the woods.
 
 ## The capers' trigger, the wyvern special forces, and rebreathers (locked — 2026-09-26; CO-34)
 

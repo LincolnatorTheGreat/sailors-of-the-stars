@@ -1,7 +1,7 @@
 ---
 type: scene
 title: Kurenai and the Wreck
-sequence: 73
+sequence: 87
 act: 3
 chapter: 3
 status: idea
@@ -18,7 +18,7 @@ characters:
 location: ""
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/Kurenai and the Wreck - Notes.md
 created: 2026-09-12
-modified: 2026-09-24
+modified: 2026-09-26
 sourceNote: "[[Tetsuyama Kurenai]]"
 wordcount: 143
 ---

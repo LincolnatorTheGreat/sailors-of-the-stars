@@ -5,7 +5,7 @@ title: The Imperial Nursemaids
 aliases:
   - Ladies of Our Martyr
 created: 2026-09-12
-modified: 2026-09-24
+modified: 2026-09-26
 tags:
   - sailors-of-the-stars/Book/I
   - sailors-of-the-stars/Book/II
@@ -144,5 +144,5 @@ Local Jews visit Nursemaid orphanages ostensibly to help the children; they **ac
 
 ### Chain-shirt man's family (locked — 2026-09-22; extraction hour Cycle 17 / 2026-09-22)
 
-The Imperial Nursemaids extract the household spy's family so Lucius can keep him as a flipped double agent. **Flip** lands Season 2 (ch. 38). **Extraction hour (Cycle 17):** after he gives the [[Naevius]] the juicy morsel (thunder-run day + path — sanctioned true leak) and asks, as a requested reward, that his family be allowed to go to the orphanage to **"help the children,"** the Nursemaids **secrete them away** from the orphanage **right as** the garden drone strike executes (ch. 62) — lost among the panicked noise. Do **not** invent which orphanage city. Same man later foils the killer at the chain-shirt evening (first proven loyalty after the flip). See [[Lucius Aurelian]] § Chain-shirt man — household spy flipped · [[The Drone - Notes]]. Man and family remain **unnamed**.
+The Imperial Nursemaids extract the household spy's family so Lucius can keep him as a flipped double agent. **Flip** lands Season 2 (ch. 42). **Extraction hour (Cycle 17):** after he gives the [[Naevius]] the juicy morsel (thunder-run day + path — sanctioned true leak) and asks, as a requested reward, that his family be allowed to go to the orphanage to **"help the children,"** the Nursemaids **secrete them away** from the orphanage **right as** the garden drone strike executes (ch. 76) — lost among the panicked noise. Do **not** invent which orphanage city. Same man later foils the killer at the chain-shirt evening (first proven loyalty after the flip). See [[Lucius Aurelian]] § Chain-shirt man — household spy flipped · [[The Drone - Notes]]. Man and family remain **unnamed**.
 

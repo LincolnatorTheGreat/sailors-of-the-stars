@@ -30,16 +30,16 @@ Speaks rarely and with the minimum of words possible. Emotes through action and 
 - Refueled by the VTOL (which is itself refueled by the spaceplane)
 - Used for approach to settlements when the red VTOL must stay hidden
 - Pintle can take a machine gun. Early Kyouka chase color, not the wreck set-piece.
-- **Powertrain (locked — 2026-09-26; CO-34 rev. 4):** turbine-powered, of the colonial **rotating detonation engine (RDE)** type — a turbine that uses an advanced RDE as the combustor, the kind **that powers most colonial high-tech non-nuclear engines**. *(derived — CO-34)* Taillights' powertrain was not previously specified; CO-34 locks it as turbine-powered, of the colonial RDE type. In the Book I turbine chapter, [[Sasha Veld|Sasha]] tells the smiths that a turbine like theirs, but of a different design, powers Taillights and [[Richter]], and shows them a 3D-printed model ([[Book I Outline#New chapter (pending renumbering) — Turbines|Book I Outline § Turbines]]; [[Engineering Vehicle Powertrain]]).
+- **Powertrain (locked — 2026-09-26; CO-34 rev. 4):** turbine-powered, of the colonial **rotating detonation engine (RDE)** type — a turbine that uses an advanced RDE as the combustor, the kind **that powers most colonial high-tech non-nuclear engines**. *(derived — CO-34)* Taillights' powertrain was not previously specified; CO-34 locks it as turbine-powered, of the colonial RDE type. In the Book I turbine chapter, [[Sasha Veld|Sasha]] tells the smiths that a turbine like theirs, but of a different design, powers Taillights and [[Richter]], and shows them a 3D-printed model ([[Book I Outline#New chapter 60 — Turbines|Book I Outline § Turbines]]; [[Engineering Vehicle Powertrain]]).
 
 ## Book I — the road ambush (locked — 2026-09-26; CO-34)
 
-New chapter [[Book I Outline#New chapter (pending renumbering) — The Road Ambush|The Road Ambush]] (CO-34 Part 9.1; pending renumbering). POV **OPEN**: Constantine or Taillights (CO-34 flags 15, 18).
+New chapter [[Book I Outline#New chapter 46 — The Road Ambush|The Road Ambush]] (CO-34 Part 9.1; ch. 46). POV **OPEN**: Constantine or Taillights (CO-34 flags 15, 18).
 
 - The killer's attack is disguised as **"bandits" on the road**.
 - It is foiled by **[[Taillights]] soundly outmanoeuvring and outrunning the bandits**.
 - *(derived — CO-34)* Taillights is the ATV-scale away-team truck AI: terse, and a successor to "the Stig". Its off-road agility against mounted men is the set piece. It carries a pintle mount for a machine gun, but the point here is that **driving** wins, not firepower.
-- *(derived — CO-34)* An early attempt. Suggested after ch. 40 The Relay Computer, and after the "killer unleashed" chapter if adopted. *(Accepted rev. 12, CO-34 Part 10: after ch. 40 The Relay Computer, before ch. 41 Helen's Optimism Cracks; pending renumbering.)*
+- *(derived — CO-34)* An early attempt. Suggested after ch. 45 The Relay Computer, and after the "killer unleashed" chapter if adopted. *(Accepted rev. 12, CO-34 Part 10: after ch. 45 The Relay Computer, before ch. 47 Helen's Optimism Cracks; now ch. 46, [[01-46 The Road Ambush]].)*
 
 ## Personality
 - Spiritual successor to The Stig; crew calls him Taillights or just "Tails"

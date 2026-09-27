@@ -109,7 +109,7 @@ Namelessness here is intentional (see [[Canon Locks and Open Names]]). Do not in
 - Saxton's tanuki girlfriend — [[Hayate]] (name locked — 2026-09-19; confirmed one character 2026-09-21; also joins Suzu's pranks when visiting with Nao)
 - Shipping-mage academy (Oriens) — [[Hortensia]]
 - Fortress architect (Severiana) — [[Vipsania]]
-- Ch. 63 mercenary legionary POV — [[Gnaeus Petronius]] (locked — 2026-09-22; **name not spoken in Book I**)
+- Ch. 77 mercenary legionary POV — [[Gnaeus Petronius]] (locked — 2026-09-22; **name not spoken in Book I**)
 - Severiana strategic planner — [[Quintus Sertorius]] (locked — 2026-09-22)
 - Severiana field commander — [[Decimus Sertorius]] (locked — 2026-09-22)
 - Legalist prosecutor (Scaevolana) — [[Sulpicia]]

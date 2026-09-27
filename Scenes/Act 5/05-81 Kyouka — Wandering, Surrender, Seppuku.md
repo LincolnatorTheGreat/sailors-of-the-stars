@@ -1,7 +1,7 @@
 ---
 type: scene
 title: Kyouka — Wandering, Surrender, Seppuku
-sequence: 81
+sequence: 95
 act: 5
 chapter: 5
 status: idea
@@ -14,7 +14,7 @@ characters:
 location: ""
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/Kyouka — Wandering, Surrender, Seppuku - Notes.md
 created: 2026-09-24
-modified: 2026-09-24
+modified: 2026-09-26
 sourceNote: "[[Kyouka]]"
 wordcount: 345
 ---

@@ -1,7 +1,7 @@
 ---
 type: scene
 title: Elves and the Long Hunt
-sequence: 78
+sequence: 92
 act: 4
 chapter: 4
 status: idea
@@ -13,7 +13,7 @@ characters:
 location: ""
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/Elves and the Long Hunt - Notes.md
 created: 2026-09-12
-modified: 2026-09-24
+modified: 2026-09-26
 sourceNote: "[[Kyouka]]"
 wordcount: 434
 ---

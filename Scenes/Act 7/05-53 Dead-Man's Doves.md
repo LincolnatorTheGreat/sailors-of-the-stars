@@ -1,7 +1,7 @@
 ---
 type: scene
 title: Dead-Man's Doves
-sequence: 97
+sequence: 111
 act: 7
 chapter: 7
 status: idea
@@ -12,7 +12,7 @@ characters:
 location: ""
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/Dead-Man's Doves - Notes.md
 created: 2026-09-12
-modified: 2026-09-24
+modified: 2026-09-26
 sourceNote: "[[Richter]]"
 wordcount: 93
 ---

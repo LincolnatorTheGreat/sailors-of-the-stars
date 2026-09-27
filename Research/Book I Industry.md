@@ -16,19 +16,19 @@ tags:
 
 # Book I Industry
 
-The Book I forge line and its products: crucible steel, flywheel crank press-forges with progressive dies, fastener bolts and thread rolling, steel-shafted crossbow bolts and compound crossbows, and the ch. 54 farm machinery. Built by [[Sasha Veld]] and the local smiths on [[Lucius Aurelian]]'s lands. The POV smith stays **unnamed** — the same local smith throughout the smithing chapters.
+The Book I forge line and its products: crucible steel, flywheel crank press-forges with progressive dies, fastener bolts and thread rolling, steel-shafted crossbow bolts and compound crossbows, and the ch. 65 farm machinery. Built by [[Sasha Veld]] and the local smiths on [[Lucius Aurelian]]'s lands. The POV smith stays **unnamed** — the same local smith throughout the smithing chapters.
 
 > [!NOTE] Created 2026-09-26 from CO-31 (rev. 5) Parts 1–5, in Lincoln's wording and structure. "rev. N" markers refer to CO-31's own revisions. Real-world precedents named below (Huntsman, Siemens, Solingen, Thiers, Elihu Thomson, Whitworth, McCormick, Hussey, the EK Archery Adder, Jörg Sprave, etc.) are precedents, not in-world names.
 >
 > **Engineering depth (locked — 2026-09-26; CO-31 rev. 5):** the only depth limit is on **detailed missile guidance circuitry**. Everything on this page may be recorded in **full engineering detail**, including dimensions, draw weights, mechanisms and heat treatment. *(Supersedes the CO-29/CO-30 standing-rule wording "no build instructions, dimensions, draw weights or heat-treat schedules; for weapons, record concepts only" — superseded — CO-31.)*
 >
-> **Chapter numbers.** CO-31 cites the furnace chapter as "ch. 33" and the local noble's pierced armour as "ch. 32". Those are the numbers from before the CO-27 renumbering. In the current [[Book I Outline]], **"Furnaces" is ch. 32** ([[01-32 Furnaces]]) and **the local noble is ch. 31** ([[01-31 The Local Noble]]); ch. 33 is now [[01-33 Metrology Before Machines]]. CO-31's own smith list "ch. 33, 34, 45, 53, 54 and 61" corresponds to vault ch. 32, 33, 45, 53, 54 and 61 (vault ch. 34 is [[01-34 Laelius Arrives]], Constantine's POV). Lincoln's wording is copied as written below, with the vault chapter added in square brackets. Ch. 37, 45, 47, 49, 54 and 61–63 match the vault as written.
+> **Chapter numbers.** CO-31 cites the furnace chapter as "ch. 33" and the local noble's pierced armour as "ch. 32". Those are the numbers from before the CO-27 renumbering. In the current [[Book I Outline]], **"Furnaces" is ch. 33** ([[01-33 Furnaces]]) and **the local noble is ch. 32** ([[01-32 The Local Noble]]); ch. 35 is now [[01-35 Metrology Before Machines]]. CO-31's own smith list "ch. 33, 34, 45, 53, 54 and 61" corresponds to vault ch. 33, 35, 52, 63, 65 and 74 (vault ch. 36 is [[01-36 Laelius Arrives]], Constantine's POV). Lincoln's wording is copied as written below, with the vault chapter added in square brackets. Ch. 41, 52, 56, 58, 65 and 74–77 match the vault as written.
 
 ---
 
 ## Part 1 — Crucible steel (locked — 2026-09-26; CO-31)
 
-- **Placement: ch. 33, "Furnaces"** *[vault ch. 32, [[01-32 Furnaces]]]* (locked rev. 1), alongside the blast and puddling furnaces.
+- **Placement: ch. 33, "Furnaces"** *[now ch. 33, [[01-33 Furnaces]]]* (locked rev. 1), alongside the blast and puddling furnaces.
 - **Blade steel is crucible steel.** Puddled steel is **remelted in crucibles** in a **gas-fired furnace** with **Siemens regenerative heat recovery**. Exhaust heat is stored in brick chambers, and the flow is switched periodically so incoming air (and gas) is preheated by the stored heat.
 - *(derived — CO-31)* Why: puddled steel varies in carbon and carries slag. Remelting evens the carbon, lets the slag float off, and gives consistent blade steel.
 - *(derived — CO-31)* Fuel is **producer gas** from a gas producer. Producer gas burns too cool for steel melting without regenerative preheat, so the regenerator is what makes the furnace work at all.
@@ -37,23 +37,23 @@ The Book I forge line and its products: crucible steel, flywheel crank press-for
   - The Siemens regenerative gas furnace (1850s–60s), which was applied to crucible melting.
 - *(derived — CO-31)* Crucibles are fireclay pots of a few tens of kilograms each, poured into ingot moulds. The ingots become billets for the forge line.
 - **Open-hearth mild steel (locked rev. 1).** **Mild steel** is produced in **open-hearth furnaces** at **truly industrial scale in [[Book II]]**.
-  - *(derived — CO-31)* It uses the same Siemens regenerative principle as the ch. 33 *[vault ch. 32]* crucible furnace: a shallow hearth in place of pots (Siemens–Martin process).
+  - *(derived — CO-31)* It uses the same Siemens regenerative principle as the ch. 33 *[now ch. 33]* crucible furnace: a shallow hearth in place of pots (Siemens–Martin process).
   - **Forward (locked — 2026-09-26; CO-32):** open hearth comes **first** in the Book II steel timeline; **electric reduction** from the SEMTECH leaching solution takes over bulk iron once electrical generation scales. See [[SEMTECH#Part 2 — The Book II steel timeline (locked — 2026-09-26; CO-32)|SEMTECH § Part 2 — The Book II steel timeline]].
 
-*Vault context:* this is **scale, not revelation**. The house smith has already seen wood-gas make a working forge in Season 1 ([[Sasha Veld]]'s own workshop gas forge, ~~late ch. 25 — [[Maps as Rent - Notes]]~~ *superseded — CO-33*: ch. 25.5 — [[01-25.5 The Workshop]], [[The Workshop - Notes]]); the crucible furnace is the industrial gas furnace, not a second first-light. See [[Furnaces - Notes]].
+*Vault context:* this is **scale, not revelation**. The house smith has already seen wood-gas make a working forge in Season 1 ([[Sasha Veld]]'s own workshop gas forge, ~~late ch. 25 — [[Maps as Rent - Notes]]~~ *superseded — CO-33*: ch. 26 — [[01-26 The Workshop]], [[The Workshop - Notes]]); the crucible furnace is the industrial gas furnace, not a second first-light. See [[Furnaces - Notes]].
 
-## Part 2 — The forge line, ch. 45 (locked — 2026-09-26; CO-31)
+## Part 2 — The forge line, ch. 52 (locked — 2026-09-26; CO-31)
 
-- **Placement: ch. 45**, "The mail machine and the blueprint machine", alongside the mail machine ([[01-45 The Mail Machine]]).
-  - *(derived — CO-31)* This is forced by the locked Saber beat: Sasha's saber is **sold alongside the cheap galvanised mail**, and the chain-shirt man uses one in **ch. 47**. So sabers must be in mass production by ch. 47.
+- **Placement: ch. 52**, "The mail machine and the blueprint machine", alongside the mail machine ([[01-52 The Mail Machine]]).
+  - *(derived — CO-31)* This is forced by the locked Saber beat: Sasha's saber is **sold alongside the cheap galvanised mail**, and the chain-shirt man uses one in **ch. 56**. So sabers must be in mass production by ch. 56.
 - **Machine: flywheel-driven crank forging presses** (press-forges), not hammers.
   - *(derived — CO-31)* They run from the locked waterwheel/dynamo base. The flywheel stores the waterwheel's steady torque and delivers it in one squeeze per stroke.
-    - *(CO-33: the waterwheel dynamo stays, but it is **no longer the first power source** — [[Sasha Veld]]'s small solar concentrator at [[Lucius Aurelian]]'s mansion came first, ch. 25.5 [[01-25.5 The Workshop]]; see [[Orbital Mirrors and Solar Power#Part 0 — The first power, Sasha's concentrator at the mansion (locked — 2026-09-26; CO-33 rev. 1)|Orbital Mirrors and Solar Power § Part 0]].)*
-  - *(derived — CO-31)* Frames are cast iron from the ch. 33 *[vault ch. 32]* blast furnace.
+    - *(CO-33: the waterwheel dynamo stays, but it is **no longer the first power source** — [[Sasha Veld]]'s small solar concentrator at [[Lucius Aurelian]]'s mansion came first, ch. 26 [[01-26 The Workshop]]; see [[Orbital Mirrors and Solar Power#Part 0 — The first power, Sasha's concentrator at the mansion (locked — 2026-09-26; CO-33 rev. 1)|Orbital Mirrors and Solar Power § Part 0]].)*
+  - *(derived — CO-31)* Frames are cast iron from the ch. 33 *[now ch. 33]* blast furnace.
 - **Progressive dies.** One die block carries several impressions in sequence. The hot part steps along one impression per stroke, from raw billet to finished shape.
   - *(derived — CO-31)* Transfer is by hand with tongs at first. A **cam-driven transfer** off the press crankshaft is a later candidate, in the same automaton spirit as the mail machine.
   - *(derived — CO-31)* This follows the metrology rule, "scarce colonial machine-time makes measurement tools; local hands make the parts". The **dies** are cut with colonial machine time. The **locals run the presses**.
-- *(derived — CO-31)* Ancestry: the power hammer the locked ch. 33 *[vault ch. 32]* puddling needs (to hammer slag out of the puddle ball) is the press line's ancestor. That gives the smith a visible progression from ch. 33 *[vault ch. 32]* to ch. 45.
+- *(derived — CO-31)* Ancestry: the power hammer the locked ch. 33 *[now ch. 33]* puddling needs (to hammer slag out of the puddle ball) is the press line's ancestor. That gives the smith a visible progression from ch. 33 *[now ch. 33]* to ch. 52.
 - **Swords.**
   - *(derived — CO-31)* Sequence: billet → **roll-forged** taper → progressive die finish → trim flash → harden and temper → grind.
   - *(derived — CO-31)* The real bottleneck is **grinding**, done on water-powered wheels (precedent: the Solingen and Thiers grinding mills). Forging close to final shape reduces grinding.
@@ -95,26 +95,26 @@ The Book I forge line and its products: crucible steel, flywheel crank press-for
 - **Models (locked rev. 2).** There are **several models**. One is **lever-action**, with a reloading design similar to the **EK Archery Adder** or a **siege crossbow**. A **Jörg Sprave-style magazine feed** for bolts is possible.
   - *(derived — CO-31)* Trade-off: arm-powered lever cocking caps the draw weight, so the lever and magazine models trade power for rate of fire. The heaviest armour-piercing models are spanned mechanically (crank or pulley).
 - **Staging (locked rev. 4).**
-  1. **Prototype, ch. 37 (The legion forms; Constantine's POV)** — [[01-37 The Legion Forms]].
+  1. **Prototype, ch. 41 (The legion forms; Constantine's POV)** — [[01-41 The Legion Forms]].
      - [[Sasha Veld|Sasha]] brings a **hand-built** compound crossbow, made with scarce colonial machine time.
      - Constantine puts a steel-shafted bolt through a plate of the legion's own CAD armour.
-     - *(derived — CO-31)* This rhymes with ch. 32 *[vault ch. 31, [[01-31 The Local Noble]]]* (the local noble's pierced armour).
-  2. **Mass production and public sale, ch. 45 (the smith's POV).**
+     - *(derived — CO-31)* This rhymes with ch. 32 *[now ch. 32, [[01-32 The Local Noble]]]* (the local noble's pierced armour).
+  2. **Mass production and public sale, ch. 52 (the smith's POV).**
      - Crossbows and ordinary bolts join the civilian catalogue with the galvanised mail and the saber.
      - The steel-shafted bolts go into **legion crates only**.
-  3. **Not used in the mercy battles.** The defensive battles before the thunder run stay blunt-force ([[01-57 The Proud Houses — the Mercy Battle]]).
+  3. **Not used in the mercy battles.** The defensive battles before the thunder run stay blunt-force ([[01-69 The Proud Houses — the Mercy Battle]]).
      - *(derived — CO-31)* A steel bolt through plate kills. Holding the crossbows back is part of the mercy.
-  4. **Combat debut: the thunder run (ch. 61–63).** Fired from the [[Land Trains|land-train]] wagons under the "anyone who fights them gets blasted" doctrine.
-  5. **At the capital** they are a **supporting** weapon. The main battle belongs to the flamethrowers, rocket launchers and Crabs, used at full strength against the [[Severiana|Severianan]] mercenary legions (this is not a mercy battle) — [[01-63 The Siege]].
+  4. **Combat debut: the thunder run (ch. 74–77).** Fired from the [[Land Trains|land-train]] wagons under the "anyone who fights them gets blasted" doctrine.
+  5. **At the capital** they are a **supporting** weapon. The main battle belongs to the flamethrowers, rocket launchers and Crabs, used at full strength against the [[Severiana|Severianan]] mercenary legions (this is not a mercy battle) — [[01-77 The Siege]].
      - **Optional beat:** mercenaries with proxy-bought public crossbows shoot hand-forged solid-iron bolts that **dent legion plate without penetrating**.
-- *(derived — CO-31)* Drafting check: crossbows are on public sale from ch. 45, before [[Saxton Hale|Saxton]]'s trap in ch. 49 ([[01-49 Saxton's Trap]]). Saxton carries colonial weapons anyway, but make sure the trap scene doesn't raise the question "why no crossbow?".
+- *(derived — CO-31)* Drafting check: crossbows are on public sale from ch. 45, before [[Saxton Hale|Saxton]]'s trap in ch. 58 ([[01-58 Saxton's Trap]]). Saxton carries colonial weapons anyway, but make sure the trap scene doesn't raise the question "why no crossbow?".
 
-## Part 5 — Farm machinery, ch. 54 (locked — 2026-09-26; CO-31)
+## Part 5 — Farm machinery, ch. 65 (locked — 2026-09-26; CO-31)
 
-These machines are the "mechanical farming equipment" in the already-locked ch. 54 beat ([[01-54 Interlude — Ploughshares]]).
+These machines are the "mechanical farming equipment" in the already-locked ch. 65 beat ([[01-65 Interlude — Ploughshares]]).
 
 1. **Reaper**, animal-drawn. Lincoln called it the "Carolina reaper"; the historical machine is McCormick's **Virginia Reaper** (1831), and Hussey's reaper was its rival.
-   - *(derived — CO-31)* A reciprocating sickle bar with steel knife sections, a reel, and drive from the ground wheel. The knife sections are hardened blanks from the ch. 45 forge line.
+   - *(derived — CO-31)* A reciprocating sickle bar with steel knife sections, a reel, and drive from the ground wheel. The knife sections are hardened blanks from the ch. 52 forge line.
    - *(derived — CO-31)* **One reaper for horses and oxen.**
      - The knife and reel are **driven off the ground wheel**, so knife strokes per foot travelled are fixed by the gearing. They do not change with the animal's walking speed.
      - The knife shears stalks against stationary ledger plates, like scissors. That works at low speed, unlike a scythe, which relies on impact speed.
@@ -148,8 +148,8 @@ These machines are the "mechanical farming equipment" in the already-locked ch. 
 
 ## Where the change lands (CO-31)
 
-- [[Book I]] § 4a Industry on the ground (Bulk steel: crucible steel), § The mail machine (forge line, fasteners, crossbows), § Houses that send legions anyway / the mercy battle (crossbows held back), § Siege of the capital (supporting weapon), § 4 Helen as local doctor / farming (ch. 54 machines).
-- [[Book I Outline]] ch. 32 (CO "ch. 33", Furnaces), 37, 45, 47, 49, 54, 57, 61, 63.
+- [[Book I]] § 4a Industry on the ground (Bulk steel: crucible steel), § The mail machine (forge line, fasteners, crossbows), § Houses that send legions anyway / the mercy battle (crossbows held back), § Siege of the capital (supporting weapon), § 4 Helen as local doctor / farming (ch. 65 machines).
+- [[Book I Outline]] ch. 33 (CO "ch. 33", Furnaces), 37, 45, 47, 49, 54, 57, 61, 63.
 - [[Book II]] — open-hearth mild steel at industrial scale; rolled threads as the bulk fastener process.
 - SceneNotes: [[Furnaces - Notes]] · [[The Mail Machine - Notes]] · [[Interlude — Ploughshares - Notes]] · [[The Legion Forms - Notes]] · [[The Chain Shirt - Notes]] · [[Saxton's Trap - Notes]] · [[The Proud Houses — the Mercy Battle - Notes]] · [[Tooling for the Offensive - Notes]] · [[The Siege - Notes]].
 - [[Sasha Veld]] § Saber (under § Mail machine).
@@ -162,7 +162,7 @@ These machines are the "mechanical farming equipment" in the already-locked ch. 
 
 Agent takes **no action** on any of these. Quoted verbatim from CO-31 Part 6:
 
-1. *(Resolved in rev. 1: the gas furnace goes in ch. 33.)*
+1. *(Resolved in rev. 1: the gas furnace goes in ch. 35.)*
 2. *(Resolved in rev. 1: only mild steel gets rolled threads; industrial-scale open-hearth mild steel comes in Book II.)* Remaining sub-question: is there **any** Book I mild steel (a pilot open hearth, or low-carbon crucible melts) for the thread rollers to work on, or do the rollers wait for Book II?
 3. *(Resolved in revs. 2–4: users, sale policy and staging. See Part 4.)*
 4. *(Largely resolved in rev. 2: the ground-driven reaper works with both animals. See Part 5.)* Confirm one design for both, with the interchangeable pinion as an option.

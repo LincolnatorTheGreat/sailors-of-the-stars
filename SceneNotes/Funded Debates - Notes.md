@@ -53,8 +53,8 @@ The tutor's claims, and the passages that kill each one (largest first). Constan
 
 **Meta-refutation of the mathematician's objection** ("the theory resembles work by Christians, so it must be wrong"): Scripture cannot answer an ad hominem — what kills it is the **credibility collapse**: every specific thing the tutor said the book says, the book does not say. The proof stands because the objection to it was a slander wearing a citation.
 
-### Thread — the Amalekite niggle (seeded here; payoff ch. 63)
+### Thread — the Amalekite niggle (seeded here; payoff ch. 77)
 
 - **Seeds in this chapter:** the 1 Sam 15 passage is the one refutation that refuses to close — a God who commands the death of infants. It **niggles at Constantine for the whole book**, unresolved and un-parkable.
-- **Payoff (locked — ch. 63, [[01-63 The Siege]]):** Jack's "shoot the baby" lesson — more moral to shoot the babies and kill the monstrous people using them as body armor than to let those monsters learn the tactic of babies-as-body-armor **works** (because if it works, *they will keep doing it*). The moral crime is on the users, not the shooter. Take the hostage shot when it can save them — but never let it make you hesitate against a mortal enemy. This clarifies the Amalekite passage: **Constantine knows it is right, and hates it, as he should.** (See also [[Constantine Aurelian#Book I war — mercy battle kit and Jack's lesson]].)
-- **Contract:** do not resolve or reuse the niggle anywhere between ch. 5 and ch. 63.
+- **Payoff (locked — ch. 77, [[01-77 The Siege]]):** Jack's "shoot the baby" lesson — more moral to shoot the babies and kill the monstrous people using them as body armor than to let those monsters learn the tactic of babies-as-body-armor **works** (because if it works, *they will keep doing it*). The moral crime is on the users, not the shooter. Take the hostage shot when it can save them — but never let it make you hesitate against a mortal enemy. This clarifies the Amalekite passage: **Constantine knows it is right, and hates it, as he should.** (See also [[Constantine Aurelian#Book I war — mercy battle kit and Jack's lesson]].)
+- **Contract:** do not resolve or reuse the niggle anywhere between ch. 5 and ch. 77.

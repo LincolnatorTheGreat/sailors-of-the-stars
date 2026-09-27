@@ -70,7 +70,7 @@ internalMotivation: To be accepted and loved by her mother
 
 ## Book I coda (locked — 2026-09-11)
 
-Moved to scene → [[01-68 Faustina's Mask Off]]
+Moved to scene → [[01-82 Faustina's Mask Off]]
 
 ## What she is
 Tamamo's **first child**, not [[Inari Haruka]]. Campaign child of Tamamo's first love: a noble, loyal [[Tetsuyama]] oni general (clan ancestor of [[Tetsuyama Kurenai]]; personal name **open**). Already married. His only moral weakness was beautiful women. Tamamo did not count that a flaw. His wife did.

@@ -1,7 +1,7 @@
 ---
 type: scene
 title: Kyouka's Fake Death
-sequence: 80
+sequence: 94
 act: 4
 chapter: 4
 status: idea
@@ -13,7 +13,7 @@ characters:
 location: ""
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/Kyouka's Fake Death - Notes.md
 created: 2026-09-12
-modified: 2026-09-24
+modified: 2026-09-26
 sourceNote: "[[Kyouka]]"
 wordcount: 439
 ---

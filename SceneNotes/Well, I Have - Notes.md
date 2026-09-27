@@ -22,7 +22,7 @@
 
 **4. The excuse (on-page, first use, half-meant, aimed at himself).** *Not converting like the ancestor; private philosophy only.*
 
-**5. "Well, I have."** The reveal — the weight leaves his clothes — and the quotes, by book and verse: `John 18:36` (My kingdom is not of this world), `John 18:20` (I have spoken openly to the world; in secret I have said nothing), `Luke 22:36` (sell your cloak and buy a sword) — the slander-reversals and the killer. **`1 Samuel 15` is held back** — his private niggle (ch. 05 thread; payoff ch. 63); not part of the winning sequence. **Pride — the Want in bloom:** the proof is unassailable; they have to recognize him now. Let the reader sit in his satisfaction.
+**5. "Well, I have."** The reveal — the weight leaves his clothes — and the quotes, by book and verse: `John 18:36` (My kingdom is not of this world), `John 18:20` (I have spoken openly to the world; in secret I have said nothing), `Luke 22:36` (sell your cloak and buy a sword) — the slander-reversals and the killer. **`1 Samuel 15` is held back** — his private niggle (ch. 05 thread; payoff ch. 77); not part of the winning sequence. **Pride — the Want in bloom:** the proof is unassailable; they have to recognize him now. Let the reader sit in his satisfaction.
 
 **6. He looks up. Primal terror.** The tutor's face — not a beaten opponent, a man whose world cracked: the political implication of the heir holding a Bible, and the tutor's own theological presuppositions shattered (Book I Contact). The settlement takes its first real blow.
 
@@ -37,6 +37,6 @@
 ### Structure notes
 
 - **Boundary (revised — Cycle 25; supersedes 2026-09-17 opposite-POV bookend):** ch. 08 owns the lesson interior (deposition → quote → bolt), the door-interior (minimal), and the walk as **brave-rehash receipt**. Ch. 07 owns corridor emergence, the "foolishly brave" *spoken* exchange, and the walk with the wrist habit — both chapters [[Constantine Aurelian]] POV (Cycle 25 POV switch on ch. 07). In ch. 08 "foolishly brave" replays only as Constantine's receipt — the first brave — never re-spoken.
-- **Quote set (locked — 2026-09-17):** live quotes = `John 18:36`, `John 18:20`, `Luke 22:36`. `1 Samuel 15` reserved as the niggle (payoff ch. 63). Draft wording: YLT.
+- **Quote set (locked — 2026-09-17):** live quotes = `John 18:36`, `John 18:20`, `Luke 22:36`. `1 Samuel 15` reserved as the niggle (payoff ch. 77). Draft wording: YLT.
 - **Toga-weight texture (locked — 2026-09-17):** the book tucked in his toga nerves him at every shift through the deposition; relief/void when it leaves at the reveal.
 - **The report:** the tutor's report to the spymaster stays implied — shown later in the spymaster's thread, not on-page here.

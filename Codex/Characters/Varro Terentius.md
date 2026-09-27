@@ -5,7 +5,7 @@ aliases:
   - Varro
 group: Local
 created: 2026-09-24
-modified: 2026-09-24
+modified: 2026-09-26
 tags:
   - sailors-of-the-stars/Book/I
   - sailors-of-the-stars/Canon/Locked
@@ -24,11 +24,11 @@ Content on this page is **only what is locked**. Do not invent further.
 - **His huntsman finds the forest bodies; his guards recover a body and the pierced armour.** (The huntsman is still unnamed — **OPEN**, see [[Appendix A]].)
 - **He brings the armour to Lucius, meets the [[Away Team|away team]], and becomes the first political ally outside Lucius.** See [[Lucius Aurelian#First ally — the local noble (locked — 2026-09-16)|Lucius Aurelian § First ally]] · [[Book I]] §4.
 
-## Ch. 31 reveal and the letter (locked — 2026-09-24; CO-27)
+## Ch. 32 reveal and the letter (locked — 2026-09-24; CO-27)
 
-When [[Constantine Aurelian|Constantine]] meets Varro, Varro reveals that **Laelius has wanted to meet him again ever since, and never hated him**. The boy **begged his father for years** to be allowed to go play with Constantine. **At this point Varro sends Laelius a letter.** That letter is what makes Laelius **go AWOL** from the navy and arrive **some time later** (ch. 34, [[01-34 Laelius Arrives]]).
+When [[Constantine Aurelian|Constantine]] meets Varro, Varro reveals that **Laelius has wanted to meet him again ever since, and never hated him**. The boy **begged his father for years** to be allowed to go play with Constantine. **At this point Varro sends Laelius a letter.** That letter is what makes Laelius **go AWOL** from the navy and arrive **some time later** (ch. 36, [[01-36 Laelius Arrives]]).
 
-Chapter: [[01-31 The Local Noble]] · [[The Local Noble - Notes]] · [[Book I Outline]] ch. 31.
+Chapter: [[01-32 The Local Noble]] · [[The Local Noble - Notes]] · [[Book I Outline]] ch. 32.
 
 ## Open
 

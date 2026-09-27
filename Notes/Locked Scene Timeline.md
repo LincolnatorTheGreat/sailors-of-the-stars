@@ -16,34 +16,28 @@ modified: 2026-09-26
 
 This page is a **working timeline for editing scene pages**, not canon. The live Storyline timeline is the corkboard / sequence view. When renumbering, edit both this summary AND the source `sequence:` frontmatter so they stay in sync.
 
-> [!WARNING] **CO-34 (2026-09-26): new Book I chapters — pending renumbering (NOT applied; phase 2).** No scene files exist yet and no numbers are assigned (the whole-number rule, locked rev. 8, supersedes decimals). Positions are by title; the authoritative list, with full beats, is on [[Book I Outline]] § New chapters, and the pending final order is [[Book I Outline#CO-34 Part 10 — pending renumbering plan (NOT applied)|Book I Outline § CO-34 Part 10]] (conflicts with the CO-27 order are listed there).
-> - [[Book I Outline#New chapter (pending renumbering) — The Runaround|The Runaround]] — after [[01-32 Furnaces]] (Lincoln's old ch. 33), before [[01-33 Metrology Before Machines]] (old ch. 34); Part 10 row 34. CO-27's ch. 34 [[01-34 Laelius Arrives]] is not in CO-34's table (see the WARNING on the Outline).
-> - [[Book I Outline#New chapter (pending renumbering) — The Household Spy|The Household Spy]] — after [[01-36.5 Electrochemistry]], before [[01-37 The Legion Forms]]; Part 10 row 39.
-> - [[Book I Outline#New chapter (pending renumbering) — The Killer Unleashed|The Killer Unleashed]] — after [[01-39 Interlude — Cloudrunner's Escape]], before [[01-40 The Relay Computer]]; Part 10 row 43.
-> - [[Book I Outline#New chapter (pending renumbering) — The Road Ambush|The Road Ambush]] — after [[01-40 The Relay Computer]], before [[01-41 Helen's Optimism Cracks]]; Part 10 row 45.
-> - [[Book I Outline#New chapter (pending renumbering) — The Ladies' Intelligence|The Ladies' Intelligence]] — after [[01-43 Photography, Microdot, fab]], before [[01-44 The Bible Drop]]; Part 10 row 49 (placement set by Claude; flag 19).
-> - [[Book I Outline#New chapter (pending renumbering) — Controlled Lightning|Controlled Lightning]] — right after [[01-45 The Mail Machine]]; the arc plant and carbide furnace move here; Part 10 row 52.
-> - [[Book I Outline#New chapter (pending renumbering) — The Street Attack|The Street Attack]] — after Controlled Lightning, before [[01-46 Interlude — Cloudrunner's Second Capture]]; Part 10 row 53.
-> - [[Book I Outline#New chapter (pending renumbering) — Turbines|Turbines]] — right after [[01-50 Sasha's Fury]], before [[01-51 Court — The Pamphlet Reveal]]; Part 10 row 59.
-> - [[Book I Outline#New chapter (pending renumbering) — Faustina and the Coastal Houses|Faustina and the Coastal Houses]] — right after [[01-53 The Jericho Demonstration]], before [[01-54 Interlude — Ploughshares]]; Part 10 row 63.
-> - [[Book I Outline#New chapter (pending renumbering) — The Treasury Drained|The Treasury Drained]] — after [[01-54 Interlude — Ploughshares]], before [[01-55 The Ram's Horn Prototype]]; Part 10 row 65.
-> - [[Book I Outline#New chapter (pending renumbering) — The Crossbow Bolt|The Crossbow Bolt]] — after [[01-57 The Proud Houses — the Mercy Battle]], before [[01-58 Constantine's Conversion]]; Part 10 row 69.
-> - [[Book I Outline#New chapter (pending renumbering) — The Poisoning|The Poisoning]] — after [[01-61 Tooling for the Offensive]], before [[01-62 The Drone]] (moved from ch. 42); Part 10 row 74.
-> - **Reused slots:** 01-52 (old "Slide Rules") now carries **Competing for the Houses** (CO-34 Part 7; not yet retitled); 01-42 is now **Attempts During the Talks** in content (the poisoning moved out; not yet retitled).
+> [!IMPORTANT] **CO-34 Part 10 renumbering — applied 2026-09-26** (locked — 2026-09-26; CO-34, Lincoln's ruling on the Part 10 clashes)
+> Book I (Act 1) now has **82 chapters**. Every Act 1 file is `01-NN Title.md`, with `sequence` = `chapter` = NN (1–82).
+> - Rulings: the CO-27 order is kept for ch. 17–22; Laelius Arrives stays at ch. 36; the `sequence` of every Acts 2–7 scene shifted **+14** (now 83–115; was 69–101). Acts 2–7 filenames, titles and `chapter` fields are unchanged.
+> - The 12 new chapters have scene files: 34, 40, 44, 46, 50, 53, 54, 60, 64, 66, 70, 75.
+> - 01-42 → **ch. 48 Attempts During the Talks**; 01-52 → **ch. 62 Competing for the Houses** (both retitled).
+> - The CO-33 decimal files became ch. 26 and ch. 39.
+> - Full table and rulings: [[Book I Outline#CO-34 Part 10 — renumbering plan (applied — 2026-09-26)|Book I Outline § CO-34 Part 10]].
+> - Not numbered or deleted: the archived `01-17 Taillights — Ruth's Pulse` (still `sequence: 17` in `Archive/`; StoryLine reads only `Scenes/`).
 
-> [!NOTE] **CO-33 (2026-09-26): two new Book I chapters** (locked — 2026-09-26; CO-33 rev. 4). Decimal sequences per [[Adding a Scene]]; nothing renumbered.
-> - **[[01-25.5 The Workshop]]** — `sequence: 25.5`, outline **ch. 25.5** (CO-33's "ch. 26.5"; placed by title): after [[01-25 Maps as Rent]], before [[01-26 Helen, the Local Doctor]]. Gas forge first light (moved from ch. 25), the solar concentrator, hot showers, iron-salt batteries. POV OPEN. Notes: [[The Workshop - Notes]].
-> - **[[01-36.5 Electrochemistry]]** — `sequence: 36.5`, outline **ch. 36.5**: after [[01-36 Circuits, Telegraph, Heliograph]], before [[01-37 The Legion Forms]]. SEMTECH's own chapter; practical chemistry lessons. POV OPEN. Notes: [[Electrochemistry - Notes]].
+> [!NOTE] **CO-33 (2026-09-26): two new Book I chapters** (locked — 2026-09-26; CO-33 rev. 4). Decimal sequences per [[Adding a Scene]]; nothing renumbered. *(Historical: CO-34 Part 10 renumbered them on 2026-09-26 to [[01-26 The Workshop]] and [[01-39 Electrochemistry]]; the decimal numbers below are as created.)*
+> - **[[01-26 The Workshop]]** — `sequence: 25.5`, outline **ch. 25.5** (CO-33's "ch. 26.5"; placed by title): after [[01-25 Maps as Rent]], before [[01-27 Helen, the Local Doctor]]. Gas forge first light (moved from ch. 25), the solar concentrator, hot showers, iron-salt batteries. POV OPEN. Notes: [[The Workshop - Notes]].
+> - **[[01-39 Electrochemistry]]** — `sequence: 36.5`, outline **ch. 36.5**: after [[01-38 Circuits, Telegraph, Heliograph]], before [[01-41 The Legion Forms]]. SEMTECH's own chapter; practical chemistry lessons. POV OPEN. Notes: [[Electrochemistry - Notes]].
 > - Source: [[Orbital Mirrors and Solar Power]] § Part 4 · [[Book I Outline]].
 
 ## Key locked rules (from [[Scene Index]])
 
 - **Sequence is continuous across the whole project** (not restarted per act). ~~Book I = Act 1; Book II = Act 2; Endgame = Act 5; Books 3–4 = Acts 3–4.~~ *superseded — CO-28 (2026-09-24):* seven books, **Act N = Book N** (Acts 1–7 = [[Book I]] … [[Book VII]]). Current order: Act 1 seq 1–68, Act 2 69–71, Acts 3–7 72–101 (see [[Scene Index]]).
-- **Filenames are NOT renumbered.** Index `#` = corrected reading order. The file number (`01-NN`) is stable.
+- ~~**Filenames are NOT renumbered.** Index `#` = corrected reading order. The file number (`01-NN`) is stable.~~ — superseded — CO-34: **Act 1 files were renumbered on 2026-09-26** to `01-NN Title.md`, with `sequence` = `chapter` = NN (1–82). Acts 2–7 filenames are unchanged; their `sequence` shifted +14 (83–115).
 - **Book I closer — RULED 2026-09-16:** `01-24 The Crown of Thorns` (proposal / acceptance sequence) → Faustina's tear/exhibit → `01-22 Faustina's Mask Off` (reveal) → `01-25 Book I Coda — First Succubus` (with mask-off and `[[01-22]]` linked). `01-23 The Courtesan` is a state/origin note; `01-20 Jack's Paladin Thread` is endgame material (mis-filed as Act 1 by the plugin's derivation).
 - **Bolt is a compound event (Rule — 2026-09-16):** `01-12 The Courtyard Bolt` + `01-13 Marcus and the Bolt` + `01-14 Same Night — the Satan Line` (bolt + Satan line = same compound scene).
 - **Two Catches vs [[Sanctuary Theology]] — RULED (2026-09-16):** `01-10 Two Catches Only` (sequence 10) is **after the Later Sitting** (`01-15`), **not** the same sitting as the courtyard bolt. It is **not** before step 3 of Sanctuary Theology.
-- **Scene-ID links (`01-NN`) are stable** — the file number (`01-NN`) is the canonical reference, not the reading-order `#`.
+- ~~**Scene-ID links (`01-NN`) are stable** — the file number (`01-NN`) is the canonical reference, not the reading-order `#`.~~ — superseded — CO-34: Act 1 `01-NN` now **is** the chapter number. Links were rewritten on 2026-09-26; the legacy table below still shows pre-2026-09-17 file IDs in backticks, which are historical.
 - **Mis-filed / non-scenes noted:** `01-08 The Teaching Split` (rules/state note, locked 2026-09-10); ~~`01-18` / `01-19` Book I Forest~~ **Cycle 24:** live forest = `01-16` + Forest notes (Taillights pulse consolidated; archived Vespera merge); `01-18` = Ascent, `01-19` = Court liquidated; `01-23 The Courtesan` (origin/state). `01-20 Jack's Paladin Thread` = endgame (sequence 20); do not treat it as Book I chronology in plot timelines.
 
 ---
@@ -78,7 +72,7 @@ Sequence `#` = corrected index; `file` = filename (`01-NN Title.md`); `lock` = l
 | 11 | `01-09 First Astrassil` | `Lucius Aurelian#First *Astrassil*` — **after bolt and Later Sitting**; was previously referenced as broken `01-07 First Astrassil` (stale); corrected reference | **Corrected reading order** |
 | 12 | `01-11 Metrology Before Machines` | `Sasha Veld#Book I teaching` — after bolt; file number `01-11` is the stable identity |
 | 13 | `01-16 The Jericho Demonstration` | `Sasha Veld#Current pride and blind spot` — terror ladder predecessor |
-| 14 | `01-59 The Terror Ladder` | `Lucius Aurelian#Realization` — terror ladder (locked — 2026-09-07) |
+| 14 | `01-72 The Terror Ladder` | `Lucius Aurelian#Realization` — terror ladder (locked — 2026-09-07) |
 | 15 | `01-21 Book I Closer — Abdication` | `Constantine Aurelian#Book I closer` — proposal / acceptance sequence then proposal |
 | 16 | `01-24 The Crown of Thorns` | `Court Spymaster#Office` — Faustina absent (after proposal / before mask) |
 | 17 | `01-22 Faustina's Mask Off` | `Faustina Aurelian#Book I closer` — reveal; after `01-24 The Crown of Thorns` |
@@ -97,7 +91,7 @@ Notes on #20: file number `01-20` and plugin sequence 20 derive from the origina
 | 23 | `02-28 The Forgotten Cell` | `Faustina Aurelian#Forgotten cell` (locked — 2026-09-11) |
 | 24+ | ~~Acts 3–5 / Endgame~~ Acts 3–7 (CO-28) | ~~`05-29` through `05-54` (Act 5); see Scene Index rows 29–50~~ *superseded — CO-28 (2026-09-24):* `05-29` … `05-54` plus the split halves `03-72`, `04-79`, `05-81` now run seq **72–101** across `Scenes/Act 3`–`Act 7`; see [[Scene Index]] and [[Book III]] … [[Book VII]] |
 
-The `sequence` values in scene files were renumbered (locked — 2026-09-16) to match this reading order. **File numbers (`01-NN` / `02-NN` / `05-NN`) remain unchanged** — only the `sequence` property was corrected.
+*(Historical — CO-34, 2026-09-26: the `#` values in this table and the Book I table above are legacy. Current `sequence` values: Act 1 = 1–82, Act 2 = 83–85, Acts 3–7 = 86–115; see [[Scene Index]].)* The `sequence` values in scene files were renumbered (locked — 2026-09-16) to match this reading order. **File numbers (`01-NN` / `02-NN` / `05-NN`) remain unchanged** — only the `sequence` property was corrected.
 
 ---
 

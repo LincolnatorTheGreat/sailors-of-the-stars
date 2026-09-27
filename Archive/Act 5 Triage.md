@@ -2,7 +2,7 @@
 type: note
 title: Act 5 Triage
 created: 2026-09-15
-modified: 2026-09-24
+modified: 2026-09-26
 tags:
   - sailors-of-the-stars/Book/Endgame
   - sailors-of-the-stars/Book/II
@@ -111,7 +111,7 @@ Suggested home is the audit recommendation. **OK** = you accept it for Phase B.
 
 - [x] ~~Resolve `sequence: 45` collision (Pre-bat II'red'uss vs Square Fuel)~~ *resolved — CO-27 (2026-09-24):* Act 5 resequenced to 72+ (Pre-bat II'red'uss = 88; Square Fuel = 93, after The Public Square). Duplicate `05-45` filename left for Part 4.
 - [x] ~~Fix SceneNotes typo `II'reb'uss` → `II'red'uss` (two notes files)~~ *resolved — CO-28 (2026-09-24):* checked every `SceneNotes/` file; the typo is not present (both II'red'uss notes files — [[II'red'uss's Death - Notes]] and [[Pre-bat — II'red'uss - Notes]] — already read `II'red'uss`). Nothing to change.
-- [x] ~~Scene Index: `[[01-07 First Astrassil]]` should point at `01-09` (separate from triage moves)~~ *resolved — CO-27 (2026-09-24):* First Astrassil was merged into [[01-28 Two Catches Only]]; the Scene Index row points there.
+- [x] ~~Scene Index: `[[01-07 First Astrassil]]` should point at `01-09` (separate from triage moves)~~ *resolved — CO-27 (2026-09-24):* First Astrassil was merged into [[01-29 Two Catches Only]]; the Scene Index row points there.
 - [x] ~~Stale [[Books 3-4]] abdication paragraph (Book I closer owns accession)~~ *resolved — CO-27 (2026-09-24):* struck and pointed to [[Book I]].
 
 ---

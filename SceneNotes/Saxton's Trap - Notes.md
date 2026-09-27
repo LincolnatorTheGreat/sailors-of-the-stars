@@ -1,4 +1,4 @@
-### Scene notes — [[01-49 Saxton's Trap]] (locked reference)
+### Scene notes — [[01-58 Saxton's Trap]] (locked reference)
 
 > [!NOTE] Blocking and beats live here — the scene file is the manuscript. Beat locks only — **do not draft prose**.
 
@@ -8,8 +8,8 @@
 2. Saxton then walks into the **already-locked trap ambush** (killer's trap / simultaneous Cloudrunner capture).
 3. Release → Cloudrunner saves Saxton → nursing → bond. The muzzle beat is the **causal motivation** for the save.
 
-Pointers: [[Saxton Hale]] § Muzzle on the tree · [[Cloudrunner]] · [[Book I Outline]] ch. 49.
+Pointers: [[Saxton Hale]] § Muzzle on the tree · [[Cloudrunner]] · [[Book I Outline]] ch. 58.
 
 ### Drafting check (derived — CO-31)
 
-- Crossbows are on public sale from ch. 45, before [[Saxton Hale|Saxton]]'s trap in ch. 49. Saxton carries colonial weapons anyway, but make sure the trap scene doesn't raise the question "why no crossbow?". See [[Book I Industry#Part 4 — Steel-shafted crossbow bolts and compound crossbows (locked — 2026-09-26; CO-31)|Book I Industry § Part 4 — Crossbows]].
+- Crossbows are on public sale from ch. 45, before [[Saxton Hale|Saxton]]'s trap in ch. 58. Saxton carries colonial weapons anyway, but make sure the trap scene doesn't raise the question "why no crossbow?". See [[Book I Industry#Part 4 — Steel-shafted crossbow bolts and compound crossbows (locked — 2026-09-26; CO-31)|Book I Industry § Part 4 — Crossbows]].

@@ -3,7 +3,7 @@ type: research
 title: Nuclear Lightbulb Engines
 researchType: worldbuilding
 created: 2026-09-17
-modified: 2026-09-22
+modified: 2026-09-26
 tags:
   - sailors-of-the-stars/Canon/Locked
 ---
@@ -31,7 +31,7 @@ Closed-cycle gas-core design: fissile material is contained as gas/plasma inside
 
 ## Enabling bulb material — fused silica + single-crystal diamond (locked — 2026-09-22)
 
-Bulbs are made of **composite layers of actively cooled fused silica and single-crystal diamond**. The diamond layer provides exceptional thermal conductivity for better cooling. This composite is the enabling technology beyond pure fused silica alone — what makes the closed-cycle lightbulb wall survivable at the operating regime Constantine describes to Lucius (continuous fission plasma ~50,000K contained by composite glass). Belongs in Constantine's explanation in [[01-60 That Night — the Yields]] / [[That Night — the Yields - Notes]]; opened at the end of [[01-59 The Terror Ladder]].
+Bulbs are made of **composite layers of actively cooled fused silica and single-crystal diamond**. The diamond layer provides exceptional thermal conductivity for better cooling. This composite is the enabling technology beyond pure fused silica alone — what makes the closed-cycle lightbulb wall survivable at the operating regime Constantine describes to Lucius (continuous fission plasma ~50,000K contained by composite glass). Belongs in Constantine's explanation in [[01-73 That Night — the Yields]] / [[That Night — the Yields - Notes]]; opened at the end of [[01-72 The Terror Ladder]].
 
 ## Notes (not locked)
 

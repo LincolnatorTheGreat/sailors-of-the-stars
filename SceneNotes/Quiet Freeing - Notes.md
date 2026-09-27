@@ -1,3 +1,3 @@
-### Scene notes — [[01-48 Quiet Freeing]] (locked reference)
+### Scene notes — [[01-57 Quiet Freeing]] (locked reference)
 
-> [!NOTE] Blocking and beats live here — the scene file is the manuscript. See [[01-48 Quiet Freeing]] for the page. See [[Scene Index]] and [[Locked Scene Timeline]] for current timeline placement.
+> [!NOTE] Blocking and beats live here — the scene file is the manuscript. See [[01-57 Quiet Freeing]] for the page. See [[Scene Index]] and [[Locked Scene Timeline]] for current timeline placement.

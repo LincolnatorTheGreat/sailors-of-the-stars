@@ -1,10 +1,10 @@
-### Scene file — [[01-28 Two Catches Only]]
+### Scene file — [[01-29 Two Catches Only]]
 
-> [!NOTE] Scene notes for [[01-28 Two Catches Only]]. Blocking and beats live here — the scene file is the manuscript.
+> [!NOTE] Scene notes for [[01-29 Two Catches Only]]. Blocking and beats live here — the scene file is the manuscript.
 
 ## Merged beat notes — moved verbatim from the scene file (CO-27, 2026-09-24)
 
-> [!NOTE] These blocks sat under duplicate `## Draft` headings in [[01-28 Two Catches Only]]. Moved here unchanged (Part 3.5); the scene file keeps one empty `## Draft`.
+> [!NOTE] These blocks sat under duplicate `## Draft` headings in [[01-29 Two Catches Only]]. Moved here unchanged (Part 3.5); the scene file keeps one empty `## Draft`.
 
 > [!NOTE] Merged from `01-09 First Astrassil.md` — archived 2026-09-17 (canon preserved below)
 

@@ -1,7 +1,7 @@
 ---
 type: scene
 title: Willow at the Wood-Elf Court
-sequence: 92
+sequence: 106
 act: 7
 chapter: 7
 status: idea
@@ -15,7 +15,7 @@ characters:
 location: ""
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/Willow at the Wood-Elf Court - Notes.md
 created: 2026-09-12
-modified: 2026-09-24
+modified: 2026-09-26
 sourceNote: "[[Willow]]"
 wordcount: 371
 ---

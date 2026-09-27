@@ -1,7 +1,7 @@
 ---
 type: scene
 title: The Snow-Elf Princess
-sequence: 88
+sequence: 102
 act: 7
 chapter: 7
 status: idea
@@ -12,7 +12,7 @@ characters:
 location: ""
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Snow-Elf Princess - Notes.md
 created: 2026-09-12
-modified: 2026-09-24
+modified: 2026-09-26
 sourceNote: "[[Snow Elves]]"
 wordcount: 37
 ---

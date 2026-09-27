@@ -1,7 +1,7 @@
 ---
 type: scene
 title: Third Living Body — Spaceplane
-sequence: 85
+sequence: 99
 act: 6
 chapter: 6
 status: idea
@@ -15,7 +15,7 @@ characters:
 location: ""
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/Third Living Body — Spaceplane - Notes.md
 created: 2026-09-12
-modified: 2026-09-24
+modified: 2026-09-26
 sourceNote: "[[Richter]]"
 wordcount: 123
 ---

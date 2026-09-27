@@ -1,7 +1,7 @@
 ---
 type: scene
 title: II'red'uss's Death
-sequence: 96
+sequence: 110
 act: 7
 chapter: 7
 status: idea
@@ -16,7 +16,7 @@ characters:
 location: ""
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/II'red'uss's Death - Notes.md
 created: 2026-09-12
-modified: 2026-09-24
+modified: 2026-09-26
 sourceNote: "[[IIreduss]]"
 wordcount: 706
 ---

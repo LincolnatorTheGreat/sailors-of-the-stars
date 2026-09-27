@@ -2,7 +2,7 @@
 type: note
 title: The Educated Slave — Viewpoint Character
 created: 2026-09-12
-modified: 2026-09-24
+modified: 2026-09-26
 tags:
   - sailors-of-the-stars/Arc/Lizardman_Invasion
   - sailors-of-the-stars/Canon/Locked
@@ -58,7 +58,7 @@ She eventually becomes part of [[Marcus Aurelian]]'s resistance network (see [[M
 
 **Working subject:** the ~~unnamed~~ Educated Slave viewpoint character (the girl from the draft-idea above) — now named [[Restituta]] (CO-28).
 
-**Origin.** ~~She is the daughter of Helen's unnamed ch. 26 patient~~ *superseded — CO-28:* She is the **adopted daughter of [[Galla]]**, Helen's ch. 26 patient ("Helen, the Local Doctor") — the same villager already locked as one of the replacement killer's victims in ch. 41 ("Helen's Optimism Cracks"). After her parent's death, Helen takes her in. This gives the optimism-crack scene a forward consequence it currently lacks on its own.
+**Origin.** ~~She is the daughter of Helen's unnamed ch. 26 patient~~ *superseded — CO-28:* She is the **adopted daughter of [[Galla]]**, Helen's ch. 27 patient ("Helen, the Local Doctor") — the same villager already locked as one of the replacement killer's victims in ch. 47 ("Helen's Optimism Cracks"). After her parent's death, Helen takes her in. This gives the optimism-crack scene a forward consequence it currently lacks on its own.
 
 **Medical training.** She eagerly learns to be a nurse under [[Helen Reed]], and later a doctor and surgeon.
 

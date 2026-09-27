@@ -64,6 +64,6 @@ Nuclear lightbulb engine, detailed in [[Nuclear Lightbulb Engines]]. Propellant 
 
 ## The first workshop load (locked — 2026-09-26; CO-33)
 
-- **Everything is loaded onto Brünnhild for the descent** (locked — 2026-09-26; CO-33 rev. 3): the first concentrator [[Sasha Veld]] prepared in orbit for setting up a local workshop at [[Lucius Aurelian]]'s mansion — the **PV panel** ([[Jīnshū]] heat-tolerant polysilicon), the CNC-machined **cooling block**, **hoses**, **basalt-fibre insulation**, the DED-printed **titanium water-heater tank**, and the **SEMTECH membranes** for iron-salt batteries. See [[Orbital Mirrors and Solar Power#Preparation in orbit (locked — 2026-09-26; CO-33 rev. 3)|Orbital Mirrors and Solar Power § Preparation in orbit]]; the workshop goes up in ch. 25.5 ([[01-25.5 The Workshop]]).
+- **Everything is loaded onto Brünnhild for the descent** (locked — 2026-09-26; CO-33 rev. 3): the first concentrator [[Sasha Veld]] prepared in orbit for setting up a local workshop at [[Lucius Aurelian]]'s mansion — the **PV panel** ([[Jīnshū]] heat-tolerant polysilicon), the CNC-machined **cooling block**, **hoses**, **basalt-fibre insulation**, the DED-printed **titanium water-heater tank**, and the **SEMTECH membranes** for iron-salt batteries. See [[Orbital Mirrors and Solar Power#Preparation in orbit (locked — 2026-09-26; CO-33 rev. 3)|Orbital Mirrors and Solar Power § Preparation in orbit]]; the workshop goes up in ch. 26 ([[01-26 The Workshop]]).
 
 Related: [[Away Team]]

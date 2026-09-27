@@ -78,7 +78,7 @@ Open personal names are **not** listed here. See [[Appendix A]] and [[TODO]].
 | Sword of Christ | Gideon (locked — 2026-09-19) | [[Gideon]] |
 | Snow-elf princess | Isolde (locked — 2026-09-19) | [[Isolde]] · [[05-39 The Snow-Elf Princess]] · [[04-79 The Snow-Elf Princess — Origin]] |
 | The Educated Slave | Restituta (locked — 2026-09-24; CO-28) | [[Restituta]] · [[The Educated Slave — Viewpoint Character]] |
-| Ch. 26 villager/patient POV; Restituta's adoptive mother | Galla (locked — 2026-09-24; CO-28) | [[Galla]] · [[01-26 Helen, the Local Doctor]] |
+| Ch. 27 villager/patient POV; Restituta's adoptive mother | Galla (locked — 2026-09-24; CO-28) | [[Galla]] · [[01-27 Helen, the Local Doctor]] |
 | Glacier knight | Ansgar (locked — 2026-09-19) | [[Ansgar]] · [[05-40 The Glacier Knight]] |
 | Narcissah first-sculpture witness | Ionas (locked — 2026-09-19) | [[Ionas]] · [[Narcissah]] |
 | Satyr conversational name | Maia (locked — 2026-09-19) | [[Maia]] · [[The Satyr]] |
@@ -135,7 +135,7 @@ Full text: [[Air Arm#Part 1 — Naming conventions (locked — 2026-09-26; CO-30
 | Fortress architect (Severiana) | Vipsania (locked — 2026-09-21) | [[Vipsania]] |
 | Severiana strategic planner | Quintus Sertorius (locked — 2026-09-22) | [[Quintus Sertorius]] |
 | Severiana field commander / tactician | Decimus Sertorius (locked — 2026-09-22) | [[Decimus Sertorius]] |
-| Ch. 63 mercenary legionary POV (deniable Severiana centurion) | Gnaeus Petronius (locked — 2026-09-22) | [[Gnaeus Petronius]] — **name not spoken in Book I** |
+| Ch. 77 mercenary legionary POV (deniable Severiana centurion) | Gnaeus Petronius (locked — 2026-09-22) | [[Gnaeus Petronius]] — **name not spoken in Book I** |
 | Legalist prosecutor (Scaevolana) | Sulpicia (locked — 2026-09-21) | [[Sulpicia]] |
 | Innocent airhead succubus | Hilaria (locked — 2026-09-21) | [[Hilaria]] (stub: Unnamed innocent succubus) |
 | Saxton's tanuki love interest (Shizune's daughter) | Hayate (locked — 2026-09-19; confirmed 2026-09-21) | [[Hayate]] (stub: Saxton's tanuki girlfriend) |

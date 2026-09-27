@@ -12,7 +12,7 @@
 
 ### Gas forge first-light (locked — Cycle 17 / 2026-09-22)
 
-> [!NOTE] *superseded — CO-33 (2026-09-26):* this beat has **moved in full** to its own chapter, **ch. 25.5** — [[01-25.5 The Workshop]] ([[The Workshop - Notes]]). The instruction "do not invent a new chapter number" is superseded by CO-33 Part 4. Ch. 25 keeps maps as rent, the rifle demo, the sword duel and Helen's offer. The struck text below is kept for the record.
+> [!NOTE] *superseded — CO-33 (2026-09-26):* this beat has **moved in full** to its own chapter, **ch. 26** — [[01-26 The Workshop]] ([[The Workshop - Notes]]). The instruction "do not invent a new chapter number" is superseded by CO-33 Part 4. Ch. 25 keeps maps as rent, the rifle demo, the sword duel and Helen's offer. The struck text below is kept for the record.
 
 ~~**Placement:** late in this Season 1 stretch — sanctuary is real and [[Sasha Veld]] has a room. Natural ride-along here; **do not** invent a new chapter number; **do not** leave first-light inside ch. 33.~~
 
@@ -30,4 +30,4 @@
 
 ### Pointers
 
-- [[Book I Outline]] ch. 25 / 25.5 / 32 / 33 · [[Sasha Veld]] § Book I teaching · [[Furnaces - Notes]] · [[The Workshop - Notes]] (gas forge first light, moved — CO-33).
+- [[Book I Outline]] ch. 25 / 26 / 33 / 35 · [[Sasha Veld]] § Book I teaching · [[Furnaces - Notes]] · [[The Workshop - Notes]] (gas forge first light, moved — CO-33).

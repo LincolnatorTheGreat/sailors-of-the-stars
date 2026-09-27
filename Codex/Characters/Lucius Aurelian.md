@@ -82,7 +82,7 @@ At a childhood birthday party, young Constantine impressed Lucius with intellige
 - Felix's coerced berating and the magic ban follow, as already locked. Nothing there changes except the trigger.
 - **The next morning**, when word of the cast reaches him, Lucius has the **palace-door altercation** where he nearly blasts the guards.
 - **Supersedes** the Lucius-sheet lock (2026-09-17) "Two trips. Do not collapse them into one visit." The new version is two rejections a night apart, within one stay in the capital. The first is the maneuvering out of the party after his tutoring offer. The second is the door the next morning. "Hears the rumors" becomes "hears word the next morning."
-- **The truth about Laelius** is revealed later: see [[Laelius Terentius]] (ch. 31, [[Varro Terentius|Varro]]'s reveal and letter; ch. 34, Laelius arrives).
+- **The truth about Laelius** is revealed later: see [[Laelius Terentius]] (ch. 32, [[Varro Terentius|Varro]]'s reveal and letter; ch. 36, Laelius arrives).
 
 Courtiers also blocked the tutorship with “accidental” scheduling conflicts and interruptions. Unable to actually teach him, Lucius eventually left the capital in frustration and returned to his estates.
 
@@ -111,7 +111,7 @@ See [[Constantine Aurelian#The Performance — lightning berating (locked — 20
 
 ## Slavery arc — Book I (locked — 2026-09-16)
 
-- **POV (locked — 2026-09-16):** the chain-shirt man is also the POV of the chapter where the slavery debate opens and Lucius starts paying wages ([[Book I Outline]] ch. 38).
+- **POV (locked — 2026-09-16):** the chain-shirt man is also the POV of the chapter where the slavery debate opens and Lucius starts paying wages ([[Book I Outline]] ch. 42).
 
 1. **Burden.** Lucius comes to see his slaves more and more as a moral burden on himself, and lets them have freedom.
 2. **Slaves in name only.** He avoids the politically dangerous step of freeing them publicly. Instead he pays them a salary and lets them live essentially as free men. *(The control-group experiment effectively ends here.)*
@@ -129,15 +129,15 @@ Moved to scene → [[01-08 The Teaching Split]]
 
 ## Core conceit — two catches only (locked — 2026-09-10)
 
-Moved to scene → [[01-28 Two Catches Only]]
+Moved to scene → [[01-29 Two Catches Only]]
 
 ## First *Astrassil* (locked — 2026-09-10)
 
-Moved to scene → [[01-28 Two Catches Only]]
+Moved to scene → [[01-29 Two Catches Only]]
 
 ## Realization — Terror ladder (locked — 2026-09-07)
 
-Moved to scene → [[01-59 The Terror Ladder]]
+Moved to scene → [[01-72 The Terror Ladder]]
 
 
 ## Book I war track role (locked — 2026-09-16)
@@ -146,7 +146,7 @@ Source: [[Book I — Structure Draft]] §13 / §14 / §16.
 
 - **Phase 1 runaround:** after Constantine arrives, the [[Naevius]] demands his return under edicts in [[Felix Aurelian]]'s name. Lucius gives the **political runaround** while [[Sasha Veld]] trains smiths and tools up **Lucius's personal legion** (the legion Constantine later commands).
 - **Ram's Horn → KKV spark:** the **Ram's Horn** prototype comes **after** Jericho. It shows Lucius that telegraph relays can guide a weapon accurately. **Refinement, not supersession,** of deriving KKV from Newton ([[Book I Contact]]): the Ram's Horn is the spark.
-- **Last beat (locked — 2026-09-16):** Near the end of Book I (penultimate beat; the final scene is Faustina's reveal), Constantine asks Lucius to **teach him magic**. ~~**Open:** whether the request comes before or after [[01-66 The Crown of Thorns]].~~ **Locked 2026-09-16:** after [[01-66 The Crown of Thorns]] → magic request → Faustina reveal **FINAL** ([[Book I Outline]] ch. 67).
+- **Last beat (locked — 2026-09-16):** Near the end of Book I (penultimate beat; the final scene is Faustina's reveal), Constantine asks Lucius to **teach him magic**. ~~**Open:** whether the request comes before or after [[01-80 The Crown of Thorns]].~~ **Locked 2026-09-16:** after [[01-80 The Crown of Thorns]] → magic request → Faustina reveal **FINAL** ([[Book I Outline]] ch. 81).
 - **The teaching problem (locked — 2026-09-16):** Platonic magic needs precise visualization of geometric solids; when Constantine tries, all he sees is his father screaming at him. See [[Constantine Aurelian#The block — his father's scream (locked — 2026-09-16)|Constantine Aurelian § The block]].
 
 ## Sasha's escalation and the ICBM threshold (locked — 2026-09-19)
@@ -158,7 +158,7 @@ Source: [[Book I — Structure Draft]] §13 / §14 / §16.
 
 ## The argument completed (locked — 2026-09-13; resolved — he does learn)
 
-His actual objection in [[01-28 Two Catches Only]] was never "stability is better" outright — it was that empires fracture from overextension, and Marcus's answer was that relentlessness means compounding capability, not conquest, and that "a relentless actor still sets the tempo; adapters become relentless or lose." Book I leaves it there: Lucius grants the surface logic, laughs at the presumption, does not kneel.
+His actual objection in [[01-29 Two Catches Only]] was never "stability is better" outright — it was that empires fracture from overextension, and Marcus's answer was that relentlessness means compounding capability, not conquest, and that "a relentless actor still sets the tempo; adapters become relentless or lose." Book I leaves it there: Lucius grants the surface logic, laughs at the presumption, does not kneel.
 
 The paperclip-maximizer threat (see [[The Grandeur of Villainy]], its sequel [[The Herald of Sacrifice]], and [[Constantine Aurelian#The archetype declared, and the fall (locked — 2026-09-13)|Constantine Aurelian § The archetype declared]], and the fall) is what turns Marcus's abstract wager into a demonstrated fact, deep in the Endgame. Lucius does learn of it. He is the one who tells Constantine, afterward, that he has completed the philosophical argument, and that the student has finally surpassed the teacher — **the same shape as [[Narcissah]] surpassing [[IIreduss|II'red'uss]] (see her sheet, § Learning without ego), on the opposite side.** See [[Techno-Puritanism]] § 5.6. His Book I laugh was not wrong given what he knew then; the thing that would answer it did not exist yet.
 
@@ -170,7 +170,7 @@ The paperclip-maximizer threat (see [[The Grandeur of Villainy]], its sequel [[T
 ## At the door (locked — 2026-09-16; two-trip 2026-09-17)
 
 - When Constantine arrives at the manor, Lucius tells him at the door that he was **the most worthy student he could have imagined in learning magic**, and that he was **robbed of his tutelage**. This makes specific the manor-arrival sentence locked above (2026-09-13).
-- [[Marcus Hale]] hears this. The translation renders it as teaching Constantine **"the mysteries."** This is the first instance of the magic-as-metaphor mistranslation that leads to [[01-27 The Courtyard Bolt]].
+- [[Marcus Hale]] hears this. The translation renders it as teaching Constantine **"the mysteries."** This is the first instance of the magic-as-metaphor mistranslation that leads to [[01-28 The Courtyard Bolt]].
 - Lucius tells Marcus **flatly** that he **nearly attacked the guards in rage** when he came back after the lightning rumors. **Both** "ejected from the palace" (first trip, after the offer) and "refused at the gate" (second trip, after the rumors) are true, **in that order**. Do not collapse them. *("First trip / second trip" superseded — CO-27 / 2026-09-24: both rejections are true, in that order, but a night apart within one stay — maneuvered out of the party after his tutoring offer, then refused at the door the next morning after hearing word of the cast. See § Tutorship History.)*
 
 
@@ -184,7 +184,7 @@ The old “bodies found → court learns Constantine lives” beat is **repurpos
 - The noble’s **guards** recover a body and the **pierced armor**.
 - The noble is Lucius’s **scholarly friend**. Curious what the armor is, he brings it to Lucius at the manor — and **meets the away team**.
 - He becomes the **first political ally outside Lucius**.
-- **Ch. 31 reveal and letter (locked — 2026-09-24; CO-27):** When Constantine meets Varro, Varro reveals that **Laelius has wanted to meet him again ever since, and never hated him**. The boy **begged his father for years** to be allowed to go play with Constantine. **At this point Varro sends Laelius a letter.** That letter is what makes Laelius **go AWOL** from the navy and arrive **some time later** (ch. 34).
+- **Ch. 32 reveal and letter (locked — 2026-09-24; CO-27):** When Constantine meets Varro, Varro reveals that **Laelius has wanted to meet him again ever since, and never hated him**. The boy **begged his father for years** to be allowed to go play with Constantine. **At this point Varro sends Laelius a letter.** That letter is what makes Laelius **go AWOL** from the navy and arrive **some time later** (ch. 36).
 
 See [[Varro Terentius]] · [[Book I]] § manor / weeks-later; [[Appendix A]].
 
@@ -203,13 +203,13 @@ Full text: [[SEMTECH#Part 1b — SEMTECH in Book I, and Lucius's mine (locked �
 
 Full text: [[Orbital Mirrors and Solar Power#Part 0 — The first power, Sasha's concentrator at the mansion (locked — 2026-09-26; CO-33 rev. 1)|Orbital Mirrors and Solar Power § Part 0]].
 
-- **The first local electrical power is a small solar concentrator** that [[Sasha Veld]] sets up at **Lucius's mansion** ([[Lucius' Country Seat]]), in ch. 25.5 ([[01-25.5 The Workshop]]), alongside her workshop and gas forge. **Waterwheels come later** (the ch. 45 dynamo).
+- **The first local electrical power is a small solar concentrator** that [[Sasha Veld]] sets up at **Lucius's mansion** ([[Lucius' Country Seat]]), in ch. 26 ([[01-26 The Workshop]]), alongside her workshop and gas forge. **Waterwheels come later** (the ch. 52 dynamo).
 - **The mansion concentrator also heats water in a water heater**, so the **away team can take hot showers** — a bubble-pump loop with a **titanium** tank she 3D-printed in orbit. *(derived — CO-33)* It is a delightful overkill heater tank for a Roman-style villa.
 - **SEMTECH-membrane iron-salt batteries** store the day's solar power for night use (locked — 2026-09-26; CO-33 rev. 4).
 - *(derived — CO-33, candidate)* Silvering the later ground mirrors uses silver from Lucius's mine through SEMTECH (see § The silver and gold mine above).
 
 ## Relationships
-- **[[Saxton Hale]]**: first appearance **interrupts the ch. 27 Scene 2 theological session** after the courtyard bolt — unvoiced motive to cheer up Marcus; costume = uninvited wyvern news / samples for Helen / bear hug / shock at the brotherhood (locked — Cycle 17 / 2026-09-22; supersedes 2026-09-16 "wyvern news only" as the whole of first appearance).
+- **[[Saxton Hale]]**: first appearance **interrupts the ch. 28 Scene 2 theological session** after the courtyard bolt — unvoiced motive to cheer up Marcus; costume = uninvited wyvern news / samples for Helen / bear hug / shock at the brotherhood (locked — Cycle 17 / 2026-09-22; supersedes 2026-09-16 "wyvern news only" as the whole of first appearance).
 - **[[Constantine Aurelian]]**: Brother’s son; the child who showed promise the court wanted to smother. Destination of the flight. Will resume, in earnest, the education the courtiers stole. In the Bravo room he is the one who may have to explain deterrence to the boy after he understands it himself.
 - **[[Ruth the Maid]]**: Sternly questions her about Constantine and the Scripture; that interrogation — **told from Lucius's POV** (locked — 2026-09-16) — is the reveal of the [[The Imperial Nursemaids]].
 - **[[Sasha Veld]]**: The person who will make the industrial difference tactile (plates, bins, relays, microdot). Not a courtier. Worse: a craftsman who thinks like a civilization.
@@ -230,30 +230,30 @@ Related: [[The Uncle]]
 
 - He is the **[[Naevius|Court Spymaster]]'s embedded household spy** at Lucius's estate; his **family is held hostage** in the capital.
 - **Jewish** (assimilated presence outside the Mountain Kingdom).
-- [[Marcus Hale]] convinces Lucius to **flip him as a double agent** (outline ch. 38 — **flip only** in Season 2).
+- [[Marcus Hale]] convinces Lucius to **flip him as a double agent** (outline ch. 42 — **flip only** in Season 2).
 - After the flip he feeds the spymaster **curated partial misinformation**.
 - **Juicy morsel (Cycle 17):** once the offensive has a real day and path, he is handed — and passes to the [[Naevius]] — a **sanctioned true leak**: **the day the colonists start their thunder run from Lucius's manor to the capital**, **along with the approximate path of advance**, plus essentially a perfectly accurate summary of the war plans and descriptions of the engineering vehicles and new weapons. The colonists know the spymaster can have this entirely accurate information **and not matter at all**, because they are **running straight past the fortified cities**, relying on **airborne logistics** and **advanced engineering vehicles**. Do **not** invent a decoy / false path.
 - **Requested reward / cover:** after giving that morsel, he asks that his family be allowed to go to the orphanage to **"help the children."** Once there, the **[[The Imperial Nursemaids|Imperial Nursemaids]]** **secrete them away**. Do **not** invent which orphanage city.
-- **Extraction hour (Cycle 17 — supersedes Season 2 / flip-completion extraction and the ch. 61-tooling guess):** the family move happens **right as the drone strike on the replacement killer is executed** (ch. 62) — lost among the panicked noise of a man being turned to chopped meat by a drone strike from hundreds of miles away. The strike itself precedes the march by a couple of days (garden, 300 miles).
-- **Same evening** as the chain-shirt reveal (ch. 47): **foiling the killer** = **first proven loyalty after the flip** (already-locked timing: morning shirt → evening foil). Family need not yet be extracted for this loyalty proof.
+- **Extraction hour (Cycle 17 — supersedes Season 2 / flip-completion extraction and the ch. 74-tooling guess):** the family move happens **right as the drone strike on the replacement killer is executed** (ch. 76) — lost among the panicked noise of a man being turned to chopped meat by a drone strike from hundreds of miles away. The strike itself precedes the march by a couple of days (garden, 300 miles).
+- **Same evening** as the chain-shirt reveal (ch. 56): **foiling the killer** = **first proven loyalty after the flip** (already-locked timing: morning shirt → evening foil). Family need not yet be extracted for this loyalty proof.
 - **Vow:** if his family is saved, he will **nail his ear to the door** (Exodus 21:5–6) — voluntary lifelong bond.
-- **Before the flip — The Household Spy (accepted proposal — CO-34):** new chapter [[Book I Outline#New chapter (pending renumbering) — The Household Spy|The Household Spy]] (after ch. 36.5 Electrochemistry; his POV; pending renumbering): he watches the **telegraph and the electrowinning cells** and can only describe them as **magic**; he works around the **few AR glasses** by staying in his cover as an ordinary household slave; his report is why the spymaster misreads the threat.
+- **Before the flip — The Household Spy (accepted proposal — CO-34):** new chapter [[Book I Outline#New chapter 40 — The Household Spy|The Household Spy]] (after ch. 39 Electrochemistry; his POV; ch. 40): he watches the **telegraph and the electrowinning cells** and can only describe them as **magic**; he works around the **few AR glasses** by staying in his cover as an ordinary household slave; his report is why the spymaster misreads the threat.
 
 ### The crossbow bolt (locked — 2026-09-26; CO-34 rev. 11)
 
-New chapter [[Book I Outline#New chapter (pending renumbering) — The Crossbow Bolt|The Crossbow Bolt]] (after ch. 57, before ch. 58; pending renumbering).
+New chapter [[Book I Outline#New chapter 70 — The Crossbow Bolt|The Crossbow Bolt]] (after ch. 69, before ch. 71; ch. 70).
 
 - As **one of the assassin's last attempts**, the **chain-shirt man** (unnamed; the flipped household spy) **throws himself in front of [[Lucius Aurelian|Lucius]]** to save him from a **crossbow bolt**.
 - The **chain shirt only partially protects him**. He **still needs medical attention**, but he **survives**.
 - **Later, he becomes a conductor in the slave extractions in Books II and III.**
 - *(derived — CO-34)* **Canon ties:**
   - Cycle 14 locks his **Exodus 21:5–6 ear-vow**: the servant who loves his master chooses to stay for life. Taking the bolt is that vow made flesh.
-  - It is his second proven act of loyalty, after the **evening killer-foil** in ch. 47 The Chain Shirt, which was the first.
+  - It is his second proven act of loyalty, after the **evening killer-foil** in ch. 56 The Chain Shirt, which was the first.
   - **"Conductors"** are already locked as the extraction network's human coordinators ([[Colonial Side]], 2026-09-18). **Candidate, not locked:** he is the conductor whose POV carries the locked anchor set piece, the network's **first successful extraction** (Saxton late; the zeppelin barely clearing the pursuing tribeswomen).
 - *(derived — CO-34)* **Physics:** mail is excellent against cuts but historically vulnerable to **pointed bolts**, which can split or spread rings. Partial penetration with a survivable wound is realistic.
 - *(derived — CO-34, candidate)* **Irony:** the bolt could come from one of Lucius's own **publicly sold compound crossbows**, bought by proxy, loaded with a **hand-forged solid-iron armour-piercing copy** (CO-31 rev. 3). The mail that the colony sells saves the man the colony freed, from a crossbow the colony sold.
-- **Placement: OPEN** (flag 16). *(Placement resolved rev. 12 as suggested; CO-34 Part 10.)* It must come **after ch. 49 Saxton's Trap**, where the killer is wounded (he needs time to recover), and **before the poisoning**, which is now the final attempt. Suggested: **between ch. 57 The Proud Houses — the Mercy Battle and ch. 58 Constantine's Conversion**. With his legions broken, the spymaster's killer turns to killing Lucius directly.
-- **POV: OPEN.** Candidates: Lucius (the man he freed saves him), or the chain-shirt man (continuing his ch. 38 and ch. 48 POV — [[01-38 The Slavery Track Opens]], [[01-48 Quiet Freeing]]).
+- **Placement: OPEN** (flag 16). *(Placement resolved rev. 12 as suggested; CO-34 Part 10.)* It must come **after ch. 58 Saxton's Trap**, where the killer is wounded (he needs time to recover), and **before the poisoning**, which is now the final attempt. Suggested: **between ch. 69 The Proud Houses — the Mercy Battle and ch. 71 Constantine's Conversion**. With his legions broken, the spymaster's killer turns to killing Lucius directly.
+- **POV: OPEN.** Candidates: Lucius (the man he freed saves him), or the chain-shirt man (continuing his ch. 42 and ch. 57 POV — [[01-42 The Slavery Track Opens]], [[01-57 Quiet Freeing]]).
 
-Resolves Structure Draft household-spy OPEN questions where this answers them. Beats: [[Book I Outline]] ch. 38 / 47 / 48 / 62 · SceneNotes [[The Chain Shirt - Notes]] · [[The Slavery Track Opens - Notes]] · [[The Drone - Notes]] · [[Court — The Spy's Report - Notes]].
+Resolves Structure Draft household-spy OPEN questions where this answers them. Beats: [[Book I Outline]] ch. 42 / 56 / 57 / 76 · SceneNotes [[The Chain Shirt - Notes]] · [[The Slavery Track Opens - Notes]] · [[The Drone - Notes]] · [[Court — The Spy's Report - Notes]].
 

@@ -1,22 +1,22 @@
-### Scene notes — [[01-45 The Mail Machine]] (locked reference)
+### Scene notes — [[01-52 The Mail Machine]] (locked reference)
 
-> [!NOTE] Blocking and beats live here — the scene file is the manuscript. See [[01-45 The Mail Machine]] for the page. See [[Scene Index]] and [[Locked Scene Timeline]] for current timeline placement.
+> [!NOTE] Blocking and beats live here — the scene file is the manuscript. See [[01-52 The Mail Machine]] for the page. See [[Scene Index]] and [[Locked Scene Timeline]] for current timeline placement.
 
 ### The forge line, fasteners and crossbows (locked — 2026-09-26; CO-31)
 
-**POV:** the same unnamed local smith as the furnace chapter (ch. 32) — do not invent a name. Full text: [[Book I Industry]].
+**POV:** the same unnamed local smith as the furnace chapter (ch. 33) — do not invent a name. Full text: [[Book I Industry]].
 
-**The forge line** ([[Book I Industry#Part 2 — The forge line, ch. 45 (locked — 2026-09-26; CO-31)|Book I Industry § Part 2 — The forge line]]):
-- **Placement:** ch. 45, "The mail machine and the blueprint machine", alongside the mail machine.
-  - *(derived — CO-31)* This is forced by the locked Saber beat: Sasha's saber is **sold alongside the cheap galvanised mail**, and the chain-shirt man uses one in **ch. 47**. So sabers must be in mass production by ch. 47.
+**The forge line** ([[Book I Industry#Part 2 — The forge line, ch. 52 (locked — 2026-09-26; CO-31)|Book I Industry § Part 2 — The forge line]]):
+- **Placement:** ch. 52, "The mail machine and the blueprint machine", alongside the mail machine.
+  - *(derived — CO-31)* This is forced by the locked Saber beat: Sasha's saber is **sold alongside the cheap galvanised mail**, and the chain-shirt man uses one in **ch. 56**. So sabers must be in mass production by ch. 56.
 - **Machine: flywheel-driven crank forging presses** (press-forges), not hammers.
   - *(derived — CO-31)* They run from the locked waterwheel/dynamo base. The flywheel stores the waterwheel's steady torque and delivers it in one squeeze per stroke.
-    - *(CO-33: the waterwheel dynamo stays, but it is **no longer the first power source** — [[Sasha Veld]]'s small solar concentrator at [[Lucius Aurelian]]'s mansion came first, ch. 25.5 [[01-25.5 The Workshop]]; see [[Orbital Mirrors and Solar Power#Part 0 — The first power, Sasha's concentrator at the mansion (locked — 2026-09-26; CO-33 rev. 1)|Orbital Mirrors and Solar Power § Part 0]].)*
-  - *(derived — CO-31)* Frames are cast iron from the ch. 32 blast furnace.
+    - *(CO-33: the waterwheel dynamo stays, but it is **no longer the first power source** — [[Sasha Veld]]'s small solar concentrator at [[Lucius Aurelian]]'s mansion came first, ch. 26 [[01-26 The Workshop]]; see [[Orbital Mirrors and Solar Power#Part 0 — The first power, Sasha's concentrator at the mansion (locked — 2026-09-26; CO-33 rev. 1)|Orbital Mirrors and Solar Power § Part 0]].)*
+  - *(derived — CO-31)* Frames are cast iron from the ch. 33 blast furnace.
 - **Progressive dies.** One die block carries several impressions in sequence. The hot part steps along one impression per stroke, from raw billet to finished shape.
   - *(derived — CO-31)* Transfer is by hand with tongs at first. A **cam-driven transfer** off the press crankshaft is a later candidate, in the same automaton spirit as the mail machine.
   - *(derived — CO-31)* The **dies** are cut with colonial machine time. The **locals run the presses**.
-- *(derived — CO-31)* Ancestry: the ch. 32 puddling power hammer is the press line's ancestor — a visible progression for the smith.
+- *(derived — CO-31)* Ancestry: the ch. 33 puddling power hammer is the press line's ancestor — a visible progression for the smith.
 - **Swords.** *(derived — CO-31)* Billet → **roll-forged** taper → progressive die finish → trim flash → harden and temper → grind. The real bottleneck is **grinding**, on water-powered wheels (precedent: the Solingen and Thiers grinding mills).
 
 **Fastener bolts** ([[Book I Industry#Part 3 — Fastener bolts and thread rolling (locked — 2026-09-26; CO-31)|Book I Industry § Part 3 — Fastener bolts]]):

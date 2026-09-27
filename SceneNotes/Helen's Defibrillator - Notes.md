@@ -9,4 +9,4 @@
 **Helen's Defibrillator:** [[Helen Reed|Helen]] comes out of [[Ruth the Maid|Ruth]]'s surgery and explains the defibrillator; Constantine privately connects it to the lightning spell (still before the bolt). ~~Orbit is the natural place.~~ *superseded — CO-27:* after Ruth's surgery, in orbit (aboard *[[Astrassil]]*).
 
 - Follows ch. 18 ([[01-18 Marcus's Story]]), during which Ruth is in surgery throughout. Precedes ch. 20, [[01-20 Heaven]].
-- Payoff: this is where the defibrillator-as-lightning explanation reaches him — before [[01-27 The Courtyard Bolt]] (see [[The Courtyard Bolt - Notes]] / [[Constantine Aurelian]] § The Performance payoff chain). Defibrillation shows no visible arc; he did not recognise it as lightning until this explanation.
+- Payoff: this is where the defibrillator-as-lightning explanation reaches him — before [[01-28 The Courtyard Bolt]] (see [[The Courtyard Bolt - Notes]] / [[Constantine Aurelian]] § The Performance payoff chain). Defibrillation shows no visible arc; he did not recognise it as lightning until this explanation.

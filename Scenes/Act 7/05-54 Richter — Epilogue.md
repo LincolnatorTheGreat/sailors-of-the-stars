@@ -1,7 +1,7 @@
 ---
 type: scene
 title: Richter — Epilogue
-sequence: 101
+sequence: 115
 act: 7
 chapter: 7
 status: idea
@@ -12,7 +12,7 @@ characters:
 location: ""
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/Richter — Epilogue - Notes.md
 created: 2026-09-12
-modified: 2026-09-24
+modified: 2026-09-26
 sourceNote: "[[Richter]]"
 wordcount: 91
 ---

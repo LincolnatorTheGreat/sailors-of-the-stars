@@ -6,7 +6,7 @@ aliases:
   - Vespera
 image: StoryLine/Sailors of the Stars/Images/vespera.jpg
 created: 2026-09-12
-modified: 2026-09-16
+modified: 2026-09-26
 tags:
   - sailors-of-the-stars/AI/Agent
   - sailors-of-the-stars/Book/Endgame
@@ -39,7 +39,7 @@ Vespera is [[Sasha Veld]]’s personal AR agent. She is a female vampire bat wit
 
 ## Jericho arrow (locked — 2026-09-16)
 
-At the [[01-53 The Jericho Demonstration|Jericho demonstration]], while [[Sasha Veld]] laughs like a madwoman at the destruction, a **poisoned arrow** is loosed at her from the treeline. **[[Vespera]] warns her.** Sasha **deflects it with her "bollocks" dagger**; the assassin escapes. Motif family with Jack's blade-catches: a sky-person stopping a lethal point by hand. Seeds the later empress-reversal (neutral nobles watch the sky-giantess swat a poisoned arrow). Feeds Sasha's fury that later builds the V-1s. See [[Book I]] § War track Phase 3; [[Sasha Veld]].
+At the [[01-63 The Jericho Demonstration|Jericho demonstration]], while [[Sasha Veld]] laughs like a madwoman at the destruction, a **poisoned arrow** is loosed at her from the treeline. **[[Vespera]] warns her.** Sasha **deflects it with her "bollocks" dagger**; the assassin escapes. Motif family with Jack's blade-catches: a sky-person stopping a lethal point by hand. Seeds the later empress-reversal (neutral nobles watch the sky-giantess swat a poisoned arrow). Feeds Sasha's fury that later builds the V-1s. See [[Book I]] § War track Phase 3; [[Sasha Veld]].
 
 ## Book I forest (locked — 2026-09-11)
 

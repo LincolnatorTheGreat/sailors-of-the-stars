@@ -1,7 +1,7 @@
 ---
 type: scene
 title: Richter's Wreck
-sequence: 74
+sequence: 88
 act: 3
 chapter: 3
 status: idea
@@ -16,7 +16,7 @@ characters:
 location: ""
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/Richter's Wreck - Notes.md
 created: 2026-09-12
-modified: 2026-09-24
+modified: 2026-09-26
 sourceNote: "[[Richter]]"
 wordcount: 157
 ---

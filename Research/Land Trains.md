@@ -15,7 +15,7 @@ tags:
 
 **Land trains** carry the thunder run: the Book I march on the capital. They **supersede "trucks" on the thunder run** (locked — 2026-09-26; CO-30). They use the [[Engineering Vehicle Powertrain]], built by [[Sasha Veld]].
 
-> [!NOTE] Created 2026-09-26 from CO-30 Part 6, in Lincoln's wording. Superseded "trucks" text is struck, not deleted, on [[Colonial Side#Book I — the march on the capital (locked — 2026-09-18)|Colonial Side § Book I — the march on the capital]], [[Engineering Vehicle Powertrain#Trucks and cargo zeppelins (locked — 2026-09-18)|Engineering Vehicle Powertrain § Trucks and cargo zeppelins]] and [[Book I Outline]] ch. 61. Thunder-run air combat (CO-30 Part 7) lives on [[Air Arm#Part 7 — Thunder-run air combat — proximity fuzes retimed (locked — 2026-09-26; CO-30)|Air Arm § Part 7]] and [[Richter#Thunder-run medevac escort and wyvern duels (locked — 2026-09-18)|Richter § Thunder-run medevac escort]].
+> [!NOTE] Created 2026-09-26 from CO-30 Part 6, in Lincoln's wording. Superseded "trucks" text is struck, not deleted, on [[Colonial Side#Book I — the march on the capital (locked — 2026-09-18)|Colonial Side § Book I — the march on the capital]], [[Engineering Vehicle Powertrain#Trucks and cargo zeppelins (locked — 2026-09-18)|Engineering Vehicle Powertrain § Trucks and cargo zeppelins]] and [[Book I Outline]] ch. 74. Thunder-run air combat (CO-30 Part 7) lives on [[Air Arm#Part 7 — Thunder-run air combat — proximity fuzes retimed (locked — 2026-09-26; CO-30)|Air Arm § Part 7]] and [[Richter#Thunder-run medevac escort and wyvern duels (locked — 2026-09-18)|Richter § Thunder-run medevac escort]].
 
 ## Land trains and the thunder run (locked — 2026-09-26; CO-30)
 
@@ -43,7 +43,7 @@ tags:
 
 - [[Colonial Side#Book I — the march on the capital (locked — 2026-09-18)|Colonial Side § the march]]: "trucks" → land trains. The cargo zeppelins stay.
 - [[Engineering Vehicle Powertrain#Trucks and cargo zeppelins (locked — 2026-09-18)|Engineering Vehicle Powertrain § Trucks]]: the thunder run uses land trains. *(derived — CO-30)* Individual trucks follow once engines are mass-produced, in Book II.
-- [[Book I Outline]] ch. 61: add land trains to "Tooling for the offensive". The specialist engineering vehicles (Crabs, Bobbins, dozers, bridgelayers) keep their own engines.
+- [[Book I Outline]] ch. 74: add land trains to "Tooling for the offensive". The specialist engineering vehicles (Crabs, Bobbins, dozers, bridgelayers) keep their own engines.
 
 ---
 

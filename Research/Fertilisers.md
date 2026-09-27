@@ -18,7 +18,7 @@ tags:
 
 # Fertilisers
 
-The colonists' nitrogen chain and the fertilisers it feeds: the **calcium carbide arc furnace** and **Frank–Caro process** running alongside the **Birkeland–Eyde arc reactor**, **ammonium nitrate** made from the two streams, and the **slow-release fertilisers** that keep nitrogen, phosphorus and minerals in the soil instead of washing off as runoff. In Book I the chain is introduced in the new chapter **Controlled Lightning** ([[Book I Outline#New chapter (pending renumbering) — Controlled Lightning|Book I Outline § Controlled Lightning]]) and scaled up by the stationary PDE–Tesla plant in **Turbines** ([[Book I Outline#New chapter (pending renumbering) — Turbines|Book I Outline § Turbines]]). It feeds [[Helen Reed]]'s farming program as much as the explosives and the Jericho rockets.
+The colonists' nitrogen chain and the fertilisers it feeds: the **calcium carbide arc furnace** and **Frank–Caro process** running alongside the **Birkeland–Eyde arc reactor**, **ammonium nitrate** made from the two streams, and the **slow-release fertilisers** that keep nitrogen, phosphorus and minerals in the soil instead of washing off as runoff. In Book I the chain is introduced in the new chapter **Controlled Lightning** ([[Book I Outline#New chapter 53 — Controlled Lightning|Book I Outline § Controlled Lightning]]) and scaled up by the stationary PDE–Tesla plant in **Turbines** ([[Book I Outline#New chapter 60 — Turbines|Book I Outline § Turbines]]). It feeds [[Helen Reed]]'s farming program as much as the explosives and the Jericho rockets.
 
 > [!NOTE] Created 2026-09-26 from CO-34 (rev. 39) Parts 1, 1.1, 2 and 3, in Lincoln's wording and structure. "rev. N" markers refer to CO-34's own revisions. Real-world names below (Frank–Caro, Birkeland–Eyde, Linde, Haber–Bosch, Bosch–Meiser, Thomas, the Tennessee Valley Authority, Osmocote, Ostara's Crystal Green, Oppau, Texas City, Beirut, *terra preta*, etc.) are precedents, not in-world names.
 >
@@ -26,7 +26,7 @@ The colonists' nitrogen chain and the fertilisers it feeds: the **calcium carbid
 >
 > **Explosives rule (CO-34 standing rules):** chemistry and agriculture may be recorded in full detail, but **no explosive formulations, ratios or preparation** are recorded. Part 2 records ammonium nitrate's **roles only**.
 >
-> **Chapter numbers.** CO-34 uses Lincoln's old outline numbers and decimal placeholders ("45.5"). New chapters are **pending renumbering** (CO-34 Part 10, not yet applied; see [[Book I Outline#CO-34 Part 10 — pending renumbering plan (NOT applied)|Book I Outline § CO-34 Part 10]]). They are identified here by title and position only.
+> **Chapter numbers.** CO-34 uses Lincoln's old outline numbers and decimal placeholders ("45.5"). ~~New chapters are **pending renumbering** (CO-34 Part 10, not yet applied). They are identified here by title and position only.~~ — superseded — CO-34: the renumbering was applied on 2026-09-26 ([[Book I Outline#CO-34 Part 10 — renumbering plan (applied — 2026-09-26)|Book I Outline § CO-34 Part 10]]). Controlled Lightning is **ch. 53** ([[01-53 Controlled Lightning]]) and Turbines is **ch. 60** ([[01-60 Turbines]]); other chapter numbers on this page are the applied numbers.
 
 ---
 
@@ -60,7 +60,7 @@ The colonists' nitrogen chain and the fertilisers it feeds: the **calcium carbid
   - *(derived — CO-34)* Uses: [[Lucius Aurelian|Lucius]]'s gold and silver mine (CO-32), and quarrying limestone and basalt. It replaces black powder for blasting.
   - *(derived — CO-34)* Strictly, "ANFO" names the fuel-oil version. Ammonium-nitrate mining explosives have historically used various carbon fuels, so a tar-fuelled mix is period-plausible. Tar is a by-product of charcoal-making and timber gasification.
   - *Recording rule (CO-34 standing rules):* the use only is recorded. **No formulations, ratios or preparation details.** None are recorded anywhere in the vault.
-- **Supersedes** the CO-31 derived note treating **calcium nitrate** as the fertiliser product (in [[Book I Industry#Part 5 — Farm machinery, ch. 54 (locked — 2026-09-26; CO-31)|Book I Industry § Part 5 — Farm machinery]] and [[Colonial Side#Nitrates (locked — 2026-09-16)|Colonial Side § Nitrates]]). Struck through in both places, marked superseded — CO-34.
+- **Supersedes** the CO-31 derived note treating **calcium nitrate** as the fertiliser product (in [[Book I Industry#Part 5 — Farm machinery, ch. 65 (locked — 2026-09-26; CO-31)|Book I Industry § Part 5 — Farm machinery]] and [[Colonial Side#Nitrates (locked — 2026-09-16)|Colonial Side § Nitrates]]). Struck through in both places, marked superseded — CO-34.
 - *(derived — CO-34)* Ammonium nitrate is about **34% nitrogen**, roughly double calcium nitrate. It also absorbs water and cakes, so it needs **dry storage** and, for drills, **prilled** (pelletised) product.
 - *(derived — CO-34)* Safety: ammonium nitrate is an oxidiser. Large stored masses have caused major industrial disasters (Oppau 1921, Texas City 1947, Beirut 2020). Store it in limited quantities, away from fuels and fire.
 - *(derived — CO-34, candidate)* A safer farm form is **calcium ammonium nitrate**: ammonium nitrate blended with ground **limestone**. It is standard in Europe, much less hazardous, and uses limestone they already quarry.
@@ -128,7 +128,7 @@ Lincoln wants fertilisers that release nitrogen, phosphorus and minerals **slowl
   - Precedent: Amazonian *terra preta*.
 - **Legumes and the four-field rotation** (clover; already locked for [[Helen Reed]]) fix nitrogen biologically and hold it in organic matter.
 - **Placement and timing.**
-  - Band fertiliser beside the seed with the **CO-31 fertiliser drill** ([[Book I Industry#Part 5 — Farm machinery, ch. 54 (locked — 2026-09-26; CO-31)|Book I Industry § Part 5]]), rather than broadcasting it.
+  - Band fertiliser beside the seed with the **CO-31 fertiliser drill** ([[Book I Industry#Part 5 — Farm machinery, ch. 65 (locked — 2026-09-26; CO-31)|Book I Industry § Part 5]]), rather than broadcasting it.
   - Split applications through the season.
   - Cover crops over winter, contour ploughing, and terraces to stop erosion.
 
@@ -136,11 +136,11 @@ Lincoln wants fertilisers that release nitrogen, phosphorus and minerals **slowl
 
 ## Where it lands in Book I (CO-34)
 
-- **Controlled Lightning** (new chapter, pending renumbering; after ch. 45 The Mail Machine, before ch. 46 Interlude — Cloudrunner's Second Capture): the **Birkeland–Eyde nitrate plant** and the **carbide arc furnace and Frank–Caro chain** (Part 1) are introduced there, powered by **waterwheels, alternators and transformers** the local smiths build themselves. This resolves CO-34 flag 1 and supersedes the 2026-09-16 lock placing the arc plant in the mail-machine chapter. See [[Book I Outline#New chapter (pending renumbering) — Controlled Lightning|Book I Outline § Controlled Lightning]].
-- **Turbines** (new chapter, pending renumbering; after ch. 50 Sasha's Fury, before ch. 51 Court — The Pamphlet Reveal): the **stationary PDE–Tesla turbine plant** on **water gas** from the cyclic wood-pyrolysis retorts scales nitrate production up to hundreds of kg of nitrogen a day. Its by-products feed this page: **wood tar** (the tar-fuelled mining explosive, Part 2), leftover **charcoal** (the carbide furnace, Part 1, and **biochar**, Part 3), and **ash** (potash). See [[Book I Outline#New chapter (pending renumbering) — Turbines|Book I Outline § Turbines]].
+- **Controlled Lightning** (new chapter, ch. 53, [[01-53 Controlled Lightning]]; after ch. 52 The Mail Machine, before ch. 55 Interlude — Cloudrunner's Second Capture): the **Birkeland–Eyde nitrate plant** and the **carbide arc furnace and Frank–Caro chain** (Part 1) are introduced there, powered by **waterwheels, alternators and transformers** the local smiths build themselves. This resolves CO-34 flag 1 and supersedes the 2026-09-16 lock placing the arc plant in the mail-machine chapter. See [[Book I Outline#New chapter 53 — Controlled Lightning|Book I Outline § Controlled Lightning]].
+- **Turbines** (new chapter, ch. 60, [[01-60 Turbines]]; after ch. 59 Sasha's Fury, before ch. 61 Court — The Pamphlet Reveal): the **stationary PDE–Tesla turbine plant** on **water gas** from the cyclic wood-pyrolysis retorts scales nitrate production up to hundreds of kg of nitrogen a day. Its by-products feed this page: **wood tar** (the tar-fuelled mining explosive, Part 2), leftover **charcoal** (the carbide furnace, Part 1, and **biochar**, Part 3), and **ash** (potash). See [[Book I Outline#New chapter 60 — Turbines|Book I Outline § Turbines]].
 - **Fertiliser first, and the same plant later feeds the Jericho rockets** stays true ([[Colonial Side#Nitrates (locked — 2026-09-16)|Colonial Side § Nitrates]]).
-- **Helen's farming.** The Book I slow-release approach (calcium cyanamide spread 1–2 weeks before sowing, and biochar) joins the four-field rotation and the CO-31 drills ([[Helen Reed]]; [[Book I Industry#Part 5 — Farm machinery, ch. 54 (locked — 2026-09-26; CO-31)|Book I Industry § Part 5]]).
-- **The poisoning.** *(derived — CO-34)* By Movement Three the water-gas retorts exist, and steam over hot charcoal is exactly how charcoal is **activated**, so Helen can have true activated carbon (CO-34 Part 9.3; [[Book I Outline#New chapter (pending renumbering) — The Poisoning|Book I Outline § The Poisoning]]).
+- **Helen's farming.** The Book I slow-release approach (calcium cyanamide spread 1–2 weeks before sowing, and biochar) joins the four-field rotation and the CO-31 drills ([[Helen Reed]]; [[Book I Industry#Part 5 — Farm machinery, ch. 65 (locked — 2026-09-26; CO-31)|Book I Industry § Part 5]]).
+- **The poisoning.** *(derived — CO-34)* By Movement Three the water-gas retorts exist, and steam over hot charcoal is exactly how charcoal is **activated**, so Helen can have true activated carbon (CO-34 Part 9.3; [[Book I Outline#New chapter 75 — The Poisoning|Book I Outline § The Poisoning]]).
 - **SEMTECH.** *(derived — CO-34, banked)* Acetylene from the carbide furnace gives the SEMTECH membranes a second, carbide-based route to PVC (1.1; [[SEMTECH]]).
 
 ## Open flags (CO-34 Part 4, flags 2–3; awaiting Lincoln)
@@ -154,7 +154,7 @@ The full CO-34 flag list is on [[Book I Outline#CO-34 open flags (Part 4; awaiti
 
 - [[Colonial Side]] § Nitrates (Parts 1–2; placement and calcium-nitrate notes struck) and § 2.1 Propulsion & Logistics (RDE-combustor turbines).
 - [[Book I Industry]] § Part 5 — the fertiliser-drill note (calcium nitrate struck; ammonium nitrate).
-- [[Book I Outline]] — ch. 45 (arc plant struck, moved to Controlled Lightning), the new chapters Controlled Lightning and Turbines.
+- [[Book I Outline]] — ch. 52 (arc plant struck, moved to Controlled Lightning), the new chapters Controlled Lightning and Turbines.
 - [[Helen Reed]] — see-also to this page.
 - [[SEMTECH]] — see-also (acetylene route to PVC, banked).
 

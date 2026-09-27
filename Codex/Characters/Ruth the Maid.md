@@ -61,7 +61,7 @@ She is the only person who told him he was worth something. ~~That is why she di
 
 ## Book I — The Ladies' Intelligence (accepted proposal — CO-34)
 
-- New chapter [[Book I Outline#New chapter (pending renumbering) — The Ladies' Intelligence|The Ladies' Intelligence]] (after ch. 43 Photography → Microdot → Fab, before ch. 44 The Bible Drop; **her POV**; pending renumbering; placement set by Claude, Lincoln to confirm — CO-34 flag 19). News from inside the palace reaches the manor through the secret **Ladies of Our Martyr**, carrying court moves the away team can't otherwise see. It is the same network that extracts the flipped spy's family in The Drone. It gives Ruth an active role in the war track, and leads into The Bible Drop, where a nursemaid tells Faustina about the press.
+- New chapter [[Book I Outline#New chapter 50 — The Ladies' Intelligence|The Ladies' Intelligence]] (after ch. 49 Photography → Microdot → Fab, before ch. 51 The Bible Drop; **her POV**; ch. 50; placement set by Claude, Lincoln to confirm — CO-34 flag 19). News from inside the palace reaches the manor through the secret **Ladies of Our Martyr**, carrying court moves the away team can't otherwise see. It is the same network that extracts the flipped spy's family in The Drone. It gives Ruth an active role in the war track, and leads into The Bible Drop, where a nursemaid tells Faustina about the press.
 
 ## Book I — the night she meant to take it (locked — 2026-09-16; corrected)
 

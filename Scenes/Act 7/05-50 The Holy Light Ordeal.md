@@ -1,7 +1,7 @@
 ---
 type: scene
 title: The Holy Light Ordeal
-sequence: 100
+sequence: 114
 act: 7
 chapter: 7
 status: idea
@@ -17,7 +17,7 @@ characters:
 location: ""
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Holy Light Ordeal - Notes.md
 created: 2026-09-12
-modified: 2026-09-24
+modified: 2026-09-26
 sourceNote: "[[Narcissah]]"
 wordcount: 1116
 ---

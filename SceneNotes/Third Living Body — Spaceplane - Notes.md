@@ -1,6 +1,6 @@
 # Third Living Body — Spaceplane — Notes
 
-Scene file: [[05-33 Third Living Body — Spaceplane]] (`Scenes/Act 6/`, seq 85, Book VI).
+Scene file: [[05-33 Third Living Body — Spaceplane]] (`Scenes/Act 6/`, seq 99 (was 85 — CO-34), Book VI).
 
 ## Raid model — blocking (locked — 2026-09-24; CO-28)
 

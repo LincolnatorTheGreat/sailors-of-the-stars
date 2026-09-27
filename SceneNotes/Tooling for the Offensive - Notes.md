@@ -1,6 +1,6 @@
-### Scene notes — [[01-61 Tooling for the Offensive]] (locked reference)
+### Scene notes — [[01-74 Tooling for the Offensive]] (locked reference)
 
-> [!NOTE] Blocking and beats live here — the scene file is the manuscript. See [[01-61 Tooling for the Offensive]] for the page. See [[Scene Index]] and [[Locked Scene Timeline]] for current timeline placement.
+> [!NOTE] Blocking and beats live here — the scene file is the manuscript. See [[01-74 Tooling for the Offensive]] for the page. See [[Scene Index]] and [[Locked Scene Timeline]] for current timeline placement.
 
 ### Land trains for the march (locked — 2026-09-26; CO-30)
 
@@ -14,5 +14,5 @@ Full lock: [[Land Trains#Land trains and the thunder run (locked — 2026-09-26;
 
 ### Crossbow combat debut (locked — 2026-09-26; CO-31)
 
-- The thunder run (ch. 61–63) is the compound crossbows' **combat debut**, fired from the land-train wagons under the "anyone who fights them gets blasted" doctrine. Legion bolts are steel-tube, crucible-steel-pointed armour-piercing loads.
+- The thunder run (ch. 74–77) is the compound crossbows' **combat debut**, fired from the land-train wagons under the "anyone who fights them gets blasted" doctrine. Legion bolts are steel-tube, crucible-steel-pointed armour-piercing loads.
 - See [[Book I Industry#Part 4 — Steel-shafted crossbow bolts and compound crossbows (locked — 2026-09-26; CO-31)|Book I Industry § Part 4 — Crossbows]] · [[Land Trains]].

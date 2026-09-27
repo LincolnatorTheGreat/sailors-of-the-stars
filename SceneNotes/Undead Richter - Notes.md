@@ -1,6 +1,6 @@
 # Undead Richter — Notes
 
-Scene file: [[05-34 Undead Richter]] (`Scenes/Act 4/`, seq 77, Book IV).
+Scene file: [[05-34 Undead Richter]] (`Scenes/Act 4/`, seq 91 (was 77 — CO-34), Book IV).
 
 ## Placement and blocking (locked — 2026-09-24; CO-28)
 

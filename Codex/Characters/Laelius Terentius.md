@@ -37,8 +37,8 @@ tags:
 
 ### The truth revealed (locked — 2026-09-24; CO-27)
 
-- **Ch. 31 (the local noble):** When Constantine meets [[Varro Terentius|Varro]], Varro reveals that **Laelius has wanted to meet him again ever since, and never hated him**. The boy **begged his father for years** to be allowed to go play with Constantine. **At this point Varro sends Laelius a letter.** That letter is what makes Laelius **go AWOL** from the navy and arrive **some time later**. See [[01-31 The Local Noble]] · [[The Local Noble - Notes]].
-- **Ch. 34 (new):** Laelius arrives, from Constantine's POV. This is where the spymaster's lie is fully overturned. Do not invent further beats. Blocking beyond "arrives; the lie is overturned" is **OPEN**. See [[01-34 Laelius Arrives]] · [[Laelius Arrives - Notes]].
+- **Ch. 32 (the local noble):** When Constantine meets [[Varro Terentius|Varro]], Varro reveals that **Laelius has wanted to meet him again ever since, and never hated him**. The boy **begged his father for years** to be allowed to go play with Constantine. **At this point Varro sends Laelius a letter.** That letter is what makes Laelius **go AWOL** from the navy and arrive **some time later**. See [[01-32 The Local Noble]] · [[The Local Noble - Notes]].
+- **Ch. 36 (new):** Laelius arrives, from Constantine's POV. This is where the spymaster's lie is fully overturned. Do not invent further beats. Blocking beyond "arrives; the lie is overturned" is **OPEN**. See [[01-36 Laelius Arrives]] · [[Laelius Arrives - Notes]].
 - **OPEN:** whether Varro believed the spymaster's story about his son's ejection (CO-27 Part 4 flag — do not decide).
 
 ## Later career (locked — 2026-09-20)
@@ -73,4 +73,4 @@ tags:
 
 ## Related
 
-- [[Constantine Aurelian]] · [[Varro Terentius]] · [[House Terentius]] · [[Lucius Aurelian]] § First ally · [[Saxton Hale]] · [[Richter]] · [[Suzu — Tamamo's successor daughter]] · [[Inari Tamamo]] · [[Book I Outline]] ch. 31 / 34
+- [[Constantine Aurelian]] · [[Varro Terentius]] · [[House Terentius]] · [[Lucius Aurelian]] § First ally · [[Saxton Hale]] · [[Richter]] · [[Suzu — Tamamo's successor daughter]] · [[Inari Tamamo]] · [[Book I Outline]] ch. 32 / 36

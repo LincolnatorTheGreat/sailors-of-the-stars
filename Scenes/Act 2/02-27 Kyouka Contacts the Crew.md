@@ -1,7 +1,7 @@
 ---
 type: scene
 title: Kyouka Contacts the Crew
-sequence: 70
+sequence: 84
 act: 2
 chapter: 2
 status: idea
@@ -13,7 +13,7 @@ characters:
 location: ""
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/Kyouka Contacts the Crew - Notes.md
 created: 2026-09-12
-modified: 2026-09-24
+modified: 2026-09-26
 sourceNote: "[[Kyouka]]"
 wordcount: 285
 ---

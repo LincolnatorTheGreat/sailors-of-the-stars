@@ -6,7 +6,7 @@ aliases:
   - the Educated Slave
   - Educated Slave
 created: 2026-09-24
-modified: 2026-09-24
+modified: 2026-09-26
 tags:
   - sailors-of-the-stars/Arc/Lizardman_Invasion
   - sailors-of-the-stars/Book/IV
@@ -23,7 +23,7 @@ tags:
 ## Established canon (locked — 2026-09-24; CO-28)
 
 - **The Educated Slave is Restituta.**
-- **Her adoptive mother is [[Galla]]**: Helen's ch. 26 villager/patient POV ([[01-26 Helen, the Local Doctor]]), later one of the ch. 41 victims ([[01-41 Helen's Optimism Cracks]]). **Galla was infertile, so she adopted Restituta from an [[The Imperial Nursemaids|Imperial Nursemaid]] orphanage.**
+- **Her adoptive mother is [[Galla]]**: Helen's ch. 27 villager/patient POV ([[01-27 Helen, the Local Doctor]]), later one of the ch. 47 victims ([[01-47 Helen's Optimism Cracks]]). **Galla was infertile, so she adopted Restituta from an [[The Imperial Nursemaids|Imperial Nursemaid]] orphanage.**
 - **Birth:** Restituta is the **exposed firstborn child of [[Dominicus Aurelian]]**. She was exposed because she was born before any male heir, rescued into an Imperial Nursemaid orphanage, and later adopted by Galla.
   - She is **not** related to [[Ruth the Maid|Ruth]].
   - The Nursemaids only have reach inside the imperial house they serve, not every noble house.

@@ -24,7 +24,7 @@ Power from [[Jīnshū]]: concentrator photovoltaics and orbital sunlight mirrors
 >
 > **Engineering depth (CO-33 standing rules):** the engineering depth limit applies only to detailed missile guidance circuitry. Everything here may be recorded in full detail.
 >
-> **Chapter numbers.** CO-33's chapter key uses numbers that do not all match the current [[Book I Outline]] (the CO-27 renumbering). Every chapter is matched **by title**. Lincoln's wording is copied as written, with the vault chapter added in square brackets. See § Chapter key below. The new chapters are therefore **vault ch. 25.5** ([[01-25.5 The Workshop]]; CO-33's "ch. 26.5") and **vault ch. 36.5** ([[01-36.5 Electrochemistry]]).
+> **Chapter numbers.** CO-33's chapter key uses numbers that do not all match the current [[Book I Outline]] (the CO-27 renumbering). Every chapter is matched **by title**. Lincoln's wording is copied as written, with the vault chapter added in square brackets. See § Chapter key below. The new chapters are therefore **vault ch. 26** ([[01-26 The Workshop]]; CO-33's "ch. 26.5") and **vault ch. 39** ([[01-39 Electrochemistry]]).
 >
 > **Vault notes (tensions recorded, not ruled):**
 > - The CO-30 principle (Lincoln) is to "avoid anything that needs **silicon-level material purity** or semiconductor-grade manufacturing fussiness" ([[Jīnshū#Laser rods, seeker tubes and Gee receivers (locked — 2026-09-26; CO-30)|Jīnshū § Laser rods, seeker tubes and Gee receivers]]). Part 1's Jīnshū polysilicon cells are a silicon part, made on the lunar surface and used sparingly, which fits the Book II "semiconductors = Astrassil/Jīnshū fabs, used sparingly" lock. Whether the CO-30 principle was meant to cover PV cells as well as detectors is left for Lincoln.
@@ -39,40 +39,40 @@ CO-33's key (Book I Outline numbers → titles), with the vault chapter matched 
 
 | CO-33 ch. | Title | Vault chapter (by title) |
 |---|---|---|
-| 17 | Heaven | *[vault ch. 20, [[01-20 Heaven]]]* |
-| 21 | Helen Explains the Defibrillator | *[vault ch. 19, [[01-19 Helen's Defibrillator]]]* |
-| 22 | Marcus's Story | *[vault ch. 18, [[01-18 Marcus's Story]]]* |
-| 23 | Rebecca's Offer → On to the Manor | *[vault ch. 21, [[01-21 Ruth's Fertility Offer]]; the manor door is vault ch. 23]* |
-| 26 | Maps as Rent | *[vault ch. 25, [[01-25 Maps as Rent]]]* |
-| **26.5** | **The Workshop** (new; working title) | *[vault ch. 25.5, [[01-25.5 The Workshop]]]* |
-| 27 | Helen, the Local Doctor | *[vault ch. 26, [[01-26 Helen, the Local Doctor]]]* |
-| 33 | Furnaces | *[vault ch. 32, [[01-32 Furnaces]]]* |
-| 34 | Metrology and Bins | *[vault ch. 33, [[01-33 Metrology Before Machines]]]* |
-| 36 | Circuits, the Telegraph and the Heliograph | *[vault ch. 36, [[01-36 Circuits, Telegraph, Heliograph]] — matches]* |
-| **36.5** | **Electrochemistry** (new; working title) | *[vault ch. 36.5, [[01-36.5 Electrochemistry]]]* |
-| 37 | The Legion Forms | *[vault ch. 37, [[01-37 The Legion Forms]] — matches]* |
-| 40 | The Relay Computer | *[vault ch. 40, [[01-40 The Relay Computer]] — matches]* |
-| 43 | Photography → Microdot → Fab | *[vault ch. 43, [[01-43 Photography, Microdot, fab]] — matches]* |
-| 45 | The Mail Machine and the Blueprint Machine | *[vault ch. 45, [[01-45 The Mail Machine]] — matches]* |
-| 53 | The Jericho Demonstration | *[vault ch. 53, [[01-53 The Jericho Demonstration]] — matches]* |
-| 54 | Interlude — Ploughshares | *[vault ch. 54, [[01-54 Interlude — Ploughshares]] — matches]* |
-| 61 | Tooling for the Offensive | *[vault ch. 61, [[01-61 Tooling for the Offensive]] — matches]* |
+| 17 | Heaven | *[now ch. 20, [[01-20 Heaven]]]* |
+| 21 | Helen Explains the Defibrillator | *[now ch. 19, [[01-19 Helen's Defibrillator]]]* |
+| 22 | Marcus's Story | *[now ch. 18, [[01-18 Marcus's Story]]]* |
+| 23 | Rebecca's Offer → On to the Manor | *[now ch. 21, [[01-21 Ruth's Fertility Offer]]; the manor door is vault ch. 23]* |
+| 26 | Maps as Rent | *[now ch. 25, [[01-25 Maps as Rent]]]* |
+| **26.5** | **The Workshop** (new; working title) | *[now ch. 26, [[01-26 The Workshop]]]* |
+| 27 | Helen, the Local Doctor | *[now ch. 27, [[01-27 Helen, the Local Doctor]]]* |
+| 33 | Furnaces | *[now ch. 33, [[01-33 Furnaces]]]* |
+| 34 | Metrology and Bins | *[now ch. 35, [[01-35 Metrology Before Machines]]]* |
+| 36 | Circuits, the Telegraph and the Heliograph | *[now ch. 38, [[01-38 Circuits, Telegraph, Heliograph]] — matches]* |
+| **36.5** | **Electrochemistry** (new; working title) | *[now ch. 39, [[01-39 Electrochemistry]]]* |
+| 37 | The Legion Forms | *[now ch. 41, [[01-41 The Legion Forms]] — matches]* |
+| 40 | The Relay Computer | *[now ch. 45, [[01-45 The Relay Computer]] — matches]* |
+| 43 | Photography → Microdot → Fab | *[now ch. 49, [[01-49 Photography, Microdot, fab]] — matches]* |
+| 45 | The Mail Machine and the Blueprint Machine | *[now ch. 52, [[01-52 The Mail Machine]] — matches]* |
+| 53 | The Jericho Demonstration | *[now ch. 63, [[01-63 The Jericho Demonstration]] — matches]* |
+| 54 | Interlude — Ploughshares | *[now ch. 65, [[01-65 Interlude — Ploughshares]] — matches]* |
+| 61 | Tooling for the Offensive | *[now ch. 74, [[01-74 Tooling for the Offensive]] — matches]* |
 
-**Numbering warning (CO-33).** The 2026-09-20 reorder moved outline chapters 24–27. Scene-file `sequence` numbers may not match outline chapter numbers in that range. In the archive Claude reviewed, `01-25` was Maps as Rent and `01-26` was Helen, the Local Doctor. **Place the new scenes by title, not by number** (Part 4).
-- *Vault check:* in the current vault, `01-25` is Maps as Rent and `01-26` is Helen, the Local Doctor, and since CO-27 the file numbers match the outline chapters. So the outline itself numbers Maps as Rent **ch. 25** and Helen, the Local Doctor **ch. 26**, and the new workshop chapter sits at **25.5**.
+**Numbering warning (CO-33).** The 2026-09-20 reorder moved outline chapters 24–28. Scene-file `sequence` numbers may not match outline chapter numbers in that range. In the archive Claude reviewed, `01-25` was Maps as Rent and `01-26` was Helen, the Local Doctor. **Place the new scenes by title, not by number** (Part 4).
+- *Vault check:* in the current vault, `01-25` is Maps as Rent and `01-26` is Helen, the Local Doctor, and since CO-27 the file numbers match the outline chapters. So the outline itself numbers Maps as Rent **ch. 25** and Helen, the Local Doctor **ch. 27**, and the new workshop chapter sits at **25.5**.
 
 ---
 
 ## Part 0 — The first power, Sasha's concentrator at the mansion (locked — 2026-09-26; CO-33 rev. 1)
 
 - **The first local electrical power is a small solar concentrator** that [[Sasha Veld]] sets up at **[[Lucius Aurelian]]'s mansion**.
-- **Waterwheels come later.** The locked ch. 45 waterwheel dynamo (mail machine, Birkeland–Eyde) stays, but it is **no longer the first power source**. Anywhere the vault implies otherwise, note that the concentrator came first. *(See [[Book I#The mail machine (locked — 2026-09-16)|Book I § The mail machine]] and [[Colonial Side#Nitrates (locked — 2026-09-16)|Colonial Side § Nitrates]].)*
+- **Waterwheels come later.** The locked ch. 52 waterwheel dynamo (mail machine, Birkeland–Eyde) stays, but it is **no longer the first power source**. Anywhere the vault implies otherwise, note that the concentrator came first. *(See [[Book I#The mail machine (locked — 2026-09-16)|Book I § The mail machine]] and [[Colonial Side#Nitrates (locked — 2026-09-16)|Colonial Side § Nitrates]].)*
 - **The mansion concentrator also heats water in a water heater**, so the **away team** ([[Away Team]]) **can take hot showers**.
-- *(derived — CO-33)* Downstream: it is the natural power source for the ch. 36 circuits and telegraph, and for Sasha's first small SEMTECH setup (CO-32 flag 6; [[SEMTECH#Part 1b — SEMTECH in Book I, and Lucius's mine (locked — 2026-09-26; CO-32 rev. 4)|SEMTECH § Part 1b]]).
+- *(derived — CO-33)* Downstream: it is the natural power source for the ch. 38 circuits and telegraph, and for Sasha's first small SEMTECH setup (CO-32 flag 6; [[SEMTECH#Part 1b — SEMTECH in Book I, and Lucius's mine (locked — 2026-09-26; CO-32 rev. 4)|SEMTECH § Part 1b]]).
 
 ### Preparation in orbit (locked — 2026-09-26; CO-33 rev. 3)
 
-- [[Sasha Veld]] prepares the first concentrator **while [[Ruth the Maid|Ruth]] is in Heaven** (aboard *[[Astrassil]]*; see ch. 17 onward *[vault: "Heaven" is ch. 20, [[01-20 Heaven]]; the orbit stretch runs from vault ch. 17, [[01-17 The Ascent — Daisy and the Plate]], to ch. 22]*).
+- [[Sasha Veld]] prepares the first concentrator **while [[Ruth the Maid|Ruth]] is in Heaven** (aboard *[[Astrassil]]*; see ch. 17 onward *[now: "Heaven" is ch. 20, [[01-20 Heaven]]; the orbit stretch runs from vault ch. 17, [[01-17 The Ascent — Daisy and the Plate]], to ch. 22]*).
 - She **prepares specifically for setting up a local workshop** before the away team descends to meet [[Lucius Aurelian]].
 - **What she brings down:**
   - the **PV panel** ([[Jīnshū]] heat-tolerant polysilicon, Part 1);
@@ -182,8 +182,8 @@ CO-33's key (Book I Outline numbers → titles), with the vault chapter matched 
 
 Applied to the Book I pages; full beats live in the scene notes. Summary:
 
-- **Vault ch. 25.5 — "The Workshop"** (CO-33's "ch. 26.5"; working title; Lincoln may retitle): [[01-25.5 The Workshop]] · [[The Workshop - Notes]]. Split out of ch. 25 (Maps as Rent; CO-33's "ch. 26"): the **gas-forge first light** moves here in full; new are the **solar concentrator going up** (Part 0), the **bubble-pump water heater** and the **first hot showers**, and the **iron-salt SEMTECH-membrane batteries**. POV **OPEN**.
-- **Vault ch. 36.5 — "Electrochemistry"** (working title; Lincoln may retitle): [[01-36.5 Electrochemistry]] · [[Electrochemistry - Notes]]. Immediately after the telegraph chapter ([[01-36 Circuits, Telegraph, Heliograph]]), before [[01-37 The Legion Forms]]: Sasha's small Book I SEMTECH selective-electrowinning set-up and the **beginning of practical chemistry lessons**. **Resolves CO-32 flag 6.** POV **OPEN**.
+- **Vault ch. 26 — "The Workshop"** (CO-33's "ch. 26.5"; working title; Lincoln may retitle): [[01-26 The Workshop]] · [[The Workshop - Notes]]. Split out of ch. 25 (Maps as Rent; CO-33's "ch. 26"): the **gas-forge first light** moves here in full; new are the **solar concentrator going up** (Part 0), the **bubble-pump water heater** and the **first hot showers**, and the **iron-salt SEMTECH-membrane batteries**. POV **OPEN**.
+- **Vault ch. 39 — "Electrochemistry"** (working title; Lincoln may retitle): [[01-39 Electrochemistry]] · [[Electrochemistry - Notes]]. Immediately after the telegraph chapter ([[01-38 Circuits, Telegraph, Heliograph]]), before [[01-41 The Legion Forms]]: Sasha's small Book I SEMTECH selective-electrowinning set-up and the **beginning of practical chemistry lessons**. **Resolves CO-32 flag 6.** POV **OPEN**.
 - Filenames follow [[Adding a Scene]] (`AA-SS Title.md`; "to insert between 9 and 10, use 9.5"): `01-25.5 The Workshop.md` and `01-36.5 Electrochemistry.md`, with `sequence: 25.5` and `sequence: 36.5`. No chapter was renumbered.
 
 ---
@@ -191,7 +191,7 @@ Applied to the Book I pages; full beats live in the scene notes. Summary:
 ## Where the change lands (CO-33)
 
 - [[Jīnshū#PV cells and orbital mirrors (locked — 2026-09-26; CO-33)|Jīnshū § PV cells and orbital mirrors]] — PV panel production; mirror production.
-- [[SEMTECH]] — CO-32 flag 2 answered here; Part 1b Book I power (the mansion concentrator) and the ch. 36.5 pointers.
+- [[SEMTECH]] — CO-32 flag 2 answered here; Part 1b Book I power (the mansion concentrator) and the ch. 39 pointers.
 - [[Book II#Industrialization track — SEMTECH and the steel timeline (locked — 2026-09-26; CO-32)|Book II § Industrialization track]] — scaled power, the crossover.
 - [[Medusa Drive#King David and the Death Star of David (locked — 2026-09-17)|Medusa Drive § King David and the Death Star of David]] — see-also only.
 - [[Book I#The mail machine (locked — 2026-09-16)|Book I § The mail machine]] and [[Book I#4a. Industry on the ground (do not stack with 4b/4c)|Book I § 4a]] — the waterwheel dynamo is no longer the first power.
@@ -200,7 +200,7 @@ Applied to the Book I pages; full beats live in the scene notes. Summary:
 - [[Lucius Aurelian#The mansion concentrator (locked — 2026-09-26; CO-33)|Lucius Aurelian § The mansion concentrator]]; [[Helen Reed#Penicillin program (locked — 2026-09-18)|Helen Reed § Penicillin program]].
 - [[Sasha Veld#Book I teaching (locked — 2026-09-07; gas forge Cycle 17 / 2026-09-22)|Sasha Veld § Book I teaching]]; [[Constantine Aurelian#Orbit — the CNC demonstration (locked — 2026-09-26; CO-33)|Constantine Aurelian § Orbit — the CNC demonstration]]; [[Brünnhild#The first workshop load (locked — 2026-09-26; CO-33)|Brünnhild § The first workshop load]]; [[Astrassil#Workshop preparation in orbit (locked — 2026-09-26; CO-33)|Astrassil § Workshop preparation in orbit]].
 - Waterwheel-first annotations: [[Book I Industry]] § Part 2, [[Colonial Side]] § Nitrates, [[The Mail Machine - Notes]].
-- Gas-forge "late ch. 25" pointers repointed to ch. 25.5: [[Maps as Rent - Notes]], [[Furnaces - Notes]], [[Metrology Before Machines - Notes]], [[Book I Contact]], [[Book I Industry]] § Part 1.
+- Gas-forge "late ch. 25" pointers repointed to ch. 26: [[Maps as Rent - Notes]], [[Furnaces - Notes]], [[Metrology Before Machines - Notes]], [[Book I Contact]], [[Book I Industry]] § Part 1.
 
 ---
 
@@ -215,10 +215,10 @@ Agent takes **no action** on any of these. Quoted verbatim from CO-33 Part 5 (nu
 5. **Name** for the mirror system: OPEN. Do not invent one.
 6. *(Partly resolved in rev. 4: new chapters 26.5 and 36.5. See Part 4.)* Still open:
    - where the CNC demonstration and the packing sit: ch. 21, ch. 22, or a new orbit chapter before ch. 23;
-   - the points of view for ch. 26.5 and 36.5.
+   - the points of view for ch. 26 and 39.
 7. *(Resolved in rev. 2: Jīnshū's heat-tolerant polysilicon cells run hot. See Part 1.)*
 
-> *Chapter note on flag 6 (vault numbering, by title):* "ch. 21" (Helen Explains the Defibrillator) is vault ch. 19 ([[01-19 Helen's Defibrillator]]); "ch. 22" (Marcus's Story) is vault ch. 18 ([[01-18 Marcus's Story]]); "before ch. 23" (Rebecca's Offer → On to the Manor) is before vault ch. 21 ([[01-21 Ruth's Fertility Offer]]). "Ch. 26.5" is vault ch. 25.5 ([[01-25.5 The Workshop]]); "36.5" is vault ch. 36.5 ([[01-36.5 Electrochemistry]]). Note that in the vault order Marcus's Story (18) and the defibrillator (19) come **before** Heaven (20), whereas CO-33's key lists Heaven first.
+> *Chapter note on flag 6 (vault numbering, by title):* "ch. 21" (Helen Explains the Defibrillator) is vault ch. 19 ([[01-19 Helen's Defibrillator]]); "ch. 22" (Marcus's Story) is vault ch. 18 ([[01-18 Marcus's Story]]); "before ch. 21" (Rebecca's Offer → On to the Manor) is before vault ch. 21 ([[01-21 Ruth's Fertility Offer]]). "Ch. 26.5" is vault ch. 26 ([[01-26 The Workshop]]); "36.5" is vault ch. 39 ([[01-39 Electrochemistry]]). Note that in the vault order Marcus's Story (18) and the defibrillator (19) come **before** Heaven (20), whereas CO-33's key lists Heaven first.
 
 ---
 

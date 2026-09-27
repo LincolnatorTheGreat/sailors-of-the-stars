@@ -3,7 +3,7 @@ type: research
 title: Sanctuary Theology
 researchType: worldbuilding
 created: 2026-09-12
-modified: '2026-09-16'
+modified: '2026-09-26'
 tags:
   - sailors-of-the-stars/Book/I
   - sailors-of-the-stars/Canon/Locked
@@ -17,11 +17,11 @@ Not one lecture. Three steps. Do not collapse them into the courtyard.
 
 ## 1. Same night as the bolt
 
-Moved to scene → [[01-27 The Courtyard Bolt]]
+Moved to scene → [[01-28 The Courtyard Bolt]]
 
 ## 2. Later sitting (locked — 2026-09-12)
 
-Moved to scene → [[01-27 The Courtyard Bolt]]
+Moved to scene → [[01-28 The Courtyard Bolt]]
 
 ## 3. Core conceit talk (already locked — 2026-09-10)
 

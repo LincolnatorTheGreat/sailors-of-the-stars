@@ -2,7 +2,7 @@
 type: note
 title: Open Questions
 created: 2026-09-12
-modified: 2026-09-24
+modified: 2026-09-26
 tags:
   - sailors-of-the-stars/Book/Endgame
   - sailors-of-the-stars/Book/I
@@ -56,7 +56,7 @@ Full working checklist: see [[TODO]]. This page tracks the plot-facing gaps that
 ## Resolved (moved — CO-27, 2026-09-24)
 
 - ~~Formal name… of the [[The Imperial Nursemaids]].~~ **RESOLVED (locked — 2026-09-19):** the names are the names: the **Imperial Nursemaids** (public order) and the **[[The Imperial Nursemaids#Ladies of Our Martyr|Ladies of Our Martyr]]** (the Christian secret order at its leadership; structure locked — 2026-09-24; CO-27). No third formal name.
-- ~~When does the mutual attraction with [[Sasha Veld]] begin.~~ **RESOLVED (locked):** the attraction with Sasha becomes mutual in **ch. 58** ([[Book I Outline]] ch. 58 — Constantine's conversion, late).
+- ~~When does the mutual attraction with [[Sasha Veld]] begin.~~ **RESOLVED (locked):** the attraction with Sasha becomes mutual in **ch. 71** ([[Book I Outline]] ch. 71 — Constantine's conversion, late).
 
 ---
 

@@ -1,6 +1,6 @@
-### Scene file — [[01-68 Faustina's Mask Off]]
+### Scene file — [[01-82 Faustina's Mask Off]]
 
-> [!NOTE] Scene notes for [[01-68 Faustina's Mask Off]]. Blocking and beats live here; the scene file is the manuscript.
+> [!NOTE] Scene notes for [[01-82 Faustina's Mask Off]]. Blocking and beats live here; the scene file is the manuscript.
 
 ### Continuity pointer — Greek curse irony (Cycle 21 — 2026-09-22)
 
@@ -9,13 +9,13 @@ In [[01-11 The Interrogation]] / [[The Interrogation - Notes]], Faustina claims 
 ### What the reader knows about Faustina's plant (locked — 2026-09-24; CO-27)
 
 - **Ch. 11 (The Interrogation):** the maid's interrogation of [[Faustina Aurelian|Faustina]] **confirms to the reader that Faustina planted the book**. She hides her **real motive** ([[The Interrogation - Notes]]).
-- **Ch. 68 (Mask Off):** in her screaming obscenities she **specifically says that planting the book was her plan**.
+- **Ch. 82 (Mask Off):** in her screaming obscenities she **specifically says that planting the book was her plan**.
 - [[Constantine Aurelian|Constantine]] does not learn it in Book I (unchanged) — he is not in Faustina's chambers for the mask-off.
 - Closes [[Book I — Structure Draft]] §22 "TO CONFIRM" flag.
 
 ## Merged beat notes — moved verbatim from the scene file (CO-27, 2026-09-24)
 
-> [!NOTE] These blocks sat under duplicate `## Draft` headings in [[01-68 Faustina's Mask Off]]. Moved here unchanged (Part 3.5); the scene file keeps one empty `## Draft`.
+> [!NOTE] These blocks sat under duplicate `## Draft` headings in [[01-82 Faustina's Mask Off]]. Moved here unchanged (Part 3.5); the scene file keeps one empty `## Draft`.
 
 > [!NOTE] Merged from `01-25 Book I Coda — First Succubus.md` — archived 2026-09-17 (canon preserved below)
 
@@ -27,7 +27,7 @@ In [[01-11 The Interrogation]] / [[The Interrogation - Notes]], Faustina claims 
 > This is locked canon, not prose. Draft the scene below the rule; keep
 > the locks intact or update the codex entry to match.
 
-Last movement of Book I with [[01-68 Faustina's Mask Off]]. **After** proposal/acceptance, Faustina’s tears exit, and [[01-66 The Crown of Thorns]] (Faustina absent from the execution). Consolidation candidate with 01-22.
+Last movement of Book I with [[01-82 Faustina's Mask Off]]. **After** proposal/acceptance, Faustina’s tears exit, and [[01-80 The Crown of Thorns]] (Faustina absent from the execution). Consolidation candidate with 01-22.
 
 Private chambers. She steps from a shadow in the courtesan dress, pins [[Faustina Aurelian]], is demanded as the beast, reveals the cock. Miscarriage talk. Gekker, hilt, flood. The nameless girl is six and not ripe. Shadow out.
 
