@@ -35,4 +35,4 @@ Do not build her a parallel sitcom. She exists when *Yumebari* is in frame.
 
 - **Engine:** nuclear lightbulb, same type as [[Brunnhild]] — see [[Nuclear Lightbulb Engines]].
 - **Book II — acclamation-day flyby (locked — 2026-09-18):** participates in the flyby airshow with Brünnhild, ejects candy on purple-synthetic-silk parachutes — see [[Brunnhild]] § Book II — the acclamation-day flyby.
-- [[Yume-tan]] · [[Brunnhild]] · [[Aelindoriel]] · [[Yume-tan's Captain]] · [[AI Roster]]
+- [[Yume-tan]] · [[Brunnhild]] · [[Aelindoriel]] · [[Keiko Amundsen]] · [[AI Roster]]

@@ -187,7 +187,7 @@ Air-to-air / air-defense store for Book II wyvern/aircraft threat. Also feeds [[
 
 ### Related
 
-- [[Book II]] · [[Orithyia]] · [[Air Marshal]] · [[Jīnshū]] · [[Fulvia]] · [[Richter]]
+- [[Book II]] · [[Orithyia]] · [[Jīnshū]] · [[Fulvia]] · [[Richter]]
 
 ---
 

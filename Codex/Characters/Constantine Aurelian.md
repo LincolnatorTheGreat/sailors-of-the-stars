@@ -24,7 +24,7 @@ startingPoint: On the run after being discovered with Scripture; hidden brillian
 goal: "To be worthy — later declared publicly: to become the archetype every future brave, wise, and great leader and hero will be cut from."
 expectedChange: "Hidden brilliance → sanctuary → conversion late Book I → proposal/acceptance with Sasha (end of Book I; wedding TO CONFIRM) → abdication coda / Crown of Thorns / Faustina mask-off order per RULED 2026-09-16 → restorer who still asks if he is worthy → the Inversion speech → fall after Narcissah's forgive-then-laugh scheme and Apotheosis (A10/A11: believes he forgave too late) → rise OPEN (Felix answer superseded; replacement OPEN) → epilogue: son takes the podium against the Satyr's daughter in the Apotheosis-vs-tracts replacement debate (A12)."
 created: 2026-09-12
-modified: 2026-09-26
+modified: 2026-09-27
 tags:
   - sailors-of-the-stars/Arc/Constantine
   - sailors-of-the-stars/Book/Endgame
@@ -38,6 +38,11 @@ tags:
   - sailors-of-the-stars/Theme/Sanctuary
   - sailors-of-the-stars/Theme/Succession
   - sailors-of-the-stars/Theme/Worth
+gallery:
+  - path: StoryLine/Sailors of the Stars/Images/Constantine Aurelian.jpg
+    caption: ""
+caseSensitive: false
+image: StoryLine/Sailors of the Stars/Images/Constantine Aurelian.jpg
 ---
 
 # Constantine Aurelian

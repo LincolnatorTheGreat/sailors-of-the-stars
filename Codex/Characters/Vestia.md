@@ -38,6 +38,9 @@ tags:
 - Her graft is from [[Tullia]]'s **centaur-slave** stock. When she impregnates **non-centaur women** and the pregnancy is **carried to term**, the typical outcome is an **umamusume-style horse girl** (humanoid hybrid), not a full centaur — same rule as [[Tullia]] § Centaur-graft offspring.
 - **[[Hippodamia]]** is not this pattern: she is a full centauress because her **mother** was a centaur. Vestia is a listed producer of the horse-girl hybrids; Hippodamia is not, unless separately locked.
 
+Visual reference:
+![[Vestia.jpg]]
+
 ## Related
 
 - [[Platonic Mage-Witches]] · [[Occidens]] · [[Fulvia]] · [[Kyouka]]

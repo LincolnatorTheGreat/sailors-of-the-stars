@@ -32,6 +32,9 @@ tags:
 - **Fertility medicine (locked — 2026-09-19):** her herblore/alchemy produces fertility potions that induce multiple pregnancies (usually triplets), with all but one reduced — Thalestris's reproduction is mundane fertility medicine, not sacrifice.
 - **Teleport infrastructure (locked — 2026-09-19):** she builds the fixed teleport circle in the underground coastal resistance base for the submarine's transfers.
 
+Visual reference:
+![[Tsubaki_catgirl_pirate_ninja.jpg]]
+
 ## Related
 
 - [[Thalestris]] · [[Amazons]] · [[Magic Systems]] §8

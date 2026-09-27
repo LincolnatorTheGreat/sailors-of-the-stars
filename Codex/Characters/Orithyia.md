@@ -7,7 +7,6 @@ gallery:
     caption: ""
 group: Local
 aliases:
-  - Orithya
   - Air Marshal
   - the Air Marshal
 created: 2026-09-19
@@ -22,7 +21,7 @@ tags:
 
 # Orithyia
 
-**Name:** Orithyia (locked — 2026-09-21; corrects the 2026-09-20 **Orithya** typo). Colonial handle remains **Air Marshal**. Old filename / short spelling **Orithya** is an alias only — stub at [[Orithya]]. Etymology only: Oreithyia / Orithyia, taken by the north wind. Do not lecture the name on the page.
+**Name:** Orithyia (locked — 2026-09-21; corrects the 2026-09-20 **Orithya** typo). Colonial handle remains **Air Marshal**.  Etymology only: Oreithyia / Orithyia, taken by the north wind. Do not lecture the name on the page.
 
 **Role:** Face of the wyvern orders' air-defense network; recurring personal rival of [[Saxton Hale]]'s wyvern-liberation missions — one antagonist unifying both threads. A **platonic mage witch succubus** specializing in **wind/air**. Lasting graft from [[Kyouka]] — counts in the ~twelve (locked — 2026-09-20: total succubi, Kyouka-limited). Fuel is narcissism over sky supremacy, not sadism (locked — 2026-09-21).
 
@@ -54,7 +53,7 @@ tags:
 - Runs **treetop raids on colonial airfields**, exploiting the **upward radar gap**.
 - Colonial response ladder: **turreted rocket launchers** (proximity-fused unguided rockets — [[Missile Design]] § Proximity-fused unguided rockets) → **guided missiles** when manual aiming fails.
 - Seeker difficulty: wyvern **35–40°C LWIR** beyond first-gen; **wing-beat micro-Doppler 1–3 Hz** workable.
-- Path: optical **SACLOS** → laser semi-active → radar beam-riding. Dedicated anti-wyvern SACLOS SAM evolved from Spearfish (~20–30 m rod lethal radius). Detail: [[Missile Design]] § SACLOS SAM path · [[Book II]] · [[Air Marshal]].
+- Path: optical **SACLOS** → laser semi-active → radar beam-riding. Dedicated anti-wyvern SACLOS SAM evolved from Spearfish (~20–30 m rod lethal radius). Detail: [[Missile Design]] § SACLOS SAM path · [[Book II]] · [[Orithyia]].
 
 ### The air arm against the wyvern orders (locked — 2026-09-26; CO-30)
 

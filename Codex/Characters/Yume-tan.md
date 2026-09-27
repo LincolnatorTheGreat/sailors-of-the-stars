@@ -23,7 +23,7 @@ tags:
 **Affiliation:** Industrial setup in the asteroid belt and on other worlds  
 **Presentation Style:** Anime / ecchi magical girl (deliberately non-photorealistic)  
 **Style of address:** 💫magical girl Yume-tan!💫 or Yume-tan to friends
-**Captain:** [[Yume-tan's Captain]] (personal name still open; not an admiral)
+**Captain:** [[Keiko Amundsen]]
 **Hull christening:** ***Yumebari*** (夢張り — stretching a dream / drawing a bow). She *is* the runabout the way Dori is *Astrassil*. Two names, one person.
 
 ## Overview
@@ -82,7 +82,7 @@ Magical-girl cartoon animal mascots. **Nameless.** Not arachne triplets. Not met
 
 ## Relationships
 - **[[Aelindoriel]]**: Gag partner and friend when both are present. Flying tackle into cleavage is the standard hello.
-- **[[Yume-tan's Captain]]**: Her captain. Builder, not a second Brandt. Not an admiral.
+- **[[Keiko Amundsen]]**: Her captain. Builder, not a second Brandt. Not an admiral.
 - **[[Utsutsu]]**: Carried spaceplane. Straight man. Waking life.
 - **[[Mother Edith]]**: The bow gag. Edith's eyes stay shut unless someone is actually hurt.
 - Flirtation / rivalry dynamic is lighter; the Confucian AI is more flustered by the mining dwarf than by Yume-tan.
@@ -96,8 +96,7 @@ Name form is intentional: “Magical Girl Yume-tan” in full, “Yume-tan” am
 Cast-trim lock 2026-09-09: redundant full pioneer ships bloat the cast even if the architecture is tidy. She does belt and off-world industrial setup. Keep her on that job.
 
 ## Open
-- [[Yume-tan's Captain]] personal name
 - Utsutsu visual beyond petite foil
 
 ## Related
-- [[Aelindoriel]] · [[Utsutsu]] · [[Brunnhild]] · [[Mother Edith]] · [[Yume-tan's Captain]] · [[Jīnshū]] · [[Mimir]] · [[AI Backup]] · [[AI Roster]]
+- [[Aelindoriel]] · [[Utsutsu]] · [[Brunnhild]] · [[Mother Edith]] · [[Keiko Amundsen]] · [[Jīnshū]] · [[Mimir]] · [[AI Backup]] · [[AI Roster]]

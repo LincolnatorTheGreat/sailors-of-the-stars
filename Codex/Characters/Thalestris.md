@@ -3,10 +3,17 @@ name: Thalestris
 type: character
 title: Thalestris
 created: 2026-09-19
-modified: 2026-09-26
+modified: 2026-09-27
 tags:
   - sailors-of-the-stars/Character
   - sailors-of-the-stars/Faction/Amazons
+gallery:
+  - path: StoryLine/Sailors of the Stars/Images/Thalestris.jpg
+    caption: ""
+  - path: StoryLine/Sailors of the Stars/Images/Thalestris_boarding.jpg
+    caption: ""
+caseSensitive: false
+image: StoryLine/Sailors of the Stars/Images/Thalestris.jpg
 ---
 
 # Thalestris (locked — 2026-09-19)

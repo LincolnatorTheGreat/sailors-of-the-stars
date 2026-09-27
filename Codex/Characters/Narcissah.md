@@ -23,7 +23,7 @@ secrets: "Does not know Uncle Marcus is her father (and he does not know until t
 startingPoint: "Authentic monster for centuries — gleefully filled the mold; molded in, not a secret good girl. Inverted basilisk: wants you to fail; sculpture betrayal is a known test; open mockery then praise for passing; some pass and she breaks them again; greatest glaring lie — honest truth actively refused."
 expectedChange: "Third pole of the Basilisk-dive: looks back when the love-lie collapses. Square: appreciates artistry while screaming; one last scheme — extract Constantine's world-saving forgiveness, then laugh in his face. When he forgives, sees herself in his eyes; actual repentance (not an act). Holy Light ladder (A9); ash / Apotheosis filming."
 created: 2026-09-12
-modified: 2026-09-24
+modified: 2026-09-27
 tags:
   - sailors-of-the-stars/Book/Endgame
   - sailors-of-the-stars/Canon/Locked
@@ -36,6 +36,17 @@ tags:
   - sailors-of-the-stars/Theme/Pride
   - sailors-of-the-stars/Theme/Worth
   - sailors-of-the-stars/Tradition/Necromancers
+gallery:
+  - path: StoryLine/Sailors of the Stars/Images/Narcissah.jpg
+    caption: court lady
+  - path: StoryLine/Sailors of the Stars/Images/Narcissah_priestess.jpg
+    caption: priestess
+  - path: StoryLine/Sailors of the Stars/Images/Narcissah_sculptures.jpg
+    caption: sculptures
+  - path: StoryLine/Sailors of the Stars/Images/Narcissah_casual_home.jpg
+    caption: home casual
+caseSensitive: false
+image: StoryLine/Sailors of the Stars/Images/Narcissah_sculptures.jpg
 ---
 
 # Nar'ciss'ah

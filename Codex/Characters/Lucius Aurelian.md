@@ -20,7 +20,7 @@ formativeMemories: Young Constantine (age 11–12) impressed him at a birthday p
 startingPoint: Stoic scholar-lord on extra-capital estates after the court blocked his attempt to interrupt the figurehead system.
 expectedChange: "Book I: reconstructs what industrial civilization is and why his world sat in the bucket. Endgame: learns the paperclip-maximizer threat; tells Constantine he has completed the philosophical argument from Two Catches Only and that the student has finally surpassed the teacher."
 created: 2026-09-12
-modified: 2026-09-26
+modified: 2026-09-27
 tags:
   - sailors-of-the-stars/Arc/Felix
   - sailors-of-the-stars/Arc/Lucius_Realization
@@ -31,6 +31,11 @@ tags:
   - sailors-of-the-stars/Race/Human
   - sailors-of-the-stars/Theme/Sanctuary
   - sailors-of-the-stars/Tradition/Platonic_Mages
+gallery:
+  - path: StoryLine/Sailors of the Stars/Images/Lucius Aurelian.jpg
+    caption: ""
+caseSensitive: false
+image: StoryLine/Sailors of the Stars/Images/Lucius Aurelian.jpg
 ---
 
 # Lucius Aurelian
@@ -256,4 +261,3 @@ New chapter [[Book I Outline#New chapter 70 — The Crossbow Bolt|The Crossbow B
 - **POV: OPEN.** Candidates: Lucius (the man he freed saves him), or the chain-shirt man (continuing his ch. 42 and ch. 57 POV — [[01-42 The Slavery Track Opens]], [[01-57 Quiet Freeing]]).
 
 Resolves Structure Draft household-spy OPEN questions where this answers them. Beats: [[Book I Outline]] ch. 42 / 56 / 57 / 76 · SceneNotes [[The Chain Shirt - Notes]] · [[The Slavery Track Opens - Notes]] · [[The Drone - Notes]] · [[Court — The Spy's Report - Notes]].
-
