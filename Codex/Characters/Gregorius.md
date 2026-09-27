@@ -1,6 +1,10 @@
 ---
 type: character
 name: Gregorius
+image: StoryLine/Sailors of the Stars/Images/Gregorius.jpg
+gallery:
+  - path: StoryLine/Sailors of the Stars/Images/Gregorius.jpg
+    caption: ""
 group: Ship & Base AI
 aliases:
   - Gregorius
@@ -8,7 +12,7 @@ aliases:
   - Lucius AR Agent
   - Lucius AR Agent — Oogway Sage
 created: 2026-09-12
-modified: 2026-09-12
+modified: 2026-09-27
 tags:
   - sailors-of-the-stars/AI/Agent
   - sailors-of-the-stars/Book/I

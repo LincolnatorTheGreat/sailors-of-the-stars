@@ -1,11 +1,15 @@
 ---
 name: Hippodamia
+image: StoryLine/Sailors of the Stars/Images/Hippodamia.jpg
+gallery:
+  - path: StoryLine/Sailors of the Stars/Images/Hippodamia.jpg
+    caption: ""
 type: character
 title: Hippodamia
 aliases:
   - Earth succubus — Tullia's daughter
 created: 2026-09-19
-modified: 2026-09-22
+modified: 2026-09-27
 tags:
   - sailors-of-the-stars/Canon/Locked
   - sailors-of-the-stars/Faction/Steppe

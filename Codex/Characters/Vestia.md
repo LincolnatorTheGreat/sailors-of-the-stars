@@ -1,9 +1,13 @@
 ---
 name: Vestia
+image: StoryLine/Sailors of the Stars/Images/Vestia.jpg
+gallery:
+  - path: StoryLine/Sailors of the Stars/Images/Vestia.jpg
+    caption: ""
 type: character
 title: Vestia
 created: 2026-09-19
-modified: 2026-09-24
+modified: 2026-09-27
 tags:
   - sailors-of-the-stars/Canon/Locked
   - sailors-of-the-stars/Faction/Occidens

@@ -1,9 +1,13 @@
 ---
 name: Glyke
+image: StoryLine/Sailors of the Stars/Images/Glyke.jpg
+gallery:
+  - path: StoryLine/Sailors of the Stars/Images/Glyke.jpg
+    caption: ""
 type: character
 title: Glyke
 created: 2026-09-19
-modified: 2026-09-24
+modified: 2026-09-27
 tags:
   - sailors-of-the-stars/Book/II
   - sailors-of-the-stars/Book/IV

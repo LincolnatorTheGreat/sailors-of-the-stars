@@ -1,9 +1,13 @@
 ---
 name: Tsubaki
+image: StoryLine/Sailors of the Stars/Images/Tsubaki_catgirl_pirate_ninja.jpg
+gallery:
+  - path: StoryLine/Sailors of the Stars/Images/Tsubaki_catgirl_pirate_ninja.jpg
+    caption: ""
 type: character
 title: Tsubaki
 created: 2026-09-19
-modified: 2026-09-19
+modified: 2026-09-27
 tags:
   - sailors-of-the-stars/Book/II
   - sailors-of-the-stars/Canon/Locked

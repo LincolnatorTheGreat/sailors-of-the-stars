@@ -1,11 +1,15 @@
 ---
 name: Hilaria
+image: StoryLine/Sailors of the Stars/Images/Hilaria.jpg
+gallery:
+  - path: StoryLine/Sailors of the Stars/Images/Hilaria.jpg
+    caption: ""
 type: character
 title: Hilaria
 aliases:
   - Unnamed innocent succubus
 created: 2026-09-21
-modified: 2026-09-22
+modified: 2026-09-27
 tags:
   - sailors-of-the-stars/Book/II
   - sailors-of-the-stars/Canon/Locked
