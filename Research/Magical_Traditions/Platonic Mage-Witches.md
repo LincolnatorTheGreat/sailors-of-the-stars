@@ -3,7 +3,7 @@ type: research
 title: Platonic Mage-Witches
 researchType: worldbuilding
 created: 2026-09-19
-modified: 2026-09-22
+modified: 2026-09-26
 tags:
   - sailors-of-the-stars/Tradition/Platonic_Mages
   - sailors-of-the-stars/Tradition/Witchery
@@ -71,7 +71,8 @@ Second figure, same discipline — the school's **default case**. **Personal nam
 - **How she is finally disabled (Richter's saturation):** 68 rockets dumped **simultaneously at short range (~2 second window)** exceed any point-defense's engagement ceiling, regardless of munition type. She survives the ship sinking under her, not the salvo — **she has to walk home to Severiana in fury** (ship disabled, not her).
 - **The LOS-guidance exposure:** LOS guidance for manned Sea Horn use exposes the launching aircraft to her retaliation **for the whole engagement** — explains why later solutions abandon guidance entirely.
 - **Altitude limits:** can't reach high-altitude aircraft; degraded at medium altitude; but can still **intercept descending munitions regardless of the platform's altitude**.
-- **Precision night strike (survived):** [[Richter]] drops a **wire-guided, IR-flare-marked, unpowered bomb at night** — denying the visual tracking her intercept ability needs: no launch signature, no powered approach, no visual cue in darkness. She **survives via self-healing** (ship/platform may be lost; she is not).
+- ~~**Precision night strike (survived):** [[Richter]] drops a **wire-guided, IR-flare-marked, unpowered bomb at night** — denying the visual tracking her intercept ability needs: no launch signature, no powered approach, no visual cue in darkness. She **survives via self-healing** (ship/platform may be lost; she is not).~~ — superseded — CO-34
+- **Precision night strike — aerial torpedoes (locked — 2026-09-26; CO-34):** the precision night strike that sinks her ship, **now her whole convoy**, uses **aerial torpedoes** ([[Richter]] and his squadrons of **Camels** and **Palfreys**), **not a wire-guided bomb**. Raiding ships sail in convoy with her as their only practical anti-air defence; sinking her ship alone is not enough (she would swim to another), so the strike **sinks the convoy ship by ship** with torpedoes she can't shoot. **She never sees a missile launch, because there isn't one**; she only sees the torpedo's faint bubble trail when it is nearly at the ship, and **she can't hit the torpedo through the water**. **When:** near the end of Book II, on the convoy's way in, before it has taken any captives; she is raiding coasts because she hates facing Constantine's legions and their **cold plasma shields**. **Her death is unchanged.** Full text: [[Fulvia#Last battle — the night torpedo-bomber attack on her convoy (locked — 2026-09-26; CO-34)|Fulvia § Last battle]].
 - **Death — drowning (locked — 2026-09-22):** after the strike she is in open water, **does not know celestial navigation**, cannot find shore, treads water for days until exhaustion, and **drowns**. Death = contempt for knowledge outside physical combat; succubus pattern of **narcissistic narrowness**. Detail: [[Fulvia]] § Death.
 
 ## Narrative technique note (locked — 2026-09-19; fire-witch intro corrected 2026-09-19)

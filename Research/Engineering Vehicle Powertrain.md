@@ -14,6 +14,57 @@ tags:
 
 Used by [[Sasha Veld]]'s engineering and armoured vehicles (see [[Book I Outline]] ch. 61, where the smith narrates the engine designs).
 
+## The stationary ancestor and the colonial RDE turbines (locked — 2026-09-26; CO-34)
+
+> [!NOTE] From CO-34 (rev. 39) Part 5.2, in Lincoln's wording; "rev. N" markers are CO-34's own revisions. The new Book I chapter **Turbines** (working title; immediately after ch. 50 Sasha's Fury, before ch. 51 Court — The Pamphlet Reveal; POV the house smith) is **pending renumbering** — see [[Book I Outline#New chapter (pending renumbering) — Turbines|Book I Outline § Turbines]]. CO-34's "pages to update" line said the design reveal "moves to the new turbine chapter (Part 5.2), once it is placed"; ~~that move~~ — superseded — CO-34 rev. 3: **the vehicle engine designs stay in ch. 61**, and the turbine chapter shows the **stationary ancestor** and the colonial RDE-turbine reveal.
+
+- **One chapter covering three things (CO-34 Part 5.2):** (1) **solar concentrators for pure steam power** driving **Tesla turbines**; (2) the **reveal of the Tesla turbine for vehicle propulsion**, in the **same chapter**; (3) a **large stationary model of the PDE–Tesla turbine** running on **producer gas**, for **real industrial electricity production** to **scale up nitrates** ([[Fertilisers]]).
+- **Why there (locked rev. 13):** the **V-1 pulse detonation engines** Sasha builds in her fury are **what remind her how she could make a compact engine**. The stationary PDE–Tesla plant follows from that idea, and is later **miniaturised for vehicles** (ch. 61 Tooling for the Offensive).
+- **Order (locked — 2026-09-26; CO-34 rev. 3): the power plant comes first; vehicles later.** The **stationary PDE power plant** is built **first**. It is **later miniaturised for vehicle use**.
+  - *(derived — CO-34)* So [[Engineering Vehicle Powertrain]] and **ch. 61 Tooling for the Offensive** keep the **vehicle** engine designs: the miniaturised version. This chapter shows the stationary ancestor.
+  - *(Supersedes the rev. 2 derived note that the vehicle design reveal would move out of ch. 61.)*
+- **The colonial turbine reveal (locked — 2026-09-26; CO-34 rev. 4).**
+  - In the plant turbine chapter, [[Sasha Veld|Sasha]] tells them that **a turbine like this, but of a different design**, is what powers **[[Taillights]]** and **[[Richter]]**.
+  - She shows them a **3D-printed model of a real turbine** that uses an **advanced rotating detonation engine (RDE) as the combustor**.
+  - This is **what powers most colonial high-tech non-nuclear engines**.
+  - *(derived — CO-34)* Consistent with Richter's locked **turbo-electric** ducted-fan tiltrotor: a turbine drives a generator, which drives electric fans. Taillights' powertrain was not previously specified. This locks it as turbine-powered, of the colonial RDE type.
+  - *(derived — CO-34)* The teaching contrast the chapter can draw:
+    - **Colonial turbine:** compressor, **RDE combustor**, **bladed** turbine. A detonation wave runs continuously around an annular channel. It needs precision injectors, advanced cooling and high-temperature blade alloys, which the locals cannot make.
+    - **Local turbine:** **pulse detonation tubes** (the simpler, pulsed cousin of the RDE) feeding a **Tesla disc turbine** of thin flexible sheet metal. Both belong to the same family: detonation gives a **pressure gain** that ordinary burning doesn't.
+    - The difference is **manufacturing, not principle**. The locals get the same idea in a form they can build.
+  - *(derived — CO-34)* Real precedents:
+    - rotating detonation combustors for gas turbines (active research, 2010s–2020s);
+    - turbine road vehicles (the Chrysler Turbine Car; 1960s turbine trucks; the M1 Abrams tank's gas turbine).
+  - This answers flag 7 (resolved rev. 4): the chapter **foreshadows** vehicle use through the colonial examples. The locals' own miniaturised vehicle engine comes later (ch. 61 Tooling for the Offensive).
+- **Fuel (locked — 2026-09-26; CO-34 rev. 3): water gas.**
+- **Gas plant cycle (locked — 2026-09-26; CO-34 rev. 3).**
+  1. A charge of **wood is pyrolysed** in a retort. The **producer gas** made during pyrolysis **heats both retorts** and **raises steam**.
+  2. Once the wood is **fully pyrolysed** (now hot charcoal), the retort **switches to steam injection**, making **water gas** from the steam and hot charcoal.
+  - *(derived — CO-34)* The two retorts alternate: one pyrolyses and heats while the other runs on steam. That gives a near-continuous water-gas supply.
+  - *(derived — CO-34)* Chemistry:
+    - Steam plus hot carbon gives CO and H₂. The reaction **absorbs heat**, so the charcoal bed **cools during the steam run**.
+    - The run ends when the bed falls below roughly 900–1,000 °C. Below that, the gas shifts toward CO₂ and loses quality.
+    - The bed is then reheated by the other retort's gas, or by a short air blow, before the next run.
+  - *(derived — CO-34)* Precedent: the cyclic "blow and run" water-gas sets of the 1870s onward (Lowe's process). Lincoln's version uses **wood pyrolysis** as the heating phase.
+  - *(derived — CO-34)* By-products:
+    - **wood tar**, the fuel for the tar-ANFO mining explosive (Part 2);
+    - leftover **charcoal** for the carbide furnace (Part 1) and **biochar** (Part 3);
+    - **ash** (potash).
+- *(derived — CO-34)* **Detonating producer gas.**
+  - Air-blown producer gas is about **half nitrogen**, and its carbon monoxide is hard to detonate. Its detonation "cells" are large, so small tubes will not hold a detonation.
+  - A **stationary** plant can use **large-diameter detonation tubes**, which helps.
+  - Better fuels, both of which fit existing canon:
+    - **water gas** (steam over hot charcoal or coke; roughly half hydrogen, half CO, no nitrogen), which detonates far more readily;
+    - producer gas **enriched with oxygen** from the **air-separation plant** that already supplies the Frank–Caro nitrogen.
+  - Recorded as derived; the fuel choice was flag 5 (resolved rev. 3: water gas).
+- *(derived — CO-34)* **Scale.** A stationary plant of a megawatt or more fixes on the order of **hundreds of kg of nitrogen a day** through Birkeland–Eyde. That is real fertiliser and explosives capacity.
+- *(derived — CO-34)* **Concentrator steam** from the CO-33 heat-tolerant cells or plain solar boilers feeds the same Tesla turbine family. Tesla turbines prefer high-velocity inlet flow, so the steam goes in through nozzles.
+- *(derived — CO-34)* Local ownership: waterwheels, alternators, Tesla turbines, PDE tubes and producer-gas plants are all things the locals can build after the ch. 45 press forges and metrology. PV cells stay [[Jīnshū]]'s.
+
+**Later members of the same family (CO-34):**
+- **Fulvia's torpedo (locked — 2026-09-26; CO-34 rev. 15):** **compressed oxygen and ethanol**, burned in a **PDE turbine** that **direct-drives the propellers through a single-speed gearbox**. *(derived — CO-34)* The same PDE–Tesla family as the stationary plant and the vehicle engines, sealed and run underwater; **two contra-rotating propellers** through a bevel-gear split stop torque roll. See [[Fulvia#Last battle — the night torpedo-bomber attack on her convoy (locked — 2026-09-26; CO-34)|Fulvia § Last battle]].
+- *(derived — CO-34; candidate, not locked)* The Camel's twin propellers and the Sumpter's and Clydesdale's propeller engines use the **PDE–Tesla turbine** family, like the Valiant and the Mule ([[Air Arm]] Parts 13.2 and 15).
+
 ## Design (locked — 2026-09-16)
 
 **Prime mover.** A **Tesla (boundary-layer) turbine**.
@@ -51,6 +102,7 @@ Used by [[Sasha Veld]]'s engineering and armoured vehicles (see [[Book I Outline
 **Other uses (locked — 2026-09-16).**
 - **Tesla-type disk pumps** drive the **water cannons and flamethrowers**.
 - **Trucks** are built with this powertrain for **transport and logistics**.
+- **The stationary plant (locked — 2026-09-26; CO-34 rev. 3):** the **stationary PDE power plant** is built **first** (Book I turbine chapter, on water gas) and **later miniaturised for vehicle use**. See § The stationary ancestor above.
 
 **Traction.** **3-phase AC induction motors** at the tracks, wheels, or **screws** (screw-propelled drive for soft, extremely difficult terrain).
 - They often use only a **single gear reduction**, at much lower speed.

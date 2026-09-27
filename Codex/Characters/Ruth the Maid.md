@@ -8,7 +8,7 @@ aliases:
   - Ruth
   - the prince's maid
 created: 2026-09-12
-modified: 2026-09-24
+modified: 2026-09-26
 tags:
   - sailors-of-the-stars/Book/I
   - sailors-of-the-stars/Canon/Locked
@@ -58,6 +58,10 @@ She is the only person who told him he was worth something. ~~That is why she di
 - Comfort habit (wrist / heartbeat ladder — Cycle 25): she lets him hold her **wrist** and feel her heartbeat — long-practiced, unremarkable; contrast with [[Faustina Aurelian]]'s ch. 3 flinch; payoff in ch. 16 ([[Book I Forest — Sasha - Notes]]).
 - Smut tease when he is nervous about the hidden "historical treatise."
 - Opening blocking: [[Book I Contact]].
+
+## Book I — The Ladies' Intelligence (accepted proposal — CO-34)
+
+- New chapter [[Book I Outline#New chapter (pending renumbering) — The Ladies' Intelligence|The Ladies' Intelligence]] (after ch. 43 Photography → Microdot → Fab, before ch. 44 The Bible Drop; **her POV**; pending renumbering; placement set by Claude, Lincoln to confirm — CO-34 flag 19). News from inside the palace reaches the manor through the secret **Ladies of Our Martyr**, carrying court moves the away team can't otherwise see. It is the same network that extracts the flipped spy's family in The Drone. It gives Ruth an active role in the war track, and leads into The Bible Drop, where a nursemaid tells Faustina about the press.
 
 ## Book I — the night she meant to take it (locked — 2026-09-16; corrected)
 

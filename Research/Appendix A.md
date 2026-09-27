@@ -3,7 +3,7 @@ type: research
 title: Appendix A
 researchType: worldbuilding
 created: 2026-09-12
-modified: 2026-09-24
+modified: 2026-09-26
 tags:
   - sailors-of-the-stars/Book/I
   - sailors-of-the-stars/Book/II
@@ -53,6 +53,8 @@ tags:
 | Ch. 25 guard captain (duels Sasha) | [[Book I Outline]] ch. 25 — **unnamed; do not invent** |
 | First colonial aircraft carrier hull/class | [[Laelius Terentius]] § The carrier — **name OPEN** |
 | Ruth's first husband | [[Ruth the Maid]] |
+| Gunship variants of the Sumpter and Clydesdale (Book IV onward) | [[Air Arm#Part 15 — Cargo aircraft with tail ramps (locked — 2026-09-26; CO-34 rev. 28)\|Air Arm § Part 15]] — **names OPEN; do not invent** (CO-34 flag 32) |
+| Fulvia's torpedo (also: where it enters the Book II naval programme; which Richter airframe drops it) | [[Fulvia#Last battle — the night torpedo-bomber attack on her convoy (locked — 2026-09-26; CO-34)\|Fulvia § Last battle]] — **name OPEN** (CO-34 flag 21) |
 | Particularly fertile bunny-girl witch (Tullia's coven; Rebecca dark mirror; inverted maternal / pregnancy-to-sacrifice fuel) | [[Witches]] · [[Tullia]] · [[Rabbit People]] — **name OPEN; do not invent** |
 
 *Removed — CO-28 (2026-09-24): "Villager/patient POV — unnamed" → named **[[Galla]]** (moved to [[Name Roster]]).*
@@ -88,6 +90,8 @@ Namelessness here is intentional (see [[Canon Locks and Open Names]]). Do not in
 - Constantine's sisters — [[Sabina Aurelian]], [[Lucilla Aurelian]]
 - Tutors — Heliodorus / Quintus
 - Constantine's childhood friend — [[Laelius Terentius]] (locked — 2026-09-24; CO-27)
+- Pilot who beat Richter's Kobayashi Maru — [[Tiberius Circius]] (locked — 2026-09-26; CO-34 rev. 24)
+- Transport aircraft — Sumpter / Clydesdale (locked — 2026-09-26; CO-34 rev. 29; [[Name Roster]])
 - Lucius's first-ally local noble — [[Varro Terentius]] (locked — 2026-09-24; CO-27; [[House Terentius]])
 - Sword of Christ — Gideon
 - Snow-elf princess / glacier knight — Isolde / Ansgar

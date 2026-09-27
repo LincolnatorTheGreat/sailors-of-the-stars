@@ -8,7 +8,7 @@ aliases:
   - Elias Brandt
   - Admiral Brandt
 created: 2026-09-12
-modified: 2026-09-25
+modified: 2026-09-26
 tags:
   - sailors-of-the-stars/Book/I
   - sailors-of-the-stars/Book/II
@@ -38,6 +38,13 @@ tags:
 - Wedding-skin proposal is the greatest temptation he only barely resists. Dori is in the room with pompoms; after he refuses she is genuinely proud. *I knew you could do it.* He has to say the no.
 - She later gives him a **personal** communication mirror and teases with hot-spring/beach calls and summer skins. FTL/no-lag is discovered when she calls him in orbit while Haruka is present with AR glasses and an agent, so Dori can compare timestamps. Official imperial mirrors remain a separate chip. The personal pair is a flirt that accidentally hands the fleet a physics paper.
 - ~~**Books 3–4:**~~ **Late [[Book III]] → [[Book V]]** *(superseded — CO-28: Tamamo's fertility arc starts late in Book III and resolves in Book V; conversion and marriage in the epilogue stay as locked)*: fertility-mod fall, the imperial-mirror-for-a-night test she does *not* make, respect, later conversion and marriage. Do not collapse the first meeting into the fall.
+
+## The broadside gunship — the skeptic (locked — 2026-09-26; CO-34 rev. 32–34)
+
+- **Skeptic (locked rev. 32):** Brandt is the skeptic in the Book II **feasibility scene** for the *muzzle-loading-cannon broadside-armed aeroplane*. He is an **age-of-sail enthusiast**, and is **helping design the steamships**.
+- **The trigger:** he receives a **request to divert some of the light cannons**, built for the naval programme, **to *an aircraft program***, and he **wants to know what the hell is going on**.
+- **His reaction (locked rev. 34):** not outrage. He is **absolutely incredulous** at the idea of an AC-47 with muzzle-loading cannons. He isn't angry, just **baffled at how Sasha even thinks the absurdity is possible**. **He has a laugh after he sees the numbers himself.**
+- *(derived — CO-34)* The one man who knows broadsides and gun drill best is the one whose guns are being borrowed. His disbelief is professional, and so is his conversion: *it's a ship's gun deck, flying.* The idea came from [[Constantine Aurelian]] and [[Sasha Veld]]; which Book II chapters hold the two scenes is OPEN (CO-34 flag 34). Full text and numbers: [[Air Arm#15.4 The feasibility scene (locked — 2026-09-26; CO-34 rev. 31) and its numbers (derived — CO-34)|Air Arm § 15.4]].
 
 ## The nuclear reveal (locked — 2026-09-19)
 

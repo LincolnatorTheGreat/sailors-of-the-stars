@@ -6,7 +6,7 @@ aliases:
   - Daisy
 image: StoryLine/Sailors of the Stars/Images/daisy_mischievous.jpg
 created: 2026-09-12
-modified: 2026-09-12
+modified: 2026-09-26
 tags:
   - sailors-of-the-stars/AI/Agent
   - sailors-of-the-stars/Canon/Locked
@@ -54,6 +54,10 @@ Daisy is the one recurring, effective counter to [[Narcissah]]'s court manipulat
 - Prince has no neural implant, so he relies on voice control and Daisy’s assistance
 - Continuously present; exposes him to running commentary and shipping agenda
 - Contributes to desensitization that makes later court seduction attempts fail
+
+## Book I — the street attack (locked — 2026-09-26; CO-34 Part 9.2)
+
+- In [[Book I Outline#New chapter (pending renumbering) — The Street Attack|The Street Attack]] (pending renumbering; suggested slot after Controlled Lightning, shortly before ch. 47 The Chain Shirt), an attempt **on the street** is foiled by **AI awareness through the AR glasses**. *(derived — CO-34)* That means Daisy, Constantine's AR agent, calling the threat. He is also wearing some of the new galvanised mail, and he defeats **two or even three assassins** with **comparative ease** using the **Japanese sword quickdraw** [[Sasha Veld]] taught him. *(derived — CO-34)* A practised draw-cut, started early on Daisy's warning, can land first. Full beats: [[Constantine Aurelian#Book I — the killer's attempts — the street attack and the poisoning (locked — 2026-09-26; CO-34)|Constantine Aurelian § the killer's attempts]].
 
 ## Notes
 Primary source of comic relief and cultural friction in the prince’s arc. Her shipping campaign is a long-running background thread that eventually aligns with the actual romance between Constantine and Sasha.

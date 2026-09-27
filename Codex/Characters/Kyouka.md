@@ -344,6 +344,11 @@ Mask off / hunt:
 
 ![[Kyouka crawl bloody.jpg]]
 
+## Richter's rocket weakness is about her (locked — 2026-09-26; CO-34 rev. 20–21)
+
+- **The weakness on [[Richter]]'s sheet is about Kyouka, not about maneuvering targets in general.** She is a **small, man-sized target in heavy steel plate** that needs a **direct hit** to actually injure. She is **superhumanly fast** and **can turn on a dime**. His guns can tag her. His **unguided rockets cannot reliably score the direct hit** she requires. Proximity fuzes are **not** a fix for the Kyouka weakness: a near-miss burst does not injure her through heavy plate. Full text: [[Air Arm#13.4 Correction — what Richter's rocket weakness actually means (locked — 2026-09-26; CO-34 rev. 20)|Air Arm § 13.4]].
+- *Tension (CO-34):* this page does not otherwise describe Kyouka wearing **heavy steel plate** (her default dress is shadow-clothes; the gun cap above speaks of weak points such as eyes and neck). CO-34 states the plate; when and how she wears it is not specified. Left for Lincoln.
+
 ## Open
 - Father's personal name
 - Wife's / governess's personal name (dead: seppuku after exile)

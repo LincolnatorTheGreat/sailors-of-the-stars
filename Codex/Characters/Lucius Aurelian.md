@@ -237,6 +237,23 @@ Related: [[The Uncle]]
 - **Extraction hour (Cycle 17 — supersedes Season 2 / flip-completion extraction and the ch. 61-tooling guess):** the family move happens **right as the drone strike on the replacement killer is executed** (ch. 62) — lost among the panicked noise of a man being turned to chopped meat by a drone strike from hundreds of miles away. The strike itself precedes the march by a couple of days (garden, 300 miles).
 - **Same evening** as the chain-shirt reveal (ch. 47): **foiling the killer** = **first proven loyalty after the flip** (already-locked timing: morning shirt → evening foil). Family need not yet be extracted for this loyalty proof.
 - **Vow:** if his family is saved, he will **nail his ear to the door** (Exodus 21:5–6) — voluntary lifelong bond.
+- **Before the flip — The Household Spy (accepted proposal — CO-34):** new chapter [[Book I Outline#New chapter (pending renumbering) — The Household Spy|The Household Spy]] (after ch. 36.5 Electrochemistry; his POV; pending renumbering): he watches the **telegraph and the electrowinning cells** and can only describe them as **magic**; he works around the **few AR glasses** by staying in his cover as an ordinary household slave; his report is why the spymaster misreads the threat.
+
+### The crossbow bolt (locked — 2026-09-26; CO-34 rev. 11)
+
+New chapter [[Book I Outline#New chapter (pending renumbering) — The Crossbow Bolt|The Crossbow Bolt]] (after ch. 57, before ch. 58; pending renumbering).
+
+- As **one of the assassin's last attempts**, the **chain-shirt man** (unnamed; the flipped household spy) **throws himself in front of [[Lucius Aurelian|Lucius]]** to save him from a **crossbow bolt**.
+- The **chain shirt only partially protects him**. He **still needs medical attention**, but he **survives**.
+- **Later, he becomes a conductor in the slave extractions in Books II and III.**
+- *(derived — CO-34)* **Canon ties:**
+  - Cycle 14 locks his **Exodus 21:5–6 ear-vow**: the servant who loves his master chooses to stay for life. Taking the bolt is that vow made flesh.
+  - It is his second proven act of loyalty, after the **evening killer-foil** in ch. 47 The Chain Shirt, which was the first.
+  - **"Conductors"** are already locked as the extraction network's human coordinators ([[Colonial Side]], 2026-09-18). **Candidate, not locked:** he is the conductor whose POV carries the locked anchor set piece, the network's **first successful extraction** (Saxton late; the zeppelin barely clearing the pursuing tribeswomen).
+- *(derived — CO-34)* **Physics:** mail is excellent against cuts but historically vulnerable to **pointed bolts**, which can split or spread rings. Partial penetration with a survivable wound is realistic.
+- *(derived — CO-34, candidate)* **Irony:** the bolt could come from one of Lucius's own **publicly sold compound crossbows**, bought by proxy, loaded with a **hand-forged solid-iron armour-piercing copy** (CO-31 rev. 3). The mail that the colony sells saves the man the colony freed, from a crossbow the colony sold.
+- **Placement: OPEN** (flag 16). *(Placement resolved rev. 12 as suggested; CO-34 Part 10.)* It must come **after ch. 49 Saxton's Trap**, where the killer is wounded (he needs time to recover), and **before the poisoning**, which is now the final attempt. Suggested: **between ch. 57 The Proud Houses — the Mercy Battle and ch. 58 Constantine's Conversion**. With his legions broken, the spymaster's killer turns to killing Lucius directly.
+- **POV: OPEN.** Candidates: Lucius (the man he freed saves him), or the chain-shirt man (continuing his ch. 38 and ch. 48 POV — [[01-38 The Slavery Track Opens]], [[01-48 Quiet Freeing]]).
 
 Resolves Structure Draft household-spy OPEN questions where this answers them. Beats: [[Book I Outline]] ch. 38 / 47 / 48 / 62 · SceneNotes [[The Chain Shirt - Notes]] · [[The Slavery Track Opens - Notes]] · [[The Drone - Notes]] · [[Court — The Spy's Report - Notes]].
 

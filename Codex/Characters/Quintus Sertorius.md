@@ -3,7 +3,7 @@ name: Quintus Sertorius
 type: character
 title: Quintus Sertorius
 created: 2026-09-22
-modified: 2026-09-22
+modified: 2026-09-26
 tags:
   - sailors-of-the-stars/Book/II
   - sailors-of-the-stars/Canon/Locked
@@ -21,6 +21,10 @@ tags:
 
 - Antagonism purely professional — direct military threat to his state, not personal offense. May privately respect colonial capability.
 - **Operationally:** the strategic director who tells [[Fulvia]] ("the sledgehammer") which nails need smashing — her flaw (effective but undirected) becomes a force multiplier under his targeting.
+
+## Fulvia on the infantry lines (locked — 2026-09-26; CO-34 rev. 17)
+
+- The pragmatic general, [[Quintus Sertorius]], and his tactician son, [[Decimus Sertorius]], **want [[Fulvia]] on the infantry lines**, to protect their legions from airstrikes. **She hates facing Constantine's legions** (their cold plasma shields short-circuit her lightning), so she **does what she likes instead** and **raids coastal villages**. **That is what gets her killed** near the end of Book II. *(derived — CO-34)* It pays off her locked flaw, "effective but undirected": the day she ignores Quintus's targeting to indulge herself, she dies. See [[Fulvia#Last battle — the night torpedo-bomber attack on her convoy (locked — 2026-09-26; CO-34)|Fulvia § Last battle]].
 
 ## Related
 

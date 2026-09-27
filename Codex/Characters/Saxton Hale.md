@@ -301,6 +301,30 @@ SceneNotes: [[Saxton's Trap - Notes]]. Outline ch. 49.
 
 For the already-locked, compressed [[01-49 Saxton's Trap]] scene: the killer catches Saxton using a **recovered, abandoned trap — one Sasha built for Saxton's own earlier (failed) attempt to catch Cloudrunner, left in the wilderness, which the killer finds and repurposes.** Saxton's comic failures literally leave the weapon used against him lying in the woods.
 
+## The capers' trigger, the wyvern special forces, and rebreathers (locked — 2026-09-26; CO-34)
+
+Full text: [[Air Arm#Part 14 — "Door knocking", Saxton's capers, and wyvern special forces (locked — 2026-09-26; CO-34 rev. 25)|Air Arm § Part 14]].
+
+- **After one door-knocking raid is wildly successful**, wiping out **dozens of wyverns**, [[Saxton Hale]] **decides to start going on the capers with [[Cloudrunner]]**, to **save the wyverns from being exterminated by Richter's air force**.
+- *(derived — CO-34)* This gives the locked **wyvern-castle heist capers** ([[Saxton Hale#Wyvern pack instincts and taming (locked — 2026-09-18)|§ Wyvern pack instincts and taming]]: sneaking in, stripping muzzles, breaching the stable walls) their **trigger**. It is still his **personal moral crusade**, "distinct from the tactical war", as locked.
+- *(derived — CO-34)* **The irony:** the wyverns being slaughtered are **enslaved animals**: muzzled, starved into obedience, stolen as eggs. Every wyvern Saxton frees is one fewer mount for the orders *and* one fewer for Richter to kill. His rescue and the war effort point the same way, for opposite reasons. It fits his locked **serial liberator** trait, and it puts him in quiet tension with his friend Richter (locked: "fast friends").
+- Saxton **later leads a joint special forces training program with [[Jack Harlan]]**, training **wyvern riders to bond by the pursuit method**, so they can **help him on his capers** and **run capers of their own**.
+- **The trainee pipeline (locked — 2026-09-26; CO-34 rev. 26):**
+  1. **Mundane training** first, to **weed out the psychologically weak**.
+  2. Survivors are **biomodded**.
+  3. They practise by **chasing [[Cloudrunner]]**. They **inevitably fail miserably**, **much to Cloudrunner's amusement**, but it **teaches them how to chase wyverns**.
+  4. They are issued **wingpacks**: **folding, hang-glider-like wing packs** with **sets of PDEs for thrust**, plus **climbing claws**. With **actual wings of their own**, the pursuit becomes **possible**.
+- *(derived — CO-34)* Precedent for the wingpack: Yves Rossy's **jet-powered wingsuit** ("Jetman"), a rigid carbon wing with small jet engines, flown by body movement. PDEs will be **loud**, so wingpacks suit the **pursuit and bonding**, not stealth work.
+- *(derived — CO-34)* Climbing claws let a trainee cling to cliffs and roosts between bursts, where wyverns perch.
+- *(Superseded rev. 26: the tension is resolved by biomods plus wingpacks.)* The pack-instincts note above that **no one else could physically hunt a wyvern well enough** to bond by pursuit still describes the untrained world; the SF trainees clear the bar with **biomods** and **PDE wingpacks with climbing claws** (CO-34 flag 29, resolved).
+- **Underwater rebreathers.** Some wyverns, **including Cloudrunner**, trust their partners enough to wear **underwater rebreather masks**.
+  - Each mask has a **lever at the bottom** that wyverns are **shown how to use**, so they can **take it off whenever they want**. Consent is built into the hardware.
+- **Wyverns can swim, and swim very well**, using their **wings and tail flaps**. **Most never learn.**
+- **Saxton and Cloudrunner** use this to **sneak in through rivers and lakes on their capers**, and **on the lizardman continent**.
+- **Cloudrunner swims a lot faster than Saxton**, so Saxton **rides him in the saddle underwater** for fast underwater movement.
+  - *(derived — CO-34)* Saxton needs his own rebreather, and a saddle rig that holds him against the drag.
+  - *(derived — CO-34)* Underwater travel pairs naturally with the locked lizardman-continent operations, including the Book VI bathysphere-relay era.
+
 ## Post-invasion — lizardman continent (locked — 2026-09-19)
 
 - **Sunwing:** [[Hayate]] earns **her own wyvern, provisionally named Sunwing** (golden-scaled; distinct from the sun-beasts, a thematic color echo only), with Saxton guiding her through the pursuit-taming method — a genuine growth arc, since the method demands the **patience she's established as weakest in**. Sunwing and [[Cloudrunner]] become a **mating pair** (a deliberate Toothless/Light Fury homage, continuing the already-planted comparison), mirroring the human couple. See [[K'Har'Inn]] § Saxton, the rival for who else wants that wyvern.

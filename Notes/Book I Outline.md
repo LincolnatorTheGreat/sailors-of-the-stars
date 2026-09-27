@@ -19,7 +19,8 @@ A clean chapter list that restructures the overloaded parts of [[Book I — Stru
 - **✱** = a scene file already exists.
 - **⇄** = a placement or merge proposed in the restructure and **approved by Lincoln on 2026-09-16**, so now locked. Everything else follows earlier locked canon.
 - **Months** are approximate (not locked)
-- **Recurring minor POV:** one unnamed local smith narrates ch. 32, 33, 45, 53, 54 and 61 (locked 2026-09-16; renumbered — CO-27).
+- **Recurring minor POV:** one unnamed local smith narrates ch. 32, 33, 45, 53, 54 and 61 (locked 2026-09-16; renumbered — CO-27). *(CO-34: the house smith also narrates the new chapters [[Book I Outline#New chapter (pending renumbering) — Controlled Lightning|Controlled Lightning]] and [[Book I Outline#New chapter (pending renumbering) — Turbines|Turbines]]; pending renumbering.)*
+- **CO-34 new chapters (2026-09-26):** blocks headed "New chapter (pending renumbering) — …" sit in the list below at their locked positions (after X, before Y). They have **no numbers yet**: the whole-number renumbering (CO-34 Part 10) is recorded as a **pending plan, not applied** — see [[#CO-34 Part 10 — pending renumbering plan (NOT applied)|§ CO-34 Part 10]] and [[#CO-34 open flags (Part 4; awaiting Lincoln)|§ CO-34 open flags]]. Chapter numbers on this page are still the current vault numbers.
 - **POV rule (locked 2026-09-16):** math segments use **Constantine's** POV wherever possible; he is the mathematical genius. (Constantine is 16–17 at the start and ~19 at the end, so about 30 months in all).
 
 ---
@@ -42,7 +43,7 @@ These chains force the order of the middle of the book. Their order is locked; o
    - **The Ram's Horn prototype** comes after Jericho, and gives Lucius the **KKV**.
    - Mercenaries destroyed and **the mercy battle** follow.
    - **The terror ladder** is the hinge, and **the offensive** follows it.
-3. **The teaching chain.** Press and tables → metrology → circuits and telegraph → *(electrochemistry, ch. 36.5 — CO-33)* → relay → photography and microdot → slide rules → KKV → terror ladder. Kepler and Newton run alongside from Season 3.
+3. **The teaching chain.** Press and tables → metrology → circuits and telegraph → *(electrochemistry, ch. 36.5 — CO-33)* → relay → photography and microdot → ~~slide rules~~ *(superseded — CO-34: slide rules merge into photography and microdot, ch. 43, as a screen-printing demonstration; Newton and the officers' slide-rule computing move to Jericho, ch. 53)* → KKV → terror ladder. Kepler and Newton run alongside from Season 3.
 4. **The Faustina chain.** The maid's interrogation (Movement One) → **the Bible drop** → print shops set up (months pass) → **the pamphlet reveal** to the spymaster.
 5. **The slavery chain.** Control groups → salaries ("slaves in name only") → **the chain shirt** → quiet freeing → **the public declaration** at the end.
 
@@ -81,7 +82,9 @@ These chains force the order of the middle of the book. Their order is locked; o
 16. **Book I Forest — Sasha** through [[Taillights]] / Ruth's pulse (Incident Two — do not collapse with palace closet) [Constantine] ✱[[01-16 Book I Forest — Sasha]] ([[Book I Forest — Sasha - Notes]]; the former `01-17 Taillights — Ruth's Pulse` pointer was consolidated into these notes in Cycle 24 and **moved to Archive — CO-27**)
 17. **The ascent;** Daisy; the plate on stilts (drive clue 1) [Constantine] ✱[[01-17 The Ascent — Daisy and the Plate]] ([[The Ascent — Daisy and the Plate - Notes]])
 18. **Marcus's story:** [[Marcus Hale|Marcus]] and [[Admiral Elias Brandt|Brandt]] talk with Constantine; colonists' flashback (VR colosseum; **clear first blade-catch**; caravan); the ship question. [[Ruth the Maid|Ruth]] is in surgery throughout [Constantine / away-team interludes] ✱[[01-18 Marcus's Story]] ([[Marcus's Story - Notes]]) — VR gladiator / arrival flashback belongs **here**, not ch. 16 (Cycle 24)
+    - **CO-34 flag 20 (open flag; no action taken):** "**CO-33 carry-over:** the CNC demonstration and packing go in old ch. 22 Marcus's Story (new ch. 21), per Lincoln's acceptance of Claude's placements." Old ch. 22 Marcus's Story is **this chapter** (vault ch. 18). The CO-34 Part 10 table row 21 also notes "+ the CNC demonstration and packing (CO-33)". Not applied in this pass: the CO-33 flag 6 placement note under ch. 20 stays as it was until Lincoln confirms.
 19. ⇄ **Helen explains the defibrillator.** [[Helen Reed|Helen]] comes out of Ruth's surgery and explains the defibrillator; Constantine privately connects it to the lightning spell (still before the bolt). This must come before the bolt; ~~orbit is the natural place~~ after Ruth's surgery, in orbit (*superseded — CO-27*). [Constantine] ✱[[01-19 Helen's Defibrillator]] ([[Helen's Defibrillator - Notes]])
+    - *(derived — CO-34)* CO-34 cites this chapter as "ch. 21 Helen Explains the Defibrillator" (its pre-CO-27 number and Part 10 title): the lightning-as-craft rhyme in [[Book I Outline#New chapter (pending renumbering) — Controlled Lightning|Controlled Lightning]].
 20. **Heaven:** Ruth wakes; the misunderstanding; reunion with Constantine; **ends with the realization they are not dead** [Ruth] ✱[[01-20 Heaven]] ([[Heaven - Notes]]) — ~~colonists' POV flashback begins~~ *superseded — CO-27:* the colonists' flashback belongs to ch. 18
     - **Orbital preparation — the first workshop (locked — 2026-09-26; CO-33 rev. 3):** [[Sasha Veld]] prepares the first concentrator **while Ruth is in Heaven** (aboard *[[Astrassil]]*), **specifically for setting up a local workshop** before the away team descends to meet [[Lucius Aurelian]]: the **PV panel** ([[Jīnshū]] heat-tolerant polysilicon), the **cooling block** (machined on a **modern CNC machine**, **demonstrating the CNC machine to [[Constantine Aurelian]]** as she works), **hoses**, **basalt-fibre insulation**, and a **titanium water-heater tank** (3D-printed on a DED metal printer). **Everything is loaded onto [[Brünnhild]]** for the descent. See [[Orbital Mirrors and Solar Power#Preparation in orbit (locked — 2026-09-26; CO-33 rev. 3)|Orbital Mirrors and Solar Power § Preparation in orbit]].
       - **Placement OPEN (CO-33 Part 5, flag 6):** where the CNC demonstration and the packing sit — CO-33's "ch. 21" (Helen explains the defibrillator = **vault ch. 19**), "ch. 22" (Marcus's story = **vault ch. 18**), or "a new orbit chapter before ch. 23" (Rebecca's offer = **vault ch. 21**). Do not place it until Lincoln rules.
@@ -104,6 +107,7 @@ These chains force the order of the middle of the book. Their order is locked; o
     - ~~**Gas forge first-light (locked — Cycle 17 / 2026-09-22):** late in this stretch — sanctuary is real and [[Sasha Veld]] has a room — she builds **her own workshop** in [[Lucius Aurelian]]'s mansion and makes a **gas forge for her own use**. She **explains its construction** as she builds it. **Lucius's house smith** (unnamed; **the same recurring smith** who narrates ch. 32, 33, 45, 53, 54, and 61 — do **not** invent a personal name) watches in fascination as the furnace lights for the first time, and she brings **bronze** to melt with comparatively **miniscule effort and fuel cost** compared to what he is used to. **Supersedes** dumping the gasifier as a ch. 33 fuel-supply prerequisite for the blast/puddling furnaces. Industrial blast/puddling remain ch. 32 (scale, not revelation). Metrology ladder remains ch. 33. Do **not** invent a new chapter number for this beat.~~ *superseded — CO-33:* moved in full to **ch. 25.5**, [[01-25.5 The Workshop]] ([[The Workshop - Notes]]); the instruction "Do not invent a new chapter number for this beat" is superseded by CO-33 Part 4. Ch. 25 keeps maps as rent, the rifle demo, the sword duel and Helen's offer.
 
 25.5. **The Workshop** (working title; Lincoln may retitle — NEW chapter, locked — 2026-09-26; CO-33 rev. 4; CO-33 calls it "ch. 26.5", its number for the slot after Maps as Rent) ✱[[01-25.5 The Workshop]] ([[The Workshop - Notes]]) [POV **OPEN** — CO-33 Part 5, flag 6; Claude's suggestion only: the unnamed house smith]
+  - **CO-34 Part 10 (pending plan, not applied):** row 26, "The Workshop **(new)** — NEW (CO-33; may exist as a decimal scene) — POV: the house smith". Row 25 notes Maps as Rent's "gas-forge beat moves out to The Workshop" (already done under CO-33). The decimal file and the OPEN POV marker are left unchanged until the phase-2 renumbering.
   - **Split out of ch. 25** (Maps as Rent; CO-33's "ch. 26"), which keeps maps as rent, the rifle demo, the sword duel and Helen's offer.
   - **Moved here in full from ch. 25 (CO-33):** **Gas forge first-light (locked — Cycle 17 / 2026-09-22):** late in this stretch — sanctuary is real and [[Sasha Veld]] has a room — she builds **her own workshop** in [[Lucius Aurelian]]'s mansion and makes a **gas forge for her own use**. She **explains its construction** as she builds it. **Lucius's house smith** (unnamed; **the same recurring smith** who narrates ch. 32, 33, 45, 53, 54, and 61 — do **not** invent a personal name) watches in fascination as the furnace lights for the first time, and she brings **bronze** to melt with comparatively **miniscule effort and fuel cost** compared to what he is used to. **Supersedes** dumping the gasifier as a ch. 33 fuel-supply prerequisite for the blast/puddling furnaces. Industrial blast/puddling remain ch. 32 (scale, not revelation). Metrology ladder remains ch. 33. ~~Do **not** invent a new chapter number for this beat.~~ *superseded — CO-33.*
   - **New in ch. 25.5 (locked — 2026-09-26; CO-33 rev. 4):** the **solar concentrator going up** (Part 0 — the first local electrical power; waterwheels come later); the **bubble-pump water heater** and the **first hot showers**; the **iron-salt SEMTECH-membrane batteries** storing the day's power. See [[Orbital Mirrors and Solar Power#Part 0 — The first power, Sasha's concentrator at the mansion (locked — 2026-09-26; CO-33 rev. 1)|Orbital Mirrors and Solar Power § Part 0]] · [[Orbital Mirrors and Solar Power#Part 4 — New Book I chapters (locked — 2026-09-26; CO-33 rev. 4)|Orbital Mirrors and Solar Power § Part 4]].
@@ -133,6 +137,20 @@ These chains force the order of the middle of the book. Their order is locked; o
 32. **Furnaces** (own chapter, locked 2026-09-16): Sasha helps the local smiths build **blast furnaces** and **puddling furnaces** for **cheap bulk steel** [the same local smith as ch. 33] (POV locked 2026-09-16) ✱[[01-32 Furnaces]]
     - **Crucible steel (locked — 2026-09-26; CO-31):** this is the chapter CO-31 cites as "ch. 33, 'Furnaces'" (its pre-CO-27 number). Alongside the blast and puddling furnaces, **blade steel is crucible steel**: puddled steel **remelted in crucibles** in a **gas-fired furnace** with **Siemens regenerative heat recovery**, fuelled *(derived — CO-31)* by **producer gas**. Industrial scale, not a second first-light (the gas forge first-lit in Season 1). *(derived — CO-31)* The power hammer this chapter's puddling needs (to hammer slag out of the puddle ball) is the ancestor of the ch. 45 press line. See [[Book I Industry#Part 1 — Crucible steel (locked — 2026-09-26; CO-31)|Book I Industry § Part 1 — Crucible steel]].
 
+#### New chapter (pending renumbering) — The Runaround
+
+**Working title "The Runaround"** (NEW chapter — CO-34 Part 11, accepted proposal — CO-34 rev. 12). **Position (CO-34 Part 10):** after ch. 32 Furnaces ([[01-32 Furnaces]]), before ch. 33 Metrology Before Machines ([[01-33 Metrology Before Machines]]). **Pending renumbering** (CO-34 Part 10 row 34, **not applied**; no scene or SceneNotes file yet — CO-34 whole-number rule, locked rev. 8). [POV: **Lucius**.]
+
+> [!WARNING] CO-27 conflict (not resolved here)
+> Part 10 numbers The Runaround as new **ch. 34** and runs Furnaces → The Runaround → Metrology → Saxton's Later Visit. The vault's CO-27 ch. 34 **Laelius Arrives** ([[01-34 Laelius Arrives]], between Metrology and Saxton's later visit) is **not in the Part 10 table at all**. Awaiting Lincoln's ruling (phase 2). The by-title position above (after Furnaces, before Metrology) does not displace Laelius Arrives.
+
+*(accepted proposal — CO-34)* Beats (CO-34 Part 11, accepted by Lincoln on 2026-09-26 with their placements; Part 11's chapter numbers are the Part 10 numbers, not applied):
+
+- An **envoy or courier** arrives carrying **edicts in [[Felix Aurelian]]'s name** demanding Constantine's return.
+- **Lucius stalls** with legal pretexts, hospitality and delay, while the away team keeps out of sight and the new **furnace smoke** has to be explained away.
+- It dramatises the locked **Phase 1: the runaround** (begun in ch. 29 [[01-29 Court — The Spy's Report]]: "Lucius's runaround begins"). The spymaster accepts the delay and does not grasp the threat.
+- It forces an answer to the Structure Draft's open question: **are the edicts public or private?** Lincoln to rule when drafting.
+
 ### Season 2: Tooling up (months 4–9)
 
 33. **Metrology and bins** ✱[[01-33 Metrology Before Machines]] [a local smith (unnamed)] (POV locked 2026-09-16): Sasha begins training the smiths in precision measurement (surface plates; the interchangeable-parts bins).
@@ -156,9 +174,22 @@ These chains force the order of the middle of the book. Their order is locked; o
     - **Issued sets (unchanged legion pattern):** all other radios that get made or issued are **tube radios or transistor radios**, not spark-gap transmitters. Centurions carry passive rectifier (crystal-set-style) **receivers**; only the legate carries a **transmitter** — and that transmitter is **not** a spark-gap set.
 
 36.5. **Electrochemistry** (working title; Lincoln may retitle — NEW chapter, locked — 2026-09-26; CO-33 rev. 4; SEMTECH's own chapter) ✱[[01-36.5 Electrochemistry]] ([[Electrochemistry - Notes]]) [POV **OPEN** — CO-33 Part 5, flag 6; note only: Constantine's POV would match ch. 36 and ch. 40]
+  - **CO-34 Part 10 (pending plan, not applied):** row 38, "Electrochemistry **(new)** — NEW (CO-33; may exist as a decimal scene) — POV: Constantine". The Household Spy (new, below) follows this chapter. The decimal file and the OPEN POV marker are left unchanged until the phase-2 renumbering.
   - **Placement:** **immediately after the telegraph chapter** (ch. 36), before ch. 37 (the legion forms). **Resolves CO-32 flag 6.**
   - **Content:** Sasha's small Book I **SEMTECH selective-electrowinning** set-up (CO-32 Part 1b; [[SEMTECH#Part 1b — SEMTECH in Book I, and Lucius's mine (locked — 2026-09-26; CO-32 rev. 4)|SEMTECH § Part 1b]]): low-grade ores in; copper, zinc, precious metals, PGMs out, plus rare earths as mixed oxides in one bin; the **beginning of practical chemistry lessons**.
   - *(derived — CO-33)* Hooks from ch. 36: the telegraph's **Daniell or gravity cells** are **zinc and copper sulfate**, SEMTECH's first two products; the lesson line *a battery turns metal into electricity; run it backwards and electricity turns ore into metal*; the ch. 25.5 iron battery is the same idea already running in the workshop. Power: the mansion concentrator ([[Orbital Mirrors and Solar Power#Part 0 — The first power, Sasha's concentrator at the mansion (locked — 2026-09-26; CO-33 rev. 1)|Orbital Mirrors and Solar Power § Part 0]]).
+
+#### New chapter (pending renumbering) — The Household Spy
+
+**Working title "The Household Spy"** (NEW chapter — CO-34 Part 11, accepted proposal — CO-34 rev. 12). **Position:** after ch. 36.5 Electrochemistry ([[01-36.5 Electrochemistry]]), before ch. 37 The Legion Forms ([[01-37 The Legion Forms]]). **Pending renumbering** (CO-34 Part 10 row 39, **not applied**; no scene or SceneNotes file yet — CO-34 whole-number rule, locked rev. 8). [POV: **the household spy** (the future chain-shirt man; unnamed).]
+
+*(accepted proposal — CO-34)* Beats (CO-34 Part 11, accepted by Lincoln on 2026-09-26 with their placements; Part 11's chapter numbers are the Part 10 numbers, not applied):
+
+- **Working title chosen to avoid a clash** with old ch. 30 "Court — The Spy's Report" *[vault ch. 29, [[01-29 Court — The Spy's Report]]]*.
+- The spy, **the future chain-shirt man** (Cycle 14: [[Naevius]]'s embedded spy, family held hostage), watches the **telegraph and the electrowinning cells** and can only describe them as **magic**.
+- He works around the **few AR glasses** by staying in his cover as an ordinary household slave.
+- His report is why the spymaster misreads the threat (locked: "the spy reports magic, not factories").
+- It begins his turn toward ch. 41 The Slavery Track Opens and ch. 55 The Chain Shirt (new numbers) *[vault ch. 38, [[01-38 The Slavery Track Opens]], and ch. 47, [[01-47 The Chain Shirt]]]*.
 
 37. ⇄ **The legion forms:** CAD plate, officer drills, **wargaming begins**. Constantine takes on active command training, moved earlier to give him agency. [Constantine]
     - **Jack is the mentor in soldier-training sections (locked 2026-09-16).** They detail new gear designs drawn from his experience: **pack harnesses, rations, cookware**.
@@ -169,18 +200,114 @@ These chains force the order of the middle of the book. Their order is locked; o
 38. **The slavery track opens:** control groups; Marcus and Lucius argue; Lucius's growing burden → **salaries** [one of Lucius's slaves (unnamed) — **the same man who later buys the chain shirt** (ch. 47)] (POV locked 2026-09-16) **(Cycle 14 lock — 2026-09-22; extraction timing superseded — Cycle 17 / 2026-09-22):** POV man = flipped household spy (unnamed; Jewish; curated misinfo). **This chapter keeps the flip only.** ~~family extracted by Nursemaids~~ *as same-chapter / Season 2 completion is superseded:* the **Imperial Nursemaids** extraction of his family rides **ch. 62** (same hour as the garden drone strike), after he has given the juicy morsel and asked, as a requested reward, that his family be allowed to go to the orphanage to **"help the children."** Do **not** invent which orphanage city. See [[Lucius Aurelian]] § Chain-shirt man — household spy flipped.
 39. ⇄ **Interlude:** Cloudrunner's first escape [Saxton] (POV locked 2026-09-16)
 
+#### New chapter (pending renumbering) — The Killer Unleashed
+
+**Working title "The Killer Unleashed"** (NEW chapter — CO-34 Part 11, accepted proposal — CO-34 rev. 12). **Position:** after ch. 39 Interlude — Cloudrunner's First Escape ([[01-39 Interlude — Cloudrunner's Escape]]), before ch. 40 The Relay Computer ([[01-40 The Relay Computer]]); it opens Season 3. **Pending renumbering** (CO-34 Part 10 row 43, **not applied**; no scene or SceneNotes file yet — CO-34 whole-number rule, locked rev. 8). [POV **OPEN**: the spymaster or the killer (CO-34 flag 18).]
+
+*(accepted proposal — CO-34)* Beats (CO-34 Part 11, accepted by Lincoln on 2026-09-26 with their placements; Part 11's chapter numbers are the Part 10 numbers, not applied):
+
+- The runaround has gone on long enough. The spymaster turns to the replacement killer, the man who "has never once failed to kill the actual mark".
+- In the killer's POV: scouting Lucius's lands and choosing victims.
+- It opens Season 3, "The knife", so the Phase 2 bodies (ch. 46 *[vault ch. 41, [[01-41 Helen's Optimism Cracks]]]*) don't arrive cold.
+
 ### Season 3: The knife (months 10–15)
 
 40. **The relay computer** recreates the tables; **Kepler and Newton begin** [Constantine] (POV locked 2026-09-16)
+
+#### New chapter (pending renumbering) — The Road Ambush
+
+**Working title "The Road Ambush"** (NEW chapter — CO-34 Part 9.1, content locked rev. 10; placement accepted rev. 12, CO-34 Part 10). **Position:** after ch. 40 The Relay Computer, before ch. 41 Helen's Optimism Cracks ([[01-41 Helen's Optimism Cracks]]). **Pending renumbering** (CO-34 Part 10 row 45, **not applied**; no scene or SceneNotes file yet — CO-34 whole-number rule, locked rev. 8). [POV **OPEN**: Constantine or [[Taillights]] (CO-34 flags 15, 18).]
+
+CO-34 Part 9 (Lincoln): the replacement killer needs **more interlude chapters**, meaning attempts on the heroes, in the **build-up to the thunder run** while they are tooling up. These dramatise the locked "seasons of knife attempts" (Jack flies the drone "after seasons of knife attempts"). Each attempt is **foiled by a different colonial advantage**.
+
+**9.1 Road ambush by "bandits" (locked — 2026-09-26; CO-34)**
+
+- The killer's attack is disguised as **"bandits" on the road**.
+- It is foiled by **[[Taillights]] soundly outmanoeuvring and outrunning the bandits**.
+- *(derived — CO-34)* Taillights is the ATV-scale away-team truck AI: terse, and a successor to "the Stig". Its off-road agility against mounted men is the set piece. It carries a pintle mount for a machine gun, but the point here is that **driving** wins, not firepower.
+- *(derived — CO-34)* An early attempt. Suggested after ch. 40 The Relay Computer, and after the "killer unleashed" chapter if adopted. *(Accepted rev. 12; Part 10.)*
+
 41. **Phase 2 begins:** villagers found in pieces; **Helen's optimism crack** at the bodies [Constantine, watching Helen break] (POV locked 2026-09-16)
+    - *(CO-34)* [[Book I Outline#New chapter (pending renumbering) — The Killer Unleashed|The Killer Unleashed]] (new, pending renumbering; opens Season 3) now precedes the bodies "so the Phase 2 bodies don't arrive cold", and [[Book I Outline#New chapter (pending renumbering) — The Road Ambush|The Road Ambush]] sits just before this chapter. The poisoning is no longer a Season 3 candidate for Helen's crack: it moved to [[Book I Outline#New chapter (pending renumbering) — The Poisoning|The Poisoning]] (CO-34 Part 9.3).
     - **Among the victims (locked 2026-09-16):** the **villager/patient who narrated ch. 26** ([[Galla]] — named CO-28), so Helen breaks over her own patient.
-42. **Attempts during talks with allies;** the glasses foil them ⇄ merged with **the poisoning** (charcoal, stomach pump) [Constantine]
+42. **Attempts during talks with allies;** the glasses foil them ~~⇄ merged with **the poisoning** (charcoal, stomach pump)~~ — superseded — CO-34 [Constantine]
+    - **The poisoning moves out (locked — 2026-09-26; CO-34 rev. 11):** it is now the killer's final attempt, in [[Book I Outline#New chapter (pending renumbering) — The Poisoning|The Poisoning]] (between ch. 61 and ch. 62). This chapter keeps "**attempts during talks with allies; the glasses foil them**".
+    - **Working title (CO-34 Part 9.3 / Part 10 row 47): "Attempts During the Talks."** The scene file [[01-42 Attempts and the Poisoning]] and [[Attempts and the Poisoning - Notes]] are **not renamed** in this pass (the rename belongs to the phase-2 renumbering).
 43. **Photography → microdot → fab** [Lucius] (POV locked 2026-09-16)
+    - **Slide rules move into ch. 43 Photography → Microdot → Fab**, as part of a **demonstration of screen printing** (locked — 2026-09-26; CO-34 rev. 5; CO-34 Part 6).
+    - **Ch. 52 Slide Rules is struck.** *(rev. 7: the slot is **reused**, not retired. See Part 7.)* Its slide-rule content moves here and to ch. 53 The Jericho Demonstration; the old text is struck through at ch. 52 below and in the ch. 52 files (superseded — CO-34).
+    - *(derived — CO-34)* **How it works:**
+      - A master drawing of the scales, accurately plotted, is **photographically reduced or enlarged** onto a **photo-emulsion screen stencil**.
+      - The scales are then **screen-printed** onto the rule faces. Precedents:
+        - photographic screen stencils (from the early 20th century);
+        - cheap slide rules with **printed scales** on paper or celluloid faces over wood or bamboo (for example, Hemmi's celluloid-faced bamboo rules).
+      - It ties the chapter's photography thread to mass-produced precision instruments: one master, many identical rules. That is the interchangeable-parts lesson again.
+      - The logarithms are already in hand from the tables (ch. 31 The Press and the Tables *[vault ch. 30, [[01-30 The Press and the Tables]]]*; ch. 40 The Relay Computer).
+    - *(derived — CO-34)* **Consequences to check:**
+      - Ch. 43 is locked to **Lucius's** point of view, but the Book I Outline's POV rule says **math segments use Constantine's POV wherever possible**. The **screen-printing and manufacturing** side suits Lucius. The **math use** of slide rules may need a Constantine beat elsewhere (flag 8; resolved rev. 6 — see ch. 53).
+      - Ch. 52 also carried **"Newton deepens"** and **"officers compute with them"**. These need new homes (flag 8; resolved rev. 6 — see ch. 53).
+      - Slide rules now arrive in Season 3 rather than Season 4, so officers have them earlier. No conflict found.
+
+#### New chapter (pending renumbering) — The Ladies' Intelligence
+
+**Working title "The Ladies' Intelligence"** (NEW chapter — CO-34 Part 11, accepted proposal — CO-34 rev. 12). **Position:** after ch. 43 Photography → Microdot → Fab ([[01-43 Photography, Microdot, fab]]), before ch. 44 The Bible Drop ([[01-44 The Bible Drop]]). **Pending renumbering** (CO-34 Part 10 row 49, **not applied**; no scene or SceneNotes file yet — CO-34 whole-number rule, locked rev. 8). [POV: **Ruth** ([[Ruth the Maid]]). **Placement set by Claude; Lincoln to confirm** (CO-34 flag 19).]
+
+*(accepted proposal — CO-34)* Beats (CO-34 Part 11, accepted by Lincoln on 2026-09-26 with their placements; Part 11's chapter numbers are the Part 10 numbers, not applied):
+
+- News from inside the palace reaches the manor through the secret **Ladies of Our Martyr** ([[The Imperial Nursemaids]]), carrying court moves the away team can't otherwise see.
+- It is the same network that extracts the flipped spy's family in The Drone (ch. 62, [[01-62 The Drone]]).
+- It gives Ruth an active role in the war track, and leads into The Bible Drop, where a nursemaid tells Faustina about the press.
+
 44. **Faustina: the Bible drop** → "I have a place to be" [Maid]
 45. **The mail machine and the blueprint machine:** "Now make one for your shop, too" [the same local smith as ch. 32–33] (POV locked 2026-09-16)
-    - **The electric-arc nitrate plant** (Birkeland–Eyde) is introduced here as well (locked 2026-09-16): fertiliser first, and the same plant later feeds the Jericho rockets.
+    - ~~**The electric-arc nitrate plant** (Birkeland–Eyde) is introduced here as well (locked 2026-09-16): fertiliser first, and the same plant later feeds the Jericho rockets.~~ — superseded — CO-34 → the arc plant (with the carbide arc furnace) moves to the new chapter [[Book I Outline#New chapter (pending renumbering) — Controlled Lightning|Controlled Lightning]] (CO-34 Part 5.1), right after this one. "Fertiliser first, and the same plant later feeds the Jericho rockets" stays true.
+    - **Ch. 45 keeps (locked — 2026-09-26; CO-34 rev. 2)** the mail machine, the **spot welder** (seen there first) and the **blueprinting machine**.
     - **The forge line (locked — 2026-09-26; CO-31):** **flywheel-driven crank forging presses** (press-forges), not hammers, with **progressive dies**, alongside the mail machine. They make the **sabers** (mass production must be running by ch. 47), **fastener bolts** with **thread rollers** (rolled threads on mild steel only; Book I wrought iron gets cut threads), and the crossbow bolt heads. See [[Book I Industry#Part 2 — The forge line, ch. 45 (locked — 2026-09-26; CO-31)|Book I Industry § Part 2 — The forge line]] · [[Book I Industry#Part 3 — Fastener bolts and thread rolling (locked — 2026-09-26; CO-31)|Book I Industry § Part 3 — Fastener bolts]].
     - **Crossbows on public sale (locked — 2026-09-26; CO-31):** **compound crossbows** and **ordinary bolts** join the civilian catalogue with the galvanised mail and the saber. The **steel-shafted bolts** go into **legion crates only**. See [[Book I Industry#Part 4 — Steel-shafted crossbow bolts and compound crossbows (locked — 2026-09-26; CO-31)|Book I Industry § Part 4 — Crossbows]].
+
+#### New chapter (pending renumbering) — Controlled Lightning
+
+**Working title "Controlled Lightning"** (NEW chapter — locked — 2026-09-26; CO-34 rev. 2; CO-34's placeholder "ch. 45.5"). **Position:** after ch. 45 The Mail Machine and the Blueprint Machine ([[01-45 The Mail Machine]]), before The Street Attack (new, below) and ch. 46 Interlude — Cloudrunner's Second Capture ([[01-46 Interlude — Cloudrunner's Second Capture]]). **Pending renumbering** (CO-34 Part 10 row 52, **not applied**; no scene or SceneNotes file yet — CO-34 whole-number rule, locked rev. 8). [POV **OPEN** in Part 5.1; suggested: the **unnamed house smith**, who narrates ch. 45. CO-34 flag 6 (resolved rev. 12): "the house smith for both"; the Part 10 table lists "POV: the house smith".] Chemistry: [[Fertilisers]].
+
+- A **second chapter, separate from the mail machine**, specifically about **all the things you can do with AC power**.
+- **Scene placement:** after "The Mail Machine" and before "Interlude — Cloudrunner's Second Capture". File `Scenes/Act 1/01-<decimal> Controlled Lightning.md` plus `SceneNotes/Controlled Lightning - Notes.md`, `status: idea`. *(Not created: CO-34's own standing rules (whole-number rule, locked — 2026-09-26; CO-34 rev. 8) defer all new Book I scene files until the renumbering.)*
+- **Ch. 45 keeps** the mail machine, the **spot welder** (seen there first) and the **blueprinting machine**.
+- **Ch. 45.5 [this chapter] carries the industrial chemistry:**
+  - **waterwheels and alternators**, which the **local smiths can build themselves**. They **cannot build PV panels**;
+  - **step-up and step-down transformers**, which let a **waterwheel run a Birkeland–Eyde reactor or an arc furnace**;
+  - **arc welders** and **spot welders**;
+  - the **Birkeland–Eyde nitrate plant**, making nitrates for **explosives and fertiliser**;
+  - the **carbide arc furnace** and Frank–Caro chain (Part 1; [[Fertilisers#Part 1 — The carbide arc furnace and the Frank–Caro process (locked — 2026-09-26; CO-34)|Fertilisers § Part 1]]). This resolves flag 1.
+- **Theme (locked — 2026-09-26; CO-34):** it gives the locals **tangible access to controlled lightning as a part of their craft**.
+- **Supersedes** the 2026-09-16 lock that the arc plant is introduced in the mail-machine chapter:
+  - [[Book I Outline]] ch. 45: "The electric-arc nitrate plant (Birkeland–Eyde) is introduced here as well" (struck above);
+  - [[Colonial Side#Nitrates (locked — 2026-09-16)|Colonial Side § Nitrates]], "Placement (locked — 2026-09-16)" (struck there).
+  - Both are struck through (superseded — CO-34) and point to this chapter. "Fertiliser first, and the same plant later feeds the Jericho rockets" stays true.
+- **POV: OPEN.** Suggested: the **unnamed house smith**, who narrates ch. 45.
+- *(derived — CO-34)* **Engineering:**
+  - **Waterwheel to alternator.** The wheel turns slowly, so belts or gears step the speed up for the alternator. A governor or careful gate control keeps the frequency steady.
+  - **Transformers.** Laminated sheet-iron or iron-wire cores (as in the first 1880s transformers), wound with **copper from ch. 36.5 Electrochemistry** ([[01-36.5 Electrochemistry]]), and insulated with shellac, cotton, paper and oil.
+    - **Step-up** feeds the Birkeland–Eyde arc (several kilovolts, arc spread into a disc by an electromagnet).
+    - **Step-down** feeds the arc furnace and arc welders (low voltage, high current).
+  - **Arc welding.** Precedents: carbon-arc welding (Benardos, 1881); flux-coated stick electrodes (Kjellberg, 1907).
+  - **Scale check.** One large waterwheel gives tens of kilowatts, and big ones reach about 100–150 kW. Birkeland–Eyde fixes very roughly 15–20 g of nitrogen per kWh, so a 30 kW wheel running all day fixes on the order of **10 kg of nitrogen a day**. That is enough for **Book I explosives and rocket propellant**, but only a start on fertiliser at scale. The motivation for 5.2.
+- *(derived — CO-34)* **Thematic rhyme:** lightning magic is canon ([[Constantine Aurelian|Constantine]]'s lightning spell and the defibrillator, ch. 21 Helen Explains the Defibrillator *[vault ch. 19, [[01-19 Helen's Defibrillator]]]*; [[Fulvia]]'s precision lightning). Here the smiths get lightning as a **craft**, not a gift.
+
+#### New chapter (pending renumbering) — The Street Attack
+
+**Working title "The Street Attack"** (NEW chapter — CO-34 Part 9.2, content locked rev. 10; placement accepted rev. 12, CO-34 Part 10). **Position:** after Controlled Lightning (above), before ch. 46 Interlude — Cloudrunner's Second Capture. **Pending renumbering** (CO-34 Part 10 row 53, **not applied**; no scene or SceneNotes file yet — CO-34 whole-number rule, locked rev. 8). [POV **OPEN**: Constantine or a surviving assassin (CO-34 flags 15, 18).]
+
+- An attempt **on the street** is foiled by:
+  - **AI awareness through the AR glasses** (*(derived — CO-34)* [[Daisy]], Constantine's AR agent, calling the threat);
+  - Constantine **wearing some of the new galvanised mail**;
+  - Constantine **defeating the assassins easily with his sword**.
+- **Two or even three assassins** come at him. He defeats them all with **comparative ease**. This is where his **sword lessons with [[Sasha Veld]] pay off**.
+- **The decisive move:** Sasha has taught him **Japanese sword quickdraw techniques**. He goes **from sword in sheath to sword through an assassin's neck faster than the assassin can finish swinging his own sword** at him, **to the shock of the other two assassins**.
+- *(derived — CO-34)* Real technique: the **draw-cut** (*nukitsuke*) of *iaijutsu* / *battōjutsu*, cutting in the same motion as drawing. A committed overhead swing has a long wind-up. A practised draw-cut, started early on Daisy's warning, can land first.
+- *(derived — CO-34)* A curved, single-edged blade suits the draw-cut best. Candidate, not locked: his sword is of **Sasha's saber design** (the saber sold alongside the civilian mail).
+- *(derived — CO-34)* **Timing constraint:** the **galvanised mail** comes from the mail machine (ch. 45 The Mail Machine and the Blueprint Machine) and needs SEMTECH zinc (Electrochemistry). So this attack comes **after ch. 45**, or Constantine wears one of the **first prototype shirts** from the smiths' months of mail-machine development.
+- *(derived — CO-34)* **Rhyme:** in ch. 47 The Chain Shirt ([[01-47 The Chain Shirt]]), a **commoner** in cheap galvanised mail with Sasha's saber foils the killer on his way home. Constantine's street fight shows the heir winning with that kit; the chain-shirt man shows **anyone** can. Placing the street attack **shortly before ch. 47** makes the echo land. Suggested slot: after ch. 45.5 Controlled Lightning (**replacing** the earlier "workshop raid" proposal). *(Accepted rev. 12; Part 10.)*
+
 46. ⇄ **Interlude:** Cloudrunner, second failed capture [Saxton] (POV locked 2026-09-16)
 
 ### Season 4: The chain shirt (months 16–20)
@@ -191,19 +318,168 @@ These chains force the order of the middle of the book. Their order is locked; o
 49. **Saxton's trap:** the saw; Cloudrunner caught and released; the rescue; Cloudrunner wounded, the killer wounded; Saxton nurses the wyvern [Cloudrunner only] (POV locked 2026-09-16) **Book I arc boundary (locked — 2026-09-20):** Cloudrunner's Book I arc ENDS here (the trap/nursing). Everything built on top since (dominance-taming reveal, wyvern-liberation heist capers, gadget arsenal, Air Marshal duel mechanics, the tanuki girlfriend) is Book II — no Book I placement needed. **(Cycle 14 — 2026-09-22):** muzzle-destruction beat precedes walking into the already-locked ambush — see [[Saxton Hale]] § Muzzle on the tree.
     - **Drafting check (derived — CO-31):** crossbows are on public sale from ch. 45, before Saxton's trap. Saxton carries colonial weapons anyway, but make sure the trap scene doesn't raise the question "why no crossbow?". See [[Book I Industry#Part 4 — Steel-shafted crossbow bolts and compound crossbows (locked — 2026-09-26; CO-31)|Book I Industry § Part 4 — Crossbows]].
 50. **Sasha's fury** → she starts building the V-1s [Jack, watching her build] (POV locked 2026-09-16)
+    - *(CO-34 rev. 13)* The **V-1 pulse detonation engines** Sasha builds here are what remind her how she could make a compact engine: [[Book I Outline#New chapter (pending renumbering) — Turbines|Turbines]] (new, pending renumbering) follows immediately.
+
+#### New chapter (pending renumbering) — Turbines
+
+**Working title "Turbines"** (NEW chapter — steam and turbines; CO-34 Part 5.2, locked rev. 2; placement locked rev. 13). **Position:** immediately after ch. 50 Sasha's Fury ([[01-50 Sasha's Fury]]), before ch. 51 Court — The Pamphlet Reveal ([[01-51 Court — The Pamphlet Reveal]]). **Pending renumbering** (CO-34 Part 10 row 59, **not applied**; no scene or SceneNotes file yet — CO-34 whole-number rule, locked rev. 8). [POV: **the house smith** (Claude's suggestion, accepted rev. 12).] Powertrain: [[Engineering Vehicle Powertrain]]. Chemistry and by-products: [[Fertilisers]].
+
+- **Placement (locked — 2026-09-26; CO-34 rev. 13): immediately after ch. 50 Sasha's Fury** (new ch. 59 *[CO-34 Part 10 number; not applied]*), before ch. 51 Court: The Pamphlet Reveal. *(Supersedes the rev. 12 "immediately before Jericho" placement.)*
+  - **Why (locked — 2026-09-26; CO-34 rev. 13):** the **V-1 pulse detonation engines** Sasha builds in her fury are **what remind her how she could make a compact engine**. The stationary PDE–Tesla plant follows from that idea, and is later **miniaturised for vehicles** (ch. 61 Tooling for the Offensive).
+  - *(derived — CO-34)* It still comes before Jericho, so the scaled-up nitrate supply feeds the Jericho rockets.
+- **POV:** the house smith (Claude's suggestion, accepted rev. 12).
+
+- One chapter covering three things:
+  1. **Solar concentrators for pure steam power** driving **Tesla turbines**;
+  2. the **reveal of the Tesla turbine for vehicle propulsion**, in the **same chapter**;
+  3. a **large stationary model of the PDE–Tesla turbine** running on **producer gas**, for **real industrial electricity production** to **scale up nitrates**.
+- **Order (locked — 2026-09-26; CO-34 rev. 3): the power plant comes first; vehicles later.** The **stationary PDE power plant** is built **first**. It is **later miniaturised for vehicle use**.
+  - *(derived — CO-34)* So [[Engineering Vehicle Powertrain]] and **ch. 61 Tooling for the Offensive** keep the **vehicle** engine designs: the miniaturised version. This chapter shows the stationary ancestor.
+  - *(Supersedes the rev. 2 derived note that the vehicle design reveal would move out of ch. 61.)*
+- **The colonial turbine reveal (locked — 2026-09-26; CO-34 rev. 4).**
+  - In the plant turbine chapter, [[Sasha Veld|Sasha]] tells them that **a turbine like this, but of a different design**, is what powers **[[Taillights]]** and **[[Richter]]**.
+  - She shows them a **3D-printed model of a real turbine** that uses an **advanced rotating detonation engine (RDE) as the combustor**.
+  - This is **what powers most colonial high-tech non-nuclear engines**.
+  - *(derived — CO-34)* Consistent with Richter's locked **turbo-electric** ducted-fan tiltrotor: a turbine drives a generator, which drives electric fans. Taillights' powertrain was not previously specified. This locks it as turbine-powered, of the colonial RDE type.
+  - *(derived — CO-34)* The teaching contrast the chapter can draw:
+    - **Colonial turbine:** compressor, **RDE combustor**, **bladed** turbine. A detonation wave runs continuously around an annular channel. It needs precision injectors, advanced cooling and high-temperature blade alloys, which the locals cannot make.
+    - **Local turbine:** **pulse detonation tubes** (the simpler, pulsed cousin of the RDE) feeding a **Tesla disc turbine** of thin flexible sheet metal. Both belong to the same family: detonation gives a **pressure gain** that ordinary burning doesn't.
+    - The difference is **manufacturing, not principle**. The locals get the same idea in a form they can build.
+  - *(derived — CO-34)* Real precedents:
+    - rotating detonation combustors for gas turbines (active research, 2010s–2020s);
+    - turbine road vehicles (the Chrysler Turbine Car; 1960s turbine trucks; the M1 Abrams tank's gas turbine).
+  - This answers flag 7 (resolved rev. 4): the chapter **foreshadows** vehicle use through the colonial examples. The locals' own miniaturised vehicle engine comes later (ch. 61 Tooling for the Offensive).
+- **Fuel (locked — 2026-09-26; CO-34 rev. 3): water gas.**
+- **Gas plant cycle (locked — 2026-09-26; CO-34 rev. 3).**
+  1. A charge of **wood is pyrolysed** in a retort. The **producer gas** made during pyrolysis **heats both retorts** and **raises steam**.
+  2. Once the wood is **fully pyrolysed** (now hot charcoal), the retort **switches to steam injection**, making **water gas** from the steam and hot charcoal.
+  - *(derived — CO-34)* The two retorts alternate: one pyrolyses and heats while the other runs on steam. That gives a near-continuous water-gas supply.
+  - *(derived — CO-34)* Chemistry:
+    - Steam plus hot carbon gives CO and H₂. The reaction **absorbs heat**, so the charcoal bed **cools during the steam run**.
+    - The run ends when the bed falls below roughly 900–1,000 °C. Below that, the gas shifts toward CO₂ and loses quality.
+    - The bed is then reheated by the other retort's gas, or by a short air blow, before the next run.
+  - *(derived — CO-34)* Precedent: the cyclic "blow and run" water-gas sets of the 1870s onward (Lowe's process). Lincoln's version uses **wood pyrolysis** as the heating phase.
+  - *(derived — CO-34)* By-products:
+    - **wood tar**, the fuel for the tar-ANFO mining explosive (Part 2);
+    - leftover **charcoal** for the carbide furnace (Part 1) and **biochar** (Part 3);
+    - **ash** (potash).
+- *(derived — CO-34)* **Detonating producer gas.**
+  - Air-blown producer gas is about **half nitrogen**, and its carbon monoxide is hard to detonate. Its detonation "cells" are large, so small tubes will not hold a detonation.
+  - A **stationary** plant can use **large-diameter detonation tubes**, which helps.
+  - Better fuels, both of which fit existing canon:
+    - **water gas** (steam over hot charcoal or coke; roughly half hydrogen, half CO, no nitrogen), which detonates far more readily;
+    - producer gas **enriched with oxygen** from the **air-separation plant** that already supplies the Frank–Caro nitrogen.
+  - Recorded as derived; the fuel choice is flag 5. *(Flag 5 resolved rev. 3: water gas, from the cyclic wood-pyrolysis retorts.)*
+- *(derived — CO-34)* **Scale.** A stationary plant of a megawatt or more fixes on the order of **hundreds of kg of nitrogen a day** through Birkeland–Eyde. That is real fertiliser and explosives capacity.
+- *(derived — CO-34)* **Concentrator steam** from the CO-33 heat-tolerant cells or plain solar boilers feeds the same Tesla turbine family. Tesla turbines prefer high-velocity inlet flow, so the steam goes in through nozzles.
+- *(derived — CO-34)* Local ownership: waterwheels, alternators, Tesla turbines, PDE tubes and producer-gas plants are all things the locals can build after the ch. 45 press forges and metrology. PV cells stay [[Jīnshū]]'s.
+
 51. **Court:** the spymaster's patience ends and he summons legions; **Faustina's pamphlet reveal** (the dead-man's switch) [Spymaster]
-52. **Slide rules;** Newton deepens; officers compute with them [Constantine] (per the math POV rule)
+52. ~~**Slide rules;** Newton deepens; officers compute with them [Constantine] (per the math POV rule)~~ — superseded — CO-34 → slide rules to ch. 43 (screen printing); "Newton deepens" and the officers' computing to ch. 53. ✱[[01-52 Slide Rules]] ([[Slide Rules - Notes]])
+    **Competing for the Houses** (working title; Lincoln may retitle — the slot is **reused**, locked — 2026-09-26; CO-34 rev. 7; Part 10 row 61, retitle pending). [POV **OPEN**.]
+    - The freed **ch. 52** slot, between ch. 51 Court: The Pamphlet Reveal and ch. 53 The Jericho Demonstration, is filled by a new political chapter. **Working title: "Competing for the Houses".** Lincoln may retitle.
+    - **Reuse the existing ch. 52 slot and scene file** (`01-52`): retitle it, and replace the synopsis and beat notes. The old "Slide rules; Newton deepens; officers compute with them" text is struck through and marked `superseded — CO-34`, pointing to ch. 43 and ch. 53. Rename the SceneNotes file to match, following the Storyline guide. *(Applied 2026-09-26 as strike-through and notes only: the old text is struck here, in [[01-52 Slide Rules]] and in [[Slide Rules - Notes]], and the new content is recorded in both. The **file retitle and SceneNotes rename are deferred** to the phase-2 renumbering, which renames every Act 1 file anyway — CO-34 Part 10 row 61.)*
+    - **Content (derived from locked Phase 3 canon and Lincoln's framing):**
+      - The **spymaster** asks the **noble houses** to **release their house legions** to march on the estate. This is the locked Phase 3 move, following his ch. 51 summons.
+      - **Lucius** courts the same houses as **neutral observers**, inviting them to watch the demonstration.
+      - Both men court the same houses at once. The houses weigh the spymaster's pressure (edicts in Felix's name) against Lucius's invitation.
+      - *(derived — CO-34)* Dramatic function: the spymaster's pitch must be **tempting and plausible**, so the houses are genuinely close to releasing their legions. That makes Jericho's turn land.
+    - **POV: OPEN** (flag 6). Claude suggests splitting it between Lucius and the spymaster. *(Tension: CO-34 flag 6 is marked resolved rev. 12, "the house smith for both", and the Part 10 table gives this chapter no POV. Recorded as OPEN here; not resolved.)*
 
 ### Season 5: Jericho and the defensive war (months 21–26)
 
 53. **The Jericho demonstration:** neutral nobles; Sasha's laughter; the poisoned arrow deflected by the "bollocks" dagger; the houses withhold; the mercenaries are bought (from **[[Severiana]]**) ✱[[01-53 The Jericho Demonstration]] [the local smith who built it] (POV locked 2026-09-16; **the same smith** as ch. 32, 33 and 45)
-54. **Interlude — ploughshares** (placement locked 2026-09-16: right after Jericho): Sasha and the smiths build **mechanical farming equipment**; industry is not only for implements of destruction [the smith] (POV locked 2026-09-16)
+    - **Ch. 52's leftover beats (locked — 2026-09-26; CO-34 rev. 6)** move to **ch. 53 The Jericho Demonstration**:
+      - **"Newton deepens"** and **"officers compute with slide rules"**, where the officers are **computing firing angles** and **distances to the observers**.
+      - *(derived — CO-34)* This puts the maths to work on the day. Firing angles come from Newtonian ballistics, with slide-rule trigonometry. Observer distances come from triangulation across a measured baseline, so the neutral nobles are placed safely outside the danger zone.
+      - *(derived — CO-34)* Ch. 53 is locked to the **smith's POV**. The maths is shown through the officers at work, seen by the smith. That respects the chapter's POV lock. The Book I math-POV-is-Constantine rule says "wherever possible", and a short Constantine exchange with the officers can carry the maths itself if wanted.
+    - **Jericho's effect on the houses (locked — 2026-09-26; CO-34 rev. 7; CO-34 Part 7):**
+      - The **Jericho demonstration** makes the neutral houses **step *far* away from the spymaster's influence**. They **realise he was going to send their house legions to their deaths**.
+      - **Refines, and does not contradict,** the locked Jericho purpose ("convince them to withhold their house legions *without killing good Romans*… It works, which forces the spymaster to buy mercenaries"). The houses do more than withhold. They **break from the spymaster**.
+      - *(derived — CO-34)* Downstream: this strengthens why the houses are spared in ch. 57 The Proud Houses — the Mercy Battle. It also explains why the spymaster must now **buy mercenaries and drain the treasury** (the proposed "treasury drained" chapter after ch. 54 Interlude — Ploughshares; accepted rev. 12 — [[Book I Outline#New chapter (pending renumbering) — The Treasury Drained|The Treasury Drained]]).
+    - *(CO-34 Part 8)* [[Book I Outline#New chapter (pending renumbering) — Faustina and the Coastal Houses|Faustina and the Coastal Houses]] (new, pending renumbering) follows immediately: neither Faustina nor the coastal houses see this demonstration.
+
+#### New chapter (pending renumbering) — Faustina and the Coastal Houses
+
+**Working title "Faustina and the Coastal Houses"** (NEW chapter — Faustina's court chapter; CO-34 Part 8, locked rev. 8; placement and POV locked rev. 12). **Position:** immediately after ch. 53 The Jericho Demonstration ([[01-53 The Jericho Demonstration]]), before ch. 54 Interlude — Ploughshares ([[01-54 Interlude — Ploughshares]]). **Pending renumbering** (CO-34 Part 10 row 63, **not applied**; no scene or SceneNotes file yet — CO-34 whole-number rule, locked rev. 8). [POV: **an unnamed coastal noble** — do not invent a name.] Character detail: [[Faustina Aurelian]].
+
+- **A new Faustina court chapter.** [[Faustina Aurelian]] pleads with the **"loyal" coastal houses**, in whose lands she ran her **pamphlet print shops**, to **rescue her son** ([[Constantine Aurelian]]).
+- **Her offer:** the coastal houses **capture him and reinstall him as rightful heir**. She **buys their loyalty** by offering them the role of his **new "advisers"**, **replacing the traitorous spymaster**.
+- **They mobilise their legions** for the march **at Faustina's request**.
+- **Neither Faustina nor the coastal houses see the Jericho demonstration.** They are on the coast, **mobilising**, while it happens. She is there pleading with them.
+- **That is why the coastal houses send their legions even after Jericho**, while the inland houses that watched it step far away from the spymaster (Part 7).
+- **The irony (Lincoln's framing):** *once again, by trying to help her boy, Faustina has sent enemies after him.*
+- **Placement (locked — 2026-09-26; CO-34 rev. 12): immediately after ch. 53 The Jericho Demonstration.** The inland houses recoil; then cut to the coast, where Faustina, who never saw it, is rallying the coastal houses.
+  - **Supersedes** the 2026-09-16 lock that ch. 54 Interlude — Ploughshares comes "right after Jericho". Ploughshares now follows **this** chapter, still in Jericho's wake. The old wording is struck through at ch. 54 below (superseded — CO-34).
+- **POV (locked — 2026-09-26; CO-34 rev. 12): an unnamed coastal noble.** Do not invent a name.
+  - He is **more focused on Faustina's generous cleavage than on what she is saying**, until she starts promising him the role of Constantine's **"adviser"**. Then he listens.
+  - **Witchcraft foreshadowing (locked — 2026-09-26; CO-34):** as he lecherously admires her, he thinks how **young and beautiful she is for a woman of her age**. He sees **no sag in her cleavage** and **no wrinkles at all in her face**.
+  - *(derived — CO-34)* His lechery and his greed make him the perfect mark. The reader, knowing her real plan (below), sees him being bought twice over: by her body, and by the adviser promise. It also plants her unnatural youth, ahead of the Book II reveal of what she is.
+
+##### (derived — CO-34) How this fits existing canon
+
+- **The proud houses are the coastal houses.** The Book I Structure Draft already says the coastal houses were "the same houses that sent legions and were humiliated by mercy". Later they flee, burning the ports and sacking their own city rather than give up their slaves. This chapter supplies **why** they came: Faustina's plea, and their absence from Jericho.
+  - So ch. 57 The Proud Houses — the Mercy Battle is fought against Faustina's coastal legions. (See-also added at ch. 57 below.)
+- **Two separate marches converge on the estate:**
+  - the **spymaster's** bought Severianan mercenaries (ch. 56 Mercenaries Destroyed), and
+  - **Faustina's** coastal house legions (ch. 57, the mercy battle).
+  - Rival aims: the spymaster wants Constantine back in his control. Faustina wants him captured, with herself and the coastal houses as his "advisers" in the spymaster's place.
+- **Consistent with Faustina's locked threads:**
+  - her print shops in the art parlours (run by coven girls) now sit in the coastal houses' lands;
+  - her pamphlets attacking the spymaster (ch. 51 Court: The Pamphlet Reveal) set up her pitch to replace him;
+  - her locked coastal-raid collusion with [[Tullia]] gives her existing coastal ties.
+
+##### Her real plan (locked — 2026-09-26; CO-34 rev. 9)
+
+- **Faustina knows she isn't helping him.** The "rescue" is a **pretext**.
+- **The plan:**
+  1. The coastal houses capture [[Constantine Aurelian]] and bring him back.
+  2. She has **Constantine assassinated alongside [[Felix Aurelian]]**.
+  3. The murders are **blamed on the spymaster**, as **one last traitorous plot against the crown**. Her pamphlets have already primed the court to believe it.
+  4. This allows her **ascendance as empress dowager**.
+  5. She will have **Felix's graft**, so she can **impregnate herself**. As a **pregnant empress**, she offers the court **one last hope of a true heir** while she **solidifies her rule**.
+- *(derived — CO-34)* Consistent with her locked goals (drain Felix, take his graft, become the succubus and immortal god-empress), her locked alias "the Dowager", and her long game of making the court treat her only son as a traitor (the ch. 11 Scripture plant *[ambiguous by number: vault ch. 11 is [[01-11 The Interrogation]]; the Scripture plant by title is most likely the planted book, vault ch. 3, [[01-03 The Planted Book]] — Lincoln's wording kept; not resolved here]*).
+- *(derived — CO-34)* The coastal houses' "adviser" roles would last only as long as they were useful to her.
+- *(derived — CO-34)* Dramatic irony: the "loyal" coastal lords believe they are rescuing the heir. In fact they are escorting him to his murder. The mercy battle (ch. 57 The Proud Houses — the Mercy Battle) that humiliates and spares them also, unknown to them, saves Constantine from his mother's plan.
+- *(derived — CO-34)* Where she reveals it (the ch. 68 Faustina's Mask Off rant, [[01-68 Faustina's Mask Off]], or kept for Book II) is flag 13.
+
+54. **Interlude — ploughshares** (~~placement locked 2026-09-16: right after Jericho~~ — superseded — CO-34; **placement locked — 2026-09-26; CO-34 rev. 12:** after [[Book I Outline#New chapter (pending renumbering) — Faustina and the Coastal Houses|Faustina and the Coastal Houses]], which comes immediately after Jericho; still in Jericho's wake): Sasha and the smiths build **mechanical farming equipment**; industry is not only for implements of destruction [the smith] (POV locked 2026-09-16)
     - **The machines (locked — 2026-09-26; CO-31):** the "mechanical farming equipment" is (1) the animal-drawn **reaper** (Lincoln's "Carolina reaper"; historically McCormick's **Virginia Reaper**, 1831) — one design for horses and oxen; (2) the **pedal thresher**, the Japanese paddy thresher **adapted for cereal grains**; (3) the **pedal-powered winnowing blower**; (4) **seed drills**. See [[Book I Industry#Part 5 — Farm machinery, ch. 54 (locked — 2026-09-26; CO-31)|Book I Industry § Part 5 — Farm machinery]].
+
+#### New chapter (pending renumbering) — The Treasury Drained
+
+**Working title "The Treasury Drained"** (NEW chapter — CO-34 Part 11, accepted proposal — CO-34 rev. 12). **Position:** after ch. 54 Interlude — Ploughshares, before ch. 55 The Ram's Horn Prototype ([[01-55 The Ram's Horn Prototype]]). **Pending renumbering** (CO-34 Part 10 row 65, **not applied**; no scene or SceneNotes file yet — CO-34 whole-number rule, locked rev. 8). [POV: **the spymaster** ([[Naevius]]).]
+
+*(accepted proposal — CO-34)* Beats (CO-34 Part 11, "New ch. 65 — The Treasury Drained (after Interlude — Ploughshares; POV: the spymaster)"; 65 is the Part 10 number, not applied):
+
+- After Jericho the inland houses have broken from him (CO-34 Part 7; see ch. 52 and ch. 53).
+- He **buys the Severianan mercenaries** and **empties the treasury** doing it. Both are locked but previously unshown.
+- It sets up the CO-32 treasury refill with [[Lucius Aurelian|Lucius]]'s gold ([[SEMTECH]]). Faustina's coastal legions, mobilised without his knowledge or against him, are a separate march (CO-34 Part 8; see Faustina and the Coastal Houses, above).
+- *(derived — CO-34; Part 7)* Downstream of Jericho: the houses' break explains why the spymaster must now **buy mercenaries and drain the treasury**.
+
 55. **The Ram's Horn prototype:** relay guidance; the inert-kinetic remark → **the KKV** [Lucius]
 56. **Mercenaries destroyed:** artillery, thermobaric clusters, gunships on the march [Constantine] (POV locked 2026-09-16)
     - *(derived — CO-31)* No compound crossbows here either: their **combat debut is the thunder run** (ch. 61–63). *Flag:* CO-31 calls the pre-thunder-run defensive battles "blunt-force", which fits the mercy battle (ch. 57) but not this chapter's artillery and thermobaric clusters; not resolved here. See [[Book I Industry#Part 4 — Steel-shafted crossbow bolts and compound crossbows (locked — 2026-09-26; CO-31)|Book I Industry § Part 4 — Crossbows]].
 57. **The proud houses:** baggage-train strikes and leaflets → **the mercy battle** (radios, watches, water cannons and fire, plate armour, the billhook) → captives sent home [Constantine]
     - **No crossbows (locked — 2026-09-26; CO-31):** compound crossbows are **not used in the mercy battles**; the defensive battles before the thunder run stay blunt-force. *(derived — CO-31)* A steel bolt through plate kills. Holding the crossbows back is part of the mercy.
+    - **See also (CO-34 Part 8):** *(derived — CO-34)* **The proud houses are the coastal houses.** This battle is fought against [[Faustina Aurelian|Faustina]]'s coastal house legions, mobilised at her request in [[Book I Outline#New chapter (pending renumbering) — Faustina and the Coastal Houses|Faustina and the Coastal Houses]], while the spymaster's bought Severianan mercenaries are the separate march of ch. 56. The mercy battle that humiliates and spares them also, unknown to them, saves Constantine from his mother's plan. [[Book I Outline#New chapter (pending renumbering) — The Crossbow Bolt|The Crossbow Bolt]] (new, pending renumbering) follows this chapter.
+
+#### New chapter (pending renumbering) — The Crossbow Bolt
+
+**Working title "The Crossbow Bolt"** (NEW chapter — CO-34 Part 9.4, locked rev. 11; placement accepted rev. 12, CO-34 Part 10). **Position:** after ch. 57 The Proud Houses — the Mercy Battle ([[01-57 The Proud Houses — the Mercy Battle]]), before ch. 58 Constantine's Conversion ([[01-58 Constantine's Conversion]]). **Pending renumbering** (CO-34 Part 10 row 69, **not applied**; no scene or SceneNotes file yet — CO-34 whole-number rule, locked rev. 8). [POV **OPEN**: Lucius or the chain-shirt man (CO-34 flags 16, 18).]
+
+- As **one of the assassin's last attempts**, the **chain-shirt man** (unnamed; the flipped household spy) **throws himself in front of [[Lucius Aurelian]]** to save him from a **crossbow bolt**.
+- The **chain shirt only partially protects him**. He **still needs medical attention**, but he **survives**.
+- **Later, he becomes a conductor in the slave extractions in Books II and III.**
+- *(derived — CO-34)* **Canon ties:**
+  - Cycle 14 locks his **Exodus 21:5–6 ear-vow**: the servant who loves his master chooses to stay for life. Taking the bolt is that vow made flesh.
+  - It is his second proven act of loyalty, after the **evening killer-foil** in ch. 47 The Chain Shirt ([[01-47 The Chain Shirt]]), which was the first.
+  - **"Conductors"** are already locked as the extraction network's human coordinators ([[Colonial Side]], 2026-09-18; CO-34 flag 17). **Candidate, not locked:** he is the conductor whose POV carries the locked anchor set piece, the network's **first successful extraction** (Saxton late; the zeppelin barely clearing the pursuing tribeswomen).
+- *(derived — CO-34)* **Physics:** mail is excellent against cuts but historically vulnerable to **pointed bolts**, which can split or spread rings. Partial penetration with a survivable wound is realistic.
+- *(derived — CO-34, candidate)* **Irony:** the bolt could come from one of Lucius's own **publicly sold compound crossbows**, bought by proxy, loaded with a **hand-forged solid-iron armour-piercing copy** (CO-31 rev. 3). The mail that the colony sells saves the man the colony freed, from a crossbow the colony sold.
+- **Placement: OPEN** (flag 16). *(Placement resolved rev. 12 as suggested: between ch. 57 and ch. 58; Part 10.)* It must come **after ch. 49 Saxton's Trap**, where the killer is wounded (he needs time to recover), and **before the poisoning**, which is now the final attempt. Suggested: **between ch. 57 The Proud Houses — the Mercy Battle and ch. 58 Constantine's Conversion**. With his legions broken, the spymaster's killer turns to killing Lucius directly.
+- **POV: OPEN.** Candidates: Lucius (the man he freed saves him), or the chain-shirt man (continuing his ch. 38 and ch. 48 POV; vault ch. 38 [[01-38 The Slavery Track Opens]] and ch. 48 [[01-48 Quiet Freeing]] match).
+
 58. **Constantine's conversion, late;** the attraction with Sasha becomes mutual [Constantine]
 
 ### The hinge (month ~26)
@@ -219,7 +495,31 @@ These chains force the order of the middle of the book. Their order is locked; o
     - **Land trains (locked — 2026-09-26; CO-30):** engines can't yet be mass-produced, so the colonists build a few bigger engines and **[[Land Trains|land trains]]** — a tractor supplying 3-phase power to about a dozen driven, steerable wagons — to carry the thunder run (mostly troops; supplies arrive by air; three days). They **supersede "trucks" on the thunder run** ([[Colonial Side#Book I — the march on the capital (locked — 2026-09-18)|Colonial Side § Book I — the march on the capital]]). The specialist engineering vehicles (Crabs, Bobbins, dozers, bridgelayers) keep their own engines. On the run, **anyone who fights them gets blasted**.
     - **The march in the air (locked — 2026-09-26; CO-30):** [[Richter]] flies the climactic ambulance escort with **contact-fuzed rockets and his gun turrets only**; proximity-fuzed air-to-air rockets are designed in response to the open wyvern attacks on the zeppelins during the thunder run and become operational **after** Book I. See [[Air Arm#Part 7 — Thunder-run air combat — proximity fuzes retimed (locked — 2026-09-26; CO-30)|Air Arm § Part 7]].
     - **Crossbow combat debut (locked — 2026-09-26; CO-31):** the thunder run (ch. 61–63) is the compound crossbows' combat debut, fired from the [[Land Trains|land-train]] wagons under the "anyone who fights them gets blasted" doctrine. See [[Book I Industry#Part 4 — Steel-shafted crossbow bolts and compound crossbows (locked — 2026-09-26; CO-31)|Book I Industry § Part 4 — Crossbows]].
+    - **Engine designs (CO-34 Part 5.2, locked rev. 3):** the power plant comes first; vehicles later. The stationary PDE–Tesla plant is shown in [[Book I Outline#New chapter (pending renumbering) — Turbines|Turbines]]; this chapter keeps the **vehicle** engine designs, the miniaturised version *(derived — CO-34; supersedes the rev. 2 derived note that the vehicle design reveal would move out of ch. 61)*. [[Book I Outline#New chapter (pending renumbering) — The Poisoning|The Poisoning]] (new, pending renumbering) follows this chapter as the killer's final attempt.
+
+#### New chapter (pending renumbering) — The Poisoning
+
+**Working title "The Poisoning"** (NEW chapter — CO-34 Part 9.3, locked rev. 11: moved to the pre-thunder-run build-up; placement accepted rev. 12, CO-34 Part 10). **Position:** between ch. 61 Tooling for the Offensive ([[01-61 Tooling for the Offensive]]) and ch. 62 The Drone ([[01-62 The Drone]]). **Pending renumbering** (CO-34 Part 10 row 74, **not applied**; no scene or SceneNotes file yet — CO-34 whole-number rule, locked rev. 8). [POV **OPEN** (no suggestion yet; CO-34 flag 18).]
+
+- During a **meeting with potential allied nobles at their manors**, the killer **poisons Constantine**.
+- **[[Helen Reed]] and [[Sasha Veld]] save him** with **charcoal** and a **stomach pump** (the locked treatment).
+- **Placement (locked — 2026-09-26; CO-34 rev. 11): option (b).** The poisoning moves out of ch. 42 into the **Movement Three build-up**, around **ch. 61 Tooling for the Offensive**, as the **killer's final attempt**.
+  - **Why poison (locked — 2026-09-26; CO-34):** it is the **unglamorous, boring method** the assassin resorts to **after his attempts at drawing blood have failed**.
+  - *(derived — CO-34)* It is the **last straw** that makes [[Jack Harlan]] fly the drone in **ch. 62 The Drone**. Suggested slot: **between ch. 61 Tooling for the Offensive and ch. 62 The Drone**.
+  - *(derived — CO-34)* Timing check: ch. 62's strike is "a couple of days before the march". Constantine must recover from the poisoning in time to march. Charcoal and a stomach pump given promptly make a quick recovery plausible, but the drafting should leave a few days between.
+  - **Supersessions (applied 2026-09-26; superseded — CO-34):**
+    - [[Book I]] § Phase 2: the poisoning bullet is struck and points here;
+    - [[Book I — Structure Draft]] § 13 Phase 2: same;
+    - [[Book I Outline]] ch. 42: "⇄ merged with **the poisoning** (charcoal, stomach pump)" struck. Ch. 42 keeps "**attempts during talks with allies; the glasses foil them**". Retitle the scene "Attempts and the Poisoning" to a working title without the poisoning, e.g. "Attempts During the Talks" *(working title recorded at ch. 42; the scene file and SceneNotes file are **not renamed** in this pass — the rename belongs to the phase-2 renumbering)*;
+    - [[Helen Reed]] and [[Constantine Aurelian]] sheets, wherever they place the poisoning in Phase 2 or Season 3.
+- *(Options as first presented, kept for the record:)*
+  - **(a)** it stays in **ch. 42 Attempts and the Poisoning** (Season 3, where it is locked now), or
+  - **(b)** it moves to the **Movement Three** build-up, around **ch. 61 Tooling for the Offensive**, as the **killer's final attempt**. In that version it is the **last straw** that makes [[Jack Harlan]] fly the drone in **ch. 62 The Drone**, the pre-march garden strike.
+  - Option (b) needed a supersession of the Phase 2 lock, given above.
+- *(derived — CO-34)* **Hard-SF upgrade:** by Movement Three the CO-34 **water-gas retorts** exist, and steam over hot charcoal is exactly how charcoal is **activated**. Helen can have **true activated carbon** instead of plain ground charcoal. With the poisoning now late, this **answers the Structure Draft's open "Hard-SF: the charcoal" note** ([[Book I — Structure Draft]] §13). Recorded as derived; Lincoln may prefer plain charcoal for the rougher, improvised feel.
+
 62. **The drone — pre-march garden strike, razor-wire warhead, same-hour extraction** [Jack] **(Cycle 17 / 2026-09-22 densifies Cycle 14 hole):**
+    - *(derived — CO-34)* **The last straw:** the poisoning ([[Book I Outline#New chapter (pending renumbering) — The Poisoning|The Poisoning]], just before this chapter) is the last straw that makes [[Jack Harlan]] fly the drone. Leave a few days between the poisoning and the strike so Constantine can recover in time to march.
     - **When:** the **drone strike precedes the start of the march by a couple of days**. Part of the shock is that they could reach out and **smite one man in his garden, 300 miles away, before they had even begun their march on the capitol**. ~~on the march to the capital~~ *as backbone timing is superseded.*
     - **Targeting / debate / sign-off** (already locked): the targeting window, the neutral-fear debate, Jack gets sign-off; Jack flies the V-1.
     - **The razor-wire mesh is the warhead** (not a siege fire mission and not a second drone later in the chapter). [[Sasha Veld]] **replaced the warhead** with a **precise kinetic payload of ironic punishment**: a **released net of weighted razor wire**. The net hits the killer at **near transonic speeds**, and **cubes him**, just like how he cut apart his victims. It also **avoids the collateral damage of several hundred kilos of nitrostarch going off in a populated area**. Do **not** write a parts list, a folding sequence, or a how-to — intent (ironic punishment; no nitrostarch in a town garden) and result (cubed, near-transonic, from three hundred miles away, two days before anyone marches).
@@ -268,3 +568,222 @@ These chains force the order of the middle of the book. Their order is locked; o
 5. ~~How Felix's words reach Constantine~~ **Resolved 2026-09-16:** two moments (ch. 64–65).
 6. ~~Engine type~~ **Resolved 2026-09-16:** see [[Engineering Vehicle Powertrain]].
 4. ~~Society reveal POV~~ **Resolved 2026-09-16:** Lucius.
+
+---
+
+## CO-34 — new chapters and moves (2026-09-26; renumbering pending)
+
+Applied from CO-34 (rev. 39) **phase 1**: content only. No scene file was renamed or renumbered, no `sequence`/`chapter` field was changed, and no new scene or SceneNotes file was created. The new chapters are recorded above by **title and position**, with their beats in full.
+
+**CO-34 chapter key (Lincoln's OLD outline numbers → current vault chapter, matched by title)**
+
+| CO-34 (old) | Title | Vault now |
+|---|---|---|
+| 26.5 | The Workshop (new, CO-33; working title) | 25.5 — [[01-25.5 The Workshop]] |
+| 27 | Helen, the Local Doctor | 26 — [[01-26 Helen, the Local Doctor]] |
+| 36.5 | Electrochemistry (new, CO-33; working title) | 36.5 — [[01-36.5 Electrochemistry]] |
+| 45 | The Mail Machine and the Blueprint Machine | 45 — [[01-45 The Mail Machine]] |
+| 45.5 | Controlled Lightning (new, Part 5; working title) | new — [[Book I Outline#New chapter (pending renumbering) — Controlled Lightning|Controlled Lightning]] |
+| 43 | Photography → Microdot → Fab | 43 — [[01-43 Photography, Microdot, fab]] |
+| 46 | Interlude — Cloudrunner's Second Capture | 46 — [[01-46 Interlude — Cloudrunner's Second Capture]] |
+| 50 | Sasha's Fury | 50 — [[01-50 Sasha's Fury]] |
+| 51 | Court: The Pamphlet Reveal | 51 — [[01-51 Court — The Pamphlet Reveal]] |
+| 52 | ~~Slide Rules~~ → Competing for the Houses (rev. 7; working title) | 52 — [[01-52 Slide Rules]] (file not retitled yet) |
+| 53 | The Jericho Demonstration | 53 — [[01-53 The Jericho Demonstration]] |
+| 54 | Interlude — Ploughshares | 54 — [[01-54 Interlude — Ploughshares]] |
+| 56 | Mercenaries Destroyed | 56 — [[01-56 Mercenaries Destroyed]] |
+| 61 | Tooling for the Offensive | 61 — [[01-61 Tooling for the Offensive]] |
+| 21 (Part 5.1) | Helen Explains the Defibrillator | 19 — [[01-19 Helen's Defibrillator]] |
+| 31 (Part 6) | The Press and the Tables | 30 — [[01-30 The Press and the Tables]] |
+| 30 (Part 11) | Court — The Spy's Report | 29 — [[01-29 Court — The Spy's Report]] |
+| 22 (flag 20) | Marcus's Story | 18 — [[01-18 Marcus's Story]] |
+| 11 (Part 8, flag 13) | "the ch. 11 Scripture plant" | **ambiguous**: vault ch. 11 is [[01-11 The Interrogation]]; most likely the planted book, vault ch. 3 ([[01-03 The Planted Book]]) |
+
+Part 11 and Part 9 also use **Part 10's new numbers** (e.g. "ch. 41 The Slavery Track Opens" = vault 38; "ch. 55 The Chain Shirt" = vault 47; "the Phase 2 bodies (ch. 46)" = vault 41). They are annotated in square brackets where they appear above.
+
+**New chapters, in order (all pending renumbering; no files yet)**
+
+1. [[Book I Outline#New chapter (pending renumbering) — The Runaround|The Runaround]] — after ch. 32 Furnaces, before ch. 33 Metrology Before Machines [Lucius] (Part 11).
+2. [[Book I Outline#New chapter (pending renumbering) — The Household Spy|The Household Spy]] — after ch. 36.5 Electrochemistry, before ch. 37 The Legion Forms [the household spy] (Part 11).
+3. [[Book I Outline#New chapter (pending renumbering) — The Killer Unleashed|The Killer Unleashed]] — after ch. 39 Interlude — Cloudrunner's First Escape, before ch. 40 The Relay Computer [OPEN] (Part 11).
+4. [[Book I Outline#New chapter (pending renumbering) — The Road Ambush|The Road Ambush]] — after ch. 40 The Relay Computer, before ch. 41 Helen's Optimism Cracks [OPEN] (Part 9.1).
+5. [[Book I Outline#New chapter (pending renumbering) — The Ladies' Intelligence|The Ladies' Intelligence]] — after ch. 43 Photography → Microdot → Fab, before ch. 44 The Bible Drop [Ruth; placement to confirm] (Part 11).
+6. [[Book I Outline#New chapter (pending renumbering) — Controlled Lightning|Controlled Lightning]] — after ch. 45 The Mail Machine, before The Street Attack [the house smith] (Part 5.1).
+7. [[Book I Outline#New chapter (pending renumbering) — The Street Attack|The Street Attack]] — after Controlled Lightning, before ch. 46 Interlude — Cloudrunner's Second Capture [OPEN] (Part 9.2).
+8. [[Book I Outline#New chapter (pending renumbering) — Turbines|Turbines]] — after ch. 50 Sasha's Fury, before ch. 51 Court — The Pamphlet Reveal [the house smith] (Part 5.2).
+9. **Competing for the Houses** — reuses the ch. 52 slot (Part 7; see ch. 52 above).
+10. [[Book I Outline#New chapter (pending renumbering) — Faustina and the Coastal Houses|Faustina and the Coastal Houses]] — after ch. 53 The Jericho Demonstration, before ch. 54 Interlude — Ploughshares [an unnamed coastal noble] (Part 8).
+11. [[Book I Outline#New chapter (pending renumbering) — The Treasury Drained|The Treasury Drained]] — after ch. 54 Interlude — Ploughshares, before ch. 55 The Ram's Horn Prototype [the spymaster] (Part 11).
+12. [[Book I Outline#New chapter (pending renumbering) — The Crossbow Bolt|The Crossbow Bolt]] — after ch. 57 The Proud Houses — the Mercy Battle, before ch. 58 Constantine's Conversion [OPEN] (Part 9.4).
+13. [[Book I Outline#New chapter (pending renumbering) — The Poisoning|The Poisoning]] — after ch. 61 Tooling for the Offensive, before ch. 62 The Drone [OPEN] (Part 9.3).
+
+**The killer's attempts (CO-34 Part 9, locked content rev. 10):** Lincoln: the replacement killer needs **more interlude chapters**, meaning attempts on the heroes, in the **build-up to the thunder run** while they are tooling up. These dramatise the locked "seasons of knife attempts" (Jack flies the drone "after seasons of knife attempts"). Each attempt is **foiled by a different colonial advantage**: the road ambush ([[Taillights]]' driving), the street attack (Daisy's warning, galvanised mail and Sasha's quickdraw), the crossbow bolt (the chain-shirt man's loyalty), and finally the poisoning (Helen and Sasha's charcoal and stomach pump).
+
+**Other CO-34 content elsewhere:** chemistry in [[Fertilisers]]; the RDE turbines in [[Colonial Side]] § 2.1 and [[Engineering Vehicle Powertrain]]; Parts 12–15 (Fulvia's last battle, the air arm, door knocking, Saxton's capers, the Sumpter, Clydesdale and gunships) in [[Fulvia]] and [[Air Arm]].
+
+## CO-34 Part 10 — pending renumbering plan (NOT applied)
+
+> [!WARNING] Recorded verbatim as the locked **pending** plan. Steps 2–7 are **not applied** (phase 2, after Lincoln's ruling on the conflicts below).
+> **Conflicts with the vault's CO-27 lock (2026-09-24):**
+> 1. **Order of old ch. 17–22.** Part 10 orders them **Heaven (17), The Ascent (18), Court — The Leader Liquidated (19), Helen Explains the Defibrillator (20), Marcus's Story (21), Rebecca's Offer → On to the Manor (22)**. The vault's CO-27 chronology lock orders them **The Ascent (17), Marcus's Story (18), Helen's Defibrillator (19), Heaven (20), Ruth's Fertility Offer (21), Court — The Leader Liquidated (22)** (see the IMPORTANT callout under Movement One). The old → new map entries 21→20 … 26→25 are built on the pre-CO-27 order.
+> 2. **Laelius Arrives is missing.** CO-27's new ch. 34 **Laelius Arrives** ([[01-34 Laelius Arrives]]) is not in the table, while the table inserts a **new ch. 34 The Runaround**. Part 10's "34→35" maps Lincoln's old ch. 34 (Metrology, vault 33), not Laelius Arrives.
+> 3. The "Scene file in the archive" column uses pre-CO-27 file numbers (e.g. "01-33 Furnaces" is vault [[01-32 Furnaces]]; "01-31 The Press and the Tables" is vault [[01-30 The Press and the Tables]]). Per step 2, the live vault wins.
+> 4. Step 6: `01-17 Taillights — Ruth's Pulse` exists only in `Archive/Act 1 superseded scenes (2026-09-24, CO-27)/`, not in `Scenes/Act 1/`. Not numbered or deleted.
+> 5. Step 3: CO-34 says the field reference ([[Storyline Field Reference]]) calls `sequence` continuous across acts while "Act 2 has `sequence: 26`". **In the live vault the field reference is right:** `sequence` is continuous (Act 1 = 1–68 plus 25.5 and 36.5; Act 2 starts at `sequence: 69`, in file [[02-26 Witchery on the Page]]; Act 3 starts at 72). The "26" is the Act 2 **file-name prefix**, not the `sequence` field, and Act 2+ `chapter` fields hold the act number. **Consequence for phase 2:** renumbering Act 1 to 81 chapters would give Act 1 `sequence` 1–81 and collide with Acts 2–7 (69 onward) unless the other acts' `sequence` values are shifted too, which Part 10 step 3 forbids. Flagged to Lincoln; nothing edited.
+
+### PART 10 — BOOK I WHOLE-NUMBER RENUMBERING (LOCKED, rev. 12)
+
+**Lincoln accepted every placement Claude proposed (rev. 12), so the Book I chapter list is final.** This table replaces all decimal placeholders in CO-33 and CO-34.
+
+#### How to apply (order matters)
+
+1. **Apply all content first, using the OLD chapter numbers** as written in CO-31, CO-32, CO-33 and the rest of this CO. **Every chapter number in those change orders is an OLD number.**
+2. **Then renumber Act 1** to the table below. Match each row **by title**, not by number: the archive Claude reviewed had scene-file numbers out of step with the outline in old ch. 17–27. The "archive file" column is a guide only; the **live vault wins**. Report any row that doesn't match cleanly.
+3. **Act 1 only.** Other acts keep their numbers. The vault's field reference calls `sequence` continuous across acts, but the files use per-act numbering (Act 2 has `sequence: 26`). Do **not** renumber other acts. Flag the contradiction in the field reference to Lincoln.
+4. For each Act 1 scene, set **`sequence` and `chapter` both** to the new number, and rename the file prefix to match (`01-NN Title.md`). Prefer StoryLine's own rename or resequence so links follow. Otherwise, make sure Obsidian's "Automatically update internal links" is on.
+5. **New chapters:** create scene files (`status: idea`, beat notes above the rule, matching `SceneNotes/<Title> - Notes.md`). If The Workshop or Electrochemistry were already created under CO-33 with decimal numbers, renumber them; do not duplicate them.
+6. **Struck and consolidated slots:** old ch. 20 (struck, Cycle 24) gets **no number**. If a standalone scene `01-17 Taillights — Ruth's Pulse` still exists (Cycle 24 consolidated it into ch. 16's notes), **do not number or delete it**. Report it to Lincoln.
+7. **Update chapter-number references** in [[Book I Outline]], [[Scene Index]], [[Locked Scene Timeline]], and Book I references on character, codex and research pages, using the old→new map. Where a reference is ambiguous, write the title next to the number.
+
+#### Old → new map (renumbered chapters only)
+
+21→20, 22→21, 23→22, 24→23, 25→24, 26→25, 34→35, 35→36, 36→37, 37→40, 38→41, 39→42, 40→44, 41→46, 42→47, 43→48, 44→50, 45→51, 46→54, 47→55, 48→56, 49→57, 50→58, 51→60, 52→61, 53→62, 54→64, 55→66, 56→67, 57→68, 58→70, 59→71, 60→72, 61→73, 62→75, 63→76, 64→77, 65→78, 66→79, 67→80, 68→81
+
+(Old 1–19 and 27–33 keep their numbers. Old 20 is retired.)
+
+#### The final Book I order (81 chapters; rev. 13)
+
+| New | Old | Title (working titles for new chapters) | Scene file in the archive Claude reviewed | Note |
+|---|---|---|---|---|
+| **1** | 1 | The Tutor's Proof | 01-01 The Tutor's Proof |  |
+| **2** | 2 | The Spymaster's Validation | 01-02 The Spymaster's Validation |  |
+| **3** | 3 | The Planted Book (Faustina's walk) | 01-03 The Planted Book |  |
+| **4** | 4 | Tutor Two — Secondary Sources | 01-04 Tutor Two — Secondary Sources |  |
+| **5** | 5 | Funded Debates | 01-05 Funded Debates |  |
+| **6** | 6 | The Society Meeting | 01-06 The Society Meeting |  |
+| **7** | 7 | Ruth's Morning | 01-07 Ruth's Morning |  |
+| **8** | 8 | "Well, I Have." | 01-08 Well, I Have |  |
+| **9** | 9 | The Palace Escape | 01-09 The Palace Escape |  |
+| **10** | 10 | The Guard, the Closet, the Bedsheets | 01-10 The Guard, the Closet, the Bedsheets |  |
+| **11** | 11 | The Interrogation | 01-11 The Interrogation |  |
+| **12** | 12 | The Peace Offering | 01-12 The Peace Offering |  |
+| **13** | 13 | Interlude — The Assassin Leader | 01-13 Interlude — The Assassin Leader |  |
+| **14** | 14 | The Road | 01-14 The Road |  |
+| **15** | 15 | Interlude — The Chess Humiliation | 01-15 Interlude — The Chess Humiliation |  |
+| **16** | 16 | Book I Forest — Sasha | 01-16 Book I Forest — Sasha |  |
+| **17** | 17 | Heaven | 01-20 Heaven |  |
+| **18** | 18 | The Ascent — Daisy and the Plate | 01-18 The Ascent — Daisy and the Plate |  |
+| **19** | 19 | Court — The Leader Liquidated | 01-19 Court — The Leader Liquidated |  |
+| **20** | 21 | Helen Explains the Defibrillator | 01-21 Helen's Defibrillator |  |
+| **21** | 22 | Marcus's Story | 01-22 Marcus's Story | + the CNC demonstration and packing (CO-33) |
+| **22** | 23 | Rebecca's Offer → On to the Manor | 01-23 Ruth's Fertility Offer |  |
+| **23** | 24 | The Door | 01-24 The Door — The Most Worthy Student |  |
+| **24** | 25 | Lucius Interrogates Ruth | 01-27 Lucius Interrogates Ruth |  |
+| **25** | 26 | Maps as Rent | 01-25 Maps as Rent | gas-forge beat moves out to The Workshop |
+| **26** | — | The Workshop **(new)** | NEW (CO-33; may exist as a decimal scene) | POV: the house smith |
+| **27** | 27 | Helen, the Local Doctor | 01-26 Helen, the Local Doctor |  |
+| **28** | 28 | The Courtyard Bolt | 01-28 The Courtyard Bolt |  |
+| **29** | 29 | Two Catches Only | 01-29 Two Catches Only |  |
+| **30** | 30 | Court — The Spy's Report | 01-30 Court — The Spy's Report |  |
+| **31** | 31 | The Press and the Tables | 01-31 The Press and the Tables |  |
+| **32** | 32 | The Local Noble | 01-32 The Local Noble |  |
+| **33** | 33 | Furnaces | 01-33 Furnaces | + Siemens gas furnace (CO-31) |
+| **34** | — | The Runaround **(new)** | NEW | POV: Lucius |
+| **35** | 34 | Metrology Before Machines | 01-34 Metrology Before Machines |  |
+| **36** | 35 | Saxton's Later Visit | 01-35 Saxton's Later Visit |  |
+| **37** | 36 | Circuits, Telegraph, Heliograph | 01-36 Circuits, Telegraph, Heliograph |  |
+| **38** | — | Electrochemistry **(new)** | NEW (CO-33; may exist as a decimal scene) | POV: Constantine |
+| **39** | — | The Household Spy **(new)** | NEW | POV: the household spy (the future chain-shirt man) |
+| **40** | 37 | The Legion Forms | 01-37 The Legion Forms | + crossbow prototype (CO-31) |
+| **41** | 38 | The Slavery Track Opens | 01-38 The Slavery Track Opens |  |
+| **42** | 39 | Interlude — Cloudrunner's First Escape | 01-39 Interlude — Cloudrunner's Escape |  |
+| **43** | — | The Killer Unleashed **(new)** | NEW | POV: OPEN (spymaster or the killer) |
+| **44** | 40 | The Relay Computer | 01-40 The Relay Computer |  |
+| **45** | — | The Road Ambush **(new)** | NEW | POV: OPEN (Constantine or Taillights) |
+| **46** | 41 | Helen's Optimism Cracks (Phase 2 begins) | 01-41 Helen's Optimism Cracks |  |
+| **47** | 42 | Attempts During the Talks | 01-42 Attempts and the Poisoning | retitle; poisoning moves out |
+| **48** | 43 | Photography, Microdot, Fab | 01-43 Photography, Microdot, fab | + screen-printed slide rules |
+| **49** | — | The Ladies' Intelligence **(new)** | NEW | POV: Ruth; placement set by Claude, confirm |
+| **50** | 44 | The Bible Drop | 01-44 The Bible Drop |  |
+| **51** | 45 | The Mail Machine | 01-45 The Mail Machine | + press-forge line (CO-31); arc plant moves out |
+| **52** | — | Controlled Lightning **(new)** | NEW | POV: the house smith |
+| **53** | — | The Street Attack **(new)** | NEW | POV: OPEN (Constantine or a surviving assassin) |
+| **54** | 46 | Interlude — Cloudrunner's Second Capture | 01-46 Interlude — Cloudrunner's Second Capture |  |
+| **55** | 47 | The Chain Shirt | 01-47 The Chain Shirt |  |
+| **56** | 48 | Quiet Freeing | 01-48 Quiet Freeing |  |
+| **57** | 49 | Saxton's Trap | 01-49 Saxton's Trap |  |
+| **58** | 50 | Sasha's Fury | 01-50 Sasha's Fury |  |
+| **59** | — | Turbines **(new)** | NEW | POV: the house smith; follows Sasha's Fury |
+| **60** | 51 | Court — The Pamphlet Reveal | 01-51 Court — The Pamphlet Reveal |  |
+| **61** | 52 | Competing for the Houses | 01-52 Slide Rules | retitle; slot reused |
+| **62** | 53 | The Jericho Demonstration | 01-53 The Jericho Demonstration | + Newton / officers' slide-rule computing |
+| **63** | — | Faustina and the Coastal Houses **(new)** | NEW | POV: an unnamed coastal noble |
+| **64** | 54 | Interlude — Ploughshares | 01-54 Interlude — Ploughshares | now after the Faustina chapter |
+| **65** | — | The Treasury Drained **(new)** | NEW | POV: the spymaster |
+| **66** | 55 | The Ram's Horn Prototype | 01-55 The Ram's Horn Prototype |  |
+| **67** | 56 | Mercenaries Destroyed | 01-56 Mercenaries Destroyed |  |
+| **68** | 57 | The Proud Houses — the Mercy Battle | 01-57 The Proud Houses — the Mercy Battle |  |
+| **69** | — | The Crossbow Bolt **(new)** | NEW | POV: OPEN (Lucius or the chain-shirt man) |
+| **70** | 58 | Constantine's Conversion | 01-58 Constantine's Conversion |  |
+| **71** | 59 | The Terror Ladder | 01-59 The Terror Ladder |  |
+| **72** | 60 | That Night — the Yields | 01-60 That Night — the Yields |  |
+| **73** | 61 | Tooling for the Offensive | 01-61 Tooling for the Offensive |  |
+| **74** | — | The Poisoning **(new)** | NEW | POV: OPEN |
+| **75** | 62 | The Drone | 01-62 The Drone |  |
+| **76** | 63 | The Siege | 01-63 The Siege |  |
+| **77** | 64 | Book I Closer — Abdication | 01-64 Book I Closer — Abdication |  |
+| **78** | 65 | The Gates Open | 01-65 The Gates Open |  |
+| **79** | 66 | The Crown of Thorns | 01-66 The Crown of Thorns |  |
+| **80** | 67 | Teach Me Magic | 01-67 Teach Me Magic |  |
+| **81** | 68 | Faustina's Mask Off | 01-68 Faustina's Mask Off |  |
+
+## CO-34 open flags (Part 4; awaiting Lincoln)
+
+> [!NOTE] Recorded verbatim; **no action taken** on any flag. Chapter numbers are Lincoln's old outline numbers: flag 20's "old ch. 22 Marcus's Story (new ch. 21)" is vault ch. 18 ([[01-18 Marcus's Story]]); flag 13's "ch. 11 plant" is ambiguous (see the chapter key above). Flags 2–3 are repeated on [[Fertilisers]]; flags 21–23 on [[Fulvia]]; flags 30, 32, 34 on [[Air Arm]].
+
+### PART 4 — OPEN FLAGS (agent takes NO action)
+
+1. *(Resolved in rev. 2: the carbide furnace goes in ch. 45.5 Controlled Lightning, with the arc plant.)* ~~**Placement of the carbide furnace:** with the Birkeland–Eyde plant in ch. 45 The Mail Machine and the Blueprint Machine, or later. Carbide lamps for the mine could appear earlier if the mine work starts sooner.~~
+2. *(Book I resolved in rev. 1: cyanamide and biochar.)* Still open: which of the banked options (DCD, basic slag, calcium ammonium nitrate, struvite, ureaform, coated products) become canon in Book II and later.
+3. **Calcium ammonium nitrate** as the standard farm product, for safety, instead of straight ammonium nitrate?
+4. *(Resolved in rev. 13: immediately after ch. 50 Sasha's Fury. The V-1 PDEs give Sasha the idea.)*
+5. *(Resolved in rev. 3: water gas, from the cyclic wood-pyrolysis retorts.)*
+6. *(Resolved in rev. 12: the house smith for both.)*
+7. *(Resolved in rev. 4: the chapter reveals that turbines of a different design power Taillights and Richter, with a 3D-printed RDE-turbine model. See Part 5.2.)* ~~**Vehicles in the turbine chapter.** The stationary plant comes first and is miniaturised for vehicles later (ch. 61 Tooling for the Offensive). Does the turbine chapter only foreshadow vehicle use, or does Sasha propose it there?~~
+8. *(Resolved in rev. 6: they move to ch. 53 The Jericho Demonstration. See Part 6.)* ~~**Ch. 52's leftover beats.** Where do "Newton deepens" and "officers compute with slide rules" go now? Options:
+   - fold them into ch. 40 The Relay Computer (Constantine's POV; Kepler and Newton begin there);
+   - make them a short Constantine beat in ch. 43 despite the Lucius POV;
+   - or give them to a legion-drill scene.~~
+9. *(Resolved in rev. 12: Lincoln accepted all of Claude's placements, including the runaround, the household spy, the killer unleashed and the treasury drained. The workshop raid was replaced by the street attack. See Part 10.)*
+10. *(Resolved in rev. 12: right after Jericho, from an unnamed coastal noble's POV.)*
+11. *(Resolved in rev. 9: pure pretext. She plans to kill Constantine and Felix, blame the spymaster, and rule as empress dowager. See Part 8.)*
+12. *(Resolved in rev. 12: the final list is in Part 10.)*
+13. **Reveal of Faustina's real plan:** in her ch. 68 Faustina's Mask Off rant (alongside her admission of the ch. 11 plant), later in Book II, or never stated outright?
+14. *(Resolved in rev. 11: option (b). The poisoning moves to the pre-thunder-run build-up. See Part 9.3.)*
+15. *(Placement resolved in rev. 12; see Part 10.)* Still open: POV for the road ambush (Constantine or Taillights) and the street attack (Constantine or a surviving assassin).
+16. *(Placement resolved in rev. 12; see Part 10.)* Still open: POV (Lucius or the chain-shirt man).
+17. **Is the chain-shirt man the conductor of the locked "first successful extraction" set piece?** (Part 9.4)
+18. **Still-open POVs:**
+    - The Killer Unleashed (the spymaster or the killer);
+    - The Road Ambush (Constantine or Taillights);
+    - The Street Attack (Constantine or a surviving assassin);
+    - The Crossbow Bolt (Lucius or the chain-shirt man);
+    - The Poisoning (no suggestion yet).
+19. **The Ladies' Intelligence placement** was set by Claude (after Photography, Microdot, Fab; before The Bible Drop). Lincoln to confirm.
+20. **CO-33 carry-over:** the CNC demonstration and packing go in old ch. 22 Marcus's Story (new ch. 21), per Lincoln's acceptance of Claude's placements.
+21. **Fulvia's torpedo** (Part 12): the torpedo's name, where it enters the Book II naval programme, and which Richter airframe drops it.
+22. *(Resolved in rev. 17: the Camel is in service by late Book II.)*
+23. **Who is aboard the convoy** (Part 12). *(No captives, per rev. 17.)* Still open: are the galleys rowed by chained slaves, and if so, how do the colonists carry that?
+24. *(Resolved in rev. 26: Constantine's own EM spell, which he teaches to his legion mages. It is complex and slower for them to deploy. See Part 12.0b.)*
+25. *(Resolved in rev. 18: Mules with extra fuel tanks and ISR / maritime radars. See Part 13.1.)*
+26. *(Resolved in rev. 19: Palfrey = wyvern duellist; Courser = wyvern hunter; Camel = close attack. See Part 13.3.)*
+27. *(Resolved in rev. 24: Tiberius Circius.)*
+28. *(Resolved in revs. 24–25: both scandalised and delighted, and it becomes the door-knocking doctrine. See Part 14.1.)*
+29. *(Resolved in rev. 26: weeding-out, biomods, failed chases after Cloudrunner, then PDE wingpacks with climbing claws.)*
+30. *(Altitude resolved in rev. 27. Aircraft largely resolved in rev. 28: the C-130 equivalent carries wyvern drops; see Part 15.)* Still open: can the smaller C-47-class ramp plane carry a wyvern? That depends on wyvern size.
+31. *(Resolved in rev. 29: Sumpter and Clydesdale.)*
+32. **Names for the gunship variants** of the Sumpter and Clydesdale (Book IV onward). Do not invent them.
+33. *(Resolved in revs. 30–31: adopted; debuts in Book II with the Sumpter.)*
+34. *(Resolved in revs. 32–33: Constantine thinks of it, Sasha runs the maths, Brandt is the skeptic.)* Still open: which Book II chapters hold the two scenes (the Sasha–Constantine cargo-aircraft history lesson, and Brandt's cannon-diversion confrontation)?
+35. *(Resolved in rev. 38: Sumpter 8 then 12 × 3-pdr in 2 or 3 rotations; Clydesdale 6-pdr, later breech-loaders and Gatlings. See 15.5a.)*
+36. *(Resolved in rev. 39: yes. It keeps 8 cannons for masonry, and Gatlings replace the swivel guns.)*

@@ -6,7 +6,7 @@ aliases:
   - Court Spymaster
   - the spymaster
 created: 2026-09-12
-modified: 2026-09-24
+modified: 2026-09-26
 tags:
   - sailors-of-the-stars/Book/I
   - sailors-of-the-stars/Canon/Locked
@@ -115,6 +115,14 @@ Moved to scene → [[01-02 The Spymaster's Validation]]
 - **Juicy morsel he sells Naevius (Cycle 17):** once the offensive has a day and a path, a **sanctioned true leak** — **the day the colonists start their thunder run from Lucius's manor to the capital**, plus the **approximate path of advance**, plus essentially a perfectly accurate summary of the war plans and descriptions of the engineering vehicles and new weapons. Correct, because the protagonists supplied it. Naevius can know all of it **and still be caught completely off guard**, because the colonists run straight past fortified cities on airborne logistics and advanced engineering vehicles. Do **not** invent a decoy / false path.
 - **Extraction:** after that morsel, the spy asks that his family go to the orphanage to "help the children"; Nursemaids secrete them away **the same hour** as the garden drone strike (ch. 62). Do not invent which orphanage city.
 - Detail: [[Lucius Aurelian]] § Chain-shirt man — household spy flipped · [[The Drone - Notes]].
+
+## CO-34 chapters from his side (accepted proposals / locks — 2026-09-26; CO-34; pending renumbering)
+
+- [[Book I Outline#New chapter (pending renumbering) — The Runaround|The Runaround]] (POV Lucius): an envoy or courier brings **edicts in [[Felix Aurelian]]'s name**; Lucius stalls. The spymaster accepts the delay and does not grasp the threat.
+- [[Book I Outline#New chapter (pending renumbering) — The Household Spy|The Household Spy]]: his spy reports magic, not factories — why he misreads the threat.
+- [[Book I Outline#New chapter (pending renumbering) — The Killer Unleashed|The Killer Unleashed]] (POV OPEN: the spymaster or the killer): the runaround has gone on long enough; he turns to the replacement killer, the man who "has never once failed to kill the actual mark".
+- **Competing for the Houses** (the reused ch. 52 slot): he asks the noble houses to release their house legions while Lucius courts them as observers. After Jericho the inland houses **break from him**, realising he was going to send their legions to their deaths (locked — CO-34 rev. 7).
+- [[Book I Outline#New chapter (pending renumbering) — The Treasury Drained|The Treasury Drained]] (his POV): he **buys the Severianan mercenaries** and **empties the treasury** doing it. [[Faustina Aurelian|Faustina]]'s coastal legions are a separate march, and her real plan is to blame him for the murders of Constantine and Felix (CO-34 Part 8).
 
 ## Related
 - [[Constantine Aurelian]] · [[Felix Aurelian]] · [[Dominicus Aurelian]] · [[Lucius Aurelian]] · [[Ruth the Maid]] · [[Gnaeus Petronius]] · [[Book I Contact]]

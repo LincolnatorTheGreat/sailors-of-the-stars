@@ -72,8 +72,18 @@ By Book II Cloudrunner is Saxton's **openly loyal, playful PET** — comic regis
 
 - **Owls.** The [[Air Arm#2.1 Owl — high-altitude ISR drone zeppelin (Book III)|Owl]] high-altitude ISR drone zeppelin (Book III) flies **generally higher than wyverns can fly**, so Owls are mostly safe from them while loitering. **The Owl is a later, higher-altitude generation**; the Book II lock that wyvern orders hunt zeppelins still applies to the lower-flying **extraction and cargo zeppelins**.
 - **Wind-magic exception.** Wyverns helped by wind magic can climb **just close enough** for their wind-magic riders to **send blades of wind at an Owl**. It is **extremely difficult**, and works only if the attackers **find an Owl and track it long enough for a wind-witch to get there** ([[Orithyia]]'s order is mostly wind-magic users).
-- **Wyvern hunters.** The [[Air Arm#3.2 The fighter line|Camel]] (Book III) is a **slow, agile wyvern hunter and light attack aircraft**. *(derived — CO-30)* The [[Air Arm#3.2 The fighter line|Palfrey]]'s low speed also suits dogfighting wyverns.
+- **Wyvern hunters.** ~~The [[Air Arm#3.2 The fighter line|Camel]] (Book III) is a **slow, agile wyvern hunter and light attack aircraft**.~~ — superseded — CO-34 → **Palfrey = wyvern duellist; Courser = wyvern hunter; Camel = close attack aircraft** (locked — 2026-09-26; CO-34 rev. 19; [[Air Arm#13.3 The Book II anti-wyvern and attack roles (locked — 2026-09-26; CO-34 rev. 19)|Air Arm § 13.3]]). *(derived — CO-30)* The [[Air Arm#3.2 The fighter line|Palfrey]]'s low speed also suits dogfighting wyverns.
 - *(derived — CO-30)* A dive bomber pulling out is **low, slow and predictable** — exactly when wyverns can realistically intercept.
+
+## Door knocking, the capers, and the special forces (locked — 2026-09-26; CO-34)
+
+Full text: [[Air Arm#Part 14 — "Door knocking", Saxton's capers, and wyvern special forces (locked — 2026-09-26; CO-34 rev. 25)|Air Arm § Part 14]].
+
+- **The capers begin:** after one **door-knocking** raid on a wyvern-order mountain castle is wildly successful, wiping out **dozens of wyverns**, [[Saxton Hale]] **decides to start going on the capers with Cloudrunner**, to **save the wyverns from being exterminated by [[Richter]]'s air force**.
+- **The SF trainees chase him:** in the joint wyvern-rider special forces program Saxton leads with [[Jack Harlan]], biomodded trainees practise by **chasing Cloudrunner**. They **inevitably fail miserably**, **much to Cloudrunner's amusement**, but it **teaches them how to chase wyverns**; then come the PDE **wingpacks** with **climbing claws**.
+- **Breathing gear (locked rev. 27):** SF wyverns wear **oxygen masks** through a **nostril cover / cannula**, **leaving the mouth open to bite and roar** — **also a promise from the partners never to muzzle them**. *(derived — CO-34)* This echoes the **muzzle on the tree** beat (§ above).
+- **Underwater (locked rev. 27):** some wyverns, **including Cloudrunner**, trust their partners enough to wear **underwater rebreather masks**, each with a **lever at the bottom** that wyverns are **shown how to use**, so they can **take it off whenever they want**. **Wyverns can swim, and swim very well**, using their **wings and tail flaps**; **most never learn**. Saxton and Cloudrunner use this to **sneak in through rivers and lakes on their capers**, and **on the lizardman continent**. **Cloudrunner swims a lot faster than Saxton**, so Saxton **rides him in the saddle underwater**.
+- **Night and airborne insertion (locked):** AR night-vision goggles let SF wyverns operate safely at night; a wyvern can jump out of a cargo plane with its partner on its back, in place of a HALO jump.
 
 ## Open
 

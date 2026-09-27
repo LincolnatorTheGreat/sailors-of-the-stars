@@ -609,7 +609,7 @@ Consequences (PROPOSED unless noted):
 - People start dying in Lucius's lands, **chopped to pieces**.
 - Attempts are made on the characters **while they are treating with potential allies**.
 - The attempts fail, largely because of the **local near-omniscience of the AR glasses**.
-- **The poisoning.** [[Helen Reed]] saves Constantine from poison with **improvised activated carbon from ground charcoal** and an **improvised stomach pump that Sasha assembles on the spot**.
+- ~~**The poisoning.** [[Helen Reed]] saves Constantine from poison with **improvised activated carbon from ground charcoal** and an **improvised stomach pump that Sasha assembles on the spot**.~~ — superseded — CO-34 → the poisoning moves to the **Movement Three build-up** as the killer's final attempt (locked — 2026-09-26; CO-34 rev. 11): [[Book I Outline#New chapter (pending renumbering) — The Poisoning|Book I Outline § The Poisoning]] (between ch. 61 and ch. 62; pending renumbering). The other attempts now have their own chapters too (CO-34 Part 9; see [[Book I]] § Phase 2: the assassins).
 
 **Phase 3: legions and the Jericho demonstration.**
 - The killer keeps failing. The spymaster runs out of patience and **summons legions to march on the estate**.
@@ -625,14 +625,18 @@ Consequences (PROPOSED unless noted):
 - **Whose legion.** "Lucius's personal legion" presumably answers whose legion Constantine commands. TO CONFIRM.
 - **Why the spymaster underestimates the threat.** His doctrine despises open force. The spy reports *magic*, not factories.
 - **Public knowledge.** Edicts demanding Constantine's return imply the court is now officially dealing with his whereabouts, while he is publicly "missing" (§1 #1). Are the edicts private correspondence to Lucius, or public?
+  - *(CO-34 Part 11, accepted proposal — CO-34)* [[Book I Outline#New chapter (pending renumbering) — The Runaround|The Runaround]] "forces an answer to the Structure Draft's open question: **are the edicts public or private?** Lincoln to rule when drafting."
 - **The household spy.** Near-omniscient AR glasses sit uneasily with a spy who goes unnoticed. Is he caught in Phase 2? Or does he avoid the glasses, which are few in number and worn by specific people?
+  - *(CO-34 Part 11, accepted proposal — CO-34)* In [[Book I Outline#New chapter (pending renumbering) — The Household Spy|The Household Spy]], "He works around the **few AR glasses** by staying in his cover as an ordinary household slave."
 - **Hard-SF: the charcoal.**
   - Plain ground charcoal is much weaker than true activated carbon. Activation takes steam or chemicals at high temperature for hours.
   - Options:
     - Helen uses finely powdered charcoal, knowing it is a weaker stand-in. Charcoal against poison has a real 19th-century history: Touéry's strychnine demonstration, 1831.
     - Sasha does a fast, crude activation.
   - The stomach pump has 19th-century precedents too: a tube, a funnel or syringe, and a bulb.
+  - *(derived — CO-34)* **Answer (CO-34 Part 9.3, Hard-SF upgrade):** by Movement Three the CO-34 **water-gas retorts** exist, and steam over hot charcoal is exactly how charcoal is **activated**. Helen can have **true activated carbon** instead of plain ground charcoal. With the poisoning now late, this **answers** this note. Recorded as derived; Lincoln may prefer plain charcoal for the rougher, improvised feel. See [[Fertilisers]] and [[Book I Outline#New chapter (pending renumbering) — Turbines|Book I Outline § Turbines]].
 - **The Helen optimism crack.** Dismembered villagers, or the poisoning, are strong candidates for the still-open [[Helen Optimism Cracks Beat]].
+  - *(CO-34)* The poisoning is no longer a Season 3 candidate: it moved to the Movement Three build-up (CO-34 Part 9.3). The outline already locks the crack at the villagers' bodies (ch. 41).
 - **Sasha's fury trigger.** The poisoned arrow at *her*, plus the villagers, feed the rage that later builds the V-1s.
 - **The arrow in front of the neutral nobles.**
   - Seeds the empress reversal: they watch the sky-giantess swat a poisoned arrow out of the air with a vulgar dagger.
@@ -775,7 +779,7 @@ Lincoln confirmed "the other suppositions." Recorded as confirmed:
 ## 19. Hand-off to Book II — naval lead-in (LOCKED 2026-09-16)
 
 **Book II opens with the lead-in to the next wartime plot.**
-- **The coastal houses flee.** The rich, slave-owning coastal houses that ruled the ports (the same houses that sent legions and were humiliated by mercy) **burn the ports and every ship they do not take**, load the rest with slaves, and **sack their own city** before leaving, rather than give up their slaves.
+- **The coastal houses flee.** The rich, slave-owning coastal houses that ruled the ports (the same houses that sent legions and were humiliated by mercy; *CO-34 Part 8: they came at [[Faustina Aurelian|Faustina]]'s request and never saw Jericho — [[Book I Outline#New chapter (pending renumbering) — Faustina and the Coastal Houses|Faustina and the Coastal Houses]]*) **burn the ports and every ship they do not take**, load the rest with slaves, and **sack their own city** before leaving, rather than give up their slaves.
 - **No navy.** Constantine is left without one, and other powers begin to **raid his coastline**.
 - **This drives the naval battle arcs.**
 
