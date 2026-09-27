@@ -1,9 +1,13 @@
 ---
 name: Fulvia
+image: StoryLine/Sailors of the Stars/Images/fulvia.jpg
+gallery:
+  - path: StoryLine/Sailors of the Stars/Images/fulvia.jpg
+    caption: ""
 type: character
 title: Fulvia
 created: 2026-09-19
-modified: 2026-09-26
+modified: 2026-09-27
 tags:
   - sailors-of-the-stars/Canon/Locked
   - sailors-of-the-stars/Canon/Open

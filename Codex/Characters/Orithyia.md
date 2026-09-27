@@ -1,13 +1,17 @@
 ---
 type: character
 name: Orithyia
+image: StoryLine/Sailors of the Stars/Images/Orithyia.jpg
+gallery:
+  - path: StoryLine/Sailors of the Stars/Images/Orithyia.jpg
+    caption: ""
 group: Local
 aliases:
   - Orithya
   - Air Marshal
   - the Air Marshal
 created: 2026-09-19
-modified: 2026-09-26
+modified: 2026-09-27
 tags:
   - sailors-of-the-stars/Book/II
   - sailors-of-the-stars/Canon/Locked

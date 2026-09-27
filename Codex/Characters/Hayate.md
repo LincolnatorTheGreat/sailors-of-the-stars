@@ -1,8 +1,12 @@
 ---
 type: character
 name: Hayate
+image: StoryLine/Sailors of the Stars/Images/Hayate.jpg
+gallery:
+  - path: StoryLine/Sailors of the Stars/Images/Hayate.jpg
+    caption: ""
 created: 2026-09-18
-modified: 2026-09-26
+modified: 2026-09-27
 aliases:
   - Hayate
   - Saxton's tanuki girlfriend
