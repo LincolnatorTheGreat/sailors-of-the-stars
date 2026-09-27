@@ -63,7 +63,7 @@ Collectors draw from the cloud deck the way a solar-powered air-liquefaction pla
 
 ## Crew safety — the standing third spaceplane (locked — 2026-09-17)
 
-- A **third spaceplane of the same type as [[Brünnhild]] and [[Utsutsu]]** (tanker/ISR/high-endurance logistics airframe) stands by at Aphrodite **at all times**, as a dedicated evacuation/lifeboat asset for the crewed cloud-city operation — the same standing-rescue-craft doctrine as a crewed station always keeping a return vehicle docked, rather than relying on a rescue reaching them fast enough after the fact.
+- A **third spaceplane of the same type as [[Brunnhild]] and [[Utsutsu]]** (tanker/ISR/high-endurance logistics airframe) stands by at Aphrodite **at all times**, as a dedicated evacuation/lifeboat asset for the crewed cloud-city operation — the same standing-rescue-craft doctrine as a crewed station always keeping a return vehicle docked, rather than relying on a rescue reaching them fast enough after the fact.
 - This is **why she is mostly offscreen**: her job, by design, is to not be needed.
 - **Not [[Yume-tan]] or [[Utsutsu]]** — Utsutsu is established as Yume-tan's sidekick, "mostly together" with her; this is a **separate, third** airframe of the Brünnhild/Utsutsu type.
 - **Command:** proposed to sit under the trailing main colony ship's industrial/belt-operations arm, adjacent to [[Yume-tan]]'s existing remit ("industrial setup... on other worlds in the system"), rather than under [[Astrassil]]/the Away Team's own stretched complement. **Not locked — confirm.**
@@ -83,4 +83,4 @@ Collectors draw from the cloud deck the way a solar-powered air-liquefaction pla
 - What Terra itself exports upstream into this system economy, beyond the biosphere volatiles already covered under [[Core Premise]] § Why the surface matters.
 - Whether/how this biosphere is ever shown on the page, versus staying background texture (current default: background texture, not a plot thread).
 
-Related: [[Core Premise]] · [[Colonial Side]] · [[Nuclear Lightbulb Engines]] · [[Jīnshū]] · [[Brünnhild]] · [[Yume-tan]] · [[Astrassil]]
+Related: [[Core Premise]] · [[Colonial Side]] · [[Nuclear Lightbulb Engines]] · [[Jīnshū]] · [[Brunnhild]] · [[Yume-tan]] · [[Astrassil]]

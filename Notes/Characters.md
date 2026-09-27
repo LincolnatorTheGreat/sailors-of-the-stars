@@ -34,7 +34,7 @@ Master index of all character notes. Obsidian wikilinks throughout.
 - [[Yume-tan]] — System runabout (*Yumebari*); CNT tether rocket; belt / off-world industrial setup
 - [[Jīnshū]] — Moon base / industrial AI (locked: Jīnshū)
 - [[Mimir]] — Mining base / mining AI (locked: Mimir)
-- [[Brünnhild]] — Away-team spaceplane (Bismarck archetype)
+- [[Brunnhild]] — Away-team spaceplane (Bismarck archetype)
 - [[Richter]] — Away-team VTOL
 - [[Taillights]] — Away-team truck (Stig-successor)
 

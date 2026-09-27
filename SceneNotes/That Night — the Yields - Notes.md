@@ -8,7 +8,7 @@
 
 **Timeframe:** later that same night after Lucius fled the Terror Ladder cinema and returned asking for details.
 
-**Already locked (do not contradict):** Constantine tells Lucius the yields (he stayed for the propulsion lesson). Jack describes practical effects including the minimum modified warhead and ground effects for all three (~1 kt modified, 30 kt, 5–10 Mt). Delivery on [[Brünnhild]], sanity checks, PAL. Lucius laughs hysterically, almost brokenly, at 10 Mt civil-engineering charges meant for a lifeless world. Next morning: walk the estate; same breakfast; same pump. See scene file / [[The Terror Ladder - Notes]] / [[Book I Contact]].
+**Already locked (do not contradict):** Constantine tells Lucius the yields (he stayed for the propulsion lesson). Jack describes practical effects including the minimum modified warhead and ground effects for all three (~1 kt modified, 30 kt, 5–10 Mt). Delivery on [[Brunnhild]], sanity checks, PAL. Lucius laughs hysterically, almost brokenly, at 10 Mt civil-engineering charges meant for a lifeless world. Next morning: walk the estate; same breakfast; same pump. See scene file / [[The Terror Ladder - Notes]] / [[Book I Contact]].
 
 #### New beats — NLB explanation to returning Lucius (locked Cycle 21 — 2026-09-22)
 

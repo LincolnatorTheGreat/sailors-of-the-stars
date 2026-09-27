@@ -50,7 +50,7 @@ For highly efficient, lower-thrust in-system maneuvers, distinct from the tether
 
 ## Carried spaceplane — [[Utsutsu]]
 
-One spaceplane of the same *type* as [[Brünnhild]] — tanker / ISR / high-endurance logistics bird, not a second Bismarck-lookalike. **Not a ship.** Spaceplanes do not get hull christenings. Only ASIs do.
+One spaceplane of the same *type* as [[Brunnhild]] — tanker / ISR / high-endurance logistics bird, not a second Bismarck-lookalike. **Not a ship.** Spaceplanes do not get hull christenings. Only ASIs do.
 
 The AI is [[Utsutsu]] / Utsu-chan: smaller, more petite sidekick magical girl. Long-suffering straight man to Yume-tan's antics. 現 — waking life against 夢.
 
@@ -100,4 +100,4 @@ Cast-trim lock 2026-09-09: redundant full pioneer ships bloat the cast even if t
 - Utsutsu visual beyond petite foil
 
 ## Related
-- [[Aelindoriel]] · [[Utsutsu]] · [[Brünnhild]] · [[Mother Edith]] · [[Yume-tan's Captain]] · [[Jīnshū]] · [[Mimir]] · [[AI Backup]] · [[AI Roster]]
+- [[Aelindoriel]] · [[Utsutsu]] · [[Brunnhild]] · [[Mother Edith]] · [[Yume-tan's Captain]] · [[Jīnshū]] · [[Mimir]] · [[AI Backup]] · [[AI Roster]]

@@ -79,7 +79,7 @@ Do not invent these. Ask the user. Hygiene pass 2026-09-21 after Cycle 14 ([[Hil
 | Constantine's childhood friend | [[Laelius Terentius]] ([[House Terentius]]) | 2026-09-24 (CO-27) |
 | Lucius's first-ally local noble | [[Varro Terentius]] ([[House Terentius]]) | 2026-09-24 (CO-27) |
 
-Already-locked baseline (do not reopen): [[Ruth the Maid|Ruth]], [[Admiral Elias Brandt|Elias Brandt]], [[Jīnshū]], [[Mimir]], [[Brünnhild]], [[Rebecca Foster]], [[Benjamin Foster]], [[Gregorius]], [[Lucius Aurelian]], [[Felix Aurelian]], *Astrassil*, *Yumebari*, *Lucerna Davidis*.
+Already-locked baseline (do not reopen): [[Ruth the Maid|Ruth]], [[Admiral Elias Brandt|Elias Brandt]], [[Jīnshū]], [[Mimir]], [[Brunnhild]], [[Rebecca Foster]], [[Benjamin Foster]], [[Gregorius]], [[Lucius Aurelian]], [[Felix Aurelian]], *Astrassil*, *Yumebari*, *Lucerna Davidis*.
 
 Name-hygiene correction 2026-09-20: Mining Base AI **is** [[Mimir]]. Bunny Daycare Doctor / husband **are** [[Rebecca Foster]] / [[Benjamin Foster]]. Do not re-list.
 

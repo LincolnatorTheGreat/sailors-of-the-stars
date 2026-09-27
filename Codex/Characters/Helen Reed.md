@@ -90,7 +90,7 @@ Named specifics for her ch. 27 mandate (potatoes, industrial hemp, GM cocoa — 
 
 1. **Acquisition, Book I back half:** [[Marcus Hale]] gives a history lesson on resource-extraction colonies mentioning cocoa/sugarcane/tobacco as historically important cash crops; [[Lucius Aurelian]] immediately asks for seeds to grow them (reuses Marcus's established "delighted student instantly derives a practical consequence" pattern — same shape as the orbital-mechanics→RKKV and relativity-textbook→K'Har'Inn beats — here in a benign register, and dovetails with Lucius's economic-reform arc). Sugarcane and tobacco stay as historical colour only; no introduction arc required for them.
 2. **Debut, early Book II:** chocolate is unveiled as a luxury good at a court function, becoming the first of the wonder crops to be high-society-exclusive (potatoes and hemp already spread earlier as utilitarian goods with no status baggage).
-3. **Payoff, the acclamation:** this same chocolate is the candy dropped with the purple-silk parachutes at Constantine's acclamation — two exclusivity symbols (imperial-coded dye, noble-coded food) given away free to street urchins in the same gesture, in [[Faustina Aurelian|Faustina]]'s direct view (see [[Brünnhild]] § Book II — the acclamation-day flyby).
+3. **Payoff, the acclamation:** this same chocolate is the candy dropped with the purple-silk parachutes at Constantine's acclamation — two exclusivity symbols (imperial-coded dye, noble-coded food) given away free to street urchins in the same gesture, in [[Faustina Aurelian|Faustina]]'s direct view (see [[Brunnhild]] § Book II — the acclamation-day flyby).
 
 ### The coven operation — her side (locked — 2026-09-18)
 

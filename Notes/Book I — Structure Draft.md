@@ -1000,7 +1000,7 @@ Lincoln confirmed "the other suppositions." Recorded as confirmed:
   1. Lucius composes himself and **comes back to Marcus asking for details**.
   2. **Constantine tells him the yields.** He **stayed to continue his promised lesson** on the propulsion mechanics while Lucius ran.
   3. **[[Jack Harlan]] describes the practical effects**, including the **minimum modified warhead**, and gives **ground effects for all three** device classes (~1 kt modified, 30 kt, 5–10 Mt). The **"a quarter-mile radius is inside the fireball"** comparison comes with the thermonuclear charges.
-  4. They describe the **delivery system on [[Brünnhild]]**, the **sanity checks**, and the **PAL interlock**.
+  4. They describe the **delivery system on [[Brunnhild]]**, the **sanity checks**, and the **PAL interlock**.
   5. It dawns on Lucius and Constantine **just how unprepared** the pioneer team was to find anyone at their destination.
   6. **Lucius laughs hysterically, almost brokenly**, at the idea of 10 Mt devices meant for **civil engineering**, excavating mountain ranges on a world expected to be lifeless.
   7. Then the next morning: same breakfast, same pump.

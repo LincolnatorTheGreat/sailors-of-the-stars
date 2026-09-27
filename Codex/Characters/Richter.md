@@ -98,7 +98,7 @@ Moved to scene → [[05-54 Richter — Epilogue]]
 - **[[Saxton Hale]]** (locked — 2026-09-16): fast friends — gentleman explorer and gentleman knight. Richter helped him deploy the field bird recorders later used for the chirp modem ([[05-48 Bat Crossing]]).
 
 - **[[Away Team]]**: Primary tactical airframe, then swarm admiral, then the extract bird.
-- **[[Brünnhild]]**: Aerial tanker. Separate ship.
+- **[[Brunnhild]]**: Aerial tanker. Separate ship.
 - **[[Curt Lemon]]**: Takes the swarms when Richter goes back to a mobile core.
 - **[[Narcissah]] · [[IIreduss]]**: raise the head; sling it; laugh at the chirp; die leaving him on the cage.
 - **Wyvern riders**: Natural adversaries once they understand what the first VTOL represented.

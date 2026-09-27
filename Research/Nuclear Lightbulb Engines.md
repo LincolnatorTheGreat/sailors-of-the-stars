@@ -10,7 +10,7 @@ tags:
 
 # Nuclear Lightbulb Engines
 
-Expands the "advanced nuclear lightbulb engines" already locked in [[Core Premise]] as the spaceplane propulsion type — [[Brünnhild]], [[Utsutsu]], and the standing third airframe at [[Aphrodite]].
+Expands the "advanced nuclear lightbulb engines" already locked in [[Core Premise]] as the spaceplane propulsion type — [[Brunnhild]], [[Utsutsu]], and the standing third airframe at [[Aphrodite]].
 
 ## Architecture (locked — 2026-09-17)
 
@@ -38,4 +38,4 @@ Bulbs are made of **composite layers of actively cooled fused silica and single-
 - No oxidiser anywhere in this system — the reactor is the heat source, not a chemical reaction partner. Do not describe this engine in combustion-engine terms (coking, methalox, etc.).
 - Refining raw Aphrodite oil into usable CH₄ feedstock is an industrial step performed by the colonists, not something the biology hands over directly.
 
-Related: [[Aphrodite]] · [[Core Premise]] · [[Brünnhild]] · [[Utsutsu]] · [[Fission Fragment Reactors]]
+Related: [[Aphrodite]] · [[Core Premise]] · [[Brunnhild]] · [[Utsutsu]] · [[Fission Fragment Reactors]]

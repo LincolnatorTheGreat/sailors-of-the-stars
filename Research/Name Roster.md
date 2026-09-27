@@ -68,7 +68,7 @@ Open personal names are **not** listed here. See [[Appendix A]] and [[TODO]].
 | *Yumebari* captain (not a second pioneer-ship admiral) | Keiko Amundsen (locked — 2026-09-19; female) | [[Keiko Amundsen]] |
 | Confucian Industrial AI | Jīnshū (金淑) | [[Jīnshū]] |
 | Mimir | Living-mine dwarf (locked: Mimir) | [[Mimir]] |
-| Brünnhild | Bismarck archetype (locked: Brünnhild) | [[Brünnhild]] |
+| Brünnhild | Bismarck archetype (locked: Brünnhild) | [[Brunnhild]] |
 | VTOL AI | Richter | [[Richter]] |
 | Taillights | Stig-successor | [[Taillights]] |
 | Constantine's full sister | Sabina Aurelian (locked — 2026-09-19) | [[Sabina Aurelian]] |

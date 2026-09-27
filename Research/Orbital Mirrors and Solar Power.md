@@ -18,7 +18,7 @@ tags:
 
 # Orbital Mirrors and Solar Power
 
-Power from [[Jīnshū]]: concentrator photovoltaics and orbital sunlight mirrors. The first local electrical power is [[Sasha Veld]]'s small solar concentrator at [[Lucius Aurelian]]'s mansion, prepared in orbit aboard *[[Astrassil]]* and brought down on [[Brünnhild]]. Scaled power starts with Jīnshū's heat-tolerant polysilicon cells in locally built ground concentrators, and is later extended by orbital mirrors, which are also a burning and blinding weapon. The mirror system has **no name** yet (Part 5, flag 5).
+Power from [[Jīnshū]]: concentrator photovoltaics and orbital sunlight mirrors. The first local electrical power is [[Sasha Veld]]'s small solar concentrator at [[Lucius Aurelian]]'s mansion, prepared in orbit aboard *[[Astrassil]]* and brought down on [[Brunnhild]]. Scaled power starts with Jīnshū's heat-tolerant polysilicon cells in locally built ground concentrators, and is later extended by orbital mirrors, which are also a burning and blinding weapon. The mirror system has **no name** yet (Part 5, flag 5).
 
 > [!NOTE] Created 2026-09-26 from CO-33 (rev. 5) Parts 0–3, in Lincoln's wording and structure; Part 5 flags quoted verbatim. Part 4 (the new Book I chapters) is applied to the Book I pages and summarised below. "rev. N" markers refer to CO-33's own revisions. Real-world precedents named below (Sciaky, Norsk Titanium, Einstein–Szilard, Electrolux, the Copper Cricket, Hruska and Savinell, ESS Inc., Liebig, Znamya, the 1995 UN protocol, etc.) are precedents, not in-world names.
 >
@@ -100,7 +100,7 @@ CO-33's key (Book I Outline numbers → titles), with the vault chapter matched 
     - The **membrane** keeps the ferric iron away from the plated iron.
   - *(derived — CO-33)* Performance: about **1.2 V per cell**, roughly **70% round-trip efficiency**, and low energy density. That doesn't matter for a stationary workshop battery. The materials (iron, salt, acid, water) are cheap and non-toxic.
   - *(derived — CO-33)* Foreshadowing: charging this battery **is iron electrowinning in miniature**. The Book II electric-iron route (CO-32 Part 2; [[SEMTECH#Part 2 — The Book II steel timeline (locked — 2026-09-26; CO-32)|SEMTECH § Part 2]]) is the same reaction scaled up.
-- **Everything is loaded onto [[Brünnhild]]** for the descent.
+- **Everything is loaded onto [[Brunnhild]]** for the descent.
 - *Where the CNC demonstration and the packing sit is **OPEN** — see Part 5, flag 6.*
 
 ## Part 1 — Concentrator photovoltaics (locked — 2026-09-26; CO-33)
@@ -198,7 +198,7 @@ Applied to the Book I pages; full beats live in the scene notes. Summary:
 - [[Book I Outline]] — orbit chapters (vault ch. 17–22; CNC placement OPEN), ch. 25 (gas forge moved), new ch. 25.5 and 36.5.
 - [[Scene Index]] and [[Locked Scene Timeline]] — the new chapters.
 - [[Lucius Aurelian#The mansion concentrator (locked — 2026-09-26; CO-33)|Lucius Aurelian § The mansion concentrator]]; [[Helen Reed#Penicillin program (locked — 2026-09-18)|Helen Reed § Penicillin program]].
-- [[Sasha Veld#Book I teaching (locked — 2026-09-07; gas forge Cycle 17 / 2026-09-22)|Sasha Veld § Book I teaching]]; [[Constantine Aurelian#Orbit — the CNC demonstration (locked — 2026-09-26; CO-33)|Constantine Aurelian § Orbit — the CNC demonstration]]; [[Brünnhild#The first workshop load (locked — 2026-09-26; CO-33)|Brünnhild § The first workshop load]]; [[Astrassil#Workshop preparation in orbit (locked — 2026-09-26; CO-33)|Astrassil § Workshop preparation in orbit]].
+- [[Sasha Veld#Book I teaching (locked — 2026-09-07; gas forge Cycle 17 / 2026-09-22)|Sasha Veld § Book I teaching]]; [[Constantine Aurelian#Orbit — the CNC demonstration (locked — 2026-09-26; CO-33)|Constantine Aurelian § Orbit — the CNC demonstration]]; [[Brunnhild#The first workshop load (locked — 2026-09-26; CO-33)|Brünnhild § The first workshop load]]; [[Astrassil#Workshop preparation in orbit (locked — 2026-09-26; CO-33)|Astrassil § Workshop preparation in orbit]].
 - Waterwheel-first annotations: [[Book I Industry]] § Part 2, [[Colonial Side]] § Nitrates, [[The Mail Machine - Notes]].
 - Gas-forge "late ch. 25" pointers repointed to ch. 26: [[Maps as Rent - Notes]], [[Furnaces - Notes]], [[Metrology Before Machines - Notes]], [[Book I Contact]], [[Book I Industry]] § Part 1.
 
@@ -222,4 +222,4 @@ Agent takes **no action** on any of these. Quoted verbatim from CO-33 Part 5 (nu
 
 ---
 
-Related: [[Jīnshū]] · [[Sasha Veld]] · [[Lucius Aurelian]] · [[Constantine Aurelian]] · [[Brünnhild]] · [[Astrassil]] · [[Helen Reed]] · [[SEMTECH]] · [[Book I]] · [[Book I Outline]] · [[Book II]] · [[Medusa Drive]] · [[Colonial Side]] · [[Core Premise]] · [[Techno-Puritanism]]
+Related: [[Jīnshū]] · [[Sasha Veld]] · [[Lucius Aurelian]] · [[Constantine Aurelian]] · [[Brunnhild]] · [[Astrassil]] · [[Helen Reed]] · [[SEMTECH]] · [[Book I]] · [[Book I Outline]] · [[Book II]] · [[Medusa Drive]] · [[Colonial Side]] · [[Core Premise]] · [[Techno-Puritanism]]

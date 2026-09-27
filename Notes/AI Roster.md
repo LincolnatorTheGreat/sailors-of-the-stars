@@ -29,7 +29,7 @@ Backup doctrine: [[AI Backup]].
 In-system mutual backup before Edith docks: Aelindoriel, Yume-tan, Jīnshū, Mimir. Edith is the fifth.
 
 ## Vehicle AIs
-- [[Brünnhild]] — Away-team spaceplane (Bismarck archetype; locked). Not a ship.
+- [[Brunnhild]] — Away-team spaceplane (Bismarck archetype; locked). Not a ship.
 - [[Utsutsu]] — Yume-tan's carried spaceplane; petite sidekick magical girl; Utsu-chan. Not a ship.
 - [[Richter]] — Away-team VTOL; later fat-core swarm admiral; later SF spaceplane; undead talking head is a second body
 - [[Curt Lemon]] — Cartoon Curtis LeMay; takes the swarms when the main ship arrives

@@ -9,7 +9,7 @@ pov: ""
 synopsis: When the main colony ship arrives he wants the front line again. New mobile core. Newly built special-forces deployment suborbital spaceplane (XCOM Sk…
 characters:
   - "[[Richter]]"
-  - "[[Brünnhild]]"
+  - "[[Brunnhild]]"
   - "[[Curt Lemon]]"
   - "[[Marcus Aurelian]]"
 location: ""
@@ -24,7 +24,7 @@ wordcount: 123
 > This is locked canon, not prose. Draft the scene below the rule; keep
 > the locks intact or update the codex entry to match.
 
-When the main colony ship arrives he wants the front line again. New mobile core. Newly built special-forces deployment **suborbital spaceplane** (XCOM Skyranger analogue). New hull. Not a rename of [[Brünnhild]] (tanker).
+When the main colony ship arrives he wants the front line again. New mobile core. Newly built special-forces deployment **suborbital spaceplane** (XCOM Skyranger analogue). New hull. Not a rename of [[Brunnhild]] (tanker).
 
 The swarm admiralty passes to [[Curt Lemon]], who arrives with that ship.
 

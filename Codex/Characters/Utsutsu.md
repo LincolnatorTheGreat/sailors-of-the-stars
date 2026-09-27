@@ -18,7 +18,7 @@ tags:
 
 **Address:** Magical Girl Utsutsu in full; **Utsu-chan** among friends. No -tan.  
 **Name:** 現 — waking life. Pair with Yume (夢).  
-**Vehicle:** One spaceplane of the same *type* as [[Brünnhild]] — tanker / ISR / high-endurance logistics. Not a second Bismarck. **Not a ship.** Spaceplanes do not get hull christenings. Only ASIs do.
+**Vehicle:** One spaceplane of the same *type* as [[Brunnhild]] — tanker / ISR / high-endurance logistics. Not a second Bismarck. **Not a ship.** Spaceplanes do not get hull christenings. Only ASIs do.
 
 ## What she is
 
@@ -33,6 +33,6 @@ Do not build her a parallel sitcom. She exists when *Yumebari* is in frame.
 
 ## Related
 
-- **Engine:** nuclear lightbulb, same type as [[Brünnhild]] — see [[Nuclear Lightbulb Engines]].
-- **Book II — acclamation-day flyby (locked — 2026-09-18):** participates in the flyby airshow with Brünnhild, ejects candy on purple-synthetic-silk parachutes — see [[Brünnhild]] § Book II — the acclamation-day flyby.
-- [[Yume-tan]] · [[Brünnhild]] · [[Aelindoriel]] · [[Yume-tan's Captain]] · [[AI Roster]]
+- **Engine:** nuclear lightbulb, same type as [[Brunnhild]] — see [[Nuclear Lightbulb Engines]].
+- **Book II — acclamation-day flyby (locked — 2026-09-18):** participates in the flyby airshow with Brünnhild, ejects candy on purple-synthetic-silk parachutes — see [[Brunnhild]] § Book II — the acclamation-day flyby.
+- [[Yume-tan]] · [[Brunnhild]] · [[Aelindoriel]] · [[Yume-tan's Captain]] · [[AI Roster]]

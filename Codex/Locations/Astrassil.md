@@ -17,7 +17,7 @@ Main pioneer ship. Holds the arsenal; the magazine is the engine.
 ## Workshop preparation in orbit (locked — 2026-09-26; CO-33)
 
 - [[Sasha Veld]] prepares the first concentrator aboard *Astrassil* **while [[Ruth the Maid|Ruth]] is in Heaven**, specifically for setting up a local workshop (locked — 2026-09-26; CO-33 rev. 3).
-- The ship carries a **modern CNC machine** (Sasha machines the cooling block on it, **demonstrating it to [[Constantine Aurelian]]**) and a **Directed Energy Deposition (DED) metal 3D printer** (she prints the **titanium water-heater tank**). The load goes down on [[Brünnhild]].
+- The ship carries a **modern CNC machine** (Sasha machines the cooling block on it, **demonstrating it to [[Constantine Aurelian]]**) and a **Directed Energy Deposition (DED) metal 3D printer** (she prints the **titanium water-heater tank**). The load goes down on [[Brunnhild]].
 - *(derived — CO-33)* Per the Book II lock, semiconductors come from the [[Jīnshū]] and *Astrassil* fabs, used sparingly.
 - See [[Orbital Mirrors and Solar Power#Preparation in orbit (locked — 2026-09-26; CO-33 rev. 3)|Orbital Mirrors and Solar Power § Preparation in orbit]].
 

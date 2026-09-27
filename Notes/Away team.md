@@ -28,7 +28,7 @@ Core field team of the First Pioneer Ship. These four humans (plus their AR agen
 ## Closely Related
 
 - [[Daisy]] — AR agent of [[Constantine Aurelian]] (frequent interaction; aggressive shipper of Constantine × Sasha)
-- Ship and vehicle AIs: [[Aelindoriel]], [[Yume-tan]], [[Brünnhild]], [[Richter]], [[Taillights]] — see [[AI Roster]]
+- Ship and vehicle AIs: [[Aelindoriel]], [[Yume-tan]], [[Brunnhild]], [[Richter]], [[Taillights]] — see [[AI Roster]]
 
 ## See Also
 - [[Characters]] (master index)

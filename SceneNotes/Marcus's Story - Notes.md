@@ -20,6 +20,6 @@
   - the **PV panel** ([[Jīnshū]] heat-tolerant polysilicon);
   - the **cooling block**, machined on a **modern CNC machine** — Sasha **demonstrates the CNC machine to [[Constantine Aurelian]]** as she works it;
   - **hoses**, **basalt-fibre insulation**, and a **titanium water-heater tank** (3D-printed on a DED metal printer).
-  - **Everything is loaded onto [[Brünnhild]]** for the descent.
+  - **Everything is loaded onto [[Brunnhild]]** for the descent.
 - Full technical detail: [[Orbital Mirrors and Solar Power#Preparation in orbit (locked — 2026-09-26; CO-33 rev. 3)|Orbital Mirrors and Solar Power § Preparation in orbit]].
 - *(derived)* This sits naturally alongside the chapter's existing away-team interludes and Constantine's POV: the CNC demonstration is one more thing he watches and doesn't yet have the framework to be impressed by correctly.
