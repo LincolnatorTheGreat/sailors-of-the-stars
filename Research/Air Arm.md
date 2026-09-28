@@ -5,7 +5,7 @@ researchType: technology
 aliases:
   - Colonial air arm
 created: 2026-09-26
-modified: 2026-09-26
+modified: 2026-09-27
 tags:
   - sailors-of-the-stars/Book/II
   - sailors-of-the-stars/Book/III
@@ -156,7 +156,8 @@ See [[Kyouka#Elves and the long hunt (locked — 2026-09-09)|Kyouka § Elves and
 | **Destrier** | **Heavy, long-range strike and escort** aircraft for the lizardman war. | V | guns and heavy stores |
 
 - *(CO-34 rev. 17)* The Camel's service entry moves from "III" to **"late II–III"**: Camels fly in [[Fulvia]]'s end-of-Book-II convoy battle, which can serve as its combat debut.
-- *(derived — CO-34)* **The wyvern-overshoot problem** now falls to the Palfrey; the Camel counters wyverns with endurance, altitude and proximity rockets, not by turning with them (Part 13.2–13.3).
+- ~~*(derived — CO-34)* **The wyvern-overshoot problem** now falls to the Palfrey; the Camel counters wyverns with endurance, altitude and proximity rockets, not by turning with them (Part 13.2–13.3).~~ — superseded — Lincoln's ruling 2026-09-27
+- **The wyvern-overshoot problem belongs to the transonic [[Air Arm#3.2 The fighter line|Courser]], not the biplane [[Air Arm#3.2 The fighter line|Palfrey]]** (locked — 2026-09-27; Lincoln's ruling on CO-34: "the overshoot problem is for the transonic courser, not the biplane palfrey"). *(derived)* The Camel still counters wyverns with endurance, altitude and proximity rockets, not by turning with them (Part 13.2–13.3).
 - *(derived — CO-30)* Precedents to record for the Charger's modularity: the F-86D's retractable internal rocket tray, and the Hawker Hunter's removable gun pack.
 
 ### 3.3 The Incitatus missiles (Book IV)
@@ -300,7 +301,7 @@ Thunder run and land trains: [[Land Trains]].
 - *(derived — CO-34)* **Precedent raids for Camel set pieces:**
   - **Operation Jericho** (Amiens, February 1944), where Mosquitos breached a prison's walls to free Resistance prisoners. The name even echoes Book I's **Jericho demonstration**. A Camel **prison-break raid on a slave pen or holding prison** fits the extraction theme perfectly.
   - The Gestapo headquarters raids at **Oslo (1942), Aarhus (1944) and Copenhagen's Shellhus (1945)**: single buildings struck in the middle of cities.
-- *(derived — CO-34)* **The wyvern-overshoot problem.** CO-30 had the old slow Camel "answer the transonic overshoot problem". A fast Mosquito-type does that less well. Slow-speed wyvern fighting now falls to the **Palfrey** (already noted in CO-30 as suited to dogfighting wyverns). The Camel counters wyverns with **endurance, altitude and proximity rockets**, not by turning with them. Flag 26 asks whether that is acceptable.
+- *(derived — CO-34)* **The wyvern-overshoot problem.** CO-30 had the old slow Camel "answer the transonic overshoot problem". A fast Mosquito-type does that less well. ~~Slow-speed wyvern fighting now falls to the **Palfrey** (already noted in CO-30 as suited to dogfighting wyverns).~~ — superseded — Lincoln's ruling 2026-09-27 → **The overshoot problem is the transonic Courser's, not the biplane Palfrey's** (locked — 2026-09-27; Lincoln: "the overshoot problem is for the transonic courser, not the biplane palfrey"). The Camel counters wyverns with **endurance, altitude and proximity rockets**, not by turning with them. Flag 26 asks whether that is acceptable.
 
 ### 13.3 The Book II anti-wyvern and attack roles (locked — 2026-09-26; CO-34 rev. 19)
 
