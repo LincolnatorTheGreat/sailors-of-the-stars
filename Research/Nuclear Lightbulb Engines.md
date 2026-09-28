@@ -3,7 +3,7 @@ type: research
 title: Nuclear Lightbulb Engines
 researchType: worldbuilding
 created: 2026-09-17
-modified: 2026-09-26
+modified: 2026-09-27
 tags:
   - sailors-of-the-stars/Canon/Locked
 ---
@@ -26,8 +26,48 @@ Closed-cycle gas-core design: fissile material is contained as gas/plasma inside
 4. **Radiant heating stage:** the carbon-seeded flow absorbs radiant energy from the bulb, heating toward ionisation.
 5. **Plasma / microwave heating stage:** once ionised, the flow couples to a **microwave heater** (same physical principle as electron-cyclotron-resonance heating in real fusion plasma research) for further heating with no wall-contact temperature limit at all.
 6. **Power source for the microwave stage:** **photovoltaics built into the outer wall of the lightbulb chamber**, harvesting the bulb's own radiant output. A closed internal power loop — no separate power source needed for the second heating stage.
+   - *Amended 2026-09-27:* the PVs are joined by a **superconducting turbogenerator on the methane expander cycle** — multiple GW from waste heat. See § Regenerative methane cooling and the expander turbogenerator.
 7. **Exhaust:** a **magnetic nozzle** — a physical throat would erode/vaporise at these plasma temperatures, so the magnetic field itself shapes and expands the exhaust (same basic principle as VASIMR's magnetic nozzle).
 
+
+## Regenerative methane cooling and the expander turbogenerator (locked — 2026-09-27)
+
+*Locked — 2026-09-27.* Added to the propellant chain above; refines steps 2–6, does not replace them.
+
+### Methane as coolant
+
+The **liquid methane is the coolant** for **the outer walls of the chamber** and for **the neon gas vortex outlet from the bulb**. This **keeps the PVs on the walls cool**, so they stay in **good operating efficiency**.
+
+### Expander cycle — turbopump and superconducting generator
+
+The **methane boiled off in cooling drives the turbopump in an expander cycle**, and **also drives a superconducting generator**, producing **even more electrical power — multiple GW — from the waste heat absorbed by the chamber walls**.
+
+### Into the annulus hot, out as plasma
+
+The methane **enters the annulus around the bulb as an already hot gas**, and is **heated further to the point of dissociating into plasma** (consistent with step 2's cracking into carbon and hydrogen). The **immense electrical power from the PVs and the waste-heat turbine** powers the **microwave plasma heater**, further heating the plasma **as it enters the nozzle** and leaves as exhaust — **raising exhaust temperature, and thus exhaust velocity**.
+
+### Why methane's heat capacity matters
+
+Methane's heat capacity is high enough that the energy it collects as an **open-cycle coolant — from cryogenic liquid to hot gas, through a turbogenerator** — yields **a significant amount of electrical energy from the waste heat alone**, all of it **dumped back into the propellant as plasma heating**. This is **in addition to** the PV electrical power, and to **the massive thermal energy radiated into the propellant by the incandescent bulb itself**, which is what gets it fully into plasma.
+
+- *(Ties to [[Brunnhild#Air-breathing limit — cruise vs sprint (locked — 2026-09-26)|Brünnhild § Air-breathing limit]]: on atmosphere she uses external air as propellant and coolant; before changeover she **precools the turbopumps** — the expander-cycle turbopumps described here.)*
+
+## Coolant and propellant modes — air, water, methane (locked — 2026-09-27)
+
+### Air-breathing mode is air-cooled
+
+*Locked — 2026-09-27.* In air-breathing mode **the whole engine is air-cooled**. That is **where the thermal power limits come from** (see [[Brunnhild#Air-breathing limit — cruise vs sprint (locked — 2026-09-26)|Brünnhild § Air-breathing limit]]).
+
+### VTOL takeoff and landing — water, usually
+
+*Locked — 2026-09-27.* On **VTOL takeoffs and landings** she **must use some methane**, **or she can use water for cooling**. **She usually uses water** for VTOL takeoffs and landings, as it is **much easier to collect and requires no processing**.
+- **Passive recovery:** [[Brunnhild]] can recover water **passively from the air with her air-conditioning loop**, if slowly.
+- **Drogue pumping:** she can **drop her refuelling drogue at low speed, with her engines at 45 degrees but on pure air-breathing mode, and pump water from a lake or the ocean**.
+- **Desalination:** she has **rigged a small electro-osmosis water desalinator**, using a **[[SEMTECH]] membrane**, to **desalinate seawater for use in her engines**.
+
+### Water as propellant
+
+*Locked — 2026-09-27.* **Her class of spaceplane can also use water as propellant instead of methane**, but **methane gives better Isp and thrust**. **[[Utsutsu|Utsu-chan]] usually uses water as propellant for lunar missions on [[Selene]].**
 
 ## Enabling bulb material — fused silica + single-crystal diamond (locked — 2026-09-22)
 

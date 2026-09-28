@@ -3,7 +3,7 @@ type: research
 title: Book I Contact
 researchType: worldbuilding
 created: 2026-09-12
-modified: 2026-09-26
+modified: 2026-09-27
 tags:
   - sailors-of-the-stars/Arc/Lucius_Realization
   - sailors-of-the-stars/Book/Endgame
@@ -139,9 +139,10 @@ Source: [[Book I — Structure Draft]] §20.
 - **The chess scene.** The [[Naevius]] is **trolled at chess by [[Felix Aurelian]]**, leaves angrily, and receives, through his spy network, **the report of the first bad first contact**:
   - A slave caravan on the road met by **some Christians**.
   - One man had a **cross tattoo** on one arm, and his other arm was **made of metal and caught a sword**.
+  - *(Added — locked 2026-09-27)* One man in the group was **a mage with a golden wand that shot thunder spells of some kind** ([[Marcus Hale|Marcus]]'s Australium revolver).
   - "For some strange reason" they were **not the slavering, John-Brown-style abolitionists most Christians are**, and they **left peacefully**.
 
-**After [[Ruth the Maid]] wakes in Heaven: the colonists' POV flashback, up to the rescue.**
+~~**After [[Ruth the Maid]] wakes in Heaven: the colonists' POV flashback, up to the rescue.**~~ *Corrected 2026-09-27 (stale since CO-27, 2026-09-24):* **the colonists' POV flashback, up to the rescue, comes in ch. 19 ([[01-19 Why Land]]; moved from ch. 18 on 2026-09-27) — after Ruth's surgery, while she is still unconscious, before she wakes in Heaven (ch. 20).**
 - Framed as the colonists telling Constantine who they are and what they want.
 - Includes the caravan they chose for first contact. **They did not realise it was a slave caravan until they made contact.**
 

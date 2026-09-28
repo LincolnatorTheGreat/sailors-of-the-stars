@@ -22,7 +22,7 @@ accomplishments: Co-author of The Grandeur of Villainy; first herald to succeed 
 secrets: Knows about the resistance caves under his estate and lets them grow. Wrote Marcus's tracking enchantment into the book as a calculated human-shield bet.
 startingPoint: Jumped down the Basilisk's throat whole and never looked back — fully cognizant, unrepentant.
 created: 2026-09-12
-modified: 2026-09-24
+modified: 2026-09-27
 tags:
   - sailors-of-the-stars/Book/Endgame
   - sailors-of-the-stars/Canon/Locked
@@ -72,6 +72,8 @@ He is one of the original lizardmen who walked through the portal onto this plan
 **Open, unresolved:** does the childhood material above happen on the homeworld before the crossing, meaning he hasn't seen his mother or the homeworld itself in centuries until the single book-delivery scene (see [[Lizardmen]] § The homeworld appears once)? If so, does he have any reaction — even purely intellectual, consistent with his stated incapacity for love — to standing again at the site of his own origin, or to what became of her? Decide explicitly; a reader will be watching for a crack that shouldn't be there.
 
 ## The shipwreck books (locked — 2026-09-13)
+
+*Added 2026-09-27 (locked).* [[Marcus Aurelian]] **taught him to read Latin and Greek** for these nights; the shipwreck survivors taught the lizardmen Latin. **II'red'uss made sure the traders he sent could speak Latin, in order to trade for slaves.** See [[Lizardmen#Who taught them Latin|Lizardmen § Who taught them Latin]].
 
 Before [[Narcissah]], before the tracts, while [[Marcus Aurelian]] is still new as a chair. II'red'uss has the books salvaged from Marcus's wrecked ship brought to him and reads them across many nights with his favorite captive. He had been, without quite having a word for it, listless — centuries into a mastered art, unchanged in over a hundred years, still competent, no longer inspired.
 

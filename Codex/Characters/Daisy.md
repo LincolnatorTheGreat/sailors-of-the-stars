@@ -6,7 +6,7 @@ aliases:
   - Daisy
 image: StoryLine/Sailors of the Stars/Images/daisy_mischievous.jpg
 created: 2026-09-12
-modified: 2026-09-26
+modified: 2026-09-27
 tags:
   - sailors-of-the-stars/AI/Agent
   - sailors-of-the-stars/Canon/Locked
@@ -58,6 +58,10 @@ Daisy is the one recurring, effective counter to [[Narcissah]]'s court manipulat
 ## Book I — the street attack (locked — 2026-09-26; CO-34 Part 9.2)
 
 - In [[Book I Outline#New chapter 54 — The Street Attack|The Street Attack]] (ch. 54; suggested slot after Controlled Lightning, shortly before ch. 56 The Chain Shirt), an attempt **on the street** is foiled by **AI awareness through the AR glasses**. *(derived — CO-34)* That means Daisy, Constantine's AR agent, calling the threat. He is also wearing some of the new galvanised mail, and he defeats **two or even three assassins** with **comparative ease** using the **Japanese sword quickdraw** [[Sasha Veld]] taught him. *(derived — CO-34)* A practised draw-cut, started early on Daisy's warning, can land first. Full beats: [[Constantine Aurelian#Book I — the killer's attempts — the street attack and the poisoning (locked — 2026-09-26; CO-34)|Constantine Aurelian § the killer's attempts]].
+
+## Ruth's tech support (locked — 2026-09-27)
+
+*Locked — 2026-09-27.* [[Ruth the Maid|Ruth]] has spare glasses with no agent of her own, but she can see Daisy. **Daisy often plays tech support** when Ruth **calls her asking how to close something or turn something off** — Ruth's running gag as the absolute boomer with voice-controlled glasses ([[Never Flying Again - Notes]]).
 
 ## Notes
 Primary source of comic relief and cultural friction in the prince’s arc. Her shipping campaign is a long-running background thread that eventually aligns with the actual romance between Constantine and Sasha.

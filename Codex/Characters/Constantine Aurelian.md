@@ -241,10 +241,10 @@ Moved to scene → [[01-01 The Tutor's Proof]]
 
 ## Orbit — the CNC demonstration (locked — 2026-09-26; CO-33)
 
-- Aboard *[[Astrassil]]*, while Ruth is in Heaven, [[Sasha Veld]] **machines the concentrator's cooling block on a modern CNC machine**, **demonstrating the CNC machine to Constantine** as she works (locked — 2026-09-26; CO-33 rev. 3).
+- Aboard *[[Astrassil]]*, ~~while Ruth is in Heaven~~ while Ruth is still unconscious after surgery *(reworded 2026-09-27)*, [[Sasha Veld]] **machines the concentrator's cooling block on a modern CNC machine**, **demonstrating the CNC machine to Constantine** as she works (locked — 2026-09-26; CO-33 rev. 3).
 - *(derived — CO-33)* Foreshadowing: this is Constantine's first sight of modern machine tools. The locked metrology rule later rests on how *scarce* colonial machine time is.
-- *(CO-34 flag 20, open flag; no action taken:* "the CNC demonstration and packing go in old ch. 22 Marcus's Story (new ch. 21), per Lincoln's acceptance of Claude's placements" — old ch. 22 is vault ch. 18, [[01-18 Marcus's Story]].*)*
-- **Placement OPEN** (CO-33 Part 5, flag 6): CO-33's "ch. 21", "ch. 22", or a new orbit chapter before "ch. 23" — vault ch. 19 ([[01-19 Helen's Defibrillator]]), ch. 18 ([[01-18 Marcus's Story]]), or before ch. 21 ([[01-21 Ruth's Fertility Offer]]). See [[Orbital Mirrors and Solar Power#Preparation in orbit (locked — 2026-09-26; CO-33 rev. 3)|Orbital Mirrors and Solar Power § Preparation in orbit]].
+- *(CO-34 flag 20, open flag; no action taken:* "the CNC demonstration and packing go in old ch. 22 Marcus's Story (new ch. 21), per Lincoln's acceptance of Claude's placements" — old ch. 22 is vault ch. 18, [[01-18 Arrival at Astrassil]].*)*
+- ~~**Placement OPEN** (CO-33 Part 5, flag 6): CO-33's "ch. 21", "ch. 22", or a new orbit chapter before "ch. 23" — vault ch. 19 ([[01-19 Why Land]]), ch. 18 ([[01-18 Arrival at Astrassil]]), or before ch. 21 ([[01-21 Never Flying Again]]). See [[Orbital Mirrors and Solar Power#Preparation in orbit (locked — 2026-09-26; CO-33 rev. 3)|Orbital Mirrors and Solar Power § Preparation in orbit]].~~ **Resolved 2026-09-26/27:** placed in ch. 19 ([[01-19 Why Land]]; moved from ch. 18 on 2026-09-27) — after the land-grant talk, when Sasha learns Lucius's manor has a smith. See [[Why Land - Notes#Sasha and the historical smith — packing (the CNC demonstration placed)|Why Land - Notes § Sasha and the historical smith]].
 
 ## Book I — telegraph lesson (locked — 2026-09-16)
 

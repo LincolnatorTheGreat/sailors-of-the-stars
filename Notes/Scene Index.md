@@ -18,7 +18,7 @@ tags:
   - sailors-of-the-stars/Theme/Pride
   - sailors-of-the-stars/Theme/Sanctuary
   - sailors-of-the-stars/Theme/Validation
-modified: 2026-09-26
+modified: 2026-09-27
 ---
 
 # Scene Index
@@ -57,11 +57,11 @@ modified: 2026-09-26
 | 14 | [[01-14 The Road]] | `01-14 The Road` |
 | 15 | [[01-15 Interlude — The Chess Humiliation]] | `01-15 Interlude — The Chess Humiliation` |
 | 16 | [[01-16 Book I Forest — Sasha]] | `01-16 Book I Forest — Sasha` |
-| 17 | [[01-17 The Ascent — Daisy and the Plate]] | `01-17 The Ascent — Daisy and the Plate` |
-| 18 | [[01-18 Marcus's Story]] | `01-18 Marcus's Story` |
-| 19 | [[01-19 Helen's Defibrillator]] | `01-19 Helen's Defibrillator` |
+| 17 | [[01-17 The Ascent — First Orbit]] | `01-17 The Ascent — Daisy and the Plate` |
+| 18 | [[01-18 Arrival at Astrassil]] | `01-18 Marcus's Story` |
+| 19 | [[01-19 Why Land]] | `01-19 Helen's Defibrillator` |
 | 20 | [[01-20 Heaven]] | `01-20 Heaven` |
-| 21 | [[01-21 Ruth's Fertility Offer]] | `01-21 Ruth's Fertility Offer` |
+| 21 | [[01-21 Never Flying Again]] | `01-21 Ruth's Fertility Offer` |
 | 22 | [[01-22 Court — The Leader Liquidated]] | `01-22 Court — The Leader Liquidated` |
 | 23 | [[01-23 The Door — The Most Worthy Student]] | `01-23 The Door — The Most Worthy Student` |
 | 24 | [[01-24 Lucius Interrogates Ruth]] | `01-24 Lucius Interrogates Ruth` |
@@ -139,7 +139,7 @@ the live version of this; the table is for reading order at a glance.
 > | Scene | Old index slot | Where its own locks put it |
 > |---|---|---|
 > | [[01-12 The Peace Offering]] | 1.5 (before the planted book) | After the palace escape |
-> | [[01-21 Ruth's Fertility Offer]] | 3.5 (before the spymaster report) | After Heaven clears, before the manor |
+> | [[01-21 Never Flying Again]] | 3.5 (before the spymaster report) | After Heaven clears, before the manor |
 > | [[01-02 The Spymaster's Validation]] | 4 | Inside the opening tutor sequence (right after tutor one) |
 > | [[01-29 Two Catches Only]], [[01-29 Two Catches Only]] | 6–7 | After the bolt and the Later Sitting |
 > | [[01-35 Metrology Before Machines]] | 8 (before the bolt) | Bolt is week one or two; metrology comes later |
@@ -164,7 +164,7 @@ the live version of this; the table is for reading order at a glance.
 | 3.5 | 1 | [[01-12 The Peace Offering]] | [[Faustina Aurelian#Long game (locked — 2026-09-08)\|Faustina Aurelian § Long game]] / [[Felix Aurelian]] § peace offering (RULED timeline 2026-09-16) — after palace escape | — **before forest**; Storyline sequence 6 (2026-09-16)
 | 3.6 | 1 | [[01-16 Book I Forest — Sasha]] | [[Book I Forest — Sasha - Notes]] (Cycle 24) / [[Sasha Veld#Book I forest (locked — 2026-09-11)\|Sasha Veld § Book I forest]] — Incident Two; forest→Taillights/Ruth pulse |
 | 3.7 | 1 | [[01-16 Book I Forest — Sasha]] | [[Vespera#Book I forest (locked — 2026-09-11)\|Vespera § Book I forest]] (locked — 2026-09-11) — same ch.16 engagement (Vespera AR trajectories); Taillights pulse consolidated Cycle 24 |
-| 4.5 | 1 | [[01-21 Ruth's Fertility Offer]] | [[Ruth the Maid#Fertility beat — egg extraction (locked — 2026-09-13)\|Ruth the Maid § Fertility beat]] — after Heaven, before manor |
+| 4.5 | 1 | [[01-20 Heaven]] *(fertility beat moved from ch. 21 — 2026-09-27)* | [[Ruth the Maid#Fertility beat — egg extraction (locked — 2026-09-13)\|Ruth the Maid § Fertility beat]] — after Heaven, before manor |
 | 5 | 1 | [[01-08 The Teaching Split]] | [[Lucius Aurelian#Teaching split (locked — 2026-09-10)\|Lucius Aurelian § Teaching split]] (locked — 2026-09-10) — rules/state note, not a scene |
 | 6 | 1 | [[01-28 The Courtyard Bolt]] | [[Courtyard Bolt]] § Courtyard Bolt |
 | 7 | 1 | [[01-28 The Courtyard Bolt]] | [[Marcus Hale#Courtyard bolt (locked — 2026-09-11 / theology 2026-09-12)\|Marcus Hale § Courtyard bolt]] (locked — 2026-09-11 / theology 2026-09-12) |

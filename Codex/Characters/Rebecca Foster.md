@@ -9,7 +9,7 @@ aliases:
   - ob/gyn bunny
 image: StoryLine/Sailors of the Stars/Images/bunny_daycare_doctor.jpg
 created: 2026-09-12
-modified: 2026-09-22
+modified: 2026-09-27
 tags:
   - sailors-of-the-stars/Canon/Locked
   - sailors-of-the-stars/Race/Human
@@ -85,13 +85,29 @@ Loose short sundress / romper-style dress with deep cleavage and no bra. Designe
 - Daycare lead is both sincere vocation and the thing she once failed, now done with witnesses
 - Still aggressively affectionate toward Benjamin
 
+## Lost human potential — Rebecca's critique (locked — 2026-09-27)
+
+*Locked — 2026-09-27.* **Rebecca makes a point of criticism about most of the other colonists: any lost human potential is a sin.** **All of them should be getting fertility mods to have as many kids as they can reasonably raise — by a logical reading of the theology** ([[Techno-Puritanism]]).
+- **Rebecca does what she does to try to offset what she sees as slothfulness in other families.**
+- **She can birth far more children than she can support, so she is uniquely qualified for this** (surrogacy).
+- **But you don't need her level of mods to reach the maximum reasonable childrearing rate — ~2 kids per year for a human couple, with AI childrearing assistance.** *(Her own family runs at ~2/year of her own plus surrogacies — § Conversion & marriage.)*
+
+### When she says it (locked — 2026-09-27)
+
+*Locked — 2026-09-27.* **Later in [[Book I]]**, [[Ruth the Maid|Ruth]] asks **why [[Helen Reed|Helen]] is not with child yet after nearly a year, as she has a happily married husband** ([[Sam Reed]]). **This is when Rebecca pipes in, through the call, to give her opinion on the matter** — the critique above. *(Which chapter: not stated.)*
+- **Sam is aboard *[[Astrassil]]*** (locked — 2026-09-27). **The point is largely moot:** **Sam could be sending a sperm sample down once a year, and Helen can perform artificial insemination herself.** **They can fulfil their natalist duty, but they prefer to indulge in their vanity instead, and leave Helen's waistline trim.** — This is what Rebecca's critique lands on ([[Helen Reed#The natalist duty they skip (locked — 2026-09-27)|Helen Reed § The natalist duty they skip]]).
+
+## Ruth, and the Nursemaids (locked — 2026-09-27)
+
+*Locked — 2026-09-27.* Playing down her surrogacy offer to [[Ruth the Maid|Ruth]] in ch. 20 ([[Heaven - Notes]]), Rebecca describes her vocation; Ruth sees her own vocation perfected and wants to follow her. In Book I, at the manor, **Rebecca's agent** curates Ruth's obstetrics and gynaecology lessons; when Ruth eventually asks how Rebecca came to be this way, **the agent defers — that is something to ask Rebecca herself**. *(Rebecca's agent is not on [[AI Roster]]; name OPEN — do not invent. Lincoln is thinking of **a cartoon hen** — 2026-09-27, not yet locked.)* In [[Book II]], when the [[The Imperial Nursemaids|Nursemaids]] nearly declare Rebecca a living saint, **she personally tells them to stop indulging in the sin of idolatry** ([[The Imperial Nursemaids#Rebecca and the Nursemaids — "martyring their wombs" (locked — 2026-09-27)|The Imperial Nursemaids § Rebecca and the Nursemaids]]).
+
 ## Relationships
 - **[[Benjamin Foster]]**: Husband. First proper husband, not first sexual partner. Big, friendly, extremely muscular human security operator. She is aggressively affectionate toward him; he shares her pregnancy inclination and is especially attracted to her when she is heavily pregnant. He knows the full history.
 - First children: fully separated, foster system, not a current onboard household.
 - Ship mothers and infants: primary professional focus.
 - Medical team and ship AIs: coordinates closely for infant care logistics.
 - **[[Helen Reed]]**: No pre-mission relationship. Sketched beat, placement open (locked — 2026-09-12): Helen privately believes she passed a basilisk test Rebecca failed, by never having cosmetic surgery. She is wrong on both counts — Rebecca's fall was lust, not vanity, and the surgery was fertility-functional, not cosmetic (the bunny ears and tail were a joke, not a beauty choice). Helen figuring this out deepens the friendship and recontextualizes how she sees Rebecca. See [[Helen Reed#The all-natural hypocrisy (locked — 2026-09-12)|Helen Reed § The all-natural hypocrisy]].
-- **[[Ruth the Maid|Ruth]] (locked — 2026-09-13):** Book I, right after the Heaven misunderstanding clears — extracts and freezes Ruth's eggs after learning her history of miscarriages and the exposed infant daughter. No obligation attached. Full scene → [[01-21 Ruth's Fertility Offer]]. Payoff years later: after Ruth marries [[Felix Aurelian]], these are the eggs Rebecca's IVF uses.
+- **[[Ruth the Maid|Ruth]] (locked — 2026-09-13):** Book I, right after the Heaven misunderstanding clears — extracts and freezes Ruth's eggs after learning her history of miscarriages and the exposed infant daughter. No obligation attached. Full scene → ~~ch. 21~~ [[01-20 Heaven]] *(moved 2026-09-27; [[Heaven - Notes]])*. Payoff years later: after Ruth marries [[Felix Aurelian]], these are the eggs Rebecca's IVF uses. *Amended 2026-09-27 (locked):* in ch. 20 ([[01-20 Heaven]]) she walks in heavily pregnant, and **Ruth asks her** whether her infertility could be healed; Rebecca **lights up and starts talking about options**, to Ruth's tearful joy. She also **offers to carry Ruth's children as surrogate if all else fails**; to Ruth's near-collapse of joy, she humbles herself — she *likes* being pregnant, and her mods make it pleasant and mostly painless.
 
 ## Snow-elf princess (locked — 2026-09-12)
 

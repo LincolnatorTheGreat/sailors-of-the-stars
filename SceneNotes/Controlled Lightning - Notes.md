@@ -28,7 +28,7 @@
     - **Step-down** feeds the arc furnace and arc welders (low voltage, high current).
   - **Arc welding.** Precedents: carbon-arc welding (Benardos, 1881); flux-coated stick electrodes (Kjellberg, 1907).
   - **Scale check.** One large waterwheel gives tens of kilowatts, and big ones reach about 100–150 kW. Birkeland–Eyde fixes very roughly 15–20 g of nitrogen per kWh, so a 30 kW wheel running all day fixes on the order of **10 kg of nitrogen a day**. That is enough for **Book I explosives and rocket propellant**, but only a start on fertiliser at scale. The motivation for 5.2.
-- *(derived — CO-34)* **Thematic rhyme:** lightning magic is canon ([[Constantine Aurelian|Constantine]]'s lightning spell and the defibrillator, ch. 21 Helen Explains the Defibrillator *[now ch. 19, [[01-19 Helen's Defibrillator]]]*; [[Fulvia]]'s precision lightning). Here the smiths get lightning as a **craft**, not a gift.
+- *(derived — CO-34)* **Thematic rhyme:** lightning magic is canon ([[Constantine Aurelian|Constantine]]'s lightning spell and the defibrillator, ~~ch. 21 Helen Explains the Defibrillator *[now ch. 19, [[01-19 Why Land]]]*~~ *(corrected 2026-09-27)* explained to him by **[[Sasha Veld|Sasha]]** in the operating theatre, ch. 18 ([[Arrival at Astrassil - Notes#Sasha explains the defibrillator — controlled lightning (moved from ch. 19)|Arrival at Astrassil - Notes § Sasha explains the defibrillator]]) — the same Sasha who builds controlled lightning for the smiths here; [[Fulvia]]'s precision lightning). Here the smiths get lightning as a **craft**, not a gift.
 
 ### Related
 

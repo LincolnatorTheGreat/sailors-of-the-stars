@@ -110,6 +110,12 @@ Book I: Helen begins scaling **penicillin** by old-fashioned vat culture-growth-
 ## The all-natural hypocrisy (locked — 2026-09-12)
 She is proudest of her body for being **all-natural** — no cosmetic surgery, ever, unlike [[Rebecca Foster]] — and privately believes this means she passed a basilisk test that Rebecca failed. She has not examined this closely enough to see that it is wrong twice over. Rebecca's fall was to **lust**, not to vanity — the pregnancy fetish and the sex drive, not the mirror. And what Rebecca actually had done to her body was **fertility surgery** (wide hips, permanent heavy lactation, to carry what the biomods demanded), not cosmetic surgery — the bunny ears and tail were a joke to her, not a beauty choice. Helen is measuring Rebecca against her own temptation and getting the wrong answer. Realizing this — placement genuinely open, floats until it finds its scene — deepens the friendship and recontextualizes how she sees Rebecca: not a cosmetic-vanity cautionary tale, but a woman whose fall and recovery are close kin to Helen's own, just through a different door.
 
+## The natalist duty they skip (locked — 2026-09-27)
+
+*Locked — 2026-09-27.* [[Sam Reed|Sam]] is aboard *[[Astrassil]]*, so distance is no excuse: **Sam could be sending a sperm sample down once a year, and Helen can perform artificial insemination herself.** **They can fulfil their natalist duty, but they prefer to indulge in their vanity instead, and leave Helen's waistline trim.**
+- On the page: later in [[Book I]], [[Ruth the Maid|Ruth]] asks why Helen is not with child yet after nearly a year, as she has a happily married husband — and [[Rebecca Foster|Rebecca]] pipes in through the call with her critique that lost human potential is a sin ([[Rebecca Foster#Lost human potential — Rebecca's critique (locked — 2026-09-27)|Rebecca Foster § Lost human potential]]).
+- *(Consistent with, not new: the shared "vanity layer" — [[Sam Reed]] § Backstory; Helen's pride in her body as craftsmanship — § Pride and self-deception; § The all-natural hypocrisy.)*
+
 ## Personality & Manner
 - Not completely naïve: understands necessity of force, that evil exists, and that unrepentant serial killers should be executed
 - Historically and culturally under-prepared for the everyday brutality of pre-Christian kingdoms and empires

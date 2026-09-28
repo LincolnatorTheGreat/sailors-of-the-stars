@@ -7,7 +7,7 @@ aliases:
   - Utsu-chan
   - Magical Girl Utsutsu
 created: 2026-09-12
-modified: 2026-09-12
+modified: 2026-09-27
 tags:
   - sailors-of-the-stars/AI/Agent
   - sailors-of-the-stars/AI/Spaceplane
@@ -36,3 +36,7 @@ Do not build her a parallel sitcom. She exists when *Yumebari* is in frame.
 - **Engine:** nuclear lightbulb, same type as [[Brunnhild]] — see [[Nuclear Lightbulb Engines]].
 - **Book II — acclamation-day flyby (locked — 2026-09-18):** participates in the flyby airshow with Brünnhild, ejects candy on purple-synthetic-silk parachutes — see [[Brunnhild]] § Book II — the acclamation-day flyby.
 - [[Yume-tan]] · [[Brunnhild]] · [[Aelindoriel]] · [[Keiko Amundsen]] · [[AI Roster]]
+
+## Lunar missions — water propellant (locked — 2026-09-27)
+
+*Locked — 2026-09-27.* Utsu-chan **usually uses water as propellant for lunar missions on [[Selene]]** (her spaceplane class can burn water instead of methane, at lower Isp and thrust). See [[Nuclear Lightbulb Engines#Water as propellant|Nuclear Lightbulb Engines § Water as propellant]].

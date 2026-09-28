@@ -8,7 +8,7 @@ aliases:
   - Elias Brandt
   - Admiral Brandt
 created: 2026-09-12
-modified: 2026-09-26
+modified: 2026-09-27
 tags:
   - sailors-of-the-stars/Book/I
   - sailors-of-the-stars/Book/II
@@ -32,6 +32,7 @@ tags:
 
 ## Book placement (locked — 2026-09-08)
 - **Book I:** Command off-page / orbit. No Tamamo.
+  - *Amended 2026-09-27 (locked):* **on the page once in Book I** — aboard *[[Astrassil]]*, he asks [[Constantine Aurelian]] whether he can seriously offer a land grant; Constantine's "why?" opens the mission-architecture flashbacks (the request ends [[01-18 Arrival at Astrassil]]; the answer and flashbacks are [[01-19 Why Land]] — [[Why Land - Notes]]).
 - ~~**Late Book II:**~~ **[[Book III]]** *(superseded — CO-28, locked 2026-09-24: the first meeting is on the **first formal visit to the [[Kitsune Empire]], once steamships are operational**)*: First meeting is during Tamamo's grandmother visits after the nameless girl is adopted. He barely holds together in the room, then privately shakes and wipes away the sweat on his brow. Dori comforts him. He calls the Basilisk a right bloody bastard for sending that woman to tempt him. Later on *Astrassil* he tells Dori why he joined the navy and why Tamamo is that temptation walking.
 - Diplomatic gift package to [[Kitsune Empire|the Kitsune Empire]] includes a phone with culturally important games, Azur Lane among them. Dori mentions the Musashi obsession. Next meeting Tamamo arrives in full Musashi cosplay and calls him her teitoku. He bolts from the room. Closet: *Dori what the hell were you thinking?* She appears with leaf-and-vine pompoms, will not remove the temptation, believes it will make him stronger. He gathers his courage and walks back in. [[Inari Tamamo|Tamamo]] is delighted by his return and the bravery that required.
 - Occasional later meetings: a new Musashi alt-skin cosplay to tease and fluster him, not every time.

@@ -2,7 +2,7 @@
 type: note
 title: AI Roster
 created: 2026-09-12
-modified: 2026-09-12
+modified: 2026-09-27
 tags:
   - sailors-of-the-stars/Canon/Locked
   - sailors-of-the-stars/Flow/Index
@@ -43,6 +43,7 @@ Live in the pocket tablet, not the frames. Nightly radio backup to the nearest A
 - [[Montague Hargreaves]] — [[Helen Reed]]
 - [[Vespera]] — [[Sasha Veld]]
 - [[Gregorius]] — [[Lucius Aurelian]] (locked 2026-09-10: capuchin in brown Capuchin habit; Socratic theologian-sage; library index)
+- *(Agent of [[Rebecca Foster]] — name OPEN; locked to exist 2026-09-27: curates [[Ruth the Maid|Ruth]]'s obstetrics and gynaecology lessons in Book I, and defers "how Rebecca came to be this way" to Rebecca herself. Presentation: Lincoln is thinking of **a cartoon hen** (2026-09-27; not yet locked).)*
 
 ## See Also
 - [[Characters]] — master index

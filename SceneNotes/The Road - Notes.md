@@ -26,6 +26,10 @@ Ruth's voice in this account is not a lecture. This is her faith and her vocatio
 
 (In new content use Imperial Nursemaids / Ladies of Our Martyr; if quoting older "Society" institutional memory wording, prefer Nursemaids.)
 
+#### Ruth's own history (locked — 2026-09-27)
+
+*Locked — 2026-09-27.* On the road, **Ruth explains her history** — **her miscarriages, and her husband exposing her only daughter** — **as a way of explaining why she converted to Christianity**. So when she asks [[Rebecca Foster|Rebecca]] about her infertility in ch. 20 ([[Heaven - Notes]]), it is not news to Constantine. *(Sits naturally with § Ruth's account — the Imperial Nursemaids, founded to protect imperial children from exposure.)*
+
 #### Handoff
 
 Ch. 15 — the chess humiliation / caravan report, spymaster's POV ([[Interlude — The Chess Humiliation - Notes]]; Cycle 22).

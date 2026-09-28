@@ -8,7 +8,7 @@ aliases:
   - Ruth
   - the prince's maid
 created: 2026-09-12
-modified: 2026-09-26
+modified: 2026-09-27
 tags:
   - sailors-of-the-stars/Book/I
   - sailors-of-the-stars/Canon/Locked
@@ -75,9 +75,26 @@ Moved to scene → [[01-09 The Palace Escape]]
 
 ## Fertility beat — egg extraction (locked — 2026-09-13)
 
-Right after the Heaven misunderstanding clears — before the party moves on to Lucius's estate — [[Rebecca Foster]] learns Ruth's history: the miscarriages, the exposed daughter, the loveless marriage. She offers, gently and not casually, to extract and freeze Ruth's eggs. No obligation to ever use them. Ruth barely understands what is being offered at first — another alien thing stacked on top of the Heaven confusion — and agrees to the extraction itself; whether to ever use the eggs is a question she is not ready to answer, still married, still grieving. They are banked and not spoken of again for years.
+*Amended 2026-09-27 (locked):* now in **ch. 20, [[01-20 Heaven]]** (moved from ch. 21). **Ruth asks first:** Rebecca walks in heavily pregnant; while Constantine stares, Ruth connects healing a fatal neck wound to healing her infertility and weakly asks; Rebecca lights up and talks options, to Ruth's tearful joy. Constantine already knew her history from [[01-14 The Road]], where she told it to explain why she converted. It takes time for her to grasp this is medicine, not magic, and she is mostly confused why they care about the distinction. She agrees to extraction and freezing. **Rebecca offers to carry her children as surrogate if all else fails** — Ruth nearly collapses in joy (never, outside of Jesus, such selfless love for a stranger); Rebecca, flattered, says she *likes* being pregnant and her mods make it pleasant and mostly painless. Ruth is thankful beyond words — **a genuine religious experience**: a glimpse of the platonic ideal of selfless love for a stranger, beyond what she had known of Jesus as its model only in the abstract. **She wants to use the eggs**, but must first find a worthy father other than the husband she hates — she desperately wants children of her own to raise, and does not trust him not to expose a daughter. See [[Heaven - Notes]].
 
-This is the beat that makes the already-locked payoff possible: after the court is broken and she marries [[Felix Aurelian]], the eggs banked here are what Rebecca's IVF uses. See [[Felix Aurelian]] § Ruth, [[01-20 Heaven]]. Full scene → [[01-21 Ruth's Fertility Offer]].
+Right after the Heaven misunderstanding clears — before the party moves on to Lucius's estate — [[Rebecca Foster]] learns Ruth's history: the miscarriages, the exposed daughter, the loveless marriage. She offers, gently and not casually, to extract and freeze Ruth's eggs. No obligation to ever use them. Ruth barely understands what is being offered at first — another alien thing stacked on top of the Heaven confusion — and agrees to the extraction itself; ~~whether to ever use the eggs is a question she is not ready to answer, still married, still grieving.~~ *(superseded 2026-09-27: she wants to use them, once she finds a worthy father other than her husband.)* They are banked and not spoken of again for years.
+
+This is the beat that makes the already-locked payoff possible: after the court is broken and she marries [[Felix Aurelian]], the eggs banked here are what Rebecca's IVF uses. See [[Felix Aurelian]] § Ruth, [[01-20 Heaven]]. Full scene → ~~ch. 21~~ [[01-20 Heaven]] *(moved 2026-09-27; [[Heaven - Notes]])*.
+
+## Book I — glasses without an agent; the boomer gag (locked — 2026-09-27)
+
+*Locked — 2026-09-27.* From [[01-21 Never Flying Again]]: Ruth gets **a spare pair of AR glasses with no agent** — **but she can see [[Daisy]]** — and **a small hand tablet as local compute**, **AI-enabled only with text- and voice-based agents that are not sapient AI**. **Her running gag is being the absolute boomer with the voice-controlled glasses**; **Daisy often plays tech support** when Ruth **calls her asking how to close something or turn something off**. She **does not like flying** after the Richter drop ([[Never Flying Again - Notes]]).
+
+## Book I — the obstetrics lessons (locked — 2026-09-27)
+
+*Locked — 2026-09-27.*
+- At [[Lucius Aurelian|Lucius]]'s manor, **Ruth takes lessons in obstetrics and gynaecology, curated by [[Rebecca Foster|Rebecca]]'s agent**. *(The agent's name: OPEN.)*
+- **She writes them down and sends them back to the [[The Imperial Nursemaids|Imperial Nursemaids]] as books.**
+- In her communications from the manor, **she also tells the Nursemaids about Rebecca** (→ the near-canonisation and Rebecca's rebuke in [[Book II]] — [[The Imperial Nursemaids#Rebecca and the Nursemaids — "martyring their wombs" (locked — 2026-09-27)|The Imperial Nursemaids § Rebecca and the Nursemaids]]).
+- **She eventually asks how Rebecca came to be this way.** **Rebecca's agent defers, and says that is something to ask Rebecca herself.**
+- Root: ch. 20, where Ruth sees in Rebecca's vocation the ultimate expression of her own and wishes to follow her ([[Heaven - Notes]]).
+- **Where it shows on the page (locked — 2026-09-27):** **Ruth gets her own POV passages in other [[Helen Reed|Helen]] chapters** (Helen helping the people and introducing crops), with **the lessons she is taking and writing down referenced there**. In the [[Galla]] chapter (ch. 27, [[Helen, the Local Doctor - Notes]]) **Ruth is present**, and **mentions that she has been learning from them about pregnancy medicine and women's health**.
+- **Later in Book I** she asks why Helen is not with child yet after nearly a year of marriage — the trigger for Rebecca's critique of the other colonists ([[Rebecca Foster#Lost human potential — Rebecca's critique (locked — 2026-09-27)|Rebecca Foster § Lost human potential]]).
 
 ## Relationships
 - **[[Constantine Aurelian]]**: the son she never had.

@@ -58,6 +58,14 @@ Personal name locked: Brünnhild (callsign for the Bismarck-style shipgirl AI). 
 
 Nuclear lightbulb engine, detailed in [[Nuclear Lightbulb Engines]]. Propellant sourced from [[Aphrodite]].
 
+### Air-breathing limit — cruise vs sprint (locked — 2026-09-26)
+
+*Locked — 2026-09-26.* Her **maximum *cruising* speed on atmosphere is Mach 2.5**, but she **can go faster for short periods**. Using external air as **propellant and coolant**, her thrust limit is **thermal, not power**; there is a **safety factor** in it. On ascent she spends that margin to reach **just under Mach 3** before **switching to internal propellant**, and uses the same interval to **precool the turbopumps and prepare the engines for the propellant switch**. First on the page: [[01-17 The Ascent — First Orbit]] ([[The Ascent — First Orbit - Notes]]). Refines, does not replace, "below ~Mach 2.5" in § Overview and [[Colonial Side]].
+
+### Water for VTOL, drogue pumping, desalinator (locked — 2026-09-27)
+
+*Locked — 2026-09-27.* In air-breathing mode the whole engine is **air-cooled** (hence the thermal limit above). For **VTOL takeoffs and landings** she usually cools with **water** rather than methane: recovered **passively by her air-conditioning loop** (slowly), or **pumped from a lake or the ocean through her refuelling drogue**, dropped at low speed with her engines at 45° on pure air-breathing mode. She has **rigged a small electro-osmosis desalinator with a [[SEMTECH]] membrane** for seawater. Her class can also run on **water as propellant** (methane gives better Isp and thrust). Full text: [[Nuclear Lightbulb Engines#Coolant and propellant modes — air, water, methane (locked — 2026-09-27)|Nuclear Lightbulb Engines § Coolant and propellant modes]].
+
 
 ## Book II — the acclamation-day flyby (locked — 2026-09-18)
 
@@ -66,8 +74,13 @@ Nuclear lightbulb engine, detailed in [[Nuclear Lightbulb Engines]]. Propellant 
 - The candy is the same genetically modified cocoa/chocolate from [[Helen Reed]] § The wonder crops — the acclamation payoff of the cocoa arc: two exclusivity symbols (imperial-coded dye, noble-coded food) given away free to street urchins in the same gesture, in Faustina's direct view.
 - *(A dedicated scene is anticipated; canon lives here until one exists.)*
 
+## Air-dropping Richter (locked — 2026-09-27)
+
+*Locked — 2026-09-27.* After re-entry she can **eject [[Richter]] (with [[Taillights]] inside) in flight**; he **falls freely for a moment before his fans finish deploying**, then flies under his own power. First on the page: [[01-21 Never Flying Again]] — the moment [[Ruth the Maid|Ruth]] decides she is done with flying ([[Never Flying Again - Notes]]).
+
 ## The first workshop load (locked — 2026-09-26; CO-33)
 
 - **Everything is loaded onto Brünnhild for the descent** (locked — 2026-09-26; CO-33 rev. 3): the first concentrator [[Sasha Veld]] prepared in orbit for setting up a local workshop at [[Lucius Aurelian]]'s mansion — the **PV panel** ([[Jīnshū]] heat-tolerant polysilicon), the CNC-machined **cooling block**, **hoses**, **basalt-fibre insulation**, the DED-printed **titanium water-heater tank**, and the **SEMTECH membranes** for iron-salt batteries. See [[Orbital Mirrors and Solar Power#Preparation in orbit (locked — 2026-09-26; CO-33 rev. 3)|Orbital Mirrors and Solar Power § Preparation in orbit]]; the workshop goes up in ch. 26 ([[01-26 The Workshop]]).
+- **Delivered separately, later (locked — 2026-09-27):** the load does **not** come down with [[Richter]] on the first descent ([[01-21 Never Flying Again]]). **Brünnhild lands it separately, later, once they have paid maps for rent** ([[01-25 Maps as Rent]]). **[[Lucius Aurelian|Lucius]]'s household gets to see Brünnhild land — to their astonishment and no small amount of terror.** **The landing is in [[01-26 The Workshop]], near the beginning** (locked — 2026-09-27). With the concentrator kit she brings **Sasha's workshop tools**: her favourite hand-tool sets, an FDM 3D printer with reels of filament, a PolyJet printer, a resin UV printer, and a filament extruder for recycled or virgin thermoplastics ([[The Workshop - Notes]]).
 
 Related: [[Away Team]]

@@ -3,7 +3,7 @@ type: codex
 codexCategory: factions
 title: Lizardmen
 created: 2026-09-12
-modified: 2026-09-26
+modified: 2026-09-27
 tags:
   - sailors-of-the-stars/Book/IV
   - sailors-of-the-stars/Book/V
@@ -26,6 +26,24 @@ tags:
 The tribe on II'red'uss's coastal territory, trying to reduce its own captive quota, brought him the shipwrecked [[Marcus Aurelian]] and crew as tribute — an act of small-scale self-preservation by a frightened tributary, not a targeted capture. After Marcus described the scale of the human successor states, II'red'uss realized he could simply **buy** humans legally in imperial slave markets — faster-breeding, effectively unlimited, no raiding required.
 
 **Open plot thread, not yet written into any scene.** The lizardmen have therefore been a legal economic participant in the human successor states for centuries, buying captives through ports that took their coin. Some successor states have likely been knowingly or unknowingly financing the army that later invades the human continent — a real, non-cosmological moral crisis for [[Constantine Aurelian]]'s eventual reunification project, since the states he restores may be the same ones that sold the people who became the ocean-floor army. Recommend this surface once the colonists piece together where generations of "missing" slaves actually went — good material for the story's middle stretch specifically because it has nothing to do with the Basilisk material and everything to do with an ordinary, human, historical reckoning.
+
+## What the human continent knows (locked — 2026-09-27)
+
+*Locked — 2026-09-27.* On the human continent the lizardmen are known **only as reclusive islanders who occasionally come over to trade for human slaves**. **No one on the human continent knows their continent exists** — let alone its cities and civilisation. [[Constantine Aurelian]] is the first human from the empire to see it, from orbit ([[The Ascent — First Orbit - Notes]]).
+- **They spoke Latin.** Their **initial visits, a few centuries ago following [[The Shattering of the Empire|the Shattering]]**, puzzled scholars: the lizardmen **spoke Latin, and would not elaborate on who taught them to speak it**.
+- **What they trade:** **gold nuggets**, **carved charms set with gemstones**, **exotic animals, plants and spices** — **for human slaves, as well as slaves of other races**.
+- Consistent with the seafaring line above (Polynesian-style island-hopping, small-volume trade in small sailboats) and with § How II'red'uss acquired Marcus, and the slave-market pivot.
+
+### Who taught them Latin
+
+*Locked — 2026-09-27.* **[[Marcus Aurelian]] and the other surviving passengers and crew of the shipwreck taught the lizardmen Latin**, in order to communicate effectively. **Marcus specifically taught [[IIreduss|II'red'uss]] to read Latin and Greek**, in an attempt to teach him moral philosophy through his recovered library (see [[Marcus Aurelian#The shipwreck books (locked — 2026-09-13)|Marcus Aurelian § The shipwreck books]]). **II'red'uss made sure the traders he sent could speak Latin, in order to trade for slaves.** This is the answer the scholars never got.
+
+### Lizardmen in human menageries
+
+*Locked — 2026-09-27.*
+- **Occasionally a lizardman is captured by pirates at sea.** Such captives end up **in menageries**.
+- They are **usually puzzled to be part of a menagerie where they are not sacrificed and live comfortably, if confined**.
+- **Male lizardmen slaves in menageries are mightily puzzled why human noble ladies seem enamoured with their twin male genitalia.**
 
 ## Strategic Intent
 The red-team centuries (see below) were already complete, and the empire's warriors already capable of beating legion tactics through individual excellence, long before the pioneers arrived. What "**planning to invade for decades**" actually describes is the final logistics phase — fire-gilded weapons stockpiled, the ocean-floor route finalized — not the military buildup itself, which took centuries. The pioneers' arrival forced that final phase to accelerate. The ocean-floor necromantic army is the instrument of the invasion: tireless, drowning-immune zombies walking the seafloor under the command of **lich-generals** whose phylacteries remain safe in the homeland, under the supreme command of [[K'Har'Inn]]. The generals return from every defeat and learn.

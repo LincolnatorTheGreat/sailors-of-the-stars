@@ -8,7 +8,7 @@ aliases:
   - the rocking chair
   - the philosopher-chair
 created: 2026-09-12
-modified: 2026-09-24
+modified: 2026-09-27
 tags:
   - sailors-of-the-stars/Book/Endgame
   - sailors-of-the-stars/Canon/Locked
@@ -38,6 +38,8 @@ He is the husband of the woman in one of II'red'uss’s early “choice” traps
 - **Endgame:** The plague-arc team recovers the chair and uses Marcus to track II'red'uss; the death-scene parentage reveal is the second near-break and drives [[Narcissah]]'s final turn.
 
 ## The shipwreck books (locked — 2026-09-13)
+
+*Added 2026-09-27 (locked).* Before the reading could start, **Marcus and the other surviving passengers and crew taught the lizardmen Latin**, to communicate; **Marcus taught II'red'uss to read Latin and Greek**, to teach him moral philosophy through the recovered library. II'red'uss later made sure his slave-traders spoke Latin. See [[Lizardmen#Who taught them Latin|Lizardmen § Who taught them Latin]].
 
 Relatively early — after the capture, the deaths, the reshaping, before [[Narcissah]] — II'red'uss has the books salvaged from Marcus's wrecked ship brought to him, and reads them across many nights with Marcus. Two things happen in that reading room in the same stretch of time, and neither one is the tracts-night. Do not collapse them.
 

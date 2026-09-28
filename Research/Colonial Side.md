@@ -3,7 +3,7 @@ type: research
 title: Colonial Side
 researchType: worldbuilding
 created: 2026-09-12
-modified: 2026-09-26
+modified: 2026-09-27
 tags:
   - sailors-of-the-stars/Canon/Locked
   - sailors-of-the-stars/Location/Astrassil
@@ -16,7 +16,7 @@ tags:
 ### 2.1 Propulsion & Logistics
 - Medusa parachute reflector for interstellar legs.
 - Traditional Orion for interplanetary work.
-- Nuclear-hybrid spaceplanes: nuclear lightbulbs that can use atmosphere as reaction mass below ~Mach 2.5; functionally unlimited endurance at high altitude. They cruise high, provide satellite uplink, reconnaissance, and airdrops. They land in wilderness to convert wood into liquid methane (ISRU) for their own propellant and to refuel the VTOL and truck.
+- Nuclear-hybrid spaceplanes: nuclear lightbulbs that can use atmosphere as reaction mass below ~Mach 2.5; functionally unlimited endurance at high altitude *(Refined — 2026-09-26: Mach 2.5 is maximum cruise; short sprints to just under Mach 3 on the thermal margin before changeover — [[Brunnhild#Air-breathing limit — cruise vs sprint (locked — 2026-09-26)|Brünnhild § Air-breathing limit]].)* They cruise high, provide satellite uplink, reconnaissance, and airdrops. They land in wilderness to convert wood into liquid methane (ISRU) for their own propellant and to refuel the VTOL and truck.
 - Main away-team spaceplane (Brünnhild) is a statuesque German shipgirl (Bismarck/Kantai Collection style) with hull features incorporated into her spacer dress uniform. She is a mild mother hen. She has three autonomous utility/construction repair spider-bots that appear as adorable loli arachne-girl triplets with hard hats and utility belts.
 - VTOL: turbo-electric ducted-fan tiltrotor, unarmored. Painted cherry red with iron crosses (intentionally symbolic of the crucifix; kept hidden after first contact went badly). AI is a cartoon **Richter** — battle-hungry but a perfect noble gentleman adventurer otherwise.
 - Truck: small ATV-scale vehicle that fits inside the VTOL cargo bay. Limited amphibious capability via inflatable pontoons (shared with VTOL). AI is a spiritual successor to The Stig — speaks rarely and with the minimum of words.

@@ -5,7 +5,7 @@ title: The Imperial Nursemaids
 aliases:
   - Ladies of Our Martyr
 created: 2026-09-12
-modified: 2026-09-26
+modified: 2026-09-27
 tags:
   - sailors-of-the-stars/Book/I
   - sailors-of-the-stars/Book/II
@@ -113,6 +113,24 @@ The Christian Mountain Kingdom is the only major place with relatively common He
 #### Revelation — both traditions lack it (locked — 2026-09-16)
 
 The Society's reconstructed New Testament **lacks Revelation** (the legionary never saw it; written c. 95 AD on the far side of the Empire from the IX). The Techno-Puritan canon **drops Revelation** as mystic nonsense ([[Techno-Puritanism]] §2.6). **Both traditions lack it.** *Supersedes* earlier open question whether the Society text contains Revelation.
+
+### Rebecca and the Nursemaids — "martyring their wombs" (locked — 2026-09-27)
+
+#### The near-canonisation
+
+*Locked — 2026-09-27.* **[[Ruth the Maid|Ruth]] tells the Imperial Nursemaids about [[Rebecca Foster|Rebecca]]** — **in [[Book I]], in her communications to them while at [[Lucius Aurelian|Lucius]]'s manor**. **In [[Book II]], the Ladies of Our Martyr — the private Christian order, not the public one (locked — 2026-09-27) — nearly declare Rebecca a living saint of their order** — **until Rebecca personally tells them to stop indulging in the sin of idolatry**.
+
+#### Ruth's obstetrics books (Book I)
+
+*Locked — 2026-09-27.* At the manor in Book I, **Ruth takes lessons in obstetrics and gynaecology curated by Rebecca's agent**, **writes them down, and sends them back to the Imperial Nursemaids as books**. (See [[Ruth the Maid#Book I — the obstetrics lessons (locked — 2026-09-27)|Ruth the Maid § Book I — the obstetrics lessons]].)
+
+#### Martyrdom, and the womb
+
+*Locked — 2026-09-27.* **These are old-school Christians who are serious about martyrdom.** **The idea of martyring their own wombs to help grow the families of others calls to many of the Imperial Nursemaids on a personal level.** **Many of them seek fertility mods** — but **the colonists do not have unlimited modding infrastructure, or parts and consumables for the process**.
+
+#### The irony (authorial — locked 2026-09-27)
+
+*Locked — 2026-09-27.* **This is an indulgent sin in and of itself:** you get to **feel like a martyr for carrying a surrogate child**, but you **abdicate responsibility for raising it yourself, to feed your own martyr complex**. **Most of these women would be better served by simply getting married and having lots of their own kids.**
 
 ### Book II — Empress hunt
 They had already suspected Faustina was a witch. After the attempt on [[Helen Reed]], the recording with [[Kyouka]]'s glamour down lets Ruth recognize the courtesan. [[Sasha Veld]] acts as Q. Pinhead microphones and trackers sewn into the Empress's clothes by people who already know how to sew. Surveillance, then rescue of the nameless girl when Faustina moves the sacrifice date after Felix's abdication.

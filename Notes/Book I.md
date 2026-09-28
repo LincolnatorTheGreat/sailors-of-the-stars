@@ -2,7 +2,7 @@
 type: note
 title: Book I
 created: 2026-09-12
-modified: 2026-09-26
+modified: 2026-09-27
 tags:
   - sailors-of-the-stars/Arc/Lucius_Realization
   - sailors-of-the-stars/Book/I
@@ -25,8 +25,10 @@ Book I body: nearly the full first book is the sanctuary period with [[Lucius Au
 
 - Pioneer ship arrives in-system.
 - Initial survey and first contacts with local polities go poorly.
-- One early contact is disastrous in part because of an openly displayed crucifix / the iron-cross livery on the VTOL (intentionally symbolic of the Christian cross).
+- ~~One early contact is disastrous in part because of an openly displayed crucifix / the iron-cross livery on the VTOL (intentionally symbolic of the Christian cross).~~ *Corrected 2026-09-27 (locked):* the one disastrous contact is **the slave caravan**, triggered by the openly displayed cross of [[Jack Harlan|Jack]]'s tattoo. The VTOL was never seen; its iron-cross livery stays symbolic of the Christian cross and is one more reason to keep it hidden.
 - After the bad first contact, the [[Away Team]] keeps the cherry-red Iron-Cross VTOL hidden in the wilderness and approaches settlements on foot or by truck.
+- *Amended 2026-09-27 (locked):* the one failed first contact is **the slave caravan** (triggered by Jack's cross tattoo — "cross-worshippers!"). **There was only one.** Afterwards the team switches to **passive observation — parabolic microphones aimed at taverns from nearby forests, at night, with night vision.** Helen's botanical sampling (day- and night-blooming flowers) is why they are in the wilderness when they meet Constantine. Full: [[Why Land - Notes]].
+- *Amended 2026-09-27 (locked):* the VTOL was **hidden as a precaution from the start**, not only after the bad contact — descending from the skies in a flying machine gives a very different impression than a few strangers approaching on foot.
 
 ---
 
@@ -48,7 +50,7 @@ Book I body: nearly the full first book is the sanctuary period with [[Lucius Au
 - The [[Away Team]] ([[Marcus Hale]], [[Jack Harlan]], [[Helen Reed]], [[Sasha Veld]]) stumbles into the fight.
 - They kill the assassins (bullet holes through armor).
 - Ruth is mortally wounded (throat opened + paralytic poison). [[Helen Reed]] and [[Jack Harlan]] perform immediate field surgery (intubation, respirator, defibrillation) and save her life — but field surgery only stabilizes; she still requires proper surgical care.
-- This becomes the team's first real "in" with a potentially friendly local power after earlier disasters.
+- This becomes the team's first real "in" with a potentially friendly local power after ~~earlier disasters~~ *(corrected 2026-09-27)* the earlier disaster at the caravan and weeks of passive listening.
 
 ---
 

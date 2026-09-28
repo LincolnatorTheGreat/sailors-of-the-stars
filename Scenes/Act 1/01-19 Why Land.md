@@ -1,0 +1,24 @@
+---
+type: scene
+title: "Why Land?"
+sequence: 19
+act: 1
+chapter: 19
+status: idea
+pov: "[[Constantine Aurelian]]"
+synopsis: "Constantine's \"why?\": mission architecture and flashbacks (garden world / VR colosseum; the caravan and Jack's first blade-catch; listening posts; Helen's flowers); the parallax mumble; the ship question; \"in a heartbeat, but…\"; an introduction to Lucius; Sasha's packing; Jīnshū; Ruth stirring — he freezes at Helen's coat."
+location: ""
+notesFile: StoryLine/Sailors of the Stars/SceneNotes/Why Land - Notes.md
+created: 2026-09-17
+modified: 2026-09-27
+sourceNote: "[[Book I Outline]]"
+---
+> [!NOTE] Scene notes — [[Why Land - Notes]]
+
+
+> [!NOTE] Beat notes — from [[Book I Outline]] (locked structure — 2026-09-16), chapter 19 (renumbered — CO-27)
+> Locked canon, not prose. Draft the scene below the rule.
+
+Helen explains the defibrillator; Constantine connects it to the lightning spell privately. Must come before the bolt; orbit is the natural place.
+
+## Draft

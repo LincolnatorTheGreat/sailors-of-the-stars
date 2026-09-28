@@ -8,6 +8,29 @@
 
 **Split out of ch. 26** *[now ch. 25, [[01-25 Maps as Rent]]]*. Ch. 26 *[now ch. 25]* keeps maps as rent, the rifle demo, the sword duel and Helen's offer.
 
+### Brünnhild lands the workshop load (locked — 2026-09-27)
+
+*Locked — 2026-09-27.* **[[Brunnhild]] lands in this chapter, near the beginning**, delivering the load [[Sasha Veld|Sasha]] packed aboard *[[Astrassil]]* ([[Why Land - Notes]]) — separately from the first descent, **once they have paid maps for rent** ([[01-25 Maps as Rent]]). **[[Lucius Aurelian|Lucius]]'s household gets to see Brünnhild land — to their astonishment and no small amount of terror.**
+
+#### The house smith sees Brünnhild — Vulcan's workshop (locked — 2026-09-27)
+
+*Locked — 2026-09-27.*
+- **The house smith (the POV) sees Brünnhild with jaw-dropping *awe*:** he can see that she is **a *crafted, manufactured machine***.
+- **He has a similar religious experience to Ruth's** (ch. 20, [[Heaven - Notes]]): **he sees a glimpse of the platonic ideal of craftsmanship, and the heights it can reach.**
+- **It comes after the false summits** of seeing **[[Sasha Veld|Sasha]]'s masterwork sword** (the dolphin-and-flaming-rings zweihander — [[Sasha Veld]]) and **the mechanical intricacy of a rifle's action** (cf. the rifle demo and sword duel in [[01-25 Maps as Rent]]).
+- **The scale, power and precision of Brünnhild as an item of manufactured craftsmanship literally brings him to his knees, with tears in his eyes — as if he had been shown a vision of Vulcan's workshop.**
+- *(Rhyme: Ruth's glimpse of the ideal of selfless love (ch. 20); the smith's glimpse of the ideal of craft (ch. 26).)*
+
+#### The tools she needs for the workshop (locked — 2026-09-27)
+
+*Locked — 2026-09-27.* Brünnhild brings **the tools Sasha needs to set up her workshop**, besides the concentrator kit (PV panel, cooling block, hoses, basalt-fibre insulation, titanium water-heater tank, SEMTECH membranes):
+- **Sasha's favourite sets of hand tools** — she already has sets she likes using.
+- **An FDM 3D printer**, with **some reels of filament**.
+- **A PolyJet printer**, for more complex model objects.
+- **A resin UV printer**, for fine detail in better engineering materials.
+- **A filament extruder**, for making her own filament from **recycled or virgin thermoplastics**.
+- *(Consistent with, not new: the teaching track's type-casting method starts from a "small **3D printer** → letter-block positive masters" — [[Book I Contact]] § Teaching track.)*
+
 ### Beats
 
 **1. Gas-forge first light (locked — Cycle 17 / 2026-09-22; moved here in full — 2026-09-26; CO-33).** Moves here from ch. 26 *[now ch. 25]*: Sasha's workshop in the mansion, the gas forge built for her own use and explained as she builds it, the house smith watching it light, and the bronze melted with miniscule effort and fuel.

@@ -4,7 +4,7 @@ title: Book I — Structure Draft
 aliases:
   - Book I Structure
 created: 2026-09-16
-modified: 2026-09-26
+modified: 2026-09-27
 tags:
   - sailors-of-the-stars/Book/I
   - sailors-of-the-stars/Flow/Outline
@@ -60,7 +60,7 @@ Current [[Scene Index]] order contradicts the scene files' own placement notes.
 | Scene | Index slot | Where its own locks put it |
 |---|---|---|
 | [[01-12 The Peace Offering]] | 1.5 (before the planted book) | After the palace escape |
-| [[01-21 Ruth's Fertility Offer]] | 3.5 (before the spymaster report) | After Heaven clears, before the manor |
+| [[01-21 Never Flying Again]] | 3.5 (before the spymaster report) | After Heaven clears, before the manor |
 | [[01-02 The Spymaster's Validation]] | 4 | Inside the opening tutor sequence (right after tutor one) |
 | [[01-29 Two Catches Only]], [[01-29 Two Catches Only]] | 6–7 | After the bolt and the Later Sitting |
 | [[01-35 Metrology Before Machines]] | 8 (before the bolt) | Bolt is week one or two; metrology comes later |
@@ -93,7 +93,7 @@ Days to weeks. Tight, fast, the book's hook.
 12. ~~**NEW** Taillights: Ruth's pulse, the defibrillator.~~ **Struck — Cycle 24:** pulse/defib live in ch.16 notes; outline ~~ch.17~~ = Heaven wake / colonists flashback start. *(CO-27: Heaven = ch. 20; colonists' flashback = ch. 18.)*
 13. **NEW** Ascent: AR glasses, [[Daisy]], Mach 3, 3–4 G.
 14. **NEW** Ruth's Heaven.
-15. Rebecca's offer. → [[01-21 Ruth's Fertility Offer]]
+15. Rebecca's offer. → [[01-21 Never Flying Again]]
 16. **NEW** Court side: the leader reports the abduction; the spymaster buries it (Constantine officially missing); the leader is liquidated; the replacement is hired with no destination yet.
 
 ### Movement Two — Sanctuary (the manor; roughly months 1–24)
@@ -253,7 +253,7 @@ The thesis-bearing body. Locked rule: interleave, never stack classrooms. PROPOS
 Consequences (PROPOSED unless noted):
 - The failed first contacts ([[TODO]] §2.2) only need to be developed to the depth the flashbacks use. They still have to explain why the VTOL is hidden and why the team is on foot.
 - **Jack's first blade-catch** must land in reading order before or at the second. Proposal: flash back to it *inside* the forest catch, from Jack's POV. The assassin leader's Kyouka memory fires on the same image, so one moment carries two flashbacks, one per side.
-- ~~The locked Sasha VR-arena flashback ([[01-16 Book I Forest — Sasha]]) is the arrival-news carrier. It goes in or right after the forest.~~ **Struck — Cycle 24:** Marcus/Sasha VR gladiator beat belongs in ch.18 ([[01-18 Marcus's Story]]; renumbered CO-27), not ch.16.
+- ~~The locked Sasha VR-arena flashback ([[01-16 Book I Forest — Sasha]]) is the arrival-news carrier. It goes in or right after the forest.~~ **Struck — Cycle 24:** Marcus/Sasha VR gladiator beat belongs in ch.18 ([[01-18 Arrival at Astrassil]]; renumbered CO-27), not ch.16.
 - The ascent and Daisy (slot 13) become the reader's first sustained look at colonial tech, through Constantine's eyes.
 - The [[Helen Optimism Cracks Beat]], if timed before the rescue, becomes a flashback too. The alternative is moving it to the manor.
 - Risk: the SF genre promise waits until the forest, so Movement One has to hook on court intrigue alone.

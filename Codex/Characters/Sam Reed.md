@@ -7,7 +7,7 @@ aliases:
   - Sammy
   - sweet little Sammy
 created: 2026-09-12
-modified: 2026-09-22
+modified: 2026-09-27
 tags:
   - sailors-of-the-stars/Race/Human
 ---
@@ -39,6 +39,10 @@ He personally designs and makes essentially Helen's **entire** wardrobe — not 
 **Vanity layer (both of them):** Sam has earned, real vanity in his own work — he finally has an entire world of neophytes to demonstrate his skill to, and supplies his "perfect canvas" with the right showcase piece for any occasion. Helen's court social friction is thus caused partly by her own self-blind vanity — she wants to wear what her husband makes and enjoys the display, consistent with her already-locked "proud of showing off as craftsmanship, doesn't see it as vanity" blind spot (her conscious excuse to herself: pride in her husband's work — a second rationalization alongside the already-locked "basilisk test for others" reframe, not a replacement) — and partly by Sam's showman pride. This is distinct from and additional to her passive/unconscious field-doctoring friction, which stays purely accidental/under-preparation per the existing lock; her own interiority there is unchanged, only the material cause (why her clothes are always this flattering) is now explained.
 
 **Parallel addition — fills the "virtue" half of her already-locked self-deception mechanism** (which explicitly names "competence and virtue" as the two things it covers, with only the competence/display half previously built — see [[Helen Reed]] § Pride and self-deception): Helen's public compassion/selflessness is genuine and she'd do it for its own sake regardless — but she also likes the attention it gets her and subtly acts to make her good deeds known, and, consistent with the existing lock, would never admit this second motive to herself.
+
+## Where he is (locked — 2026-09-27)
+
+*Locked — 2026-09-27.* **Sam is aboard *[[Astrassil]]*.** (His gifts and letters come down with the supply drops.) Why Helen is still not pregnant: [[Helen Reed#The natalist duty they skip (locked — 2026-09-27)|Helen Reed § The natalist duty they skip]].
 
 ## Notes
 Do not bring him on-page unless a future plot beat specifically requires it. The gifts and Helen’s reaction are the character.

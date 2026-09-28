@@ -7,7 +7,7 @@ aliases:
   - Concentrator photovoltaics
   - Solar Power
 created: 2026-09-26
-modified: 2026-09-26
+modified: 2026-09-27
 tags:
   - sailors-of-the-stars/Book/I
   - sailors-of-the-stars/Book/II
@@ -40,9 +40,9 @@ CO-33's key (Book I Outline numbers → titles), with the vault chapter matched 
 | CO-33 ch. | Title | Vault chapter (by title) |
 |---|---|---|
 | 17 | Heaven | *[now ch. 20, [[01-20 Heaven]]]* |
-| 21 | Helen Explains the Defibrillator | *[now ch. 19, [[01-19 Helen's Defibrillator]]]* |
-| 22 | Marcus's Story | *[now ch. 18, [[01-18 Marcus's Story]]]* |
-| 23 | Rebecca's Offer → On to the Manor | *[now ch. 21, [[01-21 Ruth's Fertility Offer]]; the manor door is vault ch. 23]* |
+| 21 | Helen Explains the Defibrillator | *[now ch. 19, [[01-19 Why Land]]]* |
+| 22 | Marcus's Story | *[now ch. 18, [[01-18 Arrival at Astrassil]]]* |
+| 23 | Rebecca's Offer → On to the Manor | *[now ch. 21, [[01-21 Never Flying Again]]; the manor door is vault ch. 23]* |
 | 26 | Maps as Rent | *[now ch. 25, [[01-25 Maps as Rent]]]* |
 | **26.5** | **The Workshop** (new; working title) | *[now ch. 26, [[01-26 The Workshop]]]* |
 | 27 | Helen, the Local Doctor | *[now ch. 27, [[01-27 Helen, the Local Doctor]]]* |
@@ -72,7 +72,7 @@ CO-33's key (Book I Outline numbers → titles), with the vault chapter matched 
 
 ### Preparation in orbit (locked — 2026-09-26; CO-33 rev. 3)
 
-- [[Sasha Veld]] prepares the first concentrator **while [[Ruth the Maid|Ruth]] is in Heaven** (aboard *[[Astrassil]]*; see ch. 17 onward *[now: "Heaven" is ch. 20, [[01-20 Heaven]]; the orbit stretch runs from vault ch. 17, [[01-17 The Ascent — Daisy and the Plate]], to ch. 22]*).
+- [[Sasha Veld]] prepares the first concentrator ~~**while [[Ruth the Maid|Ruth]] is in Heaven**~~ **while [[Ruth the Maid|Ruth]] is still unconscious after surgery** *(reworded 2026-09-27)* (aboard *[[Astrassil]]*; see ch. 17 onward *[now: "Heaven" is ch. 20, [[01-20 Heaven]]; the orbit stretch runs from vault ch. 17, [[01-17 The Ascent — First Orbit]], to ch. 22]*).
 - She **prepares specifically for setting up a local workshop** before the away team descends to meet [[Lucius Aurelian]].
 - **What she brings down:**
   - the **PV panel** ([[Jīnshū]] heat-tolerant polysilicon, Part 1);
@@ -218,7 +218,7 @@ Agent takes **no action** on any of these. Quoted verbatim from CO-33 Part 5 (nu
    - the points of view for ch. 26 and 39.
 7. *(Resolved in rev. 2: Jīnshū's heat-tolerant polysilicon cells run hot. See Part 1.)*
 
-> *Chapter note on flag 6 (vault numbering, by title):* "ch. 21" (Helen Explains the Defibrillator) is vault ch. 19 ([[01-19 Helen's Defibrillator]]); "ch. 22" (Marcus's Story) is vault ch. 18 ([[01-18 Marcus's Story]]); "before ch. 21" (Rebecca's Offer → On to the Manor) is before vault ch. 21 ([[01-21 Ruth's Fertility Offer]]). "Ch. 26.5" is vault ch. 26 ([[01-26 The Workshop]]); "36.5" is vault ch. 39 ([[01-39 Electrochemistry]]). Note that in the vault order Marcus's Story (18) and the defibrillator (19) come **before** Heaven (20), whereas CO-33's key lists Heaven first.
+> *Chapter note on flag 6 (vault numbering, by title):* "ch. 21" (Helen Explains the Defibrillator) is vault ch. 19 ([[01-19 Why Land]]); "ch. 22" (Marcus's Story) is vault ch. 18 ([[01-18 Arrival at Astrassil]]); "before ch. 21" (Rebecca's Offer → On to the Manor) is before vault ch. 21 ([[01-21 Never Flying Again]]). "Ch. 26.5" is vault ch. 26 ([[01-26 The Workshop]]); "36.5" is vault ch. 39 ([[01-39 Electrochemistry]]). Note that in the vault order Marcus's Story (18) and the defibrillator (19) come **before** Heaven (20), whereas CO-33's key lists Heaven first.
 
 ---
 

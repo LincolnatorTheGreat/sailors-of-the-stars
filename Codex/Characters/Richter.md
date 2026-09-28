@@ -8,7 +8,7 @@ aliases:
   - the VTOL
   - undead Richter
 created: 2026-09-12
-modified: 2026-09-26
+modified: 2026-09-27
 tags:
   - sailors-of-the-stars/AI/Agent
   - sailors-of-the-stars/AI/VTOL
@@ -28,7 +28,7 @@ There are **two** Richters after the wreck. Do not collapse them.
 
 ## Overview
 
-Battle-hungry and eager for duels of honor, otherwise a perfect noble gentleman adventurer. First airframe: turbo-electric ducted-fan tiltrotor, unarmored, painted **cherry red with iron crosses** (crucifix symbolism). After disastrous first contact the Away Team keeps it hidden and approaches settlements on foot or by truck.
+Battle-hungry and eager for duels of honor, otherwise a perfect noble gentleman adventurer. First airframe: turbo-electric ducted-fan tiltrotor, unarmored, painted **cherry red with iron crosses** (crucifix symbolism). After disastrous first contact the Away Team keeps it hidden and approaches settlements on foot or by truck. *(Amended 2026-09-27, locked: hidden **as a precaution from the start** — a flying machine descending from the sky makes a very different impression than strangers on foot; [[Why Land - Notes]].)*
 
 ## Vehicle Facts (tilt-rotor, Book I through the wreck)
 
