@@ -37,6 +37,10 @@
 
 
 
+### Ruth's obstetrics books on the press (locked — 2026-09-28)
+
+*Locked — 2026-09-28.* [[Ruth the Maid|Ruth]]'s handwritten notes from her obstetrics and gynaecology lessons (curated by [[Rebecca Foster|Rebecca]]'s agent) become **books printed for the [[The Imperial Nursemaids|Imperial Nursemaids]]** — on the same press, and down the same channel, as the secret Scripture. The chapter can **open with Ruth shadowing [[Helen Reed|Helen]] on her rounds**. See [[Ruth the Maid#Book I — the obstetrics lessons (locked — 2026-09-27)|Ruth the Maid § Book I — the obstetrics lessons]].
+
 ### Book I Enoch foreshadow (LOCKED beat — CO-26; placement FLAG)
 
 **Status: LOCKED beat** (substance). **Placement and answerer are FLAG / OPEN.** Do **not** make this a live beat of ch. 31 (renumbered from ch. 31 — CO-27) without Lincoln. Do **not** assign [[Marcus Hale]] as answerer.

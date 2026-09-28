@@ -43,7 +43,7 @@ Live in the pocket tablet, not the frames. Nightly radio backup to the nearest A
 - [[Montague Hargreaves]] — [[Helen Reed]]
 - [[Vespera]] — [[Sasha Veld]]
 - [[Gregorius]] — [[Lucius Aurelian]] (locked 2026-09-10: capuchin in brown Capuchin habit; Socratic theologian-sage; library index)
-- *(Agent of [[Rebecca Foster]] — name OPEN; locked to exist 2026-09-27: curates [[Ruth the Maid|Ruth]]'s obstetrics and gynaecology lessons in Book I, and defers "how Rebecca came to be this way" to Rebecca herself. Presentation: Lincoln is thinking of **a cartoon hen** (2026-09-27; not yet locked).)*
+- *(Agent of [[Rebecca Foster]] — **Hannah** (named 2026-09-28); locked to exist 2026-09-27: curates [[Ruth the Maid|Ruth]]'s obstetrics and gynaecology lessons in Book I, and defers "how Rebecca came to be this way" to Rebecca herself. Presentation (locked — 2026-09-27; art style 2026-09-28): **a cartoon hen**, with **the patient and caring personality of a kindergarten teacher**, in the style of Disney's *Robin Hood* (1973) — **the rooster bard (Alan-a-Dale)**, as a kindergarten teacher instead of a medieval bard. **Name (locked — 2026-09-28): Hannah.**)*
 
 ## See Also
 - [[Characters]] — master index

@@ -113,7 +113,7 @@ She is proudest of her body for being **all-natural** — no cosmetic surgery, e
 ## The natalist duty they skip (locked — 2026-09-27)
 
 *Locked — 2026-09-27.* [[Sam Reed|Sam]] is aboard *[[Astrassil]]*, so distance is no excuse: **Sam could be sending a sperm sample down once a year, and Helen can perform artificial insemination herself.** **They can fulfil their natalist duty, but they prefer to indulge in their vanity instead, and leave Helen's waistline trim.**
-- On the page: later in [[Book I]], [[Ruth the Maid|Ruth]] asks why Helen is not with child yet after nearly a year, as she has a happily married husband — and [[Rebecca Foster|Rebecca]] pipes in through the call with her critique that lost human potential is a sin ([[Rebecca Foster#Lost human potential — Rebecca's critique (locked — 2026-09-27)|Rebecca Foster § Lost human potential]]).
+- On the page: later in [[Book I]] (ch. 50, [[01-50 The Ladies' Intelligence]] — locked 2026-09-28), [[Ruth the Maid|Ruth]] asks why Helen is not with child yet after nearly a year, as she has a happily married husband — and [[Rebecca Foster|Rebecca]] pipes in through the call with her critique that lost human potential is a sin ([[Rebecca Foster#Lost human potential — Rebecca's critique (locked — 2026-09-27)|Rebecca Foster § Lost human potential]]).
 - *(Consistent with, not new: the shared "vanity layer" — [[Sam Reed]] § Backstory; Helen's pride in her body as craftsmanship — § Pride and self-deception; § The all-natural hypocrisy.)*
 
 ## Personality & Manner

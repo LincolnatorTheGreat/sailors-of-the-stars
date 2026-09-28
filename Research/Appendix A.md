@@ -31,8 +31,6 @@ tags:
 | Historical Empress (Caesar Aurelian's wife) | [[Caesar Aurelian]] |
 | Previous Christian empress | which empress OPEN |
 | That noble's huntsman | [[Lucius Aurelian]] § First ally |
-| Assassin leader | [[Naevius]] § The two assassins |
-| His replacement | [[Naevius]] § The two assassins |
 | Successor-state philosopher names | [[Successor States]] |
 | Trailing main-colony ship names beyond *Lucerna Davidis* | fleet notes |
 | Old flame | [[Lizardmen]] § The old flame |
@@ -66,6 +64,7 @@ Namelessness here is intentional (see [[Canon Locks and Open Names]]). Do not in
 | Role | Where the marker lives |
 |---|---|
 | The cast-night chaperone (the nameless adult who witnesses Constantine's night cast for [[Laelius Terentius\|Laelius]], separates the boys, and reports to the spymaster) | [[Constantine Aurelian]] § The lightning cast night (locked — 2026-09-24; CO-27) |
+| The nameless assassin who kills Vigilius entering the assassin order's building (ch. 22) | [[Court — The Leader Liquidated - Notes]] |
 
 ## Named later on the page — do not invent now
 
@@ -85,6 +84,9 @@ Namelessness here is intentional (see [[Canon Locks and Open Names]]). Do not in
 - Bunny Daycare Doctor — [[Rebecca Foster]]
 - Security-operator husband — [[Benjamin Foster]]
 - Lucius's AR agent — [[Gregorius]]
+- Rebecca's AR agent (cartoon hen) — Hannah (locked — 2026-09-28; CO-36)
+- Assassin leader (the man Kyouka maimed) — Vigilius (locked — 2026-09-28; CO-36)
+- His replacement, the serial killer — Lanius (locked — 2026-09-28; CO-36)
 - The Uncle — [[Lucius Aurelian]]
 - Figurehead emperor — [[Felix Aurelian]]
 - Constantine's sisters — [[Sabina Aurelian]], [[Lucilla Aurelian]]

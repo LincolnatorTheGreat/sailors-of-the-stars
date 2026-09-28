@@ -12,6 +12,12 @@
 - It is the same network that extracts the flipped spy's family in The Drone (ch. 76, [[01-76 The Drone]]).
 - It gives Ruth an active role in the war track, and leads into The Bible Drop, where a nursemaid tells Faustina about the press.
 
+### Rebecca's critique — "why is Helen not with child?" (locked — 2026-09-28)
+
+*Locked — 2026-09-28.* In this chapter, [[Ruth the Maid|Ruth]] asks **why [[Helen Reed|Helen]] is not with child yet after nearly a year, as she has a happily married husband** ([[Sam Reed]], aboard *[[Astrassil]]*). **[[Rebecca Foster|Rebecca]] pipes in through the call to give her opinion on the matter:** any lost human potential is a sin; by a logical reading of the theology every colonist family should be getting fertility mods to have as many kids as they can reasonably raise; she does what she does to offset what she sees as slothfulness in other families; you don't need her level of mods to reach ~2 kids a year per couple with AI childrearing help ([[Rebecca Foster#Lost human potential — Rebecca's critique (locked — 2026-09-27)|Rebecca Foster § Lost human potential]]).
+- What the critique lands on: Sam could send a sample down once a year and Helen could inseminate herself; they prefer their vanity, and Helen's trim waistline ([[Helen Reed#The natalist duty they skip (locked — 2026-09-27)|Helen Reed § The natalist duty they skip]]).
+- Ruth's side of the call: she is corresponding with the [[The Imperial Nursemaids#Ladies of Our Martyr|Ladies of Our Martyr]] and sending them her obstetrics books ([[Ruth the Maid#Book I — the obstetrics lessons (locked — 2026-09-27)|Ruth the Maid § Book I — the obstetrics lessons]]).
+
 ### Related
 
 [[Book I Outline]] · [[Scene Index]] · [[Locked Scene Timeline]]

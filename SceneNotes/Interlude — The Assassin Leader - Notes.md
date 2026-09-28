@@ -4,7 +4,7 @@
 
 ### Scene blocking (2026-09-22 — Cycle 21 densify)
 
-**POV (locked — 2026-09-22):** the assassin leader — unnamed throughout; do not invent a name.
+**POV (locked — 2026-09-22):** the assassin leader — ~~unnamed throughout; do not invent a name~~ **Vigilius** (named — locked 2026-09-28; CO-36).
 
 **Setting (locked — 2026-09-22):** on the road, tracking.
 

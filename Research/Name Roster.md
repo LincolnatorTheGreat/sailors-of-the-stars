@@ -78,6 +78,9 @@ Open personal names are **not** listed here. See [[Appendix A]] and [[TODO]].
 | Sword of Christ | Gideon (locked — 2026-09-19) | [[Gideon]] |
 | Snow-elf princess | Isolde (locked — 2026-09-19) | [[Isolde]] · [[05-39 The Snow-Elf Princess]] · [[04-79 The Snow-Elf Princess — Origin]] |
 | The Educated Slave | Restituta (locked — 2026-09-24; CO-28) | [[Restituta]] · [[The Educated Slave — Viewpoint Character]] |
+| Rebecca Foster's AR agent (cartoon hen; kindergarten teacher; Disney *Robin Hood* rooster-bard style) | Hannah (locked — 2026-09-28; CO-36) | [[Rebecca Foster]] · [[AI Roster]] |
+| Assassin leader (one-eyed; maimed by Kyouka; the spymaster's trusted right hand) | Vigilius (locked — 2026-09-28; CO-36) | [[Naevius#The two assassins (locked — 2026-09-13)\|Naevius § The two assassins]] |
+| Replacement killer (serial killer who never fails the mark) | Lanius (locked — 2026-09-28; CO-36) | [[Naevius#The two assassins (locked — 2026-09-13)\|Naevius § The two assassins]] |
 | Ch. 27 villager/patient POV; Restituta's adoptive mother | Galla (locked — 2026-09-24; CO-28) | [[Galla]] · [[01-27 Helen, the Local Doctor]] |
 | Glacier knight | Ansgar (locked — 2026-09-19) | [[Ansgar]] · [[05-40 The Glacier Knight]] |
 | Narcissah first-sculpture witness | Ionas (locked — 2026-09-19) | [[Ionas]] · [[Narcissah]] |

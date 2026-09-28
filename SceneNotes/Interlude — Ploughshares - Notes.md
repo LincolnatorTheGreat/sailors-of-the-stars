@@ -14,3 +14,7 @@
 4. **Seed drills.** *(derived — CO-31)* Hopper, ground-wheel-driven feed rollers (a metrology payoff), coulters, seed tubes and a covering chain. Drilling saves a large share of seed. The Norfolk four-course rotation that [[Helen Reed]] teaches depended on **drilled turnips** kept weeded with a horse hoe. The Birkeland–Eyde calcium nitrate cakes, so any fertiliser drill needs a covered hopper, or the fertiliser is top-dressed.
 
 - Later farm upgrades (reaper-binder, horse-treadmill thresher, steel mouldboard plough, potato digger) are **OPEN** — CO-31 Part 6 item 5 (no action).
+
+### A Ruth passage — the first harvest (locked — 2026-09-28)
+
+*Locked — 2026-09-28.* **A short guest passage from [[Ruth the Maid|Ruth]]'s perspective** at the **first harvest of [[Helen Reed|Helen]]'s crops**, beside the smith's machines. The chapter's POV stays the smith's. Her lessons and books are referenced ([[Ruth the Maid#Book I — the obstetrics lessons (locked — 2026-09-27)|Ruth the Maid § Book I — the obstetrics lessons]]).

@@ -46,6 +46,10 @@ The draft page is superseded **as to incident and timing** by the lock above. It
 - The villager bodies feed **Sasha's fury** later: "The poisoned arrow at *her*, plus the villagers, feed the rage that later builds the V-1s" ([[Book I — Structure Draft]] §13, PROPOSED implications). See [[Sasha's Fury - Notes]].
 - The killer's own end mirrors this signature: the razor-wire net "**cubes him**, just like how he cut apart his victims" ([[The Drone - Notes]]).
 
+### Aftermath — a Ruth passage: Restituta (locked — 2026-09-28)
+
+*Locked — 2026-09-28.* In the aftermath, **a guest passage from [[Ruth the Maid|Ruth]]'s perspective**: [[Galla]]'s adopted daughter **[[Restituta]]** came from an [[The Imperial Nursemaids|Imperial Nursemaid]] orphanage, and Ruth is a Nursemaid. Where exactly in the aftermath it sits: not stated. **Flags, not reconciled:** the banked, unlocked "Helen takes her in" ([[The Educated Slave — Viewpoint Character]]) and the locked sale of Restituta by [[Thalestris]] ([[05-34 Undead Richter]]) — see § Forward consequences.
+
 ### Not this chapter
 
 - **The poisoning** is no longer a candidate for Helen's crack: it moved to ch. 75 ([[01-75 The Poisoning]]; CO-34 Part 9.3). The crack stays locked at the villagers' bodies.

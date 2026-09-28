@@ -88,13 +88,13 @@ This is the beat that makes the already-locked payoff possible: after the court 
 ## Book I — the obstetrics lessons (locked — 2026-09-27)
 
 *Locked — 2026-09-27.*
-- At [[Lucius Aurelian|Lucius]]'s manor, **Ruth takes lessons in obstetrics and gynaecology, curated by [[Rebecca Foster|Rebecca]]'s agent**. *(The agent's name: OPEN.)*
+- At [[Lucius Aurelian|Lucius]]'s manor, **Ruth takes lessons in obstetrics and gynaecology, curated by [[Rebecca Foster|Rebecca]]'s agent**. *(The agent: a cartoon hen with the patient, caring manner of a kindergarten teacher, drawn like the rooster bard of Disney's *Robin Hood* — **Hannah** — locked 2026-09-27/28.)*
 - **She writes them down and sends them back to the [[The Imperial Nursemaids|Imperial Nursemaids]] as books.**
 - In her communications from the manor, **she also tells the Nursemaids about Rebecca** (→ the near-canonisation and Rebecca's rebuke in [[Book II]] — [[The Imperial Nursemaids#Rebecca and the Nursemaids — "martyring their wombs" (locked — 2026-09-27)|The Imperial Nursemaids § Rebecca and the Nursemaids]]).
 - **She eventually asks how Rebecca came to be this way.** **Rebecca's agent defers, and says that is something to ask Rebecca herself.**
 - Root: ch. 20, where Ruth sees in Rebecca's vocation the ultimate expression of her own and wishes to follow her ([[Heaven - Notes]]).
-- **Where it shows on the page (locked — 2026-09-27):** **Ruth gets her own POV passages in other [[Helen Reed|Helen]] chapters** (Helen helping the people and introducing crops), with **the lessons she is taking and writing down referenced there**. In the [[Galla]] chapter (ch. 27, [[Helen, the Local Doctor - Notes]]) **Ruth is present**, and **mentions that she has been learning from them about pregnancy medicine and women's health**.
-- **Later in Book I** she asks why Helen is not with child yet after nearly a year of marriage — the trigger for Rebecca's critique of the other colonists ([[Rebecca Foster#Lost human potential — Rebecca's critique (locked — 2026-09-27)|Rebecca Foster § Lost human potential]]).
+- **Where it shows on the page (locked — 2026-09-27):** **Ruth gets her own POV passages in other [[Helen Reed|Helen]] chapters** (Helen helping the people and introducing crops), with **the lessons she is taking and writing down referenced there**. In the [[Galla]] chapter (ch. 27, [[Helen, the Local Doctor - Notes]]) **Ruth is present**, and **mentions that she has been learning from them about pregnancy medicine and women's health**. **Other chapters (locked — 2026-09-28):** ch. 31 [[01-31 The Press and the Tables]] (her notes printed as books on the Scripture press); the ch. 47 aftermath [[01-47 Helen's Optimism Cracks]] (Restituta); ch. 65 [[01-65 Interlude — Ploughshares]] (the first harvest).
+- **Later in Book I (ch. 50, [[01-50 The Ladies' Intelligence]] — locked 2026-09-28)** she asks why Helen is not with child yet after nearly a year of marriage — the trigger for Rebecca's critique of the other colonists ([[Rebecca Foster#Lost human potential — Rebecca's critique (locked — 2026-09-27)|Rebecca Foster § Lost human potential]]).
 
 ## Relationships
 - **[[Constantine Aurelian]]**: the son she never had.
