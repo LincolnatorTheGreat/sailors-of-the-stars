@@ -27,7 +27,7 @@ tags:
 - **Genuinely not evil.** Tullia weaponizes her unknowingly: she is the tool against noble daughters' virtue, and never understands the machine she is part of.
 - **Learned augmented virility from [[Kyouka]]** — stamina-motivated, not fertility-motivated.
 - **Kyouka's favorite specifically because her stupidity is hilarious.**
-- **Rape origin and the unwilling-donor graft (locked — 2026-09-21):** she was **raped by a nobleman**; Kyouka's vengeance was **grafting his own anatomy onto her** — the second **unwilling-donor precedent** (same as the father-graft; see [[Kyouka]] § The grafting of male genitalia). **Do not stage.**
+- **Rape origin and the unwilling-donor graft (locked — 2026-09-21):** she was **raped by a nobleman**; Kyouka's vengeance was **grafting his own dick onto her** — the second **unwilling-donor precedent** (same as the father-graft; see [[Kyouka]] § The grafting of male genitalia). **Do not stage.**
 - **Mobile/itinerant across courts**, with her own coterie.
 
 ## Ball / [[Sam Reed]] (locked — 2026-09-22; off-page only)
