@@ -221,7 +221,7 @@ Full text: [[Orbital Mirrors and Solar Power#Part 0 — The first power, Sasha's
 - **[[Marcus Hale]]**: Peer. Physics, conceit, terror ladder.
 - **[[Gregorius]]**: Articles, practices, the library index.
 - **[[Aelindoriel]]**: First visit; the manufactured minor god.
-- **[[Away Team]]**: Grateful host; first nominally friendly noble contact after disastrous first contacts elsewhere. The **local noble**, [[Varro Terentius|Varro]] (name locked — 2026-09-24; CO-27), who brings pierced forest armor becomes the first *political* ally outside him (locked — 2026-09-16).
+- **[[Away Team]]**: Grateful host; first nominally friendly noble contact after ~~disastrous first contacts elsewhere.~~ *(superseded — CO-35 (Lincoln's ruling 2026-09-27))* the one disastrous first contact (the slave caravan) and passive listening afterwards (locked — 2026-09-27; CO-35); see [[Why Land - Notes#The caravan — the disastrous first contact|Why Land - Notes § The caravan]]. The **local noble**, [[Varro Terentius|Varro]] (name locked — 2026-09-24; CO-27), who brings pierced forest armor becomes the first *political* ally outside him (locked — 2026-09-16).
 
 ## Notes
 His political usefulness is that he already believes the two chains on the empire are (1) the unjust war on Christianity and (2) slavery — *before* the colonists arrive to make those conclusions world-historically obvious. The court that frustrated him is the same court that will later try to seduce Constantine away from [[Sasha Veld]] and keep him a figurehead.

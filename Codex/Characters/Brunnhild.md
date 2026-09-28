@@ -26,16 +26,24 @@ tags:
 **Personal name:** Brünnhild (callsign for the Bismarck-style shipgirl AI)
 
 ## Overview
-A mild mother hen to her crew and to the autonomous repair bots she oversees. Incorporates physical features of the spaceplane into her spacer dress uniform as shipgirl “rigging.”
+A mild mother hen to her crew and to the autonomous repair bots she oversees. Incorporates physical features of the spaceplane into her spacer dress uniform as shipgirl “rigging.” *(That is her rigging-active look; most of the time her avatar wears just a well-fitted overcoat and boots — see § Avatar look, locked — 2026-09-27; Lincoln's ruling.)*
 
 The spaceplane itself has nuclear-hybrid jet engines: below ~Mach 2.5 the nuclear lightbulbs can use atmosphere as reaction mass. Functionally unlimited flight endurance at high altitude. Provides satellite uplink, aerial reconnaissance, airdrops, and aerial refueling of the VTOL. Lands in wilderness to convert wood into liquid methane (ISRU). Livery includes iron crosses (same symbolic problem as the VTOL; kept far away and high).
 
 ## Visual Description
 - Statuesque German shipgirl
-- Spacer dress uniform incorporating spaceplane hull features as rigging
+- Spacer dress uniform incorporating spaceplane hull features as rigging — **her look when she activates the rigging** *(clarified — 2026-09-27; Lincoln's ruling; see § Avatar look)*
 - As [[Lucius Aurelian]] meets her (locked — 2026-09-10): revealing military overcoat and little else — already a scandal by his manners; [[Aelindoriel]] is a different scale after that
 - Mother-hen demeanor
 - Accompanied by three autonomous utility/construction repair bots ~~that appear as adorable loli arachne-girl triplets~~ **Visual (locked — 2026-09-19): large-eyed jumping spiders with personality, same design family as [[Jīnshū]]'s metal rabbits (basalt-fiber fur rabbits that ship the pair) — animal-mech mascots, not girls, not children, not humanoid arachne. Hard hats / utility belts may stay as optional kit gags if they still read as bots. Do not put them in schoolgirl or loli framing. They do NOT speak; no personal names; personality is body language, hops, head-tilts, tool-waving.** ~~(vaguely Tachikoma-like morphology)~~
+
+## Avatar look — overcoat and boots; rigging when active (locked — 2026-09-27; Lincoln's ruling)
+
+*Locked — 2026-09-27; Lincoln's ruling.* Reconciles the ch. 17 coat and boots ([[The Ascent — First Orbit - Notes#Brünnhild's avatar|The Ascent — First Orbit - Notes § Brünnhild's avatar]]) with the spacer dress uniform and hull-feature rigging:
+- **Most of the time** her avatar is **just in the well-fitted overcoat and boots**.
+- The **spacer dress uniform with spaceplane hull features as rigging** is her look **when she activates the rigging**.
+- She is **like a kanmusu, but the rigging is decorative**.
+- Her **character portrait deliberately omits the rigging**, because AI image generation couldn't render it accurately.
 
 ## Personality
 - Mild mother hen

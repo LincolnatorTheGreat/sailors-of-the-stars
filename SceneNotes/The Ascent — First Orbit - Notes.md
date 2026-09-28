@@ -112,6 +112,7 @@
 - He is **quietly amazed to be seeing a literal anime character**: a **moving, lifelike drawing of a person, with the presence in 3D space of a physical person**, **fully animated and emoting as if it were a living being**.
 - **Richter was 3D animated, so Constantine mentally categorised him as a clay puppet.** **Brünnhild's anime art style is just unreal and fascinating to him.**
 - *(Consistent with, not new: [[Brunnhild]] — "statuesque German shipgirl"; as [[Lucius Aurelian|Lucius]] meets her, "revealing military overcoat and little else.")*
+- *See also:* [[Brunnhild#Avatar look — overcoat and boots; rigging when active (locked — 2026-09-27; Lincoln's ruling)|Brunnhild § Avatar look]] — overcoat and boots most of the time; the spacer dress uniform with hull-feature rigging is her rigging-active look (locked — 2026-09-27; Lincoln's ruling).
 
 ### The ascent — Marcus explains; the floor goes transparent
 
@@ -217,7 +218,7 @@
 **[[Book I Outline]] ch. 17** — Movement One. **POV: [[Constantine Aurelian]]** (Movement One POV lock: Constantine's POV runs "from the assassination attempt in his room all the way to the rescue" — [[Book I Contact]] § Movement One POV structure, locked 2026-09-16).
 
 - Precedes: ch. 16 [[01-16 Book I Forest — Sasha]] — the forest rescue, [[Taillights]] crashing through the canopy, and Ruth's pulse / defibrillation in the truck. The forest notes end with her "stable enough for ascent" ([[Book I Forest — Sasha - Notes]]; [[Book I Contact]] § Ruth's pulse, locked 2026-09-11).
-- Follows: ch. 18 [[01-18 Arrival at Astrassil]] — [[Marcus Hale|Marcus]] and [[Admiral Elias Brandt|Brandt]] talk with Constantine aboard *[[Astrassil]]* while [[Ruth the Maid|Ruth]] is in surgery; the ship question; the CNC demonstration.
+- Follows: ch. 18 [[01-18 Arrival at Astrassil]] — [[Marcus Hale|Marcus]] and [[Admiral Elias Brandt|Brandt]] talk with Constantine aboard *[[Astrassil]]* while [[Ruth the Maid|Ruth]] is in surgery; ~~the ship question; the CNC demonstration.~~ *(superseded — CO-35 / Lincoln's ruling 2026-09-27: the ship question and the CNC demonstration are both in ch. 19, [[01-19 Why Land]]; [[Why Land - Notes#The CNC demonstration and packing (locked — 2026-09-26; CO-33 rev. 3; placement resolved — CO-34 flag 20)|Why Land - Notes § The CNC demonstration and packing]].)*
 - Structure Draft role (PROPOSED, 2026-09-16): "The ascent and Daisy (slot 13) become the **reader's first sustained look at colonial tech, through Constantine's eyes**." Slot label there: "Ascent: AR glasses, [[Daisy]], Mach 3, 3–4 G." ([[Book I — Structure Draft]] § A and Movement One list.)
 
 ### The ascent (canon — [[Book I]] §3b Medevac to Orbit)

@@ -90,7 +90,7 @@ Days to weeks. Tight, fast, the book's hook.
 9. Felix outside Faustina's door. → [[01-12 The Peace Offering]]. PROPOSED single Felix chapter with a nested memory chain: door (present) → the berating and the reward ([[01-12 The Peace Offering]]) → her rage and the offer (years ago) → back to the door → the courtesan arrives, unnamed → private grief over the miscarriage.
 10. *(No colonist-POV chapter here — decision A, 2026-09-16. Capital-side scenes without Constantine, like the spymaster report and the Peace Offering, still count as "his side" of the story.)*
 11. **NEW** Forest — **Constantine POV (locked).** Incident Two: botany-walk away team + search-party confusion, guns, Jack's second blade-catch (no in-scene flashback to first catch — that is ch.18, renumbered CO-27), Sasha and Vespera, eyepatch PTSD hesitation, Valkyries / Taillights, Ruth's pulse and defibrillation. → [[01-16 Book I Forest — Sasha]] / [[Book I Forest — Sasha - Notes]] (Cycle 24; Taillights consolidated)
-12. ~~**NEW** Taillights: Ruth's pulse, the defibrillator.~~ **Struck — Cycle 24:** pulse/defib live in ch.16 notes; outline ~~ch.17~~ = Heaven wake / colonists flashback start. *(CO-27: Heaven = ch. 20; colonists' flashback = ch. 18.)*
+12. ~~**NEW** Taillights: Ruth's pulse, the defibrillator.~~ **Struck — Cycle 24:** pulse/defib live in ch.16 notes; outline ~~ch.17~~ = Heaven wake / colonists flashback start. *(CO-27: Heaven = ch. 20; colonists' flashback = ch. 18 [now ch. 19, [[01-19 Why Land]] — CO-35].)*
 13. **NEW** Ascent: AR glasses, [[Daisy]], Mach 3, 3–4 G.
 14. **NEW** Ruth's Heaven.
 15. Rebecca's offer. → [[01-21 Never Flying Again]]
@@ -251,7 +251,7 @@ The thesis-bearing body. Locked rule: interleave, never stack classrooms. PROPOS
 **A. How the colonists enter the book — DECIDED (2026-09-16): Constantine only until the forest; arrival told in flashback.**
 
 Consequences (PROPOSED unless noted):
-- The failed first contacts ([[TODO]] §2.2) only need to be developed to the depth the flashbacks use. They still have to explain why the VTOL is hidden and why the team is on foot.
+- ~~The failed first contacts ([[TODO]] §2.2) only need to be developed to the depth the flashbacks use. They still have to explain why the VTOL is hidden and why the team is on foot.~~ *(superseded — CO-35 (Lincoln's ruling 2026-09-27))* (locked — 2026-09-27; CO-35): there was only the one failed first contact — the slave caravan, met on foot ([[Why Land - Notes#The caravan — the disastrous first contact|Why Land - Notes § The caravan]]). The VTOL was hidden as a precaution from the start ([[Why Land - Notes#Why the VTOL stays hidden — a precaution from the start|Why Land - Notes § Why the VTOL stays hidden]]).
 - **Jack's first blade-catch** must land in reading order before or at the second. Proposal: flash back to it *inside* the forest catch, from Jack's POV. The assassin leader's Kyouka memory fires on the same image, so one moment carries two flashbacks, one per side.
 - ~~The locked Sasha VR-arena flashback ([[01-16 Book I Forest — Sasha]]) is the arrival-news carrier. It goes in or right after the forest.~~ **Struck — Cycle 24:** Marcus/Sasha VR gladiator beat belongs in ch.18 ([[01-18 Arrival at Astrassil]]; renumbered CO-27), not ch.16.
 - The ascent and Daisy (slot 13) become the reader's first sustained look at colonial tech, through Constantine's eyes.
@@ -756,7 +756,7 @@ Lincoln confirmed "the other suppositions." Recorded as confirmed:
 2. ~~POV plan~~ Decided: rotating viewpoints, Constantine central. **Next: per-scene POV assignment** for Movement One.
 3. **Movement One chapter breakdown.** Everything from the tutor to Heaven is blocked but has no scene files; assign POVs and chapter breaks.
 4. **Flashback content:**
-   - The failed first contacts (the iron-cross disaster, why the VTOL is hidden).
+   - ~~The failed first contacts (the iron-cross disaster, why the VTOL is hidden).~~ *(superseded — CO-35 (Lincoln's ruling 2026-09-27))* The one failed first contact — the slave caravan ([[Why Land - Notes#The caravan — the disastrous first contact|Why Land - Notes § The caravan]]); the VTOL hidden as a precaution from the start ([[Why Land - Notes#Why the VTOL stays hidden — a precaution from the start|Why Land - Notes § Why the VTOL stays hidden]]).
    - The staging of Jack's first blade-catch.
    - The arrival-news VR scene.
 5. **Remaining unlocked beats:**

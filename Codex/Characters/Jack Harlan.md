@@ -25,7 +25,7 @@ startingPoint: Harsh protector doctrine — believes the best way to keep people
 goal: Keep the people he is charged to protect and train alive.
 expectedChange: Warming to Constantine; romance with Kurenai; the lie under the fury and the admission that restores the magic; word given, word broken at the hatch.
 created: 2026-09-12
-modified: 2026-09-26
+modified: 2026-09-27
 tags:
   - sailors-of-the-stars/Book/Endgame
   - sailors-of-the-stars/Book/I
@@ -70,7 +70,7 @@ Jack Harlan is the primary security officer and field trauma medic for the away 
 - [[Constantine Aurelian]] eagerly absorbs everything Jack is willing to teach
 
 ## Key Incidents
-- **Blade-catch, beat one — first contacts:** before guns are drawn, he catches a drawn sword in the cybernetic hand as de-escalation. The sight of a metal arm that moves as flesh lets the team talk into an escape and a second chance elsewhere.
+- **Blade-catch, beat one — ~~first contacts~~ the caravan (the one disastrous first contact):** ~~before guns are drawn, he catches a drawn sword in the cybernetic hand as de-escalation.~~ *(superseded — CO-35 (Lincoln's ruling 2026-09-27))* (locked — 2026-09-27; CO-35): at the slave caravan the merchant saw Jack's tattoo (his Jerusalem cross) and yelled "cross-worshippers"; the guards attacked, trying to kill the men and capture [[Sasha Veld|Sasha]] and [[Helen Reed|Helen]]. **The sword catch came first:** Jack stops them by catching a sword in the cybernetic hand. They see the metal arm and understand these strangers are strange unknowns of a truly dangerous form. Then [[Marcus Hale|Marcus]], having drawn his revolver, shoots the head slave merchant's hat off his head with the golden revolver — arguably more of a shock to them than the metal arm. See [[Why Land - Notes#The caravan — the disastrous first contact|Why Land - Notes § The caravan]]. ~~The sight of a metal arm that moves as flesh lets the team talk into an escape and a second chance elsewhere.~~ *(superseded — CO-35 (Lincoln's ruling 2026-09-27))* (locked — 2026-09-27; CO-35): the merchant sees what he thinks is a mage with invisible lightning magic, does not want the smoke, and calls off the guards; they let the away team leave in peace. There was only the one first-contact failure; afterwards the team switched to passive observation. See [[Why Land - Notes#The caravan — the disastrous first contact|Why Land - Notes § The caravan]] and [[Why Land - Notes#After the caravan — listening, not contacting|Why Land - Notes § After the caravan]].
 - **Blade-catch, beat two — Book I forest (locked — 2026-09-11):** out of ammunition in the search-party fight that collides with Constantine and Ruth. Same image, opposite register: diplomacy then desperation. Full blocking: [[Book I Contact]]. He and Helen stabilize Ruth in [[Taillights]]; Constantine's hand on her pulse is the missing monitor.
 - **Book II — first [[Kyouka]] contact (locked — 2026-09-08):** Helen is still on the channel after the glasses come off. Jack kicks the silenced door and empties a rifle magazine into Kyouka's back. First grievous injury she has taken in centuries. At this point he has shot a courtesan-druid, not a named kitsune.
 - **The wreck (locked — 2026-09-09):** Well after the Empress arc. He is in [[Taillights]]. He arrives only in time to put tourniquets on [[Tetsuyama Kurenai]]. Afterward he does not want her in battle again. He must accept she is an oni samurai. She must learn to put family before the oath if they are ever to marry.

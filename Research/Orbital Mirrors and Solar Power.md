@@ -40,7 +40,7 @@ CO-33's key (Book I Outline numbers → titles), with the vault chapter matched 
 | CO-33 ch. | Title | Vault chapter (by title) |
 |---|---|---|
 | 17 | Heaven | *[now ch. 20, [[01-20 Heaven]]]* |
-| 21 | Helen Explains the Defibrillator | *[now ch. 19, [[01-19 Why Land]]]* |
+| 21 | Helen Explains the Defibrillator | *~~[now ch. 19, [[01-19 Why Land]]]~~ [now ch. 18, [[01-18 Arrival at Astrassil]] — the explanation moved (CO-35); superseded — Lincoln's ruling 2026-09-27]* |
 | 22 | Marcus's Story | *[now ch. 18, [[01-18 Arrival at Astrassil]]]* |
 | 23 | Rebecca's Offer → On to the Manor | *[now ch. 21, [[01-21 Never Flying Again]]; the manor door is vault ch. 23]* |
 | 26 | Maps as Rent | *[now ch. 25, [[01-25 Maps as Rent]]]* |
@@ -101,7 +101,7 @@ CO-33's key (Book I Outline numbers → titles), with the vault chapter matched 
   - *(derived — CO-33)* Performance: about **1.2 V per cell**, roughly **70% round-trip efficiency**, and low energy density. That doesn't matter for a stationary workshop battery. The materials (iron, salt, acid, water) are cheap and non-toxic.
   - *(derived — CO-33)* Foreshadowing: charging this battery **is iron electrowinning in miniature**. The Book II electric-iron route (CO-32 Part 2; [[SEMTECH#Part 2 — The Book II steel timeline (locked — 2026-09-26; CO-32)|SEMTECH § Part 2]]) is the same reaction scaled up.
 - **Everything is loaded onto [[Brunnhild]]** for the descent.
-- *Where the CNC demonstration and the packing sit is **OPEN** — see Part 5, flag 6.*
+- ~~*Where the CNC demonstration and the packing sit is **OPEN** — see Part 5, flag 6.*~~ *(superseded — Lincoln's ruling 2026-09-27)* Placed in ch. 19 ([[01-19 Why Land]]; [[Why Land - Notes#The CNC demonstration and packing (locked — 2026-09-26; CO-33 rev. 3; placement resolved — CO-34 flag 20)|Why Land - Notes § The CNC demonstration and packing]]); flag 6 resolved.
 
 ## Part 1 — Concentrator photovoltaics (locked — 2026-09-26; CO-33)
 
@@ -195,7 +195,7 @@ Applied to the Book I pages; full beats live in the scene notes. Summary:
 - [[Book II#Industrialization track — SEMTECH and the steel timeline (locked — 2026-09-26; CO-32)|Book II § Industrialization track]] — scaled power, the crossover.
 - [[Medusa Drive#King David and the Death Star of David (locked — 2026-09-17)|Medusa Drive § King David and the Death Star of David]] — see-also only.
 - [[Book I#The mail machine (locked — 2026-09-16)|Book I § The mail machine]] and [[Book I#4a. Industry on the ground (do not stack with 4b/4c)|Book I § 4a]] — the waterwheel dynamo is no longer the first power.
-- [[Book I Outline]] — orbit chapters (vault ch. 17–22; CNC placement OPEN), ch. 25 (gas forge moved), new ch. 25.5 and 36.5.
+- [[Book I Outline]] — orbit chapters (vault ch. 17–22; ~~CNC placement OPEN~~ *(superseded — Lincoln's ruling 2026-09-27)* CNC placement ch. 19, [[01-19 Why Land]]), ch. 25 (gas forge moved), new ch. 25.5 and 36.5.
 - [[Scene Index]] and [[Locked Scene Timeline]] — the new chapters.
 - [[Lucius Aurelian#The mansion concentrator (locked — 2026-09-26; CO-33)|Lucius Aurelian § The mansion concentrator]]; [[Helen Reed#Penicillin program (locked — 2026-09-18)|Helen Reed § Penicillin program]].
 - [[Sasha Veld#Book I teaching (locked — 2026-09-07; gas forge Cycle 17 / 2026-09-22)|Sasha Veld § Book I teaching]]; [[Constantine Aurelian#Orbit — the CNC demonstration (locked — 2026-09-26; CO-33)|Constantine Aurelian § Orbit — the CNC demonstration]]; [[Brunnhild#The first workshop load (locked — 2026-09-26; CO-33)|Brünnhild § The first workshop load]]; [[Astrassil#Workshop preparation in orbit (locked — 2026-09-26; CO-33)|Astrassil § Workshop preparation in orbit]].
@@ -213,12 +213,12 @@ Agent takes **no action** on any of these. Quoted verbatim from CO-33 Part 5 (nu
 3. **Weapon doctrine.** Dazzling (temporary) versus deliberately causing **permanent blindness**. Precedent: the 1995 UN protocol banning lasers designed to permanently blind (Protocol IV to the Convention on Certain Conventional Weapons). Given the colonists' restraint themes (the neutral-fear argument, the mercy battles), which uses do they allow, and against whom?
 4. **Relationship to the Death Star of David.** Are the sunlight mirrors a separate earlier system, a precursor, or later merged with it?
 5. **Name** for the mirror system: OPEN. Do not invent one.
-6. *(Partly resolved in rev. 4: new chapters 26.5 and 36.5. See Part 4.)* Still open:
-   - where the CNC demonstration and the packing sit: ch. 21, ch. 22, or a new orbit chapter before ch. 23;
-   - the points of view for ch. 26 and 39.
+6. *(Partly resolved in rev. 4: new chapters 26.5 and 36.5. See Part 4.)* Still open: [resolved — see brackets]
+   - where the CNC demonstration and the packing sit: ch. 21, ch. 22, or a new orbit chapter before ch. 23; [resolved: ch. 19 — [[01-19 Why Land]]; Lincoln's ruling 2026-09-27]
+   - the points of view for ch. 26 and 39. [resolved: CO-34 Part 10]
 7. *(Resolved in rev. 2: Jīnshū's heat-tolerant polysilicon cells run hot. See Part 1.)*
 
-> *Chapter note on flag 6 (vault numbering, by title):* "ch. 21" (Helen Explains the Defibrillator) is vault ch. 19 ([[01-19 Why Land]]); "ch. 22" (Marcus's Story) is vault ch. 18 ([[01-18 Arrival at Astrassil]]); "before ch. 21" (Rebecca's Offer → On to the Manor) is before vault ch. 21 ([[01-21 Never Flying Again]]). "Ch. 26.5" is vault ch. 26 ([[01-26 The Workshop]]); "36.5" is vault ch. 39 ([[01-39 Electrochemistry]]). Note that in the vault order Marcus's Story (18) and the defibrillator (19) come **before** Heaven (20), whereas CO-33's key lists Heaven first.
+> *Chapter note on flag 6 (vault numbering, by title):* "ch. 21" (Helen Explains the Defibrillator) is vault ch. 19 ([[01-19 Why Land]]) [the explanation is now ch. 18, [[01-18 Arrival at Astrassil]] — CO-35]; "ch. 22" (Marcus's Story) is vault ch. 18 ([[01-18 Arrival at Astrassil]]); "before ch. 21" (Rebecca's Offer → On to the Manor) is before vault ch. 21 ([[01-21 Never Flying Again]]). "Ch. 26.5" is vault ch. 26 ([[01-26 The Workshop]]); "36.5" is vault ch. 39 ([[01-39 Electrochemistry]]). Note that in the vault order Marcus's Story (18) and the defibrillator (19) come **before** Heaven (20), whereas CO-33's key lists Heaven first. [Flag 6 resolved: the CNC demonstration is placed in ch. 19, [[01-19 Why Land]] (Lincoln's ruling 2026-09-27); the defibrillator explanation is now ch. 18, [[01-18 Arrival at Astrassil]] (CO-35).]
 
 ---
 

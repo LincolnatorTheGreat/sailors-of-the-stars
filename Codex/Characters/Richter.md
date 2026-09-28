@@ -174,7 +174,7 @@ Full text: [[Air Arm#13.5 Richter's Kobayashi Maru (locked — 2026-09-26; CO-34
 
 ## Notes
 
-The iron crosses are *not* a coincidence and *not* mere decoration — they are Christian symbolism. That is why first contact involving the VTOL went badly, and why doctrine is to keep the red bird out of sight of settlements.
+The iron crosses are *not* a coincidence and *not* mere decoration — they are Christian symbolism. ~~That is why first contact involving the VTOL went badly, and why doctrine is to keep the red bird out of sight of settlements.~~ *(superseded — CO-35 (Lincoln's ruling 2026-09-27))* (locked — 2026-09-27; CO-35): the VTOL was never seen. The one disastrous first contact was the slave caravan, met on foot, triggered by [[Jack Harlan|Jack]]'s cross tattoo. Keeping the red bird out of sight of settlements was a precaution from the first — a flying machine from the skies gives a very different impression than strangers on foot — and its iron-cross livery is one more reason to keep it hidden. See [[Why Land - Notes#Why the VTOL stays hidden — a precaution from the start|Why Land - Notes § Why the VTOL stays hidden]].
 
 ## Related
 

@@ -96,15 +96,15 @@ Moved to [[Why Land - Notes]] with the telling (2026-09-27).
 
 ### Flags — check, not reconciled here
 
-- **Ch. 19's "comes out of surgery" — resolved (locked — 2026-09-27):** Helen comes out of **post-op later**; see [[Why Land - Notes#Helen out of post-op — the coat comes off (locked — 2026-09-27)|Helen's Defibrillator - Notes § Helen out of post-op]].
+- **Ch. 19's "comes out of surgery" — resolved (locked — 2026-09-27):** Helen comes out of **post-op later**; see [[Why Land - Notes#Helen out of post-op — the coat comes off (locked — 2026-09-27)|Why Land - Notes § Helen out of post-op]].
 
-- ~~CNC timing vs this chapter.~~ **Resolved (2026-09-27):** placed in this chapter while Ruth is still unconscious; "while Ruth is in Heaven" reworded to "while Ruth is still unconscious after surgery" on [[Book I Outline]], [[Astrassil]], [[Sasha Veld]], [[Constantine Aurelian]] and [[Orbital Mirrors and Solar Power]].
+- ~~CNC timing vs this chapter.~~ **Resolved (2026-09-27):** ~~placed in this chapter~~ *(superseded — Lincoln's ruling 2026-09-27)* placed in ch. 19 ([[01-19 Why Land]]; [[Why Land - Notes#The CNC demonstration and packing (locked — 2026-09-26; CO-33 rev. 3; placement resolved — CO-34 flag 20)|Why Land - Notes § The CNC demonstration and packing]]), while Ruth is still unconscious; "while Ruth is in Heaven" reworded to "while Ruth is still unconscious after surgery" on [[Book I Outline]], [[Astrassil]], [[Sasha Veld]], [[Constantine Aurelian]] and [[Orbital Mirrors and Solar Power]].
 - ~~Brandt "off-page".~~ **Resolved (2026-09-27):** Brandt is on the page here — see [[Admiral Elias Brandt]] § Book placement amendment. Original flag: [[Admiral Elias Brandt]] § Book placement: "Book I: Command off-page / orbit." This chapter has him talking with Constantine on the page. Possibly "orbit" covers it; not reconciled.
 - ~~Which contact was the disaster?~~ **Answered (locked — 2026-09-27): the caravan.** Knock-on items, not yet reconciled:
   - *Trigger — answered (locked — 2026-09-27):* the cross **is** the trigger — Jack's tattoo, "cross-worshippers!" This matches "an openly displayed crucifix" ([[Key Early Plot Beats]] #1; [[Book I]] §1) and the Structure Draft's proposal. Still stale on those pages: "**elsewhere**" (it is the caravan) and "iron-cross **livery**" (the VTOL was never seen). Not edited.
   - ~~One disaster or several?~~ *Answered (locked — 2026-09-27):* **only the one**; then passive listening. Still stale: [[Book I]] §3 "after earlier **disasters**" (plural). Not edited.
   - ~~Why the VTOL stays hidden.~~ *Answered (locked — 2026-09-27):* a precaution from the start — a flying machine from the sky makes a very different impression than strangers on foot. Amendment lines added to [[Book I]] §1 and [[Richter]].
-  - ~~Jack's "before guns are drawn".~~ *Answered (2026-09-27):* the catch came first; consistent with [[Jack Harlan]].
+  - ~~Jack's "before guns are drawn".~~ *Answered (2026-09-27):* the catch came first; ~~consistent with [[Jack Harlan]]~~ *(superseded — CO-35 (Lincoln's ruling 2026-09-27))*: CO-35's "before guns are drawn" is struck; [[Jack Harlan]] now carries CO-35's caravan wording — the sword catch came first, then Marcus drew and shot the merchant's hat off. See [[Why Land - Notes#The caravan — the disastrous first contact|Why Land - Notes § The caravan]].
   - The ch. 15 spy report mentions the metal arm but **not the gunshot** — "arguably more of a shock than the metal arm." Does the spy's report need the hat and the "invisible lightning", or did it not reach him?
 
 ### Open — for blocking

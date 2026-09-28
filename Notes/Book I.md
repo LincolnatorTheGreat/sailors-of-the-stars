@@ -24,7 +24,7 @@ Book I body: nearly the full first book is the sanctuary period with [[Lucius Au
 ## 1. Arrival & First Contacts
 
 - Pioneer ship arrives in-system.
-- Initial survey and first contacts with local polities go poorly.
+- ~~Initial survey and first contacts with local polities go poorly.~~ *(superseded — CO-35 (Lincoln's ruling 2026-09-27))* (locked — 2026-09-27; CO-35): there was only the one first-contact failure — the slave caravan; afterwards passive observation. See [[Why Land - Notes#After the caravan — listening, not contacting|Why Land - Notes § After the caravan]].
 - ~~One early contact is disastrous in part because of an openly displayed crucifix / the iron-cross livery on the VTOL (intentionally symbolic of the Christian cross).~~ *Corrected 2026-09-27 (locked):* the one disastrous contact is **the slave caravan**, triggered by the openly displayed cross of [[Jack Harlan|Jack]]'s tattoo. The VTOL was never seen; its iron-cross livery stays symbolic of the Christian cross and is one more reason to keep it hidden.
 - After the bad first contact, the [[Away Team]] keeps the cherry-red Iron-Cross VTOL hidden in the wilderness and approaches settlements on foot or by truck.
 - *Amended 2026-09-27 (locked):* the one failed first contact is **the slave caravan** (triggered by Jack's cross tattoo — "cross-worshippers!"). **There was only one.** Afterwards the team switches to **passive observation — parabolic microphones aimed at taverns from nearby forests, at night, with night vision.** Helen's botanical sampling (day- and night-blooming flowers) is why they are in the wilderness when they meet Constantine. Full: [[Why Land - Notes]].

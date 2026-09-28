@@ -66,7 +66,7 @@
 
 ### Chapter extended — the fertility offer moves here (locked — 2026-09-27)
 
-*Locked — 2026-09-27.* **Ch. 20 is Ruth's perspective, and it now includes the fertility beat** (moved from ch. 21, which becomes the descent — [[01-21 Never Flying Again]]). *Supersedes* the CO-27 spine's "**ends with the realisation they are not dead**": the not-dead record-scratch is now the turn *into* the chapter's second half, not its end. Chapter end: not yet stated.
+*Locked — 2026-09-27.* **Ch. 20 is Ruth's perspective, and it now includes the fertility beat** (moved from ch. 21, which becomes the descent — [[01-21 Never Flying Again]]). *Supersedes* the CO-27 spine's "**ends with the realisation they are not dead**": the not-dead record-scratch is now the turn *into* the chapter's second half, not its end. ~~Chapter end: not yet stated.~~ *(superseded — Lincoln's ruling 2026-09-27; see the locked chapter end — [[#Chapter end (locked — 2026-09-27)|§ Chapter end]].)*
 
 ### Rebecca walks in — Ruth asks (locked — 2026-09-27)
 

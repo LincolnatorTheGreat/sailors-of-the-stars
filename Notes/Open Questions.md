@@ -2,7 +2,7 @@
 type: note
 title: Open Questions
 created: 2026-09-12
-modified: 2026-09-26
+modified: 2026-09-27
 tags:
   - sailors-of-the-stars/Book/Endgame
   - sailors-of-the-stars/Book/I
@@ -20,7 +20,7 @@ Full working checklist: see [[TODO]]. This page tracks the plot-facing gaps that
 ## Critical (Book I blocking)
 
 - What Constantine wants — **RESOLVED (2026-09-11):** to be worthy. Childhood unworthiness-wound. Impostor syndrome survives restoration. Endgame square is the test. Sheets: [[Constantine Aurelian]], [[Book I Contact]], [[Narcissah]].
-- Exact sequence and locations of the failed first contacts before meeting Constantine.
+- ~~Exact sequence and locations of the failed first contacts before meeting Constantine.~~ **Closed (locked — 2026-09-27; CO-35, Lincoln's ruling):** only the one failed first contact — the slave caravan, met on foot; afterwards passive listening. See [[Why Land - Notes#The caravan — the disastrous first contact|Why Land - Notes § The caravan]] and [[Why Land - Notes#After the caravan — listening, not contacting|Why Land - Notes § After the caravan]].
 - Specific land package(s) the colonists ultimately negotiate for.
 - Timeline of industrial milestones vs. political milestones.
 - Size, hierarchy, and reach of the [[The Imperial Nursemaids]]. *(Formal name moved to Resolved — CO-27.)*

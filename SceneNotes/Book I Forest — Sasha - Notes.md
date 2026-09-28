@@ -20,7 +20,7 @@
 
 #### Jack's sword-catch, second beat (locked — 2026-09-16)
 
-Out of ammunition, [[Jack Harlan]]'s cybernetic hand catches a blade. This is the **second** instance of the motif. The first was the failed first-contact de-escalation before guns. The reader already heard this described as confused second-hand intelligence in ch. 15 (the caravan report: cross tattoo, metal arm catching a sword — [[Interlude — The Chess Humiliation - Notes]]). They will see the first instance clearly in ~~ch. 18~~ ch. 19 *(moved 2026-09-27)* (colonists' POV flashback — [[01-19 Why Land]] / [[Why Land - Notes]]). The ordering — confused report first, clear view second — is deliberate and locked. **Do not reorder.**
+Out of ammunition, [[Jack Harlan]]'s cybernetic hand catches a blade. This is the **second** instance of the motif. ~~The first was the failed first-contact de-escalation before guns.~~ *(superseded — CO-35 (Lincoln's ruling 2026-09-27))* The first was the sword catch at the caravan (the one disastrous first contact), which came before [[Marcus Hale|Marcus]]'s revolver shot — [[Why Land - Notes#The caravan — the disastrous first contact|Why Land - Notes § The caravan]]. The reader already heard this described as confused second-hand intelligence in ch. 15 (the caravan report: cross tattoo, metal arm catching a sword — [[Interlude — The Chess Humiliation - Notes]]). They will see the first instance clearly in ~~ch. 18~~ ch. 19 *(moved 2026-09-27)* (colonists' POV flashback — [[01-19 Why Land]] / [[Why Land - Notes]]). The ordering — confused report first, clear view second — is deliberate and locked. **Do not reorder.**
 
 #### The assassin leader's PTSD trigger (locked — 2026-09-13)
 
@@ -55,7 +55,7 @@ The beat of Marcus jumping into Sasha's VR to find her fighting gladiators belon
 
 #### Handoff
 
-~~Ch. 17 — Ruth wakes in Heaven; colonists' POV flashback begins.~~ *superseded — CO-27 (2026-09-24):* Ch. 17 — the ascent ([[01-17 The Ascent — First Orbit]]). Ch. 18 — Marcus and [[Admiral Elias Brandt|Brandt]] talk with Constantine; colonists' flashback with the clear view of the first blade-catch and related arrival material ([[01-18 Arrival at Astrassil]]), while Ruth is in surgery. Ch. 19 — Helen's defibrillator ([[01-19 Why Land]]). **Heaven is ch. 20** — Ruth wakes; reunion; ends with the realization they are not dead. See [[01-20 Heaven]] / [[Heaven - Notes]].
+~~Ch. 17 — Ruth wakes in Heaven; colonists' POV flashback begins.~~ *superseded — CO-27 (2026-09-24):* Ch. 17 — the ascent ([[01-17 The Ascent — First Orbit]]). ~~Ch. 18 — Marcus and [[Admiral Elias Brandt|Brandt]] talk with Constantine; colonists' flashback with the clear view of the first blade-catch and related arrival material ([[01-18 Arrival at Astrassil]]), while Ruth is in surgery. Ch. 19 — Helen's defibrillator ([[01-19 Why Land]]).~~ *(superseded — CO-35 (Lincoln's ruling 2026-09-27))* Ch. 18 — the arrival at *[[Astrassil]]*, Ruth's surgery and Sasha's defibrillator explanation ([[01-18 Arrival at Astrassil]]; [[Arrival at Astrassil - Notes#Sasha explains the defibrillator — controlled lightning (moved from ch. 19)|Arrival at Astrassil - Notes § Sasha explains the defibrillator]]); ends on Brandt's land-grant request. Ch. 19 — the why; the colonists' flashback with the clear view of the first blade-catch ([[01-19 Why Land]]). **Heaven is ch. 20** — Ruth wakes; reunion; ends with the realization they are not dead. See [[01-20 Heaven]] / [[Heaven - Notes]].
 
 #### Consolidation (Cycle 24 — 2026-09-23)
 

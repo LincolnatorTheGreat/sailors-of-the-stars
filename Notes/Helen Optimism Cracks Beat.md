@@ -2,7 +2,7 @@
 type: note
 title: Helen Optimism Cracks Beat
 created: 2026-09-12
-modified: 2026-09-26
+modified: 2026-09-27
 tags:
   - sailors-of-the-stars/Canon/Locked
   - sailors-of-the-stars/Canon/Open
@@ -32,14 +32,14 @@ An early scene in which Helen witnesses local brutality she intellectually under
 
 ## Open questions (must decide before locking)
 - **Incident type:** crucifixion (maximum local symbolism, ties to the Christian persecution theme), slave market (ties to the abolition arc), exposure (ties to Ruth's history and the imperial daughters), or something else?
-- **Timing:** before the Constantine rescue (during the failed first contacts) or during the manor phase?
+- **Timing:** before the Constantine rescue (during ~~the failed first contacts~~ *(superseded — CO-35 (Lincoln's ruling 2026-09-27))* the one failed first contact (the caravan)) or during the manor phase?
 - **Witnesses:** who else is present, and does anyone (Marcus, Jack) defuse or complicate her reaction?
 - **Aftermath:** does the scene change how she dresses / behaves (the "goddess" optics), or her stance in front of the prince?
 
 ## Related
 - [[Helen Reed]] — the character
 - [[Marcus Hale]] — the contrast
-- [[Plot Outline]] — early sequence (failed first contacts; road ambush; manor phase)
+- [[Plot Outline]] — early sequence (~~failed first contacts~~ *(superseded — CO-35 (Lincoln's ruling 2026-09-27))* the one failed first contact (the caravan); road ambush; manor phase)
 - [[World Bible]] §2.3 (colonial biology/medicine/society; Helen's under-preparation)
 - Archive: `Chat with Simone Collins (2026-08-23 session).md` (origin of the flag)
 - TODO §10 (tracking)

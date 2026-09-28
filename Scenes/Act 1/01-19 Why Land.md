@@ -19,6 +19,6 @@ sourceNote: "[[Book I Outline]]"
 > [!NOTE] Beat notes — from [[Book I Outline]] (locked structure — 2026-09-16), chapter 19 (renumbered — CO-27)
 > Locked canon, not prose. Draft the scene below the rule.
 
-Helen explains the defibrillator; Constantine connects it to the lightning spell privately. Must come before the bolt; orbit is the natural place.
+~~Helen explains the defibrillator; Constantine connects it to the lightning spell privately. Must come before the bolt; orbit is the natural place.~~ *(superseded — CO-35 (Lincoln's ruling 2026-09-27))* The defibrillator explanation moved to ch. 18 — Sasha, in the operating theatre ([[01-18 Arrival at Astrassil]]; [[Arrival at Astrassil - Notes#Sasha explains the defibrillator — controlled lightning (moved from ch. 19)|Arrival at Astrassil - Notes § Sasha explains the defibrillator]]). This chapter is **Why Land?**: [[Why Land - Notes]].
 
 ## Draft

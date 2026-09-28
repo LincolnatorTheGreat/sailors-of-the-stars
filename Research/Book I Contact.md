@@ -112,7 +112,7 @@ A search party canvasses dense forest. They are confused by the [[Away Team]] on
 
 [[Jack Harlan]] and the team kill the immediately nearby assassins with gunfire and call [[Richter]]. Forest too dense to land. Richter drops [[Taillights]] through the canopy to extract to a clearing.
 
-**Jack's sword-catch, second beat:** out of ammunition, cybernetic hand catches a blade. First beat remains initial failed first-contact de-escalation, before guns. Deliberate two-instance motif.
+**Jack's sword-catch, second beat:** out of ammunition, cybernetic hand catches a blade. ~~First beat remains initial failed first-contact de-escalation, before guns.~~ *(superseded — CO-35 (Lincoln's ruling 2026-09-27))* First beat: the sword catch at the caravan (the one disastrous first contact), which came first, before [[Marcus Hale|Marcus]] drew and shot the merchant's hat off (locked — 2026-09-27; CO-35); [[Why Land - Notes#The caravan — the disastrous first contact|Why Land - Notes § The caravan]]. Deliberate two-instance motif.
 
 [[Sasha Veld]] holds the other side with the zweihander. [[Vespera]] highlights arrow trajectories. Sasha has VR-trained the swat with subscriber archers. Not precognition. Expert human on machine-assisted information. Martian anti-atrophy dose was calibrated for ordinary activity; her obsessive training outran it; she was too poor to get it checked until streaming paid for a real doctor. Corrected before the mission.
 
@@ -136,7 +136,7 @@ Source: [[Book I — Structure Draft]] §20.
 
 **Interludes** break it up:
 - **The assassin leader tracking him.**
-- **The chess scene.** The [[Naevius]] is **trolled at chess by [[Felix Aurelian]]**, leaves angrily, and receives, through his spy network, **the report of the first bad first contact**:
+- **The chess scene.** The [[Naevius]] is **trolled at chess by [[Felix Aurelian]]**, leaves angrily, and receives, through his spy network, **the report of the ~~first~~ bad first contact** *(there was only the one — the slave caravan; superseded — CO-35 (Lincoln's ruling 2026-09-27))*:
   - A slave caravan on the road met by **some Christians**.
   - One man had a **cross tattoo** on one arm, and his other arm was **made of metal and caught a sword**.
   - *(Added — locked 2026-09-27)* One man in the group was **a mage with a golden wand that shot thunder spells of some kind** ([[Marcus Hale|Marcus]]'s Australium revolver).

@@ -16,7 +16,7 @@ characters:
 location: ""
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Courtyard Bolt - Notes.md
 created: 2026-09-12
-modified: 2026-09-26
+modified: 2026-09-27
 sourceNote: "[[Courtyard Bolt]]"
 wordcount: 404
 ---
@@ -52,7 +52,7 @@ Training courtyard. Bolt from his fingers.
 - This refines the earlier lock that he will not demonstrate because he refuses to be careless again: the silence is **fear of failing**, sitting on top of that trauma.
 - **Open:**
   - When does anyone learn he can cast?
-  - Where does the defibrillator-as-lightning explanation reach him? It must come **before** this scene.
+  - Where does the defibrillator-as-lightning explanation reach him? It must come **before** this scene. *Answered (CO-35, 2026-09-27):* ch. 18, [[01-18 Arrival at Astrassil]] — [[Arrival at Astrassil - Notes#Sasha explains the defibrillator — controlled lightning (moved from ch. 19)|Arrival at Astrassil - Notes § Sasha explains the defibrillator]].
   - Is Constantine physically present at the cast? Lincoln locked only that Lucius takes Marcus to the yard; do not assert either way.
 
 **[[Marcus Hale]] is the only live witness.** Glasses footage goes to the crew immediately. They do not share the room.

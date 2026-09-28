@@ -243,13 +243,13 @@ Moved to scene → [[01-01 The Tutor's Proof]]
 
 - Aboard *[[Astrassil]]*, ~~while Ruth is in Heaven~~ while Ruth is still unconscious after surgery *(reworded 2026-09-27)*, [[Sasha Veld]] **machines the concentrator's cooling block on a modern CNC machine**, **demonstrating the CNC machine to Constantine** as she works (locked — 2026-09-26; CO-33 rev. 3).
 - *(derived — CO-33)* Foreshadowing: this is Constantine's first sight of modern machine tools. The locked metrology rule later rests on how *scarce* colonial machine time is.
-- *(CO-34 flag 20, open flag; no action taken:* "the CNC demonstration and packing go in old ch. 22 Marcus's Story (new ch. 21), per Lincoln's acceptance of Claude's placements" — old ch. 22 is vault ch. 18, [[01-18 Arrival at Astrassil]].*)*
+- ~~*(CO-34 flag 20, open flag; no action taken:* "the CNC demonstration and packing go in old ch. 22 Marcus's Story (new ch. 21), per Lincoln's acceptance of Claude's placements" — old ch. 22 is vault ch. 18, [[01-18 Arrival at Astrassil]].*)*~~ *(superseded — Lincoln's ruling 2026-09-27)* **CO-34 flag 20 resolved:** the CNC demonstration and packing are placed in ch. 19 ([[01-19 Why Land]]; [[Why Land - Notes#The CNC demonstration and packing (locked — 2026-09-26; CO-33 rev. 3; placement resolved — CO-34 flag 20)|Why Land - Notes § The CNC demonstration and packing]]).
 - ~~**Placement OPEN** (CO-33 Part 5, flag 6): CO-33's "ch. 21", "ch. 22", or a new orbit chapter before "ch. 23" — vault ch. 19 ([[01-19 Why Land]]), ch. 18 ([[01-18 Arrival at Astrassil]]), or before ch. 21 ([[01-21 Never Flying Again]]). See [[Orbital Mirrors and Solar Power#Preparation in orbit (locked — 2026-09-26; CO-33 rev. 3)|Orbital Mirrors and Solar Power § Preparation in orbit]].~~ **Resolved 2026-09-26/27:** placed in ch. 19 ([[01-19 Why Land]]; moved from ch. 18 on 2026-09-27) — after the land-grant talk, when Sasha learns Lucius's manor has a smith. See [[Why Land - Notes#Sasha and the historical smith — packing (the CNC demonstration placed)|Why Land - Notes § Sasha and the historical smith]].
 
 ## Book I — telegraph lesson (locked — 2026-09-16)
 
 - **Telegraph lesson (locked — 2026-09-16):** he immediately compares Morse/telegraph signalling to Polybius squares ([[Book I Outline]] ch. 38).
-- *(CO-33)* The next chapter, **ch. 39 "Electrochemistry"** ([[01-39 Electrochemistry]]), is SEMTECH's own chapter; its POV is **OPEN** (CO-33 Part 5, flag 6). Constantine's POV would match ch. 38 and ch. 45 (a note, not a ruling).
+- *(CO-33)* The next chapter, **ch. 39 "Electrochemistry"** ([[01-39 Electrochemistry]]), is SEMTECH's own chapter; its POV ~~is **OPEN** (CO-33 Part 5, flag 6). Constantine's POV would match ch. 38 and ch. 45 (a note, not a ruling).~~ *(superseded — CO-34 Part 10; flag 6 resolved, its last item closed by Lincoln's ruling 2026-09-27)* is Constantine's (CO-34 Part 10).
 
 ## Book I war — mercy battle kit and Jack's lesson (locked — 2026-09-16)
 

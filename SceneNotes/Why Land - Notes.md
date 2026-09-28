@@ -6,7 +6,7 @@
 
 **[[Book I Outline]] ch. 19** (was ch. 21 — renumbered by CO-27). POV: [[Constantine Aurelian]].
 
-**Helen's Defibrillator:** [[Helen Reed|Helen]] comes out of [[Ruth the Maid|Ruth]]'s surgery and explains the defibrillator; Constantine privately connects it to the lightning spell (still before the bolt). ~~Orbit is the natural place.~~ *superseded — CO-27:* after Ruth's surgery, in orbit (aboard *[[Astrassil]]*).
+~~**Helen's Defibrillator:** [[Helen Reed|Helen]] comes out of [[Ruth the Maid|Ruth]]'s surgery and explains the defibrillator; Constantine privately connects it to the lightning spell (still before the bolt).~~ ~~Orbit is the natural place.~~ ~~*superseded — CO-27:* after Ruth's surgery, in orbit (aboard *[[Astrassil]]*).~~ *(superseded — CO-35 (Lincoln's ruling 2026-09-27))* Sasha explains the defibrillator in ch. 18, [[01-18 Arrival at Astrassil]] — [[Arrival at Astrassil - Notes#Sasha explains the defibrillator — controlled lightning (moved from ch. 19)|Arrival at Astrassil - Notes § Sasha explains the defibrillator]]. Ch. 19 is **Why Land?**
 
 - Follows ch. 18 ([[01-18 Arrival at Astrassil]]), during which Ruth is in surgery throughout. Precedes ch. 20, [[01-20 Heaven]].
 
@@ -45,7 +45,7 @@
 - The coat moment comes when **[[Daisy]] tells him that Ruth is starting to come back to consciousness**, and **he rushes to the medbay**.
 - There, **Helen is taking off her coat**, and **he stops and bluescreens**.
 - **This is the end of ch. 19 — before Ruth sees him.** *(Ch. 20, [[01-20 Heaven]], is Ruth's POV: she wakes, the misunderstanding, the reunion.)* **Finally the infernal covering doctor's coat is coming off and no longer hiding her body** — which **makes him start losing track of the conversation again**. *(Callback to ch. 17, where Helen strikes him speechless and Jack has to snap his fingers — [[The Ascent — First Orbit - Notes]].)*
-- ~~Payoff: this is where the defibrillator-as-lightning explanation reaches him~~ *(moved to ch. 18, Sasha, 2026-09-27)* Payoff: the defibrillator-as-lightning explanation reaches him — before [[01-28 The Courtyard Bolt]] (see [[The Courtyard Bolt - Notes]] / [[Constantine Aurelian]] § The Performance payoff chain). Defibrillation shows no visible arc; he did not recognise it as lightning until this explanation.
+- ~~Payoff: this is where the defibrillator-as-lightning explanation reaches him~~ *(moved to ch. 18, Sasha, 2026-09-27 — [[01-18 Arrival at Astrassil]]; [[Arrival at Astrassil - Notes#Sasha explains the defibrillator — controlled lightning (moved from ch. 19)|Arrival at Astrassil - Notes § Sasha explains the defibrillator]])* Payoff: the defibrillator-as-lightning explanation reaches him — before [[01-28 The Courtyard Bolt]] (see [[The Courtyard Bolt - Notes]] / [[Constantine Aurelian]] § The Performance payoff chain). Defibrillation shows no visible arc; he did not recognise it as lightning until this explanation.
 
 ## Moved from ch. 18 — the telling, the answer, the packing (2026-09-27)
 
@@ -137,7 +137,7 @@
 
 ### The CNC demonstration and packing (locked — 2026-09-26; CO-33 rev. 3; placement resolved — CO-34 flag 20)
 
-- **Placement ruled:** Lincoln accepted Claude's placement of this beat in **this chapter** (CO-33's "old ch. 22 Marcus's Story", CO-34 Part 10 table row 21 — vault ch. 18), resolving the CO-33 Part 5 flag 6 "Placement OPEN" note (see [[Book I Outline]] § Orbital preparation — the first workshop) and CO-34 flag 20.
+- **Placement ruled:** Lincoln accepted Claude's placement of this beat in **this chapter** (CO-33's "old ch. 22 Marcus's Story", CO-34 Part 10 table row 21 — ~~vault ch. 18~~ *(superseded — Lincoln's ruling 2026-09-27)* this chapter, ch. 19), resolving the CO-33 Part 5 flag 6 "Placement OPEN" note (see [[Book I Outline]] § Orbital preparation — the first workshop) and CO-34 flag 20.
 - **The beat:** [[Sasha Veld|Sasha]] prepares the first concentrator ~~**while Ruth is in Heaven**~~ **while Ruth is still unconscious after surgery** *(reworded 2026-09-27)* (aboard *[[Astrassil]]*), specifically to set up a local workshop before the away team descends to meet [[Lucius Aurelian]]:
   - the **PV panel** ([[Jīnshū]] heat-tolerant polysilicon);
   - the **cooling block**, machined on a **modern CNC machine** — Sasha **demonstrates the CNC machine to [[Constantine Aurelian]]** as she works it;
@@ -164,14 +164,14 @@
 - What news Marcus brings into the arena (arrival? inhabited world?) is **not stated**.
 
 **The failed first contacts** ([[Book I]] §1; [[Key Early Plot Beats]] #1–2):
-- Initial survey and first contacts "go poorly." **One is disastrous, partly because of an openly displayed crucifix / the iron-cross livery** on the VTOL.
-- Afterwards the team keeps the cherry-red iron-cross VTOL ([[Richter]]) **hidden**, approaching settlements on foot or by truck.
-- **Exact sequence and locations are OPEN** ([[Open Questions]]).
+- ~~Initial survey and first contacts "go poorly." **One is disastrous, partly because of an openly displayed crucifix / the iron-cross livery** on the VTOL.~~ *(superseded — CO-35 (Lincoln's ruling 2026-09-27))* There was only the one first contact, the slave caravan, and it was disastrous — triggered by [[Jack Harlan|Jack]]'s cross tattoo, met on foot. See [[#The caravan — the disastrous first contact|§ The caravan]].
+- Afterwards the team keeps the cherry-red iron-cross VTOL ([[Richter]]) **hidden**, approaching settlements on foot or by truck. *(The cause is superseded — CO-35 (Lincoln's ruling 2026-09-27): the VTOL was hidden as a precaution from the start, not after a bad contact — [[#Why the VTOL stays hidden — a precaution from the start|§ Why the VTOL stays hidden]].)*
+- ~~**Exact sequence and locations are OPEN** ([[Open Questions]]).~~ **Closed (locked — 2026-09-27; CO-35, Lincoln's ruling):** only the one failed first contact — the slave caravan; afterwards passive listening. See [[#The caravan — the disastrous first contact|§ The caravan]] and [[#After the caravan — listening, not contacting|§ After the caravan]].
 
 **The caravan — Jack's first blade-catch (clear view)**:
 - **First contact on foot:** the away team **landed out of sight** and met the caravan on foot ([[Book I Contact]] § Clarifications, locked 2026-09-16).
 - **They did not realise it was a slave caravan until they made contact** (locked).
-- A caravan guard **drew steel**; [[Jack Harlan|Jack]]'s **cybernetic hand caught the sword** — "before guns are drawn … as **de-escalation**. The sight of a metal arm that moves as flesh lets the team **talk into an escape and a second chance elsewhere**" ([[Jack Harlan]]).
+- A caravan guard **drew steel**; [[Jack Harlan|Jack]]'s **cybernetic hand caught the sword** — ~~"before guns are drawn … as **de-escalation**. The sight of a metal arm that moves as flesh lets the team **talk into an escape and a second chance elsewhere**" ([[Jack Harlan]]).~~ *(superseded — CO-35 (Lincoln's ruling 2026-09-27))* (locked — 2026-09-27; CO-35): the sword catch came first; they see the metal arm; then [[Marcus Hale|Marcus]], having drawn his revolver, shoots the head merchant's hat off; the merchant calls off the guards and they let the away team leave in peace. See [[#The caravan — the disastrous first contact|§ The caravan]].
 - Jack: **Jerusalem cross tattoo** on the organic forearm.
 - As the spy reported it (ch. 15): they made **no speeches**, **did not attempt to free anyone**, and **left peacefully** — "not the slavering, John-Brown-style abolitionists most Christians are" ([[Interlude — The Chess Humiliation - Notes]]).
 - Motif order (do not reorder): heard second-hand ch. 15 → second catch lived ch. 16 → **first catch seen clearly here**.
