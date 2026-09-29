@@ -27,7 +27,6 @@ tags:
 | Kyouka's father (Tetsuyama oni general) | [[Kyouka]] |
 | Kyouka's foster-mother / governess | [[Kyouka]] § Childhood ladder |
 | The hag (only hag on-page) | [[Hags]] |
-| Head nurse | Imperial Nursemaids |
 | Historical Empress (Caesar Aurelian's wife) | [[Caesar Aurelian]] |
 | Previous Christian empress | which empress OPEN |
 | That noble's huntsman | [[Lucius Aurelian]] § First ally |
@@ -128,3 +127,5 @@ Named lasting grafts (Kyouka-limited ~twelve, order of magnitude): [[Kyouka]], [
 Related: [[Name Roster]] · [[TODO]] · [[World Bible]]
 - Gas giant (host of the Titan-analog moon) — Kronos (locked — 2026-09-28; CO-37)
 - Titan-analog moon of Kronos — Hestia (locked — 2026-09-28; CO-37)
+- Head nurse of the Imperial Nursemaids — [[Monica]] (locked — 2026-09-29; CO-38)
+

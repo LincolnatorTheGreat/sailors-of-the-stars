@@ -8,7 +8,7 @@ aliases:
   - Ruth
   - the prince's maid
 created: 2026-09-12
-modified: 2026-09-27
+modified: 2026-09-29
 tags:
   - sailors-of-the-stars/Book/I
   - sailors-of-the-stars/Canon/Locked
@@ -65,7 +65,7 @@ She is the only person who told him he was worth something. ~~That is why she di
 
 ## Book I — the night she meant to take it (locked — 2026-09-16; corrected)
 
-**Society meeting** with Ruth is told from the **head nurse's POV** (unnamed; [[Appendix A]]): she connects the planted book to an earlier report that the Empress went to the library just before Constantine arrived after his lesson.
+**Society meeting** with Ruth is told from the **head nurse's POV** — **[[Monica]]** (named — 2026-09-29; CO-38): she connects the planted book to an earlier report that the Empress went to the library just before Constantine arrived after his lesson.
 
 **That night** Ruth **intends to take the book** and **puts it off until the next day**, while Constantine will be at his lesson with his tutor — quietly, out of his sight. Events then overtake her (the escape). ~~**Open (not confirmed):** the older lock says she *refused* to confiscate…~~ **Resolved 2026-09-16:** late, not refused — she meant to take it the next day and was overtaken.
 

@@ -5,7 +5,7 @@ title: The Imperial Nursemaids
 aliases:
   - Ladies of Our Martyr
 created: 2026-09-12
-modified: 2026-09-27
+modified: 2026-09-29
 tags:
   - sailors-of-the-stars/Book/I
   - sailors-of-the-stars/Book/II
@@ -58,7 +58,7 @@ The official heir of the last great emperor — the man who publicly converted t
 
 ### Scripture (revised 2026-09-08)
 
-**Head nurse (locked — 2026-09-16):** the Society meeting with Ruth is told from the head nurse's POV (unnamed); she connects the planted book to an earlier report that the Empress went to the library just before Constantine arrived after his lesson. See [[Ruth the Maid]].
+**Head nurse (locked — 2026-09-16):** the Society meeting with Ruth is told from the head nurse's POV — **[[Monica]]** (named — 2026-09-29; CO-38); she connects the planted book to an earlier report that the Empress went to the library just before Constantine arrived after his lesson. See [[Ruth the Maid]].
 
 **Primary location (locked — 2026-09-17):** the head nurse's office in the **attached palace orphanage** — the order's primary location.
 

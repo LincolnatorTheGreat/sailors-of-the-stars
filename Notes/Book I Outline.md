@@ -69,7 +69,7 @@ These chains force the order of the middle of the book. Their order is locked; o
 3. Faustina's walk; the book that was not there; **wrist-reach flinch** on the walk (Cycle 25) [Constantine] ✱[[01-03 The Planted Book]] ([[The Planted Book - Notes]])
 4. Tutor two; secondary sources; Ruth's smut tease [Constantine]
 5. Funded debates; one source left; he reads Scripture [Constantine]
-6. The Society meeting; the library report [Head nurse]
+6. The Society meeting; the library report [Head nurse — [[Monica]], named 2026-09-29]
 7. Ruth's morning (title: was "Ruth's Night" — renamed 2026-09-17): retrieval foiled (reader-known / off-page under new POV); he took it to the lesson; corridor emergence; tutor flees; she answers foolishly brave; **wrist habit** on the walk [Constantine] ✱[[01-07 Ruth's Morning]] (**POV Cycle 25 — 2026-09-23:** was [Ruth]; [[Ruth's Morning - Notes]])
 8. "Well, I have." The tutor bolts [Constantine]
 9. **The Palace Escape** — the assassination attempt → the escape; wrist-hold through the city + **practical** dead-drop pull-away (Cycle 25); Imperial Nursemaids explained (Shattering history on the road) [Constantine] ✱[[01-09 The Palace Escape]] (title locked Cycle 20 — 2026-09-22; was "Ruth Refuses the Confiscation"; [[The Palace Escape - Notes]])

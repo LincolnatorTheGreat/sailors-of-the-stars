@@ -2,7 +2,7 @@
 type: note
 title: TODO
 created: 2026-09-12
-modified: 2026-09-24
+modified: 2026-09-29
 tags:
   - sailors-of-the-stars/Arc/Kitsune_First_Contact
   - sailors-of-the-stars/Arc/Lucius_Realization
@@ -92,7 +92,7 @@ Name-hygiene correction 2026-09-20: Mining Base AI **is** [[Mimir]]. Bunny Dayca
 | Kyouka's father (Tetsuyama oni general) | [[Kyouka]] | |
 | Kyouka's foster-mother / governess | [[Kyouka]] § Childhood ladder | |
 | The hag (only hag on-page) | [[Hags]] | |
-| Head nurse | Imperial Nursemaids | |
+| ~~Head nurse~~ | **Monica** (locked — 2026-09-29; CO-38) | [[Monica]] |
 | Historical Empress (Caesar Aurelian's wife) | [[Caesar Aurelian]] | |
 | Previous Christian empress | which empress OPEN | |
 | Tamamo's successor daughter (working name "Suzu") | [[Suzu — Tamamo's successor daughter]] | Personal name OPEN |

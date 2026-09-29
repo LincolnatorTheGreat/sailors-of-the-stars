@@ -92,6 +92,7 @@ Open personal names are **not** listed here. See [[Appendix A]] and [[TODO]].
 | Lucius's scholarly noble friend / first ally; Laelius's father (House Terentius) | Varro Terentius (locked — 2026-09-24; CO-27) | [[Varro Terentius]] |
 | Gas giant in the Terra system (~4 AU) | Kronos (locked — 2026-09-28; CO-37) | [[Kronos]] · [[Hestia]] |
 | Titan-analog moon of Kronos (nitrogen, hydrocarbon oceans) | Hestia (locked — 2026-09-28; CO-37) | [[Hestia]] |
+| Head nurse of the Imperial Nursemaids (Ladies of Our Martyr) | Monica (locked — 2026-09-29; CO-38) | [[Monica]] |
 
 ## Aircraft naming conventions (locked — 2026-09-26; CO-30)
 

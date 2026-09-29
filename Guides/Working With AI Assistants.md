@@ -2,7 +2,7 @@
 type: note
 title: Working With AI Assistants
 created: 2026-09-12
-modified: 2026-09-12
+modified: 2026-09-29
 tags:
   - sailors-of-the-stars/Canon/Locked
   - sailors-of-the-stars/Flow/Guide
@@ -82,6 +82,7 @@ tags:
   backslash first. This is not specific to headings or aliases; it applies to
   every piped link placed inside a table, full stop. Caught once already in
   [[Scene Index]] and [[Appendix A]] after this exact mistake.
+- **New scenes: two files in `SceneNotes/`** — `<Title> - Notes.md` (blocking; intended position in the first note of the body) and `<Title> - scene.md` (the stub scene page, **every custom field filled**: `pov`, `characters`, `location`, `synopsis`, `notesFile`, `sourceNote`; create missing character or location sheets rather than leave a field empty). **Never** create files in `Scenes/` or set `sequence` / `act` / `chapter`; Lincoln converts and places the scene in Obsidian. **When a CO touches an existing scene, fill that scene's empty fields too.** See [[Adding a Scene#Protocol for assistants and change orders (locked — 2026-09-29; revised — CO-38)|Adding a Scene § Protocol]].
 
 ## Asking for a consistency audit
 

@@ -2,7 +2,7 @@
 type: note
 title: Adding a Scene
 created: 2026-09-12
-modified: 2026-09-12
+modified: 2026-09-29
 tags:
   - sailors-of-the-stars/Flow/Guide
 ---
@@ -12,6 +12,38 @@ tags:
 A scene is **something that happens on the page**. Standing truth about a person
 is a codex entry, not a scene. Backstory that will never be dramatised stays on
 the codex entry too — see the "not extracted" list in the migration report.
+
+## Protocol for assistants and change orders (locked — 2026-09-29; revised — CO-38)
+
+*Locked — 2026-09-29 (Lincoln).* A new scene is delivered as **two files, both in `SceneNotes/`**. **Never create files in `Scenes/`, and never set `sequence`, `act` or `chapter`** — Lincoln converts and places the scene himself in Obsidian; **conversion moves the stub into `Scenes/Act N/` and adds the placement frontmatter.**
+
+### 1. The notes file — `SceneNotes/<Title> - Notes.md`
+
+Blocking and beats. **The first note of the body states the intended scene position** (e.g. "Book I, Act 1 — after [[01-38 Circuits, Telegraph, Heliograph]], before [[01-39 Electrochemistry]]"), **not the filename**.
+
+### 2. The stub scene file — `SceneNotes/<Title> - scene.md`
+
+The scene page-to-be, with **every custom field filled**:
+
+| Field | Rule |
+|---|---|
+| `type` | `scene` |
+| `title` | The working title (no position, no number). |
+| `status` | `idea` |
+| `pov` | Wikilink to the POV character's sheet. **If the POV character has no sheet, create one** (a named character: `Codex/Characters/<Name>.md`; a deliberately unnamed one: a descriptive sheet, e.g. `The House Smith.md` — never invent a name). |
+| `characters` | List of wikilinks to **every character on the page**. Create missing sheets as above. |
+| `location` | Wikilink to a `Codex/Locations/` page. **If none fits, create a location stub** (`type: location`, `name`). |
+| `synopsis` | One line. |
+| `notesFile` | `StoryLine/Sailors of the Stars/SceneNotes/<Title> - Notes.md` |
+| `sourceNote` | The page the beats came from (usually `"[[Book I Outline]]"` or the CO's canon page). |
+| `created` / `modified` | Today. |
+| `tags` | Optional; nested under `sailors-of-the-stars/`. |
+
+Body: the scene-notes callout linking the notes file; a POV callout; the beat-notes callout (short); a one-line summary; `---`; `## Draft`.
+
+### 3. Existing scenes
+
+**Whenever a change order touches a scene's blocking, it also fills that scene page's empty custom fields** (`pov`, `characters`, `location`, `synopsis`) by the same rules — creating missing character or location sheets as needed.
 
 ## The fastest way
 

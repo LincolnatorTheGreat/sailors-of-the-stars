@@ -2,7 +2,7 @@
 type: note
 title: Storyline Field Reference
 created: 2026-09-12
-modified: 2026-09-12
+modified: 2026-09-29
 tags:
   - sailors-of-the-stars/Flow/Guide
 ---
@@ -21,11 +21,12 @@ Frontmatter Storyline actually reads. Anything else is inert and safe to add.
 | `act` | Book number. Changing it **moves the file** into `Scenes/Act N/`. |
 | `chapter` | Free integer. |
 | `status` | `idea` / `draft` / `revised` / `final`. Colours the board. |
-| `pov` | Wikilink to a character. Empty on all migrated scenes. |
+| `pov` | Wikilink to a character. **Required** on new scenes (CO-38 protocol); being backfilled on migrated scenes. |
 | `synopsis` | One line. Shows on corkboard cards. |
 | `characters` | List of wikilinks. Builds the character→scene index. |
 | `location` | Wikilink to a `Codex/Locations` page. Drives timeline swimlanes. |
 | `notesFile` | Vault-relative path into `SceneNotes/`. |
+| `scene_blocking` | Custom textarea field ("scene blocking", `System/field-templates.json`). Blocking lives in the notes file; leave empty unless Lincoln says otherwise. |
 | `wordcount` | Maintained by the plugin; do not hand-edit. |
 
 Non-standard fields used here: `sourceNote` records which sheet a migrated beat

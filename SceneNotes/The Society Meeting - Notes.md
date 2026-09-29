@@ -8,7 +8,7 @@
 
 ### Scene blocking (approved — 2026-09-17)
 
-**POV:** the head nurse of the Imperial Nursemaids (bulk) → [[Ruth the Maid]] (closing coda) · **Setting:** the head nurse's office in the attached palace orphanage — **the order's primary location** · **Timeframe:** after 01-05 (Constantine has read the book), before 01-07.
+**POV:** the head nurse of the Imperial Nursemaids, **[[Monica]]** (named — 2026-09-29; CO-38) (bulk) → [[Ruth the Maid]] (closing coda) · **Setting:** the head nurse's office in the attached palace orphanage — **the order's primary location** · **Timeframe:** after 01-05 (Constantine has read the book), before 01-07.
 
 **Spine:** a quiet meeting that lands like a kick. The Society — the order that has spent generations keeping this bloodline alive specifically by never handing an unready heir a Bible in a kill-box — learns the heir has been handed Scripture anyway, and that the Empress is the **most likely** person to have put it in his hands. Suspicion, not certainty: the head nurse's analytic discipline keeps the distinction explicit. Ruth takes the retrieval job; the fuse is already burning.
 
