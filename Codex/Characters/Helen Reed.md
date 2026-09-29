@@ -31,7 +31,7 @@ startingPoint: Optimistic Techno-Puritan convert who understands evil in the abs
 goal: Help people be healthy and grow good food; practice medicine and nutrition.
 expectedChange: Optimism cracks as atrocity becomes concrete; growth into competence with horror without losing the caring core. Freeze breaks at the wreck because someone else was on the altar — other-directed courage, not self-rescue.
 created: 2026-09-12
-modified: 2026-09-27
+modified: 2026-09-29
 tags:
   - sailors-of-the-stars/Book/I
   - sailors-of-the-stars/Book/II
@@ -157,6 +157,7 @@ Helen brought [[Sam Reed]] to the ball **specifically to stop the court campaign
 - **[[Inari Haruka]]**: The person on the altar when the freeze finally breaks.
 - **[[Richter]]**: Fires so she and Haruka live.
 - Primary medical support for the [[Away Team]] and assisted locals (notably the life-saving surgery on [[Ruth the Maid]], Constantine’s wet nurse, ~~a member of the Christian [[The Imperial Nursemaids]]~~ *(superseded — CO-27, 2026-09-24)* an Imperial Nursemaid ([[The Imperial Nursemaids]]) and secretly one of the Christian [[The Imperial Nursemaids#Ladies of Our Martyr|Ladies of Our Martyr]]).
+- **[[Restituta]] (locked — 2026-09-28; CO-37):** asks to be Helen's **apprentice or assistant** when Helen begins doctoring (ch. 27); taught to read, and more, by [[Montague Hargreaves|Monty]] through the screens on Helen's medical equipment.
 
 ## Local AR Agent
 **[[Montague Hargreaves]]** – White python wearing a pith helmet and pince-nez. Victorian British naturalist / explorer personality.

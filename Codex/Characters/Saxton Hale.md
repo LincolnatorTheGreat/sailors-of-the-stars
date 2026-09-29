@@ -13,7 +13,7 @@ personality: Steve Irwin in personality and ambition. Boisterous gentleman adven
 quirks: Has no idea what to do with female attention (running gag shared with Marcus). The only non-agent who understands [[Bommie]]'s roars.
 strengths: Astartes-level biomods (safe bear-wrestling strength); beats Sasha barehanded; better than her at throwing knives and axes; extremely good with a blowgun; veterinarian and animal husbandry; ornithologist; quantum physicist; experienced foiling seaman.
 created: 2026-09-16
-modified: 2026-09-27
+modified: 2026-09-29
 tags:
   - sailors-of-the-stars/Book/Endgame
   - sailors-of-the-stars/Book/II
@@ -113,6 +113,7 @@ image: StoryLine/Sailors of the Stars/Images/Saxton Hale.jpg
   - [[Marcus Hale]] loves teaching **young adults and adults** sophisticated topics.
   - Saxton loves teaching **children** to be **responsible gardeners of the world around them**.
 - **Crew role:** the **veterinarian and animal-husbandry** counterpart to [[Helen Reed]]'s botany and farming. In Book I, Helen's crop rotation and local doctoring ([[Book I Outline]] ch. 27) are the **plant** side of the same uplift; Saxton's animal husbandry is the livestock side (locked — 2026-09-16).
+- **Wildlife documentaries (locked — 2026-09-28; CO-37):** he **loves teaching lessons about nature**, and in the [[Book II]] classroom films uses **footage of his own adventures, taken from his glasses, as wildlife-documentary footage that he narrates on screen**. [[Colonial Side#Classroom films (locked — 2026-09-28)|Colonial Side § Classroom films]].
 
 ## The brothers (locked — 2026-09-16)
 

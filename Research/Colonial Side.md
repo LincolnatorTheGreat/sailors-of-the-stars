@@ -3,7 +3,7 @@ type: research
 title: Colonial Side
 researchType: worldbuilding
 created: 2026-09-12
-modified: 2026-09-27
+modified: 2026-09-29
 tags:
   - sailors-of-the-stars/Canon/Locked
   - sailors-of-the-stars/Location/Astrassil
@@ -79,7 +79,46 @@ Local AR agents (when bandwidth is limited or for personal use):
 - **Tether sourcing (locked — 2026-09-20):** tether cables come from **repurposed Medusa-drive structural cabling** (the same materials-loop pattern as the Death Star of David — see [[Medusa Drive]]).
 - **Sync constraint (locked — 2026-09-20):** precise synchronization is required to **intercept payloads**, limiting **launch windows and cadence**.
 - **A second skyhook operates at [[Aphrodite]]** (locked — 2026-09-17), reboosted by a different mechanism than Terra's — see [[Aphrodite]] § Skyhook / orbital logistics.
+- **No launch loop on Terra (locked — 2026-09-28):** if they could build a Lofstrom loop on Terra, they would — but it must sit near the equator, off a friendly shore, and [[Occidens]] and [[Oriens]] are the only viably equatorial shores. By the time they control enough of the continent to make it geopolitically possible, they are in a total war with an enemy that projects storms and earthquakes at intercontinental range. **The loop goes to [[Hestia]] instead.**
 
+
+## Terminals, tablet mainframes and agents (locked — 2026-09-28)
+
+*Locked — 2026-09-28.*
+- **The terminals first arrive in [[Book II]]**, and **actually predate [[Mimir]]**: **a small tablet with modern electronics has more than enough compute and memory to act as the first mainframe**.
+- **A modern phone can run a terminal-based minimal spreadsheet** — vaguely equivalent to **VisiCalc** — **for a massive number of users**, and to the locals these are **future tech**.
+- **They have a lightweight agent program** that lets **lesser, vaguely modern-day LLMs interact with the locals as agent assistants on the terminals**.
+- **The local agents are faceless tools** (locked — 2026-09-28): **similar in capability to — but more efficient than — today's frontier AI models**; **not fully sapient**, with **no persistent memory other than what they write down**, much like modern LLMs. **This is more efficient for mass deployment.** (Contrast the sapient personal agents like [[Daisy]] — [[AI Backup]].)
+- **Education (locked — 2026-09-28):** this is part of the **education system that grows** — they **start making tablet terminals with microcontrollers, screens and keyboards, to give every child a personal AI tutor with small LLMs**.
+
+### Classroom films (locked — 2026-09-28)
+
+*Locked — 2026-09-28.*
+- **Among the earlier teaching methods in [[Book II]]: a pedal-powered film projector with an electric light and an audio track**, for classroom lessons.
+- **Some of these films are of [[Constantine Aurelian|Constantine]] teaching math and geometry**, and of **the away team and other guest lecturers**.
+- **The agents of the main characters become household names because of this: every person who attends school has them as their teacher.**
+- **[[Saxton Hale|Saxton]] also loves teaching lessons about nature**, and uses **footage of his own adventures, taken from his glasses, as wildlife-documentary footage that he narrates on screen**.
+- **They have modern video editing, and futuristic AI video editing and generation, so these are fantastically well-produced lectures and educational films.**
+
+### How the tutors roll out — in steps (locked — 2026-09-28)
+
+*Locked — 2026-09-28.*
+0. **It begins in [[Book I]], in the village around [[Lucius Aurelian|Lucius]]'s manor, in the barn school** — see [[Galla#The barn school (locked — 2026-09-28)|Galla § The barn school]] and its chapters ([[The Barn School - Notes|The Barn School]]; [[The Orrery Lesson - Notes|The Orrery Lesson]]).
+0b. **In [[Book II]], classroom films** — see [[#Classroom films (locked — 2026-09-28)|§ Classroom films]] below.
+1. **The relay terminals can be made locally**, and there is **functionally unlimited remote compute capacity** (*Astrassil*).
+2. **At first, terminals are rare things you get access to for computer time**: the locals **live through the initial era of punch cards and batch processing** —
+3. — **until they get more terminals, and more capable terminals, to give personal time at a keyboard.**
+4. **The terminal computer cores are just a networking layer:** **each relay or nuvistor core can serve more than one teletype terminal.**
+5. **But a magical typewriter as a learning tutor is not very useful as a teaching aid for young children: they don't know how to type or read yet.**
+6. **As more and more personal computing capacity spreads, that floor drops further and further** —
+7. — **until there are tablets that can teach toddlers to read**, with **animated picture books that read themselves aloud**, that **recognise voice commands**, and that **can even help the toddler learn proper diction by critiquing their pronunciation**.
+- *(derived — not locked)* The historical rhyme: 1950s batch processing → 1960s time-sharing on teletypes → 1970s terminals → 1980s personal computers → tablets — compressed into a generation, with the ladder's rungs set by what local hands can build (relays, nuvistors, Jīnshū's vacuum chips), not by the compute, which was always overhead in orbit.
+- **It is wildly anachronistic in character — an AI agent running on the equivalent of an LGP-30** — but **the technological hurdle is mostly networking: limited text over telegraph, and later phone lines.**
+- **They have a data center in orbit for compute** — **the orbital data center *is* [[Astrassil]]**: she has **abundant processing power beyond what is needed just to run herself**, and so does [[Mimir]]. **Each ASI core is a data center unto itself.** (locked — 2026-09-28)
+- When Mimir lands (Book II), he becomes the ground **mainframe** for relay — later nuvistor — terminals over the telegraph ([[Mimir#The mainframe (locked — 2026-09-28)|Mimir § The mainframe]]).
+- **Nuvistors (locked — 2026-09-28)** start arriving in **Book II**, after **[[Jīnshū]] diverts a production line to supply the surface with nuvistors designed to work in terrestrial atmospheres** — see [[Jīnshū#Sealed nuvistors for Terra (locked — 2026-09-28)|Jīnshū § Sealed nuvistors for Terra]].
+- *(derived — not locked)* The LGP-30 (1956) was a desk-sized drum-memory computer with a Flexowriter typewriter as its terminal — the right mental image for a relay- or nuvistor-built terminal typing to a hidden modern machine. Telegraph-line text runs at tens of words a minute: the agent's replies arrive like a telegram, a line at a time.
+- **The chips behind the tutors (locked — 2026-09-28):** from mid-[[Book III]] (limited) and [[Book IV]]–[[Book V]] (mass), [[Jīnshū]]'s **cold-cathode vacuum microelectronics** — 6502/Z80-class on small dies, near-8086 on large ones; micro-valve DRAM; alumina ReRAM storage — see [[Jīnshū#Cold-cathode vacuum microelectronics (locked — 2026-09-28)|Jīnshū § Cold-cathode vacuum microelectronics]].
 
 ## Nitrates (locked — 2026-09-16)
 

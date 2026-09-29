@@ -2,7 +2,7 @@
 type: location
 name: Oriens
 created: 2026-09-22
-modified: 2026-09-22
+modified: 2026-09-29
 tags:
   - sailors-of-the-stars/Canon/Locked
   - sailors-of-the-stars/Location/Oriens
@@ -39,6 +39,8 @@ tags:
 
 - Oriens court / merchant-prince names: OPEN — do not invent.
 - Whether Thalestris ever holds Oriens allegiance as a flag: not locked as current Oriens; leave OPEN.
+
+**Equatorial shore (locked — 2026-09-28):** [[Occidens]] and [[Oriens]] are **the only viably equatorial shores** of the human continent — the only places a Terran Lofstrom loop could go, which is why none is built ([[Hestia]]).
 
 ## Related
 

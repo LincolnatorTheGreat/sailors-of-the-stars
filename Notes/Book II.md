@@ -2,7 +2,7 @@
 type: note
 title: Book II
 created: 2026-09-12
-modified: 2026-09-26
+modified: 2026-09-29
 tags:
   - sailors-of-the-stars/Arc/Kyouka_Helen_Faustina
   - sailors-of-the-stars/Book/II
@@ -45,6 +45,7 @@ Locked gate (2026-09-08): Peaceful official first contact happens **after** the 
 **Book I already closed:** the [[Naevius]] is overthrown; [[Felix Aurelian]] has abdicated to [[Constantine Aurelian]]; [[Faustina Aurelian]] has had the private mask-off. Book II *opens* with witchery on the page and Faustina clawing the court back. The girl-rescue, Helen recording, and kitsune ambassador sequence stay here.
 
 ---
+- **Classroom films (locked — 2026-09-28; CO-37):** a **pedal-powered film projector** with an electric light and an audio track; films of **Constantine teaching math and geometry**, the away team and other guest lecturers; the main characters' **agents become household names** (every schoolgoer has them as teachers); **Saxton**'s narrated wildlife documentaries from his glasses' footage; modern and AI video editing and generation make them superbly produced. [[Colonial Side#Classroom films (locked — 2026-09-28)|Colonial Side § Classroom films]].
 
 ## Kitsune Ambassador Sequence
 
@@ -93,7 +94,8 @@ Abdication is **not** in this list. It already happened at the end of Book I.
   - Technical assistance and selective knowledge transfer.
   - Christian Mountain Kingdom cooperation; ~~possible VTOL ambush by wyvern riders; loss triggers pulse-detonation aircraft sharing~~ **REPLACED (locked — 2026-09-18): wyverns only ever target the zeppelins, never Richter/the VTOL.** The wyvern-order contest is on the thunder run itself (see [[Colonial Side]] § Book I — the march on the capital, and [[Richter]] § Thunder-run medevac escort).
   - Communication-mirror reveal (locked): mirrors have no range limit. A mirror planted in the home system gives true FTL interstellar communication. [[Inari Tamamo]] holds the bargaining card.
-  - [[Lucius Aurelian]]'s conclusions about Christianity and slavery become politically relevant.
+  - [[Lucius Aurelian]]'s conclusions about Christianity and slavery become politically relevant. **The choice behind it (locked — 2026-09-28):** [[Yume-tan]] and [[Utsutsu|Utsu-chan]] arrive near the start of Book II (in time for the acclamation flyby) from setting up a research station at [[Kronos]] and [[Hestia]], with news of Hestia's hydrocarbon oceans and confirmation of its nitrogen atmosphere. Mimir could go to Hestia or to Terra; he goes to Terra — home over speed ([[Hestia]]). **What he does on the ground (locked — 2026-09-28):** landed beside the capital's lake in [[Aurelia]]'s wedge for cooling water, he is **Aurelia's first GW-scale powerplant**, jump-starting the grid (all further growth built locally), and the **mainframe** for relay (later nuvistor) terminals over the telegraph lines ([[Mimir]]).
+  - **Terminals before Mimir (locked — 2026-09-28):** the first terminals arrive in Book II and predate Mimir — a modern tablet is the first mainframe; a phone can run a VisiCalc-like terminal spreadsheet for a huge number of users; lesser modern LLM agents assist locals over the terminals; limited text over telegraph (later phone) lines; compute from *Astrassil* herself (each ASI core is a data center). **Nuvistors** also start arriving in Book II, from Jīnshū's diverted, fully sealed production line. See [[Colonial Side#Terminals, tablet mainframes and agents (locked — 2026-09-28)|Colonial Side § Terminals, tablet mainframes and agents]].
 
 ---
 

@@ -4,7 +4,7 @@ title: Book V
 aliases:
   - Book 5
 created: 2026-09-24
-modified: 2026-09-26
+modified: 2026-09-29
 tags:
   - sailors-of-the-stars/Book/V
   - sailors-of-the-stars/Canon/Locked
@@ -74,6 +74,8 @@ Full specifications: [[Air Arm]]. Book labels are CO-30's own.
 - *(derived — CO-30)* Curt Lemon's Book V strategic campaign uses **human-crewed** Victors under an AI admiral.
 - **[[Air Arm#3.2 The fighter line|Destrier]]** (Book V): **heavy, long-range strike and escort** aircraft for the lizardman war.
 - **The lizardman resistance campaign.** Air power **drops bomb casings filled with supplies and gear**, and uses **skyhooks to extract slaves where possible**. *(derived — CO-30)* This continues the Book II zeppelin extractions; it is the air-power counterpart to the Book VI bathysphere relay, which can only reach the capital. (Relay go-live stays open — CO-28 Part 6 item 11, above.) See [[Lizardmen#The bombers and the resistance campaign (locked — 2026-09-26; CO-30)|Lizardmen § The bombers and the resistance campaign]].
+
+- **Vacuum microelectronics in mass quantity continues (locked — 2026-09-28; CO-37)** — see [[Jīnshū#Cold-cathode vacuum microelectronics (locked — 2026-09-28)|Jīnshū § Cold-cathode vacuum microelectronics]].
 
 ## Main Colony Ships & Boost Laser — the arrival
 

@@ -4,7 +4,7 @@ title: Book III
 aliases:
   - Book 3
 created: 2026-09-24
-modified: 2026-09-26
+modified: 2026-09-29
 tags:
   - sailors-of-the-stars/Book/III
   - sailors-of-the-stars/Canon/Locked
@@ -91,6 +91,7 @@ Book label only (CO-28 Part 4.6; how each one falls is not invented): the Book I
 - **[[Narcissah]]** is a **mysterious observer** in Book III (first seen by the reader at the end of [[Book II]] as the undead crow). See [[Narcissah#First appearances (locked — 2026-09-24; CO-28)|Narcissah § First appearances]].
 - **[[Fulvia]]** is introduced in [[Book II]] but is more of a Book III antagonist.
 - **[[Inari Tamamo|Tamamo]]'s fertility arc starts late in Book III.**
+- **Vacuum microelectronics, limited (locked — 2026-09-28; CO-37):** [[Jīnshū]]'s cold-cathode chips (6502/Z80-class) start arriving in limited quantity **mid-Book III**. [[Jīnshū#Cold-cathode vacuum microelectronics (locked — 2026-09-28)|Jīnshū § Cold-cathode vacuum microelectronics]].
 
 ## The air arm in Book III (locked — 2026-09-26; CO-30)
 

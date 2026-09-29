@@ -3,7 +3,7 @@ type: research
 title: AI Backup
 researchType: worldbuilding
 created: 2026-09-12
-modified: 2026-09-12
+modified: 2026-09-29
 tags:
   - sailors-of-the-stars/Canon/Locked
   - sailors-of-the-stars/Location/Astrassil
@@ -18,6 +18,8 @@ Mutual backup whenever they dock: [[Aelindoriel]], [[Yume-tan]], [[Jīnshū]], [
 Gold copy of pioneer processes lives on *Astrassil*. When Yume-tan docks, the newest *Astrassil* copy goes to her, in case *Astrassil* is destroyed.
 
 [[Mother Edith]] / *Lucerna Davidis* is the fifth. She joins the ring when her hull docks.
+
+**Each ASI core is a data center unto itself (locked — 2026-09-28).** *Astrassil* and [[Mimir]] both have abundant processing power beyond what running themselves needs; *Astrassil* is the colony's orbital data center ([[Colonial Side#Terminals, tablet mainframes and agents (locked — 2026-09-28)|Colonial Side § Terminals]]).
 
 ## Vehicle cores
 

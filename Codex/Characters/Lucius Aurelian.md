@@ -20,7 +20,7 @@ formativeMemories: Young Constantine (age 11–12) impressed him at a birthday p
 startingPoint: Stoic scholar-lord on extra-capital estates after the court blocked his attempt to interrupt the figurehead system.
 expectedChange: "Book I: reconstructs what industrial civilization is and why his world sat in the bucket. Endgame: learns the paperclip-maximizer threat; tells Constantine he has completed the philosophical argument from Two Catches Only and that the student has finally surpassed the teacher."
 created: 2026-09-12
-modified: 2026-09-27
+modified: 2026-09-29
 tags:
   - sailors-of-the-stars/Arc/Felix
   - sailors-of-the-stars/Arc/Lucius_Realization
@@ -94,6 +94,14 @@ Courtiers also blocked the tutorship with “accidental” scheduling conflicts 
 Constantine kept **fond childhood memories of a wise and fatherly uncle**. That remembered bond is why Constantine flees *to him*, and why the reunion is emotionally real rather than merely political.
 
 See [[Constantine Aurelian#The Performance — lightning berating (locked — 2026-09-16)|Constantine § The Performance]].
+
+## Lucius as a lord — before and after (locked — 2026-09-28)
+
+*Locked — 2026-09-28.*
+- **Lucius was always seen as a good lord.** He **didn't have so much ego that he was unable to converse with peasants**; he **was a soldier, and had a soldier's experience of marching through mud and toiling away to set up a proper Roman camp at night**.
+- **He runs the lands well**, and **does not engage in petty border disputes if at all possible**; **his status as a respected war mage, scholar, general and member of the imperial family prevents all but the most brazen, grasping nobles from trying in the first place.** *(Consistent with § Border war and the spymaster: the Occidens war was one Naevius sent him to, not one he picked.)*
+- **But the contrast of before and after the sky-people came is night and day:** **before, he was an attentive, wise and generous lord**; **after, he became generous beyond measure, actively trying to better their lives individually in incredible ways**, along with the sky-people and Constantine.
+- He sometimes guest-lectures at the village barn school ([[Galla#The barn school (locked — 2026-09-28)|Galla § The barn school]]).
 
 ## Border war and the spymaster (locked — 2026-09-16)
 
@@ -222,6 +230,7 @@ Full text: [[Orbital Mirrors and Solar Power#Part 0 — The first power, Sasha's
 - **[[Gregorius]]**: Articles, practices, the library index.
 - **[[Aelindoriel]]**: First visit; the manufactured minor god.
 - **[[Away Team]]**: Grateful host; first nominally friendly noble contact after ~~disastrous first contacts elsewhere.~~ *(superseded — CO-35 (Lincoln's ruling 2026-09-27))* the one disastrous first contact (the slave caravan) and passive listening afterwards (locked — 2026-09-27; CO-35); see [[Why Land - Notes#The caravan — the disastrous first contact|Why Land - Notes § The caravan]]. The **local noble**, [[Varro Terentius|Varro]] (name locked — 2026-09-24; CO-27), who brings pierced forest armor becomes the first *political* ally outside him (locked — 2026-09-16).
+- **[[Galla]] and the barn school (locked — 2026-09-28; CO-37):** Lucius himself sometimes comes to the village barn school as a **guest lecturer**. [[Galla#The barn school (locked — 2026-09-28)|Galla § The barn school]].
 
 ## Notes
 His political usefulness is that he already believes the two chains on the empire are (1) the unjust war on Christianity and (2) slavery — *before* the colonists arrive to make those conclusions world-historically obvious. The court that frustrated him is the same court that will later try to seduce Constantine away from [[Sasha Veld]] and keep him a figurehead.

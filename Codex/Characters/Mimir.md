@@ -7,7 +7,7 @@ aliases:
   - the dwarf
   - Mining AI
 created: 2026-09-12
-modified: 2026-09-25
+modified: 2026-09-29
 tags:
   - sailors-of-the-stars/AI/Mining
 ---
@@ -45,3 +45,19 @@ Rough, charming, archetypal dwarven miner — reimagined as a living mine. He co
 
 ## Notes
 Personal name locked: Mimir. The living-mine visual is the locked form (earlier “sooty dwarf” description was superseded by the golem/minecart design).
+
+**Why Terra, not Hestia (locked — 2026-09-28):** when [[Yume-tan]] and [[Utsutsu|Utsu-chan]] return from the Kronos research station at the start of [[Book II]], Mimir could go to [[Hestia]] (technically optimal — volatiles shipping faster) or be dropped on [[Terra]]. **He is dropped on Terra**, to further the political purpose of making it a long-term home. That choice later saves the colony from the lizardmen. See [[Hestia#The Mimir choice — home over speed (locked — 2026-09-28)|Hestia § The Mimir choice]].
+
+
+## Aurelia's first gigawatt (locked — 2026-09-28)
+
+*Locked — 2026-09-28.*
+- Mimir has **a fission fragment reactor fully optimised as a power generator, with breeding capacity for U-233** — similar in core design to Dori's, not a rocket ([[Fission Fragment Reactors#Jīnshū and Mimir — generator-optimised breeders (locked — 2026-09-28)|Fission Fragment Reactors § Jīnshū and Mimir]]).
+- **He becomes [[Aurelia]]'s first GW-scale powerplant.** **They land him next to the inland lake in Aurelia's wedge — the capital's lake** (locked — 2026-09-28), so he has **abundant water for cooling**.
+- **He jump-starts the electrical grid** — but **any growth beyond him must be built locally**.
+- **He doesn't have access to the easy vacuum [[Jīnshū]] does for PV manufacturing**, though he obviously has **some advanced vacuum chambers and semiconductor manufacturing capacity**.
+
+## The mainframe (locked — 2026-09-28)
+
+*Locked — 2026-09-28.* **Mimir makes the relay computers massively more useful:** **he can act as the mainframe**, and **the local relay — and later nuvistor — computers can act as terminals for a multi-user environment over telegraph lines**. (Relay computers: [[01-45 The Relay Computer]]; telegraph: [[01-38 Circuits, Telegraph, Heliograph]]; nuvistors: [[Air Arm]].) **But the terminals predate him** — see [[Colonial Side#Terminals, tablet mainframes and agents (locked — 2026-09-28)|Colonial Side § Terminals, tablet mainframes and agents]].
+

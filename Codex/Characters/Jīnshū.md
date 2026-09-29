@@ -11,7 +11,7 @@ aliases:
   - Jinshu
   - Chang'e
 created: 2026-09-12
-modified: 2026-09-26
+modified: 2026-09-29
 tags:
   - sailors-of-the-stars/AI/Base
   - sailors-of-the-stars/AI/Industrial
@@ -64,6 +64,29 @@ Moved to plot → [[Book II#Satcom before ground radio (locked — 2026-09-17)|B
 - **[[Mimir]]**: Constant target of his rough, charming flirtation. He calls her **Chang’e** — “beautiful goddess of the moon” — as a deliberate, affectionate pet name. She protests; the rabbit agents egg him on and refuse to help her shut it down.
 - **[[Aelindoriel]]** / **[[Yume-tan]]**: Primary sources of schedule-disrupting antics.
 - **Colonial industry**: Absolute authority over ~~moon-base~~ [[Selene]]-base *(superseded — CO-29)* and factory operations within her domain. Panopticon-style awareness of factory floors (foils much industrial espionage).
+
+## Her reactor — radiators first (locked — 2026-09-28)
+
+*Locked — 2026-09-28.* Jīnshū has **a fission fragment reactor fully optimised as a power generator, with breeding capacity for U-233** — similar in core design to Dori's, not a rocket. **She built radiators before building solar panels**, as **much of her inbuilt powerplant's capacity was limited by cooling**. See [[Fission Fragment Reactors#Jīnshū and Mimir — generator-optimised breeders (locked — 2026-09-28)|Fission Fragment Reactors § Jīnshū and Mimir]].
+
+## Sealed nuvistors for Terra (locked — 2026-09-28)
+
+*Locked — 2026-09-28.*
+- **She uses lots of vacuum tech on [[Selene]]**, but **the designs she was building initially don't bother with airtight sealing on the bodies**: they are **intended to operate outside, on the moon**, so they are **not expected ever to be in a pressurised environment at all**.
+- **She has to specifically make a fully sealed nuvistor line for terrestrial supply.** She **diverts a production line** to supply the surface with **nuvistors designed to work in terrestrial atmospheres**; they **start arriving in [[Book II]]**.
+- Uses on Terra: terminals ([[Colonial Side#Terminals, tablet mainframes and agents (locked — 2026-09-28)|Colonial Side § Terminals]]; [[Mimir#The mainframe (locked — 2026-09-28)|Mimir § The mainframe]]) and avionics ([[Air Arm]]).
+- *(derived — not locked)* The lovely irony: on the Moon a valve needs no envelope at all — the whole sky is the vacuum. Only Terra's air makes the glass-and-metal body necessary.
+
+## Cold-cathode vacuum microelectronics (locked — 2026-09-28)
+
+*Locked — 2026-09-28.*
+- **Jīnshū starts making cold-cathode vacuum microelectronics, using a process similar to the microbolometer arrays** ([[Dragonfly]] — flood electron beams and shadow stencils).
+- **They need higher voltage than semiconductors, and run hotter**; the **higher voltage means the feature size is much larger, because of the thicker insulators needed between traces**.
+- **That limits the process** to something like **early microprocessors — the 6502 and Z80 — in complexity on a small die**, and **something close to an 8086 on a larger, more complex and deeply layered die**.
+- **But it is an immensely scalable process on the Moon**: **a flood electron beam, some gases, shadow stencils, and electron-beam PVD on alumina dies**.
+- **Availability:** **limited quantity from mid-[[Book III]]**; **mass quantity in [[Book IV]] and [[Book V]]**.
+- **Memory:** **DRAM with micro-valves**; **disk memory is alumina ReRAM**.
+- *(derived — not locked)* Real antecedents: Spindt field-emission microtips (1968) and vacuum-channel transistors are genuine; they tolerate heat and radiation far better than silicon — a nice fit for a Moon-made part. Alumina (Al₂O₃) resistive-switching memory (ReRAM) is also real. A 6502 is ~3,500 transistors, a Z80 ~8,500, an 8086 ~29,000.
 
 ## Notes
 Name locked as **Jīnshū**. The Chang’e pet-name is used only by the Mimir (and gleefully repeated by the rabbit sub-agents). She is the embodiment of ordered industrial civilization — which is exactly why her first appearance to Constantine is thematically important.

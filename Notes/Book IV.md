@@ -4,7 +4,7 @@ title: Book IV
 aliases:
   - Book 4
 created: 2026-09-24
-modified: 2026-09-26
+modified: 2026-09-29
 tags:
   - sailors-of-the-stars/Book/IV
   - sailors-of-the-stars/Canon/Locked
@@ -91,6 +91,7 @@ This is the core political outcome of ~~Books 3–4~~ **Book IV** *(superseded �
 - ~~Gunboat diplomacy with the **aircraft carrier**~~ **carrier air-show visit, reminiscent of Perry** *(superseded — CO-29, as applied to the Kitsune visit)*, with [[Saxton Hale]]; **[[Laelius Terentius|Laelius]] becomes an admiral**; his ~~**Commodore Perry harbour entrance in the [[Kitsune Empire]]**~~ **harbour entrance in the [[Kitsune Empire]], a showy air show only reminiscent of Perry** *(superseded — CO-29)*; his **romance with Tamamo's successor** ([[Suzu — Tamamo's successor daughter|Suzu]]). Carrier timing (commissioned end of Book III vs arrives in Book IV) is CO-28 Part 6 item 7 — open.
 - **[[Thalestris]] and her submarine.** Earlier Thalestris–Saxton cat-and-mouse in Book IV consists of boarding captures ending in rescues, per [[Glyke]]'s lock ("except the submarine").
 - **Ends on a loose thread:** Saxton is kidnapped into Thalestris's submarine by a **teleporting [[Glyke]]**. The existing lock still applies: his tracker can't broadcast through the ocean surface, so no rescue is possible.
+- **Vacuum microelectronics in mass quantity (locked — 2026-09-28; CO-37)** — Books IV and V: tablet terminals, AI tutors for every child. [[Jīnshū#Cold-cathode vacuum microelectronics (locked — 2026-09-28)|Jīnshū § Cold-cathode vacuum microelectronics]] · [[Colonial Side#Terminals, tablet mainframes and agents (locked — 2026-09-28)|Colonial Side § Terminals]].
 
 ## The air arm in Book IV (locked — 2026-09-26; CO-30)
 

@@ -57,3 +57,4 @@ The draft page is superseded **as to incident and timing** by the lock above. It
 ### Pointers
 
 [[Book I Outline]] ch. 44 / 46 / 47 · [[Helen Reed]] · [[Galla]] · [[Restituta]] · [[Naevius]] § The two assassins · [[Helen Optimism Cracks Beat]] (draft) · [[The Killer Unleashed - Notes]] · [[Helen, the Local Doctor - Notes]]
+- **Now on the page the chapter before (locked — 2026-09-29; CO-37):** the new chapter [[The Orrery Lesson - Notes|The Orrery Lesson]] (just before this one) is **Galla's POV** — the orrery lesson, then her walk home from the barn, where the assassin catches her. **This chapter has Helen's reaction to the state of her body afterwards.**

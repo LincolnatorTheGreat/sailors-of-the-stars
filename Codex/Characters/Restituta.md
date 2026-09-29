@@ -6,7 +6,7 @@ aliases:
   - the Educated Slave
   - Educated Slave
 created: 2026-09-24
-modified: 2026-09-26
+modified: 2026-09-29
 tags:
   - sailors-of-the-stars/Arc/Lizardman_Invasion
   - sailors-of-the-stars/Book/IV
@@ -32,6 +32,18 @@ tags:
 - **Book IV side story:** Restituta, a household servant in [[IIreduss|II'red'uss]]'s home, introduces the lizardmen to the reader, along with [[Narcissah]], II'red'uss and [[Marcus Aurelian|Marcus the chair]] as characters. **The reader learns of the invasion planning through Marcus's conversations with her.** Early in [[Book IV]]; **the undead army is not shown in Book IV** except through Restituta's view from inside II'red'uss's household.
 - **The slaver ship:** early in Book IV, [[Narcissah]] brings [[Richter]]'s head back to II'red'uss **on the same ship as the slave traders [[Thalestris]] sold Restituta to** ([[05-34 Undead Richter]]).
 - **Raid:** she and Marcus the chair are extracted in **[[Book VI]]** by Richter's raid ([[Richter#Raid model (locked — 2026-09-24; CO-28)|Richter § Raid model]]). The [[Thalestris]] bathysphere relay can only extract people from the lizardman capital.
+
+## The first pupil — Monty at the console screens (locked — 2026-09-28)
+
+*Locked — 2026-09-28.*
+- **Restituta is one of the first beneficiaries of the AI tutors** ([[Colonial Side#Terminals, tablet mainframes and agents (locked — 2026-09-28)|Colonial Side § Terminals]]).
+- **The medical equipment [[Helen Reed|Helen]] brought down has screens, speakers, cameras and mics**, so **[[Montague Hargreaves|Monty]]** (Helen's AR agent) **often helps Restituta through the available console screens — to learn to read, and to teach her generally.**
+- **Secretly Christian (locked — 2026-09-28):** [[Galla]] **raised her as a Christian, in secret**. That is **part of why she wanted to help Helen**: **she suspected the sky-people were Christian**, as **they seemed universally to run on Christian morality, even if they did not present as such** — and **as a Christian herself she could recognise it**.
+- **By ch. 47** (Galla's death) she has **already become an accomplished healer** (locked — 2026-09-28).
+- **When, and why (locked — 2026-09-28):** **when Helen begins doctoring** (ch. 27, [[01-27 Helen, the Local Doctor]]), **Restituta asks to be her apprentice or assistant.** She **can see how immensely helpful Helen is to the people**, and **believes the best thing she can do in the world is to help everyone — and her single mother, who struggles to earn enough to feed her children — by helping Helen be more effective at feeding and healing everyone.**
+- *(Context: her adoptive mother [[Galla]] is Helen's patient in ch. 27 — [[01-27 Helen, the Local Doctor]]. By the derived age note above she is at least 17–18 in Book I — old enough to be taught at a screen before the children's tablets exist.)*
+- **The earbud radio (locked — 2026-09-28):** at first, as an assistant, she wears **a small two-way radio with an earbud and a mic** that **Monty asked [[Sasha Veld|Sasha]] to make** — **a pair of hands that does what Monty tells her, in walkie-talkie range of Helen's agent processor**.
+- This is the root of the "educated" in the Educated Slave, and of the druid [[Thalestris]] later sells.
 
 ## The druid Thalestris sold (locked — 2026-09-19)
 

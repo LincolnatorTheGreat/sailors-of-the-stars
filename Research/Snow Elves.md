@@ -3,7 +3,7 @@ type: research
 title: Snow Elves
 researchType: worldbuilding
 created: 2026-09-12
-modified: 2026-09-12
+modified: 2026-09-29
 tags:
   - sailors-of-the-stars/Canon/Locked
   - sailors-of-the-stars/Race/Snow_Elf
@@ -36,6 +36,10 @@ Inhabiting protected valleys of the northern mountain range, where glaciers and 
 - Ice lenses for solar heating.
 - Clothing/armor woven from natural fibers, wood pulp, and **pykrete** (ice-reinforced composite).
 - Male elves grow tools via tree-spirit bonds or forge from ice via glacier-spirit bonds.
+
+## Altitude adaptation (locked — 2026-09-28)
+
+*Locked — 2026-09-28.* The snow elves' valleys are cold because of **altitude**, not latitude ([[Geography]]). As a result the snow elves have **Sherpa-like pulmonary and cardiovascular adaptations to altitude**.
 
 ## The princess — Isolde (locked — 2026-09-12; name locked — 2026-09-19)
 

@@ -7,7 +7,7 @@ aliases:
   - Utsu-chan
   - Magical Girl Utsutsu
 created: 2026-09-12
-modified: 2026-09-27
+modified: 2026-09-29
 tags:
   - sailors-of-the-stars/AI/Agent
   - sailors-of-the-stars/AI/Spaceplane
@@ -35,7 +35,7 @@ Do not build her a parallel sitcom. She exists when *Yumebari* is in frame.
 
 - **Engine:** nuclear lightbulb, same type as [[Brunnhild]] — see [[Nuclear Lightbulb Engines]].
 - **Book II — acclamation-day flyby (locked — 2026-09-18):** participates in the flyby airshow with Brünnhild, ejects candy on purple-synthetic-silk parachutes — see [[Brunnhild]] § Book II — the acclamation-day flyby.
-- [[Yume-tan]] · [[Brunnhild]] · [[Aelindoriel]] · [[Keiko Amundsen]] · [[AI Roster]]
+- [[Yume-tan]] · [[Brunnhild]] · [[Aelindoriel]] · [[Keiko Amundsen]] · [[AI Roster]] *(2026-09-28:)* she and [[Yume-tan]] arrive near the start of Book II from the [[Kronos]]/[[Hestia]] research station — which is what puts her in Terra orbit for the flyby.
 
 ## Lunar missions — water propellant (locked — 2026-09-27)
 

@@ -3,7 +3,7 @@ type: research
 title: Core Premise
 researchType: worldbuilding
 created: 2026-09-12
-modified: 2026-09-26
+modified: 2026-09-29
 tags:
   - sailors-of-the-stars/Canon/Locked
   - sailors-of-the-stars/Location/Astrassil
@@ -38,6 +38,9 @@ The mission architecture is central:
 **The fallback (locked — 2026-09-06): the O'Neill cylinder program.** In parallel with the land negotiations, the pioneers begin the long industrial buildup toward a crewed O'Neill-class cylinder — **sized for the main fleet's complement (tens of thousands, effective floor)** — a place to live other than a pod, capable of hosting families, if no land grant is secured in time. The cylinder is the strategic hedge that lets the pioneers negotiate from strength: they strongly prefer a planet with a working biosphere, but they are not compelled to accept ruinous terms.
 
 **Propulsion doctrine (locked — 2026-09-17):** spaceplane nuclear lightbulb engines are detailed in [[Nuclear Lightbulb Engines]]. Auxiliary fission-fragment maneuvering systems for [[Astrassil]] and [[Yume-tan]] are detailed in [[Fission Fragment Reactors]]. The colony's second volatiles source, [[Aphrodite]], is detailed on its own page.
+
+**The third volatiles source (locked — 2026-09-28):** **[[Hestia]]**, a Titan-like moon of the gas giant **[[Kronos]]** (~4 AU) — nitrogen atmosphere, hydrocarbon oceans. Nitrogen is lifted first by hydrogen balloons and a V-shaped airship to orbit, then by skyhooks and later a **Lofstrom loop**, and slowboated to Terra on [[Yume-tan]]'s cargo truss — for the O'Neill cylinder program, aiming at a partly built cylinder, partly pressurised with low-pressure oxygen and some nitrogen, by the time *Lucerna Davidis* arrives. The nitrogen needed for even a Stanford torus is too much for spaceplanes and skyhooks alone; a launch loop on Terra is geopolitically and geographically impossible. [[Mimir]] was dropped on Terra instead of Hestia — home over speed — and that restraint is what later saves them from the lizardmen. See [[Hestia]].
+
 
 **Core Themes**
 - Triumph of civilization and knowledge over ignorance and brutality.

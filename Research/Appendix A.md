@@ -3,7 +3,7 @@ type: research
 title: Appendix A
 researchType: worldbuilding
 created: 2026-09-12
-modified: 2026-09-26
+modified: 2026-09-29
 tags:
   - sailors-of-the-stars/Book/I
   - sailors-of-the-stars/Book/II
@@ -126,3 +126,5 @@ Namelessness here is intentional (see [[Canon Locks and Open Names]]). Do not in
 Named lasting grafts (Kyouka-limited ~twelve, order of magnitude): [[Kyouka]], [[Tullia]], [[Otrera]], [[Thalestris]], [[Fulvia]], [[Vestia]], [[Fabia]], [[Hippodamia]], [[Orithyia]], [[Hortensia]], [[Vipsania]], [[Sulpicia]], [[Hilaria]]. Faustina aspiring, not yet a member. Faustina's mother still unnamed. ~~Fabia sits outside Tullia's "about twelve" with Fulvia / Vestia / Hortensia / Vipsania / Sulpicia / Hilaria — no census reconciliation.~~ *superseded — CO-27 (2026-09-24):* **There are no succubi outside the ~twelve. All of them were made by [[Kyouka]] personally.** "About twelve" is a rough order of magnitude, not a hard number (locked — 2026-09-24; CO-27; reaffirms 2026-09-20).
 
 Related: [[Name Roster]] · [[TODO]] · [[World Bible]]
+- Gas giant (host of the Titan-analog moon) — Kronos (locked — 2026-09-28; CO-37)
+- Titan-analog moon of Kronos — Hestia (locked — 2026-09-28; CO-37)

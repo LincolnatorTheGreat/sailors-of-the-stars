@@ -9,7 +9,7 @@ aliases:
   - Main Ship AI
 image: StoryLine/Sailors of the Stars/Images/aelindoriel.jpg
 created: 2026-09-12
-modified: 2026-09-27
+modified: 2026-09-29
 tags:
   - sailors-of-the-stars/AI/Main_Ship
   - sailors-of-the-stars/Book/I
@@ -61,7 +61,7 @@ When she meets [[Willow]] she will say **twinsies** — blonde, tan, ears. Heigh
 - **Crew / Away Team**: Primary ship interface; projects into AR glasses. **Parametric speakers (locked — 2026-09-27):** for guests without glasses she translates live through parametric speakers, projecting the translation into the listener's hearing space — first used for [[Ruth the Maid|Ruth]] on waking ([[Heaven - Notes]]).
 - **[[Constantine Aurelian]]**: One of the first colonial AIs he sees; her presence (and physics) contribute to desensitizing him to later court seduction attempts. **First meeting (locked — 2026-09-27):** she meets him in the docked airlock on arrival ([[01-18 Arrival at Astrassil]]). Her design is so overtly sexualised it loops around into parody of itself, so he is struck dumb more by the absurdity than the sexuality — he appreciates it, but keeps his senses. See [[Arrival at Astrassil - Notes#Dori in the docked airlock|Arrival at Astrassil - Notes § Dori in the docked airlock]].
 - **[[Lucius Aurelian]]** (locked — 2026-09-10): Third humanoid avatar he meets, after [[Brunnhild]] and [[Richter]]. Different scale of sexual vision; it shocks him. He notes she matches the legendary wandering elf-woman of local lore (blonde, tan, ears) and does not conclude she *is* that elf. It takes him time to understand she *is the ship*. After the arrogance-laugh at man-becomes-God, that realization is the first major blow to “presumptive rather than logical”: they have already manufactured what he would call a literal minor god. His word. She does not perform a miracle to sell it. He does not convert at the dock. Full beat: [[Lucius Aurelian]] / [[Book I Contact]].
-- **[[Jīnshū]]**: The long-suffering straight man to Aelindoriel’s antics.
+- **[[Jīnshū]]**: The long-suffering straight man to Aelindoriel’s antics. The tackle comes when Yume-tan returns from [[Hestia]] — once a year or so (locked — 2026-09-28).
 
 ## Notes
 All AIs render in non-photorealistic styles by design. Aelindoriel’s avatar is an *ecchi anime elf* — deliberately stylized, not a realistic person. Her dress animation is custom-written so every viewer gets the same carefully obscuring leaf-tip coverage.

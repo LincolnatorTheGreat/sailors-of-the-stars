@@ -2,7 +2,7 @@
 type: location
 name: Occidens
 created: 2026-09-22
-modified: 2026-09-22
+modified: 2026-09-29
 tags:
   - sailors-of-the-stars/Canon/Locked
   - sailors-of-the-stars/Location/Occidens
@@ -52,6 +52,8 @@ tags:
 
 - Individual philosopher names of the academies: OPEN — do not invent ([[Successor States]]).
 - House/personal names of Occidens founders beyond locked house pattern: OPEN.
+
+**Equatorial shore (locked — 2026-09-28):** [[Occidens]] and [[Oriens]] are **the only viably equatorial shores** of the human continent — the only places a Terran Lofstrom loop could go, which is why none is built ([[Hestia]]).
 
 ## Related
 

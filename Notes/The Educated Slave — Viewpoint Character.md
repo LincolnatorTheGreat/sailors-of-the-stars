@@ -2,7 +2,7 @@
 type: note
 title: The Educated Slave — Viewpoint Character
 created: 2026-09-12
-modified: 2026-09-26
+modified: 2026-09-29
 tags:
   - sailors-of-the-stars/Arc/Lizardman_Invasion
   - sailors-of-the-stars/Canon/Locked
@@ -83,3 +83,5 @@ She eventually becomes part of [[Marcus Aurelian]]'s resistance network (see [[M
 **Open dramatic question, not resolved, worth preserving:** her order and followers will have spent years building a martyr cult around her before she's recovered alive — whether that veneration curdles into something she has to push back against, or whether it validates the church's earlier doctrinal correction in hindsight, is undecided.
 
 **Still open per the existing draft file:** ~~her name, her age at capture. Do not invent either.~~ *superseded — CO-28: name locked ([[Restituta]]); age derived (older than Constantine; at least 17–18 in Book I).*
+
+**Update (locked — 2026-09-28; CO-37):** the girl is **[[Restituta]]** (named CO-28). She is **one of the first beneficiaries of the AI tutors**: [[Montague Hargreaves|Monty]] teaches her to read, and more, through the console screens on Helen's medical equipment. See [[Restituta#The first pupil — Monty at the console screens (locked — 2026-09-28)|Restituta § The first pupil]].

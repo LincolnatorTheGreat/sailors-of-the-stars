@@ -9,7 +9,7 @@ aliases:
   - Second Ship AI
 image: StoryLine/Sailors of the Stars/Images/yume-tan.jpg
 created: 2026-09-12
-modified: 2026-09-12
+modified: 2026-09-29
 tags:
   - sailors-of-the-stars/AI/Runabout
   - sailors-of-the-stars/Canon/Locked
@@ -74,6 +74,8 @@ Magical-girl cartoon animal mascots. **Nameless.** Not arachne triplets. Not met
 ## Signature Gag with Aelindoriel
 [[Aelindoriel]] often summons a vine hammock before Yume-tan arrives. Yume-tan’s flying-tackle greeting into Aelindoriel’s cleavage dumps the elf and leaves Yume-tan tangled and tied in the writhing vines of the former hammock. Aelindoriel summons vine hammocks routinely even without Yume-tan present, so it is not a deterministic signal. Use when the runabout is actually in-system, not as a standing subplot.
 
+**Cadence (locked — 2026-09-28):** her regular departures and arrivals — **months to a year away from Terra orbit** — are what precipitate the flying tackle into Dori's vine hammock. **She only gets to do the triumphant return once a year or so.** She spends most of her time **in orbit of [[Hestia]], or landed on it**, and only stops by Terra occasionally.
+
 ## Personality
 - Outgoing, enthusiastic, touchy
 - Enthusiastic about teasing with ecchi anime clichés
@@ -94,6 +96,13 @@ Magical-girl cartoon animal mascots. **Nameless.** Not arachne triplets. Not met
 Name form is intentional: “Magical Girl Yume-tan” in full, “Yume-tan” among friends. Outfit is engineered so movement, poses, and environmental props (ribbons, vines, wind) constantly threaten to undress her while remaining “accidentally” decent enough for the gag.
 
 Cast-trim lock 2026-09-09: redundant full pioneer ships bloat the cast even if the architecture is tidy. She does belt and off-world industrial setup. Keep her on that job.
+
+## Hestia and the cargo truss (locked — 2026-09-28)
+
+*Locked — 2026-09-28.*
+- With [[Utsutsu|Utsu-chan]], she **set up a research station around [[Kronos]] and [[Hestia]]** before coming to Terra; they **arrive near the beginning of [[Book II]]** (in time for the acclamation-day flyby), bringing news of Hestia's hydrocarbon oceans and confirmation of its nitrogen atmosphere — the moment of the [[Mimir]] choice.
+- She **docks to a cargo truss** whose **cryogenic gas tanks** are filled with Hestia's nitrogen, for **slowboat transport to Terra**; the same truss **brings back metal and oxide building materials, LOx, and seawater-extracted uranium and thorium from Terra**.
+- Full detail: [[Hestia]].
 
 ## Open
 - Utsutsu visual beyond petite foil

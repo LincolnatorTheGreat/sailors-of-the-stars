@@ -8,7 +8,7 @@ aliases:
   - Monty
 image: StoryLine/Sailors of the Stars/Images/montague_hargreaves.jpg
 created: 2026-09-12
-modified: 2026-09-12
+modified: 2026-09-29
 tags:
   - sailors-of-the-stars/AI/Agent
 ---
@@ -41,6 +41,10 @@ Name and presentation lean fully into the 19th-century naturalist archetype.
 
 - Delighted, eager friend of [[Saxton Hale]] who follows his adventures (delight expressed through his own dry-naturalist register, not against it — pairs Saxton's "boisterous gentleman adventurer" archetype with Monty's).
 - Regular receiver of Saxton's travel logs, transmitted via Saxton's own AR agent [[Saxton Hale#Local AR agent — Bommie|Bommie]] (already locked that "other AR agents can understand him"), **presented as an illusory worn notebook monogrammed with Saxton's name inside a bossed outline of Australia** (echoes his "Australia-shaped chest hair" motif). Monty treats it as though Saxton physically mailed him a new notebook — consistent with the vault rule that all colonial AIs use stylized, non-photorealistic presentation.
+
+## Restituta's tutor (locked — 2026-09-28)
+
+*Locked — 2026-09-28.* At first, Monty **asks [[Sasha Veld|Sasha]] for a small two-way radio with an earbud and mic**, so Restituta can be **a pair of hands doing what he tells her** within walkie-talkie range of Helen's agent processor. Through the **screens, speakers, cameras and mics on [[Helen Reed|Helen]]'s medical equipment**, Monty **often helps [[Restituta]] learn to read, and teaches her generally** — one of the first AI tutors on Terra ([[Restituta#The first pupil — Monty at the console screens (locked — 2026-09-28)|Restituta § The first pupil]]).
 
 ## Visual Reference
 ![[montague_hargreaves.jpg]]

@@ -2,7 +2,7 @@
 type: note
 title: Book I Outline
 created: 2026-09-16
-modified: 2026-09-27
+modified: 2026-09-29
 tags:
   - sailors-of-the-stars/Book/I
   - sailors-of-the-stars/Flow/Outline
@@ -178,6 +178,7 @@ These chains force the order of the middle of the book. Their order is locked; o
 38. **Circuits, the telegraph (Morse) and the heliograph** (heliograph placement locked 2026-09-16); Lucius sees letters crossing a continent [Constantine] (POV locked 2026-09-16; Constantine immediately compares it to **Polybius squares**)
     - **Private spark-gap history demo — stays, and is caged (locked — Cycle 17 / 2026-09-22):** **Supersedes** any review suggestion to *strike* this chapter's demo. **Does not supersede** the 2026-09-17 field-comms ban (no spark-gap / Marconi *radios* as issued sets; spark-gap jams the band; that is why Earth banned them; do not teach the countryside that a spark generator can blind satcom). After the telegraph, the private demo is a **historical, personal, and private, secret** demonstration to **[[Lucius Aurelian]] and [[Constantine Aurelian]]** about the **history of radio**. It is **not told to anyone else**. ~~show Lucius alone~~ *as "Lucius alone" is superseded — both men are in the room.* The point of telling the two of them the history includes **why Earth stopped using broadband spark**. Do **not** let the history lesson become a local spark-gap industry.
     - **Issued sets (unchanged legion pattern):** all other radios that get made or issued are **tube radios or transistor radios**, not spark-gap transmitters. Centurions carry passive rectifier (crystal-set-style) **receivers**; only the legate carries a **transmitter** — and that transmitter is **not** a spark-gap set.
+- **NEW CHAPTER (insert after ch. 38) — The Barn School** (working title; **locked — 2026-09-28/29; CO-37**) [Galla] — [[The Barn School - Notes]]: the village school in the old barn — Sasha's projector with camera and mic, the agents lecturing, Galla as headmistress, Constantine and Lucius as guest lecturers. **An important plot thread and a foundation of Constantine's future rule.** *(Notes only; Lincoln places the scene in Obsidian.)*
 
 39. **Electrochemistry** (working title; Lincoln may retitle — NEW chapter, locked — 2026-09-26; CO-33 rev. 4; SEMTECH's own chapter) ✱[[01-39 Electrochemistry]] ([[Electrochemistry - Notes]]) [Constantine] (POV locked — 2026-09-26; CO-34 Part 10 row 38; ~~POV OPEN — CO-33 Part 5, flag 6~~ — superseded — CO-34)
   - **CO-34 Part 10 (applied — 2026-09-26):** row 38, "Electrochemistry **(new)** — NEW (CO-33; may exist as a decimal scene) — POV: Constantine". The decimal file 01-36.5 became [[01-39 Electrochemistry]] (not duplicated) and its POV is set to Constantine. The Household Spy (new ch. 40, below) follows this chapter.
@@ -233,6 +234,7 @@ CO-34 Part 9 (Lincoln): the replacement killer needs **more interlude chapters**
 - *(derived — CO-34)* Taillights is the ATV-scale away-team truck AI: terse, and a successor to "the Stig". Its off-road agility against mounted men is the set piece. It carries a pintle mount for a machine gun, but the point here is that **driving** wins, not firepower.
 - *(derived — CO-34)* An early attempt. Suggested after ch. 45 The Relay Computer, and after the "killer unleashed" chapter if adopted. *(Accepted rev. 12; Part 10.)*
 
+- **NEW CHAPTER (insert after ch. 46, before ch. 47) — The Orrery Lesson** (working title; **locked — 2026-09-29; CO-37**) [Galla] — [[The Orrery Lesson - Notes]]: the camera orrery lesson (after Kepler and Newton, ch. 45); **Galla heads home from the barn and the assassin catches her on the way.** Ch. 47 follows with Helen's reaction to her body. *(Notes only; Lincoln places the scene in Obsidian.)*
 47. **Phase 2 begins:** villagers found in pieces; **Helen's optimism crack** at the bodies [Constantine, watching Helen break] (POV locked 2026-09-16)
     - *(CO-34)* [[Book I Outline#New chapter 44 — The Killer Unleashed|The Killer Unleashed]] (new chapter; opens Season 3) now precedes the bodies "so the Phase 2 bodies don't arrive cold", and [[Book I Outline#New chapter 46 — The Road Ambush|The Road Ambush]] sits just before this chapter. The poisoning is no longer a Season 3 candidate for Helen's crack: it moved to [[Book I Outline#New chapter 75 — The Poisoning|The Poisoning]] (CO-34 Part 9.3).
     - **Among the victims (locked 2026-09-16):** the **villager/patient who narrated ch. 27** ([[Galla]] — named CO-28), so Helen breaks over her own patient.

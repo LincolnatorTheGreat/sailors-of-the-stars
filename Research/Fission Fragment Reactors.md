@@ -3,7 +3,7 @@ type: research
 title: Fission Fragment Reactors
 researchType: worldbuilding
 created: 2026-09-17
-modified: 2026-09-26
+modified: 2026-09-29
 tags:
   - sailors-of-the-stars/Canon/Locked
 ---
@@ -61,6 +61,20 @@ The concern that fission fuel dust particles could absorb enough energy from the
 The combination of most fragment energy escaping geometrically and the remainder being shed by efficient blackbody radiation makes sublimation a tractable engineering challenge rather than a prohibitive one. This is consistent with real FFRE proposals (Chapline, Forward, and others) which rely on exactly this geometry-plus-radiation combination.
 
 Teaching path: Constantine explains FFRE escalation to Lucius in [[01-73 That Night — the Yields]] / [[That Night — the Yields - Notes]] after the NLB lesson opened at the end of [[01-72 The Terror Ladder]].
+
+## The U-233 economy (locked — 2026-09-28)
+
+*Locked — 2026-09-28.*
+- **To maintain the pace of [[Yume-tan]]'s U-233 burning** from all the heavy [[Hestia]] cargo flights, **Dori has to run her breeder reactor at full blast basically all the time, just to breed new fuel fast enough** (§ Astrassil / Aelindoriel — the breeder).
+- **They start building large particle accelerators at L1, pointing at molten-lead slurry subcritical reactors, powered by Dori's reactor's surplus electrical power.** This **lets them use the surplus power to make more U-233** for Yume-tan's demand.
+- *(derived — not locked)* This is the real accelerator-driven-system (ADS) idea: a proton beam hits a heavy-metal (lead) target, spallation neutrons drive a subcritical blanket, and thorium in the blanket breeds U-233 — no criticality to lose control of; switch off the beam and it stops.
+
+## Jīnshū and Mimir — generator-optimised breeders (locked — 2026-09-28)
+
+*Locked — 2026-09-28.*
+- **[[Jīnshū]] and [[Mimir]] also have fission fragment reactors, fully optimised as power generators, with breeding capacity for U-233.** They are **similar in core design to Dori's**, but **not dual-purpose as rockets**.
+- **Jīnshū built radiators before building solar panels**, as **much of her inbuilt powerplant's capacity was limited by cooling**.
+- **Mimir's cooling:** he is landed **next to the capital's lake in [[Aurelia]]'s wedge**, for **abundant cooling water** — see [[Mimir]].
 
 ## Notes (not locked)
 

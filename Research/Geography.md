@@ -3,7 +3,7 @@ type: research
 title: Geography
 researchType: worldbuilding
 created: 2026-09-12
-modified: 2026-09-22
+modified: 2026-09-29
 tags:
   - sailors-of-the-stars/Location/Beastman_Steppe
   - sailors-of-the-stars/Location/Coastal_Regions
@@ -45,7 +45,8 @@ Located in one of the mountain-range **spokes** that separates the beastman step
 The kingdom's valleys form a **cross shape** (one large straight valley with two branches) — defensible, fertile, with holy magic providing observable moral calibration. More importantly, the valley reaches enough mountain passes that **secret paths traversible by small parties can reach most other corner capitals**. This gives the Christian kingdom a strategic intelligence and diplomatic network that no other state possesses.
 
 ### The Northern Mountain Range / Snow Elf Valleys
-The hub itself. Permanently cold; snow and glaciers year-round. Snow elves inhabit protected valleys kept green through ice-magic climate control and solar-heated ice lenses. See [[Snow Elves]].
+The hub itself. Permanently cold; snow and glaciers year-round. Snow elves inhabit protected valleys kept green through ice-magic climate control and solar-heated ice lenses. See [[Snow Elves]]. **Cold by altitude, not latitude (locked — 2026-09-28):** [[Occidens]] (NW coast) and [[Oriens]] (east coast) are the continent's only viably equatorial shores, so the equator crosses the continent's northern half; the hub's permanent snow and glaciers are from **altitude** (cf. Kilimanjaro). See [[Hestia]].
+
 
 ### Deep Forests / Jungles (Throughout)
 Elven territories — no human-style borders. Wood elves dominate deepest forests with grown-tree fortresses and suspended canopy towns. See [[Wood Elves]].

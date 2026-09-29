@@ -24,7 +24,7 @@ startingPoint: On the run after being discovered with Scripture; hidden brillian
 goal: "To be worthy — later declared publicly: to become the archetype every future brave, wise, and great leader and hero will be cut from."
 expectedChange: "Hidden brilliance → sanctuary → conversion late Book I → proposal/acceptance with Sasha (end of Book I; wedding TO CONFIRM) → abdication coda / Crown of Thorns / Faustina mask-off order per RULED 2026-09-16 → restorer who still asks if he is worthy → the Inversion speech → fall after Narcissah's forgive-then-laugh scheme and Apotheosis (A10/A11: believes he forgave too late) → rise OPEN (Felix answer superseded; replacement OPEN) → epilogue: son takes the podium against the Satyr's daughter in the Apotheosis-vs-tracts replacement debate (A12)."
 created: 2026-09-12
-modified: 2026-09-27
+modified: 2026-09-29
 tags:
   - sailors-of-the-stars/Arc/Constantine
   - sailors-of-the-stars/Book/Endgame
@@ -245,6 +245,13 @@ Moved to scene → [[01-01 The Tutor's Proof]]
 - *(derived — CO-33)* Foreshadowing: this is Constantine's first sight of modern machine tools. The locked metrology rule later rests on how *scarce* colonial machine time is.
 - ~~*(CO-34 flag 20, open flag; no action taken:* "the CNC demonstration and packing go in old ch. 22 Marcus's Story (new ch. 21), per Lincoln's acceptance of Claude's placements" — old ch. 22 is vault ch. 18, [[01-18 Arrival at Astrassil]].*)*~~ *(superseded — Lincoln's ruling 2026-09-27)* **CO-34 flag 20 resolved:** the CNC demonstration and packing are placed in ch. 19 ([[01-19 Why Land]]; [[Why Land - Notes#The CNC demonstration and packing (locked — 2026-09-26; CO-33 rev. 3; placement resolved — CO-34 flag 20)|Why Land - Notes § The CNC demonstration and packing]]).
 - ~~**Placement OPEN** (CO-33 Part 5, flag 6): CO-33's "ch. 21", "ch. 22", or a new orbit chapter before "ch. 23" — vault ch. 19 ([[01-19 Why Land]]), ch. 18 ([[01-18 Arrival at Astrassil]]), or before ch. 21 ([[01-21 Never Flying Again]]). See [[Orbital Mirrors and Solar Power#Preparation in orbit (locked — 2026-09-26; CO-33 rev. 3)|Orbital Mirrors and Solar Power § Preparation in orbit]].~~ **Resolved 2026-09-26/27:** placed in ch. 19 ([[01-19 Why Land]]; moved from ch. 18 on 2026-09-27) — after the land-grant talk, when Sasha learns Lucius's manor has a smith. See [[Why Land - Notes#Sasha and the historical smith — packing (the CNC demonstration placed)|Why Land - Notes § Sasha and the historical smith]].
+
+## The prince who teaches (locked — 2026-09-28)
+
+*Locked — 2026-09-28.*
+- **Constantine loves teaching math and geometry, and is very good at it.** He is **the most common guest lecturer at the village barn school, other than [[Marcus Hale|Marcus]]**, and **quickly becomes beloved by the people there** ([[Galla#The barn school (locked — 2026-09-28)|Galla § The barn school]]).
+- He is **unbelievably humble for a prince** — **handsome, charismatic, and also quirky and approachable** — **nothing like the imperious, haughty noble they would have expected of the imperial heir**.
+- **On film (locked — 2026-09-28):** in [[Book II]] his math and geometry lessons are among the **classroom films** shown on pedal-powered projectors — and **the barn school is a foundation of his future rule** ([[The Barn School - Notes]]).
 
 ## Book I — telegraph lesson (locked — 2026-09-16)
 

@@ -3,7 +3,7 @@ type: research
 title: Name Roster
 researchType: worldbuilding
 created: 2026-09-12
-modified: 2026-09-26
+modified: 2026-09-29
 tags:
   - sailors-of-the-stars/Canon/Locked
   - sailors-of-the-stars/Canon/Open
@@ -90,7 +90,8 @@ Open personal names are **not** listed here. See [[Appendix A]] and [[TODO]].
 | Lucius's AR agent | Gregorius (locked — 2026-09-10) | [[Gregorius]] |
 | Constantine's childhood friend (House Terentius) | Laelius Terentius (locked — 2026-09-24; CO-27) | [[Laelius Terentius]] |
 | Lucius's scholarly noble friend / first ally; Laelius's father (House Terentius) | Varro Terentius (locked — 2026-09-24; CO-27) | [[Varro Terentius]] |
-
+| Gas giant in the Terra system (~4 AU) | Kronos (locked — 2026-09-28; CO-37) | [[Kronos]] · [[Hestia]] |
+| Titan-analog moon of Kronos (nitrogen, hydrocarbon oceans) | Hestia (locked — 2026-09-28; CO-37) | [[Hestia]] |
 
 ## Aircraft naming conventions (locked — 2026-09-26; CO-30)
 

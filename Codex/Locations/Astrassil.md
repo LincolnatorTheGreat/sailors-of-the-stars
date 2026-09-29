@@ -2,7 +2,7 @@
 type: location
 name: Astrassil
 created: 2026-09-12
-modified: 2026-09-27
+modified: 2026-09-29
 ---
 
 Main pioneer ship. Holds the arsenal; the magazine is the engine.
@@ -21,6 +21,18 @@ Main pioneer ship. Holds the arsenal; the magazine is the engine.
 ## Station — Terra–Selene L1 (locked — 2026-09-27)
 
 *Locked — 2026-09-27.* *Astrassil* is stationed at **[[Terra]]–[[Selene]] L1**. Transfers from low orbit **take some time**. First on the page: [[01-17 The Ascent — First Orbit]] ends in low orbit, with the transfer to L1 still to come ([[The Ascent — First Orbit - Notes]]).
+
+## Where the crew is (locked — 2026-09-28)
+
+*Locked — 2026-09-28.* Most of *Astrassil*'s ~200-person crew is **mostly unseen** because they are at **[[Hestia]]**: there was **no fourth ASI core** for a Hestia base (the four in-system are [[Aelindoriel]], [[Yume-tan]], [[Jīnshū]], [[Mimir]] — [[AI Backup]]), so it needs all the independent human engineering capacity it can get.
+
+## The breeder at full blast; the L1 accelerators (locked — 2026-09-28)
+
+*Locked — 2026-09-28.* To keep [[Yume-tan]] fuelled with **U-233** for the [[Hestia]] cargo runs, **Dori runs her breeder reactor at full blast basically all the time**. With her surplus electrical power, they build **large particle accelerators at L1, pointed at molten-lead slurry subcritical reactors**, to breed more. See [[Fission Fragment Reactors#The U-233 economy (locked — 2026-09-28)|Fission Fragment Reactors § The U-233 economy]].
+
+## The orbital data center (locked — 2026-09-28)
+
+*Locked — 2026-09-28.* **The orbital data center *is* *Astrassil*.** She has **abundant processing power beyond what is needed just to run herself** (as does [[Mimir]]); **each ASI core is a data center unto itself**. It serves the local agents on the Book II terminals ([[Colonial Side#Terminals, tablet mainframes and agents (locked — 2026-09-28)|Colonial Side § Terminals]]).
 
 ## Workshop preparation in orbit (locked — 2026-09-26; CO-33)
 
