@@ -5,7 +5,7 @@ researchType: technology
 aliases:
   - Book I forge line
 created: 2026-09-26
-modified: 2026-09-26
+modified: 2026-09-30
 tags:
   - sailors-of-the-stars/Book/I
   - sailors-of-the-stars/Book/II
@@ -77,7 +77,7 @@ The Book I forge line and its products: crucible steel, flywheel crank press-for
 - **Legion bolt bodies are steel tube** (locked rev. 3).
   - *(derived — CO-31)* The tube is made by seam welding on the spot-welder principle. Precedent: steel-tube arrows existed in the 1930s before aluminium took over.
 - *(derived — CO-31)* Compound crossbows need **cams** (precision parts, a metrology payoff) and **steel cable**. Cable comes from the wire drawing that the locked mail machine already implies.
-- *(derived — CO-31)* Consistent with the cartridge rule (CO-30 Part 8: cartridge factories first appear in [[Book IV]] — [[Air Arm#Part 8 — Lasers, detectors, cartridges (locked — 2026-09-26; CO-30)|Air Arm § Part 8]]). Compound crossbows are the mass missile weapon in the meantime.
+- *(derived — CO-31)* Consistent with the cartridge rule (CO-30 Part 8: cartridge factories first appear in [[Book IV]] — [[Air Arm#Part 8 — Lasers, detectors, cartridges (locked — 2026-09-26; CO-30)|Air Arm § Part 8]]). Compound crossbows are the mass missile weapon in the meantime. *(Amended 2026-09-29, locked — CO-42: **mass** cartridge manufacture comes in Book IV. A **small** local rimmed-cartridge factory is built in mid to late Book II, for the marksmen's rolling blocks, and **slightly more** capacity follows in Book III. See [[Enemy Adaptation]].)*
 - **Users (locked rev. 2).**
   - The **legion** carries compound crossbows.
   - They are also **sold to the public**, for **hunting** and **home defence**.

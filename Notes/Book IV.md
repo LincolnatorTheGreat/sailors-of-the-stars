@@ -4,7 +4,7 @@ title: Book IV
 aliases:
   - Book 4
 created: 2026-09-24
-modified: 2026-09-29
+modified: 2026-09-30
 tags:
   - sailors-of-the-stars/Book/IV
   - sailors-of-the-stars/Canon/Locked
@@ -105,7 +105,7 @@ Full specifications: [[Air Arm]]. Book labels are CO-30's own.
 - **[[Air Arm#2.5 Hummingbird — attack helicopter drone (early Book IV)|Hummingbird]]** (attack helicopter drone) and **[[Air Arm#Part 5 — The Banshee (locked — 2026-09-26; CO-30)|Banshee]]** (its manned, Hind-like, troop-carrying big sibling) **enter service together in early Book IV**. Gun turrets (from Book IV, when cartridges arrive), rocket pods and missile launchers.
 - **[[Air Arm#3.2 The fighter line|Incitatus]]** (Book IV): **supersonic scramble interceptor**, built to launch fast and dash to a Kyouka sighting, with **two new missiles** — a **radio-guided SACLOS air-to-ground missile** (Bullpup-equivalent) and a **Maverick-like contrast-tracking missile** whose image sensor is the **microbolometer vidicon** ([[Air Arm#3.3 The Incitatus missiles (Book IV)|Air Arm § 3.3 The Incitatus missiles]]).
 - **[[Air Arm#3.2 The fighter line|Charger]]** gun pack: the modular internal rocket launcher is **swapped for a gun system** in Book IV, making it the **first gun-armed fighter**.
-- **Cartridges.** Cartridge factories are **first built in Book IV** (the long hunt): **rimmed, smokeless-powder** cartridges for **Gatling-type weapons** and **rolling-block rifles**, the Charger gun pack, and the Hummingbird's and Banshee's guns ([[Air Arm#Part 8 — Lasers, detectors, cartridges (locked — 2026-09-26; CO-30)|Air Arm § Part 8]]).
+- **Cartridges.** Cartridge factories are **first built in Book IV** (the long hunt): **rimmed, smokeless-powder** cartridges for **Gatling-type weapons** and **rolling-block rifles**, the Charger gun pack, and the Hummingbird's and Banshee's guns ([[Air Arm#Part 8 — Lasers, detectors, cartridges (locked — 2026-09-26; CO-30)|Air Arm § Part 8]]). *(Amended 2026-09-29, locked — CO-42: **mass** cartridge manufacture comes in Book IV. A **small** local rimmed-cartridge factory is built in mid to late Book II, for the marksmen's rolling blocks, and **slightly more** capacity follows in Book III. See [[Enemy Adaptation]].)*
 - **The carrier's air wing** ([[Laelius Terentius]]): mostly **navalized Peregrines**, plus a couple of dozen manned aircraft — **Banshees** and **naval Chargers**. The hull/class name stays **OPEN**.
 
 ## The Kitsune visit (RULED — 2026-09-25; CO-29)

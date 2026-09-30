@@ -3,7 +3,7 @@ type: research
 title: Colonial Side
 researchType: worldbuilding
 created: 2026-09-12
-modified: 2026-09-29
+modified: 2026-09-30
 tags:
   - sailors-of-the-stars/Canon/Locked
   - sailors-of-the-stars/Location/Astrassil
@@ -30,7 +30,7 @@ tags:
 - **Self-defense doctrine (locked — 2026-09-06):** Techno-Puritan adults are responsible for their own defense and carry the best practical tool they can keep and stay proficient with. On the pioneer ship that means every adult is trusted to handle a pistol or rifle safely and effectively. Competence still varies (military / range-hobby hours vs. competent-and-safe). Not a sacred specific object. Full note: [[Techno-Puritanism]] §5.2.
 - They do **not** have a ready library of modern military designs. Advanced weapons (missiles, heavy machine guns, rocket pods, artillery) must be redeveloped from first principles plus fragmentary knowledge (YouTube, personal military experience). This is non-trivial even for highly capable engineers.
 - Production capacity: bulk metal stock, basalt fiber, and simple manufactured parts are relatively easy. Advanced aerospace components are limited. Guns and ammunition can be made in reasonable quantities once basic industry is running, but propellant and explosives are constrained until hydrocarbon and nitrogen infrastructure exists — which is exactly what the land grant buys (see §1, "Why the surface matters").
-  - **Cartridges (locked — 2026-09-26; CO-30):** mass-producing cartridges is an industrial headache, so the air arm flies **rockets only until the Charger**. Cartridge factories are **first built in Book IV** (the long hunt): **rimmed, smokeless-powder** cartridges for **Gatling-type weapons** and **rolling-block rifles**. See [[Air Arm#Part 8 — Lasers, detectors, cartridges (locked — 2026-09-26; CO-30)|Air Arm § Part 8]].
+  - **Cartridges (locked — 2026-09-26; CO-30):** mass-producing cartridges is an industrial headache, so the air arm flies **rockets only until the Charger**. Cartridge factories are **first built in Book IV** (the long hunt): **rimmed, smokeless-powder** cartridges for **Gatling-type weapons** and **rolling-block rifles**. See [[Air Arm#Part 8 — Lasers, detectors, cartridges (locked — 2026-09-26; CO-30)|Air Arm § Part 8]]. *(Amended 2026-09-29, locked — CO-42: **mass** cartridge manufacture comes in Book IV. A **small** local rimmed-cartridge factory is built in mid to late Book II, for the marksmen's rolling blocks, and **slightly more** capacity follows in Book III. See [[Enemy Adaptation]].)*
   - **SEMTECH (locked — 2026-09-26; CO-32):** electrochemical leaching and electrowinning give small volumes of copper, zinc, precious metals, PGMs and rare earths in Book I, and scale to bulk metals in Book II (open hearth first, electric reduction second). See [[SEMTECH]] ([[SEMTECH#Part 2 — The Book II steel timeline (locked — 2026-09-26; CO-32)|SEMTECH § Part 2]]).
   - *(derived — CO-31)* Until then, **compound crossbows** with mass-produced steel-shafted bolts are the legion's mass missile weapon ([[Book I Industry#Part 4 — Steel-shafted crossbow bolts and compound crossbows (locked — 2026-09-26; CO-31)|Book I Industry § Part 4 — Crossbows]]).
 - Helicopters/VTOLs can eventually be produced, but slowly.

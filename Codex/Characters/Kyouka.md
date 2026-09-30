@@ -42,7 +42,7 @@ secrets: Inward shadow magic conceals the constitutive question from conscious t
 startingPoint: Active on the human continent; kill-on-sight in the Kitsune Empire. Book I on-page as nameless glamoured courtesan; Book II as the threat.
 goal: Tamamo's love / power enough to be loved; hunt the type; once known, Haruka.
 created: 2026-09-12
-modified: 2026-09-26
+modified: 2026-09-30
 tags:
   - sailors-of-the-stars/Book/Endgame
   - sailors-of-the-stars/Book/I
@@ -303,7 +303,7 @@ Full specifications: [[Air Arm#2.6 How the swarm hunts Kyouka|Air Arm § 2.6 How
 
 - **The Incitatus** ([[Book IV]]): a **supersonic scramble interceptor**, built to launch fast and dash to a Kyouka sighting. It comes with **two new missiles**: a **radio-guided SACLOS air-to-ground missile** (Bullpup-equivalent) and a **contrast-tracking missile** like the **Maverick**, whose image sensor is the **microbolometer vidicon** (the Dragonfly thermal tube). *(derived — CO-30)* It follows the CO-29 thermal-versus-glamour rules, and every shot expends a [[Selene]]-made thermal tube.
 - **The Owl** (Book III on): weeks on station, gimbaled optics with a large aperture, and a deployable magazine of **~12–24 Dragonflies**, dropped to investigate. Some carry warheads.
-- **Cartridges.** Cartridge factories are **first built in Book IV** (the long hunt): **rimmed, smokeless-powder** cartridges for **Gatling-type weapons** and **rolling-block rifles**, the [[Air Arm#3.2 The fighter line|Charger]] gun pack, and the Hummingbird's and [[Air Arm#Part 5 — The Banshee (locked — 2026-09-26; CO-30)|Banshee]]'s guns ([[Air Arm#Part 8 — Lasers, detectors, cartridges (locked — 2026-09-26; CO-30)|Air Arm § Part 8]]).
+- **Cartridges.** Cartridge factories are **first built in Book IV** (the long hunt): **rimmed, smokeless-powder** cartridges for **Gatling-type weapons** and **rolling-block rifles**, the [[Air Arm#3.2 The fighter line|Charger]] gun pack, and the Hummingbird's and [[Air Arm#Part 5 — The Banshee (locked — 2026-09-26; CO-30)|Banshee]]'s guns ([[Air Arm#Part 8 — Lasers, detectors, cartridges (locked — 2026-09-26; CO-30)|Air Arm § Part 8]]). *(Amended 2026-09-29, locked — CO-42: **mass** cartridge manufacture comes in Book IV. A **small** local rimmed-cartridge factory is built in mid to late Book II, for the marksmen's rolling blocks, and **slightly more** capacity follows in Book III. See [[Enemy Adaptation]].)*
 - **Command.** Command and targeting intelligence stay with remote controllers: the human crews and the swarm admiral — [[Richter]]'s fat-core copy in Book IV. The Kestrel **does not make kill decisions autonomously**, but it **executes them by itself once they are made**.
 
 ## Lamps, skin-shed, fake death (2026-09-19)

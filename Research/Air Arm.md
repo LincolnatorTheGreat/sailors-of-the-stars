@@ -5,7 +5,7 @@ researchType: technology
 aliases:
   - Colonial air arm
 created: 2026-09-26
-modified: 2026-09-27
+modified: 2026-09-30
 tags:
   - sailors-of-the-stars/Book/II
   - sailors-of-the-stars/Book/III
@@ -594,7 +594,7 @@ Decision: flag 35.
 - **Optional:** **erbium-glass lasers** (1.54 µm, eye-safe, slow firing rate) for handheld and vehicle **rangefinders only**.
 - **Principle** (Lincoln): avoid anything that needs **silicon-level material purity** or semiconductor-grade manufacturing fussiness. Simple materials like lead sulfide are acceptable.
 - **Cartridges.**
-  - Cartridge factories are **first built in Book IV** (the long hunt).
+  - Cartridge factories are **first built in Book IV** (the long hunt). *(Amended 2026-09-29, locked — CO-42: **mass** cartridge manufacture comes in Book IV. A **small** local rimmed-cartridge factory is built in mid to late Book II, for the marksmen's rolling blocks, and **slightly more** capacity follows in Book III. See [[Enemy Adaptation]].)*
   - **Rimmed, smokeless-powder** cartridges.
   - Used in **Gatling-type weapons** and **rolling-block rifles**, the Charger gun pack, and the Hummingbird's and Banshee's guns.
   - *(derived — CO-31)* Until the Book IV cartridge factories, the ground forces' mass missile weapon is the **compound crossbow** with steel-shafted bolts ([[Book I Industry#Part 4 — Steel-shafted crossbow bolts and compound crossbows (locked — 2026-09-26; CO-31)|Book I Industry § Part 4 — Crossbows]]).
