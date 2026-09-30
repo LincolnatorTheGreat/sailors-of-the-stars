@@ -109,7 +109,7 @@ The carved object is not the legendary succubus organ. It is a child's wrong ans
 
 ### The graft principle outlives the graft
 
-*Locked — 2026-09-12.* *park the life-force in the part you intend to sever, then sever it.* She reuses it centuries later to survive her own decapitation — all of her life-force concentrated into her head before she detaches it. See [[05-36 Kyouka's Fake Death]].
+*Locked — 2026-09-12.* *park the life-force in the part you intend to sever, then sever it.* She reuses it centuries later to survive her own decapitation — all of her life-force concentrated into her head before she detaches it. See [[04-05 Kyouka's Fake Death]].
 
 ## The cut (locked — 2026-09-09)
 
@@ -180,7 +180,7 @@ See [[Amazons]]. She is their technical Queen (natural consequence of being thei
 - **Fathered fetuses are hard-to-impossible to abort pharmacologically once they take** — for ALL her fathered pregnancies, tied to the fuel mechanic (the fetus is wired to pay her power when it miscarries; the resistance exists because of that wiring). The non-hardened Helen sample carries no such wiring — see [[Kyouka#Two daughters|§ Two daughters]] for what became of it.
 - **Restraint as a practical matter (locked — 2026-09-18):** her oni strength/virility mean she normally has to hold back with fragile victims — a layer of restraint underneath her already-drafted assault scenes, no rewrites required.
 
-- **Pre- vs. post-Helen fertility method (locked — 2026-09-18):** *Before* learning fertility mechanics from Helen, she could not reliably impregnate elves — her method was volume, not targeting: peaked virility from centuries of ki work (no meaningful refractory period; swimmers viable for weeks, up to a month at the high end; deluge applied cervix-deep, repeatedly). That does not help without an egg to find; "safe days" are not reliably safe where her seed is involved, but hit rate against elven fertility cycles was still poor. The lone exception is [[Willow]] — already explained by Willow's own sheet (her conceptions with Kyouka run through Willow's own passive magic, not ordinary fertility mechanics; genetics already goes strange on Willow's end — no change needed there). *After* Helen: she can use life-force manipulation to force ovulation and egg implantation on an unwilling target — this is what makes the later mass elf campaign ([[05-35 Elves and the Long Hunt]]) actually productive at scale, where centuries of prior opportunistic elf predation never was.
+- **Pre- vs. post-Helen fertility method (locked — 2026-09-18):** *Before* learning fertility mechanics from Helen, she could not reliably impregnate elves — her method was volume, not targeting: peaked virility from centuries of ki work (no meaningful refractory period; swimmers viable for weeks, up to a month at the high end; deluge applied cervix-deep, repeatedly). That does not help without an egg to find; "safe days" are not reliably safe where her seed is involved, but hit rate against elven fertility cycles was still poor. The lone exception is [[Willow]] — already explained by Willow's own sheet (her conceptions with Kyouka run through Willow's own passive magic, not ordinary fertility mechanics; genetics already goes strange on Willow's end — no change needed there). *After* Helen: she can use life-force manipulation to force ovulation and egg implantation on an unwilling target — this is what makes the later mass elf campaign ([[04-03 Elves and the Long Hunt]]) actually productive at scale, where centuries of prior opportunistic elf predation never was.
 - **Helen's biology knowledge, order of use:** (1) track her *own* fertility windows when she seduces men; she feels implantation almost immediately — that confirms the teaching. (2) covertly track Helen's cycle and time the assault for a fertile day. (3) give the *calendar* knowledge to covens; it spreads among witches as immediately useful. (4) after escape, forced implantation through contraceptives — cheap ki, remote-miscarriage return ≈ cost, fetish not a farm. she is also able to manipulate her own ovulation cycle to make herself more fertile and have twins or triplets, after she learns the mechanism of it from Helen, which increases the speed of her growth and recovery of power.
 
 **Gun cap (Book II crawl):** pistol hurts and does not always stop her, needs direct hits to weak points (eyes, neck) to seriously injure her enough to drive her off. Rifle can stop the fight, and grievously injure her, but not penetrate the skull other than through her eye sockets. She cannot fully heal in combat. After Jack she flees. Later plate changes what HMGs do. It does not change this first fight.
@@ -244,7 +244,7 @@ Kyouka herself knows Haruka exists after the Helen escape. Dramatic irony lives 
 
 *Book placement (locked — 2026-09-24; CO-28): **[[Book II]]**: the Helen operation (02-27); the Empress assembly (derived, late II).*
 
-Moved to scene → [[02-27 Kyouka Contacts the Crew]]
+Moved to scene → [[02-02 Kyouka Contacts the Crew]]
 
 ### The Helen operation — how it started and how it fell apart (locked — 2026-09-18)
 
@@ -277,13 +277,13 @@ Kyouka's attack on [[Inari Nao]] at the house-break is an **attempted rape, not 
 
 *Book placement (locked — 2026-09-24; CO-28): **[[Book III]]** — tools of man; the wreck; Book III ends with Kyouka disappeared after the wreck.*
 
-Moved to scene → [[05-31 Tools of Man and the Wreck]]
+Moved to scene → [[03-04 Tools of Man and the Wreck]]
 
 ## Elves and the long hunt (locked — 2026-09-09)
 
 *Book placement (locked — 2026-09-24; CO-28): **[[Book IV]]** — the off-page elf campaign → the plea; the long hunt; the hag's death; the refused 30 kt shot.*
 
-Moved to scene → [[05-35 Elves and the Long Hunt]]
+Moved to scene → [[04-03 Elves and the Long Hunt]]
 
 ### Longinus and Dragonfly in the hunt (locked — 2026-09-25; CO-29)
 
@@ -313,13 +313,13 @@ Full specifications: [[Air Arm#2.6 How the swarm hunts Kyouka|Air Arm § 2.6 How
 - **Lamps too bright for a darkness cloak** — that is **not** the exit ([[Constantine Aurelian]] § The Kyouka near-capture).
 - **The narrow escape:** she **detaches her own skin**, steps from **the shadow of that hide**, then **regrows** the skin.
 - **Skin-shed is NOT the fake death.** It is the narrow escape that convinces her fake death is **necessary** — war mages now have a total counter even behind civilians. It is also the **idea-source** for a later **head-detach (idea only, not the 05-36 mechanism)**.
-- **Fake-death lock unchanged:** disguise-first; Rebecca-womb unfinished; barren; lock starves; 30 kt PGM considered and refused. ([[05-36 Kyouka's Fake Death]])
+- **Fake-death lock unchanged:** disguise-first; Rebecca-womb unfinished; barren; lock starves; 30 kt PGM considered and refused. ([[04-05 Kyouka's Fake Death]])
 
 ## Fake death, wandering, surrender, seppuku (locked — 2026-09-09; womb/lock 2026-09-12; elaboration 2026-09-19)
 
 *Book placement (locked — 2026-09-24; CO-28): fake death **[[Book IV]]**; wandering, *[[Lucerna Davidis]]*, surrender, seppuku **[[Book V]]**.*
 
-Moved to scene → [[05-36 Kyouka's Fake Death]] (Book IV half: trigger, fake death, disguise, unfinished womb, lock breaking) · [[05-81 Kyouka — Wandering, Surrender, Seppuku]] (Book V half: wandering, learning to read, the newspaper photograph, *[[Lucerna Davidis]]*, surrender, the "built for me" realization, seppuku) *(split — CO-28, 2026-09-24)*. **Trigger (locked — 2026-09-19):** the **Kyouka near-capture** — Constantine's ~~air-shield suffocation~~ **water orb with continuous current** *(superseded 2026-09-19; stale text corrected — CO-27)* + arc-lamp shadow-denial city scene ([[Constantine Aurelian]] § The Kyouka near-capture) is the closest she has ever come to dying, and the direct catalyst for deciding disappearance is necessary. **Beats — 2026-09-19:** the wreck includes her father's graft as evidence; centuries of stored power on a bone-deep disguise that runs out before the womb finishes; years wandering as an illiterate prostitute still secretly training oni ki; learns to read for newspapers, and grasps the nuclear arsenal's true scale only later — meaning the "this was built for me, and never used" reframe ([[Endgame Locks]] § Nuclear reveal) lands AFTER the seppuku-era wandering, as the final horror on top of the surrender. She sees the main colony ship ***Lucerna Davidis*** arrive and understands her ambition was hopeless. No contradiction with the 2026-09-12 lock; precision only.
+Moved to scene → [[04-05 Kyouka's Fake Death]] (Book IV half: trigger, fake death, disguise, unfinished womb, lock breaking) · [[05-01 Kyouka — Wandering, Surrender, Seppuku]] (Book V half: wandering, learning to read, the newspaper photograph, *[[Lucerna Davidis]]*, surrender, the "built for me" realization, seppuku) *(split — CO-28, 2026-09-24)*. **Trigger (locked — 2026-09-19):** the **Kyouka near-capture** — Constantine's ~~air-shield suffocation~~ **water orb with continuous current** *(superseded 2026-09-19; stale text corrected — CO-27)* + arc-lamp shadow-denial city scene ([[Constantine Aurelian]] § The Kyouka near-capture) is the closest she has ever come to dying, and the direct catalyst for deciding disappearance is necessary. **Beats — 2026-09-19:** the wreck includes her father's graft as evidence; centuries of stored power on a bone-deep disguise that runs out before the womb finishes; years wandering as an illiterate prostitute still secretly training oni ki; learns to read for newspapers, and grasps the nuclear arsenal's true scale only later — meaning the "this was built for me, and never used" reframe ([[Endgame Locks]] § Nuclear reveal) lands AFTER the seppuku-era wandering, as the final horror on top of the surrender. She sees the main colony ship ***Lucerna Davidis*** arrive and understands her ambition was hopeless. No contradiction with the 2026-09-12 lock; precision only.
 
 ## Visual reference
 Standing / unglamoured:

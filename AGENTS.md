@@ -7,6 +7,7 @@ Also read: [[Welcome]], [[TODO]], [[Open Questions]], [[Working With AI Assistan
 
 I am the director. Plan first. Do not draft unless I say draft.
 Never edit System/. Never rename Storyline folders.
+Scene order, insertion and renumbering: only with `Tools/scenetool` (dry run, then `--apply`, then `check`). Never rename or renumber scene files by hand. See [[Working With AI Assistants]] § Reordering and inserting scenes.
 Never invent names on [[Appendix A]].
 Vault file beats chat memory.
 Scene blocking/beats live in SceneNotes/ (the matching `- Notes` file), never on the scene page — the scene page is the manuscript.

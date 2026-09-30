@@ -74,4 +74,4 @@ Full specifications: [[Air Arm#2.6 How the swarm hunts Kyouka|Air Arm § 2.6 How
 
 ---
 
-Related: [[Dragonfly]] · [[Sasha Veld]] · [[Endgame Locks]] · [[Admiral Elias Brandt]] · [[Kyouka]] · [[05-35 Elves and the Long Hunt]] · [[Book IV]] · [[Book V]] · [[Missile Design]] · [[Name Roster]] · [[Air Arm]]
+Related: [[Dragonfly]] · [[Sasha Veld]] · [[Endgame Locks]] · [[Admiral Elias Brandt]] · [[Kyouka]] · [[04-03 Elves and the Long Hunt]] · [[Book IV]] · [[Book V]] · [[Missile Design]] · [[Name Roster]] · [[Air Arm]]

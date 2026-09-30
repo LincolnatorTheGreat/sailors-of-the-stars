@@ -92,7 +92,7 @@ tags:
 ### 3.7 Sensors against magic; search method (locked — 2026-09-25; CO-29)
 - **Thermal imaging generally sees through glamour and shadow magic**, unless a shadow-augmented glamour has been **specifically adapted** to beat thermal.
 - Glamour and shadow concealment are **not complete invisibility**. They behave like **adaptive camouflage that gets better in the dark**.
-- The [[Hags|hag]]'s hut uses a **different class of glamour** entirely. This is consistent with the locked hut illusion that blanks a drone sweep ([[05-35 Elves and the Long Hunt#Hag reunion and death|05-35 Elves and the Long Hunt § Hag reunion and death]]).
+- The [[Hags|hag]]'s hut uses a **different class of glamour** entirely. This is consistent with the locked hut illusion that blanks a drone sweep ([[04-03 Elves and the Long Hunt#Hag reunion and death|05-35 Elves and the Long Hunt § Hag reunion and death]]).
 - **Heat-sealing glamour exists**, but it **seals in body heat** and cannot be held long without causing **heatstroke**.
 - [[Thalestris]] gets around this by **dumping her ship-cloak's heat into the ocean**.
 - [[Glyke]] can **track body heat like a snake**. She pointed out the thermal weakness **before the pioneer ship arrived**, which led to that improvement.
@@ -116,4 +116,4 @@ Full specifications: [[Air Arm]].
 
 ---
 
-Related: [[Longinus]] · [[Jīnshū]] · [[Selene]] · [[Kyouka]] · [[05-35 Elves and the Long Hunt]] · [[Thalestris]] · [[Glyke]] · [[Missile Design]] · [[Sasha Veld]] · [[Endgame Locks]] · [[Book IV]] · [[Name Roster]] · [[Air Arm]]
+Related: [[Longinus]] · [[Jīnshū]] · [[Selene]] · [[Kyouka]] · [[04-03 Elves and the Long Hunt]] · [[Thalestris]] · [[Glyke]] · [[Missile Design]] · [[Sasha Veld]] · [[Endgame Locks]] · [[Book IV]] · [[Name Roster]] · [[Air Arm]]

@@ -42,13 +42,13 @@ The draft page is superseded **as to incident and timing** by the lock above. It
 ### Forward consequences
 
 - **Banked research (2026-09-18; NOT locked canon)** — [[The Educated Slave — Viewpoint Character]]: "After her parent's death, Helen takes her in" (Restituta). "This gives the optimism-crack scene a forward consequence it currently lacks on its own." Not locked; do not stage as canon.
-- *(Contradiction to check — not reconciled here.)* Locked canon on [[Restituta]] has her **sold by [[Thalestris]] to slave traders** by early Book IV ([[05-34 Undead Richter]]). The banked "Helen takes her in" line and that sale are not yet connected anywhere in the vault.
+- *(Contradiction to check — not reconciled here.)* Locked canon on [[Restituta]] has her **sold by [[Thalestris]] to slave traders** by early Book IV ([[04-02 Undead Richter]]). The banked "Helen takes her in" line and that sale are not yet connected anywhere in the vault.
 - The villager bodies feed **Sasha's fury** later: "The poisoned arrow at *her*, plus the villagers, feed the rage that later builds the V-1s" ([[Book I — Structure Draft]] §13, PROPOSED implications). See [[Sasha's Fury - Notes]].
 - The killer's own end mirrors this signature: the razor-wire net "**cubes him**, just like how he cut apart his victims" ([[The Drone - Notes]]).
 
 ### Aftermath — a Ruth passage: Restituta (locked — 2026-09-28)
 
-*Locked — 2026-09-28.* In the aftermath, **a guest passage from [[Ruth the Maid|Ruth]]'s perspective**: [[Galla]]'s adopted daughter **[[Restituta]]** came from an [[The Imperial Nursemaids|Imperial Nursemaid]] orphanage, and Ruth is a Nursemaid. Where exactly in the aftermath it sits: not stated. **Flags, not reconciled:** the banked, unlocked "Helen takes her in" ([[The Educated Slave — Viewpoint Character]]) and the locked sale of Restituta by [[Thalestris]] ([[05-34 Undead Richter]]) — see § Forward consequences.
+*Locked — 2026-09-28.* In the aftermath, **a guest passage from [[Ruth the Maid|Ruth]]'s perspective**: [[Galla]]'s adopted daughter **[[Restituta]]** came from an [[The Imperial Nursemaids|Imperial Nursemaid]] orphanage, and Ruth is a Nursemaid. Where exactly in the aftermath it sits: not stated. **Flags, not reconciled:** the banked, unlocked "Helen takes her in" ([[The Educated Slave — Viewpoint Character]]) and the locked sale of Restituta by [[Thalestris]] ([[04-02 Undead Richter]]) — see § Forward consequences.
 
 ### Not this chapter
 

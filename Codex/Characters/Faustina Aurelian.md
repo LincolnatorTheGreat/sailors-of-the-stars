@@ -60,7 +60,7 @@ Kyouka could not resist cucking an emperor. Faustina wanted years, beauty, and a
 
 ### The coven — already founded (locked — 2026-09-18)
 
-~~Future ambition.~~ **Founded:** Faustina founded the coven herself, **with [[Tullia]]'s blessing, after marrying Felix and relocating to the capital state of Aurelia.** It is this coven that secretly raises Kyouka's nameless daughter by Felix for eventual sacrifice. The Book II opening ([[02-27 Kyouka Contacts the Crew]]) takes place there. What remains a future goal is the *completed installation* (draining Felix, taking his graft, becoming the succubus-empress) — separated from the coven: already founded.
+~~Future ambition.~~ **Founded:** Faustina founded the coven herself, **with [[Tullia]]'s blessing, after marrying Felix and relocating to the capital state of Aurelia.** It is this coven that secretly raises Kyouka's nameless daughter by Felix for eventual sacrifice. The Book II opening ([[02-02 Kyouka Contacts the Crew]]) takes place there. What remains a future goal is the *completed installation* (draining Felix, taking his graft, becoming the succubus-empress) — separated from the coven: already founded.
 
 ### Why she rushes the sacrifice (locked — 2026-09-18)
 
@@ -186,17 +186,17 @@ Moved to scene → [[01-82 Faustina's Mask Off]]
 
 ## Book II
 
-Moved to scene → [[02-26 Witchery on the Page]]
+Moved to scene → [[02-01 Witchery on the Page]]
 
 ## Forgotten cell (locked — 2026-09-11; sentence intent — 2026-09-24, CO-27)
 
-Moved to scene → [[02-28 The Forgotten Cell]]
+Moved to scene → [[02-03 The Forgotten Cell]]
 
-**Sentence intent (locked — 2026-09-24; CO-27):** [[Felix Aurelian|Felix]] and [[Constantine Aurelian|Constantine]] **chose** Faustina's sentence expecting her to **die within a couple of weeks at most**, not survive years of solitary confinement. The endgame reveal that she was alive the whole time is a **gut-punch for both** of them. See [[05-45 Square Fuel]] · [[Endgame Locks]] § Faustina fuel.
+**Sentence intent (locked — 2026-09-24; CO-27):** [[Felix Aurelian|Felix]] and [[Constantine Aurelian|Constantine]] **chose** Faustina's sentence expecting her to **die within a couple of weeks at most**, not survive years of solitary confinement. The endgame reveal that she was alive the whole time is a **gut-punch for both** of them. See [[07-11 Square Fuel]] · [[Endgame Locks]] § Faustina fuel.
 
 ## Square fuel (locked — 2026-09-11)
 
-Moved to scene → [[05-45 Square Fuel]]
+Moved to scene → [[07-11 Square Fuel]]
 
 ## Related
 - [[Occidens]] · [[Successor States]] · [[Tullia]] (coastal raids)

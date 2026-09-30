@@ -32,7 +32,7 @@ Makes the identical structural claim as *The Herald of Sacrifice* — engineer a
 
 After realizing the depths of her evil, Narcissah writes *The Apotheosis of Bliss* herself as atonement for *The Herald of Sacrifice* and *The Grandeur of Villainy*. She proposes the opposite of a pain god. She films herself doing spinning meditation to show even she can be saved. She misses the mark on love; the book inadvertently creates and warns of a threat greater than pain maximizers.
 
-**One spin.** The video catches her glowing with holy light and turning to ash. [[Constantine Aurelian]] is in the footage; the cult that grows from the book connects his forgiveness of the most horrific betrayal to the blessing of bliss; willingness to forgive again is cited as improving everyone around you. See [[05-50 The Holy Light Ordeal]] and [[Constantine Aurelian]] § The fall answered / § The inscribed copy.
+**One spin.** The video catches her glowing with holy light and turning to ash. [[Constantine Aurelian]] is in the footage; the cult that grows from the book connects his forgiveness of the most horrific betrayal to the blessing of bliss; willingness to forgive again is cited as improving everyone around you. See [[07-13 The Holy Light Ordeal]] and [[Constantine Aurelian]] § The fall answered / § The inscribed copy.
 
 **The inscribed copy.** An inscribed copy for Constantine is signed as his repenting older sister; left in his chambers with a will dedicating the book to the public domain. Constantine read the inscription on the cover; it is the one book he cannot read.
 
@@ -65,4 +65,4 @@ His son (unnamed — see [[Appendix A]]) takes the inscribed copy; asks "Have yo
 **Author-ask (do not invent):** the 2026-09-13 nymph-prophet row remains in [[Appendix A]] pending author review — this page no longer treats a nymph prophet as author. Confirm whether that Appendix A row should be retired, reassigned, or kept for a different role.
 
 ## Related
-- [[The Grandeur of Villainy]] · [[The Herald of Sacrifice]] · [[Techno-Puritanism]] § 2.5, § 5.6 · [[Authorial intent]] · [[Narcissah]] · [[Constantine Aurelian]] · [[The Satyr]] · [[05-50 The Holy Light Ordeal]] · [[Core Premise]] · [[Lizardmen]] · [[Appendix A]]
+- [[The Grandeur of Villainy]] · [[The Herald of Sacrifice]] · [[Techno-Puritanism]] § 2.5, § 5.6 · [[Authorial intent]] · [[Narcissah]] · [[Constantine Aurelian]] · [[The Satyr]] · [[07-13 The Holy Light Ordeal]] · [[Core Premise]] · [[Lizardmen]] · [[Appendix A]]

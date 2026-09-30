@@ -29,7 +29,7 @@ the scenes themselves:
 ```
 ## Bat crossing (locked — 2026-09-11)
 
-Moved to scene → [[05-48 Bat Crossing]]
+Moved to scene → [[06-03 Bat Crossing]]
 ```
 
 Storyline's character detail view builds the scene list from the `characters:`

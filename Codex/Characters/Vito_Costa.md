@@ -37,7 +37,7 @@ Vito Costa is [[Jack Harlan]]’s personal AR agent. He appears as a dachshund d
 
 ## Water tower (locked — 2026-09-11)
 
-Moved to scene → [[05-43 Water Tower]]
+Moved to scene → [[07-07 Water Tower]]
 
 ## Visual Reference
 ![[vito_costa.jpg]]

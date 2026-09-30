@@ -27,9 +27,9 @@ Lincoln's words, condensed (CO-28 Part 1):
 
 | Seq | Scene | Note |
 |---|---|---|
-| 85 | [[05-33 Third Living Body — Spaceplane]] | The new body follows *Lucerna Davidis*'s arrival; special-forces operations are Book VI |
-| 86 | [[05-47 Vampire-Bat Opera]] | Book VI finale |
-| 87 | [[05-48 Bat Crossing]] | Book VI finale |
+| 85 | [[06-01 Third Living Body — Spaceplane]] | The new body follows *Lucerna Davidis*'s arrival; special-forces operations are Book VI |
+| 86 | [[06-02 Vampire-Bat Opera]] | Book VI finale |
+| 87 | [[06-03 Bat Crossing]] | Book VI finale |
 
 ## Main Colony Ships & Boost Laser — the laser campaign
 
@@ -40,7 +40,7 @@ Lincoln's words, condensed (CO-28 Part 1):
 
 ## Richter's raid and the chair (locked — 2026-09-24; CO-28)
 
-- **Richter is an XCOM spaceplane doing special-forces operations** ([[05-33 Third Living Body — Spaceplane]]). Raid model: [[Richter#Raid model (locked — 2026-09-24; CO-28)|Richter § Raid model]].
+- **Richter is an XCOM spaceplane doing special-forces operations** ([[06-01 Third Living Body — Spaceplane]]). Raid model: [[Richter#Raid model (locked — 2026-09-24; CO-28)|Richter § Raid model]].
 - [[Marcus Aurelian|Marcus the chair]] and [[Restituta]] are extracted in **Book VI** by Richter's raid; [[Jack Harlan]] leads the special-forces team per his existing lock.
 - The relay-enabled strategic campaign against underground targets reaches full scale by Book VI (derived — CO-28).
 
@@ -48,8 +48,8 @@ Lincoln's words, condensed (CO-28 Part 1):
 
 *Moved from [[Endgame]] § Final Gambit — Plague Swarm (CO-28). Final gambit, the bat ritual → Book VI finale; plague swarm and bat saga → [[Book VII#Final Gambit — Plague Swarm|Book VII]].*
 
-- Lich-generals sacrifice their phylacteries and become necromantic **vampire bats** carrying a blood/saliva/waterborne contagious zombie plague (not airborne). Bats = [[Narcissah]]'s form/function (A4); mother completes plague functions — see [[05-47 Vampire-Bat Opera]].
-- **Crossing mirror (A5, locked — 2026-09-15):** II'red'uss slings [[Richter]]'s head; Narcissah slings the mother's head (phylactery in headdress). Pointer: [[05-48 Bat Crossing]].
+- Lich-generals sacrifice their phylacteries and become necromantic **vampire bats** carrying a blood/saliva/waterborne contagious zombie plague (not airborne). Bats = [[Narcissah]]'s form/function (A4); mother completes plague functions — see [[06-02 Vampire-Bat Opera]].
+- **Crossing mirror (A5, locked — 2026-09-15):** II'red'uss slings [[Richter]]'s head; Narcissah slings the mother's head (phylactery in headdress). Pointer: [[06-03 Bat Crossing]].
 - **[[Richter]]** in the SF spaceplane retrieves [[Marcus Aurelian|Marcus the chair]].
 
 **Finale (locked — 2026-09-24; CO-28):** the last lizardman underground fortresses are drilled and breached by the Death Star of David, and the resistance has fomented and launched an **open slave revolt that is overthrowing the lizardmen**. The **bat ritual and crossing** close the book. Declaration ordering: the declaration is in [[Book V]]'s final third, **long before the bats**.

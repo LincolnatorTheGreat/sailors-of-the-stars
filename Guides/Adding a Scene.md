@@ -15,7 +15,7 @@ the codex entry too — see the "not extracted" list in the migration report.
 
 ## Protocol for assistants and change orders (locked — 2026-09-29; revised — CO-38)
 
-*Locked — 2026-09-29 (Lincoln).* A new scene is delivered as **two files, both in `SceneNotes/`**. **Never create files in `Scenes/`, and never set `sequence`, `act` or `chapter`** — Lincoln converts and places the scene himself in Obsidian; **conversion moves the stub into `Scenes/Act N/` and adds the placement frontmatter.**
+*Locked — 2026-09-29 (Lincoln).* A new scene is delivered as **two files, both in `SceneNotes/`**. **Never create files in `Scenes/`, and never set `sequence`, `act` or `chapter` by hand.** Placement is done by **`Tools/scenetool insert "<Title>" --act N --after <scene>`** once Lincoln gives the position; it moves the stub into `Scenes/Act N/`, adds the placement frontmatter, renumbers the act and rewrites the links (CO-40). ~~Lincoln converts and places the scene himself in Obsidian~~ — superseded — CO-40, 2026-09-29.
 
 ### 1. The notes file — `SceneNotes/<Title> - Notes.md`
 
@@ -62,13 +62,11 @@ under the right `Act N/` folder and names it. Prefer this to hand-creating files
 
 ## Numbering
 
-`sequence` is continuous across the whole project (1–50 at time of writing), not
-restarted per act. To insert between 9 and 10, use `9.5` — Storyline accepts a
-decimal and the filename pattern allows it. Renumber in bulk only via the
-Storyline view, never by hand across files.
+*Locked — 2026-09-29 (Lincoln; CO-40).* **Every act numbers its scenes from 1.** `sequence` = `chapter` = the scene's position in its act, and the filename is `AA-SS <name>.md` in `Scenes/Act N/`. Book II starts at Act 2, scene 1. **All reordering, insertion and renumbering goes through `Tools/scenetool`**, which renames the files and rewrites every link in one step. See [[Working With AI Assistants#Reordering and inserting scenes — scenetool (locked — 2026-09-29; CO-40)|Working With AI Assistants § scenetool]].
 
-Change `act:` and Storyline **moves the file itself** into the new `Act N/`
-folder and rewrites the filename prefix. Do not also move it manually.
+~~`sequence` is continuous across the whole project (1–50 at time of writing), not restarted per act. To insert between 9 and 10, use `9.5` — Storyline accepts a decimal and the filename pattern allows it. Renumber in bulk only via the Storyline view, never by hand across files.~~ — superseded — CO-40, 2026-09-29 (per-act numbering; no decimals; the Storyline view is unusable on mobile).
+
+~~Change `act:` and Storyline **moves the file itself** into the new `Act N/` folder and rewrites the filename prefix. Do not also move it manually.~~ — superseded — CO-40: move a scene between acts with `Tools/scenetool move <scene> --act N`.
 
 ## Body shape
 

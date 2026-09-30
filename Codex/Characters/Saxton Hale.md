@@ -65,7 +65,7 @@ image: StoryLine/Sailors of the Stars/Images/Saxton Hale.jpg
 ### Kurenai's kanabo (locked — 2026-09-16)
 
 - Saxton **gives [[Tetsuyama Kurenai]] an Australium kanabo** as a gift.
-- **When:** after he **rescues [[Inari Haruka]] with Kurenai** the **first time Kyouka comes after Haruka**. This is a **separate, earlier encounter before the wreck** ([[05-31 Tools of Man and the Wreck]]); do not merge them.
+- **When:** after he **rescues [[Inari Haruka]] with Kurenai** the **first time Kyouka comes after Haruka**. This is a **separate, earlier encounter before the wreck** ([[03-04 Tools of Man and the Wreck]]); do not merge them.
 - **No plate (locked — 2026-09-16):** Kyouka wears **no armour** in this fight. [[Tullia]]'s 300 lb bulletproof steel plate was made **specifically for the wreck** ([[Tullia#The plate (locked — 2026-09-09)|Tullia § The plate]]). This keeps 05-31's "first time she uses tools of man" intact.
 
 #### The first attempt (locked — 2026-09-16)
@@ -79,7 +79,7 @@ image: StoryLine/Sailors of the Stars/Images/Saxton Hale.jpg
   - (a) The first attempt comes **after** that assembly, so "sister" confirms what Haruka has just learned.
   - (b) It comes **before**, and Haruka hears "sister" without being able to understand or believe it; Kurenai's later assembly is what makes it real.
   - **Lincoln to decide.**
-- **The wreck, clarified (locked — 2026-09-16):** in [[05-31 Tools of Man and the Wreck]], Helen's shot at "the only unplated target" is **Kyouka's penis**. It is the only unarmoured part of her as she is about to thrust into the concussed Haruka.
+- **The wreck, clarified (locked — 2026-09-16):** in [[03-04 Tools of Man and the Wreck]], Helen's shot at "the only unplated target" is **Kyouka's penis**. It is the only unarmoured part of her as she is about to thrust into the concussed Haruka.
   - *Not locked:* both of Kyouka's defeats hit the same target, first a frying pan and then a pistol round.
 - **Open:**
   - Whether Kurenai carries the kanabo at the wreck.
@@ -124,7 +124,7 @@ image: StoryLine/Sailors of the Stars/Images/Saxton Hale.jpg
 
 ## Ornithology and Richter (locked — 2026-09-16)
 
-Saxton is **the ornithologist [[Richter]] helped deploy the bird recorders**. These are the field bird-call recorders that Richter's chirp modem later uses; see [[05-48 Bat Crossing]] and [[Endgame Locks]].
+Saxton is **the ornithologist [[Richter]] helped deploy the bird recorders**. These are the field bird-call recorders that Richter's chirp modem later uses; see [[06-03 Bat Crossing]] and [[Endgame Locks]].
 
 ## The entanglement theft (locked — 2026-09-16)
 

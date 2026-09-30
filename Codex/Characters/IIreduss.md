@@ -91,7 +91,7 @@ He is not capable of love, and nothing here changes that. What happens the day [
 
 **The book.** *The Grandeur of Villainy*, credited to both of them. He supplies the argument that universal-scale grandeur is inevitable by the colonists' own cosmological logic, run in the opposite direction. When Narcissah brings him the term "paperclip maximizer" for what her thesis is actually describing, he is delighted by the concept the way he is delighted by any genuinely novel piece of craft. See [[Narcissah#The Grandeur of Villainy — the book, and her father's pride (locked — 2026-09-13)|Narcissah § The Grandeur of Villainy]], [[Techno-Puritanism]] § Inoculation reading.
 
-**Release and mass mailing (locked — 2026-09-24; CO-27):** *[[The Grandeur of Villainy]]* and *[[The Herald of Sacrifice]]* are released **at the end of the business (labor-firm) scheme**. This mirrors wealthy, successful entrepreneurs having biographies written about them, or writing their own autobiographies. The labor firm is the **last pre-bat scheme**, so [[05-52 II'red'uss's Death]] comes after the books. They also **"generously" send copies to random people all over the empire** to "help drive sales from the release." **The [[Cissa]] handover stays OPEN:** the mass mailing makes "sent" plausible, but Lincoln has **not** ruled — do not resolve it.
+**Release and mass mailing (locked — 2026-09-24; CO-27):** *[[The Grandeur of Villainy]]* and *[[The Herald of Sacrifice]]* are released **at the end of the business (labor-firm) scheme**. This mirrors wealthy, successful entrepreneurs having biographies written about them, or writing their own autobiographies. The labor firm is the **last pre-bat scheme**, so [[07-09 II'red'uss's Death]] comes after the books. They also **"generously" send copies to random people all over the empire** to "help drive sales from the release." **The [[Cissa]] handover stays OPEN:** the mass mailing makes "sent" plausible, but Lincoln has **not** ruled — do not resolve it.
 
 ### How he learns, and why it isn't enough
 
@@ -212,11 +212,11 @@ The death cackle is the first laugh he judges truly *perfect*. He is swallowed b
 
 ## Pre-bat humiliation (locked — 2026-09-11)
 
-Moved to scene → [[05-45 Pre-bat — II'red'uss]]
+Moved to scene → [[05-03 Pre-bat — II'red'uss]]
 
 ## Death scene (locked — 2026-09-09 / dialogue 2026-09-10; hatch 2026-09-11)
 
-Moved to scene → [[05-52 II'red'uss's Death]]
+Moved to scene → [[07-09 II'red'uss's Death]]
 
 ## Personality
 - Eccentric, charismatic, conversationally pleasant

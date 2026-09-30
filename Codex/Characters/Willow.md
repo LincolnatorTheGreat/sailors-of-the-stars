@@ -83,11 +83,11 @@ After custody and naming, she and [[Inari Nao]] go around fixing leftovers where
 
 ## Pacifism — two thresholds (locked — 2026-09-12)
 
-Moved to scene → [[03-72 Willow — First Threshold]] (childhood origin + threshold 1, Book III) · [[05-37 Willow — Second Threshold]] (threshold 2, Book VII) *(split and retitled — CO-28, 2026-09-24; was `05-37 Willow — Two Thresholds`)*
+Moved to scene → [[03-01 Willow — First Threshold]] (childhood origin + threshold 1, Book III) · [[07-06 Willow — Second Threshold]] (threshold 2, Book VII) *(split and retitled — CO-28, 2026-09-24; was `05-37 Willow — Two Thresholds`)*
 
 ## Diplomacy approach (locked — 2026-09-12)
 
-Moved to scene → [[05-38 Willow at the Wood-Elf Court]]
+Moved to scene → [[07-05 Willow at the Wood-Elf Court]]
 
 ## Crawl-out
 

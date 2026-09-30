@@ -117,7 +117,7 @@ Moved to scene → [[01-23 The Courtesan]]
 
 **Superseded by A10** (Constantine's deliberate-betrayal / forgive-too-late fall; see [[Constantine Aurelian#The fall answered (locked — 2026-09-15)|Constantine Aurelian § The fall answered]]). The 2026-09-13 lock below is **not live canon**.
 
-~~Former lock (2026-09-13), retained only as superseded record: Full scene [[05-50 The Holy Light Ordeal]] § Felix's two attempts; Constantine self-blame vs [[Richter]] unflappability; first attempt = worth-in-trying; what landed = archetype includes falling and rising.~~
+~~Former lock (2026-09-13), retained only as superseded record: Full scene [[07-13 The Holy Light Ordeal]] § Felix's two attempts; Constantine self-blame vs [[Richter]] unflappability; first attempt = worth-in-trying; what landed = archetype includes falling and rising.~~
 
 **Replacement: OPEN.** Do not invent how Felix (or anyone) reaches Constantine after the new fall until locked. The post-declaration embrace below is a **separate** beat and remains locked.
 

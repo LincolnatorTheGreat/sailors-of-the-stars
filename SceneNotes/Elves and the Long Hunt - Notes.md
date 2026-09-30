@@ -1,6 +1,6 @@
-### Scene file — [[05-35 Elves and the Long Hunt]]
+### Scene file — [[04-03 Elves and the Long Hunt]]
 
-> [!NOTE] Scene notes for [[05-35 Elves and the Long Hunt]]. Blocking and beats live here — the scene file is the manuscript.
+> [!NOTE] Scene notes for [[04-03 Elves and the Long Hunt]]. Blocking and beats live here — the scene file is the manuscript.
 
 ### Longinus and Dragonfly in the long hunt (locked — 2026-09-25; CO-29)
 
@@ -12,7 +12,7 @@ Full specifications: [[Longinus]] · [[Dragonfly]].
 - *(derived — CO-29)* The mid-hunt refusal of the ~30 kt shot is now concrete: the drones that found her came from a site where the missile in the next silo could have ended her.
 - **Search method (locked — 2026-09-25; CO-29):** the thermal camera flags **human-sized body-heat spots**, then zooms in with **TV and thermal** to see whether a visible person is present where the heat is. *(derived — CO-29)* Heat with no visible person means active concealment.
 - **Sensors against magic (locked — 2026-09-25; CO-29):** thermal imaging generally sees through glamour and shadow magic, unless a shadow-augmented glamour has been specifically adapted to beat thermal. Glamour and shadow concealment are not complete invisibility; they behave like adaptive camouflage that gets better in the dark. Heat-sealing glamour exists, but it seals in body heat and cannot be held long without causing heatstroke.
-- **The hag's hut (locked — 2026-09-25; CO-29):** the [[Hags|hag]]'s hut uses a **different class of glamour** entirely. This is consistent with the locked hut illusion that blanks a drone sweep ([[05-35 Elves and the Long Hunt#Hag reunion and death|05-35 § Hag reunion and death]]).
+- **The hag's hut (locked — 2026-09-25; CO-29):** the [[Hags|hag]]'s hut uses a **different class of glamour** entirely. This is consistent with the locked hut illusion that blanks a drone sweep ([[04-03 Elves and the Long Hunt#Hag reunion and death|05-35 § Hag reunion and death]]).
 - **Armed Dragonflies:** the loitering-munition variant swaps the parachute for a small warhead. *(derived — CO-29)* An armed Dragonfly gives up recovery, so each one costs a thermal camera, which makes them used sparingly; strikes happen only on operator designation, consistent with the locked restraint doctrine.
 
 ### How the swarm hunts Kyouka (locked — 2026-09-26; CO-30)

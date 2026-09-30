@@ -26,7 +26,7 @@ modified: 2026-09-27
 > [!WARNING] File numbers were reused on 2026-09-17 and again in CO-27; this page predates both; use [[Book I Outline]] as the Book I index.
 > *(Added 2026-09-24; CO-27. Regenerate vs archive is a Part 4 decision — not taken.)*
 >
-> **CO-28 (2026-09-24):** the Act 5 rows below are the pre-CO-28 layout. Those scenes were re-sorted into Acts 3–7 (sequence 72–101) and three were split (new [[03-72 Willow — First Threshold]], [[04-79 The Snow-Elf Princess — Origin]], [[05-81 Kyouka — Wandering, Surrender, Seppuku]]). Current per-book scene lists: [[Book III]] · [[Book IV]] · [[Book V]] · [[Book VI]] · [[Book VII]]. The old order below also wrongly put 05-51/05-52 after the square and the Holy Light ordeal.
+> **CO-28 (2026-09-24):** the Act 5 rows below are the pre-CO-28 layout. Those scenes were re-sorted into Acts 3–7 (sequence 72–101) and three were split (new [[03-01 Willow — First Threshold]], [[04-04 The Snow-Elf Princess — Origin]], [[05-01 Kyouka — Wandering, Surrender, Seppuku]]). Current per-book scene lists: [[Book III]] · [[Book IV]] · [[Book V]] · [[Book VI]] · [[Book VII]]. The old order below also wrongly put 05-51/05-52 after the square and the Holy Light ordeal.
 
 > [!IMPORTANT] **CO-34 Part 10 renumbering — applied 2026-09-26** (locked — 2026-09-26; CO-34, Lincoln's ruling on the Part 10 clashes)
 > Book I (Act 1) now has **82 chapters**. Every Act 1 file is `01-NN Title.md`, with `sequence` = `chapter` = NN (1–82).
@@ -181,36 +181,36 @@ the live version of this; the table is for reading order at a glance.
 | 18 | 1 | [[01-23 The Courtesan]] | [[Felix Aurelian#The courtesan (locked — 2026-09-11)\|Felix Aurelian § The courtesan]] — origin/state note, not endgame chronology |
 | 19 | 1 | [[01-82 Faustina's Mask Off]] | [[Kyouka#Book I coda (locked — 2026-09-11)\|Kyouka § Book I coda]] — with mask-off |
 | 20 | 1* | [[01-20 Jack's Paladin Thread]] | [[Jack Harlan#Paladin thread (locked — 2026-09-11)\|Jack Harlan § Paladin thread]] — **endgame / water tower; not Book I** (mis-filed under Act 1) |
-| 21 | 2 | [[02-26 Witchery on the Page]] | [[Faustina Aurelian]] § Book II |
-| 22 | 2 | [[02-27 Kyouka Contacts the Crew]] | [[Kyouka#Book II contact with the crew (locked)\|Kyouka § Book II contact with the crew]] (locked) |
-| 23 | 2 | [[02-28 The Forgotten Cell]] | [[Faustina Aurelian#Forgotten cell (locked — 2026-09-11)\|Faustina Aurelian § Forgotten cell]] (locked — 2026-09-11) |
-| 24 | 5 | [[05-29 Kurenai and the Wreck]] | [[Tetsuyama Kurenai#The wreck (locked — 2026-09-09)\|Tetsuyama Kurenai § The wreck]] (locked — 2026-09-09) |
-| 25 | 5 | [[05-30 Richter's Wreck]] | [[Richter#The wreck (locked — 2026-09-09)\|Richter § The wreck]] (locked — 2026-09-09) |
-| 26 | 5 | [[05-31 Tools of Man and the Wreck]] | [[Kyouka#Tools of man and the wreck (locked — 2026-09-09)\|Kyouka § Tools of man and the wreck]] (locked — 2026-09-09) |
-| 27 | 5 | [[05-32 Living Richter]] | [[Richter#Living Richter (locked — 2026-09-11)\|Richter § Living Richter]] (locked — 2026-09-11) |
-| 28 | 5 | [[05-33 Third Living Body — Spaceplane]] | [[Richter#Third living body — spaceplane (locked — 2026-09-09 / handoff 2026-09-11)\|Richter § Third living body]] — spaceplane (locked — 2026-09-09 / handoff 2026-09-11) |
-| 29 | 5 | [[05-34 Undead Richter]] | [[Richter#Undead Richter (locked — 2026-09-11)\|Richter § Undead Richter]] (locked — 2026-09-11) |
-| 30 | 5 | [[05-35 Elves and the Long Hunt]] | [[Kyouka#Elves and the long hunt (locked — 2026-09-09)\|Kyouka § Elves and the long hunt]] (locked — 2026-09-09) |
-| 31 | 5 | [[05-36 Kyouka's Fake Death]] | [[Kyouka#Fake death, wandering, surrender, seppuku (locked — 2026-09-09; womb/lock 2026-09-12)\|Kyouka § Fake death]], wandering, surrender, seppuku (locked — 2026-09-09; womb/lock 2026-09-12) |
-| 32 | 5 | [[05-37 Willow — Second Threshold]] (was `Two Thresholds`; T1 split to [[03-72 Willow — First Threshold]] — CO-28) | [[Willow]] § Pacifism — two thresholds (locked — 2026-09-12) |
-| 33 | 5 | [[05-38 Willow at the Wood-Elf Court]] | [[Willow#Diplomacy approach (locked — 2026-09-12)\|Willow § Diplomacy approach]] (locked — 2026-09-12) |
-| 34 | 5 | [[05-39 The Snow-Elf Princess]] | [[Snow Elves#The princess (locked — 2026-09-12)\|Snow Elves § The princess]] (locked — 2026-09-12) |
-| 35 | 5 | [[05-40 The Glacier Knight]] | [[Snow Elves#The glacier knight (locked — 2026-09-12)\|Snow Elves § The glacier knight]] (locked — 2026-09-12) |
-| 36 | 5 | [[05-41 The Barren-Womb Clinic]] | [[Snow Elves]] § Clinic (locked — 2026-09-12) |
-| 37 | 5 | [[05-42 Rebecca and the Princess]] | [[Rebecca Foster#Snow-elf princess (locked — 2026-09-12)\|Rebecca Foster § Snow-elf princess]] (locked — 2026-09-12) |
-| 38 | 5 | [[05-43 Water Tower]] | [[Vito_Costa#Water tower (locked — 2026-09-11)\|Vito_Costa § Water tower]] (locked — 2026-09-11) |
-| 39 | 5 | [[05-44 Pre-bat — Constantine]] | [[Constantine Aurelian#Pre-bat humiliation (locked — 2026-09-11)\|Constantine Aurelian § Pre-bat humiliation]] (locked — 2026-09-11) |
-| 40 | 5 | [[05-45 Pre-bat — II'red'uss]] | [[IIreduss#Pre-bat humiliation (locked — 2026-09-11)\|IIreduss § Pre-bat humiliation]] (locked — 2026-09-11) |
-| 41 | 5 | [[05-46 Pre-bat — Narcissah]] | [[Narcissah#Pre-bat humiliation (locked — 2026-09-11)\|Narcissah § Pre-bat humiliation]] (locked — 2026-09-11) |
-| 42 | 5 | [[05-47 Vampire-Bat Opera]] | [[Narcissah#Vampire-bat / elven-court opera (locked — 2026-09-11)\|Narcissah § Vampire-bat / elven-court opera]] (locked — 2026-09-11) |
-| 43 | 5 | [[05-48 Bat Crossing]] | [[Richter#Bat crossing (locked — 2026-09-11)\|Richter § Bat crossing]] (locked — 2026-09-11) |
-| 44 | 5 | [[05-49 The Public Square]] | [[Narcissah#Public square (replaces private hunter-corner — locked 2026-09-11)\|Narcissah § Public square]] (replaces private hunter-corner — locked 2026-09-11) |
-| 45 | 5 | [[05-45 Square Fuel]] | [[Faustina Aurelian#Square fuel (locked — 2026-09-11)\|Faustina Aurelian § Square fuel]] (locked — 2026-09-11) |
-| 46 | 5 | [[05-50 The Holy Light Ordeal]] | [[Narcissah#Holy Light ordeal (locked — 2026-09-11; Constantine's role added 2026-09-13)\|Narcissah § Holy Light ordeal]] (locked — 2026-09-11) |
-| 47 | 5 | [[05-51 Marcus Aurelian's Death]] | [[Marcus Aurelian#Death scene (locked — 2026-09-09 / 2026-09-10)\|Marcus Aurelian § Death scene]] (locked — 2026-09-09 / 2026-09-10) |
-| 48 | 5 | [[05-52 II'red'uss's Death]] | [[IIreduss#Death scene (locked — 2026-09-09 / dialogue 2026-09-10; hatch 2026-09-11)\|IIreduss § Death scene]] (locked — 2026-09-09 / dialogue 2026-09-10; hatch 2026-09-11) |
-| 49 | 5 | [[05-53 Dead-Man's Doves]] | [[Richter#Dead-man's doves (locked — 2026-09-11)\|Richter § Dead-man's doves]] (locked — 2026-09-11) |
-| 50 | 5 | [[05-54 Richter — Epilogue]] | [[Richter]] § Epilogue (locked — 2026-09-11) |
+| 21 | 2 | [[02-01 Witchery on the Page]] | [[Faustina Aurelian]] § Book II |
+| 22 | 2 | [[02-02 Kyouka Contacts the Crew]] | [[Kyouka#Book II contact with the crew (locked)\|Kyouka § Book II contact with the crew]] (locked) |
+| 23 | 2 | [[02-03 The Forgotten Cell]] | [[Faustina Aurelian#Forgotten cell (locked — 2026-09-11)\|Faustina Aurelian § Forgotten cell]] (locked — 2026-09-11) |
+| 24 | 5 | [[03-02 Kurenai and the Wreck]] | [[Tetsuyama Kurenai#The wreck (locked — 2026-09-09)\|Tetsuyama Kurenai § The wreck]] (locked — 2026-09-09) |
+| 25 | 5 | [[03-03 Richter's Wreck]] | [[Richter#The wreck (locked — 2026-09-09)\|Richter § The wreck]] (locked — 2026-09-09) |
+| 26 | 5 | [[03-04 Tools of Man and the Wreck]] | [[Kyouka#Tools of man and the wreck (locked — 2026-09-09)\|Kyouka § Tools of man and the wreck]] (locked — 2026-09-09) |
+| 27 | 5 | [[04-01 Living Richter]] | [[Richter#Living Richter (locked — 2026-09-11)\|Richter § Living Richter]] (locked — 2026-09-11) |
+| 28 | 5 | [[06-01 Third Living Body — Spaceplane]] | [[Richter#Third living body — spaceplane (locked — 2026-09-09 / handoff 2026-09-11)\|Richter § Third living body]] — spaceplane (locked — 2026-09-09 / handoff 2026-09-11) |
+| 29 | 5 | [[04-02 Undead Richter]] | [[Richter#Undead Richter (locked — 2026-09-11)\|Richter § Undead Richter]] (locked — 2026-09-11) |
+| 30 | 5 | [[04-03 Elves and the Long Hunt]] | [[Kyouka#Elves and the long hunt (locked — 2026-09-09)\|Kyouka § Elves and the long hunt]] (locked — 2026-09-09) |
+| 31 | 5 | [[04-05 Kyouka's Fake Death]] | [[Kyouka#Fake death, wandering, surrender, seppuku (locked — 2026-09-09; womb/lock 2026-09-12)\|Kyouka § Fake death]], wandering, surrender, seppuku (locked — 2026-09-09; womb/lock 2026-09-12) |
+| 32 | 5 | [[07-06 Willow — Second Threshold]] (was `Two Thresholds`; T1 split to [[03-01 Willow — First Threshold]] — CO-28) | [[Willow]] § Pacifism — two thresholds (locked — 2026-09-12) |
+| 33 | 5 | [[07-05 Willow at the Wood-Elf Court]] | [[Willow#Diplomacy approach (locked — 2026-09-12)\|Willow § Diplomacy approach]] (locked — 2026-09-12) |
+| 34 | 5 | [[07-01 The Snow-Elf Princess]] | [[Snow Elves#The princess (locked — 2026-09-12)\|Snow Elves § The princess]] (locked — 2026-09-12) |
+| 35 | 5 | [[07-02 The Glacier Knight]] | [[Snow Elves#The glacier knight (locked — 2026-09-12)\|Snow Elves § The glacier knight]] (locked — 2026-09-12) |
+| 36 | 5 | [[07-03 The Barren-Womb Clinic]] | [[Snow Elves]] § Clinic (locked — 2026-09-12) |
+| 37 | 5 | [[07-04 Rebecca and the Princess]] | [[Rebecca Foster#Snow-elf princess (locked — 2026-09-12)\|Rebecca Foster § Snow-elf princess]] (locked — 2026-09-12) |
+| 38 | 5 | [[07-07 Water Tower]] | [[Vito_Costa#Water tower (locked — 2026-09-11)\|Vito_Costa § Water tower]] (locked — 2026-09-11) |
+| 39 | 5 | [[05-02 Pre-bat — Constantine]] | [[Constantine Aurelian#Pre-bat humiliation (locked — 2026-09-11)\|Constantine Aurelian § Pre-bat humiliation]] (locked — 2026-09-11) |
+| 40 | 5 | [[05-03 Pre-bat — II'red'uss]] | [[IIreduss#Pre-bat humiliation (locked — 2026-09-11)\|IIreduss § Pre-bat humiliation]] (locked — 2026-09-11) |
+| 41 | 5 | [[05-04 Pre-bat — Narcissah]] | [[Narcissah#Pre-bat humiliation (locked — 2026-09-11)\|Narcissah § Pre-bat humiliation]] (locked — 2026-09-11) |
+| 42 | 5 | [[06-02 Vampire-Bat Opera]] | [[Narcissah#Vampire-bat / elven-court opera (locked — 2026-09-11)\|Narcissah § Vampire-bat / elven-court opera]] (locked — 2026-09-11) |
+| 43 | 5 | [[06-03 Bat Crossing]] | [[Richter#Bat crossing (locked — 2026-09-11)\|Richter § Bat crossing]] (locked — 2026-09-11) |
+| 44 | 5 | [[07-12 The Public Square]] | [[Narcissah#Public square (replaces private hunter-corner — locked 2026-09-11)\|Narcissah § Public square]] (replaces private hunter-corner — locked 2026-09-11) |
+| 45 | 5 | [[07-11 Square Fuel]] | [[Faustina Aurelian#Square fuel (locked — 2026-09-11)\|Faustina Aurelian § Square fuel]] (locked — 2026-09-11) |
+| 46 | 5 | [[07-13 The Holy Light Ordeal]] | [[Narcissah#Holy Light ordeal (locked — 2026-09-11; Constantine's role added 2026-09-13)\|Narcissah § Holy Light ordeal]] (locked — 2026-09-11) |
+| 47 | 5 | [[07-08 Marcus Aurelian's Death]] | [[Marcus Aurelian#Death scene (locked — 2026-09-09 / 2026-09-10)\|Marcus Aurelian § Death scene]] (locked — 2026-09-09 / 2026-09-10) |
+| 48 | 5 | [[07-09 II'red'uss's Death]] | [[IIreduss#Death scene (locked — 2026-09-09 / dialogue 2026-09-10; hatch 2026-09-11)\|IIreduss § Death scene]] (locked — 2026-09-09 / dialogue 2026-09-10; hatch 2026-09-11) |
+| 49 | 5 | [[07-10 Dead-Man's Doves]] | [[Richter#Dead-man's doves (locked — 2026-09-11)\|Richter § Dead-man's doves]] (locked — 2026-09-11) |
+| 50 | 5 | [[07-14 Richter — Epilogue]] | [[Richter]] § Epilogue (locked — 2026-09-11) |
 
 ## Acts 3–7 — current order (CO-28, 2026-09-24)
 
@@ -218,35 +218,35 @@ the live version of this; the table is for reading order at a glance.
 
 | Seq | Act | Scene | Book |
 |---|---|---|---|
-| 86 | 3 | [[03-72 Willow — First Threshold]] | [[Book III]] |
-| 87 | 3 | [[05-29 Kurenai and the Wreck]] | [[Book III]] |
-| 88 | 3 | [[05-30 Richter's Wreck]] | [[Book III]] |
-| 89 | 3 | [[05-31 Tools of Man and the Wreck]] | [[Book III]] |
-| 90 | 4 | [[05-32 Living Richter]] | [[Book IV]] |
-| 91 | 4 | [[05-34 Undead Richter]] | [[Book IV]] |
-| 92 | 4 | [[05-35 Elves and the Long Hunt]] | [[Book IV]] |
-| 93 | 4 | [[04-79 The Snow-Elf Princess — Origin]] | [[Book IV]] |
-| 94 | 4 | [[05-36 Kyouka's Fake Death]] | [[Book IV]] |
-| 95 | 5 | [[05-81 Kyouka — Wandering, Surrender, Seppuku]] | [[Book V]] |
-| 96 | 5 | [[05-44 Pre-bat — Constantine]] | [[Book V]] |
-| 97 | 5 | [[05-45 Pre-bat — II'red'uss]] | [[Book V]] |
-| 98 | 5 | [[05-46 Pre-bat — Narcissah]] | [[Book V]] |
-| 99 | 6 | [[05-33 Third Living Body — Spaceplane]] | [[Book VI]] |
-| 100 | 6 | [[05-47 Vampire-Bat Opera]] | [[Book VI]] |
-| 101 | 6 | [[05-48 Bat Crossing]] | [[Book VI]] |
-| 102 | 7 | [[05-39 The Snow-Elf Princess]] | [[Book VII]] |
-| 103 | 7 | [[05-40 The Glacier Knight]] | [[Book VII]] |
-| 104 | 7 | [[05-41 The Barren-Womb Clinic]] | [[Book VII]] |
-| 105 | 7 | [[05-42 Rebecca and the Princess]] | [[Book VII]] |
-| 106 | 7 | [[05-38 Willow at the Wood-Elf Court]] | [[Book VII]] |
-| 107 | 7 | [[05-37 Willow — Second Threshold]] | [[Book VII]] |
-| 108 | 7 | [[05-43 Water Tower]] | [[Book VII]] |
-| 109 | 7 | [[05-51 Marcus Aurelian's Death]] | [[Book VII]] |
-| 110 | 7 | [[05-52 II'red'uss's Death]] | [[Book VII]] |
-| 111 | 7 | [[05-53 Dead-Man's Doves]] | [[Book VII]] |
-| 112 | 7 | [[05-45 Square Fuel]] | [[Book VII]] |
-| 113 | 7 | [[05-49 The Public Square]] | [[Book VII]] |
-| 114 | 7 | [[05-50 The Holy Light Ordeal]] | [[Book VII]] |
-| 115 | 7 | [[05-54 Richter — Epilogue]] | [[Book VII]] |
+| 86 | 3 | [[03-01 Willow — First Threshold]] | [[Book III]] |
+| 87 | 3 | [[03-02 Kurenai and the Wreck]] | [[Book III]] |
+| 88 | 3 | [[03-03 Richter's Wreck]] | [[Book III]] |
+| 89 | 3 | [[03-04 Tools of Man and the Wreck]] | [[Book III]] |
+| 90 | 4 | [[04-01 Living Richter]] | [[Book IV]] |
+| 91 | 4 | [[04-02 Undead Richter]] | [[Book IV]] |
+| 92 | 4 | [[04-03 Elves and the Long Hunt]] | [[Book IV]] |
+| 93 | 4 | [[04-04 The Snow-Elf Princess — Origin]] | [[Book IV]] |
+| 94 | 4 | [[04-05 Kyouka's Fake Death]] | [[Book IV]] |
+| 95 | 5 | [[05-01 Kyouka — Wandering, Surrender, Seppuku]] | [[Book V]] |
+| 96 | 5 | [[05-02 Pre-bat — Constantine]] | [[Book V]] |
+| 97 | 5 | [[05-03 Pre-bat — II'red'uss]] | [[Book V]] |
+| 98 | 5 | [[05-04 Pre-bat — Narcissah]] | [[Book V]] |
+| 99 | 6 | [[06-01 Third Living Body — Spaceplane]] | [[Book VI]] |
+| 100 | 6 | [[06-02 Vampire-Bat Opera]] | [[Book VI]] |
+| 101 | 6 | [[06-03 Bat Crossing]] | [[Book VI]] |
+| 102 | 7 | [[07-01 The Snow-Elf Princess]] | [[Book VII]] |
+| 103 | 7 | [[07-02 The Glacier Knight]] | [[Book VII]] |
+| 104 | 7 | [[07-03 The Barren-Womb Clinic]] | [[Book VII]] |
+| 105 | 7 | [[07-04 Rebecca and the Princess]] | [[Book VII]] |
+| 106 | 7 | [[07-05 Willow at the Wood-Elf Court]] | [[Book VII]] |
+| 107 | 7 | [[07-06 Willow — Second Threshold]] | [[Book VII]] |
+| 108 | 7 | [[07-07 Water Tower]] | [[Book VII]] |
+| 109 | 7 | [[07-08 Marcus Aurelian's Death]] | [[Book VII]] |
+| 110 | 7 | [[07-09 II'red'uss's Death]] | [[Book VII]] |
+| 111 | 7 | [[07-10 Dead-Man's Doves]] | [[Book VII]] |
+| 112 | 7 | [[07-11 Square Fuel]] | [[Book VII]] |
+| 113 | 7 | [[07-12 The Public Square]] | [[Book VII]] |
+| 114 | 7 | [[07-13 The Holy Light Ordeal]] | [[Book VII]] |
+| 115 | 7 | [[07-14 Richter — Epilogue]] | [[Book VII]] |
 
 Related: [[Plot Outline]] · [[TODO]] · [[Characters]]

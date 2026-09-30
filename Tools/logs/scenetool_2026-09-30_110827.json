@@ -1,0 +1,401 @@
+{
+  "date": "2026-09-30",
+  "renames": [
+    [
+      "Scenes/Act 6/05-33 Third Living Body — Spaceplane.md",
+      "Scenes/Act 6/06-01 Third Living Body — Spaceplane.md"
+    ],
+    [
+      "Scenes/Act 6/05-48 Bat Crossing.md",
+      "Scenes/Act 6/06-03 Bat Crossing.md"
+    ],
+    [
+      "Scenes/Act 6/05-47 Vampire-Bat Opera.md",
+      "Scenes/Act 6/06-02 Vampire-Bat Opera.md"
+    ],
+    [
+      "Scenes/Act 7/05-43 Water Tower.md",
+      "Scenes/Act 7/07-07 Water Tower.md"
+    ],
+    [
+      "Scenes/Act 7/05-49 The Public Square.md",
+      "Scenes/Act 7/07-12 The Public Square.md"
+    ],
+    [
+      "Scenes/Act 7/05-45 Square Fuel.md",
+      "Scenes/Act 7/07-11 Square Fuel.md"
+    ],
+    [
+      "Scenes/Act 7/05-42 Rebecca and the Princess.md",
+      "Scenes/Act 7/07-04 Rebecca and the Princess.md"
+    ],
+    [
+      "Scenes/Act 7/05-54 Richter — Epilogue.md",
+      "Scenes/Act 7/07-14 Richter — Epilogue.md"
+    ],
+    [
+      "Scenes/Act 7/05-39 The Snow-Elf Princess.md",
+      "Scenes/Act 7/07-01 The Snow-Elf Princess.md"
+    ],
+    [
+      "Scenes/Act 7/05-41 The Barren-Womb Clinic.md",
+      "Scenes/Act 7/07-03 The Barren-Womb Clinic.md"
+    ],
+    [
+      "Scenes/Act 7/05-40 The Glacier Knight.md",
+      "Scenes/Act 7/07-02 The Glacier Knight.md"
+    ],
+    [
+      "Scenes/Act 7/05-50 The Holy Light Ordeal.md",
+      "Scenes/Act 7/07-13 The Holy Light Ordeal.md"
+    ],
+    [
+      "Scenes/Act 7/05-51 Marcus Aurelian's Death.md",
+      "Scenes/Act 7/07-08 Marcus Aurelian's Death.md"
+    ],
+    [
+      "Scenes/Act 7/05-53 Dead-Man's Doves.md",
+      "Scenes/Act 7/07-10 Dead-Man's Doves.md"
+    ],
+    [
+      "Scenes/Act 7/05-37 Willow — Second Threshold.md",
+      "Scenes/Act 7/07-06 Willow — Second Threshold.md"
+    ],
+    [
+      "Scenes/Act 7/05-38 Willow at the Wood-Elf Court.md",
+      "Scenes/Act 7/07-05 Willow at the Wood-Elf Court.md"
+    ],
+    [
+      "Scenes/Act 7/05-52 II'red'uss's Death.md",
+      "Scenes/Act 7/07-09 II'red'uss's Death.md"
+    ],
+    [
+      "Scenes/Act 3/05-30 Richter's Wreck.md",
+      "Scenes/Act 3/03-03 Richter's Wreck.md"
+    ],
+    [
+      "Scenes/Act 3/05-29 Kurenai and the Wreck.md",
+      "Scenes/Act 3/03-02 Kurenai and the Wreck.md"
+    ],
+    [
+      "Scenes/Act 3/03-72 Willow — First Threshold.md",
+      "Scenes/Act 3/03-01 Willow — First Threshold.md"
+    ],
+    [
+      "Scenes/Act 3/05-31 Tools of Man and the Wreck.md",
+      "Scenes/Act 3/03-04 Tools of Man and the Wreck.md"
+    ],
+    [
+      "Scenes/Act 5/05-81 Kyouka — Wandering, Surrender, Seppuku.md",
+      "Scenes/Act 5/05-01 Kyouka — Wandering, Surrender, Seppuku.md"
+    ],
+    [
+      "Scenes/Act 5/05-45 Pre-bat — II'red'uss.md",
+      "Scenes/Act 5/05-03 Pre-bat — II'red'uss.md"
+    ],
+    [
+      "Scenes/Act 5/05-46 Pre-bat — Narcissah.md",
+      "Scenes/Act 5/05-04 Pre-bat — Narcissah.md"
+    ],
+    [
+      "Scenes/Act 5/05-44 Pre-bat — Constantine.md",
+      "Scenes/Act 5/05-02 Pre-bat — Constantine.md"
+    ],
+    [
+      "Scenes/Act 2/02-26 Witchery on the Page.md",
+      "Scenes/Act 2/02-01 Witchery on the Page.md"
+    ],
+    [
+      "Scenes/Act 2/02-27 Kyouka Contacts the Crew.md",
+      "Scenes/Act 2/02-02 Kyouka Contacts the Crew.md"
+    ],
+    [
+      "Scenes/Act 2/02-28 The Forgotten Cell.md",
+      "Scenes/Act 2/02-03 The Forgotten Cell.md"
+    ],
+    [
+      "Scenes/Act 4/05-35 Elves and the Long Hunt.md",
+      "Scenes/Act 4/04-03 Elves and the Long Hunt.md"
+    ],
+    [
+      "Scenes/Act 4/04-79 The Snow-Elf Princess — Origin.md",
+      "Scenes/Act 4/04-04 The Snow-Elf Princess — Origin.md"
+    ],
+    [
+      "Scenes/Act 4/05-34 Undead Richter.md",
+      "Scenes/Act 4/04-02 Undead Richter.md"
+    ],
+    [
+      "Scenes/Act 4/05-32 Living Richter.md",
+      "Scenes/Act 4/04-01 Living Richter.md"
+    ],
+    [
+      "Scenes/Act 4/05-36 Kyouka's Fake Death.md",
+      "Scenes/Act 4/04-05 Kyouka's Fake Death.md"
+    ]
+  ],
+  "links": {
+    "05-33 Third Living Body — Spaceplane": "06-01 Third Living Body — Spaceplane",
+    "05-48 Bat Crossing": "06-03 Bat Crossing",
+    "05-47 Vampire-Bat Opera": "06-02 Vampire-Bat Opera",
+    "05-43 Water Tower": "07-07 Water Tower",
+    "05-49 The Public Square": "07-12 The Public Square",
+    "05-45 Square Fuel": "07-11 Square Fuel",
+    "05-42 Rebecca and the Princess": "07-04 Rebecca and the Princess",
+    "05-54 Richter — Epilogue": "07-14 Richter — Epilogue",
+    "05-39 The Snow-Elf Princess": "07-01 The Snow-Elf Princess",
+    "05-41 The Barren-Womb Clinic": "07-03 The Barren-Womb Clinic",
+    "05-40 The Glacier Knight": "07-02 The Glacier Knight",
+    "05-50 The Holy Light Ordeal": "07-13 The Holy Light Ordeal",
+    "05-51 Marcus Aurelian's Death": "07-08 Marcus Aurelian's Death",
+    "05-53 Dead-Man's Doves": "07-10 Dead-Man's Doves",
+    "05-37 Willow — Second Threshold": "07-06 Willow — Second Threshold",
+    "05-38 Willow at the Wood-Elf Court": "07-05 Willow at the Wood-Elf Court",
+    "05-52 II'red'uss's Death": "07-09 II'red'uss's Death",
+    "05-30 Richter's Wreck": "03-03 Richter's Wreck",
+    "05-29 Kurenai and the Wreck": "03-02 Kurenai and the Wreck",
+    "03-72 Willow — First Threshold": "03-01 Willow — First Threshold",
+    "05-31 Tools of Man and the Wreck": "03-04 Tools of Man and the Wreck",
+    "05-81 Kyouka — Wandering, Surrender, Seppuku": "05-01 Kyouka — Wandering, Surrender, Seppuku",
+    "05-45 Pre-bat — II'red'uss": "05-03 Pre-bat — II'red'uss",
+    "05-46 Pre-bat — Narcissah": "05-04 Pre-bat — Narcissah",
+    "05-44 Pre-bat — Constantine": "05-02 Pre-bat — Constantine",
+    "02-26 Witchery on the Page": "02-01 Witchery on the Page",
+    "02-27 Kyouka Contacts the Crew": "02-02 Kyouka Contacts the Crew",
+    "02-28 The Forgotten Cell": "02-03 The Forgotten Cell",
+    "05-35 Elves and the Long Hunt": "04-03 Elves and the Long Hunt",
+    "04-79 The Snow-Elf Princess — Origin": "04-04 The Snow-Elf Princess — Origin",
+    "05-34 Undead Richter": "04-02 Undead Richter",
+    "05-32 Living Richter": "04-01 Living Richter",
+    "05-36 Kyouka's Fake Death": "04-05 Kyouka's Fake Death"
+  },
+  "fields": [
+    [
+      "05-33 Third Living Body — Spaceplane",
+      {
+        "sequence": 1,
+        "chapter": 1
+      }
+    ],
+    [
+      "05-48 Bat Crossing",
+      {
+        "sequence": 3,
+        "chapter": 3
+      }
+    ],
+    [
+      "05-47 Vampire-Bat Opera",
+      {
+        "sequence": 2,
+        "chapter": 2
+      }
+    ],
+    [
+      "05-43 Water Tower",
+      {
+        "sequence": 7
+      }
+    ],
+    [
+      "05-49 The Public Square",
+      {
+        "sequence": 12,
+        "chapter": 12
+      }
+    ],
+    [
+      "05-45 Square Fuel",
+      {
+        "sequence": 11,
+        "chapter": 11
+      }
+    ],
+    [
+      "05-42 Rebecca and the Princess",
+      {
+        "sequence": 4,
+        "chapter": 4
+      }
+    ],
+    [
+      "05-54 Richter — Epilogue",
+      {
+        "sequence": 14,
+        "chapter": 14
+      }
+    ],
+    [
+      "05-39 The Snow-Elf Princess",
+      {
+        "sequence": 1,
+        "chapter": 1
+      }
+    ],
+    [
+      "05-41 The Barren-Womb Clinic",
+      {
+        "sequence": 3,
+        "chapter": 3
+      }
+    ],
+    [
+      "05-40 The Glacier Knight",
+      {
+        "sequence": 2,
+        "chapter": 2
+      }
+    ],
+    [
+      "05-50 The Holy Light Ordeal",
+      {
+        "sequence": 13,
+        "chapter": 13
+      }
+    ],
+    [
+      "05-51 Marcus Aurelian's Death",
+      {
+        "sequence": 8,
+        "chapter": 8
+      }
+    ],
+    [
+      "05-53 Dead-Man's Doves",
+      {
+        "sequence": 10,
+        "chapter": 10
+      }
+    ],
+    [
+      "05-37 Willow — Second Threshold",
+      {
+        "sequence": 6,
+        "chapter": 6
+      }
+    ],
+    [
+      "05-38 Willow at the Wood-Elf Court",
+      {
+        "sequence": 5,
+        "chapter": 5
+      }
+    ],
+    [
+      "05-52 II'red'uss's Death",
+      {
+        "sequence": 9,
+        "chapter": 9
+      }
+    ],
+    [
+      "05-30 Richter's Wreck",
+      {
+        "sequence": 3
+      }
+    ],
+    [
+      "05-29 Kurenai and the Wreck",
+      {
+        "sequence": 2,
+        "chapter": 2
+      }
+    ],
+    [
+      "03-72 Willow — First Threshold",
+      {
+        "sequence": 1,
+        "chapter": 1
+      }
+    ],
+    [
+      "05-31 Tools of Man and the Wreck",
+      {
+        "sequence": 4,
+        "chapter": 4
+      }
+    ],
+    [
+      "05-81 Kyouka — Wandering, Surrender, Seppuku",
+      {
+        "sequence": 1,
+        "chapter": 1
+      }
+    ],
+    [
+      "05-45 Pre-bat — II'red'uss",
+      {
+        "sequence": 3,
+        "chapter": 3
+      }
+    ],
+    [
+      "05-46 Pre-bat — Narcissah",
+      {
+        "sequence": 4,
+        "chapter": 4
+      }
+    ],
+    [
+      "05-44 Pre-bat — Constantine",
+      {
+        "sequence": 2,
+        "chapter": 2
+      }
+    ],
+    [
+      "02-26 Witchery on the Page",
+      {
+        "sequence": 1,
+        "chapter": 1
+      }
+    ],
+    [
+      "02-27 Kyouka Contacts the Crew",
+      {
+        "sequence": 2
+      }
+    ],
+    [
+      "02-28 The Forgotten Cell",
+      {
+        "sequence": 3,
+        "chapter": 3
+      }
+    ],
+    [
+      "05-35 Elves and the Long Hunt",
+      {
+        "sequence": 3,
+        "chapter": 3
+      }
+    ],
+    [
+      "04-79 The Snow-Elf Princess — Origin",
+      {
+        "sequence": 4
+      }
+    ],
+    [
+      "05-34 Undead Richter",
+      {
+        "sequence": 2,
+        "chapter": 2
+      }
+    ],
+    [
+      "05-32 Living Richter",
+      {
+        "sequence": 1,
+        "chapter": 1
+      }
+    ],
+    [
+      "05-36 Kyouka's Fake Death",
+      {
+        "sequence": 5,
+        "chapter": 5
+      }
+    ]
+  ]
+}

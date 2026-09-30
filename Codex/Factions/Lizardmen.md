@@ -135,11 +135,11 @@ The old flame is Narcissah's adoptive mother (married-couple bit with II'red'uss
 
 ### Crossing mirror (locked — 2026-09-15)
 
-Mirror of II'red'uss slinging [[Richter]]'s head under himself on flight: Narcissah flies with mother's head slung under her as conversation partner; mother's phylactery in Narcissah's headdress. Scene note: [[05-48 Bat Crossing]].
+Mirror of II'red'uss slinging [[Richter]]'s head under himself on flight: Narcissah flies with mother's head slung under her as conversation partner; mother's phylactery in Narcissah's headdress. Scene note: [[06-03 Bat Crossing]].
 
 ### Final plague airborne; mother's fate resolved (locked — 2026-09-15)
 
-On arrival Narcissah sets up a plague workshop; greatest masterpiece = **airborne necromantic plague**. Previously barred from developing it (**who barred = OPEN — do not invent**). Airborne plague = the final plague the podium monologue announces in [[05-49 The Public Square]]. Mother sacrifices herself and phylactery to empower the plague. **Existing bat plague stays blood/saliva/waterborne.** Airborne is a separate later creation.
+On arrival Narcissah sets up a plague workshop; greatest masterpiece = **airborne necromantic plague**. Previously barred from developing it (**who barred = OPEN — do not invent**). Airborne plague = the final plague the podium monologue announces in [[07-12 The Public Square]]. Mother sacrifices herself and phylactery to empower the plague. **Existing bat plague stays blood/saliva/waterborne.** Airborne is a separate later creation.
 
 Both plagues are anchored through Narcissah (thrall connection for mosquitoes / breeding-pit herding; airborne also bound through her — father unavailable for anchoring). Death echo / holy-light echo: [[Narcissah]] § Anchoring.
 
@@ -324,7 +324,7 @@ This has produced a **deep network of subterranean bunkers** into which producti
 - Small flying forms can cross to the human continent without detection
 - They bite sleeping animals and humans, creating contagious zombies with an instinct to bite the living and spread the plague, and their urine contains the waterborne strain of the plague that is used to poison wells.  They need to drink blood to make more urine, however, much like real vampire bats, and they produce more urine similarly quickly.
 - So long as intelligent, ageless, tireless vampire bats can create new patient zeros and slip away, the zombies keep returning and cities keep requiring quarantine
-- **Distinct later creation (locked — 2026-09-15):** Narcissah's greatest masterpiece after arrival is a separate **airborne** necromantic plague (podium monologue in [[05-49 The Public Square]]); mother sacrifices herself and phylactery to empower it. Not a retcon of the bat vector — a second plague. See § The old flame · Final plague airborne; [[Narcissah]] § Crossing mirror and the plague workshop.
+- **Distinct later creation (locked — 2026-09-15):** Narcissah's greatest masterpiece after arrival is a separate **airborne** necromantic plague (podium monologue in [[07-12 The Public Square]]); mother sacrifices herself and phylactery to empower it. Not a retcon of the bat vector — a second plague. See § The old flame · Final plague airborne; [[Narcissah]] § Crossing mirror and the plague workshop.
 
 ### Phase 4 — Final conflict character
 

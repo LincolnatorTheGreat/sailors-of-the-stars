@@ -42,14 +42,14 @@ Sources: the organ room and the lunch — [[Thalestris#Saxton relationship (lock
 
 | Seq | Scene | Note |
 |---|---|---|
-| 81 | [[05-81 Kyouka — Wandering, Surrender, Seppuku]] | New (split from 05-36, CO-28) |
-| 82 | [[05-44 Pre-bat — Constantine]] | Pre-bat trilogy = Book V (the books close the labour-firm scheme; the declaration is in the final third) |
-| 83 | [[05-45 Pre-bat — II'red'uss]] |  |
-| 84 | [[05-46 Pre-bat — Narcissah]] |  |
+| 81 | [[05-01 Kyouka — Wandering, Surrender, Seppuku]] | New (split from 05-36, CO-28) |
+| 82 | [[05-02 Pre-bat — Constantine]] | Pre-bat trilogy = Book V (the books close the labour-firm scheme; the declaration is in the final third) |
+| 83 | [[05-03 Pre-bat — II'red'uss]] |  |
+| 84 | [[05-04 Pre-bat — Narcissah]] |  |
 
 ## Kyouka's thread in Book V (locked — 2026-09-24; CO-28)
 
-- Wandering; *[[Lucerna Davidis]]*; surrender; seppuku: [[05-81 Kyouka — Wandering, Surrender, Seppuku]].
+- Wandering; *[[Lucerna Davidis]]*; surrender; seppuku: [[05-01 Kyouka — Wandering, Surrender, Seppuku]].
 
 ## Lizardmen Invasion & Nuclear Reveal
 

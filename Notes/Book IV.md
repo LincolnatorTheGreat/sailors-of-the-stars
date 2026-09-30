@@ -28,18 +28,18 @@ Lincoln's words, condensed (CO-28 Part 1):
 
 | Seq | Scene | Note |
 |---|---|---|
-| 76 | [[05-32 Living Richter]] | The copy wakes on *Astrassil* after the wreck; swarm admiral until Book V |
-| 77 | [[05-34 Undead Richter]] | **Early Book IV** — Narcissah brings the head to II'red'uss on the slaver ship that carries Restituta (CO-28 Part 4.1) |
-| 78 | [[05-35 Elves and the Long Hunt]] | The elf campaign itself happens off-page between Books III and IV; the colonists learn of it when the wood elves ask for help |
-| 79 | [[04-79 The Snow-Elf Princess — Origin]] | New (split from 05-39, CO-28) |
-| 80 | [[05-36 Kyouka's Fake Death]] | Book IV half (split, CO-28); its Book V half is [[05-81 Kyouka — Wandering, Surrender, Seppuku]] |
+| 76 | [[04-01 Living Richter]] | The copy wakes on *Astrassil* after the wreck; swarm admiral until Book V |
+| 77 | [[04-02 Undead Richter]] | **Early Book IV** — Narcissah brings the head to II'red'uss on the slaver ship that carries Restituta (CO-28 Part 4.1) |
+| 78 | [[04-03 Elves and the Long Hunt]] | The elf campaign itself happens off-page between Books III and IV; the colonists learn of it when the wood elves ask for help |
+| 79 | [[04-04 The Snow-Elf Princess — Origin]] | New (split from 05-39, CO-28) |
+| 80 | [[04-05 Kyouka's Fake Death]] | Book IV half (split, CO-28); its Book V half is [[05-01 Kyouka — Wandering, Surrender, Seppuku]] |
 
 ## Kyouka's thread in Book IV (locked — 2026-09-24; CO-28)
 
-- The off-page elf campaign → the wood elves' plea: [[05-35 Elves and the Long Hunt]] · [[04-79 The Snow-Elf Princess — Origin]].
-- The long hunt; the hag's death; the refused 30 kt shot: [[05-35 Elves and the Long Hunt]] · § Kyouka's hunt built the net (below).
+- The off-page elf campaign → the wood elves' plea: [[04-03 Elves and the Long Hunt]] · [[04-04 The Snow-Elf Princess — Origin]].
+- The long hunt; the hag's death; the refused 30 kt shot: [[04-03 Elves and the Long Hunt]] · § Kyouka's hunt built the net (below).
 - [[Constantine Aurelian|Constantine]]'s near-capture in the capital: [[Constantine Aurelian#The Kyouka near-capture (locked — 2026-09-19)|Constantine Aurelian § The Kyouka near-capture]].
-- The fake death: [[05-36 Kyouka's Fake Death]].
+- The fake death: [[04-05 Kyouka's Fake Death]].
 
 ## Kyouka's hunt built the net (locked — 2026-09-09)
 
@@ -57,7 +57,7 @@ Detail and beat order: [[Kyouka]] · [[Tullia]] · [[Richter]].
 
 *~~Book 3~~ superseded — CO-28 (derived — CO-28):* the elf revelation is now Book IV, so [[Sasha Veld]] builds the MRBM arsenal in **Book IV**, and it is first used at the start of **[[Book V]]**.
 
-[[Sasha Veld]] begins building the MRBM arsenal after the **elf-mass-rape revelation** ([[05-35 Elves and the Long Hunt]]) — her friendship with [[Willow]] and the horror of what was done to the elves give her a personal motive to build something able to finally kill [[Kyouka]]. Full detail: [[Sasha Veld]] § The arsenal she built · [[Endgame Locks]] § Nuclear reveal.
+[[Sasha Veld]] begins building the MRBM arsenal after the **elf-mass-rape revelation** ([[04-03 Elves and the Long Hunt]]) — her friendship with [[Willow]] and the horror of what was done to the elves give her a personal motive to build something able to finally kill [[Kyouka]]. Full detail: [[Sasha Veld]] § The arsenal she built · [[Endgame Locks]] § Nuclear reveal.
 
 ### Longinus and Dragonfly in Book IV (locked — 2026-09-25; CO-29)
 
@@ -87,7 +87,7 @@ This is the core political outcome of ~~Books 3–4~~ **Book IV** *(superseded �
 ## Other Book IV placements (locked — 2026-09-24; CO-28)
 
 - **Restituta side story (early Book IV):** [[Restituta]], a household servant in [[IIreduss|II'red'uss]]'s home, introduces the lizardmen to the reader, along with [[Narcissah]], II'red'uss and [[Marcus Aurelian|Marcus the chair]] as characters. **The reader learns of the invasion planning through Marcus's conversations with her.** **The undead army is not shown in Book IV** except through Restituta's view from inside II'red'uss's household.
-- **Early in Book IV** [[Narcissah]] takes [[Richter]] (the head) from the wreck and brings it back to II'red'uss **on the same ship as the slave traders [[Thalestris]] sold Restituta to** ([[05-34 Undead Richter]]).
+- **Early in Book IV** [[Narcissah]] takes [[Richter]] (the head) from the wreck and brings it back to II'red'uss **on the same ship as the slave traders [[Thalestris]] sold Restituta to** ([[04-02 Undead Richter]]).
 - ~~Gunboat diplomacy with the **aircraft carrier**~~ **carrier air-show visit, reminiscent of Perry** *(superseded — CO-29, as applied to the Kitsune visit)*, with [[Saxton Hale]]; **[[Laelius Terentius|Laelius]] becomes an admiral**; his ~~**Commodore Perry harbour entrance in the [[Kitsune Empire]]**~~ **harbour entrance in the [[Kitsune Empire]], a showy air show only reminiscent of Perry** *(superseded — CO-29)*; his **romance with Tamamo's successor** ([[Suzu — Tamamo's successor daughter|Suzu]]). Carrier timing (commissioned end of Book III vs arrives in Book IV) is CO-28 Part 6 item 7 — open.
 - **[[Thalestris]] and her submarine.** Earlier Thalestris–Saxton cat-and-mouse in Book IV consists of boarding captures ending in rescues, per [[Glyke]]'s lock ("except the submarine").
 - **Ends on a loose thread:** Saxton is kidnapped into Thalestris's submarine by a **teleporting [[Glyke]]**. The existing lock still applies: his tracker can't broadcast through the ocean surface, so no rescue is possible.

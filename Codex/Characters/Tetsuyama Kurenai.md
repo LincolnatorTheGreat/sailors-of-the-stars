@@ -68,7 +68,7 @@ See [[Saxton Hale#The first attempt (locked — 2026-09-16)|Saxton Hale § The f
 
 ## The wreck (locked — 2026-09-09)
 
-Moved to scene → [[05-29 Kurenai and the Wreck]]
+Moved to scene → [[03-02 Kurenai and the Wreck]]
 
 ## Marriage terms (locked — 2026-09-09)
 

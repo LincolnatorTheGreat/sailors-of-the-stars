@@ -40,15 +40,15 @@ Suggested: late Book II **or** Book III — after Empress assembly, before main 
 - [x] **Book III** (Act 3) as series mid-point set piece
 - [ ] Stay parked in Act 5 for now (defer)
 
-**Decision (CO-28, 2026-09-24):** the wreck cluster goes to **Book III** — [[05-29 Kurenai and the Wreck]] (seq 73), [[05-30 Richter's Wreck]] (74), [[05-31 Tools of Man and the Wreck]] (75); Book III ends with Kyouka gone. [[05-32 Living Richter]] is **Book IV** (76). Relative order kept as filed; internal order is a CO-28 Part 6 flag.
+**Decision (CO-28, 2026-09-24):** the wreck cluster goes to **Book III** — [[03-02 Kurenai and the Wreck]] (seq 73), [[03-03 Richter's Wreck]] (74), [[03-04 Tools of Man and the Wreck]] (75); Book III ends with Kyouka gone. [[04-01 Living Richter]] is **Book IV** (76). Relative order kept as filed; internal order is a CO-28 Part 6 flag.
 
 ### 2. Duplicates — which basename survives
 
 | Beat | Candidates | Suggested keep | Archive / pointer losers |
 |------|------------|----------------|--------------------------|
-| Clinic | [[05-41 The Barren-Womb Clinic]] · [[05-42 Rebecca and the Princess]] | 05-41 | 05-42 |
-| Water tower | [[05-43 Water Tower]] · [[05-51 Marcus Aurelian's Death]] · [[05-52 II'red'uss's Death]] | 05-52 (full hatch) | fold 05-43 + 05-51 into notes / archive |
-| Pre-bat trilogy | [[05-44 Pre-bat — Constantine]] · [[05-45 Pre-bat — II'red'uss]] · [[05-46 Pre-bat — Narcissah]] | one scene + POV in SceneNotes **or** keep all three as Endgame | _(pick)_ |
+| Clinic | [[07-03 The Barren-Womb Clinic]] · [[07-04 Rebecca and the Princess]] | 05-41 | 05-42 |
+| Water tower | [[07-07 Water Tower]] · [[07-08 Marcus Aurelian's Death]] · [[07-09 II'red'uss's Death]] | 05-52 (full hatch) | fold 05-43 + 05-51 into notes / archive |
+| Pre-bat trilogy | [[05-02 Pre-bat — Constantine]] · [[05-03 Pre-bat — II'red'uss]] · [[05-04 Pre-bat — Narcissah]] | one scene + POV in SceneNotes **or** keep all three as Endgame | _(pick)_ |
 
 - [ ] Clinic: keep 05-41, retire 05-42
 - [ ] Water tower: keep 05-52, retire 05-43 + 05-51 as separate scenes
@@ -56,18 +56,18 @@ Suggested: late Book II **or** Book III — after Empress assembly, before main 
 - [ ] Pre-bat: collapse to one scene + notes
 - [ ] Override noted below
 
-**Decision (CO-28, 2026-09-24):** pre-bat stays as **three scenes, in Book V** ([[05-44 Pre-bat — Constantine]] 82 · [[05-45 Pre-bat — II'red'uss]] 83 · [[05-46 Pre-bat — Narcissah]] 84). Clinic (05-41 vs 05-42) and water tower (05-43 / 05-51 / 05-52) duplicates: **not decided** — CO-28 Part 6 item 3; both kept, placed in Book VII.
+**Decision (CO-28, 2026-09-24):** pre-bat stays as **three scenes, in Book V** ([[05-02 Pre-bat — Constantine]] 82 · [[05-03 Pre-bat — II'red'uss]] 83 · [[05-04 Pre-bat — Narcissah]] 84). Clinic (05-41 vs 05-42) and water tower (05-43 / 05-51 / 05-52) duplicates: **not decided** — CO-28 Part 6 item 3; both kept, placed in Book VII.
 
 ### 3. Must-split before move
 
-- [x] [[05-37 Willow — Second Threshold|05-37 Willow — Two Thresholds]] → T1 (pre–elf campaign) + T2 (late bat-arc)
-- [x] [[05-36 Kyouka's Fake Death]] → hunt/wander half + nuke/main-ship surrender half
-- [x] [[05-39 The Snow-Elf Princess]] → hunt origin vs early-bat arrival (or keep as one multi-era note)
+- [x] [[07-06 Willow — Second Threshold|05-37 Willow — Two Thresholds]] → T1 (pre–elf campaign) + T2 (late bat-arc)
+- [x] [[04-05 Kyouka's Fake Death]] → hunt/wander half + nuke/main-ship surrender half
+- [x] [[07-01 The Snow-Elf Princess]] → hunt origin vs early-bat arrival (or keep as one multi-era note)
 
 **Decision (CO-28, 2026-09-24):** all three splits done.
-- [[05-36 Kyouka's Fake Death]] keeps the Book IV half (trigger, fake death, disguise, unfinished womb, lock breaking) → Act 4, seq 80; new [[05-81 Kyouka — Wandering, Surrender, Seppuku]] → Act 5, seq 81.
-- `05-37 Willow — Two Thresholds` → retitled [[05-37 Willow — Second Threshold]] (threshold 2, Act 7, seq 93); new [[03-72 Willow — First Threshold]] (childhood origin + threshold 1, Act 3, seq 72).
-- [[05-39 The Snow-Elf Princess]] keeps the arrival (Act 7, seq 88); new [[04-79 The Snow-Elf Princess — Origin]] (Act 4, seq 79).
+- [[04-05 Kyouka's Fake Death]] keeps the Book IV half (trigger, fake death, disguise, unfinished womb, lock breaking) → Act 4, seq 80; new [[05-01 Kyouka — Wandering, Surrender, Seppuku]] → Act 5, seq 81.
+- `05-37 Willow — Two Thresholds` → retitled [[07-06 Willow — Second Threshold]] (threshold 2, Act 7, seq 93); new [[03-01 Willow — First Threshold]] (childhood origin + threshold 1, Act 3, seq 72).
+- [[07-01 The Snow-Elf Princess]] keeps the arrival (Act 7, seq 88); new [[04-04 The Snow-Elf Princess — Origin]] (Act 4, seq 79).
 
 ---
 
@@ -77,33 +77,33 @@ Suggested home is the audit recommendation. **OK** = you accept it for Phase B.
 
 | Scene | Suggested home | Conf. | OK | Needs split | Stay Endgame | Unclear | Notes |
 |-------|----------------|-------|----|-------------|--------------|---------|-------|
-| [[05-29 Kurenai and the Wreck]] | Late II or III | med | [ ] | [ ] | [ ] | [ ] | With wreck cluster · **CO-28 → Book III · seq 73** |
-| [[05-30 Richter's Wreck]] | Late II or III | med–high | [ ] | [ ] | [ ] | [ ] | Placement lock: after Empress arc · **CO-28 → Book III · seq 74** |
-| [[05-31 Tools of Man and the Wreck]] | Late II or III | med–high | [ ] | [ ] | [ ] | [ ] | Same cluster; then elf campaign choice · **CO-28 → Book III · seq 75** |
-| [[05-32 Living Richter]] | III–IV bridge | med | [ ] | [ ] | [ ] | [ ] | Aftermath; spans hunt years · **CO-28 → Book IV · seq 76** |
-| [[05-33 Third Living Body — Spaceplane]] | Endgame | high | [ ] | [ ] | [ ] | [ ] | Main ship arrives · **CO-28 → Book VI · seq 85** |
-| [[05-34 Undead Richter]] | III–V boundary | low–med | [ ] | [ ] | [ ] | [ ] | After wreck, before bats; book # unlocked · **CO-28 → Book IV (early) · seq 77** |
-| [[05-35 Elves and the Long Hunt]] | Multi-book / unclear slot | med | [ ] | [ ] | [ ] | [ ] | Synopsis dump; not one Act · **CO-28 → Book IV · seq 78** |
-| [[05-36 Kyouka's Fake Death]] | Split: IV? + Endgame | high split | [ ] | [ ] | [ ] | [ ] | Bundles mid + endgame · **CO-28 → split: Book IV · seq 80 + [[05-81 Kyouka — Wandering, Surrender, Seppuku]] Book V · seq 81** |
-| [[05-37 Willow — Second Threshold\|05-37 Willow — Two Thresholds]] | Split: late II + Endgame | high | [ ] | [ ] | [ ] | [ ] | Two eras in one file · **CO-28 → split: [[03-72 Willow — First Threshold]] Book III · seq 72 + retitled remainder Book VII · seq 93** |
-| [[05-38 Willow at the Wood-Elf Court]] | Endgame | high | [ ] | [ ] | [ ] | [ ] | Salting clock · **CO-28 → Book VII · seq 92** |
-| [[05-39 The Snow-Elf Princess]] | Origin III–IV; arrival V | med | [ ] | [ ] | [ ] | [ ] | Consider split · **CO-28 → split: [[04-79 The Snow-Elf Princess — Origin]] Book IV · seq 79 + arrival Book VII · seq 88** |
-| [[05-40 The Glacier Knight]] | Early V → late V death | med | [ ] | [ ] | [ ] | [ ] | Arrival vs death may split later · **CO-28 → Book VII · seq 89** |
-| [[05-41 The Barren-Womb Clinic]] | Endgame | high | [ ] | [ ] | [ ] | [ ] | Keep candidate · **CO-28 → Book VII · seq 90 (duplicate question open)** |
-| [[05-42 Rebecca and the Princess]] | Endgame — **dup of 41** | high | [ ] | [ ] | [ ] | [ ] | Merge/retire · **CO-28 → Book VII · seq 91 (duplicate question open)** |
-| [[05-43 Water Tower]] | Endgame — **slice of 52** | high | [ ] | [ ] | [ ] | [ ] | Vito line only · **CO-28 → Book VII · seq 94 (duplicate question open)** |
-| [[05-44 Pre-bat — Constantine]] | Endgame | high | [ ] | [ ] | [ ] | [ ] | POV fork · **CO-28 → Book V · seq 82** |
-| [[05-45 Pre-bat — II'red'uss]] | Endgame | high | [ ] | [ ] | [ ] | [ ] | **sequence 45 collision** · **CO-28 → Book V · seq 83** |
-| [[05-45 Square Fuel]] | Endgame | high | [ ] | [ ] | [ ] | [ ] | Same night as Public Square; **sequence 45 collision** · **CO-28 → Book VII · seq 98** |
-| [[05-46 Pre-bat — Narcissah]] | Endgame | high | [ ] | [ ] | [ ] | [ ] | POV fork · **CO-28 → Book V · seq 84** |
-| [[05-47 Vampire-Bat Opera]] | Endgame | high | [ ] | [ ] | [ ] | [ ] | **CO-28 → Book VI finale · seq 86** |
-| [[05-48 Bat Crossing]] | Endgame | high | [ ] | [ ] | [ ] | [ ] | **CO-28 → Book VI finale · seq 87** |
-| [[05-49 The Public Square]] | Endgame | high | [ ] | [ ] | [ ] | [ ] | Climax · **CO-28 → Book VII · seq 99** |
-| [[05-50 The Holy Light Ordeal]] | Endgame | high | [ ] | [ ] | [ ] | [ ] | After square · **CO-28 → Book VII · seq 100** |
-| [[05-51 Marcus Aurelian's Death]] | Endgame — same beat as 52 | high | [ ] | [ ] | [ ] | [ ] | Merge candidate · **CO-28 → Book VII · seq 95** |
-| [[05-52 II'red'uss's Death]] | Endgame | high | [ ] | [ ] | [ ] | [ ] | Canonical hatch · **CO-28 → Book VII · seq 96** |
-| [[05-53 Dead-Man's Doves]] | Endgame | high | [ ] | [ ] | [ ] | [ ] | · **CO-28 → Book VII · seq 97** |
-| [[05-54 Richter — Epilogue]] | Epilogue | high | [ ] | [ ] | [ ] | [ ] | End of last book · **CO-28 → Book VII · seq 101** |
+| [[03-02 Kurenai and the Wreck]] | Late II or III | med | [ ] | [ ] | [ ] | [ ] | With wreck cluster · **CO-28 → Book III · seq 73** |
+| [[03-03 Richter's Wreck]] | Late II or III | med–high | [ ] | [ ] | [ ] | [ ] | Placement lock: after Empress arc · **CO-28 → Book III · seq 74** |
+| [[03-04 Tools of Man and the Wreck]] | Late II or III | med–high | [ ] | [ ] | [ ] | [ ] | Same cluster; then elf campaign choice · **CO-28 → Book III · seq 75** |
+| [[04-01 Living Richter]] | III–IV bridge | med | [ ] | [ ] | [ ] | [ ] | Aftermath; spans hunt years · **CO-28 → Book IV · seq 76** |
+| [[06-01 Third Living Body — Spaceplane]] | Endgame | high | [ ] | [ ] | [ ] | [ ] | Main ship arrives · **CO-28 → Book VI · seq 85** |
+| [[04-02 Undead Richter]] | III–V boundary | low–med | [ ] | [ ] | [ ] | [ ] | After wreck, before bats; book # unlocked · **CO-28 → Book IV (early) · seq 77** |
+| [[04-03 Elves and the Long Hunt]] | Multi-book / unclear slot | med | [ ] | [ ] | [ ] | [ ] | Synopsis dump; not one Act · **CO-28 → Book IV · seq 78** |
+| [[04-05 Kyouka's Fake Death]] | Split: IV? + Endgame | high split | [ ] | [ ] | [ ] | [ ] | Bundles mid + endgame · **CO-28 → split: Book IV · seq 80 + [[05-01 Kyouka — Wandering, Surrender, Seppuku]] Book V · seq 81** |
+| [[07-06 Willow — Second Threshold\|05-37 Willow — Two Thresholds]] | Split: late II + Endgame | high | [ ] | [ ] | [ ] | [ ] | Two eras in one file · **CO-28 → split: [[03-01 Willow — First Threshold]] Book III · seq 72 + retitled remainder Book VII · seq 93** |
+| [[07-05 Willow at the Wood-Elf Court]] | Endgame | high | [ ] | [ ] | [ ] | [ ] | Salting clock · **CO-28 → Book VII · seq 92** |
+| [[07-01 The Snow-Elf Princess]] | Origin III–IV; arrival V | med | [ ] | [ ] | [ ] | [ ] | Consider split · **CO-28 → split: [[04-04 The Snow-Elf Princess — Origin]] Book IV · seq 79 + arrival Book VII · seq 88** |
+| [[07-02 The Glacier Knight]] | Early V → late V death | med | [ ] | [ ] | [ ] | [ ] | Arrival vs death may split later · **CO-28 → Book VII · seq 89** |
+| [[07-03 The Barren-Womb Clinic]] | Endgame | high | [ ] | [ ] | [ ] | [ ] | Keep candidate · **CO-28 → Book VII · seq 90 (duplicate question open)** |
+| [[07-04 Rebecca and the Princess]] | Endgame — **dup of 41** | high | [ ] | [ ] | [ ] | [ ] | Merge/retire · **CO-28 → Book VII · seq 91 (duplicate question open)** |
+| [[07-07 Water Tower]] | Endgame — **slice of 52** | high | [ ] | [ ] | [ ] | [ ] | Vito line only · **CO-28 → Book VII · seq 94 (duplicate question open)** |
+| [[05-02 Pre-bat — Constantine]] | Endgame | high | [ ] | [ ] | [ ] | [ ] | POV fork · **CO-28 → Book V · seq 82** |
+| [[05-03 Pre-bat — II'red'uss]] | Endgame | high | [ ] | [ ] | [ ] | [ ] | **sequence 45 collision** · **CO-28 → Book V · seq 83** |
+| [[07-11 Square Fuel]] | Endgame | high | [ ] | [ ] | [ ] | [ ] | Same night as Public Square; **sequence 45 collision** · **CO-28 → Book VII · seq 98** |
+| [[05-04 Pre-bat — Narcissah]] | Endgame | high | [ ] | [ ] | [ ] | [ ] | POV fork · **CO-28 → Book V · seq 84** |
+| [[06-02 Vampire-Bat Opera]] | Endgame | high | [ ] | [ ] | [ ] | [ ] | **CO-28 → Book VI finale · seq 86** |
+| [[06-03 Bat Crossing]] | Endgame | high | [ ] | [ ] | [ ] | [ ] | **CO-28 → Book VI finale · seq 87** |
+| [[07-12 The Public Square]] | Endgame | high | [ ] | [ ] | [ ] | [ ] | Climax · **CO-28 → Book VII · seq 99** |
+| [[07-13 The Holy Light Ordeal]] | Endgame | high | [ ] | [ ] | [ ] | [ ] | After square · **CO-28 → Book VII · seq 100** |
+| [[07-08 Marcus Aurelian's Death]] | Endgame — same beat as 52 | high | [ ] | [ ] | [ ] | [ ] | Merge candidate · **CO-28 → Book VII · seq 95** |
+| [[07-09 II'red'uss's Death]] | Endgame | high | [ ] | [ ] | [ ] | [ ] | Canonical hatch · **CO-28 → Book VII · seq 96** |
+| [[07-10 Dead-Man's Doves]] | Endgame | high | [ ] | [ ] | [ ] | [ ] | · **CO-28 → Book VII · seq 97** |
+| [[07-14 Richter — Epilogue]] | Epilogue | high | [ ] | [ ] | [ ] | [ ] | End of last book · **CO-28 → Book VII · seq 101** |
 
 ---
 

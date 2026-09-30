@@ -39,7 +39,7 @@ Escalation, in this order, because local governance is implemented before public
 1. **Election.** Isolated freed-beastmen town. No one hurt directly. Political disruption. Court audience. Impromptu beheading. Skull rule learned here.
 2. **School.** Children unharmed. Teachers and administrators are sculptures. Parents keep children home.
 3. **Labor firm.** Doorstopper contracts that are valid under the law as written. Living-pose jobs and executed-option stone sculptures. Founders invited to court. Daisy catch. Tuxedo lecture. Financial crisis and stock-market crash. Contract unwind takes a long time.
-   - **Final act — the book release and mass mailing (locked — 2026-09-24; CO-27):** *[[The Grandeur of Villainy]]* and *[[The Herald of Sacrifice]]* are released **at the end of the business (labor-firm) scheme**. This mirrors wealthy, successful entrepreneurs having biographies written about them, or writing their own autobiographies. The labor firm is the **last pre-bat scheme**, so [[05-52 II'red'uss's Death]] comes after the books. They also **"generously" send copies to random people all over the empire** to "help drive sales from the release." **The [[Cissa]] handover stays OPEN:** the mass mailing makes "sent" plausible, but Lincoln has **not** ruled — do not resolve it.
+   - **Final act — the book release and mass mailing (locked — 2026-09-24; CO-27):** *[[The Grandeur of Villainy]]* and *[[The Herald of Sacrifice]]* are released **at the end of the business (labor-firm) scheme**. This mirrors wealthy, successful entrepreneurs having biographies written about them, or writing their own autobiographies. The labor firm is the **last pre-bat scheme**, so [[07-09 II'red'uss's Death]] comes after the books. They also **"generously" send copies to random people all over the empire** to "help drive sales from the release." **The [[Cissa]] handover stays OPEN:** the mass mailing makes "sent" plausible, but Lincoln has **not** ruled — do not resolve it.
 
 **Between the three, and after storytime:** they outsource a further undermining that does not need their artistry to the **other lich-generals**. Those generals run industrial sabotage and a constant terrorist campaign. [[IIreduss|II'red'uss]] points that campaign at the enshrined right to bear arms: repeated mass-casualty shootings with legally obtained firearms. Do not write purchase, planning, or method. The page is aftermath, the political argument, and the intended erosion of trust in the right itself.
 
@@ -92,7 +92,7 @@ The wreck cooks the mobile core. A bit-for-bit maintenance copy wakes on *Astras
 
 Separately, [[Narcissah]] recovers what can be raised, incognito in the empire. Resurrection works. Gift to her father. Talking head in a private lab.
 
-**Undead Richter — placement (locked — 2026-09-24; CO-28):** **early in [[Book IV]]** she takes Richter (the head) from the wreck and brings it back to [[IIreduss|II'red'uss]] **on the same ship as the slave traders [[Thalestris]] sold [[Restituta]] to**. See [[05-34 Undead Richter]] · [[Narcissah#First appearances (locked — 2026-09-24; CO-28)|Narcissah § First appearances]].
+**Undead Richter — placement (locked — 2026-09-24; CO-28):** **early in [[Book IV]]** she takes Richter (the head) from the wreck and brings it back to [[IIreduss|II'red'uss]] **on the same ship as the slave traders [[Thalestris]] sold [[Restituta]] to**. See [[04-02 Undead Richter]] · [[Narcissah#First appearances (locked — 2026-09-24; CO-28)|Narcissah § First appearances]].
 
 **Raid model (locked — 2026-09-24; CO-28):** the living spaceplane's extraction of [[Marcus Aurelian|Marcus the chair]] and [[Restituta]] is a **[[Book VI]]** raid. Model: [[Richter#Raid model (locked — 2026-09-24; CO-28)|Richter § Raid model]].
 
@@ -100,7 +100,7 @@ Separately, [[Narcissah]] recovers what can be raised, incognito in the empire. 
 
 **Crossing:** II'red'uss slings the head under himself for the flight to the continent. Conversation partner. Richter is not told Narcissah is the other bat. Chirp is a signed text through field bird-recorders. Heroes know who and what. They do not find the cave before the last-book epilogue.
 
-**Crossing mirror (A5, locked — 2026-09-15):** Narcissah flies with the adoptive mother's head slung under her as conversation partner; mother's phylactery in Narcissah's headdress. Mirror of the Richter sling. Whether Richter perceives the second head = OPEN on [[05-48 Bat Crossing]].
+**Crossing mirror (A5, locked — 2026-09-15):** Narcissah flies with the adoptive mother's head slung under her as conversation partner; mother's phylactery in Narcissah's headdress. Mirror of the Richter sling. Whether Richter perceives the second head = OPEN on [[06-03 Bat Crossing]].
 
 **Dead-man's doves:** nod-capable neck on a bat-sized rocking chair. He rocks onto the cage and holds it shut. Still holding when found.
 
@@ -112,7 +112,7 @@ Scene end. No reunion speech. Detail: [[Richter]].
 
 ## Water tower (replaces storm drain)
 
-*Book placement (locked — 2026-09-24; CO-28): **[[Book VII]]** ([[05-43 Water Tower]] and its duplicates [[05-51 Marcus Aurelian's Death]] / [[05-52 II'red'uss's Death]] — duplicate question open, CO-28 Part 6 item 3; Act 7 per CO-28 §2.2).*
+*Book placement (locked — 2026-09-24; CO-28): **[[Book VII]]** ([[07-07 Water Tower]] and its duplicates [[07-08 Marcus Aurelian's Death]] / [[07-09 II'red'uss's Death]] — duplicate question open, CO-28 Part 6 item 3; Act 7 per CO-28 §2.2).*
 
 [[IIreduss|II'red'uss]] does not know the chair is with the hunters. He thinks he can still slip away after leaving a bladder of infected urine in a city's water tower. [[Helen Reed]]'s trap pins him in one place long enough for living [[Richter]]'s suborbital special-forces body to deliver the team into range. He braces over the open hatch at the top of the tower, gleeful, offering a deal: last words properly witnessed, then he gets off the hatch and surrenders.
 
@@ -134,13 +134,13 @@ The bat-creation ritual consumes the lich-generals to make two vampire bats. The
 
 Pointers only — detail on the scene files:
 
-- **A4:** bats = Narcissah's idea (form/function); mother completes bats' plague functions; mother designed the mosquito plague. [[05-47 Vampire-Bat Opera]].
-- **A6:** later airborne necromantic plague = Narcissah's masterpiece announced in the square; mother sacrifices self + phylactery; bat plague stays blood/saliva/waterborne. [[05-49 The Public Square]].
-- **A7:** both plagues anchored through Narcissah; death echo empowers; holy-light echo burns microbes. [[05-49 The Public Square]] · [[05-50 The Holy Light Ordeal]].
+- **A4:** bats = Narcissah's idea (form/function); mother completes bats' plague functions; mother designed the mosquito plague. [[06-02 Vampire-Bat Opera]].
+- **A6:** later airborne necromantic plague = Narcissah's masterpiece announced in the square; mother sacrifices self + phylactery; bat plague stays blood/saliva/waterborne. [[07-12 The Public Square]].
+- **A7:** both plagues anchored through Narcissah; death echo empowers; holy-light echo burns microbes. [[07-12 The Public Square]] · [[07-13 The Holy Light Ordeal]].
 
 ## Snow-elf princess — Isolde (locked — 2026-09-12; name locked — 2026-09-19)
 
-*Book placement (locked — 2026-09-24; CO-28): origin **[[Book IV]]** ([[04-79 The Snow-Elf Princess — Origin]]), arrival **[[Book VII]]** ([[05-39 The Snow-Elf Princess]]).*
+*Book placement (locked — 2026-09-24; CO-28): origin **[[Book IV]]** ([[04-04 The Snow-Elf Princess — Origin]]), arrival **[[Book VII]]** ([[07-01 The Snow-Elf Princess]]).*
 
 **Name locked — 2026-09-19: Isolde.** Her glacier knight: **Ansgar** (name locked — 2026-09-19). [[Kyouka]] rape victim. Miscarriage left her barren. Leaves against the queen with her glacier knight. Bitten on the arm on that road. He amputates cleanly with the pykrete/ice-composite sword. Arrives **early** in the bat arc, one arm gone. Blizzard remains a hard counter to swarms. [[Rebecca Foster]] takes the womb as a challenge: repair if she can; if not, her own womb for surrogacy; eggs frozen. Full origin: [[Snow Elves]].
 
@@ -156,7 +156,7 @@ Willow can restore the forest given time and can heal acute radiation sickness. 
 
 ## Willow thresholds and the wood-elf court (locked — 2026-09-12)
 
-*Book placement (locked — 2026-09-24; CO-28): Threshold 1 **[[Book III]]** ([[03-72 Willow — First Threshold]]); Threshold 2 **[[Book VII]]** ([[05-37 Willow — Second Threshold]]).*
+*Book placement (locked — 2026-09-24; CO-28): Threshold 1 **[[Book III]]** ([[03-01 Willow — First Threshold]]); Threshold 2 **[[Book VII]]** ([[07-06 Willow — Second Threshold]]).*
 
 Two thresholds, not one. Detail: [[Willow]].
 
@@ -177,7 +177,7 @@ Kyouka is dead for years before the bats. Do not restage her into the puppet cou
 
 [[Narcissah]] lands on the podium at the end of the victory parade, not a streetlamp, and hijacks Constantine's own microphone. Shield for the monologue only; she is the mosquito conduit **and** plague anchor (A7). Monologue announces the airborne final plague (A6). Daisy's deliberate jumbotron counter interrupts — the hatch's helmet-cam footage played on the same screen the crowd was set up to watch Constantine's speech on — not a tablet from the crowd, and not a hunter interrogation room. Constantine nearly broken by "your worth caused this" and, in the same speech, that the shield is draining [[Faustina Aurelian]] into a husk as she speaks. He does not get a later private reveal of the same fact.
 
-This is not a first meeting. He received her at court, praised the work, ~~almost claimed her~~ *as election almost-sister / about-to-claim-as-family staging superseded — CO-26 / 2026-09-24,* and watched the head go back on. Corrected election motive: he admired her beauty and the good work she was doing representing her town, and the scheme turned that public admiration into humiliation. Almost-sister beat relocated → [[Endgame Locks#Almost-sister beat — monastery feigned repentance (LOCKED — CO-26 rev2 / 2026-09-24)|Endgame Locks § Almost-sister beat — monastery feigned repentance]] (LOCKED — CO-26 rev2 / 2026-09-24). Full sequence: [[Narcissah]] · [[05-49 The Public Square]] · [[05-44 Pre-bat — Constantine]] · [[05-46 Pre-bat — Narcissah]].
+This is not a first meeting. He received her at court, praised the work, ~~almost claimed her~~ *as election almost-sister / about-to-claim-as-family staging superseded — CO-26 / 2026-09-24,* and watched the head go back on. Corrected election motive: he admired her beauty and the good work she was doing representing her town, and the scheme turned that public admiration into humiliation. Almost-sister beat relocated → [[Endgame Locks#Almost-sister beat — monastery feigned repentance (LOCKED — CO-26 rev2 / 2026-09-24)|Endgame Locks § Almost-sister beat — monastery feigned repentance]] (LOCKED — CO-26 rev2 / 2026-09-24). Full sequence: [[Narcissah]] · [[07-12 The Public Square]] · [[05-02 Pre-bat — Constantine]] · [[05-04 Pre-bat — Narcissah]].
 
 ## Holy Light ordeal / Apotheosis (A10–A11 pointers — locked 2026-09-15)
 
@@ -193,12 +193,12 @@ Lincoln (verbatim):
 
 > "to clarify, this is NOT part of the monologue scene, this is part of the later arc where narcissah is pretending to be repentant at the monastery in the holy kingdom, and has told the priests teaching her that the only familial love she has ever known is her adoptive parents that betrayed her, specifically as bait for constantine"
 
-**Plain lock:** After [[Daisy]]'s reveal at the monologue ([[05-49 The Public Square]] — Daisy's jumbotron counter), later in the arc where [[Narcissah]] is pretending to be repentant at the [[monastery]] in [[The Mountain Kingdom]] (vault's Christian Mountain Kingdom / Regnum Crucis; existing scene note: study with clergy — [[05-50 The Holy Light Ordeal]]), she has told the priests teaching her that the only familial love she has ever known is her adoptive parents that betrayed her — specifically as bait for [[Constantine Aurelian|Constantine]]. [[Constantine Aurelian|Constantine]] first tries to accept her as his almost-sister; she betrays him. Do **not** re-add this beat to election staging. Do **not** invent further monastery-arc details (priest names; adoptive-parent names beyond the vault's existing adoptive-mother / [[IIreduss|II'red'uss]] framing).
+**Plain lock:** After [[Daisy]]'s reveal at the monologue ([[07-12 The Public Square]] — Daisy's jumbotron counter), later in the arc where [[Narcissah]] is pretending to be repentant at the [[monastery]] in [[The Mountain Kingdom]] (vault's Christian Mountain Kingdom / Regnum Crucis; existing scene note: study with clergy — [[07-13 The Holy Light Ordeal]]), she has told the priests teaching her that the only familial love she has ever known is her adoptive parents that betrayed her — specifically as bait for [[Constantine Aurelian|Constantine]]. [[Constantine Aurelian|Constantine]] first tries to accept her as his almost-sister; she betrays him. Do **not** re-add this beat to election staging. Do **not** invent further monastery-arc details (priest names; adoptive-parent names beyond the vault's existing adoptive-mother / [[IIreduss|II'red'uss]] framing).
 
-**FLAG:** vault has no named monastery page; [[05-50 The Holy Light Ordeal]] says "Study with clergy in the Christian Mountain Kingdom" without naming a monastery. Wikilink [[monastery]] stands; exact house/name remains unnamed pending Lincoln.
+**FLAG:** vault has no named monastery page; [[07-13 The Holy Light Ordeal]] says "Study with clergy in the Christian Mountain Kingdom" without naming a monastery. Wikilink [[monastery]] stands; exact house/name remains unnamed pending Lincoln.
 
-- **A10:** deliberate betrayal of Constantine's familial love (supersedes accidental taint / Felix-two-attempts fall). He goes to forgive; arrives mid-spin; she turns to ash in holy light; his fall is believing slow forgiveness birthed a second cosmic horror. [[05-50 The Holy Light Ordeal]] · [[Constantine Aurelian]]. Almost-sister bait / acceptance → betrayal wires here — see § Almost-sister beat above (LOCKED — CO-26 rev2 / 2026-09-24).
-- **A11:** Narcissah authors and films [[The Apotheosis of Bliss]]; one spin; Constantine in footage; inscribed copy as repenting older sister. Supersedes "without her knowledge" / nymph-prophet accident on the ordeal scene. [[05-50 The Holy Light Ordeal]] · [[The Apotheosis of Bliss]].
+- **A10:** deliberate betrayal of Constantine's familial love (supersedes accidental taint / Felix-two-attempts fall). He goes to forgive; arrives mid-spin; she turns to ash in holy light; his fall is believing slow forgiveness birthed a second cosmic horror. [[07-13 The Holy Light Ordeal]] · [[Constantine Aurelian]]. Almost-sister bait / acceptance → betrayal wires here — see § Almost-sister beat above (LOCKED — CO-26 rev2 / 2026-09-24).
+- **A11:** Narcissah authors and films [[The Apotheosis of Bliss]]; one spin; Constantine in footage; inscribed copy as repenting older sister. Supersedes "without her knowledge" / nymph-prophet accident on the ordeal scene. [[07-13 The Holy Light Ordeal]] · [[The Apotheosis of Bliss]].
 
 ## Faustina fuel (locked — 2026-09-11)
 
@@ -232,11 +232,11 @@ This is the dramatization of the vault's biggest planted secret: the colonists' 
 **Full hardware and origin (locked — 2026-09-19):**
 - **MRBMs, MIRV-style, 4 × 30 kt warheads each** (Trident-scale). **RVs are unguided/clustered rather than independently targeted** — realistic scoping for a young industrial base.
 - **Guidance by ground-based radio** — no EW-capable enemies exist to jam it (the same simplification logic as the RV clustering), and it keeps the colonists' guided-weapon systems on **one unified radio/guidance backbone** with the drone zeppelins and Sea Horns (see [[Book II]] § Naval lead-in).
-- **Built by [[Sasha Veld]] after the elf-mass-rape revelation (~~Book 3~~ *superseded — CO-28:* **Book IV** (derived — CO-28) — the campaign on [[05-35 Elves and the Long Hunt]]; first used at the start of **Book V**).** She is friends with [[Willow]]; the horror of what was done ([[Kyouka]]'s elf campaign — mass-rape as warfare, the intervention line) gave her a **personal motive** to build something able to finally permanently kill Kyouka (established near-unkillable: survived decapitation, castration, repeated grievous wounds).
+- **Built by [[Sasha Veld]] after the elf-mass-rape revelation (~~Book 3~~ *superseded — CO-28:* **Book IV** (derived — CO-28) — the campaign on [[04-03 Elves and the Long Hunt]]; first used at the start of **Book V**).** She is friends with [[Willow]]; the horror of what was done ([[Kyouka]]'s elf campaign — mass-rape as warfare, the intervention line) gave her a **personal motive** to build something able to finally permanently kill Kyouka (established near-unkillable: survived decapitation, castration, repeated grievous wounds).
 - She asked [[Admiral Elias Brandt|Brandt]] for warheads specifically **to end Kyouka on the next clean 15–20 minute position fix**. Brandt demanded a real **authorization chain and PAL systems** — which Sasha had already built in.
 - **Silos are aboveground, sited around the continent** for shorter response time.
 - **This exact system — built for a personal vendetta — is what's used against the lizardman parade before it can disperse.**
-- **Kyouka's psychological beat (lands later, once she fully understands the weapon's scale — see [[05-81 Kyouka — Wandering, Surrender, Seppuku]] — split from [[05-36 Kyouka's Fake Death]], CO-28):** learning this system existed specifically to end her, ~~and was never used even at her full power~~ *superseded — CO-29 (derived — CO-29): the missiles were used against her **constantly**; only the **warheads** were never used*, retroactively reframes every past survival as **her enemies' restraint rather than her own invincibility**. This lands AFTER her seppuku-era wandering (she doesn't immediately grasp the weapons' actual scale even once literate — the fuller horror comes later, on top of the "built for me" reframe). *(derived — CO-29)* Her late realization becomes worse: every drone buzz overhead during the hunt came from a site holding warheads. See [[Longinus]].
+- **Kyouka's psychological beat (lands later, once she fully understands the weapon's scale — see [[05-01 Kyouka — Wandering, Surrender, Seppuku]] — split from [[04-05 Kyouka's Fake Death]], CO-28):** learning this system existed specifically to end her, ~~and was never used even at her full power~~ *superseded — CO-29 (derived — CO-29): the missiles were used against her **constantly**; only the **warheads** were never used*, retroactively reframes every past survival as **her enemies' restraint rather than her own invincibility**. This lands AFTER her seppuku-era wandering (she doesn't immediately grasp the weapons' actual scale even once literate — the fuller horror comes later, on top of the "built for me" reframe). *(derived — CO-29)* Her late realization becomes worse: every drone buzz overhead during the hunt came from a site holding warheads. See [[Longinus]].
 
 ### Longinus — the arsenal's public job (locked — 2026-09-25; CO-29)
 
@@ -264,7 +264,7 @@ The MRBM system is **[[Longinus]]**; its drone payload is **[[Dragonfly]]**. Ful
 - ~~Snow-elf princess name.~~ **Locked — 2026-09-19: Isolde.**
 - ~~Glacier knight name.~~ **Locked — 2026-09-19: Ansgar.**
 - ~~First-sculpture name.~~ **Locked — 2026-09-19: Ionas** ([[Narcissah]] § The first sculpture).
-- Whether [[Richter]] perceives the mother's head on the crossing (see [[05-48 Bat Crossing]]).
-- Snow-elf mosquito-omission attribution (see [[05-47 Vampire-Bat Opera]]).
-- Who barred Narcissah from airborne plague development; beg/warning phrasing in the square (see [[05-49 The Public Square]]).
-- Holy Light ladder rung-2 failure beat; what finally reaches Constantine after A10 fall (see [[05-50 The Holy Light Ordeal]] · [[Felix Aurelian]]).
+- Whether [[Richter]] perceives the mother's head on the crossing (see [[06-03 Bat Crossing]]).
+- Snow-elf mosquito-omission attribution (see [[06-02 Vampire-Bat Opera]]).
+- Who barred Narcissah from airborne plague development; beg/warning phrasing in the square (see [[07-12 The Public Square]]).
+- Holy Light ladder rung-2 failure beat; what finally reaches Constantine after A10 fall (see [[07-13 The Holy Light Ordeal]] · [[Felix Aurelian]]).

@@ -62,7 +62,7 @@ She does not know that the rocking-chair “Uncle Marcus” is her biological fa
 ## First appearances (locked — 2026-09-24; CO-28)
 
 - **Narcissah first appears to the reader at the end of [[Book II]] as the undead crow.** She is a **mysterious observer in [[Book III]]**.
-- **Early in [[Book IV]]** she takes [[Richter]] (the head) from the wreck and brings it back to [[IIreduss|II'red'uss]] **on the same ship as the slave traders [[Thalestris]] sold [[Restituta]] to**. Scene: [[05-34 Undead Richter]].
+- **Early in [[Book IV]]** she takes [[Richter]] (the head) from the wreck and brings it back to [[IIreduss|II'red'uss]] **on the same ship as the slave traders [[Thalestris]] sold [[Restituta]] to**. Scene: [[04-02 Undead Richter]].
 - In the Book IV side story, [[Restituta]] (a household servant in II'red'uss's home) introduces the lizardmen to the reader, along with Narcissah, II'red'uss and [[Marcus Aurelian|Marcus the chair]] as characters. See [[Book IV]].
 
 ## Appearance (locked — 2026-09-10)
@@ -103,7 +103,7 @@ The one time she comes closest to what she believes is genuine fatherly pride: t
 
 **The book.** A single combined autobiography, published under both their names: *The Grandeur of Villainy*, by II'red'uss and Narcissah. On its cover, ordinary business-biography framing — the two of them, their rise, their success. Inside, laid out as thesis: how they intend to become the model archetype of all future villains, augmented by II'red'uss's argument that grandeur on a truly universal scale is inevitable, by the colonists' own cosmology run in the opposite direction. Deliberately written as a dark mirror of [[The Martyrdom of Man|*The Martyrdom of Man*]], the colonists' own holy book. Nearly anyone who reads and understands it is genuinely shaken.
 
-**Release and mass mailing (locked — 2026-09-24; CO-27):** *[[The Grandeur of Villainy]]* and *[[The Herald of Sacrifice]]* are released **at the end of the business (labor-firm) scheme**. This mirrors wealthy, successful entrepreneurs having biographies written about them, or writing their own autobiographies. The labor firm is the **last pre-bat scheme**, so [[05-52 II'red'uss's Death]] comes after the books. They also **"generously" send copies to random people all over the empire** to "help drive sales from the release." **The [[Cissa]] handover stays OPEN:** the mass mailing makes "sent" plausible, but Lincoln has **not** ruled — do not resolve it.
+**Release and mass mailing (locked — 2026-09-24; CO-27):** *[[The Grandeur of Villainy]]* and *[[The Herald of Sacrifice]]* are released **at the end of the business (labor-firm) scheme**. This mirrors wealthy, successful entrepreneurs having biographies written about them, or writing their own autobiographies. The labor firm is the **last pre-bat scheme**, so [[07-09 II'red'uss's Death]] comes after the books. They also **"generously" send copies to random people all over the empire** to "help drive sales from the release." **The [[Cissa]] handover stays OPEN:** the mass mailing makes "sent" plausible, but Lincoln has **not** ruled — do not resolve it.
 
 ## The worthy rival (locked — 2026-09-13)
 
@@ -121,13 +121,13 @@ She is [[Constantine Aurelian]]'s villainous mirror in the one place it matters 
 
 **Scale, not just method.** His own comparable revelation renders one man silent: [[Marcus Aurelian]], at the tracts-night. Hers renders the pioneers' entire crew of exemplars and heroes, and every local convert who hears her, into nihilistic hopelessness — an audience of a civilization instead of an audience of one. Same family aesthetic (see § The archetype seductress below), same surpassing, now at the level of what her intellect can do to a room instead of what her hands can do to a body.
 
-**Correction, 2026-09-13 — this is not reread-only; I had the timeline wrong.** [[The Herald of Sacrifice]] is already published and spreading by the time of [[05-49 The Public Square]] — the crowd already has the buyout doctrine in their heads when she speaks. She says the fourth knife outright, into Constantine's own hijacked microphone, to an audience who understands immediately: refusing the invasion's demand for submission is not just death, it is death plus forfeited exemption from eternal torment, by the book's own logic. Her real target in that scene is not even Constantine — see [[Daisy#The old enemy (locked — 2026-09-13)|Daisy § The old enemy]].
+**Correction, 2026-09-13 — this is not reread-only; I had the timeline wrong.** [[The Herald of Sacrifice]] is already published and spreading by the time of [[07-12 The Public Square]] — the crowd already has the buyout doctrine in their heads when she speaks. She says the fourth knife outright, into Constantine's own hijacked microphone, to an audience who understands immediately: refusing the invasion's demand for submission is not just death, it is death plus forfeited exemption from eternal torment, by the book's own logic. Her real target in that scene is not even Constantine — see [[Daisy#The old enemy (locked — 2026-09-13)|Daisy § The old enemy]].
 
 ## The Herald of Sacrifice (locked — 2026-09-13; Constantine delivery — CO-26 rev / 2026-09-24)
 
 Her own solo continuation of [[The Grandeur of Villainy]], published as a direct sequel and framed in-world as a proud grandfather's pride: the cosmic horror the first book pronounces is II'red'uss's grandchild, because she is the one who devised the mechanism of its creation. Where the first book is philosophy and pronouncement, this one is the "why you should" and the "how to buy your way out" — the buyout doctrine, the counter-doctrine to colonist Hell-as-deletion, and the documented, ongoing conversion of readers into actual sacrificial cultists. Full detail, including an explicit note on what this vault will not dramatize: [[The Herald of Sacrifice]].
 
-**How Constantine got his copy (LOCKED — CO-26 rev / 2026-09-24):** ~~proxies plant the villains' book in his library~~ *as delivery lock superseded where it lived — CO-26 rev / 2026-09-24.* She sent him the books, or gave them to him personally when she visited as **[[Cissa]]**. **Which one is OPEN.** The personal handover fits the existing Cissa court visit in the labor-firm scheme ([[05-46 Pre-bat — Narcissah]]); do not lock it without Lincoln. See [[Endgame Locks#Watchers table scene (LOCKED — CO-26 / 2026-09-24; rev 2026-09-24)|Endgame Locks § How the Herald reached him]].
+**How Constantine got his copy (LOCKED — CO-26 rev / 2026-09-24):** ~~proxies plant the villains' book in his library~~ *as delivery lock superseded where it lived — CO-26 rev / 2026-09-24.* She sent him the books, or gave them to him personally when she visited as **[[Cissa]]**. **Which one is OPEN.** The personal handover fits the existing Cissa court visit in the labor-firm scheme ([[05-04 Pre-bat — Narcissah]]); do not lock it without Lincoln. See [[Endgame Locks#Watchers table scene (LOCKED — CO-26 / 2026-09-24; rev 2026-09-24)|Endgame Locks § How the Herald reached him]].
 
 ## Signature art (locked — 2026-09-10; willing-blood final phase locked — 2026-09-16; known-betrayal test locked — 2026-09-16)
 
@@ -169,7 +169,7 @@ While he is still alive and she still loves him, she copies colonial [[Techno-Pu
 
 ## Pre-bat humiliation (locked — 2026-09-11; election almost-sister superseded — CO-26 / 2026-09-24)
 
-Moved to scene → [[05-46 Pre-bat — Narcissah]].
+Moved to scene → [[05-04 Pre-bat — Narcissah]].
 
 **CO-26 election correction:** at the pre-bat election [[Constantine Aurelian]] was **not** about to claim her as family. He admired her beauty and the good work she was doing representing her town, and that public admiration is what the scheme turned into humiliation. ~~Almost-sister / about-to-claim-as-family~~ *removed from election staging.* Almost-sister beat relocated → [[Endgame Locks#Almost-sister beat — monastery feigned repentance (LOCKED — CO-26 rev2 / 2026-09-24)|Endgame Locks § Almost-sister beat — monastery feigned repentance]] (LOCKED — CO-26 rev2 / 2026-09-24).
 
@@ -195,23 +195,23 @@ Do not linger on ordinary shopkeepers as *normal commerce* buying penny-slaves. 
 
 ## Vampire-bat / elven-court opera (locked — 2026-09-11)
 
-Moved to scene → [[05-47 Vampire-Bat Opera]]
+Moved to scene → [[06-02 Vampire-Bat Opera]]
 
 ## Public square (replaces private hunter-corner — locked 2026-09-11; last-scheme beat locked — 2026-09-16)
 
-Moved to scene → [[05-49 The Public Square]].
+Moved to scene → [[07-12 The Public Square]].
 
-**While screaming at the recording-betrayal, she still appreciates the artistry.** She decides to make her father proud one last time: one more scheme — Constantine's genuine forgiveness to save the world, then laugh in his face for the act. That scheme is her foulest betrayal of him; its collapse into real repentance belongs to [[05-50 The Holy Light Ordeal]].
+**While screaming at the recording-betrayal, she still appreciates the artistry.** She decides to make her father proud one last time: one more scheme — Constantine's genuine forgiveness to save the world, then laugh in his face for the act. That scheme is her foulest betrayal of him; its collapse into real repentance belongs to [[07-13 The Holy Light Ordeal]].
 
 ## Holy Light ordeal (locked — 2026-09-11; Constantine's role added 2026-09-13; catalyst supersession locked — 2026-09-15; almost-sister CO-26 rev2 / 2026-09-24)
 
-Moved to scene → [[05-50 The Holy Light Ordeal]].
+Moved to scene → [[07-13 The Holy Light Ordeal]].
 
 **Almost-sister bait (LOCKED — CO-26 rev2 / 2026-09-24):** while pretending repentance studying with clergy / at the [[monastery]] in [[The Mountain Kingdom]], she tells the priests the only familial love she has ever known is her adoptive parents that betrayed her — specifically as bait for Constantine. He first tries to accept her as his almost-sister; she betrays him. Authoritative: [[Endgame Locks#Almost-sister beat — monastery feigned repentance (LOCKED — CO-26 rev2 / 2026-09-24)|Endgame Locks § Almost-sister beat]].
 
 **Supersedes the 2026-09-13 "accidental, already-forgiven harm blocks the Light" framing.** The catalyst is deliberate betrayal of Constantine's familial love, not accident.
 
-**The scheme (locked — 2026-09-16; supersedes vague A10 "deliberate" without naming it).** In [[05-49 The Public Square]], while screaming at her betrayal (the recording), she still **appreciates the artistry of it**. She decides to make her father proud **one last time** and set **one more** betrayal: have [[Constantine Aurelian]] **forgive her from the goodness of his heart to save the world**, **before she laughs in his face** for falling for the act. That is her foulest betrayal. When he does forgive her that way, she **sees herself in his eyes** and realizes the **enormity** of being such a monster — and **only then** begins to **actually** repent, **not as an act**. He arrives as she spins; she flashes holy light and turns to ash. The spinning-meditation path is the filmed atonement for *The Apotheosis of Bliss*. His fall and recovery: [[Constantine Aurelian#The fall answered (locked — 2026-09-15)|Constantine Aurelian § The fall answered]]. Scene locks: [[05-49 The Public Square]] · [[05-50 The Holy Light Ordeal]].
+**The scheme (locked — 2026-09-16; supersedes vague A10 "deliberate" without naming it).** In [[07-12 The Public Square]], while screaming at her betrayal (the recording), she still **appreciates the artistry of it**. She decides to make her father proud **one last time** and set **one more** betrayal: have [[Constantine Aurelian]] **forgive her from the goodness of his heart to save the world**, **before she laughs in his face** for falling for the act. That is her foulest betrayal. When he does forgive her that way, she **sees herself in his eyes** and realizes the **enormity** of being such a monster — and **only then** begins to **actually** repent, **not as an act**. He arrives as she spins; she flashes holy light and turns to ash. The spinning-meditation path is the filmed atonement for *The Apotheosis of Bliss*. His fall and recovery: [[Constantine Aurelian#The fall answered (locked — 2026-09-15)|Constantine Aurelian § The fall answered]]. Scene locks: [[07-12 The Public Square]] · [[07-13 The Holy Light Ordeal]].
 
 
 ## Family triad and Narcissah's limits (locked — 2026-09-15)
@@ -229,7 +229,7 @@ Ultimate dream: surpass both parents, and give her father his perfect laugh — 
 
 **Crossing mirror.** Mirror of [[IIreduss|II'red'uss]] slinging Richter's head under himself on flight: Narcissah flies with her mother's head slung under her as conversation partner; mother's phylactery sits in Narcissah's headdress.
 
-**Workshop on arrival.** Narcissah sets up a plague workshop. Greatest masterpiece = airborne necromantic plague. She was previously barred from developing it (**who barred = OPEN — do not invent**). The airborne plague is the final plague the podium monologue announces in [[05-49 The Public Square]]. Mother sacrifices herself and phylactery to empower the plague. Existing bat plague stays blood/saliva/waterborne; airborne is a separate later creation.
+**Workshop on arrival.** Narcissah sets up a plague workshop. Greatest masterpiece = airborne necromantic plague. She was previously barred from developing it (**who barred = OPEN — do not invent**). The airborne plague is the final plague the podium monologue announces in [[07-12 The Public Square]]. Mother sacrifices herself and phylactery to empower the plague. Existing bat plague stays blood/saliva/waterborne; airborne is a separate later creation.
 
 ## Anchoring (locked — 2026-09-15)
 
@@ -257,7 +257,7 @@ Inscribed copy for Constantine signed as his repenting older sister; left in his
 - Third pole of the Basilisk-dive: molded in; looks back when the love-lie collapses.
 - Forces colonial mercy as the only door.
 - Tests Constantine's worth-wound at civilizational scale. The square is the second betrayal, not the first collision.
-- **Scale and mode (locked — 2026-09-13; triad note locked — 2026-09-15):** where [[IIreduss|II'red'uss]] is the wizard in the tower, overt and theatrical, she is the seductive whisper at court — institutional rot from the inside rather than a monster at the gate. The adoptive mother (old flame) is the third of the family triad: cackling witch; master of necromantic plaguecraft (see § Family triad and Narcissah's limits). Dramatic archetype, not usually a single literal target — except once: the [[Wood Elves|Wood-Elf Queendom]] is her actual completed execution of it. Already locked elsewhere: [[Wood Elves#Political structure (locked — 2026-09-12)|Wood Elves § Political structure]] ("Bat-Narcissah later puppets this queen") and the full mechanism in [[05-38 Willow at the Wood-Elf Court]] — the court is already hers before Willow and Nao arrive, the isolationist hatred of kitsune already in the court is her reused pretext, and she privately plans to let Willow's capture run out the clock on the forest-salting.
+- **Scale and mode (locked — 2026-09-13; triad note locked — 2026-09-15):** where [[IIreduss|II'red'uss]] is the wizard in the tower, overt and theatrical, she is the seductive whisper at court — institutional rot from the inside rather than a monster at the gate. The adoptive mother (old flame) is the third of the family triad: cackling witch; master of necromantic plaguecraft (see § Family triad and Narcissah's limits). Dramatic archetype, not usually a single literal target — except once: the [[Wood Elves|Wood-Elf Queendom]] is her actual completed execution of it. Already locked elsewhere: [[Wood Elves#Political structure (locked — 2026-09-12)|Wood Elves § Political structure]] ("Bat-Narcissah later puppets this queen") and the full mechanism in [[07-05 Willow at the Wood-Elf Court]] — the court is already hers before Willow and Nao arrive, the isolationist hatred of kitsune already in the court is her reused pretext, and she privately plans to let Willow's capture run out the clock on the forest-salting.
 - **The archetype seductress (locked — 2026-09-13):** the setting is not short on villainous seductresses. She is the synthesis and the ceiling of the type — [[Kyouka]]'s bedroom skill, [[Tullia]]'s hidden backstage-court-politician influence (already her own locked role), and [[The Satyr]]'s self-constructed personality cult (already locked: "hides her ego and vanity behind a personality-cult mask"), combined in one person and turned up past what any of the three do alone. The Wood-Elf Queendom is what that combination looks like completed.
 
 ## The forked tongue (locked — 2026-09-13; anatomy corrected 2026-09-13; final-arrow inside-mouth catch locked — 2026-09-16)

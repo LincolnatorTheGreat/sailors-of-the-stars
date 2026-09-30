@@ -30,7 +30,7 @@ tags:
 - **Birth mother:** [[Dominicus Aurelian|Dominicus]]'s wife — **unnamed**. She is **not** [[Caesar Aurelian]]'s wife who founded the order centuries ago, and she is **not** a candidate for any historical or "previous Christian empress" role.
 - **(derived — CO-28)** She was born before Dominicus's death, so before [[Faustina Aurelian|Faustina]] married [[Felix Aurelian|Felix]], so she is **older than [[Constantine Aurelian|Constantine]]**: at least 17–18 in Book I.
 - **Book IV side story:** Restituta, a household servant in [[IIreduss|II'red'uss]]'s home, introduces the lizardmen to the reader, along with [[Narcissah]], II'red'uss and [[Marcus Aurelian|Marcus the chair]] as characters. **The reader learns of the invasion planning through Marcus's conversations with her.** Early in [[Book IV]]; **the undead army is not shown in Book IV** except through Restituta's view from inside II'red'uss's household.
-- **The slaver ship:** early in Book IV, [[Narcissah]] brings [[Richter]]'s head back to II'red'uss **on the same ship as the slave traders [[Thalestris]] sold Restituta to** ([[05-34 Undead Richter]]).
+- **The slaver ship:** early in Book IV, [[Narcissah]] brings [[Richter]]'s head back to II'red'uss **on the same ship as the slave traders [[Thalestris]] sold Restituta to** ([[04-02 Undead Richter]]).
 - **Raid:** she and Marcus the chair are extracted in **[[Book VI]]** by Richter's raid ([[Richter#Raid model (locked — 2026-09-24; CO-28)|Richter § Raid model]]). The [[Thalestris]] bathysphere relay can only extract people from the lizardman capital.
 
 ## The first pupil — Monty at the console screens (locked — 2026-09-28)

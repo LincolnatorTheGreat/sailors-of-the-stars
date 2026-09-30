@@ -29,16 +29,16 @@ Lincoln's words, condensed (CO-28 Part 1):
 
 | Seq | Scene | Note |
 |---|---|---|
-| 72 | [[03-72 Willow — First Threshold]] | New (split from `05-37 Willow — Two Thresholds`, CO-28): the house-break, first deliberate harm, grievous injury to Kyouka; childhood origin |
-| 73 | [[05-29 Kurenai and the Wreck]] | Wreck cluster: relative order kept as filed (CO-28 Part 6 item 4 — open) |
-| 74 | [[05-30 Richter's Wreck]] |  |
-| 75 | [[05-31 Tools of Man and the Wreck]] | Book III ends: Kyouka gone |
+| 72 | [[03-01 Willow — First Threshold]] | New (split from `05-37 Willow — Two Thresholds`, CO-28): the house-break, first deliberate harm, grievous injury to Kyouka; childhood origin |
+| 73 | [[03-02 Kurenai and the Wreck]] | Wreck cluster: relative order kept as filed (CO-28 Part 6 item 4 — open) |
+| 74 | [[03-03 Richter's Wreck]] |  |
+| 75 | [[03-04 Tools of Man and the Wreck]] | Book III ends: Kyouka gone |
 
 ## Kyouka's thread in Book III (locked — 2026-09-24; CO-28)
 
 - The first attempt on Haruka — **default placement** (Book III vs late Book II is CO-28 Part 6 item 6, open): [[Kyouka#First attempt on Haruka (locked — 2026-09-16)|Kyouka § First attempt on Haruka]] · [[Saxton Hale#The first attempt (locked — 2026-09-16)|Saxton Hale § The first attempt]].
-- The Nao attack at the house-break: [[Kyouka#The Nao attack — attempted rape (locked — 2026-09-18)|Kyouka § The Nao attack]] · [[03-72 Willow — First Threshold]].
-- Tools of man; the wreck: [[05-31 Tools of Man and the Wreck]] · [[05-30 Richter's Wreck]] · [[05-29 Kurenai and the Wreck]].
+- The Nao attack at the house-break: [[Kyouka#The Nao attack — attempted rape (locked — 2026-09-18)|Kyouka § The Nao attack]] · [[03-01 Willow — First Threshold]].
+- Tools of man; the wreck: [[03-04 Tools of Man and the Wreck]] · [[03-03 Richter's Wreck]] · [[03-02 Kurenai and the Wreck]].
 - **Ends with [[Kyouka]] disappeared after the wreck.**
 
 ## Tamamo in person

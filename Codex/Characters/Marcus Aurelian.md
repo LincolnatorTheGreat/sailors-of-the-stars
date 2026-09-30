@@ -98,7 +98,7 @@ This enchantment becomes the lich's downfall in the plague arc: a special-forces
 
 ## Death scene (locked — 2026-09-09 / 2026-09-10)
 
-Moved to scene → [[05-51 Marcus Aurelian's Death]]
+Moved to scene → [[07-08 Marcus Aurelian's Death]]
 
 ## Personality & Philosophy
 Embodies the stoic philosophy of his namesake even after centuries of artistic torment. He debates II'red'uss nightly. He once told [[Narcissah]] (while she still thought of him only as “Uncle Marcus” the chair) about the Scripture his brother had been reading and debating before the voyage that shipwrecked him.

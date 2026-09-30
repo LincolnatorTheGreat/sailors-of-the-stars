@@ -17,9 +17,9 @@ Frontmatter Storyline actually reads. Anything else is inert and safe to add.
 |---|---|
 | `type: scene` | Required. Without it the file is invisible. |
 | `title` | Display name; drives the filename on rename. |
-| `sequence` | Reading order. Decimals allowed (`9.5`). Continuous across acts here. |
-| `act` | Book number. Changing it **moves the file** into `Scenes/Act N/`. |
-| `chapter` | Free integer. |
+| `sequence` | Position **within the act**, from 1 in every act (locked — 2026-09-29; CO-40). Whole numbers only. Changed only by `Tools/scenetool`. ~~Decimals allowed; continuous across acts~~ — superseded — CO-40. |
+| `act` | Book number. Move a scene between acts with `Tools/scenetool move <scene> --act N`, never by editing this field. |
+| `chapter` | Equals `sequence` (one scene per chapter). Set by `Tools/scenetool`. |
 | `status` | `idea` / `draft` / `revised` / `final`. Colours the board. |
 | `pov` | Wikilink to a character. **Required** on new scenes (CO-38 protocol); being backfilled on migrated scenes. |
 | `synopsis` | One line. Shows on corkboard cards. |

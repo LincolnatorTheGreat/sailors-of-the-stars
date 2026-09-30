@@ -111,7 +111,7 @@ Loose short sundress / romper-style dress with deep cleavage and no bra. Designe
 
 ## Snow-elf princess (locked — 2026-09-12)
 
-Moved to scene → [[05-42 Rebecca and the Princess]]
+Moved to scene → [[07-04 Rebecca and the Princess]]
 
 ## The Helen miscarriage investigation (locked — 2026-09-18)
 

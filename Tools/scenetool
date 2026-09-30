@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# Thin wrapper so agents can run:  Tools/scenetool <command> [options]
+# See scenetool.py --help and Guides/Working With AI Assistants.md
+exec python3 "$(dirname "$0")/scenetool.py" "$@"

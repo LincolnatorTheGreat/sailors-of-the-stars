@@ -37,7 +37,7 @@ The series is **seven books**; **Act N = Book N**. Next: [[Book III]]. Overview 
 - **Book II ends with [[Narcissah]]'s first appearance to the reader, as the undead crow.** See [[Narcissah#First appearances (locked — 2026-09-24; CO-28)|Narcissah § First appearances]].
 - [[Inari Haruka]] and [[Tetsuyama Kurenai]] **still arrive in Book II** (their arrival is tied to the girl's rescue).
 - **The Empress assembly** ([[Tetsuyama Kurenai]] names [[Kyouka]] once [[Faustina Aurelian|Faustina]]'s arc has played out) is **late Book II** (derived — CO-28).
-- Kyouka's thread in Book II: the Helen operation ([[02-27 Kyouka Contacts the Crew]]); the Empress assembly (derived, late II). Later books: [[Book III]] (first attempt on Haruka, default placement; Nao attack; tools of man; the wreck) · [[Book IV]] · [[Book V]].
+- Kyouka's thread in Book II: the Helen operation ([[02-02 Kyouka Contacts the Crew]]); the Empress assembly (derived, late II). Later books: [[Book III]] (first attempt on Haruka, default placement; Nao attack; tools of man; the wreck) · [[Book IV]] · [[Book V]].
 - **Moved out (CO-28):** steps 9–10 of the Kyouka / Helen / Faustina arc (Tamamo's invitation; Brandt first meets Tamamo) → [[Book III]], rewritten: the meeting happens on the **first formal visit to the [[Kitsune Empire]], once steamships are operational**.
 
 Locked gate (2026-09-08): Peaceful official first contact happens **after** the Lucius book — once the pioneers have a political footprint and unification is starting. No named kitsune on the page in Book I; Book I may mention an eastern fox-empire as an offstage polity.

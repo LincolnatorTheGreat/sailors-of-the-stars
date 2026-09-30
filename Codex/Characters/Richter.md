@@ -53,17 +53,17 @@ At the siege of the capital, after the mole and the Ram's Horn breach, [[Richter
 
 ## The wreck (locked — 2026-09-09)
 
-Moved to scene → [[05-30 Richter's Wreck]]
+Moved to scene → [[03-03 Richter's Wreck]]
 
 ## Living Richter (locked — 2026-09-11)
 
-Moved to scene → [[05-32 Living Richter]]
+Moved to scene → [[04-01 Living Richter]]
 
 ## Third living body — spaceplane (locked — 2026-09-09 / handoff 2026-09-11)
 
 **Hull name (locked — 2026-09-19):** the special-forces suborbital spaceplane (XCOM analogue, post main-fleet) is **still Richter**. No new AI name. No second personality. *(Supersedes TODO "Spaceplane AI name" as an open item.)*
 
-Moved to scene → [[05-33 Third Living Body — Spaceplane]]
+Moved to scene → [[06-01 Third Living Body — Spaceplane]]
 
 ## Raid model (locked — 2026-09-24; CO-28)
 
@@ -78,24 +78,24 @@ Moved to scene → [[05-33 Third Living Body — Spaceplane]]
 
 ## Undead Richter (locked — 2026-09-11)
 
-Moved to scene → [[05-34 Undead Richter]]
+Moved to scene → [[04-02 Undead Richter]]
 
 **Placement (locked — 2026-09-24; CO-28):** **early in [[Book IV]]** [[Narcissah]] takes Richter (the head) from the wreck and brings it back to [[IIreduss|II'red'uss]] **on the same ship as the slave traders [[Thalestris]] sold [[Restituta]] to**.
 
 ## Bat crossing (locked — 2026-09-11)
 
-Moved to scene → [[05-48 Bat Crossing]]
+Moved to scene → [[06-03 Bat Crossing]]
 
 ## Dead-man's doves (locked — 2026-09-11)
 
-Moved to scene → [[05-53 Dead-Man's Doves]]
+Moved to scene → [[07-10 Dead-Man's Doves]]
 
 ## Epilogue (locked — 2026-09-11)
 
-Moved to scene → [[05-54 Richter — Epilogue]]
+Moved to scene → [[07-14 Richter — Epilogue]]
 
 ## Relationships
-- **[[Saxton Hale]]** (locked — 2026-09-16): fast friends — gentleman explorer and gentleman knight. Richter helped him deploy the field bird recorders later used for the chirp modem ([[05-48 Bat Crossing]]).
+- **[[Saxton Hale]]** (locked — 2026-09-16): fast friends — gentleman explorer and gentleman knight. Richter helped him deploy the field bird recorders later used for the chirp modem ([[06-03 Bat Crossing]]).
 
 - **[[Away Team]]**: Primary tactical airframe, then swarm admiral, then the extract bird.
 - **[[Brunnhild]]**: Aerial tanker. Separate ship.
