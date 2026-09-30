@@ -6,7 +6,7 @@ aliases:
   - FLODAC
   - Fluidic computer
 created: 2026-09-29
-modified: 2026-09-29
+modified: 2026-09-30
 tags:
   - sailors-of-the-stars/Book/I
   - sailors-of-the-stars/Book/II
@@ -82,6 +82,14 @@ tags:
     - The authors released **open-source fonts** for the symbols.
 - Context: Lucius's baseline is **Roman numerals and the abacus**; the printed tables are what spreads positional notation ([[Book I — Structure Draft]], the "Positional numerals" bullet; [[01-72 The Terror Ladder]]).
 
+## The first fluidic computer — on the page (locked — 2026-09-29)
+
+*Locked — 2026-09-29 (Lincoln).*
+- **The first fluidic machine gets a page** (a scene; early [[Book II]]) — [[The Smoke Gate - Notes]].
+- **[[Lucius Aurelian|Lucius]] doesn't fully understand the mechanism of the fluidic valves**, **while fully understanding the economic implications of an injection-moulded computer**.
+- **It is only after a demonstration with a smoke generator and a transparent fluidic logic gate that Lucius understands how they work.**
+- **Lucius's POV; [[Sasha Veld|Sasha]] demonstrates, and also shows CFD simulations of the gates** (locked — 2026-09-30).
+
 ## Where relays stay (locked — 2026-09-29)
 
 *Locked — 2026-09-29 (Lincoln).*
@@ -135,6 +143,7 @@ From the original paper (Gluskin, Jacoby and Reader, UNIVAC Division of Sperry R
 - *(derived)* **Electropneumatic I/O** means solenoid valves in, pressure switches out. That lets a fluidic core talk to the **teletype and telegraph** terminal network ([[Colonial Side#Terminals, tablet mainframes and agents (locked — 2026-09-28)|Colonial Side § Terminals]]).
 - *(derived)* The moulds come from colonial CNC machines ([[Why Land - Notes#The CNC demonstration and packing (locked — 2026-09-26; CO-33 rev. 3; placement resolved — CO-34 flag 20)|the CNC Sasha packs]]); the moulding and the air supply are local work.
 - *(derived)* Fluidic logic needs **no sealed glass, no vacuum, and no semiconductor purity**. That fits the Air Arm principle of avoiding "silicon-level material purity" ([[Air Arm#Part 8 — Lasers, detectors, cartridges (locked — 2026-09-26; CO-30)|Air Arm § Part 8]]).
+- **On [[Aphrodite]] (locked — 2026-09-29; CO-44):** Sasha helps the balloon-city crew build **surface rovers with high-temperature vacuum circuitry and electrofluidic control systems** (mid to late Book II) — see [[Aphrodite#Surface rovers (locked — 2026-09-29)|Aphrodite § Surface rovers]].
 
 ## Sources
 

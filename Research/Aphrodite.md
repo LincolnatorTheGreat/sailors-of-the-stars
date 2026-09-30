@@ -3,7 +3,7 @@ type: research
 title: Aphrodite
 researchType: worldbuilding
 created: 2026-09-17
-modified: 2026-09-29
+modified: 2026-09-30
 tags:
   - sailors-of-the-stars/Book/II
   - sailors-of-the-stars/Canon/Locked
@@ -75,6 +75,54 @@ Collectors draw from the cloud deck the way a solar-powered air-liquefaction pla
 - **Aphrodite** — this page's planet.
 - **[[Selene]]** — [[Terra]]'s moon (NEW NAME, locked — 2026-09-25; CO-29). [[Jīnshū]]'s base and vacuum fabs are on Selene; the [[Mimir]]'s pet name for Jīnshū, *Chang'e*, stays as the pet name.
 - Add both to `Research/Name Roster.md`.
+
+## Surface rovers (locked — 2026-09-29)
+
+*Locked — 2026-09-29/30 (Lincoln; CO-44).*
+
+### When
+
+- **Mid to late [[Book II]]**, **after the first few surface probes failed**.
+
+### Why the first probes failed
+
+- **The balloon-city crew kept trying to use high-temperature semiconductors to make a normal probe, keeping them cool with a refrigeration system.** That is why they kept failing.
+- **Sasha helps them design a FLODAC and vacuum-tube control system for the rovers, so that stops happening** ([[Fluidic Computers]]).
+
+### The lens caps
+
+- **Some comical lens-cap failures**, **as a callback to the Soviet Venus landers**, **on both the earlier failed probes and the first few rovers** (locked — 2026-09-30).
+- **Why the caps are there.** In the lower atmosphere the cameras use **high-strength lenses** that hold the external pressure against **the vacuum in the camera**. But **the particular high-strength glass can be fogged by sulfuric acid exposure**. Sulfuric acid is **in very low, trace concentration near the surface**, but **high enough to be a problem at high altitude**. **Hence lens caps with seals.**
+- **Why they stick.** The seals **leakily seal the lower-pressure atmosphere from higher altitude under the cap**. On the surface that trapped low pressure **acts like a suction cup, keeping the cap on the lens**. The caps **are not ejecting**, and it takes a while for them to **eventually figure out** why.
+- **The realisation (locked — 2026-09-30).** **The balloon-city crew realises it after they send down a rover and the cap finally opens — onto a fogged lens.** **That cap had been leaky even at high altitude**, and **that was what let it open**. **A forehead-smack moment for the Venus crew.**
+- **The fix.** **After they add an unsealable venting hole, the lens caps start coming off.**
+- *(reference — the real history, as material for the gag)* **Venera 9 and 10** (1975) each photographed with only one of their two cameras, because the other lens cap did not release. On **Venera 11 and 12** (1978) neither camera's lens cap released, so there were no pictures at all. **Venera 14** (1982) ejected its lens cap directly under its soil-compressibility arm, so it measured the lens cap instead of Venus.
+
+### What they are
+
+- **The surface probes are actually rovers.** **[[Sasha Veld|Sasha]] helps the balloon-city crew design them**, with **high-temperature vacuum circuitry** and **electrofluidic control systems** ([[Fluidic Computers]]).
+- **They return from the surface with samples, and the whole rover comes back up** with the recovery balloon. It keeps **a highly pressurised bottle of oxygen and a balloon to ascend from the surface**. **The oxygen works as a lifting gas** in the CO₂ atmosphere: it **inflates the balloon to provide buoyancy to rise high enough for recovery by zeppelin**.
+- **The balloons are basalt fibre and metal foils, perhaps nickel.**
+- **More rigid lifting chambers allow low-altitude flight in the atmosphere.**
+
+### A submarine near the surface
+
+- **At the surface pressure and temperature the CO₂ is supercritical**, so near the surface **it is more of a submarine than a rigid airship**.
+- **It is a rover that can float up and move around a bit on propellers**, with **a buoyancy tank that fills or empties of oxygen, like a submarine**.
+
+### Cameras, power, conductors
+
+- **Cameras are vacuum TV tubes.**
+- **Power is delivered by microwave beaming from the cloud city to a receiver array, with thermionic valves for rectification into power.** **No batteries at all.**
+- **Wiring is nickel-coated copper**, with **platinum-coated gold traces**.
+
+### Derived (CO-44; for review)
+
+- O₂ (molar mass 32) against CO₂ (44) gives roughly a quarter of the surrounding fluid's density in lift. At Venus-like surface density (about 65 kg/m³), that is on the order of 15–18 kg per cubic metre.
+- CO₂'s critical point is 31 °C and 74 bar, far below Venus-like surface conditions (about 460 °C, 90+ bar), which is why the lower atmosphere behaves like a dense fluid.
+- Radar-band microwaves pass through Venus-type cloud decks (Magellan mapped Venus through its clouds at S-band), so the beam reaches the ground.
+- Fluidic logic cares little about heat, and it can run on the rover's own gas supply, which is why the FLODAC fix works where refrigerated semiconductors failed.
+- Mid to late Book II is before [[Jīnshū]]'s cold-cathode chips (mid Book III), so the "high-temperature vacuum circuitry" is **discrete valves**, perhaps her sealed nuvistors, which also arrive in Book II.
 
 ## Open
 
