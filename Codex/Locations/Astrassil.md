@@ -41,3 +41,7 @@ Main pioneer ship. Holds the arsenal; the magazine is the engine.
 - *(derived — CO-33)* Per the Book II lock, semiconductors come from the [[Jīnshū]] and *Astrassil* fabs, used sparingly.
 - See [[Orbital Mirrors and Solar Power#Preparation in orbit (locked — 2026-09-26; CO-33 rev. 3)|Orbital Mirrors and Solar Power § Preparation in orbit]].
 
+
+## Ammunition cell (locked — 2026-09-29)
+
+*Locked — 2026-09-29 (CO-41).* An automated cell for polymer-cased cartridges, carried for the colonists' shooting ranges; more can be built, but scaling is hard. See [[Colonial Side#Modern ammunition — the ship's cell (locked — 2026-09-29)|Colonial Side § Modern ammunition]].

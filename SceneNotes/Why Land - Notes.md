@@ -30,7 +30,7 @@
 3. How did you propel yourselves that far? Marcus defers, but promises to teach him when he is ready for such a complicated subject.
 4. His answer to Brandt: yes, in a heartbeat — but he is unlikely to be worthy of the throne, and his own court just tried to have him assassinated twice and nearly killed his maid.
 5. He will at least introduce them to Lucius — who will likely listen and give them hospitality. Nothing beyond that is guaranteed.
-6. Lucius's manor almost certainly has a skilled smith → Sasha, thrilled at meeting a real historical smith, starts "packing": the cool toys, the CNC machine, the DED printer.
+6. Lucius's manor almost certainly has a skilled smith → Sasha, thrilled at meeting a real historical smith, starts "packing": the cool toys, the CNC machine, the DED printer. **Within the packing (locked — 2026-09-29):** Richter demands at least one fixed gun on his hull before the descent; Sasha obliges — a thick-barrelled assault rifle on Jack's belt-fed upper, ~500 rounds of polymer-cased 5.56, solenoid trigger and safety, forward-firing — see § Richter demands a gun.
 7. The titanium water heater — "where do you mine it?" → Sasha calls Jīnshū in; her robes: the scale and violence of modern industry — bucket excavators and the rest.
 8. Daisy: Ruth is starting to come back to consciousness. He rushes to the medbay.
 9. **Chapter end (locked — 2026-09-27):** Helen taking off her coat — he stops and bluescreens, before Ruth sees him.
@@ -63,9 +63,30 @@
 
 *Locked — 2026-09-27.* **That is when [[Sasha Veld|Sasha]] gets excited about meeting a real historical smith**, as **Constantine confirms that Lucius's manor almost certainly has a skilled smith**. **This is when she starts "packing" and showing Constantine all the cool toys**, and **he gets to see the CNC machine and the DED printer**. *(This places § The CNC demonstration and packing: after the land-grant talk, in this chapter, while Ruth is still unconscious. The manor's smiths: [[Book I Outline]] ch. 35, "a local smith (unnamed)".)*
 
+### Richter demands a gun (locked — 2026-09-29)
+
+*Locked — 2026-09-29 (Lincoln).* **A short beat inside the packing sequence, aboard *[[Astrassil]]*.**
+- **[[Richter]] *demands* armament** after the experience they have just had. In the forest ([[Book I Forest — Sasha - Notes]]; [[01-16 Book I Forest — Sasha]]), **he was limited to performing a distracting airshow while his charges were running for their lives from assassins on the ground**.
+- **He can deal with fixed guns and magazines at first**, but he **demands at least one fixed gun with a drum magazine to be fixed to his hull before descending**.
+- **[[Sasha Veld|Sasha]] obliges him.**
+
+#### The gun (locked — 2026-09-29)
+
+*Locked — 2026-09-29 (Lincoln).*
+- **Why a belt, not a drum.** **Sasha doesn't have a reliable drum-magazine design readily available**, so she **asks around for gun designs from the gun nuts on the crew**. **[[Jack Harlan|Jack]] has a belt-fed upper he saved.** **She gives Richter more than he asked for.**
+- **A simple assault rifle with a thickened barrel.**
+- It uses **the belt-fed upper that Jack still had the plans to**.
+- It feeds from **an ammo box holding a ~500-round belt of ~5.56 NATO**. The rounds use **True Velocity plastic (polymer-cased) cartridge technology, or a derivative of it**.
+- **A solenoid on the trigger mechanism, and a solenoid on the safety mechanism.**
+- **Mounted as a forward-firing gun.**
+- **Why forward-firing works for him:** Richter is **a tiltrotor VTOL with four tilting rotors**. He **can hover with his body pointed up or down relatively easily**, so a forward-facing gun gives him **more flexibility than it would give a normal helicopter or airplane**.
+- **The ammunition** comes from *Astrassil*'s own **automated ammunition cell**, built for the colonists' shooting ranges ([[Colonial Side#Modern ammunition — the ship's cell (locked — 2026-09-29)|Colonial Side § Modern ammunition]]).
+- *(derived — CO-41)* This is the gun he carries down in ch. 21 ([[Never Flying Again - Notes#Re-entry, and Richter's drop|Never Flying Again § Richter's drop]]).
+- **Later:** the turrets and rocket-pod hardpoints are fitted on the second ascent, Lucius's first ([[Two Catches Only - Notes#Richter's turrets and hardpoints (locked — 2026-09-29)|Two Catches Only § Richter's turrets and hardpoints]]).
+
 ### Order of the second half (locked — 2026-09-27)
 
-*Locked — 2026-09-27.* **Block B comes first:** his "why do you want land?" → the mission architecture and the flashbacks → the parallax mumble → the propulsion deferral. **Then block A:** "yes, in a heartbeat, but…" → the introduction to Lucius → Sasha's smith and the packing (CNC, DED printer) → Jīnshū. (The headings in this section are filed by topic; follow this order and the beat list.)
+*Locked — 2026-09-27.* **Block B comes first:** his "why do you want land?" → the mission architecture and the flashbacks → the parallax mumble → the propulsion deferral. **Then block A:** "yes, in a heartbeat, but…" → the introduction to Lucius → Sasha's smith and the packing (CNC, DED printer; **Richter's gun** — added 2026-09-29) → Jīnshū. (The headings in this section are filed by topic; follow this order and the beat list.)
 
 ### Where the titanium comes from — Jīnshū's robes
 

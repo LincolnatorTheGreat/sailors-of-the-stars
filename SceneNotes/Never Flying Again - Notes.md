@@ -60,6 +60,10 @@
 - **She screams in panic as Richter is ejected from Brünnhild and falls freely for a moment**, **before his fans finish deploying** and he **starts flying under his own power**.
 - **Ruth decides at this point that she has had enough experience with flight for a lifetime**, and **does not like flying after this**.
 
+#### Ruth notices the gun (locked — 2026-09-29)
+
+*Locked — 2026-09-29 (Lincoln).* When she gets into [[Richter]] inside Brünnhild, **Ruth notices the gun as a new protrusion that wasn't there before**, but **doesn't quite process what it is** until **[[Sasha Veld|Sasha]] jokingly says they will have a minimum of air support if they run into assassins before meeting [[Lucius Aurelian|Lucius]]**. (The gun: [[Why Land - Notes#Richter demands a gun (locked — 2026-09-29)|Why Land § Richter demands a gun]].)
+
 ### The clearing — and the horseless carriage
 
 *Locked — 2026-09-27.*
@@ -76,7 +80,7 @@
 5. Constantine points: Terra, in the distance.
 6. "The world is a ball" — what he once told her, finally real: home as a green and blue moon in an endless void.
 7. Re-entry, from her side.
-8. Into Richter; Richter ejected; free fall — she screams — fans deploy; flight under his own power.
+8. Into Richter — a new protrusion on his hull; Sasha's joke about a minimum of air support against assassins (2026-09-29); Richter ejected; free fall — she screams — fans deploy; flight under his own power.
 9. Enough flight for a lifetime. She will not like flying after this.
 10. Landing in a clearing: she kisses the ground.
 11. Too frazzled to remark on the horseless carriage — until it tears off, terrifyingly fast, down the road to Lucius's manor. **Chapter end (locked — 2026-09-27).**

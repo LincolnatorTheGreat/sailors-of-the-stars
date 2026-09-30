@@ -32,14 +32,30 @@ Battle-hungry and eager for duels of honor, otherwise a perfect noble gentleman 
 
 ## Vehicle Facts (tilt-rotor, Book I through the wreck)
 
-- Turbo-electric ducted-fan tiltrotor VTOL
+- Turbo-electric ducted-fan tiltrotor VTOL — **four tilting rotors** *(added 2026-09-29, locked)*. He can **hover with his body pointed up or down relatively easily**, which is what makes a forward-firing gun flexible for him.
 - Unarmored — a wyvern lance charge or iron-chain net/bola is a serious physical threat
-- Machine-gun turrets; **unguided** rocket pods. Guns can tag a moving armored humanoid. Unguided rockets cannot reliably ~~[sentence broken off here]~~ score the **direct hit** needed to injure a small, fast, **plate-armoured humanoid** (i.e. [[Kyouka]]). *(Completed — CO-34 rev. 20: the weakness is about Kyouka, not maneuvering targets in general. Unguided rockets **can** hit wyverns; contact-fuzed rockets are difficult against them but **possible, and even practical, with enough skill**, and **Richter has a great deal of skill** — rev. 21. See [[Air Arm#13.4 Correction — what Richter's rocket weakness actually means (locked — 2026-09-26; CO-34 rev. 20)|Air Arm § 13.4]].)*
+- Machine-gun turrets; **unguided** rocket pods. Guns can tag a moving armored humanoid. Unguided rockets cannot reliably ~~[sentence broken off here]~~ score the **direct hit** needed to injure a small, fast, **plate-armoured humanoid** (i.e. [[Kyouka]]). *(Completed — CO-34 rev. 20: the weakness is about Kyouka, not maneuvering targets in general. Unguided rockets **can** hit wyverns; contact-fuzed rockets are difficult against them but **possible, and even practical, with enough skill**, and **Richter has a great deal of skill** — rev. 21. See [[Air Arm#13.4 Correction — what Richter's rocket weakness actually means (locked — 2026-09-26; CO-34 rev. 20)|Air Arm § 13.4]].)* *(Amended 2026-09-29, locked: he reaches Terra **unarmed**. His **first armament** is the forward-firing, belt-fed rifle Sasha fits aboard *Astrassil* in ch. 19. The **turrets** and the **rocket-pod hardpoints** are fitted aboard *Astrassil* on the second ascent, Lucius's first (ch. 29), probably by Sasha. See § First armament.)*
 - **Powertrain (locked — 2026-09-26; CO-34 rev. 4):** his turbo-electric drive is a turbine that uses an **advanced rotating detonation engine (RDE) as the combustor**, the kind **that powers most colonial high-tech non-nuclear engines**. *(derived — CO-34)* Consistent with his locked **turbo-electric** ducted-fan tiltrotor: a turbine drives a generator, which drives electric fans. In the Book I turbine chapter, [[Sasha Veld|Sasha]] tells the smiths that a turbine like theirs, but of a different design, powers [[Taillights]] and Richter, and shows them a 3D-printed model ([[Book I Outline#New chapter 60 — Turbines|Book I Outline § Turbines]]; [[Colonial Side]] § 2.1).
 - Cruising speed and altitude far above wyvern capability; interception only realistic when flying slowly in a predictable place (CAS or hot extraction)
 - Fits the small ATV-scale truck in its cargo bay
 - Limited amphibious capability via inflatable pontoons
 - Receives aerial refueling from the spaceplane; refuels the truck
+
+### First armament — the belt-fed rifle (locked — 2026-09-29)
+
+*Locked — 2026-09-29 (Lincoln).*
+- **In the forest ambush (ch. 16) he could do nothing but perform a distracting airshow** while his charges ran for their lives from assassins on the ground.
+- **Aboard *[[Astrassil]]*, during Sasha's packing (ch. 19), he *demands* armament.** He can deal with **fixed guns and magazines at first**, but demands **at least one fixed gun with a drum magazine fixed to his hull before descending**. **[[Sasha Veld|Sasha]] obliges.**
+- **The gun:**
+  - a **simple assault rifle with a thickened barrel**, on a **belt-fed upper that [[Jack Harlan|Jack]] still had the plans to**;
+  - **why a belt:** Sasha has no reliable drum-magazine design to hand, asks the crew's gun nuts for designs, and **Jack has a belt-fed upper he saved**, so she gives Richter **more than he asked for**;
+  - an **ammo box holding a ~500-round belt of ~5.56 NATO**, in **True Velocity plastic (polymer-cased) cartridges or a derivative**;
+  - **solenoids on the trigger mechanism and on the safety**;
+  - mounted **forward-firing**. With **four tilting rotors** he can hover nose-up or nose-down relatively easily, so a forward gun gives him more flexibility than it would a normal helicopter or airplane.
+- **Ch. 21 — Ruth notices it** as a new protrusion that wasn't there before, but doesn't process what it is until Sasha jokes that they'll have a minimum of air support if they run into assassins before meeting Lucius ([[Never Flying Again - Notes#Ruth notices the gun (locked — 2026-09-29)|Never Flying Again § Ruth notices the gun]]).
+- **Later — turrets and hardpoints:** installed aboard *Astrassil* on the **second ascent, Lucius's first** (ch. 29, [[01-29 Two Catches Only]]), **probably by Sasha**, together with **hardpoints for rocket pods**. Not shown on the page; **Lucius notices the racks and turrets on Richter's hull when getting back into Brünnhild**.
+
+Sources: [[Why Land - Notes#Richter demands a gun (locked — 2026-09-29)|Why Land § Richter demands a gun]] · [[Two Catches Only - Notes#Richter's turrets and hardpoints (locked — 2026-09-29)|Two Catches Only § Richter's turrets and hardpoints]].
 
 ## Personality
 

@@ -6,7 +6,7 @@ act: 1
 chapter: 19
 status: idea
 pov: "[[Constantine Aurelian]]"
-synopsis: "Constantine's \"why?\": mission architecture and flashbacks (garden world / VR colosseum; the caravan and Jack's first blade-catch; listening posts; Helen's flowers); the parallax mumble; the ship question; \"in a heartbeat, but…\"; an introduction to Lucius; Sasha's packing; Jīnshū; Ruth stirring — he freezes at Helen's coat."
+synopsis: "Constantine's \"why?\": mission architecture and flashbacks (garden world / VR colosseum; the caravan and Jack's first blade-catch; listening posts; Helen's flowers); the parallax mumble; the ship question; \"in a heartbeat, but…\"; an introduction to Lucius; Sasha's packing; Richter's gun; Jīnshū; Ruth stirring — he freezes at Helen's coat."
 characters:
   - "[[Constantine Aurelian]]"
   - "[[Sasha Veld]]"

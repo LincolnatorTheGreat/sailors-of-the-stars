@@ -36,6 +36,16 @@ tags:
 - Helicopters/VTOLs can eventually be produced, but slowly.
 - Nuclear release authority has basic PAL-style safeguards and sanity checks, but the practical limit is delivery systems. It was assumed the world was uninhabited and that nuclear explosives would be used liberally for civil engineering. Current delivery is jury-rigged bomb racks on spaceplanes without integrated bombing computers. Still effective against a pre-modern world with no high-altitude air defenses.
 
+#### Modern ammunition — the ship's cell (locked — 2026-09-29)
+
+*Locked — 2026-09-29 (Lincoln; CO-41).*
+- The polymer-cased cartridge (True Velocity–style, or a derivative) was designed to be made in **small automated local manufacturing cells**, for forward logistics.
+- ***[[Astrassil]]* carries one, and the colonists can build more if needed.** Gun culture is largely ubiquitous among Techno-Puritans, so the colony needed ammunition for **local shooting ranges**.
+- **Scaling the cells takes significant effort.** They were planned for **after production has scaled and colony infrastructure is nearly finished**; the colonists **did not expect imminent military conflict**.
+- **Rimmed cartridges are easier to scale**, hence the Book IV rimmed-cartridge factories (§ Cartridges above; [[Air Arm#Part 8 — Lasers, detectors, cartridges (locked — 2026-09-26; CO-30)|Air Arm § Part 8]]).
+- **Modern cartridge manufacture grows slowly in the background**, used **mostly by the special forces, along with modern firearms**.
+- First use on the page: the ~500-round belt for [[Richter]]'s first gun, ch. 19 ([[Why Land - Notes#Richter demands a gun (locked — 2026-09-29)|Why Land § Richter demands a gun]]).
+
 ### 2.3 Biology, Medicine & Society
 - Biology and disease are largely a solved problem for the colonists themselves.
 - Mass production of vaccines and medicines for nation-state populations is **not** something the pioneer medical infrastructure was sized for. Full surgical suites exist but are scaled for a small crew. Scaling requires advanced robotics manufacturing and training pipelines.

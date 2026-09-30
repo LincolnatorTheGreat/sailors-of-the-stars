@@ -598,6 +598,7 @@ Decision: flag 35.
   - **Rimmed, smokeless-powder** cartridges.
   - Used in **Gatling-type weapons** and **rolling-block rifles**, the Charger gun pack, and the Hummingbird's and Banshee's guns.
   - *(derived — CO-31)* Until the Book IV cartridge factories, the ground forces' mass missile weapon is the **compound crossbow** with steel-shafted bolts ([[Book I Industry#Part 4 — Steel-shafted crossbow bolts and compound crossbows (locked — 2026-09-26; CO-31)|Book I Industry § Part 4 — Crossbows]]).
+  - **Clarified (locked — 2026-09-29; CO-41):** the Book IV factories are the first **mass** cartridge production. Modern polymer-cased rounds exist from Book I in small numbers: *Astrassil* has an automated ammunition cell, built for shooting ranges, which is hard to scale. It supplies Richter's first gun (ch. 19) and, slowly, the special forces. See [[Colonial Side#Modern ammunition — the ship's cell (locked — 2026-09-29)|Colonial Side § Modern ammunition]].
 
 ---
 
