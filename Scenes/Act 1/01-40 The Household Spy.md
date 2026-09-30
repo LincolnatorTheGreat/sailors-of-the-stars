@@ -5,12 +5,17 @@ sequence: 40
 act: 1
 chapter: 40
 status: idea
-pov: ""
+pov: "[[The Chain-Shirt Man]]"
 synopsis: "Working title. The household spy reports to the spymaster: magic, not factories — why the spymaster misreads the threat."
-location: ""
+characters:
+  - "[[The Chain-Shirt Man]]"
+location: "[[Lucius' Country Seat]]"
+tags:
+  - sailors-of-the-stars/Plot/The_Spy_Who_Turned
+  - sailors-of-the-stars/Plot/Hunting_Constantine
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Household Spy - Notes.md
 created: 2026-09-26
-modified: 2026-09-26
+modified: 2026-09-30
 sourceNote: "[[Book I Outline]]"
 ---
 > [!NOTE] Scene notes — [[The Household Spy - Notes]]

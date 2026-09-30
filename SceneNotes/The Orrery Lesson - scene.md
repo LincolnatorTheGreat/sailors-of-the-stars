@@ -8,11 +8,14 @@ characters:
   - "[[Galla]]"
   - "[[Restituta]]"
   - "[[Sasha Veld]]"
-  - "[[Naevius]]"
+  - "[[Lanius]]"
 location: "[[Lucius' Country Seat]]"
+tags:
+  - sailors-of-the-stars/Plot/Galla_and_Restituta
+  - sailors-of-the-stars/Plot/Stopping_Lanius
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Orrery Lesson - Notes.md
 created: 2026-09-29
-modified: 2026-09-29
+modified: 2026-09-30
 sourceNote: "[[Book I Outline]]"
 ---
 > [!NOTE] Scene notes — [[The Orrery Lesson - Notes]]

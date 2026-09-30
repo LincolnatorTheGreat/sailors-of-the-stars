@@ -7,10 +7,16 @@ chapter: 46
 status: idea
 pov: ""
 synopsis: "Working title. The killer's attack, disguised as bandits on the road, is foiled by Taillights soundly outmanoeuvring and outrunning them (CO-34 Part 9.1)."
+characters:
+  - "[[Taillights]]"
+  - "[[Helen Reed]]"
+  - "[[Constantine Aurelian]]"
 location: ""
+tags:
+  - sailors-of-the-stars/Plot/Stopping_Lanius
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Road Ambush - Notes.md
 created: 2026-09-26
-modified: 2026-09-26
+modified: 2026-09-30
 sourceNote: "[[Book I Outline]]"
 ---
 > [!NOTE] Scene notes — [[The Road Ambush - Notes]]

@@ -7,10 +7,15 @@ chapter: 55
 status: idea
 pov: "[[Saxton Hale]]"
 synopsis: "Interlude: Cloudrunner, second failed capture."
+characters:
+  - "[[Saxton Hale]]"
+  - "[[Cloudrunner]]"
 location: ""
+tags:
+  - sailors-of-the-stars/Plot/Pursuing_Cloudrunner
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/Interlude — Cloudrunner's Second Capture - Notes.md
 created: 2026-09-17
-modified: 2026-09-26
+modified: 2026-09-30
 sourceNote: "[[Book I Outline]]"
 ---
 > [!NOTE] Scene notes — [[Interlude — Cloudrunner's Second Capture - Notes]]

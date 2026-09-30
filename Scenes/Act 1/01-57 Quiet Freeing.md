@@ -5,12 +5,19 @@ sequence: 57
 act: 1
 chapter: 57
 status: idea
-pov: ""
+pov: "[[The Chain-Shirt Man]]"
 synopsis: Lucius begins freeing his slaves quietly; Constantine's moral pushback, now voiced.
-location: ""
+characters:
+  - "[[The Chain-Shirt Man]]"
+  - "[[Lucius Aurelian]]"
+  - "[[Constantine Aurelian]]"
+location: "[[Lucius' Country Seat]]"
+tags:
+  - sailors-of-the-stars/Plot/Freeing_the_Slaves
+  - sailors-of-the-stars/Plot/The_Spy_Who_Turned
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/Quiet Freeing - Notes.md
 created: 2026-09-17
-modified: 2026-09-26
+modified: 2026-09-30
 sourceNote: "[[Book I Outline]]"
 ---
 > [!NOTE] Scene notes — [[Quiet Freeing - Notes]]

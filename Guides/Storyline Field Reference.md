@@ -27,6 +27,7 @@ Frontmatter Storyline actually reads. Anything else is inert and safe to add.
 | `location` | Wikilink to a `Codex/Locations` page. Drives timeline swimlanes. |
 | `notesFile` | Vault-relative path into `SceneNotes/`. |
 | `scene_blocking` | Custom textarea field ("scene blocking", `System/field-templates.json`). Blocking lives in the notes file; leave empty unless Lincoln says otherwise. |
+| `tags` | Plot threads only: `sailors-of-the-stars/Plot/<Thread>` ([[Plot Threads]]). Read by the Plotline board. |
 | `wordcount` | Maintained by the plugin; do not hand-edit. |
 
 Non-standard fields used here: `sourceNote` records which sheet a migrated beat

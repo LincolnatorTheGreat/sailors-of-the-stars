@@ -7,10 +7,16 @@ chapter: 14
 status: idea
 pov: "[[Constantine Aurelian]]"
 synopsis: "Constantine POV on foot; palace-feet/shoes wrong (Cycle 25); Ruth answers the dead-drop question — Imperial Nursemaids / Ladies of Our Martyr and the Shattering from her faith."
-location: ""
+characters:
+  - "[[Constantine Aurelian]]"
+  - "[[Ruth the Maid]]"
+location: "[[The Forest Road]]"
+tags:
+  - sailors-of-the-stars/Plot/The_Nursemaids_Network
+  - sailors-of-the-stars/Plot/Constantine_Conversion
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Road - Notes.md
 created: 2026-09-17
-modified: 2026-09-23
+modified: 2026-09-30
 sourceNote: "[[Book I Outline]]"
 ---
 > [!NOTE] Scene notes — [[The Road - Notes]]

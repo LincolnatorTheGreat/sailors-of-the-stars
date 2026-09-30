@@ -7,10 +7,18 @@ chapter: 25
 status: idea
 pov: "[[Lucius Aurelian]]"
 synopsis: Maps as rent; mission architecture, stopping short of the drive.
-location: ""
+characters:
+  - "[[Lucius Aurelian]]"
+  - "[[Sasha Veld]]"
+  - "[[Helen Reed]]"
+location: "[[Lucius' Country Seat]]"
+tags:
+  - sailors-of-the-stars/Plot/Meeting_the_Sky_People
+  - sailors-of-the-stars/Plot/Lucius_Realization
+  - sailors-of-the-stars/Plot/The_Drive_Mystery
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/Maps as Rent - Notes.md
 created: 2026-09-17
-modified: 2026-09-24
+modified: 2026-09-30
 sourceNote: "[[Book I Outline]]"
 ---
 > [!NOTE] Scene notes — [[Maps as Rent - Notes]]

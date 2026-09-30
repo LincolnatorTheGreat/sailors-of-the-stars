@@ -5,12 +5,18 @@ sequence: 64
 act: 1
 chapter: 64
 status: idea
-pov: ""
+pov: "[[The Coastal Noble]]"
 synopsis: "Working title. Faustina's court chapter: the coastal houses, who did not see Jericho, and her real plan."
-location: ""
+characters:
+  - "[[The Coastal Noble]]"
+  - "[[Faustina Aurelian]]"
+location: "[[Coastal Regions]]"
+tags:
+  - sailors-of-the-stars/Plot/Faustina_Scheme
+  - sailors-of-the-stars/Plot/Winning_the_Houses
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/Faustina and the Coastal Houses - Notes.md
 created: 2026-09-26
-modified: 2026-09-26
+modified: 2026-09-30
 sourceNote: "[[Book I Outline]]"
 ---
 > [!NOTE] Scene notes — [[Faustina and the Coastal Houses - Notes]]

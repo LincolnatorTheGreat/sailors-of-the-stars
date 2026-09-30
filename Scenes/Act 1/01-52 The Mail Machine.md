@@ -5,12 +5,19 @@ sequence: 52
 act: 1
 chapter: 52
 status: idea
-pov: ""
+pov: "[[The House Smith]]"
 synopsis: The mail machine and the blueprint machine; "Now make one for your shop, too". (Arc nitrate plant moved to Controlled Lightning — CO-34.)
-location: ""
+characters:
+  - "[[The House Smith]]"
+  - "[[Sasha Veld]]"
+  - "[[Lucius Aurelian]]"
+location: "[[Lucius' Country Seat]]"
+tags:
+  - sailors-of-the-stars/Plot/House_Smith_Craft
+  - sailors-of-the-stars/Plot/Lucius_Realization
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Mail Machine - Notes.md
 created: 2026-09-17
-modified: 2026-09-26
+modified: 2026-09-30
 sourceNote: "[[Book I Outline]]"
 ---
 > [!NOTE] Scene notes — [[The Mail Machine - Notes]]

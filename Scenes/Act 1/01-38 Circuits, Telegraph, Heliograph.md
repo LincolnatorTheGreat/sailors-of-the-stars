@@ -7,10 +7,16 @@ chapter: 38
 status: idea
 pov: "[[Constantine Aurelian]]"
 synopsis: Circuits, the telegraph (Morse) and the heliograph; Lucius sees letters crossing a continent. Private spark-gap wireless demo.
-location: ""
+characters:
+  - "[[Constantine Aurelian]]"
+  - "[[Lucius Aurelian]]"
+location: "[[Lucius' Country Seat]]"
+tags:
+  - sailors-of-the-stars/Plot/Constantine_Learns_Science
+  - sailors-of-the-stars/Plot/Lucius_Realization
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/Circuits, Telegraph, Heliograph - Notes.md
 created: 2026-09-17
-modified: 2026-09-26
+modified: 2026-09-30
 sourceNote: "[[Book I Outline]]"
 ---
 > [!NOTE] Scene notes — [[Circuits, Telegraph, Heliograph - Notes]]

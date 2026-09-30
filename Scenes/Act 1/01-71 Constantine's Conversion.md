@@ -7,10 +7,16 @@ chapter: 71
 status: idea
 pov: "[[Constantine Aurelian]]"
 synopsis: Constantine's conversion, late; the attraction with Sasha becomes mutual.
-location: ""
+characters:
+  - "[[Constantine Aurelian]]"
+  - "[[Sasha Veld]]"
+location: "[[Lucius' Country Seat]]"
+tags:
+  - sailors-of-the-stars/Plot/Constantine_Conversion
+  - sailors-of-the-stars/Plot/Constantine_and_Sasha
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/Constantine's Conversion - Notes.md
 created: 2026-09-17
-modified: 2026-09-26
+modified: 2026-09-30
 sourceNote: "[[Book I Outline]]"
 ---
 > [!NOTE] Scene notes — [[Constantine's Conversion - Notes]]

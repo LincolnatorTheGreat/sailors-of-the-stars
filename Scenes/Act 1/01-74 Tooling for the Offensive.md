@@ -5,12 +5,18 @@ sequence: 74
 act: 1
 chapter: 74
 status: idea
-pov: ""
+pov: "[[The House Smith]]"
 synopsis: "Tooling for the offensive: Ram's Horn production, engineering vehicles and engine designs; the march."
-location: ""
+characters:
+  - "[[The House Smith]]"
+  - "[[Sasha Veld]]"
+location: "[[Lucius' Country Seat]]"
+tags:
+  - sailors-of-the-stars/Plot/House_Smith_Craft
+  - sailors-of-the-stars/Plot/Retaking_the_Capital
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/Tooling for the Offensive - Notes.md
 created: 2026-09-17
-modified: 2026-09-26
+modified: 2026-09-30
 sourceNote: "[[Book I Outline]]"
 ---
 > [!NOTE] Scene notes — [[Tooling for the Offensive - Notes]]

@@ -16,14 +16,18 @@ characters:
   - "[[Helen Reed]]"
   - "[[Marcus Hale]]"
   - "[[Richter]]"
-location: ""
+  - "[[Vigilius]]"
+  - "[[Taillights]]"
+location: "[[The Forest Road]]"
+tags:
+  - sailors-of-the-stars/Plot/Hunting_Constantine
+  - sailors-of-the-stars/Plot/Meeting_the_Sky_People
+  - sailors-of-the-stars/Plot/Ruth_Rescue
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/Book I Forest — Sasha - Notes.md
 created: 2026-09-12
-modified: 2026-09-24
+modified: 2026-09-30
 sourceNote: "[[Sasha Veld]]"
 wordcount: 0
-tags:
-  - sailors-of-the-stars/Book/I
 ---
 > [!NOTE] Scene notes — [[Book I Forest — Sasha - Notes]]
 > Blocking and beats live in the notes file; this page is the manuscript. POV: [[Constantine Aurelian]]. Incident Two ≠ palace closet (Incident One). Full locks Cycle 24.

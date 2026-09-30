@@ -5,12 +5,18 @@ sequence: 53
 act: 1
 chapter: 53
 status: idea
-pov: ""
+pov: "[[The House Smith]]"
 synopsis: "Working title. All the things you can do with AC power: waterwheels and alternators, transformers, arc welders, the Birkeland–Eyde nitrate plant and the carbide arc furnace — controlled lightning as a craft."
-location: ""
+characters:
+  - "[[The House Smith]]"
+  - "[[Sasha Veld]]"
+location: "[[Lucius' Country Seat]]"
+tags:
+  - sailors-of-the-stars/Plot/House_Smith_Craft
+  - sailors-of-the-stars/Plot/Learning_Magic
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/Controlled Lightning - Notes.md
 created: 2026-09-26
-modified: 2026-09-26
+modified: 2026-09-30
 sourceNote: "[[Book I Outline]]"
 ---
 > [!NOTE] Scene notes — [[Controlled Lightning - Notes]]

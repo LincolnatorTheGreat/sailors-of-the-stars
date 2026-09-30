@@ -7,10 +7,16 @@ chapter: 62
 status: idea
 pov: "[[Lucius Aurelian]]"
 synopsis: "Competing for the Houses (working title; CO-34): the spymaster asks the noble houses to release their house legions while Lucius courts the same houses as neutral observers for the demonstration."
+characters:
+  - "[[Lucius Aurelian]]"
+  - "[[Naevius]]"
 location: ""
+tags:
+  - sailors-of-the-stars/Plot/Winning_the_Houses
+  - sailors-of-the-stars/Plot/Retaking_the_Capital
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/Competing for the Houses - Notes.md
 created: 2026-09-17
-modified: 2026-09-26
+modified: 2026-09-30
 sourceNote: "[[Book I Outline]]"
 ---
 > [!NOTE] Scene notes — [[Competing for the Houses - Notes]]

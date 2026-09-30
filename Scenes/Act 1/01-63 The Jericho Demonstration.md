@@ -5,16 +5,22 @@ sequence: 63
 act: 1
 chapter: 63
 status: idea
-pov: ""
+pov: "[[The House Smith]]"
 synopsis: Sasha runs an Iron-Man-style Jericho-missile demo — an MLRS firing thermobaric cluster munitions built partly by local hands — and the locals see what they helped make.
 characters:
   - "[[Sasha Veld]]"
   - "[[Vespera]]"
   - "[[Lucius Aurelian]]"
-location: ""
+  - "[[The House Smith]]"
+location: "[[Lucius' Country Seat]]"
+tags:
+  - sailors-of-the-stars/Plot/House_Smith_Craft
+  - sailors-of-the-stars/Plot/Retaking_the_Capital
+  - sailors-of-the-stars/Plot/Winning_the_Houses
+  - sailors-of-the-stars/Plot/Lucius_Realization
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Jericho Demonstration - Notes.md
 created: 2026-09-12
-modified: 2026-09-26
+modified: 2026-09-30
 sourceNote: "[[Sasha Veld]]"
 wordcount: 293
 ---

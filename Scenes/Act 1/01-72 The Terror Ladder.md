@@ -12,10 +12,15 @@ characters:
   - "[[Marcus Hale]]"
   - "[[Brunnhild]]"
   - "[[Jack Harlan]]"
-location: ""
+  - "[[Constantine Aurelian]]"
+location: "[[Lucius' Country Seat]]"
+tags:
+  - sailors-of-the-stars/Plot/The_Drive_Mystery
+  - sailors-of-the-stars/Plot/Lucius_Realization
+  - sailors-of-the-stars/Plot/Constantine_Learns_Science
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Terror Ladder - Notes.md
 created: 2026-09-12
-modified: 2026-09-26
+modified: 2026-09-30
 sourceNote: "[[Lucius Aurelian]]"
 wordcount: 867
 ---

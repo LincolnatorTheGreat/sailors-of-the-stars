@@ -7,10 +7,24 @@ chapter: 17
 status: idea
 pov: "[[Constantine Aurelian]]"
 synopsis: "The truck and the bargain; Richter; Daisy; Brünnhild; the ascent; first orbit; the lizardman continent on the horizon; fade on the transfer plan."
+characters:
+  - "[[Constantine Aurelian]]"
+  - "[[Ruth the Maid]]"
+  - "[[Marcus Hale]]"
+  - "[[Richter]]"
+  - "[[Taillights]]"
+  - "[[Brunnhild]]"
+  - "[[Daisy]]"
+  - "[[Helen Reed]]"
+  - "[[Sasha Veld]]"
+  - "[[Jack Harlan]]"
 location: ""
+tags:
+  - sailors-of-the-stars/Plot/Meeting_the_Sky_People
+  - sailors-of-the-stars/Plot/Ruth_Rescue
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Ascent — First Orbit - Notes.md
 created: 2026-09-17
-modified: 2026-09-27
+modified: 2026-09-30
 sourceNote: "[[Book I Outline]]"
 ---
 > [!NOTE] Scene notes — [[The Ascent — First Orbit - Notes]]

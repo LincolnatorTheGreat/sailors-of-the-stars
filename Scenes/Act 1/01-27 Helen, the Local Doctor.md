@@ -7,10 +7,16 @@ chapter: 27
 status: idea
 pov: "[[Galla]]"
 synopsis: Helen, the local doctor treats local people and spreads crop rotation and modern farming techniques. (Later one of the killer's victims.)
-location: ""
+characters:
+  - "[[Galla]]"
+  - "[[Helen Reed]]"
+location: "[[Lucius' Country Seat]]"
+tags:
+  - sailors-of-the-stars/Plot/Helen_Optimism
+  - sailors-of-the-stars/Plot/Galla_and_Restituta
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/Helen, the Local Doctor - Notes.md
 created: 2026-09-17
-modified: 2026-09-26
+modified: 2026-09-30
 sourceNote: "[[Book I Outline]]"
 ---
 > [!NOTE] Scene notes — [[Helen, the Local Doctor - Notes]]

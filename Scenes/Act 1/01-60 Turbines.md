@@ -5,12 +5,20 @@ sequence: 60
 act: 1
 chapter: 60
 status: idea
-pov: ""
+pov: "[[The House Smith]]"
 synopsis: "Working title. Concentrator steam and Tesla turbines, the stationary PDE–Tesla plant on water gas to scale up nitrates, and the reveal of the RDE turbines that power Taillights and Richter."
-location: ""
+characters:
+  - "[[The House Smith]]"
+  - "[[Sasha Veld]]"
+  - "[[Richter]]"
+  - "[[Taillights]]"
+location: "[[Lucius' Country Seat]]"
+tags:
+  - sailors-of-the-stars/Plot/House_Smith_Craft
+  - sailors-of-the-stars/Plot/The_Drive_Mystery
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/Turbines - Notes.md
 created: 2026-09-26
-modified: 2026-09-26
+modified: 2026-09-30
 sourceNote: "[[Book I Outline]]"
 ---
 > [!NOTE] Scene notes — [[Turbines - Notes]]

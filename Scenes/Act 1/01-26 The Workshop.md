@@ -5,12 +5,19 @@ sequence: 26
 act: 1
 chapter: 26
 status: idea
-pov: ""
+pov: "[[The House Smith]]"
 synopsis: "Working title. Sasha's workshop in the mansion: the gas forge first light (moved from ch. 25), the solar concentrator going up, the bubble-pump water heater and the first hot showers, and the iron-salt SEMTECH-membrane batteries."
-location: ""
+characters:
+  - "[[The House Smith]]"
+  - "[[Sasha Veld]]"
+  - "[[Lucius Aurelian]]"
+  - "[[Brunnhild]]"
+location: "[[Lucius' Country Seat]]"
+tags:
+  - sailors-of-the-stars/Plot/House_Smith_Craft
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Workshop - Notes.md
 created: 2026-09-26
-modified: 2026-09-26
+modified: 2026-09-30
 sourceNote: "[[Orbital Mirrors and Solar Power]]"
 ---
 > [!NOTE] Scene notes — [[The Workshop - Notes]]

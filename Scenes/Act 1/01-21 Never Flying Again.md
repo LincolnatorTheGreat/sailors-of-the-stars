@@ -10,10 +10,22 @@ synopsis: "Ruth meets the AIs through AR glasses; undocking; the void; Terra as 
 characters:
   - "[[Ruth the Maid]]"
   - "[[Rebecca Foster]]"
-location: ""
+  - "[[Aelindoriel]]"
+  - "[[Daisy]]"
+  - "[[Brunnhild]]"
+  - "[[Richter]]"
+  - "[[Marcus Hale]]"
+  - "[[Jack Harlan]]"
+  - "[[Sasha Veld]]"
+  - "[[Helen Reed]]"
+  - "[[Constantine Aurelian]]"
+location: "[[Astrassil]]"
+tags:
+  - sailors-of-the-stars/Plot/Ruth_Rescue
+  - sailors-of-the-stars/Plot/Meeting_the_Sky_People
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/Never Flying Again - Notes.md
 created: 2026-09-13
-modified: 2026-09-27
+modified: 2026-09-30
 sourceNote: "[[Ruth the Maid]]"
 wordcount: 189
 ---

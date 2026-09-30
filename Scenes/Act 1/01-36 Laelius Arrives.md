@@ -10,13 +10,15 @@ synopsis: "Laelius arrives; the spymaster's lie is overturned. (Working title on
 characters:
   - "[[Constantine Aurelian]]"
   - "[[Laelius Terentius]]"
-location: ""
+  - "[[Varro Terentius]]"
+location: "[[Lucius' Country Seat]]"
+tags:
+  - sailors-of-the-stars/Plot/Winning_the_Houses
+  - sailors-of-the-stars/Plot/Hunting_Constantine
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/Laelius Arrives - Notes.md
 created: 2026-09-24
-modified: 2026-09-26
+modified: 2026-09-30
 sourceNote: "[[Book I Outline]]"
-tags:
-  - sailors-of-the-stars/Book/I
 ---
 > [!NOTE] Scene notes — [[Laelius Arrives - Notes]]
 > Blocking and beats live in the notes file; this page is the manuscript. POV: [[Constantine Aurelian]]. Working title only (CO-27) — do not treat "Laelius Arrives" as a locked title.

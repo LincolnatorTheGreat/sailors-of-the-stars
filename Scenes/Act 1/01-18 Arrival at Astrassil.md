@@ -7,10 +7,24 @@ chapter: 18
 status: idea
 pov: "[[Constantine Aurelian]]"
 synopsis: "Arrival at Astrassil: the plate on stilts (drive clue 1); docking; Dori in the airlock; Ruth's surgery — Sasha explains the defibrillator as controlled lightning; ends on Brandt's land-grant request."
-location: ""
+characters:
+  - "[[Constantine Aurelian]]"
+  - "[[Sasha Veld]]"
+  - "[[Marcus Hale]]"
+  - "[[Ruth the Maid]]"
+  - "[[Aelindoriel]]"
+  - "[[Admiral Elias Brandt]]"
+  - "[[Jack Harlan]]"
+  - "[[Helen Reed]]"
+location: "[[Astrassil]]"
+tags:
+  - sailors-of-the-stars/Plot/Meeting_the_Sky_People
+  - sailors-of-the-stars/Plot/Ruth_Rescue
+  - sailors-of-the-stars/Plot/The_Drive_Mystery
+  - sailors-of-the-stars/Plot/Learning_Magic
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/Arrival at Astrassil - Notes.md
 created: 2026-09-17
-modified: 2026-09-27
+modified: 2026-09-30
 sourceNote: "[[Book I Outline]]"
 ---
 > [!NOTE] Scene notes — [[Arrival at Astrassil - Notes]]

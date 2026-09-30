@@ -7,10 +7,14 @@ chapter: 50
 status: idea
 pov: "[[Ruth the Maid]]"
 synopsis: "Working title. News from inside the palace reaches the manor through the Ladies of Our Martyr, carrying court moves the away team can't otherwise see."
-location: ""
+characters:
+  - "[[Ruth the Maid]]"
+location: "[[Lucius' Country Seat]]"
+tags:
+  - sailors-of-the-stars/Plot/The_Nursemaids_Network
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Ladies' Intelligence - Notes.md
 created: 2026-09-26
-modified: 2026-09-26
+modified: 2026-09-30
 sourceNote: "[[Book I Outline]]"
 ---
 > [!NOTE] Scene notes — [[The Ladies' Intelligence - Notes]]

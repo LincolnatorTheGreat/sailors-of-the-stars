@@ -7,10 +7,21 @@ chapter: 79
 status: idea
 pov: "[[Constantine Aurelian]]"
 synopsis: "The gates open: Felix tells Constantine face to face he always knew he was worthy; Lucius's declaration; the proposal; the acceptance; Faustina leaves in tears."
-location: ""
+characters:
+  - "[[Constantine Aurelian]]"
+  - "[[Felix Aurelian]]"
+  - "[[Lucius Aurelian]]"
+  - "[[Faustina Aurelian]]"
+location: "[[The Imperial Capital]]"
+tags:
+  - sailors-of-the-stars/Plot/Constantine_Worthiness
+  - sailors-of-the-stars/Plot/Felix_Covering_Constantine
+  - sailors-of-the-stars/Plot/Constantine_and_Sasha
+  - sailors-of-the-stars/Plot/Freeing_the_Slaves
+  - sailors-of-the-stars/Plot/Faustina_Scheme
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Gates Open - Notes.md
 created: 2026-09-17
-modified: 2026-09-26
+modified: 2026-09-30
 sourceNote: "[[Book I Outline]]"
 ---
 > [!NOTE] Scene notes — [[The Gates Open - Notes]]

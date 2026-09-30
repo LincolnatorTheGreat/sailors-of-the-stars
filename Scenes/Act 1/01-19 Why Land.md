@@ -7,10 +7,20 @@ chapter: 19
 status: idea
 pov: "[[Constantine Aurelian]]"
 synopsis: "Constantine's \"why?\": mission architecture and flashbacks (garden world / VR colosseum; the caravan and Jack's first blade-catch; listening posts; Helen's flowers); the parallax mumble; the ship question; \"in a heartbeat, but…\"; an introduction to Lucius; Sasha's packing; Jīnshū; Ruth stirring — he freezes at Helen's coat."
-location: ""
+characters:
+  - "[[Constantine Aurelian]]"
+  - "[[Sasha Veld]]"
+  - "[[Marcus Hale]]"
+  - "[[Jack Harlan]]"
+  - "[[Helen Reed]]"
+  - "[[Ruth the Maid]]"
+  - "[[Jīnshū]]"
+location: "[[Astrassil]]"
+tags:
+  - sailors-of-the-stars/Plot/Meeting_the_Sky_People
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/Why Land - Notes.md
 created: 2026-09-17
-modified: 2026-09-27
+modified: 2026-09-30
 sourceNote: "[[Book I Outline]]"
 ---
 > [!NOTE] Scene notes — [[Why Land - Notes]]

@@ -5,14 +5,20 @@ sequence: 35
 act: 1
 chapter: 35
 status: idea
-pov: ""
+pov: "[[The House Smith]]"
 synopsis: Sasha is how Lucius understands the deepest civilizational difference. Marcus can lecture industrialization. She cannot stop doing recursive tooling i…
 characters:
   - "[[Sasha Veld]]"
-location: ""
+  - "[[The House Smith]]"
+  - "[[Lucius Aurelian]]"
+location: "[[Lucius' Country Seat]]"
+tags:
+  - sailors-of-the-stars/Plot/House_Smith_Craft
+  - sailors-of-the-stars/Plot/Constantine_Learns_Science
+  - sailors-of-the-stars/Plot/Lucius_Realization
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/Metrology Before Machines - Notes.md
 created: 2026-09-12
-modified: 2026-09-26
+modified: 2026-09-30
 sourceNote: "[[Sasha Veld]]"
 wordcount: 242
 ---

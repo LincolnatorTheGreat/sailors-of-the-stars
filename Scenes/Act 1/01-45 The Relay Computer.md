@@ -7,10 +7,14 @@ chapter: 45
 status: idea
 pov: "[[Constantine Aurelian]]"
 synopsis: The relay computer recreates the tables; Kepler and Newton begin.
-location: ""
+characters:
+  - "[[Constantine Aurelian]]"
+location: "[[Lucius' Country Seat]]"
+tags:
+  - sailors-of-the-stars/Plot/Constantine_Learns_Science
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Relay Computer - Notes.md
 created: 2026-09-17
-modified: 2026-09-26
+modified: 2026-09-30
 sourceNote: "[[Book I Outline]]"
 ---
 > [!NOTE] Scene notes — [[The Relay Computer - Notes]]

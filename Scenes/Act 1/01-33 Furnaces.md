@@ -5,12 +5,17 @@ sequence: 33
 act: 1
 chapter: 33
 status: idea
-pov: ""
+pov: "[[The House Smith]]"
 synopsis: "Furnaces: Sasha helps build blast furnaces and puddling furnaces for cheap bulk steel."
-location: ""
+characters:
+  - "[[The House Smith]]"
+  - "[[Sasha Veld]]"
+location: "[[Lucius' Country Seat]]"
+tags:
+  - sailors-of-the-stars/Plot/House_Smith_Craft
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/Furnaces - Notes.md
 created: 2026-09-17
-modified: 2026-09-26
+modified: 2026-09-30
 sourceNote: "[[Book I Outline]]"
 ---
 > [!NOTE] Scene notes — [[Furnaces - Notes]]

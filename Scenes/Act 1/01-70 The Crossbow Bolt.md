@@ -7,10 +7,16 @@ chapter: 70
 status: idea
 pov: ""
 synopsis: "Working title. The chain-shirt man throws himself in front of Lucius to save him from a crossbow bolt; the chain shirt only partially protects him, and he survives (CO-34 Part 9.4)."
+characters:
+  - "[[The Chain-Shirt Man]]"
+  - "[[Lucius Aurelian]]"
 location: ""
+tags:
+  - sailors-of-the-stars/Plot/The_Spy_Who_Turned
+  - sailors-of-the-stars/Plot/Stopping_Lanius
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Crossbow Bolt - Notes.md
 created: 2026-09-26
-modified: 2026-09-26
+modified: 2026-09-30
 sourceNote: "[[Book I Outline]]"
 ---
 > [!NOTE] Scene notes — [[The Crossbow Bolt - Notes]]

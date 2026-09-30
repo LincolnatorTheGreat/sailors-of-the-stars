@@ -5,12 +5,18 @@ sequence: 13
 act: 1
 chapter: 13
 status: idea
-pov: ""
+pov: "[[Vigilius]]"
 synopsis: "Assassin leader (Vigilius) tracks prince + servant on the road; eyepatch caution oblique; forest ahead. No caravan report (ch. 15)."
-location: ""
+characters:
+  - "[[Vigilius]]"
+  - "[[Constantine Aurelian]]"
+  - "[[Ruth the Maid]]"
+location: "[[The Forest Road]]"
+tags:
+  - sailors-of-the-stars/Plot/Hunting_Constantine
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/Interlude — The Assassin Leader - Notes.md
 created: 2026-09-17
-modified: 2026-09-22
+modified: 2026-09-30
 sourceNote: "[[Book I Outline]]"
 ---
 > [!NOTE] Scene notes — [[Interlude — The Assassin Leader - Notes]]

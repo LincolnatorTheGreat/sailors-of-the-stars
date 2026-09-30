@@ -7,10 +7,17 @@ chapter: 61
 status: idea
 pov: "[[Naevius]]"
 synopsis: "Court: the spymaster's patience ends and he summons legions; Faustina's pamphlet reveal (the dead-man's switch)."
-location: ""
+characters:
+  - "[[Naevius]]"
+  - "[[Faustina Aurelian]]"
+location: "[[The Imperial Capital]]"
+tags:
+  - sailors-of-the-stars/Plot/Faustina_Scheme
+  - sailors-of-the-stars/Plot/Naevius_Downfall
+  - sailors-of-the-stars/Plot/Retaking_the_Capital
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/Court — The Pamphlet Reveal - Notes.md
 created: 2026-09-17
-modified: 2026-09-26
+modified: 2026-09-30
 sourceNote: "[[Book I Outline]]"
 ---
 > [!NOTE] Scene notes — [[Court — The Pamphlet Reveal - Notes]]

@@ -7,10 +7,16 @@ chapter: 32
 status: idea
 pov: "[[Constantine Aurelian]]"
 synopsis: "Weeks later: the local noble brings the pierced armour; first ally."
-location: ""
+characters:
+  - "[[Constantine Aurelian]]"
+  - "[[Varro Terentius]]"
+  - "[[Lucius Aurelian]]"
+location: "[[Lucius' Country Seat]]"
+tags:
+  - sailors-of-the-stars/Plot/Winning_the_Houses
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Local Noble - Notes.md
 created: 2026-09-17
-modified: 2026-09-26
+modified: 2026-09-30
 sourceNote: "[[Book I Outline]]"
 ---
 > [!NOTE] Scene notes — [[The Local Noble - Notes]]

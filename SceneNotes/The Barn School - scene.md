@@ -12,9 +12,11 @@ characters:
   - "[[Lucius Aurelian]]"
   - "[[Marcus Hale]]"
 location: "[[Lucius' Country Seat]]"
+tags:
+  - sailors-of-the-stars/Plot/Galla_and_Restituta
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Barn School - Notes.md
 created: 2026-09-29
-modified: 2026-09-29
+modified: 2026-09-30
 sourceNote: "[[Book I Outline]]"
 ---
 > [!NOTE] Scene notes — [[The Barn School - Notes]]

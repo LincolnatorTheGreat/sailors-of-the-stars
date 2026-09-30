@@ -5,12 +5,17 @@ sequence: 10
 act: 1
 chapter: 10
 status: idea
-pov: ""
+pov: "[[The Praetorian Guard]]"
 synopsis: "Unnamed Praetorian slits bribed door-guards at post (staging), finds trapped assassins + bedsheets; reports to Naevius; bury-it / runaway-prince; bribe unspoken."
-location: ""
+characters:
+  - "[[The Praetorian Guard]]"
+  - "[[Naevius]]"
+location: "[[The Imperial Capital]]"
+tags:
+  - sailors-of-the-stars/Plot/Hunting_Constantine
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Guard, the Closet, the Bedsheets - Notes.md
 created: 2026-09-17
-modified: 2026-09-22
+modified: 2026-09-30
 sourceNote: "[[Book I Outline]]"
 ---
 > [!NOTE] Scene notes — [[The Guard, the Closet, the Bedsheets - Notes]]

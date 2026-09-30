@@ -10,9 +10,11 @@ synopsis: "Constantine tries to impress his math tutor with a proof that Euclid'
 characters:
   - "[[Constantine Aurelian]]"
 location: "[[The Imperial Capital]]"
+tags:
+  - sailors-of-the-stars/Plot/Constantine_Worthiness
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Tutor's Proof - Notes.md
 created: 2026-09-12
-modified: 2026-09-24
+modified: 2026-09-30
 sourceNote: "[[Constantine Aurelian]]"
 wordcount: 459
 charcount: 2955

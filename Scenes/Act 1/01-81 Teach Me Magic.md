@@ -7,10 +7,15 @@ chapter: 81
 status: idea
 pov: "[[Constantine Aurelian]]"
 synopsis: Constantine asks Lucius to teach him magic. (After the crown of thorns; immediately before the final scene.)
-location: ""
+characters:
+  - "[[Constantine Aurelian]]"
+  - "[[Lucius Aurelian]]"
+location: "[[The Imperial Capital]]"
+tags:
+  - sailors-of-the-stars/Plot/Learning_Magic
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/Teach Me Magic - Notes.md
 created: 2026-09-17
-modified: 2026-09-26
+modified: 2026-09-30
 sourceNote: "[[Book I Outline]]"
 ---
 > [!NOTE] Scene notes — [[Teach Me Magic - Notes]]

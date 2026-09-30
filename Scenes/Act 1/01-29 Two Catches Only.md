@@ -9,10 +9,15 @@ pov: "[[Marcus Hale]]"
 synopsis: After the Later Sitting (Sanctuary Theology step 3; both men have slept on the bolt) — not the same sitting as the courtyard bolt. ~~Same sitting, after the courtyard bolt~~ superseded 2026-09-16. Marcus drives man-becomes-God and the arguments for it. Slavery and the full…
 characters:
   - "[[Lucius Aurelian]]"
-location: ""
+  - "[[Marcus Hale]]"
+location: "[[Lucius' Country Seat]]"
+tags:
+  - sailors-of-the-stars/Plot/Learning_Magic
+  - sailors-of-the-stars/Plot/Freeing_the_Slaves
+  - sailors-of-the-stars/Plot/Lucius_Realization
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/Two Catches Only - Notes.md
 created: 2026-09-12
-modified: 2026-09-26
+modified: 2026-09-30
 sourceNote: "[[Lucius Aurelian]]"
 wordcount: 350
 ---

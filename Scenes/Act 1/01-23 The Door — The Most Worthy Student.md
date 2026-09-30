@@ -7,10 +7,18 @@ chapter: 23
 status: idea
 pov: "[[Marcus Hale]]"
 synopsis: The door. "The most worthy student… in learning magic"; Marcus hears "the mysteries"; "I nearly attacked the guards".
-location: ""
+characters:
+  - "[[Marcus Hale]]"
+  - "[[Constantine Aurelian]]"
+  - "[[Lucius Aurelian]]"
+location: "[[Lucius' Country Seat]]"
+tags:
+  - sailors-of-the-stars/Plot/Constantine_Worthiness
+  - sailors-of-the-stars/Plot/Learning_Magic
+  - sailors-of-the-stars/Plot/Meeting_the_Sky_People
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Door — The Most Worthy Student - Notes.md
 created: 2026-09-17
-modified: 2026-09-24
+modified: 2026-09-30
 sourceNote: "[[Book I Outline]]"
 ---
 > [!NOTE] Scene notes — [[The Door — The Most Worthy Student - Notes]]

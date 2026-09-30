@@ -5,12 +5,19 @@ sequence: 42
 act: 1
 chapter: 42
 status: idea
-pov: ""
+pov: "[[The Chain-Shirt Man]]"
 synopsis: "The slavery track opens: control groups; Marcus and Lucius argue; salaries. (Same man later buys the chain shirt.)"
-location: ""
+characters:
+  - "[[The Chain-Shirt Man]]"
+  - "[[Marcus Hale]]"
+  - "[[Lucius Aurelian]]"
+location: "[[Lucius' Country Seat]]"
+tags:
+  - sailors-of-the-stars/Plot/Freeing_the_Slaves
+  - sailors-of-the-stars/Plot/The_Spy_Who_Turned
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Slavery Track Opens - Notes.md
 created: 2026-09-17
-modified: 2026-09-26
+modified: 2026-09-30
 sourceNote: "[[Book I Outline]]"
 ---
 > [!NOTE] Scene notes — [[The Slavery Track Opens - Notes]]

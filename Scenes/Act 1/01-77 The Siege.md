@@ -5,12 +5,17 @@ sequence: 77
 act: 1
 chapter: 77
 status: idea
-pov: "[[Gnaeus Petronius]] → [[Constantine Aurelian]]"
+pov: "[[Gnaeus Petronius]]"
 synopsis: "The siege: the battle before the walls (rocket-laid barbed wire, flails, flamethrowers); the mole in hours; the Ram's Horn breach; Richter's megaphones; the evacuation offer; Jack's \"shoot the baby\" lesson."
-location: ""
+characters:
+  - "[[Gnaeus Petronius]]"
+  - "[[Constantine Aurelian]]"
+location: "[[The Imperial Capital]]"
+tags:
+  - sailors-of-the-stars/Plot/Retaking_the_Capital
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Siege - Notes.md
 created: 2026-09-17
-modified: 2026-09-26
+modified: 2026-09-30
 sourceNote: "[[Book I Outline]]"
 ---
 > [!NOTE] Scene notes — [[The Siege - Notes]]

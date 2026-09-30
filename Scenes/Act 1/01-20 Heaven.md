@@ -7,10 +7,20 @@ chapter: 20
 status: idea
 pov: "[[Ruth the Maid]]"
 synopsis: "Heaven: Ruth wakes; Helen in white; Dori translates; the reunion; \"a better place\"; she isn't dead; then Rebecca's fertility offer (moved from ch. 21 — 2026-09-27)."
-location: ""
+characters:
+  - "[[Ruth the Maid]]"
+  - "[[Helen Reed]]"
+  - "[[Aelindoriel]]"
+  - "[[Constantine Aurelian]]"
+  - "[[Rebecca Foster]]"
+location: "[[Astrassil]]"
+tags:
+  - sailors-of-the-stars/Plot/Ruth_Rescue
+  - sailors-of-the-stars/Plot/Ruth_Fertility
+  - sailors-of-the-stars/Plot/Meeting_the_Sky_People
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/Heaven - Notes.md
 created: 2026-09-17
-modified: 2026-09-27
+modified: 2026-09-30
 sourceNote: "[[Book I Outline]]"
 ---
 > [!NOTE] Scene notes — [[Heaven - Notes]]

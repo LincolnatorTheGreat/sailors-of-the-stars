@@ -7,10 +7,18 @@ chapter: 75
 status: idea
 pov: ""
 synopsis: "Working title. At a meeting with potential allied nobles at their manors, the killer poisons Constantine; Helen and Sasha save him with charcoal and a stomach pump."
+characters:
+  - "[[Constantine Aurelian]]"
+  - "[[Helen Reed]]"
+  - "[[Sasha Veld]]"
+  - "[[Lanius]]"
 location: ""
+tags:
+  - sailors-of-the-stars/Plot/Stopping_Lanius
+  - sailors-of-the-stars/Plot/Winning_the_Houses
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Poisoning - Notes.md
 created: 2026-09-26
-modified: 2026-09-26
+modified: 2026-09-30
 sourceNote: "[[Book I Outline]]"
 ---
 > [!NOTE] Scene notes — [[The Poisoning - Notes]]

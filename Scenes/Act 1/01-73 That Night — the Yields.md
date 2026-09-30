@@ -7,10 +7,18 @@ chapter: 73
 status: idea
 pov: "[[Lucius Aurelian]]"
 synopsis: "Later that night: yields; NLB fridge-horror (Lucius already flew Brünnhild); fused-silica/diamond composite; FFRE escalation; Jack ground effects; broken laugh."
-location: ""
+characters:
+  - "[[Lucius Aurelian]]"
+  - "[[Constantine Aurelian]]"
+  - "[[Jack Harlan]]"
+  - "[[Brunnhild]]"
+location: "[[Lucius' Country Seat]]"
+tags:
+  - sailors-of-the-stars/Plot/The_Drive_Mystery
+  - sailors-of-the-stars/Plot/Lucius_Realization
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/That Night — the Yields - Notes.md
 created: 2026-09-17
-modified: 2026-09-26
+modified: 2026-09-30
 sourceNote: "[[Book I Outline]]"
 ---
 > [!NOTE] Scene notes — [[That Night — the Yields - Notes]]

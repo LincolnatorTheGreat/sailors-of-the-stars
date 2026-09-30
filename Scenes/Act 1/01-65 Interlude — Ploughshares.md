@@ -5,12 +5,17 @@ sequence: 65
 act: 1
 chapter: 65
 status: idea
-pov: ""
+pov: "[[The House Smith]]"
 synopsis: "Interlude: ploughshares — Sasha and the smiths build mechanical farming equipment; industry is not only for implements of destruction."
-location: ""
+characters:
+  - "[[The House Smith]]"
+  - "[[Sasha Veld]]"
+location: "[[Lucius' Country Seat]]"
+tags:
+  - sailors-of-the-stars/Plot/House_Smith_Craft
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/Interlude — Ploughshares - Notes.md
 created: 2026-09-17
-modified: 2026-09-26
+modified: 2026-09-30
 sourceNote: "[[Book I Outline]]"
 ---
 > [!NOTE] Scene notes — [[Interlude — Ploughshares - Notes]]

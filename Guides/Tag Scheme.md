@@ -123,6 +123,10 @@ over-inclusion here as a trim task, not a sign the method is broken.
 `Salting_Clock`, `Kyoukas_Hunt`, `Willow`, `Ruth_Rescue`, `Society_Reveal` — all
 lifted from headings or phrases already in `Notes/`, not invented.
 
+## Plot/ — the only root allowed on scenes (CO-39 — 2026-09-29)
+
+Scene `tags:` now carry **narrative plot threads**, and only those: `sailors-of-the-stars/Plot/<Thread>`. That is the use this page reserved above. The thread list and each thread's definition live on [[Plot Threads]]; add a thread there before tagging it. A scene carries a thread's tag only if it **moves** the thread. `Plot/` is **never** used on non-scene pages (they use `Arc/`); facet roots are **never** used on scenes. Where a thread matches an `Arc/` name, it uses the same name.
+
 ## Known gaps after this pass
 
 - ~~**`Book/III` and `Book/IV` are still empty.** The outline page is titled

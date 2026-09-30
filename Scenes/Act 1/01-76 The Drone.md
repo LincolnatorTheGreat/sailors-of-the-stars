@@ -7,10 +7,18 @@ chapter: 76
 status: idea
 pov: "[[Jack Harlan]]"
 synopsis: "Pre-march garden strike (couple of days before march, 300 miles): targeting/debate/sign-off; Jack flies the V-1; razor-wire warhead cubes the killer; same-hour Nursemaid extraction. Blocking in SceneNotes."
-location: ""
+characters:
+  - "[[Jack Harlan]]"
+  - "[[Sasha Veld]]"
+  - "[[Lanius]]"
+location: "[[Lucius' Country Seat]]"
+tags:
+  - sailors-of-the-stars/Plot/Stopping_Lanius
+  - sailors-of-the-stars/Plot/The_Spy_Who_Turned
+  - sailors-of-the-stars/Plot/The_Nursemaids_Network
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Drone - Notes.md
 created: 2026-09-17
-modified: 2026-09-26
+modified: 2026-09-30
 sourceNote: "[[Book I Outline]]"
 ---
 > [!NOTE] Scene notes — [[The Drone - Notes]]

@@ -7,10 +7,18 @@ chapter: 54
 status: idea
 pov: ""
 synopsis: "Working title. An attempt on the street, foiled by the AR glasses, the new galvanised mail and Constantine's sword: Sasha's quickdraw lessons pay off."
+characters:
+  - "[[Constantine Aurelian]]"
+  - "[[Sasha Veld]]"
+  - "[[Daisy]]"
 location: ""
+tags:
+  - sailors-of-the-stars/Plot/Stopping_Lanius
+  - sailors-of-the-stars/Plot/Constantine_Worthiness
+  - sailors-of-the-stars/Plot/Constantine_and_Sasha
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Street Attack - Notes.md
 created: 2026-09-26
-modified: 2026-09-26
+modified: 2026-09-30
 sourceNote: "[[Book I Outline]]"
 ---
 > [!NOTE] Scene notes — [[The Street Attack - Notes]]

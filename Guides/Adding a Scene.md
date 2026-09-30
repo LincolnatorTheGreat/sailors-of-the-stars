@@ -37,7 +37,7 @@ The scene page-to-be, with **every custom field filled**:
 | `notesFile` | `StoryLine/Sailors of the Stars/SceneNotes/<Title> - Notes.md` |
 | `sourceNote` | The page the beats came from (usually `"[[Book I Outline]]"` or the CO's canon page). |
 | `created` / `modified` | Today. |
-| `tags` | Optional; nested under `sailors-of-the-stars/`. |
+| `tags` | **Plot threads only**: `sailors-of-the-stars/Plot/<Thread>` for every thread in [[Plot Threads]] the scene moves. No facet tags on scenes ([[Tag Scheme]]). |
 
 Body: the scene-notes callout linking the notes file; a POV callout; the beat-notes callout (short); a one-line summary; `---`; `## Draft`.
 

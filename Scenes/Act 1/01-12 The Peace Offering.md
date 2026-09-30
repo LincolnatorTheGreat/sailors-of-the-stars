@@ -11,10 +11,14 @@ characters:
   - "[[Felix Aurelian]]"
   - "[[Faustina Aurelian]]"
   - "[[Kyouka]]"
-location: ""
+location: "[[The Imperial Capital]]"
+tags:
+  - sailors-of-the-stars/Plot/Faustina_Scheme
+  - sailors-of-the-stars/Plot/Felix_Covering_Constantine
+  - sailors-of-the-stars/Plot/Kyoukas_Secret
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Peace Offering - Notes.md
 created: 2026-09-13
-modified: 2026-09-22
+modified: 2026-09-30
 sourceNote: "[[Faustina Aurelian]]"
 wordcount: 637
 ---

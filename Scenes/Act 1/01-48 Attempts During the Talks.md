@@ -7,10 +7,15 @@ chapter: 48
 status: idea
 pov: "[[Constantine Aurelian]]"
 synopsis: Attempts during talks with allies; the glasses foil them. (The poisoning moved out — CO-34.)
+characters:
+  - "[[Constantine Aurelian]]"
 location: ""
+tags:
+  - sailors-of-the-stars/Plot/Stopping_Lanius
+  - sailors-of-the-stars/Plot/Winning_the_Houses
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/Attempts During the Talks - Notes.md
 created: 2026-09-17
-modified: 2026-09-26
+modified: 2026-09-30
 sourceNote: "[[Book I Outline]]"
 ---
 > [!NOTE] Scene notes — [[Attempts During the Talks - Notes]]

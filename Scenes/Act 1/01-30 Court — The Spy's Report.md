@@ -7,10 +7,15 @@ chapter: 30
 status: idea
 pov: "[[Naevius]]"
 synopsis: "Court: the household spy's report; edicts in Felix's name; Lucius's runaround begins."
-location: ""
+characters:
+  - "[[Naevius]]"
+location: "[[The Imperial Capital]]"
+tags:
+  - sailors-of-the-stars/Plot/Hunting_Constantine
+  - sailors-of-the-stars/Plot/The_Spy_Who_Turned
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/Court — The Spy's Report - Notes.md
 created: 2026-09-17
-modified: 2026-09-26
+modified: 2026-09-30
 sourceNote: "[[Book I Outline]]"
 ---
 > [!NOTE] Scene notes — [[Court — The Spy's Report - Notes]]

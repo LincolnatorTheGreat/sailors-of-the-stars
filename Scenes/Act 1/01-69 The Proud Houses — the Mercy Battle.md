@@ -7,10 +7,15 @@ chapter: 69
 status: idea
 pov: "[[Constantine Aurelian]]"
 synopsis: "The proud houses: baggage-train strikes and leaflets; the mercy battle (radios, watches, water cannons and fire, plate armour, the billhook); captives sent home."
+characters:
+  - "[[Constantine Aurelian]]"
 location: ""
+tags:
+  - sailors-of-the-stars/Plot/Retaking_the_Capital
+  - sailors-of-the-stars/Plot/Winning_the_Houses
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Proud Houses — the Mercy Battle - Notes.md
 created: 2026-09-17
-modified: 2026-09-26
+modified: 2026-09-30
 sourceNote: "[[Book I Outline]]"
 ---
 > [!NOTE] Scene notes — [[The Proud Houses — the Mercy Battle - Notes]]

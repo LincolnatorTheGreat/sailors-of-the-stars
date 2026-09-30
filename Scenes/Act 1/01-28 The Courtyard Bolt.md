@@ -13,10 +13,13 @@ characters:
   - "[[Marcus Hale]]"
   - "[[Inari Haruka]]"
   - "[[Ruth the Maid]]"
-location: ""
+  - "[[Saxton Hale]]"
+location: "[[The Training Courtyard]]"
+tags:
+  - sailors-of-the-stars/Plot/Learning_Magic
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Courtyard Bolt - Notes.md
 created: 2026-09-12
-modified: 2026-09-27
+modified: 2026-09-30
 sourceNote: "[[Courtyard Bolt]]"
 wordcount: 404
 ---

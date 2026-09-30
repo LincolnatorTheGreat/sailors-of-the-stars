@@ -7,10 +7,16 @@ chapter: 7
 status: idea
 pov: "[[Constantine Aurelian]]"
 synopsis: "Constantine POV (Cycle 25): he took the book to the lesson; emerges haunted; Ruth waiting outside; foolishly brave; standing wrist/heartbeat habit on the walk. Retrieval-foiled is reader-known, not her interior."
-location: ""
+characters:
+  - "[[Constantine Aurelian]]"
+  - "[[Ruth the Maid]]"
+location: "[[The Imperial Capital]]"
+tags:
+  - sailors-of-the-stars/Plot/Constantine_Conversion
+  - sailors-of-the-stars/Plot/The_Nursemaids_Network
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/Ruth's Morning - Notes.md
 created: 2026-09-17
-modified: 2026-09-23
+modified: 2026-09-30
 sourceNote: "[[Book I Outline]]"
 ---
 > [!NOTE] Scene notes — [[Ruth's Morning - Notes]]

@@ -7,10 +7,16 @@ chapter: 4
 status: idea
 pov: "[[Constantine Aurelian]]"
 synopsis: Tutor two; secondary sources; Ruth's smut tease.
-location: ""
+characters:
+  - "[[Constantine Aurelian]]"
+  - "[[Ruth the Maid]]"
+location: "[[The Imperial Capital]]"
+tags:
+  - sailors-of-the-stars/Plot/Constantine_Conversion
+  - sailors-of-the-stars/Plot/Constantine_Worthiness
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/Tutor Two — Secondary Sources - Notes.md
 created: 2026-09-17
-modified: 2026-09-17
+modified: 2026-09-30
 sourceNote: "[[Book I Outline]]"
 ---
 > [!NOTE] Scene notes — [[Tutor Two — Secondary Sources - Notes]]

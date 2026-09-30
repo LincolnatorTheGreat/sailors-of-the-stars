@@ -13,10 +13,15 @@ characters:
   - "[[Felix Aurelian]]"
   - "[[Ruth the Maid]]"
   - "[[Sasha Veld]]"
-location: ""
+  - "[[Constantine Aurelian]]"
+  - "[[Kyouka]]"
+location: "[[The Imperial Capital]]"
+tags:
+  - sailors-of-the-stars/Plot/Faustina_Scheme
+  - sailors-of-the-stars/Plot/Kyoukas_Secret
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/Faustina's Mask Off - Notes.md
 created: 2026-09-12
-modified: 2026-09-26
+modified: 2026-09-30
 sourceNote: "[[Faustina Aurelian]]"
 wordcount: 308
 ---

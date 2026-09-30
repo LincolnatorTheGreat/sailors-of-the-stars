@@ -9,10 +9,13 @@ pov: "[[Naevius]]"
 synopsis: Carelessly arrogant. Needs constant verification of power and competence. The supposedly all-powerful manipulator admits regicide to a random math tut…
 characters:
   - "[[Naevius]]"
-location: ""
+location: "[[The Imperial Capital]]"
+tags:
+  - sailors-of-the-stars/Plot/Naevius_Downfall
+  - sailors-of-the-stars/Plot/Hunting_Constantine
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Spymaster's Validation - Notes.md
 created: 2026-09-12
-modified: 2026-09-17
+modified: 2026-09-30
 sourceNote: "[[Naevius]]"
 wordcount: 282
 charcount: 1735

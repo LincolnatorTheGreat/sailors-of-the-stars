@@ -5,12 +5,17 @@ sequence: 44
 act: 1
 chapter: 44
 status: idea
-pov: ""
+pov: "[[Lanius]]"
 synopsis: "Working title. The runaround has gone on long enough; the spymaster turns to the replacement killer, who has never once failed to kill the actual mark."
-location: ""
+characters:
+  - "[[Lanius]]"
+  - "[[Naevius]]"
+location: "[[Lucius' Country Seat]]"
+tags:
+  - sailors-of-the-stars/Plot/Stopping_Lanius
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Killer Unleashed - Notes.md
 created: 2026-09-26
-modified: 2026-09-26
+modified: 2026-09-30
 sourceNote: "[[Book I Outline]]"
 ---
 > [!NOTE] Scene notes — [[The Killer Unleashed - Notes]]
