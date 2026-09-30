@@ -41,6 +41,26 @@
 
 *Locked — 2026-09-28.* [[Ruth the Maid|Ruth]]'s handwritten notes from her obstetrics and gynaecology lessons (curated by [[Rebecca Foster|Rebecca]]'s agent) become **books printed for the [[The Imperial Nursemaids|Imperial Nursemaids]]** — on the same press, and down the same channel, as the secret Scripture. The chapter can **open with Ruth shadowing [[Helen Reed|Helen]] on her rounds**. See [[Ruth the Maid#Book I — the obstetrics lessons (locked — 2026-09-27)|Ruth the Maid § Book I — the obstetrics lessons]].
 
+### Hexadecimal tables — "do it right the first time" (locked — 2026-09-29)
+
+*Locked — 2026-09-29 (Lincoln; CO-43).*
+
+#### The numerals and the tables
+
+- **The Book I printed tables use the hexadecimal logographic numerals** (the binary logographic digits [[Sasha Veld|Sasha]] uses in place of Arabic numerals, even in base 10; [[Fluidic Computers#Sasha's numerals (locked — 2026-09-29)|Fluidic Computers § Sasha's numerals]]).
+- **Sasha is extremely passionate about doing it this way**: this is **basically the only chance they have to "do it right the first time"**, before they are back to square one.
+- **The mathematical tables and companions describe using binary and hexadecimal bases, and their extended characters.**
+- **The books also include alternate versions that are fully in hexadecimal, and usually include conversion tables.**
+- **The tables are hexadecimal by default for the larger precisions, with smaller tables in decimal.** This gives **an incentive to actually start using hexadecimal natively**, because **then you don't have to convert and convert back**.
+- **The conversion tables** are **extended-precision powers of 10 and their logs in hexadecimal (log base 16), and vice versa**.
+
+#### Marcus and Benjamin Franklin
+
+- **[[Marcus Hale|Marcus]] thinks Sasha is being silly:** they are already using Roman numerals, so **just use decimal**.
+- **Sasha convinces him with a question he understands better as a physicist: "If you could go back and tell Benjamin Franklin he got the charges backwards, would you?"**
+- **Marcus concedes the point.**
+- **When (locked — 2026-09-29):** Marcus concedes **while the tables are being prepared**, before this chapter's printing. Filed here because this is the tables' chapter.
+
 ### Book I Enoch foreshadow (LOCKED beat — CO-26; placement FLAG)
 
 **Status: LOCKED beat** (substance). **Placement and answerer are FLAG / OPEN.** Do **not** make this a live beat of ch. 31 (renumbered from ch. 31 — CO-27) without Lincoln. Do **not** assign [[Marcus Hale]] as answerer.

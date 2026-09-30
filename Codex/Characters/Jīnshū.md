@@ -11,7 +11,7 @@ aliases:
   - Jinshu
   - Chang'e
 created: 2026-09-12
-modified: 2026-09-29
+modified: 2026-09-30
 tags:
   - sailors-of-the-stars/AI/Base
   - sailors-of-the-stars/AI/Industrial
@@ -85,6 +85,7 @@ Moved to plot → [[Book II#Satcom before ground radio (locked — 2026-09-17)|B
 - **That limits the process** to something like **early microprocessors — the 6502 and Z80 — in complexity on a small die**, and **something close to an 8086 on a larger, more complex and deeply layered die**.
 - **But it is an immensely scalable process on the Moon**: **a flood electron beam, some gases, shadow stencils, and electron-beam PVD on alumina dies**.
 - **Availability:** **limited quantity from mid-[[Book III]]**; **mass quantity in [[Book IV]] and [[Book V]]**.
+- **No touchscreens (locked — 2026-09-29; CO-43):** the personal and mobile devices built on these chips use the **12-key (3×4) digraph keyboard** that is already ubiquitous from the Book II terminals, **just 12 buttons below the screen**. See [[Fluidic Computers#Terminals — the printer is easy, the keyboard is hard (locked — 2026-09-29)|Fluidic Computers § Terminals]].
 - **Memory:** **DRAM with micro-valves**; **disk memory is alumina ReRAM**.
 - *(derived — not locked)* Real antecedents: Spindt field-emission microtips (1968) and vacuum-channel transistors are genuine; they tolerate heat and radiation far better than silicon — a nice fit for a Moon-made part. Alumina (Al₂O₃) resistive-switching memory (ReRAM) is also real. A 6502 is ~3,500 transistors, a Z80 ~8,500, an 8086 ~29,000.
 

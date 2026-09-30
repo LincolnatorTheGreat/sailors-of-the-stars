@@ -6,7 +6,7 @@ aliases:
   - Enemy adaptation and reverse-engineering
   - Reverse-engineering
 created: 2026-09-29
-modified: 2026-09-29
+modified: 2026-09-30
 tags:
   - sailors-of-the-stars/Book/I
   - sailors-of-the-stars/Book/II
@@ -26,7 +26,7 @@ How the colonists' enemies respond, adapt, and reverse-engineer what they see. A
 
 *Locked — 2026-09-29 (Lincoln).*
 - **Cannons start getting reverse-engineered in [[Book II]].**
-- They are **easy enough to understand from captured swivel guns** (the land-train canister swivel guns — [[Land Trains]]).
+- They are **easy enough to understand from captured swivel guns**. The swivel guns are **captured in Book II fighting** (locked — 2026-09-29), not on the Book I thunder run. (The type: the land-train canister swivel guns — [[Land Trains]].)
 - **Bell founders can make bronze cannons after some trial and error.**
 
 ## Book II — the colonists' marksmen (locked — 2026-09-29)

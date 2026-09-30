@@ -7,7 +7,7 @@ aliases:
   - The Blonde Nine-Tail
 image: StoryLine/Sailors of the Stars/Images/Inari Haruka.jpg
 created: 2026-09-12
-modified: 2026-09-12
+modified: 2026-09-30
 tags:
   - sailors-of-the-stars/Book/Endgame
   - sailors-of-the-stars/Book/I
@@ -96,7 +96,7 @@ She loves fried tofu.
 - **[[Kyouka]]**: Older sister. Unknown to Haruka until after the Empress-arc assembly. Kyouka wants her once she knows she exists (after the Helen escape).
 - **[[Tetsuyama Kurenai]]**: Guard, friend, and the person who has to say the ancestor's name out loud.
 - **[[Helen Reed]]**: Health as biology; later the woman who shoots the graft off her belly.
-- **[[Sasha Veld]]**: Respects Sasha's engineering ability; asks her relentlessly about machine precision and measurement. Sasha finds her exhausting and charming in equal measure.
+- **[[Sasha Veld]]**: Respects Sasha's engineering ability; asks her relentlessly about machine precision and measurement. Sasha finds her exhausting and charming in equal measure. **Book III (locked — 2026-09-29; CO-43):** Sasha teaches her the mechanics of computers, and through her gives the Empire the full Unicode character set (punch cards, punch tape, a printed book) with Japanese input and keyboard designs — [[Kitsune Empire#Sasha's Unicode gift (locked — 2026-09-29)|Kitsune Empire § Sasha's Unicode gift]].
 - **[[Constantine Aurelian]]**: Treats him as an interesting young man studying politics; does not find him romantically interesting but is protective and affectionate toward him.
 - **The Away Team**: Curious about all of them; particularly fascinated by Helen and AIs in general (constantly asks how AI consciousness relates to spirit-bond theory).
 

@@ -7,7 +7,7 @@ aliases:
   - the dwarf
   - Mining AI
 created: 2026-09-12
-modified: 2026-09-29
+modified: 2026-09-30
 tags:
   - sailors-of-the-stars/AI/Mining
 ---
@@ -59,5 +59,5 @@ Personal name locked: Mimir. The living-mine visual is the locked form (earlier 
 
 ## The mainframe (locked — 2026-09-28)
 
-*Locked — 2026-09-28.* **Mimir makes the relay computers massively more useful:** **he can act as the mainframe**, and **the local relay — and later nuvistor — computers can act as terminals for a multi-user environment over telegraph lines**. (Relay computers: [[01-45 The Relay Computer]]; telegraph: [[01-38 Circuits, Telegraph, Heliograph]]; nuvistors: [[Air Arm]].) **But the terminals predate him** — see [[Colonial Side#Terminals, tablet mainframes and agents (locked — 2026-09-28)|Colonial Side § Terminals, tablet mainframes and agents]].
+*Locked — 2026-09-28.* **Mimir makes the relay computers massively more useful:** **he can act as the mainframe**, and **the local relay — and later nuvistor — computers can act as terminals for a multi-user environment over telegraph lines**. (Relay computers: [[01-45 The Relay Computer]]; telegraph: [[01-38 Circuits, Telegraph, Heliograph]]; nuvistors: [[Air Arm]].) **But the terminals predate him** — see [[Colonial Side#Terminals, tablet mainframes and agents (locked — 2026-09-28)|Colonial Side § Terminals, tablet mainframes and agents]]. *(Amended 2026-09-29, locked — CO-43: between the relay and nuvistor rungs come injection-moulded fluidic computers with electropneumatic I/O — [[Fluidic Computers]].)*
 

@@ -3,7 +3,7 @@ type: codex
 codexCategory: factions
 title: Kitsune Empire
 created: 2026-09-12
-modified: 2026-09-12
+modified: 2026-09-30
 tags:
   - sailors-of-the-stars/Book/I
   - sailors-of-the-stars/Book/II
@@ -66,6 +66,15 @@ The empire is not a primitive or savage state. It has courts, scholarship, law, 
 - **The gem:** If a mirror can be carried to Earth (or to the trailing colony fleet), it becomes a true FTL interstellar communication link — instantaneous contact between the colony and the home system, with no light-lag relay.
 - **Bargaining chip:** This is a very large card [[Inari Tamamo]] holds in negotiation with the colonists — knowledge the fleet's parallel existence, real-time Earth-side institutional memory, cultural continuity, and emergency channels all hang on it. It warms negotiations even as it complicates them: the colonists want the link badly, the empire holds the lock.
 - **Plot note:** The mirror link is what makes long-term peaceful cohabitation viable — the colony stops being a one-way exile and becomes a livable node of a broader human civilization. It is also the confirmed-physics precedent for [[Lizardmen#Contact with the Homeworld (locked — 2026-09-13)|Lizardmen § Contact with the Homeworld]] — a different tradition, same proven substrate.
+
+## Sasha's Unicode gift (locked — 2026-09-29)
+
+*Locked — 2026-09-29 (Lincoln; CO-43).*
+- **When (locked — 2026-09-29):** **[[Book III]]**, **as Sasha is teaching the enthusiastically inquisitive [[Inari Haruka|Haruka]] about the mechanics of computers**.
+- **As a gift to the Kitsune Empire, [[Sasha Veld|Sasha]] gives them the full Unicode character set**, **as punch cards, as punch tape, and as a printed book**. It is **a solution to their own writing system's troubles with encoding**.
+- **She also gives them modern language research, and user-interface and keyboard designs for typing Japanese characters.**
+- **The value of that gift is not fully understood until they start trying to make their own computers**: **their character-encoding systems will be compatible with the colonial and Aurelian ones**.
+- Background: the colonial and Aurelian machines use extended ASCII with logographic hexadecimal numerals, then Unicode once they need more ([[Fluidic Computers#The character set (locked — 2026-09-29)|Fluidic Computers § The character set]]).
 
 ## Related Notes & Open Items
 - **Mirror-link capacity (open):** is the linked-mirror link optical-only (a literal bulb-bright relay for voice-and-fire-signal across staggering distances) or does it carry encoded data (so a mirror pair becomes a full-bandwidth backbone)? This determines exactly how large the colonist's bargaining chip is — resolve before Book II.
