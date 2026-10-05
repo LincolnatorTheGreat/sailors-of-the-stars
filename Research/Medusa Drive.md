@@ -3,7 +3,7 @@ type: research
 title: Medusa Drive
 researchType: worldbuilding
 created: 2026-09-17
-modified: 2026-09-26
+modified: 2026-10-05
 tags:
   - sailors-of-the-stars/Canon/Locked
   - sailors-of-the-stars/Canon/Open
@@ -59,6 +59,22 @@ Resolves the naming already reserved on [[Mother Edith]]'s sheet ("the laser is 
 - *Engineering note (not locked):* the final atmospheric leg of any strike plausibly uses adaptive optics to compensate for atmospheric distortion, keeping the beam coherent enough at the surface to drill rather than scatter — real, mature technique from ground-based astronomy and directed-energy research. Not asserted as locked detail; flag before dramatising the mechanism.
 *See also (CO-33):* the colonists' **orbital sunlight mirrors** (unnamed) are an area-burning and blinding weapon; sunlight cannot be focused to a small spot from orbit, which is why the Death Star of David's relayed laser is the precision weapon. Their relationship to the Death Star of David is **OPEN** ([[Orbital Mirrors and Solar Power#2.2 Weapon use (derived — CO-33)|Orbital Mirrors and Solar Power § 2.2 Weapon use]]; [[Orbital Mirrors and Solar Power#Part 5 — Open flags (CO-33, awaiting Lincoln)|Orbital Mirrors and Solar Power § Part 5]], flag 4).
 
+## *Astrassil*'s pulse units — 30 kt and ~100 Mt, nothing in between (locked — 2026-09-30)
+
+*Locked — 2026-09-30 (Lincoln; CO-46).*
+- **The warheads *Astrassil* carries for her Medusa drive are ~100 Mt**: **about six times more powerful than Castle Bravo** (15 Mt).
+- She has **the 30 kt units** (in-system Orion manoeuvring) **and then the ~100 Mt "mountain crackers", and nothing in between.**
+- **Why so large:** the Medusa sail and its tethers are sized for units of that yield ([[#The sail: combined magsail, lightsail, and laser mirror (locked — 2026-09-17)|§ The sail]]).
+- **The effect on the page:** an even more comical and chilling rung on the terror ladder ([[01-72 The Terror Ladder]]; [[01-73 That Night — the Yields]]).
+- **Tsar Bomba (locked — 2026-09-30):** 100 Mt is **Tsar Bomba's full design yield** (it was tested at about 50 Mt, half its design). In the ch. 72 Castle Bravo cinema it is the **"that's the one we carry"** beat ([[The Terror Ladder - Notes#Tsar Bomba — "that's the one we carry" (locked — 2026-09-30)|The Terror Ladder § Tsar Bomba]]).
+- **Jack's fireball comparison (locked — 2026-09-30):** with the ~100 Mt charges, **the entire central district of [[Aurelia]]'s capital is inside the fireball** (replacing "a quarter-mile radius").
+- **The rigging and the skyhooks (locked — 2026-09-30):** the Medusa rigging is a large stock of high-strength tether, and **some of it goes to two skyhooks** ([[Colonial Side#Orbital logistics (locked — 2026-09-16)|Colonial Side § Orbital logistics]]). *(There is no lunar space elevator — Lincoln, 2026-09-30; CO-45.)*
+- **The ~1 kt modified charge (locked — 2026-10-02):** **it remains a theoretical modification of the 30 kt small pulse units, not of the ~100 Mt Medusa units.**
+- **Supersedes** "dozens at **5–10 Mt**" and the 5–10 Mt device class ([[Core Premise]]; [[Book I Contact]]; the Book I terror-ladder pages), per CO-46.
+- *(derived — CO-46; for review)*
+  - The main colony ship's "50–100+ Mt" devices ([[Core Premise]]) are the same class, so both ships' Medusa drives share one unit size.
+  - **Tether stock:** a Medusa sail for ~100 Mt units hangs on **thousands of tethers, each kilometres long**, an aggregate of **thousands to tens of thousands of kilometres of high-strength line**.
+  - The two skyhooks are presumably the two already locked: Terra's and [[Aphrodite]]'s (online by mid-early Book II).
 ## Historical context — the home-system panic (locked — 2026-09-17)
 
 - The **Techno-Puritan faction** of the home system built this mission architecture openly. From outside, it was physically indistinguishable from a first-strike military buildup: **thousands of ~100 Mt-class thermonuclear pulse units**, a **flagship carrying the largest ship-mounted laser ever built**, and a **stationary home-system laser installation of ludicrous size and power**, in a well-protected site.

@@ -4,7 +4,7 @@ title: Book I — Structure Draft
 aliases:
   - Book I Structure
 created: 2026-09-16
-modified: 2026-09-27
+modified: 2026-10-05
 tags:
   - sailors-of-the-stars/Book/I
   - sailors-of-the-stars/Flow/Outline
@@ -999,10 +999,10 @@ Lincoln confirmed "the other suppositions." Recorded as confirmed:
 - **Later that night (LOCKED 2026-09-16).**
   1. Lucius composes himself and **comes back to Marcus asking for details**.
   2. **Constantine tells him the yields.** He **stayed to continue his promised lesson** on the propulsion mechanics while Lucius ran.
-  3. **[[Jack Harlan]] describes the practical effects**, including the **minimum modified warhead**, and gives **ground effects for all three** device classes (~1 kt modified, 30 kt, 5–10 Mt). The **"a quarter-mile radius is inside the fireball"** comparison comes with the thermonuclear charges.
+  3. **[[Jack Harlan]] describes the practical effects**, including the **minimum modified warhead**, and gives **ground effects for all three** device classes (~1 kt modified, 30 kt, ~~5–10 Mt~~ **~100 Mt** — superseded — CO-46, 2026-09-30). The ~~**"a quarter-mile radius is inside the fireball"**~~ **"the entire central district of Aurelia's capital is inside the fireball"** (CO-46) comparison comes with the thermonuclear charges.
   4. They describe the **delivery system on [[Brunnhild]]**, the **sanity checks**, and the **PAL interlock**.
   5. It dawns on Lucius and Constantine **just how unprepared** the pioneer team was to find anyone at their destination.
-  6. **Lucius laughs hysterically, almost brokenly**, at the idea of 10 Mt devices meant for **civil engineering**, excavating mountain ranges on a world expected to be lifeless.
+  6. **Lucius laughs hysterically, almost brokenly**, at the idea of ~~10 Mt~~ **~100 Mt** devices *(superseded — CO-46, 2026-09-30)* meant for **civil engineering**, excavating mountain ranges on a world expected to be lifeless.
   7. Then the next morning: same breakfast, same pump.
 - *Supersedes:* [[01-72 The Terror Ladder]] and [[Jack Harlan]] ("Jack gives ground-effect numbers for the *small* end only; Lucius or Marcus scales up"). Jack now covers all three.
 - *Presumably retained:* Jack does not explain boosting or symmetry-mistiming mechanics. TO CONFIRM.

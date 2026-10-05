@@ -20,6 +20,9 @@ This also establishes that Constantine's already-locked plate/pistons deduction 
 
 Full Bravo / KKV false-summit / Castle Bravo cinema / arsenal reveal / Lucius flees when he grasps they *have* the arsenal / Constantine's plate-and-pistons deduction + Marcus confirm: see scene file and [[Book I Contact]] § The drive stays hidden from the reader. Time scale (~year / several months) and Constantine's parallel math path remain locked.
 
+#### Tsar Bomba — "that's the one we carry" (locked — 2026-09-30)
+
+*Locked — 2026-09-30 (Lincoln; CO-46).* In the Castle Bravo cinema (*Trinity and Beyond*), **Tsar Bomba** is the **"that's the one we carry"** beat: its **full design yield, ~100 Mt**, is the class of *Astrassil*'s Medusa units (it was tested at about half that). *Astrassil* carries **30 kt units and ~100 Mt "mountain crackers", nothing in between** ([[Medusa Drive#*Astrassil*'s pulse units — 30 kt and ~100 Mt, nothing in between (locked — 2026-09-30)|Medusa Drive § *Astrassil*'s pulse units]]).
 #### New beat — after Lucius flees the room (locked Cycle 21 — 2026-09-22)
 
 Lucius leaves the room trembling after grasping the arsenal. Constantine, who stayed, asks the next question immediately. The Orion pusher plate explains Astrassil — the geometry of a nuclear pulse drive makes immediate sense to him once he has the concept — but that is obviously not how Brünnhild operates. Brünnhild is a clean spaceplane with no external pulse mechanism. So how? Marcus opens an exploded three-dimensional AR diagram of a nuclear lightbulb engine and begins explaining its operation. The scene ends on this opening, not on the completion of the explanation — the technical lesson proceeds off the chapter boundary. Connect to [[Nuclear Lightbulb Engines]]. Consistent with already-locked "Constantine tells Lucius the yields later that night" — he stayed for the full propulsion lesson and received the complete technical briefing.

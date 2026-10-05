@@ -3,7 +3,7 @@ type: research
 title: Book I Contact
 researchType: worldbuilding
 created: 2026-09-12
-modified: 2026-09-27
+modified: 2026-10-05
 tags:
   - sailors-of-the-stars/Arc/Lucius_Realization
   - sailors-of-the-stars/Book/Endgame
@@ -235,10 +235,10 @@ Public concealment of propulsion and the arsenal remains locked ([[TODO]] §2.3;
 2. KKV is a **false summit**. Once he has trajectories and detection, he can imagine a defense. Frightening, comprehensible.
 3. Confrontation with [[Marcus Hale]]. Reluctance. Castle Bravo (*Trinity and Beyond*). Yield first. It was a *test*. It exceeded design yield. Delivery systems. No reliable shield for generations. False alarms. Constantine: primal terror at the image. Lucius: terror at the strategic condition. He tries not to shake and fails.
 4. Chronology: powered flight 1903 → fission 1945 → thermonuclear shortly after → ICBMs while spaceflight is still infancy. They acquired civilization-ending weapons while barely leaving the ground.
-5. "Do you have one?" Yes. Not in the trailing fleet. **Aboard *Astrassil*. Over their heads. Right now.** Hundreds of pulse units at **30 kt** and dozens at **5–10 Mt**. The ship is a machine built to survive repeated nuclear explosions, more than that: it is meant to ride the fury of bottled suns like wind in a ship's sails. Constantine looks at the ceiling.
+5. "Do you have one?" Yes. Not in the trailing fleet. **Aboard *Astrassil*. Over their heads. Right now.** Hundreds of pulse units at **30 kt** and dozens at ~~**5–10 Mt**~~ **~100 Mt** *(superseded — CO-46, 2026-09-30: 30 kt and ~100 Mt, nothing in between)*. The ship is a machine built to survive repeated nuclear explosions, more than that: it is meant to ride the fury of bottled suns like wind in a ship's sails. Constantine looks at the ceiling.
 6. Why bring them? Not a SIOP. Civil engineering for a world that was supposed to be geology. PAL-style interlocks and sanity checks only. No elaborate colonial-nuclear command architecture. Delivery for war is a jury-rigged cargo ejector in [[Brunnhild]]'s rear cargo door. Mission planners packed excavators.
 7. Then the drive — **reveal path updated 2026-09-16** (see § The drive stays hidden from the reader). Same objects. Bomb, catch, repeat. Laser-sail boost plus Orion is how the pioneers crossed. *(See [[Medusa Drive]] § Mission architecture — the laser-sail role belongs to the same Medusa sail used for deceleration; not a separate system.)* The keys to destruction are the keys to the stars — a literal engineering description, not just metaphor. They cannot throw the magazine overboard as a peace gesture. It is the engine and the shovel. **On the page:** Constantine deduces the plate/pistons after Bravo; Marcus confirms; Lucius flees on learning they *have* the arsenal. That night: Lucius returns; Constantine teaches yields; Jack briefs all three ground-effect classes. *Supersedes* colonists simply narrating the drive as step 7.
-8. **Small-end yield (locked — 2026-09-10; ground-effects coverage superseded — 2026-09-16):** ~1 kt is a modified 30 kt pulse charge (boosting removed; implosion symmetry deliberately mistimed). Discussed earlier as a tactical concept; not a fielded second magazine. **Supersedes** "Jack gives ground-effect numbers for the *small* end only; Lucius or Marcus scales up": [[Jack Harlan]] now gives ground effects for **all three** (~1 kt modified, 30 kt, 5–10 Mt). “Quarter mile inside the fireball” attaches to the thermonuclear charges. See § The drive stays hidden from the reader.
+8. **Small-end yield (locked — 2026-09-10; ground-effects coverage superseded — 2026-09-16):** ~1 kt is a modified 30 kt pulse charge (boosting removed; implosion symmetry deliberately mistimed). Discussed earlier as a tactical concept; not a fielded second magazine. **Supersedes** "Jack gives ground-effect numbers for the *small* end only; Lucius or Marcus scales up": [[Jack Harlan]] now gives ground effects for **all three** (~1 kt modified, 30 kt, ~~5–10 Mt~~ **~100 Mt**). ~~“Quarter mile inside the fireball”~~ **“the entire central district of Aurelia's capital is inside the fireball”** attaches to the thermonuclear charges. See § The drive stays hidden from the reader. *(superseded — CO-46, 2026-09-30)*
 
 Restraint after first contact is **improvised**. There is no Prime Directive in the flight manual. Earth cannot be asked in useful time. The people at the table are deciding what the civilization means.
 
@@ -279,10 +279,10 @@ Source: [[Book I — Structure Draft]] §23.
 ### Later that night (locked — 2026-09-16)
 1. Lucius composes himself and **comes back to Marcus asking for details**.
 2. **Constantine tells him the yields.** He **stayed to continue his promised lesson** on the propulsion mechanics while Lucius ran.
-3. **[[Jack Harlan]] describes the practical effects**, including the **minimum modified warhead**, and gives **ground effects for all three** device classes (~1 kt modified, 30 kt, 5–10 Mt). The **"a quarter-mile radius is inside the fireball"** comparison comes with the thermonuclear charges.
+3. **[[Jack Harlan]] describes the practical effects**, including the **minimum modified warhead**, and gives **ground effects for all three** device classes (~1 kt modified, 30 kt, ~~5–10 Mt~~ **~100 Mt** — superseded — CO-46, 2026-09-30). The ~~**"a quarter-mile radius is inside the fireball"**~~ **"the entire central district of Aurelia's capital is inside the fireball"** (CO-46) comparison comes with the thermonuclear charges.
 4. They describe the **delivery system on [[Brunnhild]]**, the **sanity checks**, and the **PAL interlock**.
 5. It dawns on Lucius and Constantine **just how unprepared** the pioneer team was to find anyone at their destination.
-6. **Lucius laughs hysterically, almost brokenly**, at the idea of 10 Mt devices meant for **civil engineering**, excavating mountain ranges on a world expected to be lifeless.
+6. **Lucius laughs hysterically, almost brokenly**, at the idea of ~~10 Mt~~ **~100 Mt** devices *(superseded — CO-46, 2026-09-30)* meant for **civil engineering**, excavating mountain ranges on a world expected to be lifeless.
 7. Then the next morning: same breakfast, same pump.
 
 *Supersedes:* [[01-72 The Terror Ladder]] and [[Jack Harlan]] ("Jack gives ground-effect numbers for the *small* end only; Lucius or Marcus scales up"). Jack now covers all three.

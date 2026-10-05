@@ -20,7 +20,7 @@ tags:
   - sailors-of-the-stars/Plot/Constantine_Learns_Science
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Terror Ladder - Notes.md
 created: 2026-09-12
-modified: 2026-09-30
+modified: 2026-10-05
 sourceNote: "[[Lucius Aurelian]]"
 wordcount: 867
 ---
@@ -55,7 +55,7 @@ He confronts [[Marcus Hale]]. Marcus is reluctant because Lucius has just demons
 
 "Do you have one?"
 
-Yes. Not the trailing fleet. **Aboard *Astrassil*. Over their heads. Hundreds** of pulse units at 30kt and **dozens** at 5–10 Mt. The ship is not just a machine built to survive repeated nuclear explosions, but built to ride the fury of bottled suns as wind upon its sail to travel between stars. The bottled suns are the engine (Orion + laser-sail boost) and were packed as dual-use civil-engineering charges for a world that was supposed to be empty rock. PAL and sanity checks. No colonial first-contact nuclear doctrine. War delivery is a jury-rigged cargo ejection rack on [[Brunnhild]].
+Yes. Not the trailing fleet. **Aboard *Astrassil*. Over their heads. Hundreds** of pulse units at 30kt and **dozens** at ~~5–10 Mt~~ **~100 Mt** *(superseded — CO-46, 2026-09-30: 30 kt and ~100 Mt, nothing in between)*. The ship is not just a machine built to survive repeated nuclear explosions, but built to ride the fury of bottled suns as wind upon its sail to travel between stars. The bottled suns are the engine (Orion + laser-sail boost) and were packed as dual-use civil-engineering charges for a world that was supposed to be empty rock. PAL and sanity checks. No colonial first-contact nuclear doctrine. War delivery is a jury-rigged cargo ejection rack on [[Brunnhild]].
 
 > **Supersession note (2026-09-16):** arsenal presence and Orion dual-use remain. The *drive reveal on the page* is now Constantine's plate/pistons deduction + Marcus confirm, with Lucius fleeing when he grasps they *have* the arsenal; detailed yields/effects that night per § Drive reveal and yield brief below. Full path: [[Book I Contact#The drive stays hidden from the reader (locked — 2026-09-16)|Book I Contact § The drive stays hidden from the reader]].
 
@@ -78,7 +78,7 @@ Source: [[Book I — Structure Draft]] §23 · [[Book I Contact#The drive stays 
 - Propulsion stays **hidden from the reader** until this night. Fair-play exterior clue earlier: thick flat plate on stilts (Orion pusher plate).
 - After Bravo: Constantine, past gibbering terror, **realises what the plate and pistons are for**. At the end of Lucius's MAD horror, **Constantine quietly asks whether his guess is correct; Marcus confirms.**
 - **What breaks Lucius:** learning they **actually have** a nuclear arsenal (not just abstract MAD). He **flees the room in a cold sweat**.
-- **Later that night:** Lucius returns asking for details. **Constantine tells him the yields** (he stayed for the propulsion lesson). **[[Jack Harlan]]** describes practical effects including the minimum modified warhead and gives **ground effects for all three** (~1 kt modified, 30 kt, 5–10 Mt). “Quarter mile inside the fireball” with the thermonuclear charges. Delivery on [[Brunnhild]], sanity checks, PAL. Dawn of how unprepared the pioneers were. Lucius **laughs hysterically, almost brokenly**, at 10 Mt civil-engineering charges meant for a lifeless world.
+- **Later that night:** Lucius returns asking for details. **Constantine tells him the yields** (he stayed for the propulsion lesson). **[[Jack Harlan]]** describes practical effects including the minimum modified warhead and gives **ground effects for all three** (~1 kt modified, 30 kt, ~~5–10 Mt~~ **~100 Mt**). ~~“Quarter mile inside the fireball”~~ **“The entire central district of Aurelia's capital is inside the fireball”** with the thermonuclear charges. Delivery on [[Brunnhild]], sanity checks, PAL. Dawn of how unprepared the pioneers were. Lucius **laughs hysterically, almost brokenly**, at ~~10 Mt~~ **~100 Mt** civil-engineering charges meant for a lifeless world. *(superseded — CO-46, 2026-09-30)*
 - ~1 kt remains a modified 30 kt pulse charge (boosting removed; symmetry mistimed) — not a separate stockpile. Jack does not walk them through boosting or symmetry mechanics (TO CONFIRM retain).
 
 The keys to humanity's destruction are the keys to the stars — literal engineering. They cannot jettison the magazine as theater. It is propulsion and a shovel.
