@@ -23,7 +23,7 @@ Open personal names are **not** listed here. See [[Appendix A]] and [[TODO]].
 | Saxton Hale's AR agent (chibi Pixar-style yeti; roars) | Bommie | [[Bommie]] |
 | Constantine's horse (gift from Saxton) | Bucephalus | [[Bucephalus]] |
 | Albino wyvern (Saxton's running quarry → mount) | Cloudrunner | [[Cloudrunner]] |
-| Sasha's wall-buster rocket | Ram's Horn(s) | [[Book II#Ram's Horn — what the wall round is (locked — 2026-09-17)\|Book II § Ram's Horn]] · ironclads, not wingships |
+| Sasha's wall-buster rocket | Ram's Horn(s) | [[Book II#Ram's Horn — what the wall round is (locked — 2026-09-17)\|Book II § Ram's Horn]] · ~~ironclads~~ steamships and ironclads, not wingships *(CO-47)* |
 | First-gen anti-ship missile (partial-scale Ram's Horn; ~50 kg TB) | Sea Horn | [[Book II#Sea Horn (locked — 2026-09-17)\|Book II § Sea Horn]] |
 | Second-gen anti-ship missile (~20 kg TB; magazine depth) | Spearfish | [[Book II#Spearfish (locked — 2026-09-17)\|Book II § Spearfish]] |
 | MRBM system | Longinus (locked — 2026-09-25; CO-29) | [[Longinus]] |
@@ -90,6 +90,11 @@ Open personal names are **not** listed here. See [[Appendix A]] and [[TODO]].
 | Lucius's AR agent | Gregorius (locked — 2026-09-10) | [[Gregorius]] |
 | Constantine's childhood friend (House Terentius) | Laelius Terentius (locked — 2026-09-24; CO-27) | [[Laelius Terentius]] |
 | Lucius's scholarly noble friend / first ally; Laelius's father (House Terentius) | Varro Terentius (locked — 2026-09-24; CO-27) | [[Varro Terentius]] |
+| Incompetent nepo-baby admiral; recurring comedic naval antagonist; Thalestris's loot goblin | Publius Gloriosus Pulcher (locked — 2026-10-01; CO-47) | [[Publius Gloriosus Pulcher]] |
+| The admiral's mother; Tullia-school witch; poisoner of her husband | Livia (locked — 2026-10-02; CO-47) | [[Publius Gloriosus Pulcher#His mother\|Publius Gloriosus Pulcher § His mother]] |
+| The admiral's noble "father"; younger brother; later emperor of Oriens | Appius Gloriosus Pulcher (locked — 2026-10-02; CO-47) | [[Publius Gloriosus Pulcher#Family position (locked — 2026-10-01)\|Publius Gloriosus Pulcher § Family position]] |
+| The admiral's uncle; elder brother; emperor of Oriens until he abdicates | Titus Gloriosus Pulcher (locked — 2026-10-02; CO-47) | [[Publius Gloriosus Pulcher#Family position (locked — 2026-10-01)\|Publius Gloriosus Pulcher § Family position]] |
+| The admiral's biological father; Amazon-born bunny-man escape artist and circus performer, later a bedslave | Unctus; stage name Lepus Lubricus, "the Greased Hare" / "the Oiled Hare" (locked — 2026-10-02; CO-47) | [[Publius Gloriosus Pulcher#The Greased Hare\|Publius Gloriosus Pulcher § The Greased Hare]] |
 | Gas giant in the Terra system (~4 AU) | Kronos (locked — 2026-09-28; CO-37) | [[Kronos]] · [[Hestia]] |
 | Titan-analog moon of Kronos (nitrogen, hydrocarbon oceans) | Hestia (locked — 2026-09-28; CO-37) | [[Hestia]] |
 | Head nurse of the Imperial Nursemaids (Ladies of Our Martyr) | Monica (locked — 2026-09-29; CO-38) | [[Monica]] |

@@ -3,7 +3,7 @@ type: research
 title: Appendix A
 researchType: worldbuilding
 created: 2026-09-12
-modified: 2026-09-29
+modified: 2026-10-05
 tags:
   - sailors-of-the-stars/Book/I
   - sailors-of-the-stars/Book/II
@@ -53,6 +53,10 @@ tags:
 | Gunship variants of the Sumpter and Clydesdale (Book IV onward) | [[Air Arm#Part 15 — Cargo aircraft with tail ramps (locked — 2026-09-26; CO-34 rev. 28)\|Air Arm § Part 15]] — **names OPEN; do not invent** (CO-34 flag 32) |
 | Fulvia's torpedo (also: where it enters the Book II naval programme; which Richter airframe drops it) | [[Fulvia#Last battle — the night torpedo-bomber attack on her convoy (locked — 2026-09-26; CO-34)\|Fulvia § Last battle]] — **name OPEN** (CO-34 flag 21) |
 | Particularly fertile bunny-girl witch (Tullia's coven; Rebecca dark mirror; inverted maternal / pregnancy-to-sacrifice fuel) | [[Witches]] · [[Tullia]] · [[Rabbit People]] — **name OPEN; do not invent** |
+| The nepo-baby admiral's navigator (sent by his mother; left behind on an Amazon island, recovered on the way home) | [[Publius Gloriosus Pulcher#The lost navigator (locked — 2026-10-02)\|Publius Gloriosus Pulcher § The lost navigator]] — **OPEN** |
+| The Amazon chieftess's daughter (the navigator's island; the nepo-baby admiral's companion, then his wife; a druid) and the chieftess | [[Publius Gloriosus Pulcher#His wife — the chieftess's daughter (locked — 2026-10-02)\|Publius Gloriosus Pulcher § His wife]] — **OPEN** |
+| Nar'ciss'ah's undead catgirl maidservant (a captured ninja; her shadow-magic teacher, thrall, then devotee) | [[Narcissah#The ninja — her undead catgirl maidservant (locked — 2026-10-03; CO-47)\|Nar'ciss'ah § The ninja]] — **OPEN** |
+| Lizardman slave-trader captain (buys Restituta from Thalestris; picks up Nar'ciss'ah) | [[The Living Carpet - Notes]] — **OPEN; do not invent** (CO-47) |
 
 *Removed — CO-28 (2026-09-24): "Villager/patient POV — unnamed" → named **[[Galla]]** (moved to [[Name Roster]]).*
 

@@ -4,7 +4,7 @@ title: Book IV
 aliases:
   - Book 4
 created: 2026-09-24
-modified: 2026-09-30
+modified: 2026-10-05
 tags:
   - sailors-of-the-stars/Book/IV
   - sailors-of-the-stars/Canon/Locked
@@ -87,7 +87,7 @@ This is the core political outcome of ~~Books 3–4~~ **Book IV** *(superseded �
 ## Other Book IV placements (locked — 2026-09-24; CO-28)
 
 - **Restituta side story (early Book IV):** [[Restituta]], a household servant in [[IIreduss|II'red'uss]]'s home, introduces the lizardmen to the reader, along with [[Narcissah]], II'red'uss and [[Marcus Aurelian|Marcus the chair]] as characters. **The reader learns of the invasion planning through Marcus's conversations with her.** **The undead army is not shown in Book IV** except through Restituta's view from inside II'red'uss's household.
-- **Early in Book IV** [[Narcissah]] takes [[Richter]] (the head) from the wreck and brings it back to II'red'uss **on the same ship as the slave traders [[Thalestris]] sold Restituta to** ([[04-02 Undead Richter]]).
+- **Early in Book IV** [[Narcissah]] takes [[Richter]] ~~(the head)~~ **(his burnt-out core)** from the wreck and brings it back to II'red'uss **on the same ship as the slave traders [[Thalestris]] sold Restituta to** ([[04-02 Undead Richter]]). *(superseded — CO-47, 2026-10-01: she recovers the burnt-out core; the head is crafted later, on the lizardman continent.)*
 - ~~Gunboat diplomacy with the **aircraft carrier**~~ **carrier air-show visit, reminiscent of Perry** *(superseded — CO-29, as applied to the Kitsune visit)*, with [[Saxton Hale]]; **[[Laelius Terentius|Laelius]] becomes an admiral**; his ~~**Commodore Perry harbour entrance in the [[Kitsune Empire]]**~~ **harbour entrance in the [[Kitsune Empire]], a showy air show only reminiscent of Perry** *(superseded — CO-29)*; his **romance with Tamamo's successor** ([[Suzu — Tamamo's successor daughter|Suzu]]). Carrier timing (commissioned end of Book III vs arrives in Book IV) is CO-28 Part 6 item 7 — open.
 - **[[Thalestris]] and her submarine.** Earlier Thalestris–Saxton cat-and-mouse in Book IV consists of boarding captures ending in rescues, per [[Glyke]]'s lock ("except the submarine").
 - **Ends on a loose thread:** Saxton is kidnapped into Thalestris's submarine by a **teleporting [[Glyke]]**. The existing lock still applies: his tracker can't broadcast through the ocean surface, so no rescue is possible.

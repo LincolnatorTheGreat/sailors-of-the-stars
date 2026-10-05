@@ -2,7 +2,7 @@
 type: note
 title: Book II
 created: 2026-09-12
-modified: 2026-09-30
+modified: 2026-10-05
 tags:
   - sailors-of-the-stars/Arc/Kyouka_Helen_Faustina
   - sailors-of-the-stars/Book/II
@@ -130,6 +130,13 @@ Source: [[Book I — Structure Draft]] §19. Book II opens with the lead-in to t
 - **The coastal houses flee.** The rich, slave-owning coastal houses that ruled the ports (the same houses that sent legions and were humiliated by mercy) **burn the ports and every ship they do not take**, load the rest with slaves, and **sack their own city** before leaving, rather than give up their slaves.
 - **Destination (locked — 2026-09-16):** they flee to **[[Occidens]]** (see [[Successor States]]; Faustina's birth state and the west-coast slave ports).
 - **No navy.** [[Constantine Aurelian]] is left without one, and other powers begin to **raid his coastline**.
+- **Aurelia's new navy (locked — 2026-10-01; CO-47):**
+  - **All of Aurelia's galleys are burned or stolen in the opening of Book II.**
+  - **Every ship after that is a new build, made with the away team's help: wingships, steamships, and later PDE turbine ships.**
+  - **The steamships use Tesla turbines as well, but run by steam pressure instead of PDEs.** That is the same turbine family as Book I's concentrator-steam Tesla turbines ([[Engineering Vehicle Powertrain]]).
+  - **The ironclads are variants of the steamships**, **made to counter the enemy nations' use of cannon-armed ships, and their use of cannon in coastal defence.** **The ironclads are just a platform that is less vulnerable to coastal cannon fire**, and **the steamships can carry Ram's Horns as well** (locked — 2026-10-01). The enemy's cannon come from reverse-engineering captured swivel guns ([[Enemy Adaptation]]).
+  - **When (locked — 2026-10-01):** **the first steamships come in Book II, in small numbers; steamships at scale come in [[Book III]]** (which is what Book III's spine means by "steamships become operational"); **the first ironclads come in Book III.** The full Ram's Horn goes to sea on steamships from Book II, and on ironclads from Book III (Part 6o supersedes "only the first ironclads").
+  - So [[Publius Gloriosus Pulcher]]'s dolphin lasso, which ropes ram bows, never catches an Aurelian ship.
 
 **Coastal patrol (locked — 2026-09-18):**
 - **Orbital ISR gives coastal-raid warning**; capacity expands as the already-locked telegraph-with-Morse network grows in physical reach (heliograph stays backup for cut lines).
@@ -206,7 +213,7 @@ The **[[Name Roster|Ram's Horn]]** is **not an ATGM** and **not a bunker-buster 
 - Warhead: **high explosive**, **likely nitrostarch**, sized to collapse a **significant section** of that curtain (~6–8 m slump as a practicable breach).
 - Point design: **~200 kg nitrostarch** fill if the charge **embeds** then detonates (tamped). Face-slap without embed roughly doubles the fill. All-up round on the order of **450–600 kg**, ~3 m, ~350–400 mm, pitch + ammonium perchlorate motor, **~1 mile** range.
 - An **inert kinetic / back-face spall** payload remains a mentioned **alternate store** — that remark is what gives [[Lucius Aurelian]] the KKV. It is **not** what the Ram's Horn is *for*.
-- **Launch:** on land, from a **heavy cart or dedicated launch vehicle** (Book I siege). **At sea**, only the **first ironclads** carry the full Ram's Horn; the wingships do not (locked — 2026-09-17).
+- **Launch:** on land, from a **heavy cart or dedicated launch vehicle** (Book I siege). **At sea**, ~~only the **first ironclads** carry the full Ram's Horn~~ **the steamships (from Book II) and the ironclads (from Book III) carry the full Ram's Horn**; the wingships do not (locked — 2026-09-17; amended 2026-10-01, CO-47: the ironclad is just the platform less vulnerable to coastal cannon fire).
 - **Penetration and fusing (locked — 2026-09-17):** the Ram's Horn **kinetically penetrates** the wall before exploding.
   - **Primary fuse:** a **contact fuse on the rear control fins**. It fires when the fins reach the wall face, i.e. once the body is buried. It is not a timed delay.
   - **Time fuse:** a **self-destruct**, in case the round goes completely off course, or the contact fuse fails to detonate, and the rocket is still embedded in the target wall.

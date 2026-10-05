@@ -8,7 +8,7 @@ aliases:
   - the VTOL
   - undead Richter
 created: 2026-09-12
-modified: 2026-09-27
+modified: 2026-10-05
 tags:
   - sailors-of-the-stars/AI/Agent
   - sailors-of-the-stars/AI/VTOL
@@ -96,7 +96,9 @@ Moved to scene → [[06-01 Third Living Body — Spaceplane]]
 
 Moved to scene → [[04-02 Undead Richter]]
 
-**Placement (locked — 2026-09-24; CO-28):** **early in [[Book IV]]** [[Narcissah]] takes Richter (the head) from the wreck and brings it back to [[IIreduss|II'red'uss]] **on the same ship as the slave traders [[Thalestris]] sold [[Restituta]] to**.
+**Placement (locked — 2026-09-24; CO-28):** **early in [[Book IV]]** [[Narcissah]] takes Richter ~~(the head)~~ **(his burnt-out core)** from the wreck and brings it back to [[IIreduss|II'red'uss]] **on the same ship as the slave traders [[Thalestris]] sold [[Restituta]] to**. *(superseded — CO-47, 2026-10-01: she recovers the burnt-out core; the head is crafted later, on the lizardman continent.)*
+
+**The core, then the head (locked — 2026-10-01; CO-47):** Nar'ciss'ah recovers the **burnt-out core**, the part of the wreck she felt still had a lingering soul in it. **The head is crafted for Undead Richter by Nar'ciss'ah and II'red'uss after they get back to the lizardman continent.** See [[Undead Richter - Notes#The core, then the head (locked — 2026-10-01; CO-47)|Undead Richter § The core, then the head]].
 
 ## Bat crossing (locked — 2026-09-11)
 

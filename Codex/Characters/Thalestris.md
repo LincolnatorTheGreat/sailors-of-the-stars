@@ -3,7 +3,7 @@ name: Thalestris
 type: character
 title: Thalestris
 created: 2026-09-19
-modified: 2026-09-27
+modified: 2026-10-05
 tags:
   - sailors-of-the-stars/Character
   - sailors-of-the-stars/Faction/Amazons
@@ -142,6 +142,7 @@ Becomes a **recurring villain** for Saxton. He goes on a naval exploration arc l
 - **The return-teleport's range cap stays close to the projection range** so it is not an overpowered escape valve.
 - **The ritual circle is standard equipment even on ordinary pirate ships** (man-overboard rescue; extracting boarders with loot from a still-resisting target) — grounds the magic in everyday piracy logistics.
 - **On-theme detail:** a boarder can **hug an appealing target and trigger the return to escape with them mid-raid**.
+- **Activation (locked — 2026-10-01; CO-47):** **the ritual's activation requires orgasm, to fill a bowl with sexual fluids to dip the return charms in, to activate the ritual and return.** **The sending requires intent and visualizing the destination.** **Dipping a return charm in the bowl and letting it soak in the juices is what charges it; breaking it is what triggers the return** (locked — 2026-10-02). First seen when [[Publius Gloriosus Pulcher]] works it himself in early [[Book III]].
 
 **Ship-tracking:** operatives plant small **witchery-charged tracking charms** in a target ship's hull during routine port loading/unloading (often with Tullia's help) — gives the standing Tullia intelligence arrangement a concrete operational mechanism.
 
@@ -167,6 +168,16 @@ Becomes a **recurring villain** for Saxton. He goes on a naval exploration arc l
 
 **The organ:** a slave who was an organist helped her build and learn to play a full organ aboard the sub — "just like Captain Nemo," deepening her Verne inspiration from purely functional into genuinely aesthetic/emotional.
 
+## How the submarine was found (locked — 2026-10-02; CO-47)
+
+*Locked — 2026-10-02 (Lincoln; CO-47).*
+- **Thalestris's submarine had been detected inadvertently by a UUV**, **on one of its first uses in piracy to board a ship.**
+- **The colonists were unable to figure out where Thalestris was boarding the ships from**, **until a submarine was spotted by accident on the UUV's seafloor-mapping sonar in the same area at that time.**
+- **They can scarcely believe how she could have built a working submarine with oceanic range**, **but she evidently has.**
+- **Hence the crash program to start retrofitting ASW equipment onto their ships, and the deployment of sonobuoys from [[Air Arm#Part 5 — The Banshee (locked — 2026-09-26; CO-30)|Banshees]].** **Sonar goes onto Aurelia's ships late in [[Book IV]]**, a few months after the detection.
+- **The exposition on how she built the submarine happens on the romantic seafloor cruise with [[Saxton Hale|Saxton]] in the beginning of [[Book V]]** (locked — 2026-10-02).
+- The seafloor-mapping UUVs are the underwater gliders of [[Saxton Hale#Book II — seaman and first wingship (locked — 2026-09-17)|Saxton Hale § Book II]].
+- *(Derived — CO-47; for review.)* Her stealth beat orbital ISR ([[Thalestris#The submarine (locked — 2026-09-19)|§ The submarine]]), and the shadow magic hides only the snorkel mast from radar; a UUV looking down at the seafloor is the one sensor nobody thought to hide from. The ASW hunt is then running when [[Glyke]] kidnaps Saxton into the submarine at the end of Book IV.
 ## The water-kraken combat form (locked — 2026-09-20)
 
 - **Once she has the diving gear, her water shield is far more than passive:** a **25-foot sphere of water she actively shapes and controls**, usually into a **kraken form with her inside** — breaking the surface occasionally for air (the rebreather is backup, not the sole solution).
@@ -192,6 +203,19 @@ Becomes a **recurring villain** for Saxton. He goes on a naval exploration arc l
 
 **The reform and the coup fear:** this drives her to reform and rebrand her raiding band into an organization with a genuine moral core — her own scruples aren't enough once nuclear stewardship is involved. Primarily, though, this is about the acute risk of a **violent coup**: running "a literal den of pirates," she fears being backstabbed and usurped by an ambitious rival within her own crew — sharp dramatic irony, since she herself became queen by seducing, betraying, and deposing the previous pirate king. She isn't worried about an abstract successor; she's worried about **someone running the exact playbook she wrote**. The institutional-reform angle is the slower-burning version of the same fear; the coup risk is the sharper, more immediate one.
 
+## The nepo-baby admiral — her recurring loot goblin (locked — 2026-10-01)
+
+*Locked — 2026-10-01 (Lincoln; CO-47).*
+- **An incompetent nepo-baby admiral** with **charisma 100**, a recurring comedic antagonist of the heroes' naval war, **keeps getting captured by Thalestris, for the Nth time.** **He is basically a loot goblin for Thalestris to capture and ransom.**
+- **The ostentatious golden wealth and finery he carries on his voyages is part of the loot.**
+- **He sacrifices his own freedom so that his crews are not sold as slaves**, **by promising larger ransoms, and his own body as a willing and very skilled sex toy for the pirate crew.** **His crews love him for it, and the pirates love it.**
+- **His virility** (from his secret bunny-man father) **makes him an even more enticing loot goblin for Amazon pirates.**
+- **A Houdini-level escape artist, he often escapes from the pirates on his own.**
+- **His founding myth:** **lost in a storm, he accidentally found her island and recovered a previous crew still in captivity there.** **No one was able to find the island again afterwards.** *(Locked — 2026-10-02:)* **it was his own crew; he escaped her personal ship, where he was kept as her boytoy, on a captured ship emptied of its crew, found the island alone, and sneaked them out of her cove.** **She was concerned and wrathful that someone had found her island, until the tales reached every tavern in Oriens; then she nearly pissed herself laughing, as there is no way he is finding his way back, and was mostly amazed at how he managed it.**
+- **Early [[Book III]] (locked — 2026-10-01):** while she is hunting [[Saxton Hale|Saxton]], she catches him with **[[Tsubaki]]'s shadow teleport ritual, its first on-screen demo**, and **mocks him as the only victim ever to fall for it *in daytime*.** **He charms her with his bravado and has sex with her and several of her crew**, then **uses the ritual himself to free his captured ships one by one**, **teleports her pirate guards back to her ship with return charms**, and **slips away into the night with all their loot.** **The Amazon companion he is bringing home refuses to join Thalestris's crew: she ain't gonna give up her man** (locked — 2026-10-02).
+- **Her recurring comic foil (locked — 2026-10-02):** **Publius recurs as a comic foil to Thalestris**, **and he is the one who inadvertently allows for [[Saxton Hale|Saxton]]'s escapes.**
+
+See [[Publius Gloriosus Pulcher]].
 ## Related
 
 - [[Amazons]] · [[Kyouka]] · [[Saxton Hale]] · [[Tullia]] · [[Oriens]] · [[Occidens]] · [[Severiana]] · [[Book II]] · [[Magic Systems]] §8 · [[20,000 Leagues Under the Sea]]

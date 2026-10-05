@@ -2,7 +2,7 @@
 type: note
 title: Missile Design
 created: 2026-09-17
-modified: 2026-09-26
+modified: 2026-10-05
 tags:
   - sailors-of-the-stars/Book/II
   - sailors-of-the-stars/Canon/Locked
@@ -21,7 +21,7 @@ Related plot: [[Book II#Ram's Horn — what the wall round is (locked — 2026-0
 
 | Round | Job | Fill | Who carries it |
 |---|---|---|---|
-| **Ram's Horn** | Collapse a significant section of thick stone-and-earth city wall | ~200 kg nitrostarch HE | Heavy carts / launch vehicles (land); first ironclads (sea) |
+| **Ram's Horn** | Collapse a significant section of thick stone-and-earth city wall | ~200 kg nitrostarch HE | Heavy carts / launch vehicles (land); ~~first ironclads~~ steamships and ironclads (sea) *(CO-47)* |
 | **Sea Horn** | First-gen anti-ship; port raids | ~50 kg thermobaric | First-gen **wingships** |
 | **Spearfish** | Second-gen anti-ship; magazine depth | 20 kg thermobaric | Later wingships / navy |
 
@@ -54,7 +54,7 @@ Nitrostarch RE vs TNT for this purpose: ~0.9–1.0. Treat fill mass ≈ TNT mass
 
 **Point design:** ~200 kg nitrostarch fill. All-up, pitch/AP, one-mile MCLOS: **~450–600 kg, ~3 m, ~350–400 mm.** Point write-up: **~500 kg, ~3 m, ~380 mm.**
 
-**Launch (locked — 2026-09-17):** on land, from a **heavy cart or dedicated launch vehicle** (Book I siege). **At sea**, only the **first ironclads** carry the full Ram's Horn; the wingships do not.
+**Launch (locked — 2026-09-17):** on land, from a **heavy cart or dedicated launch vehicle** (Book I siege). **At sea**, ~~only the **first ironclads** carry the full Ram's Horn~~ **the steamships (from Book II) and the ironclads (from Book III) carry the full Ram's Horn**; the wingships do not. *(Amended 2026-10-01, CO-47: the ironclad is just the platform less vulnerable to coastal cannon fire.)*
 
 **Penetration and fusing (locked — 2026-09-17):** the Ram's Horn **kinetically penetrates** the wall before exploding.
 - **Primary fuse:** a **contact fuse on the rear control fins**. It fires when the fins reach the wall face, i.e. once the body is buried. It is not a timed delay.

@@ -2,7 +2,7 @@
 type: note
 title: Endgame Locks
 created: 2026-09-12
-modified: 2026-09-26
+modified: 2026-10-05
 tags:
   - sailors-of-the-stars/Arc/Salting_Clock
   - sailors-of-the-stars/Book/Endgame
@@ -92,7 +92,7 @@ The wreck cooks the mobile core. A bit-for-bit maintenance copy wakes on *Astras
 
 Separately, [[Narcissah]] recovers what can be raised, incognito in the empire. Resurrection works. Gift to her father. Talking head in a private lab.
 
-**Undead Richter — placement (locked — 2026-09-24; CO-28):** **early in [[Book IV]]** she takes Richter (the head) from the wreck and brings it back to [[IIreduss|II'red'uss]] **on the same ship as the slave traders [[Thalestris]] sold [[Restituta]] to**. See [[04-02 Undead Richter]] · [[Narcissah#First appearances (locked — 2026-09-24; CO-28)|Narcissah § First appearances]].
+**Undead Richter — placement (locked — 2026-09-24; CO-28):** **early in [[Book IV]]** she takes Richter ~~(the head)~~ **(his burnt-out core)** from the wreck and brings it back to [[IIreduss|II'red'uss]] **on the same ship as the slave traders [[Thalestris]] sold [[Restituta]] to**. See [[04-02 Undead Richter]] · [[Narcissah#First appearances (locked — 2026-09-24; CO-28)|Narcissah § First appearances]]. *(superseded — CO-47, 2026-10-01: she recovers the burnt-out core; the head is crafted later, on the lizardman continent.)*
 
 **Raid model (locked — 2026-09-24; CO-28):** the living spaceplane's extraction of [[Marcus Aurelian|Marcus the chair]] and [[Restituta]] is a **[[Book VI]]** raid. Model: [[Richter#Raid model (locked — 2026-09-24; CO-28)|Richter § Raid model]].
 

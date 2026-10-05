@@ -2,7 +2,7 @@
 type: location
 name: Occidens
 created: 2026-09-22
-modified: 2026-09-29
+modified: 2026-10-05
 tags:
   - sailors-of-the-stars/Canon/Locked
   - sailors-of-the-stars/Location/Occidens
@@ -47,6 +47,7 @@ tags:
 - Coastal slave raids into Aurelia with Tullia ([[Successor States]]; Book II naval lead-in).
 - **Book II:** fleeing coastal slaving houses go **here** ([[Successor States]]; [[Book II]] § Naval lead-in).
 - Vestia intro beat tied to first ground-launched Ram's Horn anti-ship kill — witnessing captain's flashback ([[Platonic Mage-Witches]]; [[Book II]]).
+- **Book III (locked — 2026-10-01; CO-47):** [[Publius Gloriosus Pulcher]]'s [[Oriens]] fleet, fleeing its raid on Aurelia, **lands in Occidens by navigational incompetence** while trying to sail home to Oriens. His crews call it part of his master plan: **the Occidens enchantress, [[Fabia]],** must remove the colonial shock collars from their "slaves" (POWs taken from an Aurelian camp). **She tries and fails to understand electronics as enchanted runecraft.** **Fabia buys the collared POWs for study**, paying in other slaves, coin and enchanted items for Publius. Early Book III, before Occidens falls.
 
 ## Open
 

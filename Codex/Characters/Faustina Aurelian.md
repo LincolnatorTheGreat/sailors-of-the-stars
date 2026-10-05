@@ -19,7 +19,7 @@ startingPoint: Current Empress; witch; occasional lover of Kyouka after marriage
 goal: Life-extension from a sacrificed child (the nameless girl); drain Felix and take his graft; complete the installation as immortal god-empress of the Capital State (drain Felix, take his graft, become the succubus) — her coven is already founded (locked 2026-09-18). Bait the court into treating Constantine as treason via planted Scripture.
 expectedChange: Fails. Dies as fuel (square).
 created: 2026-09-12
-modified: 2026-09-26
+modified: 2026-10-05
 tags:
   - sailors-of-the-stars/Book/Endgame
   - sailors-of-the-stars/Book/I
@@ -198,6 +198,11 @@ Moved to scene → [[02-03 The Forgotten Cell]]
 
 Moved to scene → [[07-11 Square Fuel]]
 
+## Her house of cards — the lesson others learned (locked — 2026-10-02; CO-47)
+
+*Locked — 2026-10-02 (Lincoln; CO-47).*
+- **Faustina was subtle and patient, but her repeated failures drove her impatience and fury, and made her commit more and more unforced errors, until her house of cards collapsed.**
+- **[[Publius Gloriosus Pulcher]]'s mother, a Tullia-school witch of [[Oriens]], has learned from the failure of Faustina**: **she is more subtle and patient**, **and is not found out through her open schemes** ([[Publius Gloriosus Pulcher#Subtle and patient — the lesson of Faustina (locked — 2026-10-02)|Publius Gloriosus Pulcher § Subtle and patient]]).
 ## Related
 - [[Occidens]] · [[Successor States]] · [[Tullia]] (coastal raids)
 - [[Felix Aurelian]] · [[Constantine Aurelian]] · [[Ruth the Maid]] · [[Kyouka]] · [[Tullia]] · [[Narcissah]] · [[Sasha Veld]] · [[The Imperial Nursemaids]] · [[Book I Contact]] · [[Endgame Locks]] · [[Plot Outline]]

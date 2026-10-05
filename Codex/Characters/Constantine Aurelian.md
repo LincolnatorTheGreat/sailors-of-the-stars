@@ -24,7 +24,7 @@ startingPoint: On the run after being discovered with Scripture; hidden brillian
 goal: "To be worthy — later declared publicly: to become the archetype every future brave, wise, and great leader and hero will be cut from."
 expectedChange: "Hidden brilliance → sanctuary → conversion late Book I → proposal/acceptance with Sasha (end of Book I; wedding TO CONFIRM) → abdication coda / Crown of Thorns / Faustina mask-off order per RULED 2026-09-16 → restorer who still asks if he is worthy → the Inversion speech → fall after Narcissah's forgive-then-laugh scheme and Apotheosis (A10/A11: believes he forgave too late) → rise OPEN (Felix answer superseded; replacement OPEN) → epilogue: son takes the podium against the Satyr's daughter in the Apotheosis-vs-tracts replacement debate (A12)."
 created: 2026-09-12
-modified: 2026-09-29
+modified: 2026-10-05
 tags:
   - sailors-of-the-stars/Arc/Constantine
   - sailors-of-the-stars/Book/Endgame
@@ -391,6 +391,15 @@ Ties together several threads as a major scene:
 - **Constantine thinks of it, and [[Sasha Veld]] runs with it.** Sasha is telling Constantine about the **AC-47 and AC-130**, as part of explaining the **history of cargo aircraft**. Constantine asks why they **can't put some of the ship cannons on the cargo planes until they get machine guns**. Sasha **falls over laughing**, then **thinks about it for a minute**, then **starts doing the math**, then **falls over laughing again**, telling Constantine **he's a genius**.
 - *(derived — CO-34)* It matches his locked pattern of "delighted student instantly derives a practical consequence". The idea becomes the Sumpter broadside gunship; the cannon-diversion request then reaches [[Admiral Elias Brandt]]. Which Book II chapters hold the two scenes is OPEN (CO-34 flag 34). Full text: [[Air Arm#15.4 The feasibility scene (locked — 2026-09-26; CO-34 rev. 31) and its numbers (derived — CO-34)|Air Arm § 15.4]].
 
+## Scaevolana — beating sophistry at its own game (locked — 2026-10-02; CO-47)
+
+*Locked — 2026-10-02 (Lincoln; CO-47).*
+- **The colonists defeat Scaevolana in the legal arena, by way of proving with modern paternity testing that the current heir to the nation is a bastard born of [[Sulpicia]]'s grafted cock with the empress, not the emperor.** **The corrupted legalism school is fittingly defeated by a legal case instead of invasion.** **Sulpicia was not anticipating an opposing legal team that has a superintelligent AI as a legal research assistant.**
+- **Why Constantine elects to engage in the legal sophistry rather than military invasion:** **the condescending sophistry of Sulpicia reminds him of the sophistry of his tutors**, **and he wants to actually beat the sophistry at its own game.**
+- **He defeated his tutor with better primary sourcing and the inviolable logic of mathematics**, **but he was never able to win against their sophistry as a child.**
+- **He wants to conquer his own weakness, and prove the worth of the legal system that has been built for his nation.**
+- **He argues the case in person, in the Scaevolanan capital** (locked — 2026-10-02), **in early [[Book III]], as the conquest of [[Severiana]] is finishing up.** **Aurelian navy ships wait in the harbor as his honor guard, an unspoken threat to the city to ensure his safety.** Without them he would be alone with only some bodyguards in an enemy city, and [[Sulpicia]] would capture and kill him to end the threat of his dynasty. That was the second stroke of the Oriens Pearl Harbor plan ([[Publius Gloriosus Pulcher#The second stroke — Constantine alone (locked — 2026-10-02)|Publius Gloriosus Pulcher § The second stroke]]), which Publius's navigation sent to the wrong harbor.
+- See [[Scaevolana]] · [[Sulpicia]] · [[#Court Politics & Childhood (Locked)|§ Court Politics & Childhood]].
 ## Who knows about the warheads (locked — 2026-09-25; CO-29)
 
 - **Constantine and [[Lucius Aurelian|Lucius]] know** about the colonists' nuclear warheads, from the Book I terror ladder ([[01-72 The Terror Ladder]]).

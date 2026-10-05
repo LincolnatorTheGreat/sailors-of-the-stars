@@ -22,7 +22,7 @@ accomplishments: Co-author of The Grandeur of Villainy; first herald to succeed 
 secrets: Knows about the resistance caves under his estate and lets them grow. Wrote Marcus's tracking enchantment into the book as a calculated human-shield bet.
 startingPoint: Jumped down the Basilisk's throat whole and never looked back — fully cognizant, unrepentant.
 created: 2026-09-12
-modified: 2026-09-27
+modified: 2026-10-05
 tags:
   - sailors-of-the-stars/Book/Endgame
   - sailors-of-the-stars/Canon/Locked
@@ -147,6 +147,41 @@ This arrogance is how the chair reaches the heroes. He treats colonial Morse and
 
 Do not have him “secretly rooting” for Marcus. He is keeping a garden of other people’s failure and a worthy mind in the same house. The hunters are the crop he did not mean to grow.
 
+## Willing sacrifice (locked — 2026-10-03; CO-47)
+
+*Locked — 2026-10-03 (Lincoln; CO-47).*
+
+### The innovation
+
+- **II'red'uss found that you could get more power from willing sacrifices**, **which is why he learned to target the soul with torture: as a way to make someone willingly sacrifice themselves on the altar.**
+- **In order to make someone choose to sacrifice themselves, II'red'uss usually needs someone they care for more than themselves to threaten.** **That means letting them come to love their children, or their wife.**
+- **His tortures are more personal anyway, not simply matters of scale of mere brutal torture and death.**
+- **[[Narcissah|Nar'ciss'ah]] surpasses him in this craft** ([[Narcissah#Surpassing him — sacrifice out of love (locked — 2026-10-03; CO-47)|Nar'ciss'ah § Surpassing him]]).
+- **This lets them meet their power quota with far fewer sacrifices.** **Even though comparatively few of their slaves are sacrificed, the slaves he and Nar'ciss'ah do take as victims experience the greatest tortures ever devised.**
+
+### The mild hand
+
+- **[[Restituta]]'s teachings in medicine, agriculture and animal husbandry only make II'red'uss and Nar'ciss'ah more powerful**: **they embrace these teachings and enthusiastically implement them**, **which gives them massive human slave population growth, and a far larger pool of sacrifices to pull from.**
+- **The slaves also know of the educated woman slave who tries to ease the pain of the sculptures and speaks of heroes from beyond the sky**, **and this builds the foundation of the resistance that eventually overthrows the lizardman empire.**
+- **II'red'uss lets it grow, and treats his slaves comparatively well, because he is endlessly amused at the fires it starts in his rivals' houses.** **He sells them slaves, and the slaves who have experienced his comparatively mild hand go to the brutal, endless suffering of his rivals; they cannot bear it, and revolt.**
+- **He is also secure in not being overthrown, because the slaves would then be subject to the ownership of the other lizardman lords, who are nowhere near as kind.**
+
+### The centre of the rose (locked — 2026-10-03; CO-47)
+
+- **Living lizardmen limit their pleasures for fear of [[Xolvashtor|Xol'vash'tor]]'s capriciousness**: **they only smell flowers from the edge of the flower, not the centre, so as not to invite his capriciousness by indulging in pleasures too much** ([[Lizardmen#The edge of the flower (locked — 2026-10-03; CO-47)|Lizardmen § The edge of the flower]]). **Becoming undead is meant, in part, to free you from this.**
+- **So II'red'uss's invention of a way to make undead feel pain and pleasure again is recontextualized:** **he is lauded for letting tortures persist beyond death**, **and quietly feared for how he smells the centre of roses and eats sweet and delicious treats without a care, without ever being struck with capricious bad luck by the gods.**
+
+### The high and the pain (locked — 2026-10-03; CO-47)
+
+- **He also uses it in his tortures: offering heroin-like pleasures in exchange for greater pains once the pleasure ends.**
+- **The victim then begs to escape into the high again to escape the elevated pain, which II'red'uss gladly agrees to, and cranks up the pain again: a cycle of torture that they are causing to themselves.**
+- **Worse, he offers the high in exchange for torturing a loved one**, **and they sometimes accept just to forget how much pain they have inflicted on their wife or child, only to cause more of it in their escape.**
+- **This provides greater pain to the soul than any mere physical torture ever could.**
+
+### Derived (CO-47; for review)
+
+- This is § The estate resistance at population scale: the same "garden of weeds on others' estates", now sown through the slave trade as well as the chair-trap prunes.
+- The mild hand and the soul-craft are one design: a slave who has known a family, and comfort, is a slave with something to love more than himself, which is exactly what a willing sacrifice needs.
 ## Disaster projection as trap craft (locked — 2026-09-15)
 
 Master of long-distance disaster projection via pyramid-ritual storms/earthquakes.
@@ -164,7 +199,7 @@ Marcus does **not** know that II'red'uss knows the extent of the network Marcus 
 ## Necromantic “Art”
 His greatest achievement, in his own ranking, is the ability to **imbue undead constructs with the feeling of pain**.
 
-Everyone else lauded him for the secondary effect: letting lich bodies feel, taste, and smell again. He was only interested in that research as a means to perfect **eternal artistic agonies** — souls of victims trapped and fully conscious inside twisted mockeries of their original bodies, locked in ironic punishments and creative tortures that never end.
+~~Everyone else lauded him for the secondary effect: letting lich bodies feel, taste, and smell again.~~ *Recontextualized — 2026-10-03 (CO-47): he is lauded for letting tortures persist beyond death, and quietly feared for how he smells the centre of roses and eats sweet treats without a care, never struck by Xol'vash'tor's capricious bad luck (§ Willing sacrifice — The centre of the rose).* He was only interested in that research as a means to perfect **eternal artistic agonies** — souls of victims trapped and fully conscious inside twisted mockeries of their original bodies, locked in ironic punishments and creative tortures that never end.
 
 Pain is not a side effect of his art. Pain is the medium of his artistic expression.  He has long since graduated from making canvasses of pure physical pain, and has perfected the art of saw-like traps where he forces the subject to choose between physical pain or emotional pain/tests of conscience and morality.  For example, he once made a trap where a pregnant and expecting mother whose only remaining limb was one leg, had to balance herself and not fall for several days while she waited to give birth, as she had a noose around her neck. If she fell or stopped standing, she would be strangled before her baby was born, and both mother and child would die.  Her husband was in  second noose that was connected to hers with a system of pulleys that forced the husband to make his noose tighter and higher to loosen and lower his wife's, and vice versa.
 

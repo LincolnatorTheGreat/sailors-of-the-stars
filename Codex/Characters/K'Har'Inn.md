@@ -6,7 +6,7 @@ aliases:
   - K'Har'Inn
   - the head lich-general
 created: 2026-09-13
-modified: 2026-09-22
+modified: 2026-10-05
 tags:
   - sailors-of-the-stars/Book/Endgame
   - sailors-of-the-stars/Canon/Locked
@@ -54,6 +54,13 @@ The honor-culture innovation that makes it genuinely his idea, not just a bigger
 
 **The serial ambition this implies.** A submitted world is claimed, and he must patiently rebuild that world's industry to the point it can build him a next chariot before he can move on to dare another (see [[Lizardmen#The RKKV System — full mechanics (locked — 2026-09-13)|Lizardmen § The RKKV System]] — full mechanics, § tribute renewal and the escape valve) — a plan that unfolds across what could be centuries or millennia per world, from an immortal lich's perspective. He could, in principle, spend an unbounded span of his impossibly long unlife working through world after world this way. He could also die permanently the very first time he asks and is refused. He accepts this because, to him, the ask itself — not survival — is the honor.
 
+### The palace-chariot — the RKKV's cultural root (locked — 2026-10-03; CO-47)
+
+*Locked — 2026-10-03 (Lincoln; CO-47).*
+- **The lizardmen's very large, vaguely Hindu juggernaut-like stepped-pyramid temples on wheels, which they ride to remote villages, are the palace-chariots** (the undead army marches with them; villagers are sacrificed on them — [[Endgame Locks]]).
+- **They are an actual primitive cultural model of the manned RKKV**, **the foundational idea that K'Har'Inn draws from**: a god's house rolling inexorably toward a village, as his RKKV rolls toward a world.
+- *Author's note (Lincoln, 2026-10-03):* the idea came from the history of the Hindu juggernauts (Jagannath temple cars) running people over in India, as a foundational legend for the manned RKKV.
+- *(Derived — CO-47; for review.)* The reader sees the palace-chariots first from orbit and Brünnhild's overflights ([[Lizardmen]] § What the reader knows before The Living Carpet), long before learning what they are the seed of.
 ## The Silent Riders (locked — 2026-09-13)
 
 The manned-RKKV ritual is not an invention — it is the interstellar scale of a practice the empire's warriors already run against tributary tribes, and K'Har'Inn's insight is recognizing the match, not designing something new.

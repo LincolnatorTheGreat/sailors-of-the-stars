@@ -3,7 +3,7 @@ type: codex
 codexCategory: factions
 title: Lizardmen
 created: 2026-09-12
-modified: 2026-09-27
+modified: 2026-10-05
 tags:
   - sailors-of-the-stars/Book/IV
   - sailors-of-the-stars/Book/V
@@ -45,6 +45,10 @@ The tribe on II'red'uss's coastal territory, trying to reduce its own captive qu
 - They are **usually puzzled to be part of a menagerie where they are not sacrificed and live comfortably, if confined**.
 - **Male lizardmen slaves in menageries are mightily puzzled why human noble ladies seem enamoured with their twin male genitalia.**
 
+### What the reader knows before The Living Carpet (locked — 2026-10-03; CO-47)
+
+*Locked — 2026-10-03 (Lincoln; CO-47).* Before [[The Living Carpet - Notes|The Living Carpet]], one of the reader's first views into lizardman culture, **there is not really any knowledge other than that there is another continent full of lizardmen**, **as seen by orbital ISR and high-altitude ISR overflights by [[Brunnhild|Brünnhild]]**, **and that they have pyramids and agriculture**, **and very large, vaguely Hindu juggernaut-like stepped-pyramid temples on wheels that they ride to remote villages.** **These temples on wheels are the palace-chariots** (locked — 2026-10-03; [[Endgame Locks]]), **the primitive cultural model of the manned RKKV that [[K'Har'Inn]] draws from** ([[K'Har'Inn#The palace-chariot — the RKKV's cultural root (locked — 2026-10-03; CO-47)|K'Har'Inn § The palace-chariot]]). The reader then learns of the lizardmen through [[Restituta]]'s eyes in [[IIreduss|II'red'uss]]'s household ([[Restituta#In II'red'uss's household (locked — 2026-10-03; CO-47)|Restituta § In II'red'uss's household]]).
+- *(Derived — CO-47; for review.)* This is the colonists' (and reader's) knowledge; the human continent still knows the lizardmen only as reclusive island traders (§ What the human continent knows). ~~The temples on wheels may be the same family as the undead army's "palace-chariots" ([[Endgame Locks]]).~~ *Locked — 2026-10-03: they are the palace-chariots.*
 ## Strategic Intent
 The red-team centuries (see below) were already complete, and the empire's warriors already capable of beating legion tactics through individual excellence, long before the pioneers arrived. What "**planning to invade for decades**" actually describes is the final logistics phase — fire-gilded weapons stockpiled, the ocean-floor route finalized — not the military buildup itself, which took centuries. The pioneers' arrival forced that final phase to accelerate. The ocean-floor necromantic army is the instrument of the invasion: tireless, drowning-immune zombies walking the seafloor under the command of **lich-generals** whose phylacteries remain safe in the homeland, under the supreme command of [[K'Har'Inn]]. The generals return from every defeat and learn.
 
@@ -171,6 +175,11 @@ This reframes the divert-into-a-hit outcome from a mechanical quirk into an acce
 
 He trips you while you are still **earning** honor. Once honor is honestly earned, it is **not someone else's to take without his permission**. Claiming honor without earning it — or stealing earned honor without his leave — makes him strip **all your luck** as payment. Full lock: [[Xolvashtor|Xol'vash'tor]] § Unearned honor and luck-theft.
 
+### The edge of the flower (locked — 2026-10-03; CO-47)
+
+*Locked — 2026-10-03 (Lincoln; CO-47).* **Living lizardmen limit their pleasures for fear of Xol'vash'tor's capriciousness: they only smell flowers from the edge of the flower, not the centre, so as not to invite his capriciousness by indulging in pleasures too much.** **This is part of what becoming undead is meant to free you from, in lizardman culture, with their gods.** [[IIreduss|II'red'uss]]'s restoration of feeling to the undead puts him back in reach of pleasure, and he smells the centre of the rose anyway, untouched ([[IIreduss#Willing sacrifice (locked — 2026-10-03; CO-47)|II'red'uss § Willing sacrifice]]).
+- *Author's note (Lincoln, 2026-10-03):* modelled on a real Mexica custom of smelling flowers only from the edge, the centre being reserved for the god of capricious fortune. Per this page's own correction, the real deity's name is not used.
+- *(Derived — CO-47; for review.)* It fits § Domains and zero-sum luck: pleasure is luck spent, and Xol'vash'tor collects. A lich who has stopped eating and drinking has also stopped spending.
 ### The arrow-catch gust (locked — 2026-09-15; audience kills locked — 2026-09-15)
 
 In the tongue-catch / arrow-wager ritual (below), he can send a **gust of wind at any time** to throw the arrow — killing the **wagerer**, the **disapproving priest**, or (for unearned-honor crimes) a member of the **audience**. Ordinary gusts are tribute from the game; audience kills are luck-theft payment collected in public.
@@ -259,6 +268,14 @@ Grand sacrificial rituals, performed on carefully built **stepped pyramids** wit
 
 After colonial bombing campaigns begin, the lizardmen frantically build **underground pyramids**. These are smaller, less powerful, and only come online later.
 
+### Stumbling in procession (locked — 2026-10-03; CO-47)
+
+*Locked — 2026-10-03 (Lincoln; CO-47).* **Lizardman culture has an equivalent of the Aztec practice in which stumbling in a parade march was an immediate, torturous death sentence for the participant.** [[Narcissah|Nar'ciss'ah]], who can work disaster rituals only poorly and rarely but without a pyramid, uses her barely destructive rains and earthquakes for exactly this: raining on parades, and making dancing processions stumble ([[Narcissah#Where her power goes (locked — 2026-10-03; CO-47)|Nar'ciss'ah § Where her power goes]]).
+
+### Reinforced against disaster, and so against bombs (locked — 2026-10-03; CO-47)
+
+*Locked — 2026-10-03 (Lincoln; CO-47).* **Important lizardman buildings are heavily structurally reinforced, to resist the earthquakes and storms sent by rivals**, **which also makes them resistant to bomb damage.**
+- *(Derived — CO-47; for review.)* A centuries-old arms race in projected disasters has already hardened the targets the strategic bombing campaign must hit, which helps explain why surface pyramids are not the whole job and the underground, relay-guided phase matters (§ Strategic bombing).
 ### Strategic bombing — prerequisites, pyramids, phasing (locked — 2026-09-24; CO-28)
 
 **The strategic bombing campaign's prerequisites:**
@@ -335,6 +352,13 @@ This has produced a **deep network of subterranean bunkers** into which producti
 - Holy magic, quarantine doctrine, colonial medicine and logistics, and hunting the remaining bat-liches become the decisive tools
 - Bloodborne infection from bites is almost impossible to treat unless treated and sterilized immediately at the wound, waterborne infection is more treatable and curable with holy magic and modern medicine.
 
+## The seafloor raiding parties and the dolphin sweep (locked — 2026-10-02; CO-47)
+
+*Locked — 2026-10-02 (Lincoln; CO-47).*
+- **The seafloor raiding parties:** **in the pre-bat era, and even into the bat era, the lizardmen are still sending smaller parties across the seafloor to wreak havoc after sneaking onto the continent.** **After the initial nuclear release, the parties are smaller and covert, but they keep coming in**, **silently killing a village in their sleep, and raising them as dead to attack elsewhere.**
+- **The dolphin sweep:** **[[Publius Gloriosus Pulcher]]'s dolphins are an effective way to find and destroy the underwater walkers before they reach shore.** **It starts with Publius and his wife patrolling on their own initiative, finding several underwater infiltration groups and warning the shores; then he is set to training more handlers and dolphins, and galleys are fitted with depth charges.** **The patrols run from [[Book V]] to [[Book VII]], few at first while the training pipeline grows** (locked — 2026-10-02). **A galley with a druid dolphin handler and a few simple depth charges can cover a useful stretch of coastline against the underwater raiding parties.** **Publius can only teach druids to handle dolphins as he does**, once his parentage is revealed and his druidism becomes apparent.
+- **Whose galleys:** **the other successor states'.** **None of them want the lizardmen to invade, as they don't want to be undead slaves.** **Their one naval advantage over [[Aurelia]] is sheer numbers of seaworthy hulls and trained crews**, **covering far more ocean than Aurelia's limited number of sonar-equipped destroyers** (Aurelia only started installing sonar on its ships to hunt [[Thalestris]]'s submarine late in [[Book IV]]). **The dolphins and depth-charge galleys are a vastly more scalable and readily available solution for a crash program to patrol the entire coastline.**
+- **[[Publius Gloriosus Pulcher]], who has the devil's own luck, persists all the way into the endgame, where he becomes an ally against the lizardmen**: **helping train dolphins to search for invasion parties walking along the seafloor**, **and using the dolphins' trained searching to then drop depth charges on the parties walking on the seafloor.**
 ## Magic Summary
 - Blood-ritual power is real and meaningful in this world
 - Necromancy: zombies (bullet-resilient, tireless, drowning-immune), lichdom with phylacteries, later bat-form without phylactery

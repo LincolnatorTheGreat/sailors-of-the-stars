@@ -13,7 +13,7 @@ personality: Steve Irwin in personality and ambition. Boisterous gentleman adven
 quirks: Has no idea what to do with female attention (running gag shared with Marcus). The only non-agent who understands [[Bommie]]'s roars.
 strengths: Astartes-level biomods (safe bear-wrestling strength); beats Sasha barehanded; better than her at throwing knives and axes; extremely good with a blowgun; veterinarian and animal husbandry; ornithologist; quantum physicist; experienced foiling seaman.
 created: 2026-09-16
-modified: 2026-09-29
+modified: 2026-10-05
 tags:
   - sailors-of-the-stars/Book/Endgame
   - sailors-of-the-stars/Book/II
@@ -265,6 +265,9 @@ See [[Thalestris]]. She becomes a **recurring villain** for him. **Motor for his
 - **One line (2026-09-19):** the pirate queen's [[Glyke]] is the coil answer to his Astartes strength + Australium pan — once coiled, the pan cannot drop her before the coil finishes.
 - **The kidnapping and the final capture (locked — 2026-09-24; CO-28):** **end of [[Book IV]]:** [[Glyke]] **teleport-kidnaps** Saxton into Thalestris's submarine — the book's loose thread; his tracker can't broadcast through the ocean surface, so no rescue is possible. **[[Book V]] opens** with the organ room (the **first time** he is brought bound there), the lunch, the romantic seafloor cruise, and the sighting of the undead army. Earlier Book IV cat-and-mouse = boarding captures ending in rescues (Glyke's "except the submarine"). **Book IV ends on Glyke's kidnapping of Saxton. The army is seen only through Restituta in II'red'uss's household; the sighting from the seafloor cruise opens Book V.** See [[Thalestris#The final capture of Saxton — where she lets him go (locked — 2026-09-19)|Thalestris § The final capture]].
 
+## The nepo-baby admiral — accidental accomplice (locked — 2026-10-02; CO-47)
+
+*Locked — 2026-10-02 (Lincoln; CO-47).* **[[Publius Gloriosus Pulcher]] recurs as a comic foil to [[Thalestris]]**, **and he is the one who inadvertently allows for Saxton's escapes.** Thalestris is already hunting Saxton in early [[Book III]], when she catches Publius ([[Publius Gloriosus Pulcher#Thalestris again — the daytime teleport|Publius Gloriosus Pulcher § Thalestris again]]).
 ## The serial liberator (locked — 2026-09-18)
 
 Names a pattern already built three times this session without being stated as a throughline: he frees escaped slaves via the zeppelin extraction network (§ [[Colonial Side]] — opportunistic, not coordinating), frees muzzled wyverns from the wyvern orders (§ [[Saxton Hale#Wyvern pack instincts and taming|Wyvern pack instincts and taming]] above), and now frees Amazon breeding-captives (above) — a consistent **serial-liberator** trait across species and captor type. Worth keeping deliberate now that it's visible, rather than treating each instance as an unrelated act of kindness.

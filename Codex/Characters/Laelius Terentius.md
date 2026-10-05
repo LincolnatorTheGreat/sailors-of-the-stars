@@ -6,7 +6,7 @@ aliases:
   - Constantine's childhood friend
 group: Local
 created: 2026-09-24
-modified: 2026-09-26
+modified: 2026-10-05
 tags:
   - sailors-of-the-stars/Book/I
   - sailors-of-the-stars/Book/II
@@ -71,6 +71,17 @@ tags:
   - **Naval Charger:** the multirole fighter-bomber; a **naval Charger** serves among the carrier's manned aircraft in **Book IV**.
 - The hull/class name stays **OPEN**.
 
+## His childhood hero, the nepo-baby admiral (locked — 2026-10-01)
+
+*Locked — 2026-10-01 (Lincoln; CO-47).*
+- **Laelius idolized [[Publius Gloriosus Pulcher|the nepo-baby admiral]] previously**, **having read many of his autobiographies**.
+- **He is giddy with excitement at actually meeting him in battle for the first time**,
+- **only to be disappointed by his incompetent fleet command**,
+- **and to realize that he is actually the better sailor and admiral than his childhood hero.**
+- **The better sailor all around:** at **normal seamanship** Laelius is **still better**, **though by much less of a margin**.
+- **After capturing him, Laelius talks with him**, and **the admiral is delighted by meeting a fan.**
+- **The raid on Aurelia (locked — 2026-10-02; CO-47):** in early [[Book III]], **Laelius is a captain of a ship and the acting commander of the coastal patrols.** **The operations-room scene, watching Publius's lost fleet circle for months before his raid, is from Laelius's perspective** ([[Publius Gloriosus Pulcher#On the page — Laelius's ops room, then Publius (locked — 2026-10-02)|Publius Gloriosus Pulcher § On the page]]).
+- **The counterexample:** the admiral is a bigoted misogynist who sees women only as sex objects. **Laelius has been around [[Helen Reed|Helen]], [[Sasha Veld|Sasha]], [[Restituta]], [[Inari Haruka|Haruka]], [[Tetsuyama Kurenai|Kurenai]], and other highly capable and intelligent women**, so **he has seen the glaring counterexample to his idol's own claims about women.**
 ## Related
 
 - [[Constantine Aurelian]] · [[Varro Terentius]] · [[House Terentius]] · [[Lucius Aurelian]] § First ally · [[Saxton Hale]] · [[Richter]] · [[Suzu — Tamamo's successor daughter]] · [[Inari Tamamo]] · [[Book I Outline]] ch. 32 / 36

@@ -3,7 +3,7 @@ type: research
 title: Magic Systems
 researchType: worldbuilding
 created: 2026-09-12
-modified: 2026-09-27
+modified: 2026-10-05
 tags:
   - sailors-of-the-stars/Arc/Willow
   - sailors-of-the-stars/Book/I
@@ -95,6 +95,20 @@ Ordinary witch magic (glamours, curses, illusions) requires **orgasm-or-arousal 
 - **Gate vs coupling (clarified — 2026-09-19):** the gate is **sexual arousal and orgasm**. Sadism→offense and masochism→defense remain the **usual** couplings, not the only legal fuel (see the 8.1 gate note below). **Does not require sadism.**
 - **Sadism/sadistic fantasy fuels OFFENSIVE casting; masochism fuels DEFENSIVE charms** — making the predatory cruelty already built into every witch character mechanically load-bearing, not just characterization. *(Keep as the usual coupling, not a mandate — see the 8.1 clarification.)*
 - **Power and payload storage (locked — 2026-09-18; cursed-item restoration 2026-09-27):** witches ritually store **power and finished payloads** in **charms and jewelry** — power, curses, effects, and glamours — to be released later. Functionally analogous to, but deliberately distinct from, onmyouji **ofuda** (one-use/versatile vs. rechargeable/less versatile). A witch noblewoman's ostentatious jewelry is simultaneously vanity and her literal ammunition.
+- **The awe glamour — the "MILF aura" (locked — 2026-10-03; CO-47):**
+  - **One of the glamours that can be cast with vanity-fuelled witchcraft is an aura of attractiveness**, like the veela of *Harry Potter*, **where a noble witch can bring men (and many women) to their knees, dumbstruck with awe** by the "MILF aura".
+  - **It is only used in non-public places, or when shit has hit the fan and they desperately need to temporarily disable groups of people in an area around them.**
+  - **It is a powerful spell that requires anchoring in large and expensive gems to work, and it consumes power quickly**, **but it is among the most powerful non-curse spells that a [[Tullia]]-school witch can cast.**
+  - **What fuels it (locked — 2026-10-03):** **vanity and narcissism are what usually fuel the arousal for glamours**, **just as curses are usually fuelled with arousal from sadism.** **The awe glamour is just the ultimate expression of this: a glamour that makes the witch into a goddess of beauty, burning with divine aura, for a few minutes.**
+  - **Who resists (locked — 2026-10-03):**
+    - **Holy-light users can resist the aura more easily**, **though much of this is because of their conviction that idolatry is a sin, and that Jesus Christ is the one and only true God**, **so this pretender goddess in front of them must be a demon.**
+    - **[[Constantine Aurelian|Constantine]] is somewhat resistant, due to his moral clarity**, **but his weakness to it is the overwhelming feeling of not being worthy even to be in her presence.** **As he overcomes his wound, he becomes more and more resistant to the aura.**
+    - **The colonists are more resistant to it, to varying degrees**: **they have been immersed in a world of readily available, advanced AI-generated VR pornography since childhood**, **and have seen endless examples of impeccably beautiful, perfectly optimized, realistic sex dolls.** **The aura is beyond what they have seen, but not by as much as it would be for residents of a premodern world.**
+    - **[[Kyouka]] has an Oedipus complex and has not seen her mother in centuries**, **and has built an imagined, idealized vision of her that no aura can match.** **Also, no matter how beautiful the witch's aura is, they don't have her mother's fluffy ears and tails** ([[Inari Tamamo|Tamamo]]).
+  - **The intellectual variant (locked — 2026-10-03):** **a witch can project her intellectual self-aggrandizement, and the vanity of her own brilliance, in the same way that other witches project their sexual vanity.** **A subtler version makes her appear the smartest person in the room, so that no one calls out her logical fallacies.** [[Hortensia]] uses it, and outs herself against [[Constantine Aurelian|Constantine]] ([[Hortensia#The debate — her aura against his proof (locked — 2026-10-03; CO-47)|Hortensia § The debate]]).
+  - **Beware Kyouka (locked — 2026-10-03):** **witches generally beware activating their aura in Kyouka's presence: she is a hedonist with little self-control, more animal instinct than human.** **They risk getting tackled into the nearest wall and brutally slam-fucked into a broken pelvis if they turn their aura on in her presence.**
+  - *(Derived — CO-47; for review.)* Constantine's weak point here is the same one [[Faustina Aurelian|Faustina]]'s worthlessness attack used (CO-48): his worth as a question someone else could answer. The aura is that attack cast as a spell.
+  - *(Derived — CO-47; for review.)* It is the storage rule above made literal: "a witch noblewoman's ostentatious jewelry is simultaneously vanity and her literal ammunition". The bigger the gems on a noblewoman, the bigger the aura she can throw.
 - **Glass cannons:** witches' pride/intolerance of harm means the vast majority are glass cannons — narcissism and masochism are near-mutually-exclusive, so the same trait empowering their offense locks them out of defense. [[Kyouka]] is a full switch sadomasochist, which is why she alone can use the full panoply.
 - **Rare masochist subtype:** masochists who take PRIDE specifically in enduring abuse (redirecting narcissism toward endurance rather than untouchability) — closest to becoming Kyouka, but scoped without her oni ki (can heal/endure, not immensely strong). Derided by other witches as feral/worthless. They throw themselves into bandit camps — explicitly "an evil version of [[Willow]]." Many are nymph converts. Kyouka seeks them out because they're eager for rougher treatment than she can usually give ordinary partners without killing them.
 

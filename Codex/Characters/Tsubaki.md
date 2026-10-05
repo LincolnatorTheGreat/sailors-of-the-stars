@@ -7,7 +7,7 @@ gallery:
 type: character
 title: Tsubaki
 created: 2026-09-19
-modified: 2026-09-27
+modified: 2026-10-05
 tags:
   - sailors-of-the-stars/Book/II
   - sailors-of-the-stars/Canon/Locked
@@ -35,6 +35,9 @@ tags:
 Visual reference:
 ![[Tsubaki_catgirl_pirate_ninja.jpg]]
 
+## First on-screen demo of the shadow teleport ritual (locked — 2026-10-01; CO-47)
+
+*Locked — 2026-10-01 (Lincoln; CO-47).* **The first on-screen demo of Tsubaki's shadow teleport ritual** is [[Thalestris]]'s capture of [[Publius Gloriosus Pulcher]] in early [[Book III]], while she is hunting [[Saxton Hale|Saxton]]. Thalestris **mocks him as the only victim of the tactic ever to fall for it *in daytime*.** He later **uses the ritual himself** to free his captured ships and **teleport the pirate guards back with return charms**.
 ## Related
 
 - [[Thalestris]] · [[Amazons]] · [[Magic Systems]] §8

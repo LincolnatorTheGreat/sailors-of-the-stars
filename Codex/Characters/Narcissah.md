@@ -23,7 +23,7 @@ secrets: "Does not know Uncle Marcus is her father (and he does not know until t
 startingPoint: "Authentic monster for centuries — gleefully filled the mold; molded in, not a secret good girl. Inverted basilisk: wants you to fail; sculpture betrayal is a known test; open mockery then praise for passing; some pass and she breaks them again; greatest glaring lie — honest truth actively refused."
 expectedChange: "Third pole of the Basilisk-dive: looks back when the love-lie collapses. Square: appreciates artistry while screaming; one last scheme — extract Constantine's world-saving forgiveness, then laugh in his face. When he forgives, sees herself in his eyes; actual repentance (not an act). Holy Light ladder (A9); ash / Apotheosis filming."
 created: 2026-09-12
-modified: 2026-09-27
+modified: 2026-10-05
 tags:
   - sailors-of-the-stars/Book/Endgame
   - sailors-of-the-stars/Canon/Locked
@@ -62,7 +62,9 @@ She does not know that the rocking-chair “Uncle Marcus” is her biological fa
 ## First appearances (locked — 2026-09-24; CO-28)
 
 - **Narcissah first appears to the reader at the end of [[Book II]] as the undead crow.** She is a **mysterious observer in [[Book III]]**.
-- **Early in [[Book IV]]** she takes [[Richter]] (the head) from the wreck and brings it back to [[IIreduss|II'red'uss]] **on the same ship as the slave traders [[Thalestris]] sold [[Restituta]] to**. Scene: [[04-02 Undead Richter]].
+- **Early in [[Book IV]]** she takes [[Richter]] ~~(the head)~~ **(his burnt-out core)** from the wreck and brings it back to [[IIreduss|II'red'uss]] **on the same ship as the slave traders [[Thalestris]] sold [[Restituta]] to**. Scene: [[04-02 Undead Richter]]. *(superseded — CO-47, 2026-10-01: she recovers the burnt-out core; the head is crafted later, on the lizardman continent.)*
+  - **The voyage home (locked — 2026-10-01; CO-47):** **she travels on the Polynesian sailboats** with [[Restituta]], **whom a lizardman has just purchased from [[Thalestris]]** (Restituta was captured late in [[Book III]]). **Nar'ciss'ah has recovered Richter's burnt-out core**, and **is bringing more books and intelligence back home.**
+  - **The pickup on the shore (locked — 2026-10-01; CO-47):** the lizardman crew **lay their bodies flat on the beach** so she need not dirty her feet with sand; she **walks fast deliberately** to make them scramble, then **thanks them warmly**, the **gracious lady** to their living carpet. Restituta witnesses it. Full beats: [[The Living Carpet - Notes]].
 - In the Book IV side story, [[Restituta]] (a household servant in II'red'uss's home) introduces the lizardmen to the reader, along with Narcissah, II'red'uss and [[Marcus Aurelian|Marcus the chair]] as characters. See [[Book IV]].
 
 ## Appearance (locked — 2026-09-10)
@@ -143,6 +145,33 @@ Sequence:
 
 Worse pain is betrayal, not the body — and here the betrayal is **advertised**, then **performed**, then **re-framed as virtue** for the living gallery. The living gallery is the engine.
 
+### Surpassing him — sacrifice out of love (locked — 2026-10-03; CO-47)
+
+*Locked — 2026-10-03 (Lincoln; CO-47).*
+- **Willing sacrifices give more power** ([[IIreduss#Willing sacrifice (locked — 2026-10-03; CO-47)|II'red'uss § Willing sacrifice]]). **Nar'ciss'ah surpasses II'red'uss in this craft: she gets even more power from her sacrifices by making them sacrifice themselves to her out of absolute love and devotion.**
+- **In her case, they come to love *her*, and cut out their own heart on the altar and hand it to her as they are made into a sculpture, out of devotion and love.**
+- **This lets them meet their power quota with far fewer sacrifices**, **though the victims they do take experience the greatest tortures ever devised.**
+- **A second version (locked — 2026-10-03):** **the cutting out of the heart is a second version, which she uses for filling her power quota.** It sits alongside the signature sculpture sequence above, with its willing full-blood gift at the neck, which stands as locked.
+
+### Where her power goes (locked — 2026-10-03; CO-47)
+
+*Locked — 2026-10-03 (Lincoln; CO-47).*
+- **Normally she would use all of her sacrifices this way, but her general inability to use disaster rituals means she has no use for the extra power.**
+- **Her disaster rituals (locked — 2026-10-03):** **she can use them, but poorly and rarely.** **She also has a strange way of using them when she does: she doesn't need a pyramid.** **But the power of her earthquakes and rains is barely destructive at all.** **She found an intensely personal use for them: raining on parades, and making dancing processions stumble.**
+- **Why that is cruel (locked — 2026-10-03):** **lizardman culture has an equivalent of the Aztec practice in which stumbling in a parade march was an immediate, torturous death sentence for the participant** ([[Lizardmen#Stumbling in procession (locked — 2026-10-03; CO-47)|Lizardmen § Stumbling in procession]]).
+- *(Derived — CO-47; for review.)* It fits the Family triad lock: father's projection is not personal enough for her, so she makes it personal. One stumble, one victim.
+- **So she pours the power into herself, personally, to make her young and beautiful and flush with life.**
+- **This also provides a pool of power for casting death magic and shadow illusions that other necromancers normally cannot cast personally without ritual**, **though few other necromancers even learn shadow magic.**
+- **She cannot use witchcraft, as she cannot have children.**
+
+### The ninja — her undead catgirl maidservant (locked — 2026-10-03; CO-47)
+
+*Locked — 2026-10-03 (Lincoln; CO-47).*
+- **Nar'ciss'ah learned shadow magic by capturing a ninja a century or so ago, making them into a thrall, and forcing them to teach her the art.**
+- **She eventually seduces the undead catgirl into being one of her devotees, and keeps her around as her undead catgirl maidservant.** **She also uses her as a ninja.**
+- **The maidservant has been taught seduction personally by Nar'ciss'ah, and how to suck lifeblood from victims to preserve her flushness of life, like Nar'ciss'ah.**
+- Her name is OPEN ([[Appendix A]]); do not invent.
+- *(Derived — CO-47; for review.)* Cat-person ninja orders with shadow-based arts exist on the human continent ([[Local World]]), so the ninja was most likely taken there, perhaps on one of Nar'ciss'ah's incognito visits.
 ### The greatest glaring lie (locked — 2026-09-16)
 
 This is the greatest possible **glaringly, torturously obvious lie** that is still believed by the world. The mockery is public. The praise-to-the-living for "passing" under that mockery is public. The honesty that would collapse it is available — and the ones she tells the **honest truth** do **actively refuse to believe her**. Belief outruns evidence on purpose; that is the craft.

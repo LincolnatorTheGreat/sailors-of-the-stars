@@ -5,7 +5,7 @@ researchType: technology
 aliases:
   - Colonial air arm
 created: 2026-09-26
-modified: 2026-09-30
+modified: 2026-10-05
 tags:
   - sailors-of-the-stars/Book/II
   - sailors-of-the-stars/Book/III
@@ -240,6 +240,7 @@ See [[Lizardmen#Strategic bombing — prerequisites, pyramids, phasing (locked �
 - It has **troop transport capacity**, as the Hind does.
 - It **enters service together with the Hummingbird**, in **early Book IV**.
 - It uses the Hummingbird's features: tip-jet hover, vanes on long booms, autogyro pusher cruise, guns from Book IV.
+- **Sonobuoys (locked — 2026-10-02; CO-47):** late in [[Book IV]], **Banshees deploy sonobuoys** in the crash ASW program against [[Thalestris]]'s submarine ([[Thalestris#How the submarine was found (locked — 2026-10-02; CO-47)|Thalestris § How the submarine was found]]).
 
 ---
 
