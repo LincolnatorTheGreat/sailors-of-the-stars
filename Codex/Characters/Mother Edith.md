@@ -9,7 +9,7 @@ aliases:
   - the goddess-nun
   - the goddess-teacher
 created: 2026-09-12
-modified: 2026-09-27
+modified: 2026-10-05
 tags:
   - sailors-of-the-stars/AI/Agent
   - sailors-of-the-stars/AI/Main_Colony_Ship
@@ -17,6 +17,13 @@ tags:
   - sailors-of-the-stars/Canon/Locked
   - sailors-of-the-stars/Location/Astrassil
   - sailors-of-the-stars/Theme/Worth
+gallery:
+  - path: StoryLine/Sailors of the Stars/Images/Mother Edith.jpg
+    caption: ""
+  - path: StoryLine/Sailors of the Stars/Images/Mother Edith Glare.jpg
+    caption: ""
+caseSensitive: false
+image: StoryLine/Sailors of the Stars/Images/Mother Edith.jpg
 ---
 
 # Mother Edith
