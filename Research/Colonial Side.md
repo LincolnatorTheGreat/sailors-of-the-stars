@@ -3,7 +3,7 @@ type: research
 title: Colonial Side
 researchType: worldbuilding
 created: 2026-09-12
-modified: 2026-09-30
+modified: 2026-10-05
 tags:
   - sailors-of-the-stars/Canon/Locked
   - sailors-of-the-stars/Location/Astrassil
@@ -89,6 +89,12 @@ Local AR agents (when bandwidth is limited or for personal use):
 - **Tether sourcing (locked — 2026-09-20):** tether cables come from **repurposed Medusa-drive structural cabling** (the same materials-loop pattern as the Death Star of David — see [[Medusa Drive]]).
 - **Sync constraint (locked — 2026-09-20):** precise synchronization is required to **intercept payloads**, limiting **launch windows and cadence**.
 - **A second skyhook operates at [[Aphrodite]]** (locked — 2026-09-17), reboosted by a different mechanism than Terra's — see [[Aphrodite]] § Skyhook / orbital logistics.
+- **Getting cargo off [[Selene]] (locked — 2026-09-30; CO-45):**
+  - **bulk goes to L1 on the rotor-loop mass driver**, straight to *Porta Cornea*, ~~beside~~ at the opposite end of an L1 halo orbit from [[Astrassil]] *(amended 2026-10-02)*, ([[Selene#Payloads, straight to L1, and Porta Cornea (locked — 2026-09-30)|Selene § Payloads]]);
+  - **small, g-insensitive bulk goes up on [[Jīnshū]]'s paired centrifugal catapults** ([[Jīnshū#First mass drivers — paired centrifugal catapults (locked — 2026-09-30)|Jīnshū § First mass drivers]]);
+  - **large, delicate cargo goes by spaceplane, or by the pellet-stream space fountain at the sub-Terra point once it is grown**; **while it is still building, its pellet loop gives gentle launches as a pellet gun** (locked — 2026-10-01);
+  - **gentle landings and takeoffs on Selene go by the same pellet gun** ~~once the rotor tower is fully online~~ *(amended 2026-10-02: possible before the tower is complete)* (locked — 2026-10-01; [[Selene#The pellet loop as a pellet gun (locked — 2026-10-01)|Selene § The pellet loop as a pellet gun]]).
+  - **There is no lunar space elevator.**
 - **No launch loop on Terra (locked — 2026-09-28):** if they could build a Lofstrom loop on Terra, they would — but it must sit near the equator, off a friendly shore, and [[Occidens]] and [[Oriens]] are the only viably equatorial shores. By the time they control enough of the continent to make it geopolitically possible, they are in a total war with an enemy that projects storms and earthquakes at intercontinental range. **The loop goes to [[Hestia]] instead.**
 
 

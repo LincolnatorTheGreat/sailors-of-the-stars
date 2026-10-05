@@ -3,7 +3,7 @@ type: research
 title: Name Roster
 researchType: worldbuilding
 created: 2026-09-12
-modified: 2026-09-29
+modified: 2026-10-05
 tags:
   - sailors-of-the-stars/Canon/Locked
   - sailors-of-the-stars/Canon/Open
@@ -125,6 +125,7 @@ Full text: [[Air Arm#Part 1 — Naming conventions (locked — 2026-09-26; CO-30
 | The inhabited world where the novel takes place | Terra | [[Aphrodite]] § Naming |
 | The colony's Venus-analog volatiles/propellant world | Aphrodite | [[Aphrodite]] |
 | Terra's moon | Selene (locked — 2026-09-25; CO-29) | [[Selene]] · [[Aphrodite]] § Naming · [[Jīnshū]] |
+| Payload-receiving station at Terra–Selene L1, built by *Astrassil* (the two at opposite ends of a halo orbit) | *Porta Cornea*, "the Gate of Horn" (locked — 2026-09-30; CO-45) | [[Selene#Payloads, straight to L1, and Porta Cornea (locked — 2026-09-30)\|Selene § Payloads and Porta Cornea]] |
 
 
 | Amazon pirate queen | Thalestris (locked — 2026-09-19) | [[Thalestris]] (stub: Amazon Pirate Queen) |

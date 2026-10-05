@@ -6,7 +6,7 @@ aliases:
   - Hestia
   - the Titan-analog moon
 created: 2026-09-28
-modified: 2026-09-29
+modified: 2026-10-05
 tags:
   - sailors-of-the-stars/Canon/Locked
 ---
@@ -79,6 +79,15 @@ tags:
 - **The airships and the first Hestia skyhooks become operational at similar times — the skyhooks first.** **They carry a complete one, ready to deploy, on that first mission after the Mimir decision.** (Same skyhook family as Terra's and [[Aphrodite]]'s — [[Colonial Side#Orbital logistics (locked — 2026-09-16)|Colonial Side § Orbital logistics]].)
 - **Later, a Lofstrom loop** for bulk industrial nitrogen and hydrocarbon export.
 
+### A balloon-lofted catapult (locked — 2026-10-02; CO-45)
+
+*Locked — 2026-10-02 (Lincoln).*
+- **A surface catapult can't throw through Hestia's air**, so **the catapult launches from a high-altitude hydrogen balloon instead.**
+- **It is spun up on the ground, spins freely in a vacuum on magnetic bearings as the balloon rises, and releases once at high altitude, skipping most of the atmosphere.**
+- *(derived — CO-45; for review)*
+  - A paired, counter-rotating set cancels the gyroscopic torque on the balloon, like [[Jīnshū]]'s paired catapults on [[Selene]] ([[Jīnshū#First mass drivers — paired centrifugal catapults (locked — 2026-09-30)|Jīnshū § First mass drivers]]), and the half-turn release keeps it balanced.
+  - The vacuum housing needs a release port that opens at the instant of launch.
+  - It suits Hestia's existing balloon-first logistics: the hydrogen balloons already exist there.
 ## The fuel it burns — U-233 (locked — 2026-09-28)
 
 *Locked — 2026-09-28.* All these heavy cargo flights run on [[Yume-tan]]'s **U-233**. To keep pace, **Dori has to run her breeder reactor at full blast basically all the time**, just to breed new fuel fast enough, and they build **accelerator-driven subcritical reactors at L1** for more. See [[Fission Fragment Reactors#The U-233 economy (locked — 2026-09-28)|Fission Fragment Reactors § The U-233 economy]].

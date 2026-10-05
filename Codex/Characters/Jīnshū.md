@@ -11,7 +11,7 @@ aliases:
   - Jinshu
   - Chang'e
 created: 2026-09-12
-modified: 2026-09-30
+modified: 2026-10-05
 tags:
   - sailors-of-the-stars/AI/Base
   - sailors-of-the-stars/AI/Industrial
@@ -89,6 +89,25 @@ Moved to plot → [[Book II#Satcom before ground radio (locked — 2026-09-17)|B
 - **Memory:** **DRAM with micro-valves**; **disk memory is alumina ReRAM**.
 - *(derived — not locked)* Real antecedents: Spindt field-emission microtips (1968) and vacuum-channel transistors are genuine; they tolerate heat and radiation far better than silicon — a nice fit for a Moon-made part. Alumina (Al₂O₃) resistive-switching memory (ReRAM) is also real. A 6502 is ~3,500 transistors, a Z80 ~8,500, an 8086 ~29,000.
 
+## First mass drivers — paired centrifugal catapults (locked — 2026-09-30)
+
+*Locked — 2026-09-30 (Lincoln; CO-45).*
+- **The starting point (locked — 2026-09-30):** Jīnshū's base is **a prefab, AI-controlled, ~1,000 t factory base with built-in power**. She has **GW-scale electrical power once she has enough radiators to use all of her reactor's output** (see § Her reactor — radiators first).
+- **Jīnshū's first mass drivers are a paired set of basalt-fibre centrifugal catapults** on [[Selene]].
+- **The spin-down of the one that just launched is used to power the spin-up of the one that is going to launch next.**
+- **Each catapult holds two payloads, one on either end of a double-ended tether, for balance.**
+- **Release (locked — 2026-10-02):** **the pair is released half a turn apart**, so both payloads go the same way.
+- **Destination (locked — 2026-10-02):** **the catapults shoot directly up to L1.** **That makes the taper more aggressive, but that is fine.**
+- **When (locked — 2026-10-02):** **the catapults come online late in [[Book I]].**
+- **It can be upgraded to more payloads, in pairs, on each catapult, for higher throughput.** **But one pair is already enough for a lot of shipping capacity to orbit**, of **many small, g-insensitive payloads**.
+- **Large, more delicate cargo goes by spaceplane, or by the pellet-stream space fountain once it is grown** ([[Selene#The pellet-stream space fountain (locked — 2026-09-30)|Selene § The space fountain]]). **There is no space elevator** (Lincoln, 2026-09-30). *(Amended — 2026-10-01 (Lincoln): while the fountain is still building, the pellet loop gives gentle launches as a pellet gun; once the rotor tower is fully online, it gives gentle landings — [[Selene#The pellet loop as a pellet gun (locked — 2026-10-01)|Selene § The pellet loop as a pellet gun]].)*
+- *(derived — CO-45; for review)*
+  - Selene-like surface orbital speed is about **1.7 km/s**, with no air; **L1 needs ~2.34 km/s** (now the locked destination). That is SpinLaunch's design regime without the atmosphere that limits it on Earth.
+  - Basalt fibre's characteristic velocity (√(strength ÷ density)) is about **1.2–1.3 km/s**, so the arms must be **tapered**: thick at the hub, thin at the tips. At a safety factor of about 2, the hub-to-tip taper is roughly **5 : 1**, which is buildable. **At 2.34 km/s (straight to L1) the taper grows to roughly 25–45 : 1** at the same safety factor. It's aggressive but buildable as a long, slender tapered arm, or with a lower safety factor on a spin-tested rotor.
+  - The load is about **3,000–6,000 g** at 1.7 km/s on a 50–100 m arm. That is why the payloads must be g-insensitive: ingots, bar stock, powders, and bulk volatiles in canisters. **At 2.34 km/s it is ~11,000 g on a 50 m arm, ~5,600 g at 100 m, ~2,800 g at 200 m**: longer arms buy gentler loads.
+  - **Half a turn apart:** between the two releases the hub carries the second payload's full one-sided load for half a revolution, a few milliseconds. The bearings are sized for that pulse.
+  - **Before *Porta Cornea*** (now locked): the late-Book-I payloads are caught by [[Astrassil]] herself, with limited pole-hook infrastructure, and become the material *Porta Cornea* is built from.
+  - The energy a launch actually spends is the payload's kinetic energy; the rotor's own spin is recycled into its partner.
 ## Notes
 Name locked as **Jīnshū**. The Chang’e pet-name is used only by the Mimir (and gleefully repeated by the rabbit sub-agents). She is the embodiment of ordered industrial civilization — which is exactly why her first appearance to Constantine is thematically important.
 
