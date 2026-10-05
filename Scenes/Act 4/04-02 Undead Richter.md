@@ -13,7 +13,7 @@ characters:
 location: ""
 notesFile: StoryLine/Sailors of the Stars/SceneNotes/Undead Richter - Notes.md
 created: 2026-09-12
-modified: 2026-09-30
+modified: 2026-10-05
 sourceNote: "[[Richter]]"
 wordcount: 106
 ---
@@ -23,7 +23,7 @@ wordcount: 106
 > the locks intact or update the codex entry to match.
 
 > [!NOTE] Placement (locked — 2026-09-24; CO-28)
-> **Early in [[Book IV]].** [[Narcissah]] takes [[Richter]] (the head) from the wreck and brings it back to [[IIreduss|II'red'uss]] **on the same ship as the slave traders [[Thalestris]] sold [[Restituta]] to**. Blocking: [[Undead Richter - Notes]].
+> **Early in [[Book IV]].** [[Narcissah]] takes [[Richter]] ~~(the head)~~ **(his burnt-out core)** from the wreck and brings it back to [[IIreduss|II'red'uss]] **on the same ship as the slave traders [[Thalestris]] sold [[Restituta]] to**. Blocking: [[Undead Richter - Notes]]. *(superseded — CO-47, 2026-10-01: she recovers the burnt-out core; the head is crafted later, on the lizardman continent.)*
 
 The wreck cooked the mobile core. The copy is already alive. Separately, [[Narcissah]] — incognito in the empire — recovers what can be raised. Resurrection works. She carries that gift to her father. [[IIreduss|II'red'uss]] is delighted.
 

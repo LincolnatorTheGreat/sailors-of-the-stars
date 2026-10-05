@@ -29,7 +29,7 @@ Lincoln's words, condensed (CO-28 Part 1):
 | Seq | Scene | Note |
 |---|---|---|
 | 76 | [[04-01 Living Richter]] | The copy wakes on *Astrassil* after the wreck; swarm admiral until Book V |
-| 77 | [[04-02 Undead Richter]] | **Early Book IV** — Narcissah brings the head to II'red'uss on the slaver ship that carries Restituta (CO-28 Part 4.1) |
+| 77 | [[04-02 Undead Richter]] | **Early Book IV** — Narcissah brings ~~the head~~ **the burnt-out core** to II'red'uss *(superseded — CO-47, 2026-10-01)* on the slaver ship that carries Restituta (CO-28 Part 4.1) |
 | 78 | [[04-03 Elves and the Long Hunt]] | The elf campaign itself happens off-page between Books III and IV; the colonists learn of it when the wood elves ask for help |
 | 79 | [[04-04 The Snow-Elf Princess — Origin]] | New (split from 05-39, CO-28) |
 | 80 | [[04-05 Kyouka's Fake Death]] | Book IV half (split, CO-28); its Book V half is [[05-01 Kyouka — Wandering, Surrender, Seppuku]] |

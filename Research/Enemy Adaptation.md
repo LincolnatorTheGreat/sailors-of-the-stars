@@ -54,7 +54,7 @@ How the colonists' enemies respond, adapt, and reverse-engineer what they see. A
 
 ## Flintlocks — skipped, so the enemy must invent them (locked — 2026-09-29)
 
-*Locked — 2026-09-29 (Lincoln).* **The colonists skipped right past flintlocks**. So **the enemies have to figure out the flintlock from first principles**: there is nothing to capture and copy.
+*Locked — 2026-09-29 (Lincoln).* **The colonists skipped right past flintlocks**. So **the enemies have to figure out the flintlock from first principles**: there is nothing to capture and copy. *(Amended — 2026-10-02 (Lincoln; CO-48): **one exception, and the leak.** [[Sasha Veld|Sasha]] forges **a flintlock** double-barrelled shotgun for the head of a loyal traditionalist house, **out of respect**, with **the traditional black-powder recipe**, so they rely on no one. **A close-up newspaper photo of it, with the article on its gifting, reaches [[Thalestris]] a few months later.** She recognizes the type from **the cover art of a trashy pirate romance novel the colonists printed**, realizes **there is no percussion cap on this type of firearm**, and **arms her crew with flintlock pistols, which eventually leak to the other powers.** So the enemy copies the flintlock from a picture, not a capture.)*
 
 ## Related canon
 
