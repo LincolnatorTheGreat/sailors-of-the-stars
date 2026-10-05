@@ -7,7 +7,7 @@ aliases:
   - Sammy
   - sweet little Sammy
 created: 2026-09-12
-modified: 2026-09-27
+modified: 2026-10-05
 tags:
   - sailors-of-the-stars/Race/Human
 ---
@@ -44,6 +44,17 @@ He personally designs and makes essentially Helen's **entire** wardrobe — not 
 
 *Locked — 2026-09-27.* **Sam is aboard *[[Astrassil]]*.** (His gifts and letters come down with the supply drops.) Why Helen is still not pregnant: [[Helen Reed#The natalist duty they skip (locked — 2026-09-27)|Helen Reed § The natalist duty they skip]].
 
+## Court wear for a machinist empress (locked — 2026-10-01; CO-48)
+
+*Locked — 2026-10-01 (Lincoln; CO-48).*
+- **Sam had designed dresses worthy of an empress for [[Sasha Veld|Sasha]]**, **which she refused to wear**. She despises dresses, which catch in machine tools, and turned up to court in a t-shirt and leggings **a few times, until [[Helen Reed|Helen]] had enough of that nonsense.**
+- **He took it as a personal challenge to design fashionable wear fit for an empress that is also fit for a machine shop.**
+- **How the challenge came (locked — 2026-10-02):** **after Sasha's leggings-and-t-shirt appearance insulted the nobles at an important private political negotiation and they left in a huff, Helen explained the consequences to her, and Sasha agreed to wear the dress again. But she extracted a promise from Helen that the next formalwear Sam sent down must be as fit for a machine shop as for a gala, or she would refuse it outright.** **Sam took that as a personal challenge.** **The insulted nobles were a loyal, staunchly traditionalist house; Sasha atones by wearing a dress to their galas only, and by forging their head a pictorial damascus shotgun bearing the house crest.**
+- **It was vastly more difficult than simply designing another gown for Helen, who was a perfect canvas to paint on.** **Sasha was of a very different stature and shape**, and **making intricately designed clothes that were not only durable enough for a machine shop, but *would look good while splattered with oil and metal chips*, was something he had never done before.**
+- **She wears his wedding dress; his ballroom gown only once in its original cut (she nearly tears it to pieces getting it off after the gala), then, recut and re-tailored to be more flowy and easier to move in, at the insulted house's galas; and his machinist's fashion clothes, once they are made** (locked — 2026-10-01).
+- **The machinist's court wear (locked — 2026-10-01):** **a riding habit, in oil-slick iridescent fabric, with heat-blued and anodized metal details and buttons.** **With it she wears her own pictorial titanium-damascus blacksmith's hammer in her belt**: **a belt of tools would never pass at court, but her damascus work makes them fashion statements and conversation pieces.** **Over it, for court, a translucent purple silk overskirt, split at the front, with her sword and dagger often hung from the belt beneath it.** **The hammer shows a rising orange, yellow and purple phoenix on a blue sky with purple sunset clouds.** **Her court sword is a shorter wakizashi she made, with electric-blue lightning bolts on a cloudy overcast grey sky; the zweihander stays at the side of her throne.** **Her court dagger is her "bollocks" dagger, carried as a bit of rebellion against propriety.** **The hammer hangs head-up in a belt loop over the skirt.** **She also carries her micrometer, its hand-forged C-frame bearing the fractional-to-decimal inch table in pictorial damascus, about fifty lines of small text, pre-bent so it came out straight on the final curve.**
+
+See [[Sasha Veld#No dresses at court|Sasha § No dresses at court]].
 ## Notes
 Do not bring him on-page unless a future plot beat specifically requires it. The gifts and Helen’s reaction are the character.
 

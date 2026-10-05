@@ -26,7 +26,7 @@ startingPoint: Techno-Puritan convert, young and still unmatched when the pionee
 goal: Teach and build — climbing the ladder of mechanical precision; later, a people rather than an audience.
 expectedChange: Mentor → admirer over ~2 years; fiancée at end of Book I after his late conversion (RULED 2026-09-16); wedding on the acclamation day (locked — 2026-09-18); he lands a hero-consort role. Pride lesson is why she can teach him without being worshipped.
 created: 2026-09-12
-modified: 2026-09-30
+modified: 2026-10-05
 tags:
   - sailors-of-the-stars/Arc/Constantine
   - sailors-of-the-stars/Book/Endgame
@@ -200,6 +200,103 @@ The MRBM system is **[[Longinus]]**; its drone payload is **[[Dragonfly]]**. Ful
 ## Local AR Agent
 **[[Vespera]]** – Female vampire bat with comically dramatic chuunibyou (Megumin-like) personality. Enormous floppy wizard hat.
 
+## Empress consort (locked — 2026-10-01; CO-48)
+
+*Locked — 2026-10-01 (Lincoln; CO-48).* **At the end of [[Book II]], a new constitutional monarchy is implemented, with [[Constantine Aurelian|Constantine]] and Sasha as the monarchs.** **Sasha is the empress consort** (locked — 2026-10-01). Its clauses include **the abolition of slavery, freedom of speech, the right to bear arms, protection from search and seizure without a warrant or probable cause, and jury trials.** See [[Book II#The land war with Severiana, and Naevius's blackout (locked — 2026-10-01; CO-48)|Book II § The land war with Severiana]].
+
+### No dresses at court
+
+*Locked — 2026-10-01 (Lincoln).* **She despises dresses, as they can get caught in machine tools**, **and shows up to court functions in a t-shirt and leggings on multiple occasions, to the bafflement and scandalization of the court.** *(Consistent with her typical clothing: skintight leggings, loose tank tops — [[#Physical Description|§ Physical Description]].)*
+
+*Locked — 2026-10-01 (Lincoln).*
+- **She only shows up like that a few times before [[Helen Reed|Helen]] has enough of that nonsense.**
+- **What ends it (locked — 2026-10-02):**
+  - **She appears at an important private political negotiation in leggings and a t-shirt.** **It insults the nobles who came for the negotiation, and they leave in a huff.**
+  - **When (locked — 2026-10-02):** **early in [[Book II]], after the wedding and the first gala.** **After the gala ends and she has got out of the dress, she goes to the meeting in her leggings and t-shirt.**
+  - **She sees the cost of her carelessness**, **and Helen explains its political and social consequences to her in detail.** **Then she agrees to get back into the awful dress again.**
+  - **She extracts a promise from Helen: the next formalwear Sam sends down must be as fit for a machine shop as it is for a gala, or she will refuse to wear it outright.**
+  - **Sam takes this as a personal challenge** (below).
+- **The insulted house, and the amends (locked — 2026-10-02):**
+  - **The nobles who walk out are loyal, staunch traditionalists.** **That is why they stayed loyal and did not send a legion against Constantine in [[Book I]], and why they sent their house legion to the border in [[Book II]].**
+  - **To atone for the insult and mend relations, galas at that noble's house are the only ones she still agrees to wear a dress to.**
+  - **She forges the head of the house a pictorial damascus weapon as a gift:** **an intricate pictorial titanium-damascus-barrelled hunting shotgun, double-barrelled and flintlock, with an [[Australium]]-lined barrel.** **The pictorial damascus barrel displays their house crest and name in spiral patterns along the barrel.**
+  - **Flintlock out of respect (locked — 2026-10-02):** **she makes it a flintlock out of respect**, **and gives them the recipe for traditional black powder, so they are not reliant on anyone to use the weapon.** **That is why she did not make them use percussion caps.** (The colonists' own powder uses a different, sulfur-free recipe — [[Enemy Adaptation]].)
+  - **The leak (locked — 2026-10-02):** **it eventually leaks, via a close-up newspaper photo that [[Thalestris]] gets her hands on, along with the article on the gun's gifting, a few months later.** See [[Thalestris]].
+  - **Sasha personally teaches the head of the gens she insulted how to trap-shoot, and his son too.**
+  - *(derived — CO-48; for review)* The amends are an honour on traditionalist terms: a weapon, made by the empress's own hand, bearing the house's name. The trap-shooting lessons turn the insult into a shared skill passed on to the heir, so the house that walked out of her negotiation becomes the one she personally armed and trained.
+  - *(derived — CO-48; for review)* **Respect has a price.** The one flintlock the colonists ever made, built so a traditionalist house would owe no one, is exactly what lets the flintlock escape. Sasha's courtesy undoes the "skipped flintlocks" policy.
+  - *(derived — CO-48; for review)* **One night, three locks.** The first gala is presumably the gown's one wear in its original cut. She nearly tears it off afterwards, then walks into the negotiation in leggings. The tearing-off and the walkout are one evening. Confirm.
+- **[[Sam Reed|Sam]] had designed dresses worthy of an empress for Sasha, which she refused to wear.**
+- **Sam took it as a personal challenge to design fashionable wear fit for an empress that is also fit for a machine shop.**
+  - **It was vastly more difficult than simply designing another gown for Helen, who was a perfect canvas to paint on.**
+  - **Sasha was of a very different stature and shape.**
+  - **Making intricately designed clothes that were not only durable enough for a machine shop, but *would look good while splattered with oil and metal chips*, was something he had never done before.**
+- **What she does wear (locked — 2026-10-01):**
+  - **Sasha does wear the wedding dress designed by Sam.**
+  - **She wears the ballroom gown at a gala only once**, **and nearly tears it to pieces getting it off after that gala.**
+  - **After the walkout, it is the same gown she gets back into for that house's galas**, **recut and re-tailored to be more flowy and easier to move in** (locked — 2026-10-02).
+  - **She does wear the machinist's fashion clothes once they are made.**
+
+### Her ladies-in-waiting
+
+*Locked — 2026-10-02 (Lincoln).*
+- **As empress, Sasha has ladies-in-waiting.**
+- **At first she has no idea what to do with them.** **They have no interest in the inside of a machine shop whatsoever, or in the technical design of war machines.**
+- **Eventually Sasha realizes that they can work the high-society social game in ways that she can't**, **and she befriends them with knowledge the ladies actually want: the workings of a man's mind.**
+- **Sasha is very familiar with how men think**: **she has lived in a male-dominated field her whole life, and has gone on bar crawls with the boys, as one of the boys.**
+- **This is alien knowledge to finely court-trained noble ladies**, **who make everything to do with courting the men they want to marry unnecessarily complicated.**
+- **The complication: they have to believe her first** (locked — 2026-10-02).
+  - **Sasha is in some ways the embodiment of what these ladies do not understand about men: that men do not play the same game of social signals as women do.**
+  - **For the most part, men are utterly oblivious to the signals women are sending them.**
+  - **Many women fail to understand that men are not intentionally sending any signals at all**, **and that the signals they read men sending are often completely imagined or accidental.**
+- **Sasha herself is not oblivious (locked — 2026-10-02).** **She is a woman: she isn't oblivious to the social signalling of women, she just doesn't care about it.** **She does not measure her social status among women by winning the gossip game.** **She measures her self-worth by her craftsmanship and skill, which no sophistry or whispered rumours can take from her.**
+- *(derived — CO-48; for review)*
+  - ~~**Her obliviousness is the proof.**~~ *(Claude's wrong inference, withdrawn — 2026-10-02: Sasha reads women's signals perfectly well; she just doesn't care.)* **What makes her hard to believe is that she opts out.** She sees the game and declines to play it, because her worth rests on what she makes, so the ladies have no frame for her. Her advice comes from someone the gossip game can't touch, which is why it sounds impossible to them, and why it's trustworthy once they test it.
+  - **A trade, and a network.** She gives them plain talk about men, and they give her the court she can't read. It's the lesson of the walkout turned into a standing arrangement, and her own social intelligence service, apart from [[Helen Reed|Helen]]'s.
+  - **It's her pride lesson again** ([[#Origin (locked — 2026-09-06)|§ Origin]]): she learned on her channel that she couldn't do it all herself. At court that means letting people who are good at something she isn't do it for her.
+  - **Their names are open** ([[Appendix A]]).
+
+### Faustina cannot read her
+
+*Locked — 2026-10-02 (Lincoln).* **Her nature endlessly frustrates [[Faustina Aurelian|Faustina]]'s efforts to manipulate her.** **She embodies raw, overwhelming military might and industry: the artillery battery that doesn't care about court manipulation.** **Faustina's worthlessness attack, so effective on Constantine, cannot land on her: she *knows* her creations are useful, and she could rebuild an entire industrial complex with her hands.** See [[Faustina Aurelian#The blind spot — no theory of mind (locked — 2026-10-02; CO-48)|Faustina § The blind spot]].
+
+### The machinist empress's court wear
+
+*Locked — 2026-10-01 (Lincoln).*
+- **The style is the riding habit.**
+- **In oil-slick iridescent fabric**, **with heat-blued and anodized metal details and buttons.**
+- **She carries an intricate pictorial titanium-damascus blacksmith's hammer in her belt.** **She wears it in a belt loop, hammer head up, over the skirt, so it is more visible** (locked — 2026-10-01).
+- **Normally a belt of tools would not be acceptable at court**, **but her intricate pictorial damascus work makes them fashion statements and conversation pieces.**
+- **The hammer's picture:** **a rising phoenix in orange, yellow and purple, on a blue sky background with purple sunset clouds.**
+- **The overskirt is translucent purple silk, split at the front.**
+- **Her sword and dagger are also often hung from the belt, under the skirt.**
+- **The court sword (locked — 2026-10-01):** **she makes a shorter wakizashi to carry to court**, **with electric-blue lightning bolts on a cloudy, overcast grey sky.**
+- **She keeps the zweihander at the side of her throne** (the dolphin showpiece — [[#Signature Weapons & Craft|§ Signature Weapons & Craft]]).
+- **The court dagger (locked — 2026-10-01):** **she carries the "bollocks" dagger to court, as a bit of rebellion against propriety** (its swordfighting-penises pattern and bulbous mushroom profile — [[#Signature Weapons & Craft|§ Signature Weapons & Craft]]).
+- **The micrometer (locked — 2026-10-02):**
+  - **She also carries a micrometer whose C-frame she hand-forged.**
+  - **On the C-frame are the standard fractional-inch to decimal-inch conversions**, **done in the most ambitious and complicated pictorial damascus pattern she ever attempted**: **about fifty lines of small-point text, on a curved C-shape, which was almost impossible to forge in damascus.**
+  - **She had to forge the pattern with the lines of numbers bent at first, so that they would unbend perfectly straight when she forged the C-frame into its final curve.**
+  - **Many of the first micrometers she gives the local smiths in [[Book I]] are her many failures to get the numbers straight** ([[Metrology Before Machines - Notes]]).
+  - **Usually, when the local smiths realize the number patterns are *forged damascus* and not printed text, they nearly faint in awe of what they are holding, even if the text is bent and warped on the one they hold.**
+  - **They have seen Sasha's personal micrometer**: **the perfectly straight lines of numbers on it**, **the towering height of her mastery of damascus forging.**
+  - **Why inches (locked — 2026-10-02):** **Sasha made it her magnum opus specifically to troll her stream** ([[#Origin (locked — 2026-09-06)|§ Origin]]: her historical-blacksmithing channel), **as almost no one uses inches and imperial units anymore.** **It is basically useless, which was the point.**
+  - **Imperial in the home system (locked — 2026-10-02):** **the imperial measurement system lasted long enough that it still has enough presence to be annoying in certain places in the home system**: **on some in-system colonies that descend from American settling missions, it is present on old equipment**, **and the old colony buildings still have Unified National threads on the bolts, nuts and boxes.**
+  - **Her antique inch tools (locked — 2026-10-02):** **Sasha likes old antique tools, so she had several old inch micrometers.**
+    - **She would often troll her stream by measuring parts in inches with her antique inch micrometer, which wasn't even digital.**
+    - **She would even sometimes whip out the inch vernier calipers, or even the metal inch rule, just to make future machinist fans scream.**
+    - **She also often released the drawings for her projects on Patreon in inches, to troll her followers.**
+  - **The scale (locked — 2026-10-02):** **the micrometer's original scale was inch**, **but the screw and the housing can be replaced for maintenance**, **so she just swapped them for metric versions.** The inch table stays on the forged frame.
+  - **The smiths' micrometers (locked — 2026-10-02):** **all the micrometers she distributed were metric on their scales: standard 0–25 mm micrometers, which fit the one-inch frame.**
+- *(derived — CO-48; for review)*
+  - **The riding-habit cut, as proposed:** a cropped, fitted jacket ending at the waist, clear of a lathe chuck. High collar, close sleeves, princess seams and a sculpted waist, over high-waisted tapered trousers and tall boots. For court, the overskirt (now locked: translucent purple silk, split at the front) goes on over the habit, and **comes off for the shop**: loose silk is exactly what can't go near a lathe. Snap-on or tear-away fastening, after the Victorian "safety" riding skirts, is Claude's proposal.
+  - **The lightning is Constantine's.** His specialty is lightning and plasma ([[Constantine Aurelian#The electromagnetic/plasma specialization (2026-09-19; un-boxed 2026-09-19)|Constantine § The electromagnetic/plasma specialization]]), so the empress's court blade carries her husband's element. And a wakizashi suits the Japanese quickdraw she taught him.
+  - **Under the skirt, the arsenal.** Through the translucent silk and the front split, a sword and dagger hang among the damascus tools: an empress's dress that's also a weapons belt.
+  - **Why the fabric works:** oil stains vanish into an oil-slick iridescence, and it echoes her naturally iridescent purple hair ([[#Physical Description|§ Physical Description]]).
+  - **The tools are her signature craft, worn.** Her showpieces are already pictorial damascus coloured by oxides and selective anodizing: the dolphin zweihander, the celestial dagger ([[#Signature Weapons & Craft|§ Signature Weapons & Craft]]). The hammer and belt tools carry that art to court. Heat-bluing and anodizing give the same blues, purples and golds, so the hammer, the buttons and the fabric read as one set.
+  - **The micrometer is the metrology lesson made into art.** A micrometer is the tool that tells you whether a part is right. Its frame carries a conversion table forged into the steel itself, pre-distorted so it comes out true once bent. Her flawed early ones become the Book I smiths' working instruments. Every bent line of numbers is proof of how hard the straight ones were, and they hold that proof in their hands.
+  - **The joke the locals never get.** On her stream, a useless inch table forged at impossible difficulty was a gag. To the Book I smiths it's a miracle, and they don't know there was a joke. The frame keeps the inch table, but the working screw and housing are metric (locked). The smiths' copies are standard 0–25 mm metric micrometers in the one-inch frames (locked).
+  - **At court, it's a conversation piece with a lesson in it.** A courtier admiring an empress's jewellery is holding the tool that equipped Aurelia's smiths.
 ## Notes
 Sasha is one of the most immediately alien-looking members of the crew to local eyes. Inside the crew the later marriage is not a doctrinal scandal: she was already in the faith, and he converts (late Book I; wedding on the acclamation day — locked 2026-09-18).
 

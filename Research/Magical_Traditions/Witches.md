@@ -3,7 +3,7 @@ type: research
 title: Witches
 researchType: worldbuilding
 created: 2026-09-12
-modified: 2026-09-22
+modified: 2026-10-05
 tags:
   - sailors-of-the-stars/Book/I
   - sailors-of-the-stars/Canon/Locked
@@ -61,6 +61,9 @@ A few sharp witches realize they cannot become Kyouka and refuse to think it, be
 
 [[Faustina Aurelian]] is Empress by marriage, not a completed installation. Her long game is the live attempt.
 
+#### No theory of mind (locked — 2026-10-02; CO-48)
+
+*Locked — 2026-10-02 (Lincoln).* **Many [[Tullia]]-school noble witches, like [[Faustina Aurelian|Faustina]], have no theory of mind for anyone other than themselves.** They project their own psychology onto others when they manipulate or predict them, and **model those who aren't playing their game as morons playing it wrong**, oblivious that **others play a different game entirely, and win**. **The irony: [[Kyouka]], their messiah, is the shining example of someone who plays a different game and is completely uncaring of theirs.** See [[Faustina Aurelian#The blind spot — no theory of mind (locked — 2026-10-02; CO-48)|Faustina § The blind spot]].
 ### Custom and the loyalty trap (locked — 2026-09-11)
 
 In the Roman successor states, infanticide by exposure is normalized practice to make the first living child a son. Abortion is not seen as particularly more distasteful than exposure. State the custom. Do not stage it.

@@ -37,6 +37,15 @@ tags:
 - **She tries and fails to understand electronics as if they were enchanted runecraft.**
 - **She buys the shock-collared POWs in exchange for other slaves**: **she wants the shock collars for study**, **and pays with other slaves and coin, and enchanted items for Publius.**
 - **The POWs afterwards (locked — 2026-10-02):** some are uncollared and resold as slaves; others she keeps with their collars intact, for study. **Aurelia finds POWs and collars when Occidens falls later in Book III.**
+## The raid on her workshops (locked — 2026-10-01; CO-48)
+
+*Locked — 2026-10-01 (Lincoln).* In the [[Book III]] amphibious invasion of [[Occidens]]:
+- **The colonists nearly capture her.**
+- **They destroy her workshop, and the workshops used to mass-produce the slave collars and their controllers.**
+- **They capture her sales records for controls and wardstones**, **to hand to the underground railroad network to break the controllers and geo-gates on the slave collars.**
+- The Occidens army finally pushes them back out of the capital.
+
+See [[Book III#The amphibious invasion of Occidens (locked — 2026-10-01; CO-48)|Book III § The amphibious invasion of Occidens]]. *(How she falls is still not specified. Do not invent.)*
 ## Related
 
 - [[Occidens]] · [[Vestia]] · [[Platonic Mage-Witches]] · [[Succubi]]

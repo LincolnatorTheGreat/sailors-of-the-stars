@@ -3,7 +3,7 @@ type: research
 title: Australium
 researchType: material
 created: 2026-09-16
-modified: 2026-09-16
+modified: 2026-10-05
 tags:
   - sailors-of-the-stars/Canon/Locked
   - sailors-of-the-stars/Canon/Open
@@ -35,6 +35,7 @@ tags:
 - **Australium butterfly knife/dagger** — FINAL VERSION (locked — 2026-09-19, supersedes 2026-09-18's gift framing): made for **[[Marcus Hale]]**; Marcus gives *his own knife* to [[Saxton Hale]] as fraternal reconciliation (Saxton paralyzed over confessing); Saxton then gives that same knife to Shizune's tanuki daughter (name OPEN) as his declaration gift — restoring Saxton as the one who ultimately gives it, now with real inherited weight. See [[Saxton Hale]] § Relationships and [[Marcus Hale]] § Family and the brothers.
 - **Australium Ambassador revolver** — [[Marcus Hale]]'s ongoing sidearm, kept as-is (locked — 2026-09-19). See [[Marcus Hale]] § Family and the brothers.
 - **Australium Sniper rifle, SMG, and kukri** — Father Hale's original working pieces from the cosplay arsenal (locked — 2026-09-19). See § Origin — the cosplay arsenal.
+- **Australium-lined shotgun barrels** (locked — 2026-10-02; CO-48): [[Sasha Veld]]'s gift to the head of a loyal traditionalist house, a double-barrelled flintlock hunting shotgun with **pictorial titanium-damascus barrels lined with Australium**, the house crest and name spiralling along them. Uses the locked barrel-liner suitability (§ Origin).
 
 ## Open
 

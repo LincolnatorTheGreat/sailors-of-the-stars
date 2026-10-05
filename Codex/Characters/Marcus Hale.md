@@ -25,7 +25,7 @@ startingPoint: Sent as the expedition's designated historian to create the offic
 goal: Found a university teaching a combined course of history and science woven together.
 expectedChange: "The chronicler becomes a participant: mentor to Constantine, teaches Lucius experimental science, explains mechanism to Haruka. Detachment erodes as the people he studies become people he loves."
 created: 2026-09-12
-modified: 2026-09-26
+modified: 2026-10-05
 tags:
   - sailors-of-the-stars/Arc/Lucius_Realization
   - sailors-of-the-stars/Book/I
@@ -156,5 +156,8 @@ Marcus is the natural point person for analyzing the local successor states’ R
 ## Visual Reference
 ![[marcus_hale.jpg]]
 
+## Book II — the market that ends slavery (locked — 2026-10-01; CO-48)
+
+*Locked — 2026-10-01 (Lincoln; CO-48).* **Marcus and [[Constantine Aurelian|Constantine]] did something very politically clever: a tax-incentive structure to hire free workers for a wage and sell your slaves.** The loyal houses sold and prospered. **The only buyers were the cowardly, scheming nobles, desperate to buy slaves in bulk** to pay their fines. With wars on both borders and the navy holding almost all shipping, none of those slaves left Aurelia. **At the end of [[Book II]], with every slave concentrated in the despised houses' hands, abolition becomes popular simply to spite them.** See [[Book II#The land war with Severiana, and Naevius's blackout (locked — 2026-10-01; CO-48)|Book II § The land war with Severiana]].
 ## Related
 - [[Away Team]] · [[Lucius Aurelian]] · [[Book I Contact]] · [[Courtyard Bolt]] · [[Sanctuary Theology]] · [[Magic Systems]] · [[Techno-Puritanism]] · [[Authorial intent]] · [[Inari Haruka]]

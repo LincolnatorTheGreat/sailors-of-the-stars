@@ -3,7 +3,7 @@ type: research
 title: Geography
 researchType: worldbuilding
 created: 2026-09-12
-modified: 2026-09-29
+modified: 2026-10-05
 tags:
   - sailors-of-the-stars/Location/Beastman_Steppe
   - sailors-of-the-stars/Location/Coastal_Regions
@@ -24,7 +24,7 @@ Similar in breadth to Africa, but with far more dense and extensive river system
 - **Six imperial successors** exist — more than the number of wedges, meaning some wedges contain multiple successor states or are split by inland seas/barriers.
 - Near the northern hub, each wedge has a defensible **"corner"** where capitals are built. These corners have at least one significant lake connected to a wide river.
 - The headwaters of most great rivers are near the hub, with abundant lumber. Riverine logistics from the capital-corners dominate internal movement; coastal invasion is temporarily possible but hard to hold without river access.
-- This creates **constant border wars**: coastal plains are easy to invade temporarily, but the capital-corner's river ships make coastal occupation unsustainable by a different wedge's capital.
+- This creates **constant border wars**: coastal plains are easy to invade temporarily, but the capital-corner's river ships make coastal occupation unsustainable by a different wedge's capital. *(Clarified — 2026-10-01 (Lincoln; CO-48): **this is the explanation for why the successor states hadn't conquered each other after centuries.** **The colonists' technology breaks that stalemate completely.**)*
 
 
 ## Named successors
@@ -53,6 +53,8 @@ Elven territories — no human-style borders. Wood elves dominate deepest forest
 
 ### The Coastal Regions
 Access to trade with the Eastern Kitsune Empire. Naval states control coasts. Coastal invasion is possible but unsustainable without river logistics — capitals in wedge-corners can resupply by river but coastal invaders must bring ships by ocean.
+
+- **Local exception (locked — 2026-10-01; CO-48):** **the coastal areas between [[Aurelia]] and [[Occidens]] are a nearly impassable marshland**, full of man-eating [[Lamias|lamia]] tribes. There is no meaningful Aurelia–Occidens land border beyond some narrow, easily defensible mountain roads. **So Occidens trades in bulk by sea, and its capital is the exception to the inland rule: a large port city on a large natural harbour** ([[Occidens#A port capital — the exception (locked — 2026-10-01; CO-48)|Occidens § A port capital]]).
 
 ## Strategic Geography (Updated)
 - **Wedge-corners**: Defensible capital positions with lake-river logistics.

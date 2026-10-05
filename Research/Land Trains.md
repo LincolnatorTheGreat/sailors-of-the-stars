@@ -5,7 +5,7 @@ researchType: technology
 aliases:
   - Land train
 created: 2026-09-26
-modified: 2026-09-26
+modified: 2026-10-05
 tags:
   - sailors-of-the-stars/Book/I
   - sailors-of-the-stars/Canon/Locked
@@ -39,6 +39,9 @@ tags:
 - **Legacy.** The land train becomes the model for later **Hussite-style war wagons**.
 - **Doctrine on the thunder run.** **Anyone who fights them on the run gets blasted.** An unreasonable amount of mercy has already been shown to traitors to the rightful heir. No non-lethal option applies on the run.
 
+## Mass production — the motorized national legion (locked — 2026-10-01; CO-48)
+
+*Locked — 2026-10-01 (Lincoln).* **In [[Book II]], the land trains of Book I go into mass production** as the tractors and wagon trains of **the first national Aurelian legion**, a **motorized legion** used in the defence against [[Severiana]]'s land invasion ([[Book II#The land war with Severiana, and Naevius's blackout (locked — 2026-10-01; CO-48)|Book II § The land war with Severiana]]).
 ## Where the change lands (locked — 2026-09-26; CO-30)
 
 - [[Colonial Side#Book I — the march on the capital (locked — 2026-09-18)|Colonial Side § the march]]: "trucks" → land trains. The cargo zeppelins stay.

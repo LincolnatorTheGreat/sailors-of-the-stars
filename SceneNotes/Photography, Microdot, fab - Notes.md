@@ -11,3 +11,9 @@
   - It ties the chapter's photography thread to mass-produced precision instruments: one master, many identical rules — the interchangeable-parts lesson again.
   - The logarithms are already in hand from the tables ([[01-31 The Press and the Tables]]; [[01-45 The Relay Computer]]).
 - *(derived — CO-34)* **POV note:** this chapter is locked to [[Lucius Aurelian|Lucius]]'s POV, but the Book I math-POV rule says math segments use Constantine's POV wherever possible. The **screen-printing and manufacturing** side (shown here) suits Lucius; the **math use** of slide rules is carried instead by the officers in [[01-63 The Jericho Demonstration]] (flag 8, resolved rev. 6).
+
+## The vernier caliper (locked — 2026-10-02; CO-48)
+
+*Locked — 2026-10-02 (Lincoln).* **In this chapter (slide rules, screen printing and photography), [[Sasha Veld|Sasha]] also introduces a locally manufacturable vernier caliper, using the scale-printing process.**
+- Consistent with the ch. 35 smithing programme's "vernier calipers and height gauges via the same photo-printing process as slide-rule scales" ([[Book I Outline]] ch. 35). That list is the programme; this chapter is where the caliper is introduced. *(Derived reading; confirm.)*
+- *(derived — CO-48; for review)* It sits alongside her hand-forged micrometers ([[Metrology Before Machines - Notes]]): the micrometer for fine work, the printed vernier for everyday measuring that the smiths can make in quantity themselves.

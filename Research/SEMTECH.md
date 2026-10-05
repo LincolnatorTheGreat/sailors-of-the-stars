@@ -6,7 +6,7 @@ aliases:
   - semtech
   - SEMTECH metal refining
 created: 2026-09-26
-modified: 2026-09-26
+modified: 2026-10-05
 tags:
   - sailors-of-the-stars/Book/I
   - sailors-of-the-stars/Book/II
@@ -107,6 +107,7 @@ SEMTECH electrochemical metal refining: salt-electrolysis membrane cells that le
 ## Part 1c — The treasury, paper money and central banking (locked — 2026-09-26; CO-32 rev. 5)
 
 - The mined gold is used to **refill the treasury** after the spymaster (**[[Naevius]]**) **emptied it buying mercenaries** (this refill follows the locked "the spymaster drains the treasury" — [[Book I#Jericho demonstration (locked — 2026-09-16)|Book I § Jericho demonstration]]).
+  - **Nobody outside the court knows (locked — 2026-10-01; CO-48):** **the nobles think the treasury is empty, and have little idea how much silver and gold the restored mines are producing with modern mining technology.** So in [[Book II]] the holdout lords accept paying their cowardice fines in **slaves instead of gold**, believing it will hurt Constantine's rule the most. It **begins the end of slavery**, which comes **at the end of Book II** ([[Book II#The land war with Severiana, and Naevius's blackout (locked — 2026-10-01; CO-48)|Book II § The land war with Severiana]]).
 - The **gold and silver in the treasury** become the **basis for promissory notes and paper money**, on a **gold/silver standard**.
 - This is the **beginning of a central banking system**.
 - **Coinage (locked rev. 6).** **Silver is still used for coinage.** The **gold backing the paper currency is held in reserve**.

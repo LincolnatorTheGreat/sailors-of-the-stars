@@ -6,7 +6,7 @@ aliases:
   - Court Spymaster
   - the spymaster
 created: 2026-09-12
-modified: 2026-09-26
+modified: 2026-10-05
 tags:
   - sailors-of-the-stars/Book/I
   - sailors-of-the-stars/Canon/Locked
@@ -76,6 +76,8 @@ Additive to existing suppression material; coordinate with other Book I Structur
 
 - **Removed every book on magic from the palace library.** He already hated that [[Lucius Aurelian]] existed outside his grasp and wanted no second genius mage to challenge him. After Constantine's lightning cast (age 11–12), under his coercion [[Felix Aurelian]] berates the boy and **bans him from magic** (see [[Constantine Aurelian#The Performance — lightning berating (locked — 2026-09-16)|Constantine § The Performance]]; [[Felix Aurelian]] § The Performance berating trigger).
 - **The border war.** He sent Lucius to a pointless border war hoping he would die. Lucius came back the conquering general (see [[Lucius Aurelian#Border war and the spymaster (locked — 2026-09-16)|Lucius § Border war]]).
+  - **The pass garrison (locked — 2026-10-01; CO-48):** **he pulled the garrison of Lucius's fortress beyond the Occidens pass to throw at Lucius.** They abandoned it dutifully and reached the capital after Constantine had already taken it. Their legate is apoplectic at the sabotage, since Occidens has surely retaken the pass ([[Lucius Aurelian#Border war and the spymaster (locked — 2026-09-16)|Lucius § Border war]]). **Occidens has retaken the pass.** The garrison's legion becomes **the first national Aurelian legion**.
+  - **Gifts in disguise (locked — 2026-10-01; CO-48):** **his use of mercenary legions, and the Jericho demonstration scaring the other house legions out of the fight, have been a blessing: Aurelia had almost no domestic casualties or loss of nominal military strength in its Book I civil war.** **And once legions started marching, he instituted a foreign information blackout for the duration of the war**, so **the enemy nations had no idea that Aurelia was only broke** — **only the central government was broke, not the nobles and general economy** — **and not militarily weakened in any meaningful way.**
 - **Doctrine.** He despises open military strength as weak next to a knife in the dark.
 
 

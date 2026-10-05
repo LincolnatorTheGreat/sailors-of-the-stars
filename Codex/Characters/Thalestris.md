@@ -146,7 +146,7 @@ Becomes a **recurring villain** for Saxton. He goes on a naval exploration arc l
 
 **Ship-tracking:** operatives plant small **witchery-charged tracking charms** in a target ship's hull during routine port loading/unloading (often with Tullia's help) — gives the standing Tullia intelligence arrangement a concrete operational mechanism.
 
-**Weapons:** adopts black powder weapons and modern sail plans the moment books reach her — the iconic **bandolier of muzzle-loading pistols**. Rifled, firing minie balls for accuracy, but still **flintlock-ignition** (asymmetric/piecemeal tech diffusion, consistent with the setting's established pattern). She avoids percussion-cap/primer manufacture **deliberately** — a real hazard, and she won't hand her slave workforce access to explosives-production knowledge (revolt risk); also genuinely more mechanically/mystically minded than chemistry-minded. Seals the frizzen and barrel wad in wax to waterproof the pistols — small, practical engineering detail.
+**Weapons:** adopts black powder weapons and modern sail plans the moment books reach her — the iconic **bandolier of muzzle-loading pistols**. Rifled, firing minie balls for accuracy, but still **flintlock-ignition** (asymmetric/piecemeal tech diffusion, consistent with the setting's established pattern). She avoids percussion-cap/primer manufacture **deliberately** — a real hazard, and she won't hand her slave workforce access to explosives-production knowledge (revolt risk); also genuinely more mechanically/mystically minded than chemistry-minded. Seals the frizzen and barrel wad in wax to waterproof the pistols — small, practical engineering detail. *(Amended — 2026-10-02 (Lincoln; CO-48) — see § The flintlock, and her own pistols.)*
 
 **Powerplant:** the cargo ship she intercepted for tools/handbooks was ALSO carrying a **working PDE/Tesla-turbine unit as its own main powerplant** — a proper ship-scale naval engine (same family as Sasha's trucks and the drone zeppelins), which she extracts and repurposes — a better mechanical fit than a smaller vehicle-scale unit, and another "stolen lessons" instance.
 
@@ -216,6 +216,30 @@ Becomes a **recurring villain** for Saxton. He goes on a naval exploration arc l
 - **Her recurring comic foil (locked — 2026-10-02):** **Publius recurs as a comic foil to Thalestris**, **and he is the one who inadvertently allows for [[Saxton Hale|Saxton]]'s escapes.**
 
 See [[Publius Gloriosus Pulcher]].
+## The flintlock, and her own pistols (locked — 2026-10-02; CO-48)
+
+*Locked — 2026-10-02 (Lincoln).*
+
+### Where her flintlocks come from
+
+- **A close-up newspaper photo of [[Sasha Veld|Sasha]]'s flintlock shotgun**, her gift to a loyal traditionalist Aurelian house, **reaches Thalestris along with the article on the gun's gifting, a few months later.**
+- **She recognizes it from the cover art on a trashy pirate romance novel that the colonists had printed**, **and realizes there is no percussion cap on this type of firearm.**
+- **She arms her crew with flintlock pistols, which eventually leak to the other powers** ([[Enemy Adaptation]]).
+
+### Her own pistols — enchanted pepperboxes
+
+- **Thalestris herself is a platonic mage.** **She builds a simple flame-enchantment matrix into her pistols in place of a lock mechanism**, **which is vastly more reliable in damp and humid environments.**
+- **She also makes her pistols pepperbox revolvers**, **with the trigger actuating the rotation mechanism, and her magic as the firing mechanism.**
+- **The pepperbox is rifled**, **with a central large-bore shotgun / flare-gun barrel** (locked — 2026-10-02).
+- **Her crew gets the flintlocks with wax-sealed frizzens** (locked — 2026-10-02).
+- **The bandolier of pistols is a general addition for the whole crew, not just Thalestris** (locked — 2026-10-02). **Her bandolier holds 10-shot pepperboxes, where her crew carry single- or double-barrelled flintlock pistols.**
+
+### How it fits (derived — CO-48; for review)
+
+- **"The moment books reach her" ([[#The submarine (locked — 2026-09-19)|her weapons line]]), literally:** a pulp novel's cover and a newspaper photo are enough. It's another of her "stolen lessons", like [[20,000 Leagues Under the Sea]] and the submarine.
+- **Her avoidance of percussion caps stands.** The flintlock needs no primer manufacture, and her own pistols need no ignition chemistry at all, only magic.
+- **The old weapons line, read with this:** "rifled, firing minie balls" is her pepperboxes (locked: rifled). The **wax-sealed frizzen** is her crew's flintlocks (locked). The **bandolier** is the whole crew's: flintlocks for them, 10-shot pepperboxes for her (locked).
+- **This answers CO-42's open question** "Thalestris and flintlocks: where do her flintlocks come from?" (CO-42 Part 4 item 2).
 ## Related
 
 - [[Amazons]] · [[Kyouka]] · [[Saxton Hale]] · [[Tullia]] · [[Oriens]] · [[Occidens]] · [[Severiana]] · [[Book II]] · [[Magic Systems]] §8 · [[20,000 Leagues Under the Sea]]

@@ -203,6 +203,37 @@ Moved to scene → [[07-11 Square Fuel]]
 *Locked — 2026-10-02 (Lincoln; CO-47).*
 - **Faustina was subtle and patient, but her repeated failures drove her impatience and fury, and made her commit more and more unforced errors, until her house of cards collapsed.**
 - **[[Publius Gloriosus Pulcher]]'s mother, a Tullia-school witch of [[Oriens]], has learned from the failure of Faustina**: **she is more subtle and patient**, **and is not found out through her open schemes** ([[Publius Gloriosus Pulcher#Subtle and patient — the lesson of Faustina (locked — 2026-10-02)|Publius Gloriosus Pulcher § Subtle and patient]]).
+## The blind spot — no theory of mind (locked — 2026-10-02; CO-48)
+
+*Locked — 2026-10-02 (Lincoln).*
+- **[[Sasha Veld|Sasha]]'s nature endlessly frustrates Faustina's efforts to manipulate her.**
+- **Faustina is a master of the female gossip game of manipulation**, **but her blindness is that she cannot comprehend someone who lives outside it.**
+- **Faustina, as well as many [[Tullia]]-school noble witches, have no theory of mind for anyone other than themselves.** **They project their own psychology onto others when they attempt to manipulate or predict them.**
+- **They model those who aren't playing their game as morons who aren't playing the game right**, **oblivious to the reality that there are those who are playing a different game entirely, and winning at it.**
+- **The greatest irony: [[Kyouka]] is the shining example of someone who plays a different game and is completely uncaring of theirs, and yet she is their messiah.**
+
+### The artillery battery
+
+*Locked — 2026-10-02 (Lincoln).*
+- **There is another way Sasha frustrates Faustina, and even [[Tullia]], that she personally embodies: raw, overwhelming military might and industry.**
+- **Sasha is the embodiment of the artillery battery that does not give a shit about court manipulations**, **and blows away the carefully plotted and arranged alliances of enemies meant to crush her, with thunder and destruction raining from the sky.**
+
+### The worthlessness attack that cannot land
+
+*Locked — 2026-10-02 (Lincoln).*
+- **The Cersei Lannister archetype cannot build anything other than monuments to its own vanity.**
+- **Sasha's vanity and pride are not missing**: **they are focused in her pride in her strength and skill, and in the power and utility of her creations and knowledge.**
+- **When Faustina tries to make Sasha feel worthless, by manipulating people into rejecting her inventions and creations and calling them worthless, it doesn't hit Sasha's self-esteem at all.** **Sasha just thinks those people are being idiots**: **she *knows* her creations are useful; that was never in doubt for her.**
+- **The worthlessness attack used to such effect on [[Constantine Aurelian|Constantine]] is utterly useless on Sasha.**
+- **Everything could be stripped from Sasha, and she would still have pride in the concrete knowledge that she could build a CNC machine, and an entire industrial complex, herself, with nothing but her hands.**
+
+### How it fits (derived — CO-48; for review)
+
+- **The canon already has the irony.** Kyouka is "messiah to the grafted covens" ([[Witches]]), and she "privately holds coven ideology in contempt" ([[Kyouka]]). The covens worship the one woman who most completely ignores their game.
+- **It matches Sasha's locked pride.** "Pride in engineering and craftsmanship first, strength and physique and traditional-weapons skill second". She "hates playing politics and would rather win a problem through technological power or raw might than through subtlety" ([[Sasha Veld#Current pride and blind spot (locked — 2026-09-12)|Sasha § Current pride and blind spot]]). And her origin: she built an industrial CNC machine from literal rocks.
+- **Constantine and Sasha, the attack's two targets.** Constantine was raised on being told he was inadequate. The attack worked because his worth was a question someone else could answer. Sasha's worth was settled by her own hands before she ever met Faustina, so there is no question left to answer.
+- **Why Sasha is opaque to her.** Sasha reads the signals perfectly and doesn't care about them. Her worth is her craft, which gossip can't touch. Faustina's model has only two kinds of people, players and fools, so Sasha must be a fool. Every manipulation built on that assumption misses.
+- **The same blind spot in [[Publius Gloriosus Pulcher|Publius]]'s mother, Livia (locked — 2026-10-02; name — CO-47).** She is a Tullia-school witch who can't turn her husband against his brother. **She reads his loyalty as stupidity, not as a different game.**
 ## Related
 - [[Occidens]] · [[Successor States]] · [[Tullia]] (coastal raids)
 - [[Felix Aurelian]] · [[Constantine Aurelian]] · [[Ruth the Maid]] · [[Kyouka]] · [[Tullia]] · [[Narcissah]] · [[Sasha Veld]] · [[The Imperial Nursemaids]] · [[Book I Contact]] · [[Endgame Locks]] · [[Plot Outline]]

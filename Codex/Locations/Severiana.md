@@ -43,6 +43,9 @@ tags:
 - **Scaevolana's navy as deniable "mercenaries" (locked — 2026-10-01; CO-47):** **[[Scaevolana]] sent off most of its navy as deniable "mercenaries" hired by Severiana, to get some raiding loot.** **Much of it was annihilated by airstrikes and wingships in the naval raiding war with [[Aurelia]], leaving Scaevolana's coastline open to raiding**, which is how [[Oriens]] comes to attack Scaevolana in [[Book III]] ([[Publius Gloriosus Pulcher]]).
 - Lightning-berserker as martial-state slave-harvesting weapon in battle ([[Successor States]] 2026-09-19; [[Platonic Mage-Witches]] / [[Fulvia]] combat arc — Book II naval / air threats).
 
+## Book II — the land invasion (locked — 2026-10-01; CO-48)
+
+*Locked — 2026-10-01 (Lincoln).* **Book II is also a land war with Severiana.** **Severiana presses the border with raiding parties first, then makes a full invasion later in Book II**: **getting information back out of Aurelia, its generals are existentially terrified of how unbelievably rapidly Aurelia's military industry is growing, and realize that if they do not invade *now*, they will never be able to invade again.** **Severiana's generals started invading expecting a nation recovering from a bloody civil war**. They did not understand that **Aurelia had almost no domestic casualties or loss of nominal military strength** in its Book I civil war, **hidden by [[Naevius]]'s foreign information blackout**. Aurelia was **only broke in its central government**, **not militarily weakened in any meaningful way**. Aurelia's **first national legion, motorized with tractors and wagon trains**, is used in the defence. See [[Book II#The land war with Severiana, and Naevius's blackout (locked — 2026-10-01; CO-48)|Book II § The land war with Severiana]].
 ## Open
 
 - Actual house/personal names beyond locked "House of Severus" / Fulvia / Vipsania / Quintus Sertorius / Decimus Sertorius / Gnaeus Petronius: further names OPEN — do not invent.

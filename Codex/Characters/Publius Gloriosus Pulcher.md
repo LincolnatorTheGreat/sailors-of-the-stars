@@ -7,7 +7,7 @@ aliases:
   - the nepo-baby admiral
   - the admiral
 created: 2026-10-01
-modified: 2026-10-01
+modified: 2026-10-05
 tags:
   - sailors-of-the-stars/Book/III
   - sailors-of-the-stars/Canon/Locked
@@ -353,6 +353,7 @@ tags:
 - **His mother is a Tullia-school witch** ([[Tullia]]; [[Witches]]).
 - **She constantly has to frantically keep the endless paternity claims, with bunny-eared bastards, away from her husband and society at large.**
 - **She has designs on the throne, and is trying to get her husband elected as emperor** — **husband first, then Publius as his successor** (locked — 2026-10-02; § Husband first, then Publius). Her husband is **the younger brother of the current emperor**; **the brothers are true friendly brothers**, **so she has been unable to turn her husband against him** (§ Family position).
+- **Her blindness (locked — 2026-10-02; CO-48):** **like many [[Tullia]]-school witches, she has no theory of mind for anyone but herself** ([[Faustina Aurelian#The blind spot — no theory of mind (locked — 2026-10-02; CO-48)|Faustina § The blind spot]]). **She reads her husband's loyalty to his brother as stupidity, not as a different game**, which is why she cannot turn him.
 
 #### Subtle and patient — the lesson of Faustina (locked — 2026-10-02)
 

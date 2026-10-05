@@ -24,7 +24,7 @@ The series is **seven books**; **Act N = Book N**. Next: [[Book III]]. Overview 
 
 ## Book II additions (locked — 2026-09-24; CO-28)
 
-- **Severiana presses the border with raiding parties, not a full invasion.** ([[Severiana]])
+- **Severiana presses the border with raiding parties~~, not a full invasion~~ first, then makes a full invasion later in Book II.** *(Amended — 2026-10-01 (Lincoln; CO-48): terrified by how rapidly Aurelia's military industry is growing, Severiana's generals realize it is now or never — § The land war with Severiana.)* ([[Severiana]])
 - **Raiding ships come mostly from [[Occidens]], some from [[Severiana]].**
 - **Offensive but limited strategic air campaigns** against the immediate neighbours [[Severiana]] and [[Occidens]]. (The strategic air campaign only begins to accelerate in [[Book V]], under [[Curt Lemon]].)
   - **How it is flown (locked — 2026-09-26; CO-30):** in Book II there is **no strategic bomber yet**, so the **V-1 analogues** ([[Sasha Veld]]'s pulse-detonation-engine cruise missiles from Book I) are **adapted to use the hyperbolic navigation system** ([[Air Arm#4b.1 The radio navigation system|Gee]]) for **strategic bombing of area targets**. The **Courser pilots work out dive bombing with [[Richter]]'s help**, for **targets that need more precision** than the V-1s can give. **The division of labour:** Gee-guided V-1s for **area targets**, Courser dive bombing for **precision targets**. The Valiant later takes over strategic bombing. See [[Air Arm#Part 4b — Gee — hyperbolic radio navigation and the Book II bombing campaign (locked — 2026-09-26; CO-30 rev. 5–6)|Air Arm § Part 4b]].
@@ -123,10 +123,108 @@ Full text: [[SEMTECH]].
 
 ---
 
+## The land war with Severiana, and Naevius's blackout (locked — 2026-10-01; CO-48)
+
+*Locked — 2026-10-01 (Lincoln).*
+
+### Not just a naval war
+
+- **Book II is not just a naval war: it is also a land war with [[Severiana]].**
+- **[[Occidens]] is also doing naval raiding in Book II, using the stolen Aurelian navy and the defecting crews to do so** (the coastal houses' flight — § Naval lead-in).
+- **The first national Aurelian legion** (the abandoned pass garrison), **trained under [[Lucius Aurelian|Lucius]]'s house legion in the new ways of war and converted to a motorized legion with tractors and wagon trains** — **the [[Land Trains|land trains]] of Book I, going into mass production** — **is used in the defence against the land invasion from Severiana.**
+
+### The house legions march out from under their lords
+
+*Locked — 2026-10-01 (Lincoln).*
+- **The nobles in command of their house legions are hesitant to send their legions into the meat grinder on the Severianan border**, **even though it is their duty to the emperor to do so.**
+- **[[Constantine Aurelian|Constantine]] and the heroes use economic and political sanctions**, **and public shaming of them for cowardice and dishonour**, **along with cutting off pensions, and equipment upgrades from the new factories, for as long as they do not heed the call to war.**
+- **Eventually the house legions start marching without their noble lord's order**, **to clean themselves of the dishonour of cowardice.** **There is war going, and glory to be found, and new and powerful weapons to use, and the cowardice and scheming of their lord is denying them this.**
+- **This is how Constantine breaks the independent feudal power of the powerful gens that have strangled political reform in Aurelia for centuries.** **He makes their legions march out from under them and swear themselves to him, without a single drop of blood spilled.**
+
+### The oath to the nation
+
+*Locked — 2026-10-01 (Lincoln).* **The legions go to swear themselves to Constantine personally, but he has them swear themselves to the nation and the new national army instead.**
+
+### The sanctions bite
+
+*Locked — 2026-10-01 (Lincoln).*
+- **The economic sanctions bite quite painfully: the holdout houses are cut off from the rest of the rail network**, **strangling their trade and the wealth that has made them so powerful.**
+- **Meanwhile the loyal houses that heeded Constantine's call have prospered beyond imagination.**
+- **Their own people, many of them skilled artisans and labourers, start leaving for places without crushing economic sanctions.** **Constantine specifically allows the transport of *people* freely on the rail, but no trade goods or cargo.**
+
+### The lords, and the fines paid in slaves
+
+*Locked — 2026-10-01 (Lincoln).*
+- **The lords are left stewing in impotent shame.** **They become a political obstacle afterwards, through economic and political malfeasance.**
+- **They pay major fines for their cowardice in holding back their legions**, **which Constantine takes payment of in slaves instead of gold, to the nobles' bafflement.**
+- **They think the treasury is empty, and have little idea how much silver and gold the restored mines are producing with modern mining technology** ([[SEMTECH]]).
+- **So they accept the deal to pay in slaves, specifically because they believe it will hurt Constantine's new rule the most, with his empty treasury.**
+
+### The beginning of the end of slavery
+
+*Locked — 2026-10-01 (Lincoln).* **This is how Constantine starts the reforms that begin the end of slavery.** **His staunchest political opponents will have just finished beggaring themselves buying new slaves, only to have slavery abolished shortly afterwards.**
+
+#### The engineered market
+
+*Locked — 2026-10-01 (Lincoln).*
+- **[[Marcus Hale|Marcus]] and Constantine did something very politically clever: they created a tax-incentive structure to hire free workers for a wage, and sell your slaves.**
+- **The loyal houses mostly took the deal, and prospered for it.**
+- **But who were the only people in the market for buying slaves, when everyone was selling them? The cowardly, scheming nobles, desperate to buy slaves in bulk.**
+- **They engineered an economic situation where the rational economic decision was to sell all of your slaves and hire free workers for a wage, while keeping slave buying prices high enough to economically justify this.**
+- **With active war between Aurelia and both of its neighbours, and almost all available naval shipping capacity part of Constantine's navy during the naval raiding war, none of those slaves were sold outside Aurelia.**
+
+#### Abolition, to spite them
+
+*Locked — 2026-10-01 (Lincoln).*
+- **Abolition happens at the end of Book II.**
+- **By then all of those slaves are concentrated in the ownership of the cowardly, scheming houses that everyone publicly shames and despises.**
+- **So the abolition of slavery becomes a popular move among almost everyone still politically relevant, simply to spite them**, **along with the convincing economic and political arguments against it as a practice.**
+
+### The constitutional monarchy (end of Book II)
+
+*Locked — 2026-10-01 (Lincoln).*
+- **Abolition is a constitutional provision, voted on as one of the clauses of the new constitutional monarchy that is implemented at the end of Book II**, **with [[Constantine Aurelian|Constantine]] and [[Sasha Veld|Sasha]] as the monarchs** — **Sasha as empress consort** (locked — 2026-10-01).
+- **Alongside it, the constitution enshrines freedom of speech, the right to bear arms, protection from search and seizure without a warrant or probable cause, jury trials, and more.**
+- **What makes it work: it is the monarch who is pushing to limit his own powers.** **Only the clever senators realize that this will tie their hands in making oppressive laws as well**, **but that was already the case anyway, with Constantine's veto powers.**
+- **A significant stretch of Book II is the senatorial debates and politicking about the constitutional convention**, **to get it the support it needs, in the form that should be implemented.**
+
+### Naevius's gifts in disguise
+
+- **[[Naevius]]'s use of mercenary legions, and the scaring of the other house legions out of the fight with the Jericho demonstration in Book I, have been a blessing: Aurelia had almost no domestic casualties or loss of nominal military strength in its Book I civil war.**
+- **Naevius had instituted a foreign information blackout for the duration of the war, once legions started marching.**
+- **So the enemy nations had no idea that Aurelia was only broke** — **only the central government was broke, not the nobles and the general economy** — **and not actually militarily weakened in any meaningful way.**
+
+### Raiding first, then the invasion
+
+- **Severiana presses the border with raiding parties first, then makes a full invasion later in Book II** (locked — 2026-10-01; amends CO-28's "not a full invasion", Part 5i).
+- **Why they invade:** **they start getting information back out of Aurelia**, **and are existentially terrified of how unbelievably rapidly its military industry is growing.** **They realize that if they do not invade *now*, they will never be able to invade again.**
+
+### Severiana's miscalculation
+
+- **This was not fully understood by Severiana's generals when they started invading**: **they were expecting a nation recovering from a bloody civil war.**
+
+### How it fits (derived — CO-48; for review)
+
+- **The broke treasury is SEMTECH's.** The central government's money troubles match the Book II treasury story, where suspending gold convertibility to pay for the naval war is a derived lever ([[SEMTECH]]). The nobles and the real economy are solvent, which is what makes the paper-money gamble survivable.
+- **The blackout cuts both ways.** Naevius meant it to hide his own failures. Instead it hid Aurelia's strength, and Severiana invades on the picture he left them.
+- **Jericho's quiet payoff.** "Without killing good Romans" ([[Book I]]) turns out to mean Aurelia enters Book II with every house legion intact, plus a professional national legion.
+- **The window that never existed.** Severiana learns enough to fear the factories, but not enough to see that the army was never bled. So it invades to catch a weakness that isn't there, against the very industry it fears, and into a motorized legion it didn't know existed.
+- **Jericho, completed.** In Book I, Jericho made the houses withhold their legions to save good Romans' lives. In Book II, the same caution reads as cowardice, and the legions leave their lords to go and fight. The house legions that Naevius couldn't spend and Lucius wouldn't waste end up as Constantine's.
+- **The levers are the new economy.** Pensions and factory upgrades only work as sanctions because the factories now make what every legion wants. Industrialization is what gives Constantine his political power over the houses.
+- **The first national legion is the model.** It's motorized, sworn to the crown, and owes no lord. Every house legion that marches out joins that pattern.
+- **The fine is a trap built from the blackout.** The same ignorance that made Severiana invade makes the holdout lords pay in slaves: everyone outside the court believes the treasury is empty. Lucius's restored mine ([[SEMTECH#Part 1b — SEMTECH in Book I, and Lucius's mine (locked — 2026-09-26; CO-32 rev. 4)|SEMTECH § Part 1b]]) has already refilled it.
+- **The slaves paid as fines pass into the crown's hands** and are freed at the latest by abolition at the end of Book II. That is Lucius's personal road from "slaves in name only" to the public declaration, done at the scale of a state.
+- **A market built to close.** The tax incentive pushes the loyal houses to sell, and the fines force the holdouts to buy. The war and the navy's hold on shipping keep every slave inside Aurelia. So the crown has gathered the whole institution into the hands of the people least able to defend it before it ends it. A historian's trap: Marcus knows how abolitions have actually been won.
+- **Free movement on the rail is the sharpest sanction.** The holdouts keep their land but lose their artisans, who ride out to the loyal houses' prosperity. The sanction drains the very people whose labour made the lords rich, without a soldier lifting a hand.
+- **It fits the Book III raid** (now locked: abolition at the end of Book II). Publius's raiders find no slaves in the Aurelian city in early Book III, outside the POW camp.
+- **The right to bear arms is colonial policy, made law.** The colonists' plan was always to erode slavery and abuse of power by making personal arms and armour cheap and common ([[Lucius Aurelian]] § Colonial policy). The constitution turns that background policy into a right.
+- **The Commonwealth model starts here.** Book IV's settlement has the other successor states regard Constantine as their monarch the way the British Commonwealth does ([[Constantine Aurelian]] § Commonwealth model). A constitutional monarch who limits himself is the kind a neighbour can accept.
+- **The senate's real price is small.** Constantine's veto already blocked oppressive laws, so the clever senators give up little they actually had. What the constitution really binds is future monarchs, and the senators who think about it notice that the same rules bind them.
 ## Naval lead-in (locked — 2026-09-16; hull/armament 2026-09-17)
 
 Source: [[Book I — Structure Draft]] §19. Book II opens with the lead-in to the next wartime plot.
 
+- **The pass garrison arrives (locked — 2026-10-01; CO-48).** **The garrison of Lucius's fortress beyond the Occidens pass, pulled by [[Naevius]] to throw at Lucius, arrives at the capital for further orders after [[Constantine Aurelian|Constantine]] has already taken it.** **Their arrival, the final stroke of national self-destruction, comes immediately before the coastal noble revolt and sacking.** **The legate is apoplectic at Naevius's brazen incompetence and sabotage, as [[Occidens]] has surely taken the pass back by now.** **The legate does not join [[Lucius Aurelian|Lucius]]'s house legion: his legion becomes the first national Aurelian legion**, **the beginning of building independent, sovereign, professional military might, independent of the feudal nobles' authority within Aurelia.** **Occidens has retaken the pass.** The legate's name is OPEN ([[Appendix A]]). **It trains under Lucius's house legion in the new ways of war, converts to a motorized legion with tractors and wagon trains, and defends against [[Severiana]]'s land invasion** (§ The land war with Severiana).
 - **The coastal houses flee.** The rich, slave-owning coastal houses that ruled the ports (the same houses that sent legions and were humiliated by mercy) **burn the ports and every ship they do not take**, load the rest with slaves, and **sack their own city** before leaving, rather than give up their slaves.
 - **Destination (locked — 2026-09-16):** they flee to **[[Occidens]]** (see [[Successor States]]; Faustina's birth state and the west-coast slave ports).
 - **No navy.** [[Constantine Aurelian]] is left without one, and other powers begin to **raid his coastline**.

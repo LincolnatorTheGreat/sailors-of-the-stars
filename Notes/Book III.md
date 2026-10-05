@@ -85,6 +85,49 @@ The Book III share of [[Books 3-4]] § Political Payload: **offensive military c
 
 Book label only (CO-28 Part 4.6; how each one falls is not invented): the Book III fall of Severiana and Occidens touches [[Fulvia]], [[Vipsania]], [[Vestia]] and [[Fabia]].
 
+## The amphibious invasion of Occidens (locked — 2026-10-01; CO-48)
+
+*Locked — 2026-10-01 (Lincoln).*
+
+### Steamships at scale
+
+- **There are small numbers of steamships in [[Book II]]; Book III has steamships at scale.** That is what the spine's "steamships become operational" means.
+
+### Complete strategic surprise
+
+- **Book III uses the steamships to perform an amphibious invasion of [[Occidens]].**
+- **This achieves complete strategic surprise.** **The colonist-led navy, with satellite navigation and weather tracking, was able to sail confidently through open ocean, and then directly to the Occidens capital.**
+
+### Fabia's workshops
+
+- **They nearly capture [[Fabia]]**, **and destroy her workshop, and the workshops used to mass-produce the slave collars and their controllers**, **before the Occidens army finally pushes them back out of the capital.**
+
+### The sales records
+
+- **They also capture Fabia's sales records for controls and wardstones**, **to hand to the underground railroad network**, **to break the controllers and geo-gates on the slave collars.**
+
+### Why the sea: the coastal marshland
+
+- **There is a nearly impassable marshland in the coastal areas between [[Aurelia]] and Occidens.**
+- **It is not until their naval and amphibious capacity grows that a true land invasion of Occidens becomes possible.**
+- **The invasion of Occidens is fully naval and amphibious** (locked — 2026-10-01). **The eventual land invasion is not through the pass**, which **is narrow and can't carry the logistics for a full invasion.**
+
+### The pass airbase
+
+*Locked — 2026-10-01 (Lincoln).*
+- **The mountain pass (Lucius's old conquest, retaken by Occidens) is taken back in Book III**, along with **the fortress on the other side.**
+- **They are used to build an airbase within reach of Occidens' heartlands**, **to start wreaking havoc from the air, and by special forces with air transport** ([[Air Arm]]).
+- **This marshland is also filled with man-eating [[Lamias|lamia]] tribes, which can swim underwater and ambush people in the marshes.**
+
+### How it fits (derived — CO-48; for review)
+
+- **The route Publius stumbled on, used on purpose.** [[Publius Gloriosus Pulcher]] slipped through Aurelia's patrol net by getting lost in the open ocean, where no local navy sails. Months later, with satellite navigation and weather tracking, the colonists do deliberately what he did by accident. And Occidens, like Aurelia, isn't watching the open sea.
+- **The stalemate breaks.** The river-logistics rule is why the successor states never conquered each other in centuries ([[Geography]]; locked, Part 5c). Steamships with satellite navigation reach the one capital that sits on the sea, and the old balance goes with it. This first strike is still pushed back out of the capital: workshops, records and a near-capture, not yet a conquest.
+- **The first national legion is Naevius's last gift.** The spymaster's final sabotage hands Constantine a professional legion that owes nothing to any house. That's the seed of a sovereign army just as the coastal houses revolt, and it's the reverse of the feudal house-legion politics of Book I ("release their house legions").
+- **Two ways round the marsh.** The pass can't feed an army, but it can feed an airfield. So Occidens is attacked from the sea by landing and from the mountains by air, never overland.
+- **The sales records turn Fabia's engineering against her.** Her collars are geo-gated to a property wardstone and fired by remote charm ([[Fabia]]). A list of who bought which controllers and wardstones is a map of every collar the railroad can break.
+- **Loose ends from Publius.** Early in Book III, Fabia bought the colonists' shock-collared POWs from [[Publius Gloriosus Pulcher|Publius]] to study the collars. Her workshop is where they'd be, and the colonial collars may be among what is destroyed or recovered ~~(only if wanted)~~. *Locked — 2026-10-02 (CO-47): Aurelia finds POWs and collars when Occidens falls; some were uncollared and resold, others kept collared by Fabia for study.*
+- **The underground railroad** is presumably [[The Imperial Nursemaids]]' network ("secret basements on an underground railroad for smuggling slaves out of the country"), now working against Occidens's collars. Confirm.
 ## Other Book III placements (locked — 2026-09-24; CO-28)
 
 - **[[Orithyia]]'s climactic duel** (Cloudrunner's mother betrays her) — **late in Book III's air war**. Lock text stays on [[Book II#Manned fixed-wing aircraft and the wyvern-order air war (locked — 2026-09-19)|Book II § Manned fixed-wing aircraft]] · [[Orithyia]] · [[Cloudrunner]] · [[Saxton Hale]].
