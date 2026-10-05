@@ -3,7 +3,7 @@ type: research
 title: Platonic_Mages
 researchType: worldbuilding
 created: 2026-09-12
-modified: 2026-09-12
+modified: 2026-10-05
 tags:
   - sailors-of-the-stars/Race/Human
   - sailors-of-the-stars/Tradition/Platonic_Mages
@@ -15,6 +15,9 @@ tags:
 
 Human geometric sigil tradition; nested 3D forms; limited personal mana; slow artillery role; expensive pre-assembled enchanted items. Lucius and Marcus Hale are accomplished practitioners.
 
+## Procedural and higher-dimensional spell matrices (locked — 2026-10-02; CO-49)
+
+*Locked — 2026-10-02 (Lincoln).* In the later books, [[Constantine Aurelian|Constantine]] realizes that **spell matrices can procedurally generate more complex spell matrices**, which lets him cast **extremely complicated magic**. **Working with computers, he engineers higher-dimensional spell matrices that pack more complex nested solids into fewer nested levels**, so the spells are **more efficient and more specific in their effects**. See [[Constantine Aurelian#Why three dimensions — the derivation (locked — 2026-10-02; CO-49)|Constantine § Why three dimensions]].
 ## Related
 - [[Magic Systems]] · [[World Bible]] · [[Authorial intent]] · **[[Platonic Mage-Witches]]** (the hybrid witch sub-school — locked — 2026-09-19)
 

@@ -2,6 +2,8 @@
 
 > [!NOTE] Scene notes for [[01-01 The Tutor's Proof]]. Blocking and beats live here; the scene file is the manuscript.
 
+> [!NOTE] **Preceded by (locked — 2026-10-03; CO-49):** a two-chapter prologue — [[The Pillow - Notes|The Pillow]] (the childhood flashback, ending on the wish to break Euclid) and [[Breaking Euclid - Notes|Breaking Euclid]] (Constantine explains the proof, and why it matters, to Ruth).
+
 ### Scene blocking (2026-09-17)
 
 **Setting (locked — 2026-09-17):** a private study room in the palace — one slate board on a stand, scrolls and older students' books on a side table, a single window, early light. An established, routine room for these lessons.

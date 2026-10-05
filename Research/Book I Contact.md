@@ -69,6 +69,7 @@ Cut to the sweating tutor reporting to an annoyed [[Naevius]]: the boy *just bro
   - Together they set up the second tutor's fallback: *"if the math isn't wrong, are the Christians actually right?"*
 - **Magic.** Platonic magic depends on geometric forms; if geometry is not unique, neither may be magic. This is a possible route past Constantine's visualisation block in later books.
 - **Colonists.** Curved geometry is the foundation of general relativity, the subject of [[Marcus Hale]]'s textbook. Marcus learning that the boy independently opened that door is a candidate payoff.
+  - **Payoff (locked — 2026-10-02; CO-49):** from the math of general relativity, Constantine later derives that only a three-dimensional universe has inverse-square gravity and stable elliptical orbits. **Marcus is delighted**, presents **the anthropic argument**, and leaves intelligent design open. See [[Constantine Aurelian#Why three dimensions — the derivation (locked — 2026-10-02; CO-49)|Constantine § Why three dimensions]].
 
 The first tutor is never seen again. A replacement arrives. Constantine concludes yet another teacher left because he was not worthy.
 

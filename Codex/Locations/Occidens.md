@@ -74,6 +74,9 @@ tags:
 ## Book II — raiding with the stolen navy (locked — 2026-10-01; CO-48)
 
 *Locked — 2026-10-01 (Lincoln).* **Occidens is doing naval raiding in [[Book II]], using the stolen Aurelian navy and the defecting crews to do so** (the coastal houses that fled here with their ships — [[Book II#Naval lead-in (locked — 2026-09-16; hull/armament 2026-09-17)|Book II § Naval lead-in]]).
+## The Neoplatonists and curved space (locked — 2026-10-02; CO-49)
+
+*Locked — 2026-10-02 (Lincoln).* **The Occidens Neoplatonists are still screeching at the idea that space itself can be curved at all.** Their school holds geometric Forms to be eternal and necessary ([[Book I Contact#The proof (locked — 2026-09-16)|Book I Contact § The proof]] and its implications). See [[Constantine Aurelian#Why three dimensions — the derivation (locked — 2026-10-02; CO-49)|Constantine § Why three dimensions]].
 ## Open
 
 - Individual philosopher names of the academies: OPEN — do not invent ([[Successor States]]).

@@ -3,7 +3,7 @@ type: research
 title: Techno-Puritanism
 researchType: worldbuilding
 created: 2026-09-12
-modified: 2026-09-26
+modified: 2026-10-05
 tags:
   - sailors-of-the-stars/Book/I
   - sailors-of-the-stars/Canon/Locked
@@ -56,6 +56,7 @@ This AI-facing design is not coincidental to the story's premise: Techno-Puritan
 - God is a single entity, but best modeled as a **Heavenly Host with a singular leader** (angels) — the **Agents of Providence**, colloquially "the future police."
 - They "watch over the elect, rewarding acts that increase the potentiality of future man."
 - **Good is defined as actions which expand the potentiality of man.** (Sin is therefore that which contracts future human potential; see the tracts on "we need more sins" and "sins aren't equal.")
+- **Causality as a time loop (locked — 2026-10-02; CO-49):** **in TP theology, causality is a time loop: a future God reaching back to ensure its own creation in the past.** So **"who created the universe?" becomes a chicken-and-egg problem**, which is why [[Marcus Hale]] leaves intelligent design open when Constantine derives why the universe has three dimensions ([[Constantine Aurelian#Why three dimensions — the derivation (locked — 2026-10-02; CO-49)|Constantine § Why three dimensions]]).
 
 ### 2.4 Iterative Prophecy
 - God reveals Himself "as best he can" given the technological, theological, and social context of a time and place. Even modern humans cannot fully understand God.

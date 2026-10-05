@@ -157,7 +157,7 @@ That better idea is his own ambition, declared publicly for the first time: to b
 
 ### After, privately
 
-*Locked — 2026-09-13.* He is not sure it was enough — the declaration doesn't come with confirmation attached, and he knows it. [[Felix Aurelian]] embraces him in tears and tells him he has made him the proudest father of his son's bravery in the whole universe, whatever his own worth as a coward beside it — Felix's honest self-assessment does not dilute the pride, it is what makes the pride land as real rather than reflexive parental praise. [[Lucius Aurelian]], who first told him on arrival at the manor that he was worthy and had been robbed of his tutelage by the spymaster, tells him now that he has completed the philosophical argument from [[01-29 Two Catches Only]] — and that the student has finally surpassed the teacher. **This is the same shape as [[Narcissah]] surpassing [[IIreduss|II'red'uss]] (see her sheet, § Learning without ego), on the opposite side.** See [[Techno-Puritanism]] § 5.6.
+*Locked — 2026-09-13.* He is not sure it was enough — the declaration doesn't come with confirmation attached, and he knows it. [[Felix Aurelian]] embraces him in tears and tells him he has made him the proudest father of his son's bravery in the whole universe, whatever his own worth as a coward beside it — Felix's honest self-assessment does not dilute the pride, it is what makes the pride land as real rather than reflexive parental praise. [[Lucius Aurelian]], who first told him on arrival at the manor that he was worthy and had been robbed of his tutelage by the spymaster, tells him now that he has completed the philosophical argument from [[01-29 Two Catches Only]] — and that the student has finally surpassed the teacher. **This is the same shape as [[Narcissah]] surpassing [[IIreduss|II'red'uss]] (see her sheet, § Learning without ego), on the opposite side.** See [[Techno-Puritanism]] § 5.6. *(2026-10-02, CO-49: the second embrace. The first, after the abdication at the end of Book I, was **a father finally allowed to say he is proud** of him ([[#The block — his father's scream (locked — 2026-09-16)|§ The block]]). **This one recognizes his unbelievable bravery, from Felix's perspective as a coward.**)*
 
 #### The pride-trap this creates
 
@@ -363,7 +363,8 @@ Constantine is the exception the court failed to finish smothering:
 - Platonic magic relies on **precise visualization of geometric solids** ([[Platonic_Mages]]).
 - When Constantine tries to do magic, **all he can see in his mind is his father screaming at him** ([[01-12 The Peace Offering]]).
 - This is the problem **later**, when [[Lucius Aurelian]] tries to teach him, after Constantine asks near the end of Book I (penultimate beat; the final scene is Faustina's reveal).
-- How it resolves: **OPEN.** Do not invent.
+- ~~How it resolves: **OPEN.** Do not invent.~~ **How it resolves (locked — 2026-10-02; CO-49):** **the block fades in early [[Book II]]**, **after his father embraces him at the end of [[Book I]]** and tells him that **his scolding was forced by [[Naevius]] on pain of death**, and that **this whole time he wanted nothing more than to tell Constantine how proud he was of his brilliant son, but he was too much of a coward to do it before** ([[Felix Aurelian]]). **The embrace comes right after the abdication, before Lucius's declaration and the proposal** (locked — 2026-10-02).
+  - *(derived — CO-49; for review)* The block was his father's scream standing in for the geometry. Once the scream is known to have been forced, and the father behind it is proud of him, there's nothing left in the way of seeing the solids. It fades rather than snapping, because a childhood's worth of berating doesn't vanish in one embrace. Then the later books build past ordinary visualisation entirely (§ Why three dimensions).
 
 ## The electromagnetic/plasma specialization (2026-09-19; un-boxed 2026-09-19)
 
@@ -415,6 +416,57 @@ Ties together several threads as a major scene:
 - **The constitutional monarchy (locked — 2026-10-01):** **at the end of Book II a new constitutional monarchy is implemented, with Constantine and [[Sasha Veld|Sasha]] as the monarchs** (Sasha as **empress consort**). **Abolition is one of its clauses**, alongside **freedom of speech, the right to bear arms, protection from search and seizure without a warrant or probable cause, jury trials and more.** **It works because the monarch himself pushes to limit his own powers**; **only the clever senators see that it ties their hands too**, though his **veto powers** already did. **A significant stretch of Book II is the senatorial debates and politicking around the constitutional convention.**
 
 See [[Book II#The land war with Severiana, and Naevius's blackout (locked — 2026-10-01; CO-48)|Book II § The land war with Severiana]].
+## Why three dimensions — the derivation (locked — 2026-10-02; CO-49)
+
+*Locked — 2026-10-02 (Lincoln).*
+
+### The result
+
+- **From the math of general relativity, Constantine derives that only a three-dimensional universe has gravity falling off as the inverse square of distance**, **and that only in three dimensions are elliptical orbits stable.**
+- **It is related to his childhood proof** ([[Book I Contact#The proof (locked — 2026-09-16)|Book I Contact § The proof]]): **Euclidean geometry only works on the flat; on every other surface, the works of Euclid break.** Flatness was one consistent choice among several. So, now, is three.
+
+### What it argues
+
+- **There is a character argument for intelligent design from this principle**: of all the possible universes, the one that exists is the one where planets can orbit.
+- **There is also the argument that life as we know it could only have manifested in a three-dimensional universe.**
+
+### Marcus's answer
+
+- **[[Marcus Hale|Marcus]] is delighted that Constantine derived the result from the math of general relativity.**
+- **Marcus presents the anthropic argument**: only a three-dimensional universe could produce anyone to ask the question.
+- **Marcus leaves the question of intelligent design open.** **In Techno-Puritan theology, causality is a time loop: a future God reaching back to ensure its own creation in the past** ([[Techno-Puritanism]]). **At that point, "who created the universe?" becomes a chicken-and-egg problem.**
+
+### The Occidens Neoplatonists
+
+*Locked — 2026-10-02 (Lincoln).* **The [[Occidens]] Neoplatonists are still screeching at the idea that space itself can be curved at all.**
+
+### Later books — spell matrices that build spell matrices
+
+*Locked — 2026-10-02 (Lincoln).*
+- **Constantine's visualizations become more advanced in the later books.**
+- **He starts being able to cast extremely complicated magic by realizing that spell matrices *can procedurally generate more complex spell matrices*.**
+- **So he works with computers to start engineering higher-dimensional spell matrices**, **which pack more complex nested solids into fewer nested levels of the spell**, **making them more efficient and more specific in their effects** ([[Platonic_Mages]]: the tradition's nested 3D solids).
+
+### The physics, precisely (derived — CO-49; for review)
+
+*Claude's correction of the first statement of the idea ("in all other universes orbits must be perfectly circular to be stable"). The corrected version is stronger:*
+- **Gravity spreads over the surface of a sphere**, so in *n* spatial dimensions it falls off as 1/r^(n−1). Only n = 3 gives the inverse square.
+- **Bertrand's theorem (1873):** only the inverse-square law and a spring law make every bound orbit close. So closed ellipses belong to three dimensions.
+- **Two dimensions:** gravity goes as 1/r. Orbits are stable and nothing can ever escape, but non-circular orbits never close: they precess in rosettes forever.
+- **Four or more dimensions (Ehrenfest, 1917):** **no stable orbits at all, not even circular ones.** The slightest nudge sends a planet into its star or out of the system. Atoms fail the same way, with no stable ground state.
+- **Life (Whitrow, 1955):** in 2D a gut cuts an animal in two and nerves can't cross, and only odd dimensions of three or more carry clean, sharp signals (Huygens' principle). Three is the lowest dimension where complex wiring and clear signalling both work.
+- **The relativity tie:** Einstein built general relativity on Riemann's non-Euclidean geometry, the door Constantine opened as a boy. In curved spacetime orbits don't quite close either: Mercury's perihelion precesses about 43″ a century. Euclid is the flat-space ideal and Newton's ellipse the weak-gravity ideal, and our universe sits almost exactly where both work.
+- **One nuance in "Euclid breaks":** on curved surfaces, the propositions that don't use the parallel postulate (roughly the first 28 of Book I of the *Elements*) still hold. Only the parallel-dependent theorems fail. As a character line, "Euclid only works on the flat" stands.
+
+### How it fits (derived — CO-49; for review)
+
+- **The next rung of the proof's theology.** Book I Contact already reads the proof as supporting **a contingent creation: a free Creator chose the rules** (§ Implications, proposed). Geometry first (flatness is a choice), then dimension (three is a choice, and the only one where anything works).
+- **The payoff the vault already marked.** Book I Contact lists "Marcus learning that the boy independently opened that door" (curved geometry, the foundation of general relativity, the subject of Marcus's textbook) as a candidate payoff. This is that payoff.
+- **Space is three-dimensional; the spell isn't.** Constantine proves physical space must be 3D for anything to exist, then builds spells in more dimensions than space has. A spell matrix is a mathematical object, not a place, so the mind isn't bound by the universe's dimension count.
+- **Why four dimensions is the rich one.** In 3D there are five regular solids, the Platonic solids themselves. In 4D there are six regular polytopes, including the 24-cell, which has no 3D counterpart. In 5D and above there are only three (simplex, hypercube, cross-polytope). So the first step up is also the richest, and later steps buy compression rather than new forms.
+- **A spell that writes spells is a compiler.** Procedural generation is recursion: a small matrix that unfolds into a larger one. It's the computing education of Book I (relay computer, the zeppelin brains, the fluidic machines) turned into magic. Constantine plays the engineer, and the computer works out the geometry.
+- **Heresy squared.** If curved space makes the Neoplatonists screech, a man casting through four-dimensional solids is worse.
+- **The time loop is consistent with existing doctrine.** The Techno-Puritanism page already frames Providence as reaching back through time, and heaven as retrocausal upload by a future, God-become humanity.
 ## Who knows about the warheads (locked — 2026-09-25; CO-29)
 
 - **Constantine and [[Lucius Aurelian|Lucius]] know** about the colonists' nuclear warheads, from the Book I terror ladder ([[01-72 The Terror Ladder]]).
