@@ -2,7 +2,7 @@
 type: note
 title: Working With AI Assistants
 created: 2026-09-12
-modified: 2026-09-29
+modified: 2026-10-05
 tags:
   - sailors-of-the-stars/Canon/Locked
   - sailors-of-the-stars/Flow/Guide
@@ -145,4 +145,4 @@ bucket is the one that gets skipped and causes the most damage.
 Lists like [[Appendix A]] rot when maintained by editing. Re-derive them by
 reading the pages the markers live on, then cite each row.
 
-Related: [[README]] · [[Canon Locks and Open Names]]
+Related: [[README]] · [[Canon Locks and Open Names]] · [[Change Order Standards]]
