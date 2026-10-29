@@ -173,7 +173,7 @@
 
 **Where they came from** ([[Core Premise]], locked):
 - A sublight colonisation mission from a Christian [[Techno-Puritanism|Techno-Puritan]] future Earth, aiming for an *uninhabited* world in Alpha Centauri; they found it inhabited.
-- *Astrassil* is the single **pioneer ship** — a couple of hundred people — sent ahead to arrive decades early and prepare infrastructure. The main colony fleet follows, tens of thousands of colonists living in **full-dive VR pods**; the runabout *Yumebari* ([[Yume-tan]]) ~6 months behind.
+- *Astrassil* is the single **pioneer ship** — a couple of hundred people — sent ahead to arrive decades early and prepare infrastructure. The main colony fleet follows, tens of thousands of colonists living in **full-dive VR pods**; the runabout *Yumebari* ([[Yume-tan]]) carried mounted inside *Astrassil*.
 - **Why they want land:** pro-natalist faith — colonists cannot have or raise children in pods; the land grant means finally living the command to be fruitful. "A concrete, human answer when locals ask why the sky-people are so eager to settle: they want to start families."
 - **Drive discipline (PROPOSED, [[Book I — Structure Draft]]):** Marcus's arrival story and the VR-colosseum flashback must **never name or think about the drive's mechanism**; deceleration is "slowing into the system," no pulses, no charges. The manor-arrival disclosure of mission architecture (including the trailing fleet) must stop short of drive physics ([[Book I Contact]]).
 
