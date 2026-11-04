@@ -2,7 +2,7 @@
 type: note
 title: AI Roster
 created: 2026-09-12
-modified: 2026-09-27
+modified: 2026-11-04
 tags:
   - sailors-of-the-stars/Canon/Locked
   - sailors-of-the-stars/Flow/Index
@@ -33,7 +33,7 @@ In-system mutual backup before Edith docks: Aelindoriel, Yume-tan, Jīnshū, Mim
 - [[Utsutsu]] — Yume-tan's carried spaceplane; petite sidekick magical girl; Utsu-chan. Not a ship.
 - [[Richter]] — Away-team VTOL; later fat-core swarm admiral; later SF spaceplane; undead talking head is a second body
 - [[Curt Lemon]] — Cartoon Curtis LeMay; takes the swarms when the main ship arrives
-- [[Taillights]] / "Tails" — Away-team ATV truck (Stig-successor; locked)
+- [[Taillights]] / "Tails" — Away-team ~~ATV~~ truck, a general-purpose planetary rover (CO-52) (Stig-successor; locked)
 
 ## Personal AR Agents
 Live in the pocket tablet, not the frames. Nightly radio backup to the nearest ASI.

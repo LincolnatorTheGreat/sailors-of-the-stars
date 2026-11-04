@@ -2,7 +2,7 @@
 type: note
 title: Book I Outline
 created: 2026-09-16
-modified: 2026-09-29
+modified: 2026-11-04
 tags:
   - sailors-of-the-stars/Book/I
   - sailors-of-the-stars/Flow/Outline
@@ -231,7 +231,9 @@ CO-34 Part 9 (Lincoln): the replacement killer needs **more interlude chapters**
 
 - The killer's attack is disguised as **"bandits" on the road**.
 - It is foiled by **[[Taillights]] soundly outmanoeuvring and outrunning the bandits**.
-- *(derived — CO-34)* Taillights is the ATV-scale away-team truck AI: terse, and a successor to "the Stig". Its off-road agility against mounted men is the set piece. It carries a pintle mount for a machine gun, but the point here is that **driving** wins, not firepower.
+- **The roadblock (locked — 2026-11-04; CO-52):** **Taillights jumps in the road ambush.** **The "bandits" had set up a roadblock, and had a tree ready to block the way back.** **He just drove straight through, and jumped the roadblock** ([[Taillights#The thrusters (locked — 2026-10-16; CO-52)|Taillights § The thrusters]]).
+- *(Derived — CO-52; for review.)* It keeps the CO-34 lock intact, "driving wins, not firepower": the jump is driving. A closed trap front and back is exactly what a jump answers, and the felled tree behind them is never needed.
+- *(derived — CO-34)* Taillights is the ~~ATV-scale~~ away-team truck AI (CO-52: a larger, light rover): terse, and a successor to "the Stig". Its off-road agility against mounted men is the set piece. It carries a pintle mount for a machine gun, but the point here is that **driving** wins, not firepower.
 - *(derived — CO-34)* An early attempt. Suggested after ch. 45 The Relay Computer, and after the "killer unleashed" chapter if adopted. *(Accepted rev. 12; Part 10.)*
 
 - **NEW CHAPTER (insert after ch. 46, before ch. 47) — The Orrery Lesson** (working title; **locked — 2026-09-29; CO-37**) [Galla] — [[The Orrery Lesson - Notes]]: the camera orrery lesson (after Kepler and Newton, ch. 45); **Galla heads home from the barn and the assassin catches her on the way.** Ch. 47 follows with Helen's reaction to her body. *(Notes only; Lincoln places the scene in Obsidian.)*

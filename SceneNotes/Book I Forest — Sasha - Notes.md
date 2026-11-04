@@ -34,6 +34,12 @@ Grizzled, eyepatch, scars radiating from under it — the same man the spymaster
 
 The assassin leader: *"AFTER THEM, YOU FOOLS!"* Richter keeps playing and circling as a distracting target, spooking the horses. [[Marcus Hale]] takes Jack's rifle and spare ammunition and shoots at chasing horsemen from the vehicle. Horses beat the truck in dense trees. On the road, Taillights opens the throttle and leaves them behind entirely.
 
+#### The jumps (locked — 2026-10-16; CO-52)
+
+*Locked — 2026-10-16 (Lincoln; CO-52).* **[[Taillights]]'s jumps appear in the forest chase**: short bursts from his rotating detonation thrusters, the same ones that land him after a drop ([[Taillights#The thrusters (locked — 2026-10-16; CO-52)|Taillights § The thrusters]]). **They spook, and even injure, horses that are close enough.**
+- *(Derived — CO-52; for review.)* The horses beat the truck in dense trees (§ The chase); the jumps are how he keeps them off until the road. The blast that scatters the riders is also a hazard to anyone on foot, and every jump jolts the back seat, where Helen and Jack are working on Ruth.
+- *(Derived — CO-52; for review.)* His entrance "through the canopy" (§ Taillights extraction) is a drop from Richter with a retro-burn: the reader sees the thrusters land him before they see them jump.
+
 #### Ruth's pulse (locked — 2026-09-11)
 
 Constantine's lifelong comfort habit — he lets Ruth hold his hand and feel her heartbeat. In the truck he holds her hand. They were too busy managing the neck wound to put an EKG on her yet (MARCH: hemorrhage and airway first). His sobbing *Her heart stopped!* is the alert that they need the defibrillator right now. He feels the heartbeat stop and restart several times through his hand until she is stable enough for ascent.

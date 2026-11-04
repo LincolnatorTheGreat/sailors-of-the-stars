@@ -8,7 +8,7 @@ aliases:
   - the VTOL
   - undead Richter
 created: 2026-09-12
-modified: 2026-10-05
+modified: 2026-11-04
 tags:
   - sailors-of-the-stars/AI/Agent
   - sailors-of-the-stars/AI/VTOL
@@ -37,7 +37,7 @@ Battle-hungry and eager for duels of honor, otherwise a perfect noble gentleman 
 - Machine-gun turrets; **unguided** rocket pods. Guns can tag a moving armored humanoid. Unguided rockets cannot reliably ~~[sentence broken off here]~~ score the **direct hit** needed to injure a small, fast, **plate-armoured humanoid** (i.e. [[Kyouka]]). *(Completed — CO-34 rev. 20: the weakness is about Kyouka, not maneuvering targets in general. Unguided rockets **can** hit wyverns; contact-fuzed rockets are difficult against them but **possible, and even practical, with enough skill**, and **Richter has a great deal of skill** — rev. 21. See [[Air Arm#13.4 Correction — what Richter's rocket weakness actually means (locked — 2026-09-26; CO-34 rev. 20)|Air Arm § 13.4]].)* *(Amended 2026-09-29, locked: he reaches Terra **unarmed**. His **first armament** is the forward-firing, belt-fed rifle Sasha fits aboard *Astrassil* in ch. 19. The **turrets** and the **rocket-pod hardpoints** are fitted aboard *Astrassil* on the second ascent, Lucius's first (ch. 29), probably by Sasha. See § First armament.)*
 - **Powertrain (locked — 2026-09-26; CO-34 rev. 4):** his turbo-electric drive is a turbine that uses an **advanced rotating detonation engine (RDE) as the combustor**, the kind **that powers most colonial high-tech non-nuclear engines**. *(derived — CO-34)* Consistent with his locked **turbo-electric** ducted-fan tiltrotor: a turbine drives a generator, which drives electric fans. In the Book I turbine chapter, [[Sasha Veld|Sasha]] tells the smiths that a turbine like theirs, but of a different design, powers [[Taillights]] and Richter, and shows them a 3D-printed model ([[Book I Outline#New chapter 60 — Turbines|Book I Outline § Turbines]]; [[Colonial Side]] § 2.1).
 - Cruising speed and altitude far above wyvern capability; interception only realistic when flying slowly in a predictable place (CAS or hot extraction)
-- Fits the small ATV-scale truck in its cargo bay
+- Fits ~~the small ATV-scale truck~~ the truck (a larger but light rover, 1–1.5 t — [[Taillights#The rover (locked — 2026-10-16; CO-52)|Taillights § The rover]]; CO-52) in its cargo bay
 - Limited amphibious capability via inflatable pontoons
 - Receives aerial refueling from the spaceplane; refuels the truck
 
