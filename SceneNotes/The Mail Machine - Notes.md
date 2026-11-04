@@ -27,4 +27,4 @@
 **Crossbows — mass production and public sale** ([[Book I Industry#Part 4 — Steel-shafted crossbow bolts and compound crossbows (locked — 2026-09-26; CO-31)|Book I Industry § Part 4 — Crossbows]]):
 - Crossbows and ordinary bolts join the civilian catalogue with the galvanised mail and the saber.
 - The steel-shafted bolts go into **legion crates only**. **Steel-shafted bolts are not sold** (locked rev. 3).
-- *(derived — CO-31)* Bolt heads are hardened crucible-steel **bodkin points** from the same upsetting header; legion bolt bodies are **steel tube**, seam-welded on the spot-welder principle; compound crossbows need **cams** and **steel cable** from the mail machine's wire drawing.
+- *(derived — CO-31)* Bolt heads are hardened crucible-steel **bodkin points** from the same upsetting header; legion bolt bodies are ~~**steel tube**, seam-welded on the spot-welder principle~~ **cruciform in profile, press-forged** (CO-51, 2026-10-07); compound crossbows need **cams** and **steel cable** from the mail machine's wire drawing.

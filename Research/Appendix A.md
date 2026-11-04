@@ -3,7 +3,7 @@ type: research
 title: Appendix A
 researchType: worldbuilding
 created: 2026-09-12
-modified: 2026-10-05
+modified: 2026-11-04
 tags:
   - sailors-of-the-stars/Book/I
   - sailors-of-the-stars/Book/II
@@ -53,6 +53,7 @@ tags:
 | Gunship variants of the Sumpter and Clydesdale (Book IV onward) | [[Air Arm#Part 15 — Cargo aircraft with tail ramps (locked — 2026-09-26; CO-34 rev. 28)\|Air Arm § Part 15]] — **names OPEN; do not invent** (CO-34 flag 32) |
 | Fulvia's torpedo (also: where it enters the Book II naval programme; which Richter airframe drops it) | [[Fulvia#Last battle — the night torpedo-bomber attack on her convoy (locked — 2026-09-26; CO-34)\|Fulvia § Last battle]] — **name OPEN** (CO-34 flag 21) |
 | Particularly fertile bunny-girl witch (Tullia's coven; Rebecca dark mirror; inverted maternal / pregnancy-to-sacrifice fuel) | [[Witches]] · [[Tullia]] · [[Rabbit People]] — **name OPEN; do not invent** |
+| Constantine's head bodyguard (head of his *Scholae Palatinae*; the rest of the guard are deliberately unnamed) | [[Book II#The Praetorians abolished — the Scholae Palatinae (locked — 2026-10-09; CO-51)\|Book II § The Praetorians abolished]] — **OPEN** |
 | Empress Sasha's ladies-in-waiting | [[Sasha Veld#Her ladies-in-waiting\|Sasha § Her ladies-in-waiting]] — **names OPEN; do not invent** (CO-48) |
 | Loyal traditionalist noble house that walked out of Sasha's negotiation (its name, its head, his son) | [[Sasha Veld#No dresses at court\|Sasha § No dresses at court]] — **OPEN; do not invent** (CO-48) |
 | Legate of the Occidens-pass fortress garrison (pulled by Naevius; arrives after the capital falls; his legion becomes the first national Aurelian legion) | [[Lucius Aurelian#Border war and the spymaster (locked — 2026-09-16)\|Lucius § Border war]] · [[Book II]] § Naval lead-in — **name OPEN; do not invent** (CO-48). Not the historical IX Legion legate. |

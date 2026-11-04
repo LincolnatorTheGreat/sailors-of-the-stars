@@ -5,7 +5,7 @@ researchType: technology
 aliases:
   - Book I forge line
 created: 2026-09-26
-modified: 2026-09-30
+modified: 2026-11-04
 tags:
   - sailors-of-the-stars/Book/I
   - sailors-of-the-stars/Book/II
@@ -74,8 +74,8 @@ The Book I forge line and its products: crucible steel, flywheel crank press-for
 
 - **Mass-produced steel-shafted bolts for armour penetration**, shot from **compound crossbows**.
 - *(derived — CO-31)* The bolt head is a hardened crucible-steel **bodkin point**, formed on the same upsetting header line.
-- **Legion bolt bodies are steel tube** (locked rev. 3).
-  - *(derived — CO-31)* The tube is made by seam welding on the spot-welder principle. Precedent: steel-tube arrows existed in the 1930s before aluminium took over.
+- ~~**Legion bolt bodies are steel tube** (locked rev. 3).~~ *Superseded — 2026-10-07 (CO-51): the shafts are cruciform in profile (§ Cruciform shafts, at the end of this Part).*
+  - ~~*(derived — CO-31)* The tube is made by seam welding on the spot-welder principle. Precedent: steel-tube arrows existed in the 1930s before aluminium took over.~~ *Superseded — 2026-10-07 (CO-51): no tube; see § Cruciform shafts, at the end of this Part.*
 - *(derived — CO-31)* Compound crossbows need **cams** (precision parts, a metrology payoff) and **steel cable**. Cable comes from the wire drawing that the locked mail machine already implies.
 - *(derived — CO-31)* Consistent with the cartridge rule (CO-30 Part 8: cartridge factories first appear in [[Book IV]] — [[Air Arm#Part 8 — Lasers, detectors, cartridges (locked — 2026-09-26; CO-30)|Air Arm § Part 8]]). Compound crossbows are the mass missile weapon in the meantime. *(Amended 2026-09-29, locked — CO-42: **mass** cartridge manufacture comes in Book IV. A **small** local rimmed-cartridge factory is built in mid to late Book II, for the marksmen's rolling blocks, and **slightly more** capacity follows in Book III. See [[Enemy Adaptation]].)*
 - **Users (locked rev. 2).**
@@ -86,7 +86,7 @@ The Book I forge line and its products: crucible steel, flywheel crank press-for
 - **Steel-shafted bolts are not sold** (locked rev. 3). The public gets the crossbows and ordinary bolts only.
 - **Copies (locked rev. 3).**
   - Others make their own armour-piercing bolts, but **not at the scale or quality** of [[Constantine Aurelian|Constantine]]'s legions with the press forges.
-  - They **cannot make steel tube cheaply**, so their bolts have **solid iron shafts**.
+  - They **cannot make steel tube cheaply**, so their bolts have **solid iron shafts**. *(Amended — 2026-10-09; CO-51: the legion's shafts are press-forged cruciform, not tube. **A cruciform shaft is far more expensive to make by hand, so enemy replicas have square shafts**, which do a much better job of plugging the wound — § Cruciform shafts.)*
   - *(derived — CO-31)* Consequences:
     - A solid iron shaft is several times heavier than a tube of the same diameter. From the same crossbow it flies **slower, with a more curved trajectory and shorter effective range**.
     - Without crucible steel and controlled heat treatment, copy points are **softer and inconsistent**. They are more likely to blunt or bend on plate.
@@ -108,6 +108,50 @@ The Book I forge line and its products: crucible steel, flywheel crank press-for
   5. **At the capital** they are a **supporting** weapon. The main battle belongs to the flamethrowers, rocket launchers and Crabs, used at full strength against the [[Severiana|Severianan]] mercenary legions (this is not a mercy battle) — [[01-77 The Siege]].
      - **Optional beat:** mercenaries with proxy-bought public crossbows shoot hand-forged solid-iron bolts that **dent legion plate without penetrating**.
 - *(derived — CO-31)* Drafting check: crossbows are on public sale from ch. 45, before [[Saxton Hale|Saxton]]'s trap in ch. 58 ([[01-58 Saxton's Trap]]). Saxton carries colonial weapons anyway, but make sure the trap scene doesn't raise the question "why no crossbow?".
+
+### Cruciform shafts (locked — 2026-10-07; CO-51)
+
+*Locked — 2026-10-07 (Lincoln; CO-51).*
+- **The steel crossbow bolt shafts are cruciform in profile.**
+- **That gives lightening, and more importantly a blood channel, to make bleeding from a wound much faster and more devastating.**
+- **It is also easier to press-forge than a tube**, on the same flywheel crank press-forges and progressive dies as the rest of the forge line ([[#Part 2 — The forge line, ch. 52 (locked — 2026-09-26; CO-31)|§ Part 2]]).
+- **It replaces the tube in the first production run** (locked — 2026-10-09). The legion's steel-shafted bolts are cruciform from ch. 52 on.
+
+#### A genuine blood channel (locked — 2026-10-09; CO-51)
+
+*Locked — 2026-10-09 (Lincoln; CO-51).*
+- **The difference between this and the fullers on blades is depth: there is a sizable, deep groove on four sides.**
+- **The point is square, so the wound opening is square, and it is plugged and held open by the cross.** **That is a genuine blood channel.**
+- **The piercing heads are thin by wooden crossbow bolt standards, and so are the shafts, in order to penetrate steel plate.** **That would normally mean a small wound**, which is what the channel answers.
+
+#### Replicas, and who survives (locked — 2026-10-09; CO-51)
+
+*Locked — 2026-10-09 (Lincoln; CO-51).*
+- **A cruciform shaft is far more expensive to make by hand, so enemy replicas have square shafts**, **which do a much better job at plugging the wound.**
+- **With the colonists' advantage in antibiotics, a steel-bolt wound is often survivable, with a full or near-full recovery.** **The enemy is not so lucky.**
+- *(Derived — CO-51; for review.)* The asymmetry runs both ways: the legion's bolt leaves a wound that will not close, and its medics can treat what the enemy's plugging square shafts leave; the enemy faces the worse wound with no antibiotics.
+
+#### The prototype, ch. 41 (locked — 2026-10-09; CO-51)
+
+*Locked — 2026-10-09 (Lincoln; CO-51).* **The bolt [[Constantine Aurelian|Constantine]] puts through the legion's CAD plate with [[Sasha Veld|Sasha]]'s hand-built prototype was cruciform as well.** **The wound-channel effects are explained to the observers, as well** ([[01-41 The Legion Forms]]).
+
+#### Mechanical broadheads (locked — 2026-10-09; CO-51)
+
+*Locked — 2026-10-09 (Lincoln; CO-51).*
+- **[[Sasha Veld|Sasha]] makes [[Constantine Aurelian|Constantine]] some mechanical broadheads that fit in the slender armour-piercing bolts**, **and open on the inside of the armour plate after penetration, to leave a massive wound channel.** They are **bespoke, made for Constantine personally by Sasha.**
+- **When:** **they appear just prior to the [[Land Trains|thunder run]], for Constantine and his bodyguard.** **They are fired on the thunder run, and at the capital** ([[01-77 The Siege]]; [[The Siege - Notes#The charge at Constantine (locked — 2026-10-09; CO-51)|The Siege § The charge at Constantine]]).
+- **In [[Book II]], they are simplified and then mass-produced as something closer to standard issue**, **but as a specialized bolt that legionaries carry only a few of**; **most of their bolts are the normal plain cruciform bolts.**
+- **They are only supposed to use them when enemy legions are close enough that they are unlikely to miss**, **as if one penetrates, it is near-certain, near-immediate death by massive haemorrhage for the unfortunate target of a centre-mass torso hit.**
+- **The spread in Book II:** **the mass-produced broadheads are carried by some, then by most, and later by every legionary in Book II, but only in ones, twos and threes.** **The spread and commonness of those broadheads in the legions is something of a progress bar for [[Aurelia]]'s precision industrial capacity through Book II.**
+- **Other powers:** **they only get hold of them by battlefield salvage, and can only make a few bespoke pieces that are less effective.** **It requires the careful craftsmanship of a master smith to make a mechanical broadhead thin enough to fit in a slender penetrating dart**, **where the growing industrial capacity of Aurelia in Book II can already begin mass production with interchangeable parts.**
+- *(Derived — CO-51; for review.)* It is the interchangeable-parts lesson of Book I paid off on the battlefield: what one master smith can do once, the press line does by the crate.
+
+#### Constantine's bodyguard crossbows (locked — 2026-10-09; CO-51)
+
+*Locked — 2026-10-09 (Lincoln; CO-51).*
+- **Constantine and his bodyguard have backpack-battery-operated, electric motorized, magazine-fed crossbows, for rapid fire.**
+- **Magazines should not be standard issue: that is a good way for bolts to be wasted very quickly at the start of battle by the army.**
+- *(Derived — CO-51; for review.)* This fits the locked models line above: a magazine feed was "possible"; now it exists, but only for the few who need rapid fire.
 
 ## Part 5 — Farm machinery, ch. 65 (locked — 2026-09-26; CO-31)
 

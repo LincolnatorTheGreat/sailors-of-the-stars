@@ -2,7 +2,7 @@
 type: note
 title: Book II
 created: 2026-09-12
-modified: 2026-10-05
+modified: 2026-11-04
 tags:
   - sailors-of-the-stars/Arc/Kyouka_Helen_Faustina
   - sailors-of-the-stars/Book/II
@@ -46,6 +46,28 @@ Locked gate (2026-09-08): Peaceful official first contact happens **after** the 
 
 ---
 - **Classroom films (locked — 2026-09-28; CO-37):** a **pedal-powered film projector** with an electric light and an audio track; films of **Constantine teaching math and geometry**, the away team and other guest lecturers; the main characters' **agents become household names** (every schoolgoer has them as teachers); **Saxton**'s narrated wildlife documentaries from his glasses' footage; modern and AI video editing and generation make them superbly produced. [[Colonial Side#Classroom films (locked — 2026-09-28)|Colonial Side § Classroom films]].
+
+## The Praetorians abolished — the Scholae Palatinae (locked — 2026-10-09; CO-51)
+
+*Locked — 2026-10-09 (Lincoln; CO-51).*
+- **[[Constantine Aurelian|Constantine]], after capturing the capital, in early Book II, goes full *"Cohors praetoria delenda est"*** ("the Praetorian cohort must be destroyed") **on the blight that has been murdering his family for centuries**: the Praetorian Guard.
+- **The phrase is the exact mirror of Cato's *Carthago delenda est*.** It reads in-world: **the people are descended from actual Romans of about AD 110 who walked through a portal, so Rome's history came with them** (locked — 2026-10-09).
+- **He names his own guard after the personal guard of the emperor that the real Constantine formed after removing the old Praetorian Guard: the *Scholae Palatinae*.** Its men carried his repeating crossbows at the thunder run and the capital ([[The Siege - Notes#The charge at Constantine (locked — 2026-10-09; CO-51)|The Siege § The charge at Constantine]]).
+- **His head bodyguard is named** (name OPEN — [[Appendix A]]); **the rest are not.**
+- **The tribute (locked — 2026-10-09):** **the guards who saved [[Felix Aurelian|Felix]] offer Constantine a bound and helpless Felix as tribute when he marches into the city**, **presuming he would wish his father dead or captured if he was usurping the throne.** **Constantine did not appreciate this in the least.**
+
+### On the palace steps (locked — 2026-10-09; CO-51)
+
+*Locked — 2026-10-09 (Lincoln; CO-51).* At the end of [[Book I]], when Constantine marches into the city:
+1. **They hand him his father in chains.**
+2. **They get very nervous when Constantine hands his father to the legion behind him, and tells them to free him and restore his dignity.**
+3. **Then Constantine and his bodyguard shoot those praetorians dead with their crossbows and mechanical broadheads, right there on the steps to the palace.**
+4. **The whole court witnesses the finest armour in the land being effortlessly penetrated, and almost immediately killing their targets, unbelievably fast.** **The time to death shocks them, for chest wounds from such thin arrows:** **near-immediate blood gushing from the mouth, as the lungs are torn apart from the inside.** **That is not a normal arrow, to any knowledgeable observer.**
+- **POV (locked — 2026-10-09):** **[[Ruth the Maid|Ruth]]'s husband, as a courtier, watching all of the bribes he has sunk into the praetorians wash away in blood.** (He is unnamed — [[Appendix A]]; do not invent.)
+- **Sequence (locked — 2026-10-09):** the tribute at the gates comes first; Constantine frees Felix; then the face-to-face and the embrace ([[Felix Aurelian]]; CO-49).
+- *(Derived — CO-51; for review.)* Through his eyes the scene is also a set-up: the man who has just watched his investment in the Guard die on the steps is the man who joins [[Faustina Aurelian|Faustina]]'s treason in Book II and is hanged for it ([[Ruth the Maid]]).
+- *(Derived — CO-51; for review.)* It is the court's first sight of the broadheads, and Constantine's first act in the capital is to end the Guard's kingmaking in front of the people it served; the abolition in early Book II finishes the job.
+- *(Derived — CO-51; for review.)* The courtiers used "their influence in the Praetorian Guard" to confine [[Augustinian Aurelius|Augustinian]] and start the empire-wide revolt ([[Caesar Aurelian]]); the abolition closes that line of history. Even the Guard's one good deed, saving Felix, ends with them handing him over in chains to the man they took for a usurper: kingmakers to the last.
 
 ## Kitsune Ambassador Sequence
 

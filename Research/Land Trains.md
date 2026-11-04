@@ -5,7 +5,7 @@ researchType: technology
 aliases:
   - Land train
 created: 2026-09-26
-modified: 2026-10-05
+modified: 2026-11-04
 tags:
   - sailors-of-the-stars/Book/I
   - sailors-of-the-stars/Canon/Locked
@@ -35,7 +35,7 @@ tags:
   - The wagon's electrical system powers **ignition coils for arc lighters**, which light fuses without slow match.
   - The swivel gun's touchhole is fired by what amounts to an **electric soldering iron**.
   - *(derived — CO-30)* Precedents: the loggerhead, or firing iron, which predates slow match; the Roman *fustibalus* and *scorpio*.
-  - **Compound crossbows (locked — 2026-09-26; CO-31):** the thunder run is their **combat debut**, fired from the land-train wagons under the "anyone who fights them gets blasted" doctrine, with mass-produced **steel-tube, crucible-steel-pointed** armour-piercing bolts. See [[Book I Industry#Part 4 — Steel-shafted crossbow bolts and compound crossbows (locked — 2026-09-26; CO-31)|Book I Industry § Part 4 — Crossbows]].
+  - **Compound crossbows (locked — 2026-09-26; CO-31):** the thunder run is their **combat debut**, fired from the land-train wagons under the "anyone who fights them gets blasted" doctrine, with mass-produced **~~steel-tube~~ cruciform-shafted (CO-51, 2026-10-07), crucible-steel-pointed** armour-piercing bolts. See [[Book I Industry#Part 4 — Steel-shafted crossbow bolts and compound crossbows (locked — 2026-09-26; CO-31)|Book I Industry § Part 4 — Crossbows]].
 - **Legacy.** The land train becomes the model for later **Hussite-style war wagons**.
 - **Doctrine on the thunder run.** **Anyone who fights them on the run gets blasted.** An unreasonable amount of mercy has already been shown to traitors to the rightful heir. No non-lethal option applies on the run.
 

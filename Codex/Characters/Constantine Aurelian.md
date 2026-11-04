@@ -24,7 +24,7 @@ startingPoint: On the run after being discovered with Scripture; hidden brillian
 goal: "To be worthy — later declared publicly: to become the archetype every future brave, wise, and great leader and hero will be cut from."
 expectedChange: "Hidden brilliance → sanctuary → conversion late Book I → proposal/acceptance with Sasha (end of Book I; wedding TO CONFIRM) → abdication coda / Crown of Thorns / Faustina mask-off order per RULED 2026-09-16 → restorer who still asks if he is worthy → the Inversion speech → fall after Narcissah's forgive-then-laugh scheme and Apotheosis (A10/A11: believes he forgave too late) → rise OPEN (Felix answer superseded; replacement OPEN) → epilogue: son takes the podium against the Satyr's daughter in the Apotheosis-vs-tracts replacement debate (A12)."
 created: 2026-09-12
-modified: 2026-10-05
+modified: 2026-11-04
 tags:
   - sailors-of-the-stars/Arc/Constantine
   - sailors-of-the-stars/Book/Endgame
@@ -267,6 +267,8 @@ Source: [[Book I — Structure Draft]] §8 / §10 / §16.
   - **Centurions** carry **passive rectifier receivers** (crystal-set-style): receive-only, cheap, simple, easy to make.
   - **Only the legate** carries a **transmitter**.
 - **Kit from [[Sasha Veld]]:** minimap in visor (AI-assisted awareness); armour she personally forged; sword and halberd she trained him with; mostly uses the **billhook to capture men and pull shields down**.
+- **The new halberd (locked — 2026-10-09; CO-51):** **just before the thunder run, [[Sasha Veld|Sasha]] gives him a new pictorial titanium-damascus halberd, perfectly balanced as his old halberd was.** With it, his bodyguard's repeating crossbows and his own, he stops the mercenaries' suicidal charge at the capital, using himself as bait until the barbed-wire rockets are in position, and **personally dispatches their best three fighters in single combat** ([[The Siege - Notes#The charge at Constantine (locked — 2026-10-09; CO-51)|The Siege § The charge at Constantine]]). He also carries Sasha's bespoke mechanical broadheads ([[Book I Industry#Mechanical broadheads (locked — 2026-10-09; CO-51)|Book I Industry § Mechanical broadheads]]).
+- **His guard — the Scholae Palatinae (locked — 2026-10-09; CO-51):** **Constantine names his bodyguard after the personal guard of the emperor that the real Constantine formed after removing the old Praetorian Guard: the *Scholae Palatinae*.** **His head bodyguard is named** (name OPEN — [[Appendix A]]; do not invent); **the rest are not.** **In early [[Book II]], after capturing the capital, he goes full *"Cohors praetoria delenda est"*** ("the Praetorian cohort must be destroyed", after Cato's *Carthago delenda est*; locked — 2026-10-09) **on the blight that has been murdering his family for centuries** ([[Book II#The Praetorians abolished — the Scholae Palatinae (locked — 2026-10-09; CO-51)|Book II § The Praetorians abolished]]).
 - **Jack's "shoot the baby" lesson** (pre-ultimatum planning): he sees the logic, and **hates that it is correct**.
 - **Last beat (locked — 2026-09-16):** Near the end of Book I (penultimate beat; the final scene is Faustina's reveal), he asks Lucius to **teach him magic**. ~~**Open:** whether the request comes before or after [[01-80 The Crown of Thorns]].~~ **Locked 2026-09-16:** after [[01-80 The Crown of Thorns]] → magic request → Faustina reveal **FINAL** ([[Book I Outline]] ch. 81).
 

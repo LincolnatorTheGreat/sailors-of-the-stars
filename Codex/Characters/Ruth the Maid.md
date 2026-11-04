@@ -8,7 +8,7 @@ aliases:
   - Ruth
   - the prince's maid
 created: 2026-09-12
-modified: 2026-09-29
+modified: 2026-11-04
 tags:
   - sailors-of-the-stars/Book/I
   - sailors-of-the-stars/Canon/Locked
@@ -44,6 +44,7 @@ She is the only person who told him he was worth something. ~~That is why she di
 - He knows Ruth is an **Imperial Nursemaid** (public role). He does **not** know about the **[[The Imperial Nursemaids#Ladies of Our Martyr|Ladies of Our Martyr]]**.
 - He keeps his treason secret from her, because he knows she hates him and would report him immediately.
 - **Name: OPEN** — do not invent ([[Appendix A]]).
+- **On the palace steps (locked — 2026-10-09; CO-51):** at the end of [[Book I]], **he is the courtier through whose eyes the reader sees [[Constantine Aurelian|Constantine]] and his guard shoot the praetorians dead on the palace steps**, **watching all of the bribes he has sunk into the praetorians wash away in blood** ([[Book II#On the palace steps (locked — 2026-10-09; CO-51)|Book II § On the palace steps]]).
 
 - Constantine became the child she never got to keep.
 

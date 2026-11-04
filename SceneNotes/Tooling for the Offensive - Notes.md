@@ -14,5 +14,5 @@ Full lock: [[Land Trains#Land trains and the thunder run (locked — 2026-09-26;
 
 ### Crossbow combat debut (locked — 2026-09-26; CO-31)
 
-- The thunder run (ch. 74–77) is the compound crossbows' **combat debut**, fired from the land-train wagons under the "anyone who fights them gets blasted" doctrine. Legion bolts are steel-tube, crucible-steel-pointed armour-piercing loads.
+- The thunder run (ch. 74–77) is the compound crossbows' **combat debut**, fired from the land-train wagons under the "anyone who fights them gets blasted" doctrine. Legion bolts are ~~steel-tube~~ **cruciform-shafted** (CO-51, 2026-10-07), crucible-steel-pointed armour-piercing loads.
 - See [[Book I Industry#Part 4 — Steel-shafted crossbow bolts and compound crossbows (locked — 2026-09-26; CO-31)|Book I Industry § Part 4 — Crossbows]] · [[Land Trains]].
