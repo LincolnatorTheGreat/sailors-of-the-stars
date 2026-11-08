@@ -6,7 +6,7 @@ act: 1
 chapter: 1
 status: idea
 pov: "[[Constantine Aurelian]]"
-synopsis: "Prologue I: young Constantine learns Euclid, plays with Laelius, casts the bolt and loses his father's love and his best friend; he wishes he could break Euclid, and sees the warped patterns on his pillow."
+synopsis: "Prologue I: young Constantine learns Euclid, plays with Laelius, casts the bolt and loses his father's love and his best friend; gaslit by his tutors, he finds refuge in mathematics — ending on the anguished wish to break Euclid."
 characters:
   - "[[Constantine Aurelian]]"
   - "[[Laelius Terentius]]"
@@ -14,7 +14,7 @@ location: "[[The Imperial Capital]]"
 tags: []
 notesFile: StoryLine/sailors-of-the-stars/SceneNotes/The Pillow - Notes.md
 created: 2026-10-03
-modified: 2026-11-07
+modified: 2026-11-08
 sourceNote: "[[Constantine Aurelian]]"
 ---
 > [!NOTE] Scene notes — [[The Pillow - Notes]]

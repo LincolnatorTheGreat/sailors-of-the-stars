@@ -6,7 +6,7 @@ act: 1
 chapter: 2
 status: idea
 pov: "[[Ruth the Maid]]"
-synopsis: "Prologue II: years later, before facing his tutor, Constantine tries to explain his proof that breaks Euclid, and why it matters, to Ruth — who asks the questions a reader new to Euclid would ask."
+synopsis: "Prologue II: Ruth, trying to put Constantine to bed after another late night of fruitlessly trying to poke holes in Euclid, watches him sob into his pillow — then suddenly stop, shake, leap out, and sprint to his desk in his pajamas to write; the answer was smushed against his face. He works all night to her alarm, then runs to the library still in pajamas and spends the day frantically refining, explaining the proof's importance to her between bursts; that night he falls asleep peacefully for the first time in a long time — and Ruth, knowing how much magic and theology rests on Euclid's inviolability, quietly worries what breaking it would mean."
 characters:
   - "[[Constantine Aurelian]]"
   - "[[Ruth the Maid]]"
@@ -14,7 +14,7 @@ location: "[[The Imperial Capital]]"
 tags: []
 notesFile: StoryLine/sailors-of-the-stars/SceneNotes/Breaking Euclid - Notes.md
 created: 2026-10-03
-modified: 2026-11-07
+modified: 2026-11-08
 sourceNote: "[[Constantine Aurelian]]"
 ---
 > [!NOTE] Scene notes — [[Breaking Euclid - Notes]]
