@@ -93,6 +93,14 @@ The youth pride above (fame, hogging credit) is resolved — that is what the co
 *Locked — 2026-09-12.* Book I, once local smiths have engaged with real precision metrology (after [[01-37 Metrology Before Machines]]) and helped hand-build the parts themselves. Full scene → [[01-67 The Jericho Demonstration]].
 
 
+### Jericho is her greatest Book I mistake (locked — 2026-11-08; CO-54)
+
+*Locked — 2026-11-08 (Lincoln; CO-54).* **The Jericho demonstration is both wildly successful at convincing all the local nobles not to march on Lucius's estate, and is known in every court on the continent by the end of the month** — tipping the fence-sitting powers toward their succubi's and [[Tullia]]'s advice, out of fear of a resurgent power with the most destructive field artillery anyone has heard of. It leads [[Severiana]] to sell [[Naevius]] deniable "mercenaries" at a bargain price, who pillage the countryside on the way to Lucius's estate. Full chain: [[Book I Outline#The away team's Book I mistakes (locked — 2026-11-08; CO-54)|Book I Outline § The away team's Book I mistakes]].
+
+### The trap was hers (locked — 2026-11-08; CO-54)
+
+*Locked — 2026-11-08 (Lincoln; CO-54).* **Sasha knows the trap was hers** — the abandoned Cloudrunner trap she built, which the killer repurposed against [[Saxton Hale|Saxton]] ([[Saxton Hale#The killer's trap — mechanism (locked — 2026-09-18)|Saxton Hale § The killer's trap — mechanism]]). *(Derived — CO-54; for review.)* Her fury is partly at herself, and her answer is still force — cruise missiles — not closing the protection gap.
+
 ## Book I war kit — armour, watches, industrial rule, Constantine's kit (locked — 2026-09-16)
 
 Source: [[Book I — Structure Draft]] §8 / §10 / §14.

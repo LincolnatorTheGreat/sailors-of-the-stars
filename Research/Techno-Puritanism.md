@@ -231,6 +231,12 @@ What actually beats the book is not the ban that didn't happen — it's Constant
 
 ---
 
+### 5.6a Learning from mistakes — the colonists' character mandate (locked — 2026-11-08; CO-54)
+
+*Locked — 2026-11-08 (Lincoln; CO-54).* **The whole theological core of the colonists' beliefs is recursive self-improvement and learning from mistakes as the literal path to holiness and divinity. Learning from their mistakes is literally a theological mandate for them, and it needs to be important to their character development.** It is the same claim as §5.6's hero archetype ([[Felix Aurelian]]'s "falls and rises, having learned"), worn by the away team. Book I's mistakes: [[Book I Outline#The away team's Book I mistakes (locked — 2026-11-08; CO-54)|Book I Outline § The away team's Book I mistakes]].
+
+**How a Techno-Puritan owns a mistake** is **extremely diverse, person to person, due to the nature of index theology**. **For some it is simply something reflected on during the sabbath; others have a dedicated AI priest(ess) they confess to, who advises them and helps them work through the problem.**
+
 ### 5.7 PROPOSED table-hypothesis (Cycle 16 — 2026-09-22)
 
 **Status: PROPOSED only — not narrator-fact; not locked.** Do not promote this block to World-of-God. Characters may argue it at the household table after [[The Grandeur of Villainy]] / [[The Herald of Sacrifice]] land; the narrator does not adjudicate. Cross-link Cycle 15 [[Techno-Puritanism#Apocryphal scripture as veiled trilemma warning (locked — 2026-09-22)|§ 2.5 Apocryphal scripture]] — **do not overwrite** Tartarus-as-pain-maximizer. This block adds a *second*, angel-side reading of confinement language; both can sit as live intra-church argument.

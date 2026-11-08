@@ -97,6 +97,10 @@ image: StoryLine/sailors-of-the-stars/Images/Saxton Hale.jpg
 
 - **About 7 feet tall**, broad-chested, heavily muscled — concrete numbers on a physical presence already implied consistently (biomods, bear-wrestling strength, out-muscling Sasha on physique alone — [[Saxton Hale#Biomods and combat|§ Biomods and combat]]), not new characterization.
 
+## Armour and bones (locked — 2026-11-08; CO-54)
+
+*Locked — 2026-11-08 (Lincoln; CO-54).* **Saxton is not as strong as [[Kyouka]], but he is not that far off; he is much more durable, but he does not regenerate as quickly.** He has **carbon-nanotube-reinforced advanced subdermal flexible armor**, and **bones of CNT and titanium-matrix composite.** The assassin **would have needed a file or a metal saw to actually dismember him and cut his bones**, though **a normal saw would be enough to cut all his muscles and tendons and leave him immobile, with enough time and effort.**
+
 ## Biomods and combat (locked — 2026-09-16)
 
 - He has received **extensive biomods** that give him his physique and let him **actually wrestle bears safely**. He is basically an **Astartes**.
@@ -307,6 +311,13 @@ SceneNotes: [[Saxton's Trap - Notes]]. Outline ch. 62.
 ### The killer's trap — mechanism (locked — 2026-09-18)
 
 For the already-locked, compressed [[01-62 Saxton's Trap]] scene: the killer catches Saxton using a **recovered, abandoned trap — one Sasha built for Saxton's own earlier (failed) attempt to catch Cloudrunner, left in the wilderness, which the killer finds and repurposes.** Saxton's comic failures literally leave the weapon used against him lying in the woods.
+
+### The carriage rescue, and the trap's motive (locked — 2026-11-08; CO-54)
+
+*Locked — 2026-11-08 (Lincoln; CO-54); amends § The killer's trap (locked — 2026-09-16) item 1, which stays as how the killer finds him.*
+
+- **The carriage rescue comes before the trap.** Saxton was nearby by chance; **[[Helen Reed|Helen]]'s implant sent him running to save her** — miles away, sprinting through the forest at **15–20 mph**, talking with her as the rescue was executed. **The carriage driver slumped over with a dart in his neck; a 7-foot brick wall of a man crashed through the carriage.** The kidnappers die of **fast-acting neurotoxins from the blowgun** or **massive blunt-force trauma** from the frying pan. *(The walking-stick blowgun, locked 2026-09-20 for tranquilizer darts, also carries neurotoxin darts.)* **The assassin, mounted on his horse, bravely ran away.**
+- **Saxton foiling his victory there is the inciting reason the assassin focuses on capturing and dismembering Saxton.** And the away team was **much more guarded after Helen's attempted kidnapping**, so the only member not seemingly under guard all the time was the one alone in the wilderness most of the time. **The team guards the people they think are vulnerable and doesn't bother guarding the walking tank of a man, as he can take care of himself. In truth they were correct**: only the leftover trap (§ The killer's trap — mechanism) made the assassin a threat to him at all.
 
 ## The capers' trigger, the wyvern special forces, and rebreathers (locked — 2026-09-26; CO-34)
 

@@ -58,6 +58,10 @@ Tight olive or dark t-shirts, camouflage or cargo pants, combat boots, tactical 
 - **[[Rebecca Foster]]**: Wife. She initiates constantly; he is a willing and affectionate partner. Their relationship is built on full awareness of her past, a short courtship that stayed inside her post-recovery abstinence until marriage, and mutual pleasure in her constant pregnancy.
 - Ship security team and Away Team (when embarked): professional colleagues.
 
+## The night raid (locked — 2026-11-08; CO-54)
+
+*Locked — 2026-11-08 (Lincoln; CO-54).* **With [[Jack Harlan|Jack]], dropped off at a distance by [[Richter]], he sneaks into the mercenary camp in the dead of night; together they bag its entire upper command structure in less than five minutes without a sound** (headshots through the tent walls with nearly silent suppressed subsonic carbines), **recover all correspondence and maps, poison the rations, and leave undiscovered.** See [[Book I Outline#The away team's Book I mistakes (locked — 2026-11-08; CO-54)|Book I Outline § The away team's Book I mistakes]].
+
 ## Notes
 Visual locked to the provided reference. Fully human so he can operate in armored space suits without modification issues.
 

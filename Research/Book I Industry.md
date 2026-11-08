@@ -42,6 +42,10 @@ The Book I forge line and its products: crucible steel, flywheel crank press-for
 
 *Vault context:* this is **scale, not revelation**. The house smith has already seen wood-gas make a working forge in Season 1 ([[Sasha Veld]]'s own workshop gas forge, ~~late ch. 25 — [[Maps as Rent - Notes]]~~ *superseded — CO-33*: ch. 26 — [[01-28 The Workshop]], [[The Workshop - Notes]]); the crucible furnace is the industrial gas furnace, not a second first-light. See [[Furnaces - Notes]].
 
+### Mild steel in Book I (locked — 2026-11-08; CO-54)
+
+*Locked — 2026-11-08 (Lincoln; CO-54); amends, does not replace, the CO-31 open-hearth lock.* **Mild steel is produced in significant quantities in Book One, but only accelerates to truly industrial scale in Book Two.** **In Book One they have enough steel production to make rockets, but not enough to, say, make steel-framed buildings. By Book Two they can start making steel-framed buildings — an incomprehensible volume of steel production to any of the other nations.** **Even a small open-hearth furnace in Book One produces more than enough steel to equip an army.** It reaches truly modern industrial scale in Book Two, **when they can build truly gigantic regenerative gas furnaces for the open-hearth process.** In Book I, **steel casting is done at scale, and the castings are extruded into tube stock or rolled into plate** (the Jericho rockets; [[Severiana#Book I — Jericho and the deniable mercenaries (locked — 2026-11-08; CO-54)|Severiana § Book I]]).
+
 ## Part 2 — The forge line, ch. 56 (locked — 2026-09-26; CO-31)
 
 - **Placement: ch. 56**, "The mail machine and the blueprint machine", alongside the mail machine ([[01-56 The Mail Machine]]).

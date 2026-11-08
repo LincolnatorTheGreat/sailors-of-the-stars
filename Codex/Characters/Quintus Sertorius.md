@@ -26,6 +26,10 @@ tags:
 
 - The pragmatic general, [[Quintus Sertorius]], and his tactician son, [[Decimus Sertorius]], **want [[Fulvia]] on the infantry lines**, to protect their legions from airstrikes. **She hates facing Constantine's legions** (their cold plasma shields short-circuit her lightning), so she **does what she likes instead** and **raids coastal villages**. **That is what gets her killed** near the end of Book II. *(derived — CO-34)* It pays off her locked flaw, "effective but undirected": the day she ignores Quintus's targeting to indulge herself, she dies. See [[Fulvia#Last battle — the night torpedo-bomber attack on her convoy (locked — 2026-09-26; CO-34)|Fulvia § Last battle]].
 
+## Book I — the bargain, and the misjudged build rate (locked — 2026-11-08; CO-54)
+
+*Locked — 2026-11-08 (Lincoln; CO-54).* **The head Severianan general**: with his son, [[Decimus Sertorius]], he gets the reports of Jericho and sells [[Naevius]] deniable "mercenaries" at a bargain price, to crush the rebel prince before he can take the throne. **His estimate of how long it would take to build more Jerichos was far too long.** See [[Severiana#Book I — Jericho and the deniable mercenaries (locked — 2026-11-08; CO-54)|Severiana § Book I]].
+
 ## Related
 
 - [[Decimus Sertorius]] · [[Gnaeus Petronius]] · [[Fulvia]] · [[Severiana]] · [[Vipsania]]

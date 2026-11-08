@@ -101,6 +101,10 @@ See [[Book I Contact]] § Teaching track order; [[The Imperial Nursemaids]] § S
 
 *PROPOSED implications in [[Book I — Structure Draft]] §12 (Kriegsspiel citation, who runs the games, etc.) are not locked here.*
 
+## Book I mistake — the KKV (locked — 2026-11-08; CO-54)
+
+*Locked — 2026-11-08 (Lincoln; CO-54).* The weapon in the lesson becomes manifest in Book I: **Marcus immediately understands that he gave [[Lucius Aurelian|Lucius]] the KKV. Lucius tells him about it; that is the whole start of the terror ladder** ([[01-76 The Terror Ladder]]). Context: [[Book I Outline#The away team's Book I mistakes (locked — 2026-11-08; CO-54)|Book I Outline § The away team's Book I mistakes]].
+
 ## A third blind spot: the textbook (locked — 2026-09-13)
 
 Marcus writes a general relativity textbook specifically to be understandable by locals — the university dream again, now in print. [[K'Har'Inn]] learns relativity from it, and it is what lets him recognize the colonists' colony ship as a chariot he can build. II'red'uss, in the same communication that delivers *The Grandeur of Villainy*, politely thanks "Professor Marcus" for enchanting his warrior friend with such wonderfully understandable prose. Marcus receives this thanks. He did not concentrate the culpability by teaching Lucius and II'red'uss's daughter and a lich-general all in his own voice — but a book he wrote to be as clear and beautiful as possible turned out to be exactly clear enough for exactly the wrong reader, which is its own, quieter version of the same wound.

@@ -164,3 +164,8 @@ Local Jews visit Nursemaid orphanages ostensibly to help the children; they **ac
 
 The Imperial Nursemaids extract the household spy's family so Lucius can keep him as a flipped double agent. **Flip** lands Season 2 (ch. 43). **Extraction hour (Cycle 17):** after he gives the [[Naevius]] the juicy morsel (thunder-run day + path — sanctioned true leak) and asks, as a requested reward, that his family be allowed to go to the orphanage to **"help the children,"** the Nursemaids **secrete them away** from the orphanage **right as** the garden drone strike executes (ch. 78) — lost among the panicked noise. Do **not** invent which orphanage city. Same man later foils the killer at the chain-shirt evening (first proven loyalty after the flip). See [[Lucius Aurelian]] § Chain-shirt man — household spy flipped · [[The Drone - Notes]]. Man and family remain **unnamed**.
 
+
+## The guild of assassins under the Ladies (locked — 2026-11-08; CO-54)
+
+*Locked — 2026-11-08 (Lincoln; CO-54).* After [[Naevius]] dies, **the guild of assassins is folded under the command of the Ladies of Our Martyr, as they are actually trustworthy and loyal to the crown, have a significant intelligence network, and already have some experience with the modern spy gadgets. This is part of the guild's punishment: being subordinated to nursemaids.** See [[Naevius#The replacement killer — never stops; the guild of assassins (locked — 2026-11-08; CO-54)|Naevius § The guild]].
+

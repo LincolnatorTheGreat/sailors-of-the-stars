@@ -62,6 +62,10 @@ tags:
 | Nar'ciss'ah's undead catgirl maidservant (a captured ninja; her shadow-magic teacher, thrall, then devotee) | [[Narcissah#The ninja — her undead catgirl maidservant (locked — 2026-10-03; CO-47)\|Nar'ciss'ah § The ninja]] — **OPEN** |
 | Lizardman slave-trader captain (buys Restituta from Thalestris; picks up Nar'ciss'ah) | [[The Living Carpet - Notes]] — **OPEN; do not invent** (CO-47) |
 
+| The pillaged noble who joins at once, and his house (new house) | [[Book I Outline#The away team's Book I mistakes (locked — 2026-11-08; CO-54)\|Book I Outline § The away team's Book I mistakes]] — **OPEN; do not invent** (CO-54) |
+| The guild of assassins Naevius commands (its own name) | [[Naevius#The replacement killer — never stops; the guild of assassins (locked — 2026-11-08; CO-54)\|Naevius § The guild]] — **OPEN; do not invent** (CO-54) |
+| The salamander-like poisonous swamp animal, and its novel neurotoxin | [[Naevius#The replacement killer — never stops; the guild of assassins (locked — 2026-11-08; CO-54)\|Naevius § The guild]] — **OPEN; do not invent** (CO-54) |
+
 *Removed — CO-28 (2026-09-24): "Villager/patient POV — unnamed" → named **[[Galla]]** (moved to [[Name Roster]]).*
 
 ## Deliberately unnamed — craft choice, do not promote to open

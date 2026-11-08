@@ -92,6 +92,17 @@ Source: [[Book I — Structure Draft]] §8.
 
 - **The last straw (CO-34 Part 9.3, locked rev. 11):** the killer's **final attempt** is the poisoning of Constantine at the allied nobles' manors ([[Book I Outline#New chapter 75 — The Poisoning|Book I Outline § The Poisoning]], between ch. 76 and ch. 78; ch. 77). *(derived — CO-34)* It is the **last straw** that makes Jack fly the drone in ch. 78 The Drone. The earlier attempts now have their own chapters too (CO-34 Part 9).
 
+## Book I — the legion, Jericho, the night raid, the poisoning (locked — 2026-11-08; CO-54)
+
+*Locked — 2026-11-08 (Lincoln; CO-54).*
+
+- **His flaw shows most seriously in the legion training arc:** it damages his reputation with the legion he is training, because **he is seen as a ranger and a scout of unbelievable skill and experience, not an infantryman, and he presumes to tell them how to march.** He understands the art of soldiering better than anyone here, **but not the shield wall and the dizzying array of melee weapon designs used in such formations, for different purposes, and how that changes the drills you need to do** — which [[Sasha Veld|Sasha]] does. **Special forces of his breed is largely an alien concept to the locals**, because the automatic firearm is still brand new to them.
+- **He earns that respect back at the Jericho demonstration**, killing **20 assassins who sprint from the treeline less than 50 feet away before they can make it halfway across the open ground — all headshots; 20 cracks, and they all fell like puppets with their strings cut.**
+- **The night raid**, with [[Benjamin Foster]]: the mercenary command shot asleep through their tent walls with suppressed subsonic carbines, every paper taken, the rations poisoned. **The legion sees the helmet-cam recording of two men unmaking a mercenary legion by themselves, by skill alone, in the dead of night.**
+- **The poisoning** ([[01-79 The Poisoning]]) **was a failure of his, but not one caused by his flaw — by his lack of experience in a field he knows he is not well practiced in.** He was a tip-of-the-spear black-ops offensive operative (**effectively the Maduro raid with power armor, in space**), not a bodyguard. **What he takes from it: extra caution for poisoning.**
+
+Full context: [[Book I Outline#The away team's Book I mistakes (locked — 2026-11-08; CO-54)|Book I Outline § The away team's Book I mistakes]].
+
 ## Wyvern-rider special forces (locked — 2026-09-26; CO-34)
 
 - [[Saxton Hale]] **later leads a joint special forces training program with Jack**, training **wyvern riders to bond by the pursuit method**, so they can help Saxton on his capers and **run capers of their own**. Pipeline (locked rev. 26): **mundane training** first, to **weed out the psychologically weak**; survivors are **biomodded**; they practise by **chasing [[Cloudrunner]]** (and fail miserably, to his amusement); then **PDE wingpacks** with **climbing claws**. Full text: [[Air Arm#Part 14 — "Door knocking", Saxton's capers, and wyvern special forces (locked — 2026-09-26; CO-34 rev. 25)|Air Arm § Part 14]].

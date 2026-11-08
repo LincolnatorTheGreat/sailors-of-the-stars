@@ -46,6 +46,10 @@ tags:
 - **Modern cartridge manufacture grows slowly in the background**, used **mostly by the special forces, along with modern firearms**.
 - First use on the page: the ~500-round belt for [[Richter]]'s first gun, ch. 21 ([[Why Land - Notes#Richter demands a gun (locked — 2026-09-29)|Why Land § Richter demands a gun]]).
 
+#### VTOLs in Book I — three, and Richter first (locked — 2026-11-08; CO-54)
+
+*Locked — 2026-11-08 (Lincoln; CO-54).* **They only have 3 VTOLs, and only [[Richter]] at first.** Before the [[Land Trains|land trains]], their only power projection at range is **rocket pods and machine guns on the VTOLs doing strafing runs** — far less firepower than a sighted-in MLRS battery. **Machine-gun use is sharply limited by ammunition supply; cluster bombs and rocket pods, with incendiary variants, are the primary weapons against ground targets.** Richter is also **one of the prime modes of transport to and from diplomatic meets, for speed, convenience and security.**
+
 ### 2.3 Biology, Medicine & Society
 - Biology and disease are largely a solved problem for the colonists themselves.
 - Mass production of vaccines and medicines for nation-state populations is **not** something the pioneer medical infrastructure was sized for. Full surgical suites exist but are scaled for a small crew. Scaling requires advanced robotics manufacturing and training pipelines.
@@ -56,6 +60,10 @@ tags:
 - Dominant religious culture: [[Techno-Puritanism]] (the sect founded/inspired by Malcolm & Simone Collins), designed as the most effective state religion for interstellar empires and as a moral framework for AIs. Full doctrine + source note: [[Techno-Puritanism]]. Sexual ethics: partnered sex only within marriage oriented toward many children; outside that, pornography, masturbation, and public modesty rules are permissive provided no extramarital sex is involved in production. Consequentialist in secondary ethics (including slavery policy — pragmatic, end it as soon as feasible without compromising core objectives). Pro-natal mandate under mission conditions: the fleet deliberately deferred having children for the voyage (children cannot be raised in pods); ending that deferral is a core motivation for securing living space — see §1.
 - **Household table (locked — 2026-09-06):** the load-bearing rite is a weekly family supper (meal, each child blessed by name, child-question slot, guest seats), not a ship chapel. Daycare is logistics. See [[Techno-Puritanism]] §5.1.
 - **Magic classification (locked — 2026-09-06):** local magic is an unknown material process. Mysticism is an efficient shortcut into it and is the live Basilisk threat on this planet (toothless on Earth because it produced no results). Colonial duty is to instrument the substrate without the mystic interface. Full lock: [[Magic Systems]] §0.
+
+#### Implant radio (locked — 2026-11-08; CO-54)
+
+*Locked — 2026-11-08 (Lincoln; CO-54).* The colonists have **ranged communication through their brain implants**: an implant can **report a wearer's exact location** and carry **two-way speech** (Helen to Saxton during the carriage rescue). **Internal implant radio is heard only by others with implants** — a silencing spell does not stop it ([[Helen Reed#The carriage — her Book I mistake (locked — 2026-11-08; CO-54)|Helen Reed § The carriage]]).
 
 ### 2.5 Transport & Rail
 - **Impulsoria locomotives:** Horse-treadmill powered locomotives are common for railroads among the successor states. Not steam — mechanical geared drive powered by horses on treadmills, built with Roman metalworking techniques (chains, sprockets, gears). The locomotives themselves are essentially identical mechanically whether running on metal or log rails; only the wheels and the gear ratio differ, because the different wheel diameters require different ratios for the same impulse.

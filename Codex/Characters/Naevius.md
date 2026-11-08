@@ -81,6 +81,16 @@ Additive to existing suppression material; coordinate with other Book I Structur
 - **Doctrine.** He despises open military strength as weak next to a knife in the dark.
 
 
+## The replacement killer — never stops; the guild of assassins (locked — 2026-11-08; CO-54)
+
+*Locked — 2026-11-08 (Lincoln; CO-54).*
+
+- **He is not the killer who never fails: he is the killer who never stops.** That is a critical difference in his character. **He has failed many times before, but his obsessive focus on a target, and his complete lack of regard for collateral damage, will eventually let him get his target.** If he fails the first time, **there will be attempts over and over until he succeeds.** **Collateral damage is both his method and cruelty for its own sake: he enjoys being the slasher-movie villain.** He is defined **not by focus but by obsession**, which leads him on **side tangents of petty revenge** ([[Saxton Hale#The carriage rescue, and the trap's motive (locked — 2026-11-08; CO-54)|Saxton Hale § The carriage rescue]]).
+- **Naevius commands a guild of assassins** (name OPEN — [[Appendix A]]). **The poison of [[01-79 The Poisoning]] is in its stores: a local compound from a poisonous swamp animal similar to a salamander — a deadly neurotoxin of novel type** (animal and toxin names OPEN).
+- **The cover-up** was **a general directive he began at the start of this whole mess**, to give him time to clean up before anyone intervened in a civil war while he was distracted: **the outside world was to think it was just a runaway spoiled prince fleeing his lessons**, not a failed coup and a building civil war. He stops military reports and feeds known foreign agents massaged truths and lies of omission, but **cannot** hide Jericho.
+- **His trial:** **he is put on trial under Constantine's authority as a traitor to the crown, in the same chapter as his sentencing to the crown of thorns** ([[01-84 The Crown of Thorns]]). [[Gnaeus Petronius]]'s love letters are evidence there.
+- **The guild after him:** **taken over by Constantine's administration**, which **purges a significant amount of the leadership**, but takes care to **find the truly loyal members** — the guild is **nominally loyal to the crown** and **one of the best assassin guilds on the continent**, so it would be a shame to liquidate them all. **It is folded under the command of the [[The Imperial Nursemaids|Ladies of Our Martyr]]**, who are actually trustworthy and loyal to the crown, have a significant intelligence network, and already have some experience with modern spy gadgets. **Being subordinated to nursemaids is part of the guild's punishment.** Over [[Book II]] it is reformed into **something closer to the CIA**, and the trustworthy sections get **modern spy gadgets, such as the heart-attack gun**.
+
 ## Deniable Severiana asset (locked — 2026-09-22)
 
 [[Gnaeus Petronius]] — one of [[Decimus Sertorius]]'s favorite centurions — was sent as a deniable "mercenary" to the capital to assist the spymaster and potentially position [[Severiana]] for a coup or vassal arrangement. He dies in the colonial combined-arms assault (ch. 81). The deniable cover stripped him of formal combatant protection; the spymaster's fingerprints are on his death. **Book I silence:** Petronius's name is not spoken in Book I.
