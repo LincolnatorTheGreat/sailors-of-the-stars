@@ -1,6 +1,6 @@
-### Scene notes — [[01-76 Tooling for the Offensive]] (locked reference)
+### Scene notes — [[01-78 Tooling for the Offensive]] (locked reference)
 
-> [!NOTE] Blocking and beats live here — the scene file is the manuscript. See [[01-76 Tooling for the Offensive]] for the page. See [[Scene Index]] and [[Locked Scene Timeline]] for current timeline placement.
+> [!NOTE] Blocking and beats live here — the scene file is the manuscript. See [[01-78 Tooling for the Offensive]] for the page. See [[Scene Index]] and [[Locked Scene Timeline]] for current timeline placement.
 
 ### Land trains for the march (locked — 2026-09-26; CO-30)
 

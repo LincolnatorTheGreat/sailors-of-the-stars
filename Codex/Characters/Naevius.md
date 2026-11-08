@@ -21,7 +21,7 @@ tags:
 
 **Role:** Spymaster and senior operative of the Capital State court apparatus
 **Affiliation:** The figurehead emperor’s household / court apparatus — not loyal to [[Constantine Aurelian]]; loyal to the court’s self-preservation
-**Status:** Dead at end of Book I — dies horribly in [[01-82 The Crown of Thorns]] (RULED 2026-09-16). Supersedes earlier “survives / persistent court presence” lines on this sheet.
+**Status:** Dead at end of Book I — dies horribly in [[01-84 The Crown of Thorns]] (RULED 2026-09-16). Supersedes earlier “survives / persistent court presence” lines on this sheet.
 
 ## Overview
 The court’s senior intelligence operative. He ordered Constantine’s tutors to tell the boy he was inadequate. He also forced [[Felix Aurelian]] himself, under direct threat of death, to personally berate his own son as a failure — knowing exactly what that would cost, and using precisely the leverage that has kept Felix docile for twenty-plus years. He is **responsible for [[Dominicus Aurelian]]’s death**: Dominicus was a *sitting, crowned emperor* for about a month before the "unfortunate accident." [[Felix Aurelian]] took the same crown next. That is why Felix has never tested him in twenty-plus years — not paranoia. A documented track record with a body count of one crowned monarch.
@@ -46,7 +46,7 @@ The court’s senior intelligence operative. He ordered Constantine’s tutors t
 
 ## The office (locked — 2026-09-13)
 
-As he suffers through his own execution — see [[01-82 The Crown of Thorns]] — he has his own flashback, and it has a precise sequence. Not long after the failed assassination, the assassin himself returns first: trembling, missing an eye, giving an unbelievable report to a disbelieving spymaster. Sent out of the room. The spymaster does not believe a word of it and is about to order the man liquidated for the failure and the embarrassment — and then Kyouka appears from nowhere in his own, highly guarded office, pins him to his desk, and dangles the assassin's harvested eyeball over his head. She tells him that if he speaks a word of what he has seen to anyone, she will personally tear him limb from limb, and he believes her completely. She demands he chew and swallow the eye as proof of the vow. He does, with pathetic, total cowardice.
+As he suffers through his own execution — see [[01-84 The Crown of Thorns]] — he has his own flashback, and it has a precise sequence. Not long after the failed assassination, the assassin himself returns first: trembling, missing an eye, giving an unbelievable report to a disbelieving spymaster. Sent out of the room. The spymaster does not believe a word of it and is about to order the man liquidated for the failure and the embarrassment — and then Kyouka appears from nowhere in his own, highly guarded office, pins him to his desk, and dangles the assassin's harvested eyeball over his head. She tells him that if he speaks a word of what he has seen to anyone, she will personally tear him limb from limb, and he believes her completely. She demands he chew and swallow the eye as proof of the vow. He does, with pathetic, total cowardice.
 
 He obviously believes the assassin now. After she leaves, he scraps the liquidation order and replaces it with a promotion instead — the man who told the truth and nearly died for it is worth more alive and loyal than dead and embarrassing. This is why the spymaster has never told anyone what Kyouka actually is, for years — not discretion, terror.
 
@@ -83,7 +83,7 @@ Additive to existing suppression material; coordinate with other Book I Structur
 
 ## Deniable Severiana asset (locked — 2026-09-22)
 
-[[Gnaeus Petronius]] — one of [[Decimus Sertorius]]'s favorite centurions — was sent as a deniable "mercenary" to the capital to assist the spymaster and potentially position [[Severiana]] for a coup or vassal arrangement. He dies in the colonial combined-arms assault (ch. 79). The deniable cover stripped him of formal combatant protection; the spymaster's fingerprints are on his death. **Book I silence:** Petronius's name is not spoken in Book I.
+[[Gnaeus Petronius]] — one of [[Decimus Sertorius]]'s favorite centurions — was sent as a deniable "mercenary" to the capital to assist the spymaster and potentially position [[Severiana]] for a coup or vassal arrangement. He dies in the colonial combined-arms assault (ch. 81). The deniable cover stripped him of formal combatant protection; the spymaster's fingerprints are on his death. **Book I silence:** Petronius's name is not spoken in Book I.
 ## Validation compulsion (locked — 2026-09-11)
 
 Moved to scene → [[01-04 The Spymaster's Validation]]
@@ -93,7 +93,7 @@ Moved to scene → [[01-04 The Spymaster's Validation]]
 - **The killer of a sitting emperor:** Dominicus, one month on the throne.
 - **Two attempts on Constantine:** palace closet (fails: cart, bedsheets, dead-drop); forest search party (fails: away team, guns, Taillights). Full blocking: [[Book I Contact]].
 - **The chess humiliation (ongoing through Book I).**
-- **Dies at the end of Book I (RULED — 2026-09-16):** executed in [[01-82 The Crown of Thorns]]. Supersedes the old “resent survivor / remains useful after abdication” arc — he does not survive Book I.
+- **Dies at the end of Book I (RULED — 2026-09-16):** executed in [[01-84 The Crown of Thorns]]. Supersedes the old “resent survivor / remains useful after abdication” arc — he does not survive Book I.
 
 ## Personality & Manner
 - Petty, arrogant, inferiority complex, hamfisted because the court has never required subtlety, compulsive need to have power confirmed out loud.
@@ -101,21 +101,21 @@ Moved to scene → [[01-04 The Spymaster's Validation]]
 ## Political Function
 - Proximate cause of Constantine’s flight.
 - Structural antagonist for the figurehead arrangement.
-- Removed at the end of Book I ([[01-82 The Crown of Thorns]]); his death does not by itself remake the court — abdication and restoration still change the rules. Supersedes “persistent internal problem; not solved by removing him.”
+- Removed at the end of Book I ([[01-84 The Crown of Thorns]]); his death does not by itself remake the court — abdication and restoration still change the rules. Supersedes “persistent internal problem; not solved by removing him.”
 
 ## Key Events (Locked Timeline)
 - **Pre-story:** Tutor suppression. Dominicus crowned ~one month, then murdered. Felix cooperative through demonstrated violence.
 - **Opening:** Tutor one reports Euclid broken and means to send the proof to a **colleague**; spymaster threatens (body if he tells the boy) and name-drops the last emperor. Tutor killed before he can communicate Constantine's genius to the world (plagiarise → boy learns he is a genius; credit → everyone asks who) — **refines** the tell-the-boy threat; see [[Book I Contact#Why the first tutor is killed (locked — 2026-09-16)|Book I Contact § Why the first tutor is killed]]. Tutor vanishes. Tutor two funded, then bolts after Scripture is quoted. Palace attempt. Road hunt.
 - **After forest:** Assassin leader reports the abduction immediately; spymaster keeps Constantine publicly *missing*; weeks later a household spy at [[Lucius Aurelian]]’s manor reports the sky-people with Constantine (see [[Book I]] §3b–4).
-- **End of Book I (RULED — 2026-09-16):** Dies horribly in [[01-82 The Crown of Thorns]]. Supersedes “survives; court machinery broken by abdication without removing him personally.”
+- **End of Book I (RULED — 2026-09-16):** Dies horribly in [[01-84 The Crown of Thorns]]. Supersedes “survives; court machinery broken by abdication without removing him personally.”
 
 ## Household spy at Lucius's estate (locked — 2026-09-22; morsel/extraction Cycle 17 / 2026-09-22)
 
 - The panicked "sky-people at the manor" reporter is the **same unnamed chain-shirt man** (do not name).
 - He was Naevius's **embedded household spy**; family held hostage in the capital.
-- Flipped by Lucius (Marcus's persuasion) in Season 2 (ch. 44 — flip only); thereafter he feeds Naevius **curated partial misinformation**.
+- Flipped by Lucius (Marcus's persuasion) in Season 2 (ch. 45 — flip only); thereafter he feeds Naevius **curated partial misinformation**.
 - **Juicy morsel he sells Naevius (Cycle 17):** once the offensive has a day and a path, a **sanctioned true leak** — **the day the colonists start their thunder run from Lucius's manor to the capital**, plus the **approximate path of advance**, plus essentially a perfectly accurate summary of the war plans and descriptions of the engineering vehicles and new weapons. Correct, because the protagonists supplied it. Naevius can know all of it **and still be caught completely off guard**, because the colonists run straight past fortified cities on airborne logistics and advanced engineering vehicles. Do **not** invent a decoy / false path.
-- **Extraction:** after that morsel, the spy asks that his family go to the orphanage to "help the children"; Nursemaids secrete them away **the same hour** as the garden drone strike (ch. 78). Do not invent which orphanage city.
+- **Extraction:** after that morsel, the spy asks that his family go to the orphanage to "help the children"; Nursemaids secrete them away **the same hour** as the garden drone strike (ch. 80). Do not invent which orphanage city.
 - Detail: [[Lucius Aurelian]] § Chain-shirt man — household spy flipped · [[The Drone - Notes]].
 
 ## CO-34 chapters from his side (accepted proposals / locks — 2026-09-26; CO-34)
@@ -123,7 +123,7 @@ Moved to scene → [[01-04 The Spymaster's Validation]]
 - [[Book I Outline#New chapter 34 — The Runaround|The Runaround]] (POV Lucius): an envoy or courier brings **edicts in [[Felix Aurelian]]'s name**; Lucius stalls. The spymaster accepts the delay and does not grasp the threat.
 - [[Book I Outline#New chapter 40 — The Household Spy|The Household Spy]]: his spy reports magic, not factories — why he misreads the threat.
 - [[Book I Outline#New chapter 44 — The Killer Unleashed|The Killer Unleashed]] (POV OPEN: the spymaster or the killer): the runaround has gone on long enough; he turns to the replacement killer, the man who "has never once failed to kill the actual mark".
-- **Competing for the Houses** (the reused ch. 62 slot): he asks the noble houses to release their house legions while Lucius courts them as observers. After Jericho the inland houses **break from him**, realising he was going to send their legions to their deaths (locked — CO-34 rev. 7).
+- **Competing for the Houses** (the reused ch. 64 slot): he asks the noble houses to release their house legions while Lucius courts them as observers. After Jericho the inland houses **break from him**, realising he was going to send their legions to their deaths (locked — CO-34 rev. 7).
 - [[Book I Outline#New chapter 66 — The Treasury Drained|The Treasury Drained]] (his POV): he **buys the Severianan mercenaries** and **empties the treasury** doing it. [[Faustina Aurelian|Faustina]]'s coastal legions are a separate march, and her real plan is to blame him for the murders of Constantine and Felix (CO-34 Part 8).
 
 ## Related

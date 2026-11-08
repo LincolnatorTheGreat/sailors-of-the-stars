@@ -71,7 +71,7 @@ Methane's heat capacity is high enough that the energy it collects as an **open-
 
 ## Enabling bulb material — fused silica + single-crystal diamond (locked — 2026-09-22)
 
-Bulbs are made of **composite layers of actively cooled fused silica and single-crystal diamond**. The diamond layer provides exceptional thermal conductivity for better cooling. This composite is the enabling technology beyond pure fused silica alone — what makes the closed-cycle lightbulb wall survivable at the operating regime Constantine describes to Lucius (continuous fission plasma ~50,000K contained by composite glass). Belongs in Constantine's explanation in [[01-75 That Night — the Yields]] / [[That Night — the Yields - Notes]]; opened at the end of [[01-74 The Terror Ladder]].
+Bulbs are made of **composite layers of actively cooled fused silica and single-crystal diamond**. The diamond layer provides exceptional thermal conductivity for better cooling. This composite is the enabling technology beyond pure fused silica alone — what makes the closed-cycle lightbulb wall survivable at the operating regime Constantine describes to Lucius (continuous fission plasma ~50,000K contained by composite glass). Belongs in Constantine's explanation in [[01-77 That Night — the Yields]] / [[That Night — the Yields - Notes]]; opened at the end of [[01-76 The Terror Ladder]].
 
 ## Notes (not locked)
 

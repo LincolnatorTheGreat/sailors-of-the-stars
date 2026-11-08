@@ -46,7 +46,7 @@ tags:
 
 - [[Colonial Side#Book I — the march on the capital (locked — 2026-09-18)|Colonial Side § the march]]: "trucks" → land trains. The cargo zeppelins stay.
 - [[Engineering Vehicle Powertrain#Trucks and cargo zeppelins (locked — 2026-09-18)|Engineering Vehicle Powertrain § Trucks]]: the thunder run uses land trains. *(derived — CO-30)* Individual trucks follow once engines are mass-produced, in Book II.
-- [[Book I Outline]] ch. 76: add land trains to "Tooling for the offensive". The specialist engineering vehicles (Crabs, Bobbins, dozers, bridgelayers) keep their own engines.
+- [[Book I Outline]] ch. 78: add land trains to "Tooling for the offensive". The specialist engineering vehicles (Crabs, Bobbins, dozers, bridgelayers) keep their own engines.
 
 ---
 

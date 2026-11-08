@@ -1,13 +1,13 @@
-### Scene file — [[01-62 Turbines]]
+### Scene file — [[01-64 Turbines]]
 
-> [!NOTE] Scene notes for [[01-62 Turbines]]. Blocking and beats live here; the scene file is the manuscript. Outline placement: **ch. 62** ([[Book I Outline#New chapter 60 — Turbines|Book I Outline § New chapter 60 — Turbines]]), after [[01-61 Sasha's Fury]] and before [[01-63 Court — The Pamphlet Reveal]]. **Status: idea.** Created 2026-09-26 (CO-34 Part 10, applied with Lincoln's rulings). **POV:** the house smith; unnamed — do not invent a name (CO-34 Part 10 row 59).
+> [!NOTE] Scene notes for [[01-64 Turbines]]. Blocking and beats live here; the scene file is the manuscript. Outline placement: **ch. 64** ([[Book I Outline#New chapter 60 — Turbines|Book I Outline § New chapter 60 — Turbines]]), after [[01-63 Sasha's Fury]] and before [[01-65 Court — The Pamphlet Reveal]]. **Status: idea.** Created 2026-09-26 (CO-34 Part 10, applied with Lincoln's rulings). **POV:** the house smith; unnamed — do not invent a name (CO-34 Part 10 row 59).
 
 ### Beats (copied in full from [[Book I Outline]], 2026-09-26)
 
-**Working title "Turbines"** (NEW chapter — steam and turbines; CO-34 Part 5.2, locked rev. 2; placement locked rev. 13). **Position:** immediately after ch. 59 Sasha's Fury ([[01-61 Sasha's Fury]]), before ch. 61 Court — The Pamphlet Reveal ([[01-63 Court — The Pamphlet Reveal]]). **Renumbered (applied — 2026-09-26; CO-34 Part 10 with Lincoln's rulings):** ch. 60 — [[01-62 Turbines]] · [[Turbines - Notes]] (Part 10 row 59; status: idea). [POV: **the house smith** (Claude's suggestion, accepted rev. 12).] Powertrain: [[Engineering Vehicle Powertrain]]. Chemistry and by-products: [[Fertilisers]].
+**Working title "Turbines"** (NEW chapter — steam and turbines; CO-34 Part 5.2, locked rev. 2; placement locked rev. 13). **Position:** immediately after ch. 59 Sasha's Fury ([[01-63 Sasha's Fury]]), before ch. 61 Court — The Pamphlet Reveal ([[01-65 Court — The Pamphlet Reveal]]). **Renumbered (applied — 2026-09-26; CO-34 Part 10 with Lincoln's rulings):** ch. 60 — [[01-64 Turbines]] · [[Turbines - Notes]] (Part 10 row 59; status: idea). [POV: **the house smith** (Claude's suggestion, accepted rev. 12).] Powertrain: [[Engineering Vehicle Powertrain]]. Chemistry and by-products: [[Fertilisers]].
 
 - **Placement (locked — 2026-09-26; CO-34 rev. 13): immediately after ch. 59 Sasha's Fury** (ch. 60; Part 10's "new ch. 59", +1 for Laelius Arrives), before ch. 61 Court: The Pamphlet Reveal. *(Supersedes the rev. 12 "immediately before Jericho" placement.)*
-  - **Why (locked — 2026-09-26; CO-34 rev. 13):** the **V-1 pulse detonation engines** Sasha builds in her fury are **what remind her how she could make a compact engine**. The stationary PDE–Tesla plant follows from that idea, and is later **miniaturised for vehicles** (ch. 76 Tooling for the Offensive).
+  - **Why (locked — 2026-09-26; CO-34 rev. 13):** the **V-1 pulse detonation engines** Sasha builds in her fury are **what remind her how she could make a compact engine**. The stationary PDE–Tesla plant follows from that idea, and is later **miniaturised for vehicles** (ch. 78 Tooling for the Offensive).
   - *(derived — CO-34)* It still comes before Jericho, so the scaled-up nitrate supply feeds the Jericho rockets.
 - **POV:** the house smith (Claude's suggestion, accepted rev. 12).
 
@@ -16,7 +16,7 @@
   2. the **reveal of the Tesla turbine for vehicle propulsion**, in the **same chapter**;
   3. a **large stationary model of the PDE–Tesla turbine** running on **producer gas**, for **real industrial electricity production** to **scale up nitrates**.
 - **Order (locked — 2026-09-26; CO-34 rev. 3): the power plant comes first; vehicles later.** The **stationary PDE power plant** is built **first**. It is **later miniaturised for vehicle use**.
-  - *(derived — CO-34)* So [[Engineering Vehicle Powertrain]] and **ch. 74 Tooling for the Offensive** keep the **vehicle** engine designs: the miniaturised version. This chapter shows the stationary ancestor.
+  - *(derived — CO-34)* So [[Engineering Vehicle Powertrain]] and **ch. 76 Tooling for the Offensive** keep the **vehicle** engine designs: the miniaturised version. This chapter shows the stationary ancestor.
   - *(Supersedes the rev. 2 derived note that the vehicle design reveal would move out of ch. 74.)*
 - **The colonial turbine reveal (locked — 2026-09-26; CO-34 rev. 4).**
   - In the plant turbine chapter, [[Sasha Veld|Sasha]] tells them that **a turbine like this, but of a different design**, is what powers **[[Taillights]]** and **[[Richter]]**.
@@ -30,7 +30,7 @@
   - *(derived — CO-34)* Real precedents:
     - rotating detonation combustors for gas turbines (active research, 2010s–2020s);
     - turbine road vehicles (the Chrysler Turbine Car; 1960s turbine trucks; the M1 Abrams tank's gas turbine).
-  - This answers flag 7 (resolved rev. 4): the chapter **foreshadows** vehicle use through the colonial examples. The locals' own miniaturised vehicle engine comes later (ch. 76 Tooling for the Offensive).
+  - This answers flag 7 (resolved rev. 4): the chapter **foreshadows** vehicle use through the colonial examples. The locals' own miniaturised vehicle engine comes later (ch. 78 Tooling for the Offensive).
 - **Fuel (locked — 2026-09-26; CO-34 rev. 3): water gas.**
 - **Gas plant cycle (locked — 2026-09-26; CO-34 rev. 3).**
   1. A charge of **wood is pyrolysed** in a retort. The **producer gas** made during pyrolysis **heats both retorts** and **raises steam**.
@@ -54,7 +54,7 @@
   - Recorded as derived; the fuel choice is flag 5. *(Flag 5 resolved rev. 3: water gas, from the cyclic wood-pyrolysis retorts.)*
 - *(derived — CO-34)* **Scale.** A stationary plant of a megawatt or more fixes on the order of **hundreds of kg of nitrogen a day** through Birkeland–Eyde. That is real fertiliser and explosives capacity.
 - *(derived — CO-34)* **Concentrator steam** from the CO-33 heat-tolerant cells or plain solar boilers feeds the same Tesla turbine family. Tesla turbines prefer high-velocity inlet flow, so the steam goes in through nozzles.
-- *(derived — CO-34)* Local ownership: waterwheels, alternators, Tesla turbines, PDE tubes and producer-gas plants are all things the locals can build after the ch. 52 press forges and metrology. PV cells stay [[Jīnshū]]'s.
+- *(derived — CO-34)* Local ownership: waterwheels, alternators, Tesla turbines, PDE tubes and producer-gas plants are all things the locals can build after the ch. 54 press forges and metrology. PV cells stay [[Jīnshū]]'s.
 
 ### Related
 

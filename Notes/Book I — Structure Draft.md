@@ -35,7 +35,7 @@ These are real conflicts between locked or current files, not style issues.
 1. **Does the court think Constantine is dead? — RULED (2026-09-16).** The assassin leader reports to the spymaster immediately, so the spymaster knows at once what happened. He keeps it quiet, and publicly Constantine is still *missing*. From the spymaster's frame, Constantine was **abducted** by strange people with flying machines that play deafening alien music, impossibly fast horseless carriages, and rapid-shooting crossbows that throw tiny slingstones at impossible speed. He does not know where they took him. **Weeks later**, a spy in [[Lucius Aurelian]]'s household (unnamed) sends a panicked report: the sky-people are *at the manor with Constantine*, allying with Lucius, and teaching him their powerful magic.
    - Stale lines to fix: [[Book I]] §3b ("tracking spies believe the prince is dead"); [[Book I]] §4 and [[Key Early Plot Beats]] #5 ("bodies found weeks later; the court realizes he lives") — **repaired / superseded**.
    - **Bodies discovered — LOCKED (2026-09-16):** not a court reveal that Constantine lives. Forest bodies found by a **local noble's huntsman**; guards recover body + **pierced armor**; noble (Lucius's scholarly friend) brings armor to Lucius, meets the away team, **first political ally outside Lucius**. Spymaster still keeps sky-people secret; Constantine still publicly *missing*.
-2. **Does the spymaster survive Book I? — RULED (2026-09-16).** No. He dies horribly at the end of Book I ([[01-82 The Crown of Thorns]]). Stale lines to fix: [[Naevius]] header *Status*, § Character Arc ("resent survivor"), § Key Events ("survives…"); [[Book I]] §5 "Spymaster survival."
+2. **Does the spymaster survive Book I? — RULED (2026-09-16).** No. He dies horribly at the end of Book I ([[01-84 The Crown of Thorns]]). Stale lines to fix: [[Naevius]] header *Status*, § Character Arc ("resent survivor"), § Key Events ("survives…"); [[Book I]] §5 "Spymaster survival."
 3. **Two Catches placement. — RULED (2026-09-16).** [[Sanctuary Theology]] step 3 stands: after the Later Sitting (itself after both men have slept on the bolt), **not** the same sitting as the courtyard bolt. Scene file and Scene Index updated; ~~"Same sitting, after the courtyard bolt"~~ superseded.
 4. **Key Early Plot Beats #5** says the team "flies Constantine directly to the uncle." [[Book I]] §3b–3c: medevac to orbit, surgery, Heaven, then to the manor. Stale line.
 5. **[[01-14 The Peace Offering]] timeline — RULED (2026-09-16).** [[Felix Aurelian]] § The peace offering stands.
@@ -128,7 +128,7 @@ The thesis-bearing body. Locked rule: interleave, never stack classrooms. PROPOS
    *(Renamed 2026-09-16 from "Horn of Jacob": the biblical rams' horns that brought down Jericho's walls were blown under **Joshua** (Joshua 6), not Jacob; "Ram's Horn" = battering-ram replacement + that Jericho nod.)*
    - Sasha mentions that **inert kinetic warheads** are also a possible payload: they punch a hole clean through a stone wall and destroy what is behind it through **spalling and fragmentation** of the wall's back face.
    - Lucius realises pure kinetic energy can be immensely destructive, applies that to his orbital mechanics and Newton, does the math, and reaches the terrifying conclusion.
-10. **Terror ladder** → [[01-74 The Terror Ladder]]; the next morning, same breakfast, same pump.
+10. **Terror ladder** → [[01-76 The Terror Ladder]]; the next morning, same breakfast, same pump.
 
 *Placement check:* the heliograph was grouped with Morse and the telegraph in the previous pass. Presumably it now sits at step 4 with Morse. TO CONFIRM.
 
@@ -136,7 +136,7 @@ The thesis-bearing body. Locked rule: interleave, never stack classrooms. PROPOS
 - The spy's report.
 - Seasons of knife attempts.
 - The request for house legions.
-- The Jericho demonstration → [[01-65 The Jericho Demonstration]] (needs local production, so after step 3 at the earliest).
+- The Jericho demonstration → [[01-67 The Jericho Demonstration]] (needs local production, so after step 3 at the earliest).
 - Mercenaries destroyed.
 - The mercy battle.
 - The V-1 drone.
@@ -240,9 +240,9 @@ The thesis-bearing body. Locked rule: interleave, never stack classrooms. PROPOS
 - **GAP — the bridge.** Nothing locked says why Constantine, Lucius, and the away team go to the capital, or how the spymaster is actually overthrown. See decision B.
 - Felix's public denouncement; away team's last-second save; abdication.
 - **NEW** Lucius's public anti-slavery declaration (LOCKED 2026-09-16; placement after the abdication proposed).
-- **NEW** Proposal; acceptance; Faustina leaves in tears. (Order locked 2026-09-16.) → [[01-80 Book I Closer — Abdication]]
-- Crown of thorns; the dismissed rant. → [[01-82 The Crown of Thorns]]
-- Mask-off / first succubus. → [[01-84 Faustina's Mask Off]] + [[01-84 Faustina's Mask Off]]
+- **NEW** Proposal; acceptance; Faustina leaves in tears. (Order locked 2026-09-16.) → [[01-82 Book I Closer — Abdication]]
+- Crown of thorns; the dismissed rant. → [[01-84 The Crown of Thorns]]
+- Mask-off / first succubus. → [[01-86 Faustina's Mask Off]] + [[01-86 Faustina's Mask Off]]
 
 ---
 
@@ -391,7 +391,7 @@ Consequences (PROPOSED unless noted):
   - **The spymaster's move.** He **refuses surrender and orders the gates barred** so no one can leave.
   - **Felix's moment.** That is what makes **Felix denounce him**.
   - **The save.** Felix is saved by **his own praetorian guard**, finally doing their actual job, because they are terrified of dying pointlessly to artillery for nothing but the spymaster's pride.
-  - **Supersedes** "saved only by last-second intervention from the away team." Stale lines confirmed in [[Felix Aurelian]] and [[01-80 Book I Closer — Abdication]] (the phrase is not in [[Book I]]).
+  - **Supersedes** "saved only by last-second intervention from the away team." Stale lines confirmed in [[Felix Aurelian]] and [[01-82 Book I Closer — Abdication]] (the phrase is not in [[Book I]]).
 - *PROPOSED implications:*
   - **Human shields.** Barring the gates turns the city's people into shields, so the spymaster becomes the party threatening civilians. That is the externalised-cost line, from his side.
   - **Felix's courage fits his arc.** He could not defend his son, but he defends the city. The breach creates the moment; the barred gates create the reason.
@@ -544,7 +544,7 @@ Consequences (PROPOSED unless noted):
 - [[Marcus Hale]] teaches the historical importance of log tables to calculating Kepler's orbital laws. He then realizes how useful a **mass-printed set of mathematical tables** would be for this world.
 
 **PROPOSED implications:**
-- **Placement.** The lesson belongs on the curriculum path toward accurate astronomy, Newton, and the KKV, so Season 2–3, before [[01-74 The Terror Ladder]]. History supports the link: Kepler's Rudolphine Tables relied on Napier's newly published logarithms.
+- **Placement.** The lesson belongs on the curriculum path toward accurate astronomy, Newton, and the KKV, so Season 2–3, before [[01-76 The Terror Ladder]]. History supports the link: Kepler's Rudolphine Tables relied on Napier's newly published logarithms.
 - **Industrial rule.** The pioneers' compute makes error-free tables trivial. Scale graduations come from photographic reduction and photo-etched screens, a payoff of the photography/microdot lesson, instead of a dividing engine.
 - **The Babbage echo.** Babbage designed the Difference Engine to end errors in printed tables, some of which endangered ships. The colonists' computers produce what he wanted. Marcus would see it.
 - **Naval tie-in.** Tables, chronometers, and slide rules together make longitude navigation.
@@ -636,7 +636,7 @@ Consequences (PROPOSED unless noted):
   - The stomach pump has 19th-century precedents too: a tube, a funnel or syringe, and a bulb.
   - *(derived — CO-34)* **Answer (CO-34 Part 9.3, Hard-SF upgrade):** by Movement Three the CO-34 **water-gas retorts** exist, and steam over hot charcoal is exactly how charcoal is **activated**. Helen can have **true activated carbon** instead of plain ground charcoal. With the poisoning now late, this **answers** this note. Recorded as derived; Lincoln may prefer plain charcoal for the rougher, improvised feel. See [[Fertilisers]] and [[Book I Outline#New chapter 60 — Turbines|Book I Outline § Turbines]].
 - **The Helen optimism crack.** Dismembered villagers, or the poisoning, are strong candidates for the still-open [[Helen Optimism Cracks Beat]].
-  - *(CO-34)* The poisoning is no longer a Season 3 candidate: it moved to the Movement Three build-up (CO-34 Part 9.3). The outline already locks the crack at the villagers' bodies (ch. 47).
+  - *(CO-34)* The poisoning is no longer a Season 3 candidate: it moved to the Movement Three build-up (CO-34 Part 9.3). The outline already locks the crack at the villagers' bodies (ch. 48).
 - **Sasha's fury trigger.** The poisoned arrow at *her*, plus the villagers, feed the rage that later builds the V-1s.
 - **The arrow in front of the neutral nobles.**
   - Seeds the empress reversal: they watch the sky-giantess swat a poisoned arrow out of the air with a vulgar dagger.
@@ -732,7 +732,7 @@ Consequences (PROPOSED unless noted):
 - **Bookend.** The book opens with a tutor fleeing from the boy's gift and ends with the boy asking for the teacher he was denied at the palace gate. *(Adjusted: the request is penultimate; Faustina's reveal closes the book.)*
 - **The ban.** Felix's coerced ban on magic dies with the abdication, and the fear begins to turn.
 - **Lucius's "ideal, worthy pupil" payoff.**
-- ~~**Must resolve: the order of the final scenes.**~~ **Resolved 2026-09-16:** request first, then Faustina's reveal as final scene. **Crown position locked 2026-09-16:** after the crown of thorns, immediately before the final scene. [[Book I Coda]] / [[01-84 Faustina's Mask Off]] close the book (merge with [[01-84 Faustina's Mask Off]] pending).
+- ~~**Must resolve: the order of the final scenes.**~~ **Resolved 2026-09-16:** request first, then Faustina's reveal as final scene. **Crown position locked 2026-09-16:** after the crown of thorns, immediately before the final scene. [[Book I Coda]] / [[01-86 Faustina's Mask Off]] close the book (merge with [[01-86 Faustina's Mask Off]] pending).
 
 ~~**RULED (2026-09-16):** request to learn magic, then Faustina's reveal as the final scene. Position of the request relative to the crown of thorns: OPEN.~~ **Locked 2026-09-16:** crown of thorns → magic request → Faustina reveal **FINAL** (no longer OPEN relative to the crown; see [[Book I Outline]] ch. 80–82).
 
@@ -995,7 +995,7 @@ Lincoln confirmed "the other suppositions." Recorded as confirmed:
   - **Constantine's deduction:** once he gets past the gibbering terror of Bravo's fireball, **Constantine realises what the plate and the pistons are for**.
   - **The final blow:** Lucius is at the end of his shaken, sweating horror at MAD. **Constantine quietly asks whether his guess about the plate and pistons is correct, and Marcus confirms it.**
   - **What breaks Lucius:** learning that the colonists **actually have** a nuclear arsenal, not just facing the abstract terror of one under MAD. He **flees the room in a cold sweat**.
-  - *Supersedes in [[01-74 The Terror Ladder]]:* the colonists *telling* the drive as step 7, and Lucius's "Do you have one?" line. Constantine's question now does that work.
+  - *Supersedes in [[01-76 The Terror Ladder]]:* the colonists *telling* the drive as step 7, and Lucius's "Do you have one?" line. Constantine's question now does that work.
 - **Later that night (LOCKED 2026-09-16).**
   1. Lucius composes himself and **comes back to Marcus asking for details**.
   2. **Constantine tells him the yields.** He **stayed to continue his promised lesson** on the propulsion mechanics while Lucius ran.
@@ -1004,7 +1004,7 @@ Lincoln confirmed "the other suppositions." Recorded as confirmed:
   5. It dawns on Lucius and Constantine **just how unprepared** the pioneer team was to find anyone at their destination.
   6. **Lucius laughs hysterically, almost brokenly**, at the idea of ~~10 Mt~~ **~100 Mt** devices *(superseded — CO-46, 2026-09-30)* meant for **civil engineering**, excavating mountain ranges on a world expected to be lifeless.
   7. Then the next morning: same breakfast, same pump.
-- *Supersedes:* [[01-74 The Terror Ladder]] and [[Jack Harlan]] ("Jack gives ground-effect numbers for the *small* end only; Lucius or Marcus scales up"). Jack now covers all three.
+- *Supersedes:* [[01-76 The Terror Ladder]] and [[Jack Harlan]] ("Jack gives ground-effect numbers for the *small* end only; Lucius or Marcus scales up"). Jack now covers all three.
 - *Presumably retained:* Jack does not explain boosting or symmetry-mistiming mechanics. TO CONFIRM.
 - *PROPOSED notes:*
   - **Roles reverse.** The boy who gibbered at the fireball stays to learn; the general flees. When Lucius returns, the nephew he once wanted to tutor is the one teaching *him*.

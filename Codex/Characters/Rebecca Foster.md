@@ -94,7 +94,7 @@ Loose short sundress / romper-style dress with deep cleavage and no bra. Designe
 
 ### When she says it (locked — 2026-09-27)
 
-*Locked — 2026-09-27.* **Later in [[Book I]]**, [[Ruth the Maid|Ruth]] asks **why [[Helen Reed|Helen]] is not with child yet after nearly a year, as she has a happily married husband** ([[Sam Reed]]). **This is when Rebecca pipes in, through the call, to give her opinion on the matter** — the critique above. *(Chapter, locked 2026-09-28: **ch. 52, [[01-52 The Ladies' Intelligence]]**.)*
+*Locked — 2026-09-27.* **Later in [[Book I]]**, [[Ruth the Maid|Ruth]] asks **why [[Helen Reed|Helen]] is not with child yet after nearly a year, as she has a happily married husband** ([[Sam Reed]]). **This is when Rebecca pipes in, through the call, to give her opinion on the matter** — the critique above. *(Chapter, locked 2026-09-28: **ch. 54, [[01-54 The Ladies' Intelligence]]**.)*
 - **Sam is aboard *[[Astrassil]]*** (locked — 2026-09-27). **The point is largely moot:** **Sam could be sending a sperm sample down once a year, and Helen can perform artificial insemination herself.** **They can fulfil their natalist duty, but they prefer to indulge in their vanity instead, and leave Helen's waistline trim.** — This is what Rebecca's critique lands on ([[Helen Reed#The natalist duty they skip (locked — 2026-09-27)|Helen Reed § The natalist duty they skip]]).
 
 ## Ruth, and the Nursemaids (locked — 2026-09-27)

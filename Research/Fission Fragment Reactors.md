@@ -60,7 +60,7 @@ The concern that fission fuel dust particles could absorb enough energy from the
 
 The combination of most fragment energy escaping geometrically and the remainder being shed by efficient blackbody radiation makes sublimation a tractable engineering challenge rather than a prohibitive one. This is consistent with real FFRE proposals (Chapline, Forward, and others) which rely on exactly this geometry-plus-radiation combination.
 
-Teaching path: Constantine explains FFRE escalation to Lucius in [[01-75 That Night — the Yields]] / [[That Night — the Yields - Notes]] after the NLB lesson opened at the end of [[01-74 The Terror Ladder]].
+Teaching path: Constantine explains FFRE escalation to Lucius in [[01-77 That Night — the Yields]] / [[That Night — the Yields - Notes]] after the NLB lesson opened at the end of [[01-76 The Terror Ladder]].
 
 ## The U-233 economy (locked — 2026-09-28)
 

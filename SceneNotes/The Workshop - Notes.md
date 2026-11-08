@@ -50,7 +50,7 @@ Full locked beat, moved from [[Book I Outline]] ch. 27 and [[Maps as Rent - Note
 
 **2. The solar concentrator going up (Part 0; locked — 2026-09-26; CO-33 rev. 1).**
 - **The first local electrical power is a small solar concentrator** that [[Sasha Veld]] sets up at **[[Lucius Aurelian]]'s mansion**.
-- **Waterwheels come later.** The locked ch. 54 waterwheel dynamo (mail machine, Birkeland–Eyde) stays, but it is **no longer the first power source**.
+- **Waterwheels come later.** The locked ch. 56 waterwheel dynamo (mail machine, Birkeland–Eyde) stays, but it is **no longer the first power source**.
 - Prepared in orbit ([[Orbital Mirrors and Solar Power#Preparation in orbit (locked — 2026-09-26; CO-33 rev. 3)|Orbital Mirrors and Solar Power § Preparation in orbit]]): she brings down the **PV panel** ([[Jīnshū]] heat-tolerant polysilicon), the **cooling block** (machined on a modern CNC machine aboard *[[Astrassil]]*), **hoses** for the water, **basalt-fibre insulation**, and a **titanium water-heater tank** (3D-printed on a DED metal printer). Everything is loaded onto [[Brunnhild]] for the descent.
 - *(derived — CO-33)* The "cooling block" is the **receiver and heat exchanger**: it carries heat from the hot cell into the water.
 
@@ -63,7 +63,7 @@ Full locked beat, moved from [[Book I Outline]] ch. 27 and [[Maps as Rent - Note
 **4. The iron-salt SEMTECH-membrane batteries storing the day's power (locked — 2026-09-26; CO-33 rev. 4).**
 - Sasha also brings **SEMTECH membranes** to the workshop set-up. They are used for **cheap bulk batteries** with **iron salts**, to **store the day's solar power** for night use.
 - *(derived — CO-33)* An **all-iron flow battery**: iron(II) chloride electrolyte; charging plates metallic iron at the negative electrode and turns ferrous iron into ferric at the positive; discharging reverses both; the membrane keeps the ferric iron away from the plated iron. About 1.2 V per cell, roughly 70% round-trip efficiency.
-- *(derived — CO-33)* Foreshadowing: charging this battery **is iron electrowinning in miniature** — the same idea ch. 41 ([[01-41 Electrochemistry]]) turns into a lesson.
+- *(derived — CO-33)* Foreshadowing: charging this battery **is iron electrowinning in miniature** — the same idea ch. 42 ([[01-42 Electrochemistry]]) turns into a lesson.
 
 ---
 

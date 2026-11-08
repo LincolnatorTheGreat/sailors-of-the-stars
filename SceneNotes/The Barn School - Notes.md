@@ -1,10 +1,10 @@
-### Scene notes — The Barn School (working title; not yet a scene)
+### Scene notes — The Barn School (working title) — placed: [[01-41 The Barn School]] (ch. 41, 2026-11-07)
 
-> [!NOTE] **Intended scene position (locked — 2026-09-29; CO-37): Book I, Act 1 — after [[01-40 Circuits, Telegraph, Heliograph]], before [[01-41 Electrochemistry]].** POV: **[[Galla]]**. New chapter; Lincoln converts it to a scene and places it in Obsidian. Blocking and beats live here.
+> [!NOTE] **Intended scene position (locked — 2026-09-29; CO-37): Book I, Act 1 — after [[01-40 Circuits, Telegraph, Heliograph]], before [[01-42 Electrochemistry]].** POV: **[[Galla]]**. New chapter; Lincoln converts it to a scene and places it in Obsidian. Blocking and beats live here.
 
 ### Chapter spine (locked — 2026-09-28)
 
-*Locked — 2026-09-28.* **The barn school is its own chapter** — **an important plot thread and a foundation of [[Constantine Aurelian|Constantine]]'s future rule.** Its sequel is [[The Orrery Lesson - Notes|The Orrery Lesson]] (after ch. 48).
+*Locked — 2026-09-28.* **The barn school is its own chapter** — **an important plot thread and a foundation of [[Constantine Aurelian|Constantine]]'s future rule.** Its sequel is [[The Orrery Lesson - Notes|The Orrery Lesson]] (after ch. 49).
 
 ### What it holds (locked — 2026-09-28; see [[Galla#The barn school (locked — 2026-09-28)|Galla § The barn school]])
 
@@ -19,7 +19,7 @@
 
 ### Forward
 
-- **The new chapter after ch. 48,** [[The Orrery Lesson - Notes|The Orrery Lesson]]: the orrery lesson; Galla's walk home; Lanius.
+- **The new chapter after ch. 49,** [[The Orrery Lesson - Notes|The Orrery Lesson]]: the orrery lesson; Galla's walk home; Lanius.
 - **Ch. 47:** Helen's reaction to Galla's body. Afterwards the other mothers take Galla's place as teachers; Restituta is by then an accomplished healer.
 - **Book II:** classroom films on pedal-powered projectors — Constantine's math lessons, the away team, Saxton's wildlife documentaries; the agents become household names ([[Colonial Side#Classroom films (locked — 2026-09-28)|Colonial Side § Classroom films]]).
 

@@ -28,7 +28,7 @@
 
 #### Mask-off continuity note
 
-Faustina claims here that she reads only Latin, not Greek, and this claim is backed by the maid's own lived experience as evidence. In ch. 84's mask-off scene ([[01-84 Faustina's Mask Off]] / [[Faustina's Mask Off - Notes]]), Faustina curses in multiple languages including Greek, which retroactively confirms the Latin-only claim was a lie throughout. The maid was manipulated not by a story she couldn't check, but by her own memory. Keep this irony deliberate and precise in both scenes when drafting.
+Faustina claims here that she reads only Latin, not Greek, and this claim is backed by the maid's own lived experience as evidence. In ch. 86's mask-off scene ([[01-86 Faustina's Mask Off]] / [[Faustina's Mask Off - Notes]]), Faustina curses in multiple languages including Greek, which retroactively confirms the Latin-only claim was a lie throughout. The maid was manipulated not by a story she couldn't check, but by her own memory. Keep this irony deliberate and precise in both scenes when drafting.
 
 #### Open / proposed (not locked — flag for Lincoln)
 

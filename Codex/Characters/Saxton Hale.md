@@ -171,7 +171,7 @@ Causal middle beat of the **three-part Saxton–[[Cloudrunner]] bonding arc** (p
 4. Cloudrunner understands: **pack-leader, not food-leasher**.
 5. **Then** Saxton walks into the **already-locked trap ambush** (see § The killer's trap). Cloudrunner's later save is **motivated** by this recognition — not sudden goodwill.
 
-SceneNotes: [[Saxton's Trap - Notes]]. Outline ch. 60.
+SceneNotes: [[Saxton's Trap - Notes]]. Outline ch. 62.
 ### The killer's trap (locked — 2026-09-16)
 
 1. The replacement assassin ([[Naevius]] § The replacement) learns that **Marcus's brother is on his own in the wilderness most of the time**, and tries to **trap and kill him**.
@@ -183,7 +183,7 @@ SceneNotes: [[Saxton's Trap - Notes]]. Outline ch. 60.
 7. **Saxton gets himself out of the trap** and **nurses [[Cloudrunner]] back to health**.
 8. **Consequence:** Sasha's fury at Saxton's near-dismemberment is what makes her **start building cruise missiles**, the pulse-detonation-engine V-1 analogues, one of which becomes Jack's drone.
 
-The assassin survives, wounded, and dies later by the V-1 drone — **garden strike a couple of days before the march**, **300 miles** away; [[Sasha Veld]]'s **razor-wire-mesh warhead** (ironic punishment: cubes him at near-transonic; no nitrostarch in a populated garden). Same hour: Nursemaid extraction of the flipped spy's family via orphanage cover. See [[The Drone - Notes]] / [[Book I Outline]] ch. 78.
+The assassin survives, wounded, and dies later by the V-1 drone — **garden strike a couple of days before the march**, **300 miles** away; [[Sasha Veld]]'s **razor-wire-mesh warhead** (ironic punishment: cubes him at near-transonic; no nitrostarch in a populated garden). Same hour: Nursemaid extraction of the flipped spy's family via orphanage cover. See [[The Drone - Notes]] / [[Book I Outline]] ch. 80.
 
 **Open:** placement within the Movement Two seasons.
 
@@ -303,10 +303,10 @@ Causal middle beat of the **three-part Saxton–[[Cloudrunner]] bonding arc** (p
 4. Cloudrunner understands: **pack-leader, not food-leasher**.
 5. **Then** Saxton walks into the **already-locked trap ambush** (see § The killer's trap). Cloudrunner's later save is **motivated** by this recognition — not sudden goodwill.
 
-SceneNotes: [[Saxton's Trap - Notes]]. Outline ch. 60.
+SceneNotes: [[Saxton's Trap - Notes]]. Outline ch. 62.
 ### The killer's trap — mechanism (locked — 2026-09-18)
 
-For the already-locked, compressed [[01-60 Saxton's Trap]] scene: the killer catches Saxton using a **recovered, abandoned trap — one Sasha built for Saxton's own earlier (failed) attempt to catch Cloudrunner, left in the wilderness, which the killer finds and repurposes.** Saxton's comic failures literally leave the weapon used against him lying in the woods.
+For the already-locked, compressed [[01-62 Saxton's Trap]] scene: the killer catches Saxton using a **recovered, abandoned trap — one Sasha built for Saxton's own earlier (failed) attempt to catch Cloudrunner, left in the wilderness, which the killer finds and repurposes.** Saxton's comic failures literally leave the weapon used against him lying in the woods.
 
 ## The capers' trigger, the wyvern special forces, and rebreathers (locked — 2026-09-26; CO-34)
 

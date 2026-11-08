@@ -18,9 +18,9 @@ tags:
 
 - **POV of Book I ch. 29** ([[01-29 Helen, the Local Doctor]]) — the local villager/patient who narrates [[Helen Reed]]'s work as the local doctor.
 - **Unable to have children.** Galla was infertile, so she **adopted [[Restituta]] from an [[The Imperial Nursemaids|Imperial Nursemaid]] orphanage**.
-- **One of the replacement killer's victims in ch. 49** ([[01-49 Helen's Optimism Cracks]]) — Helen breaks over her own patient; [[Constantine Aurelian]] watches her break.
+- **One of the replacement killer's victims in ch. 51** ([[01-51 Helen's Optimism Cracks]]) — Helen breaks over her own patient; [[Constantine Aurelian]] watches her break.
 - **A single mother (locked — 2026-09-28; CO-37)** who **struggles to earn enough to feed her children** — her only child is **[[Restituta]]**, but **Galla also helps take care of other children in the village, and watches them for busy mothers**. When Helen begins doctoring, her daughter [[Restituta]] asks to be Helen's apprentice, to help everyone — and Galla — by making Helen more effective ([[Restituta#The first pupil — Monty at the console screens (locked — 2026-09-28)|Restituta § The first pupil]]).
-- **Her POV chapters (locked — 2026-09-29; CO-37):** ch. 29 [[01-29 Helen, the Local Doctor]]; the new chapter after ch. 40, [[The Barn School - Notes|The Barn School]]; the new chapter after ch. 48, [[The Orrery Lesson - Notes|The Orrery Lesson]] — the orrery lesson, then her walk home, where Lanius catches her.
+- **Her POV chapters (locked — 2026-09-29; CO-37):** ch. 29 [[01-29 Helen, the Local Doctor]]; the new chapter after ch. 40, [[The Barn School - Notes|The Barn School]]; the new chapter after ch. 49, [[The Orrery Lesson - Notes|The Orrery Lesson]] — the orrery lesson, then her walk home, where Lanius catches her.
 
 ## The barn school (locked — 2026-09-28)
 
@@ -48,7 +48,7 @@ tags:
 
 ### After Galla (locked — 2026-09-28)
 
-- Galla is one of Lanius's victims in ch. 49 ([[01-49 Helen's Optimism Cracks]]). **Several of the other mothers step up and take her place as teachers.**
+- Galla is one of Lanius's victims in ch. 51 ([[01-51 Helen's Optimism Cracks]]). **Several of the other mothers step up and take her place as teachers.**
 - **By this point [[Restituta]] has already become an accomplished healer.**
 - **The benefits of education have already been seen**, as **the path to a better life for themselves and their children**. **The villagers have come to adore Lucius, Constantine and the away team for how generous they have been.**
 

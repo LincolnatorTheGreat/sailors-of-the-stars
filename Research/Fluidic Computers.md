@@ -19,14 +19,14 @@ tags:
 ## The rung between relays and nuvistors (locked — 2026-09-29)
 
 *Locked — 2026-09-29 (Lincoln).*
-- An **intermediary technology between the relay computers** ([[01-47 The Relay Computer]]) **and the nuvistor computers** ([[Jīnshū#Sealed nuvistors for Terra (locked — 2026-09-28)|Jīnshū § Sealed nuvistors for Terra]]): **FLODAC-type fluidic computers with electropneumatic I/O**.
+- An **intermediary technology between the relay computers** ([[01-48 The Relay Computer]]) **and the nuvistor computers** ([[Jīnshū#Sealed nuvistors for Terra (locked — 2026-09-28)|Jīnshū § Sealed nuvistors for Terra]]): **FLODAC-type fluidic computers with electropneumatic I/O**.
 - **The CPU and memory can be injection-moulded**, with **the moulds made by modern CNC machining**, **for the basic logic gates**.
 - **The name:** the **FLODAC** was a **historical experimental fluidic binary computer** (§ The historical FLODAC).
 
 ## Order, and why fluidics win production (locked — 2026-09-29)
 
 *Locked — 2026-09-29 (Lincoln).*
-- **The relay computer comes first, to show [[Lucius Aurelian|Lucius]] the principle of the computer** ([[01-47 The Relay Computer]]).
+- **The relay computer comes first, to show [[Lucius Aurelian|Lucius]] the principle of the computer** ([[01-48 The Relay Computer]]).
 - **The FLODACs go into production early in [[Book II]]** (Lincoln, 2026-09-29, correcting his "early in Book I"). The reasons:
   - **They are easier to mass-manufacture than relay computers.**
   - **They can operate at slightly higher clock speeds than electromechanical relays.**
@@ -80,7 +80,7 @@ tags:
     - Each digit takes **no more than two pen strokes**, and the set is **seven-segment-display compatible**.
     - **Pairs of hex digits combine by ligature into single base-256 symbols.**
     - The authors released **open-source fonts** for the symbols.
-- Context: Lucius's baseline is **Roman numerals and the abacus**; the printed tables are what spreads positional notation ([[Book I — Structure Draft]], the "Positional numerals" bullet; [[01-74 The Terror Ladder]]).
+- Context: Lucius's baseline is **Roman numerals and the abacus**; the printed tables are what spreads positional notation ([[Book I — Structure Draft]], the "Positional numerals" bullet; [[01-76 The Terror Ladder]]).
 
 ## The first fluidic computer — on the page (locked — 2026-09-29)
 
@@ -126,7 +126,7 @@ tags:
 - **There is enough thermal and electrical power to make syngas into larger hydrocarbons by Fischer–Tropsch, and by tar distillation.**
 - That **allows phenolic resins and other polymers, such as polystyrene and engineering plastics**.
 - **The colonists have modern chemical-engineering knowledge, and can make small quantities of advanced catalysts when needed.**
-- *(derived — CO-43)* Syngas is already on the ground in Book I: the water-gas plant in the turbines chapter ([[01-62 Turbines]]).
+- *(derived — CO-43)* Syngas is already on the ground in Book I: the water-gas plant in the turbines chapter ([[01-64 Turbines]]).
 
 ## The historical FLODAC (reference — checked 2026-09-29)
 
@@ -151,4 +151,4 @@ From the original paper (Gluskin, Jacoby and Reader, UNIVAC Division of Sperry R
 
 ## Related
 
-[[Colonial Side]] · [[Mimir]] · [[Jīnshū]] · [[01-47 The Relay Computer]] · [[Book I]] · [[Book II]]
+[[Colonial Side]] · [[Mimir]] · [[Jīnshū]] · [[01-48 The Relay Computer]] · [[Book I]] · [[Book II]]

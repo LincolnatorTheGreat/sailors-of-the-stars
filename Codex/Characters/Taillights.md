@@ -79,13 +79,13 @@ Speaks rarely and with the minimum of words possible. Emotes through action and 
 
 ## Book I — the road ambush (locked — 2026-09-26; CO-34)
 
-New chapter [[Book I Outline#New chapter 46 — The Road Ambush|The Road Ambush]] (CO-34 Part 9.1; ch. 46). POV **OPEN**: Constantine or Taillights (CO-34 flags 15, 18).
+New chapter [[Book I Outline#New chapter 46 — The Road Ambush|The Road Ambush]] (CO-34 Part 9.1; ch. 47). POV **OPEN**: Constantine or Taillights (CO-34 flags 15, 18).
 
 - The killer's attack is disguised as **"bandits" on the road**.
 - It is foiled by **[[Taillights]] soundly outmanoeuvring and outrunning the bandits**.
 - **The roadblock (locked — 2026-11-04; CO-52):** **he jumps in the road ambush.** **The "bandits" had set up a roadblock, and had a tree ready to block the way back.** **Taillights just drove straight through, and jumped the roadblock** (§ The thrusters).
 - *(derived — CO-34)* Taillights is the ~~ATV-scale~~ away-team truck AI (CO-52, 2026-10-16: a larger, light rover — § The rover): terse, and a successor to "the Stig". Its off-road agility against mounted men is the set piece. It carries a pintle mount for a machine gun, but the point here is that **driving** wins, not firepower.
-- *(derived — CO-34)* An early attempt. Suggested after ch. 45 The Relay Computer, and after the "killer unleashed" chapter if adopted. *(Accepted rev. 12, CO-34 Part 10: after ch. 45 The Relay Computer, before ch. 47 Helen's Optimism Cracks; now ch. 46, [[01-48 The Road Ambush]].)*
+- *(derived — CO-34)* An early attempt. Suggested after ch. 45 The Relay Computer, and after the "killer unleashed" chapter if adopted. *(Accepted rev. 12, CO-34 Part 10: after ch. 45 The Relay Computer, before ch. 47 Helen's Optimism Cracks; now ch. 46, [[01-49 The Road Ambush]].)*
 
 ## Personality
 - Spiritual successor to The Stig; crew calls him Taillights or just "Tails"

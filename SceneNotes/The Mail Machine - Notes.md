@@ -1,14 +1,14 @@
-### Scene notes — [[01-54 The Mail Machine]] (locked reference)
+### Scene notes — [[01-56 The Mail Machine]] (locked reference)
 
-> [!NOTE] Blocking and beats live here — the scene file is the manuscript. See [[01-54 The Mail Machine]] for the page. See [[Scene Index]] and [[Locked Scene Timeline]] for current timeline placement.
+> [!NOTE] Blocking and beats live here — the scene file is the manuscript. See [[01-56 The Mail Machine]] for the page. See [[Scene Index]] and [[Locked Scene Timeline]] for current timeline placement.
 
 ### The forge line, fasteners and crossbows (locked — 2026-09-26; CO-31)
 
 **POV:** the same unnamed local smith as the furnace chapter (ch. 35) — do not invent a name. Full text: [[Book I Industry]].
 
-**The forge line** ([[Book I Industry#Part 2 — The forge line, ch. 54 (locked — 2026-09-26; CO-31)|Book I Industry § Part 2 — The forge line]]):
-- **Placement:** ch. 54, "The mail machine and the blueprint machine", alongside the mail machine.
-  - *(derived — CO-31)* This is forced by the locked Saber beat: Sasha's saber is **sold alongside the cheap galvanised mail**, and the chain-shirt man uses one in **ch. 56**. So sabers must be in mass production by ch. 56.
+**The forge line** ([[Book I Industry#Part 2 — The forge line, ch. 56 (locked — 2026-09-26; CO-31)|Book I Industry § Part 2 — The forge line]]):
+- **Placement:** ch. 56, "The mail machine and the blueprint machine", alongside the mail machine.
+  - *(derived — CO-31)* This is forced by the locked Saber beat: Sasha's saber is **sold alongside the cheap galvanised mail**, and the chain-shirt man uses one in **ch. 58**. So sabers must be in mass production by ch. 58.
 - **Machine: flywheel-driven crank forging presses** (press-forges), not hammers.
   - *(derived — CO-31)* They run from the locked waterwheel/dynamo base. The flywheel stores the waterwheel's steady torque and delivers it in one squeeze per stroke.
     - *(CO-33: the waterwheel dynamo stays, but it is **no longer the first power source** — [[Sasha Veld]]'s small solar concentrator at [[Lucius Aurelian]]'s mansion came first, ch. 28 [[01-28 The Workshop]]; see [[Orbital Mirrors and Solar Power#Part 0 — The first power, Sasha's concentrator at the mansion (locked — 2026-09-26; CO-33 rev. 1)|Orbital Mirrors and Solar Power § Part 0]].)*

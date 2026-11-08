@@ -25,7 +25,7 @@ tags:
   - the Latin-not-Greek claim is verified from her own years of service;
   - she hears the abortifacient lie;
   - Faustina's screams follow her into the corridor, where [[Felix Aurelian]] stands.
-- **Same maid, ch. 53** ([[01-53 The Bible Drop]]): the Bible drop, "I have a place to be" ([[Book I Outline]] ch. 53 [Maid]; the scene's callout: "Same maid as ch. 13").
+- **Same maid, ch. 55** ([[01-55 The Bible Drop]]): the Bible drop, "I have a place to be" ([[Book I Outline]] ch. 55 [Maid]; the scene's callout: "Same maid as ch. 13").
 - **The irony.** Ch. 82's mask-off, where Faustina curses in Greek, retroactively exposes the claim she verified ([[The Interrogation - Notes]]).
 
 ## Related

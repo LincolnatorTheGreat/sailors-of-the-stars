@@ -19,7 +19,7 @@ the codex entry too — see the "not extracted" list in the migration report.
 
 ### 1. The notes file — `SceneNotes/<Title> - Notes.md`
 
-Blocking and beats. **The first note of the body states the intended scene position** (e.g. "Book I, Act 1 — after [[01-40 Circuits, Telegraph, Heliograph]], before [[01-41 Electrochemistry]]"), **not the filename**.
+Blocking and beats. **The first note of the body states the intended scene position** (e.g. "Book I, Act 1 — after [[01-40 Circuits, Telegraph, Heliograph]], before [[01-42 Electrochemistry]]"), **not the filename**.
 
 ### 2. The stub scene file — `SceneNotes/<Title> - scene.md`
 

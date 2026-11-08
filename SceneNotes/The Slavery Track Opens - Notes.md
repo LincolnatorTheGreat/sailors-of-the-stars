@@ -1,14 +1,14 @@
-### Scene file — [[01-44 The Slavery Track Opens]]
+### Scene file — [[01-45 The Slavery Track Opens]]
 
-> [!NOTE] Scene notes for [[01-44 The Slavery Track Opens]]. Blocking and beats live here; the scene file is the manuscript.
+> [!NOTE] Scene notes for [[01-45 The Slavery Track Opens]]. Blocking and beats live here; the scene file is the manuscript.
 
-### Scene notes — [[01-44 The Slavery Track Opens]] (locked reference)
+### Scene notes — [[01-45 The Slavery Track Opens]] (locked reference)
 
-> [!NOTE] Blocking and beats live here — the scene file is the manuscript. See [[01-44 The Slavery Track Opens]] for the page. See [[Scene Index]] and [[Locked Scene Timeline]] for current timeline placement.
+> [!NOTE] Blocking and beats live here — the scene file is the manuscript. See [[01-45 The Slavery Track Opens]] for the page. See [[Scene Index]] and [[Locked Scene Timeline]] for current timeline placement.
 
 ### Beats (locked — 2026-09-22; extraction timing superseded — Cycle 17 / 2026-09-22)
 
-- POV = unnamed chain-shirt man (same man as ch. 58–57). **Do not invent a name.**
+- POV = unnamed chain-shirt man (same man as ch. 60–57). **Do not invent a name.**
 - **This chapter keeps the flip only.** By this stretch he becomes the **flipped household spy** ([[Marcus Hale]] persuades [[Lucius Aurelian]]; unnamed; Jewish; thereafter feeds [[Naevius]] curated partial misinformation).
 - Control groups → salaries; Marcus/Lucius argue.
 - ~~Family extracted by the Imperial Nursemaids in this stretch / as flip completion~~ **Superseded — Cycle 17:** the **extraction** rides **ch. 76**, same hour as the garden drone strike, after he has delivered the juicy morsel and asked that his family be allowed to go to the orphanage to **"help the children."** Do not invent which orphanage city.
@@ -16,4 +16,4 @@
 
 ### Pointers
 
-- [[Lucius Aurelian]] § Chain-shirt man — household spy flipped · [[Book I Outline]] ch. 44 / 76 · [[The Drone - Notes]] · [[The Chain Shirt - Notes]] · [[The Imperial Nursemaids]] · [[Naevius]].
+- [[Lucius Aurelian]] § Chain-shirt man — household spy flipped · [[Book I Outline]] ch. 45 / 76 · [[The Drone - Notes]] · [[The Chain Shirt - Notes]] · [[The Imperial Nursemaids]] · [[Naevius]].

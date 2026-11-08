@@ -22,9 +22,9 @@ CO-31 places this in "ch. 35, 'Furnaces'" — its pre-CO-27 number for **this** 
 - **Blade steel is crucible steel.** Puddled steel is **remelted in crucibles** in a **gas-fired furnace** with **Siemens regenerative heat recovery**. Exhaust heat is stored in brick chambers, and the flow is switched periodically so incoming air (and gas) is preheated by the stored heat.
 - *(derived — CO-31)* Why: puddled steel varies in carbon and carries slag. Remelting evens the carbon, lets the slag float off, and gives consistent blade steel.
 - *(derived — CO-31)* Fuel is **producer gas** from a gas producer. Producer gas burns too cool for steel melting without regenerative preheat, so the regenerator is what makes the furnace work at all. (Consistent with § Scale, not revelation: the smith has seen wood-gas work already; the new thing is the regenerator and the scale.)
-- *(derived — CO-31)* Crucibles are fireclay pots of a few tens of kilograms each, poured into ingot moulds. The ingots become billets for the ch. 52 forge line.
-- *(derived — CO-31)* **The smith's progression:** the power hammer this chapter's puddling needs (to hammer slag out of the puddle ball) is the ancestor of the ch. 52 press line ([[The Mail Machine - Notes]]).
-- *(derived — CO-31)* The crucible furnace's cast-iron neighbour, the blast furnace, also casts the press frames for ch. 52.
+- *(derived — CO-31)* Crucibles are fireclay pots of a few tens of kilograms each, poured into ingot moulds. The ingots become billets for the ch. 54 forge line.
+- *(derived — CO-31)* **The smith's progression:** the power hammer this chapter's puddling needs (to hammer slag out of the puddle ball) is the ancestor of the ch. 54 press line ([[The Mail Machine - Notes]]).
+- *(derived — CO-31)* The crucible furnace's cast-iron neighbour, the blast furnace, also casts the press frames for ch. 54.
 
 ### Pointers
 

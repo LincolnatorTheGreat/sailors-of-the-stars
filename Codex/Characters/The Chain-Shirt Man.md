@@ -22,12 +22,12 @@ tags:
 
 ## Established canon (compiled from existing locks — nothing new)
 
-- **POV of ch. 44 and ch. 59** ([[01-44 The Slavery Track Opens]], [[01-59 Quiet Freeing]]; locked — 2026-09-16).
-- **The household spy, ch. 42** ([[01-42 The Household Spy]]; accepted proposal — CO-34). He can only describe the telegraph and the electrowinning cells as **magic**, which is why Naevius misreads the threat. His report is heard at court in ch. 30.
-- **Flipped in ch. 44.** Afterwards he feeds Naevius **curated partial misinformation**.
-- **The chain shirt, ch. 58.** That morning Lucius sees him at work in the shirt he bought, and his moral turn is complete. **That evening**, on his way home, he **foils [[Lanius]]** with the galvanised mail and a Sasha-design saber: his first proven loyalty.
-- **The crossbow bolt, ch. 72.** He throws himself in front of Lucius; the shirt only partly protects him, and he survives: his second proven loyalty.
-- **The morsel and the extraction.** He sells Naevius the true day and path of the thunder run. His family asks to "help the children" at the orphanage, and the Nursemaids spirit them away **the same hour** as the garden strike (ch. 78).
+- **POV of ch. 45 and ch. 61** ([[01-45 The Slavery Track Opens]], [[01-61 Quiet Freeing]]; locked — 2026-09-16).
+- **The household spy, ch. 43** ([[01-43 The Household Spy]]; accepted proposal — CO-34). He can only describe the telegraph and the electrowinning cells as **magic**, which is why Naevius misreads the threat. His report is heard at court in ch. 30.
+- **Flipped in ch. 45.** Afterwards he feeds Naevius **curated partial misinformation**.
+- **The chain shirt, ch. 60.** That morning Lucius sees him at work in the shirt he bought, and his moral turn is complete. **That evening**, on his way home, he **foils [[Lanius]]** with the galvanised mail and a Sasha-design saber: his first proven loyalty.
+- **The crossbow bolt, ch. 74.** He throws himself in front of Lucius; the shirt only partly protects him, and he survives: his second proven loyalty.
+- **The morsel and the extraction.** He sells Naevius the true day and path of the thunder run. His family asks to "help the children" at the orphanage, and the Nursemaids spirit them away **the same hour** as the garden strike (ch. 80).
 - Detail: [[Lucius Aurelian]] § Chain-shirt man — household spy flipped · [[Naevius]] § Household spy at Lucius's estate.
 
 ## Related

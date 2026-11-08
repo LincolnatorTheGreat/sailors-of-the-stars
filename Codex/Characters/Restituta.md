@@ -23,7 +23,7 @@ tags:
 ## Established canon (locked — 2026-09-24; CO-28)
 
 - **The Educated Slave is Restituta.**
-- **Her adoptive mother is [[Galla]]**: Helen's ch. 29 villager/patient POV ([[01-29 Helen, the Local Doctor]]), later one of the ch. 49 victims ([[01-49 Helen's Optimism Cracks]]). **Galla was infertile, so she adopted Restituta from an [[The Imperial Nursemaids|Imperial Nursemaid]] orphanage.**
+- **Her adoptive mother is [[Galla]]**: Helen's ch. 29 villager/patient POV ([[01-29 Helen, the Local Doctor]]), later one of the ch. 51 victims ([[01-51 Helen's Optimism Cracks]]). **Galla was infertile, so she adopted Restituta from an [[The Imperial Nursemaids|Imperial Nursemaid]] orphanage.**
 - **Birth:** Restituta is the **exposed firstborn child of [[Dominicus Aurelian]]**. She was exposed because she was born before any male heir, rescued into an Imperial Nursemaid orphanage, and later adopted by Galla.
   - She is **not** related to [[Ruth the Maid|Ruth]].
   - The Nursemaids only have reach inside the imperial house they serve, not every noble house.
@@ -44,7 +44,7 @@ tags:
 - **Restituta is one of the first beneficiaries of the AI tutors** ([[Colonial Side#Terminals, tablet mainframes and agents (locked — 2026-09-28)|Colonial Side § Terminals]]).
 - **The medical equipment [[Helen Reed|Helen]] brought down has screens, speakers, cameras and mics**, so **[[Montague Hargreaves|Monty]]** (Helen's AR agent) **often helps Restituta through the available console screens — to learn to read, and to teach her generally.**
 - **Secretly Christian (locked — 2026-09-28):** [[Galla]] **raised her as a Christian, in secret**. That is **part of why she wanted to help Helen**: **she suspected the sky-people were Christian**, as **they seemed universally to run on Christian morality, even if they did not present as such** — and **as a Christian herself she could recognise it**.
-- **By ch. 49** (Galla's death) she has **already become an accomplished healer** (locked — 2026-09-28).
+- **By ch. 51** (Galla's death) she has **already become an accomplished healer** (locked — 2026-09-28).
 - **When, and why (locked — 2026-09-28):** **when Helen begins doctoring** (ch. 29, [[01-29 Helen, the Local Doctor]]), **Restituta asks to be her apprentice or assistant.** She **can see how immensely helpful Helen is to the people**, and **believes the best thing she can do in the world is to help everyone — and her single mother, who struggles to earn enough to feed her children — by helping Helen be more effective at feeding and healing everyone.**
 - *(Context: her adoptive mother [[Galla]] is Helen's patient in ch. 29 — [[01-29 Helen, the Local Doctor]]. By the derived age note above she is at least 17–18 in Book I — old enough to be taught at a screen before the children's tablets exist.)*
 - **The earbud radio (locked — 2026-09-28):** at first, as an assistant, she wears **a small two-way radio with an earbud and a mic** that **Monty asked [[Sasha Veld|Sasha]] to make** — **a pair of hands that does what Monty tells her, in walkie-talkie range of Helen's agent processor**.
@@ -89,7 +89,7 @@ The capture route is **Thalestris's sale** (locked 2026-09-19); it supersedes th
 
 - **Restituta has sat in the lessons on much of the foundations of precision machining and industry from the first book**, **and understands the theory of these, how they allow for interchangeable parts, and what that means for manufacturing.**
 - **She has seen [[Sasha Veld|Sasha]] make common smiths into men that can forge weapons that can make forests into splinters from a mile away.**
-- **To II'red'uss, and even to [[Narcissah|Nar'ciss'ah]], who is speaking with the people that have seen these effects firsthand, they are still theoretical.** **Restituta has felt the shaking of the earth with her own feet, heard the roaring thunder with her own ears, and seen the roiling carpet of fire and destruction with her own eyes, at the Jericho demonstration** ([[01-65 The Jericho Demonstration]]).
+- **To II'red'uss, and even to [[Narcissah|Nar'ciss'ah]], who is speaking with the people that have seen these effects firsthand, they are still theoretical.** **Restituta has felt the shaking of the earth with her own feet, heard the roaring thunder with her own ears, and seen the roiling carpet of fire and destruction with her own eyes, at the Jericho demonstration** ([[01-67 The Jericho Demonstration]]).
 - **Restituta has also been to [[Astrassil]], and seen the incoming payloads from [[Selene]] being caught by [[Porta Cornea]]**, **and there is nothing the lizardmen can do to defeat them.** **Even if the lizardmen were to earn victory over the whole world, drive the colonists back into the skies, and turn everyone into undead slaves, they would simply be annihilated with meteors.** **The most they can do is force the colonists to flip the table.**
 
 ### Her faith

@@ -51,7 +51,7 @@
 
 ### The chapter's end — a letter for Lanius's dead drop (locked — 2026-09-28)
 
-*Locked — 2026-09-28.* **He first thinks of [[Naevius#The two assassins (locked — 2026-09-13)|Lanius]]**, **before beginning to pen a letter, to have it handed off to Lanius's commission dead drop.** The chapter ends there. *(Ch. 44, [[01-46 The Killer Unleashed]], "the spymaster turns to the replacement killer" once the runaround has gone on long enough — see Flags.)*
+*Locked — 2026-09-28.* **He first thinks of [[Naevius#The two assassins (locked — 2026-09-13)|Lanius]]**, **before beginning to pen a letter, to have it handed off to Lanius's commission dead drop.** The chapter ends there. *(Ch. 44, [[01-47 The Killer Unleashed]], "the spymaster turns to the replacement killer" once the runaround has gone on long enough — see Flags.)*
 
 #### Beats (in order, as blocked so far)
 
@@ -100,7 +100,7 @@
 - **A sloppy, hamhanded serial killer who genuinely enjoys the work** — the opposite temperament from the man he replaces. His employers have always hated the collateral damage he leaves. **He has never once failed to kill the actual mark** — the only qualification the spymaster still cares about.
 - **Signature desecration:** victims chopped into fist-sized pieces and arranged back into place like a bodily puzzle.
 - Unnamed (both assassins stay unnamed — [[Appendix A]]).
-- **Forward:** the spymaster turns to him in earnest in ch. 46 [[01-46 The Killer Unleashed]], once "the runaround has gone on long enough". [[Book I — Structure Draft]] item 16 had "the replacement is hired with no destination yet".
+- **Forward:** the spymaster turns to him in earnest in ch. 47 [[01-47 The Killer Unleashed]], once "the runaround has gone on long enough". [[Book I — Structure Draft]] item 16 had "the replacement is hired with no destination yet".
 
 ### The spymaster's inner register (locked)
 
@@ -111,7 +111,7 @@
 ### Flags — check, not reconciled here
 
 - ~~Timing.~~ **Resolved (locked — 2026-09-28):** travel by impulsoria and horse relay takes days; the away team is back at the manor before Vigilius reaches Naevius. The chapter's placement after ch. 21 stands. "Report at once; liquidation later" stays true — Vigilius *set out* at once; he is killed on arrival.
-- ~~Think vs hire.~~ **Answered (locked — 2026-09-28):** he thinks of Lanius, then begins the letter for Lanius's commission dead drop. **Check against ch. 44** ([[01-46 The Killer Unleashed]]): "the runaround has gone on long enough. The spymaster turns to the replacement killer" — reads as either (a) the commission begun here is only acted on (or finally unleashed on Lucius's lands) in ch. 44, or (b) ch. 44's line needs rewording. Not reconciled.
+- ~~Think vs hire.~~ **Answered (locked — 2026-09-28):** he thinks of Lanius, then begins the letter for Lanius's commission dead drop. **Check against ch. 44** ([[01-47 The Killer Unleashed]]): "the runaround has gone on long enough. The spymaster turns to the replacement killer" — reads as either (a) the commission begun here is only acted on (or finally unleashed on Lucius's lands) in ch. 44, or (b) ch. 44's line needs rewording. Not reconciled.
 
 ### Open — for blocking
 

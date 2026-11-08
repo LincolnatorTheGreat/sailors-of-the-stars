@@ -1,12 +1,12 @@
-### Scene file — [[01-41 Electrochemistry]]
+### Scene file — [[01-42 Electrochemistry]]
 
-> [!NOTE] Scene notes for [[01-41 Electrochemistry]]. Blocking and beats live here; the scene file is the manuscript. Outline placement: **ch. 43** ([[Book I Outline]]), immediately after [[01-40 Circuits, Telegraph, Heliograph]] and before [[01-43 The Legion Forms]]. **Status: idea.** Created 2026-09-26 (CO-33).
+> [!NOTE] Scene notes for [[01-42 Electrochemistry]]. Blocking and beats live here; the scene file is the manuscript. Outline placement: **ch. 44** ([[Book I Outline]]), immediately after [[01-40 Circuits, Telegraph, Heliograph]] and before [[01-44 The Legion Forms]]. **Status: idea.** Created 2026-09-26 (CO-33).
 
 ### Chapter spine (locked — 2026-09-26; CO-33 rev. 4)
 
-**Working title:** "Electrochemistry". Lincoln may retitle. · **SEMTECH's own chapter.** · ~~**POV: OPEN** (CO-33 Part 5, flag 6).~~ — superseded — CO-34 · **POV: Constantine** (locked — 2026-09-26; CO-34 Part 10 row 38). *Note (not locked):* Constantine's POV would match ch. 38 and ch. 45 ([[01-40 Circuits, Telegraph, Heliograph]], [[01-47 The Relay Computer]]).
+**Working title:** "Electrochemistry". Lincoln may retitle. · **SEMTECH's own chapter.** · ~~**POV: OPEN** (CO-33 Part 5, flag 6).~~ — superseded — CO-34 · **POV: Constantine** (locked — 2026-09-26; CO-34 Part 10 row 38). *Note (not locked):* Constantine's POV would match ch. 38 and ch. 45 ([[01-40 Circuits, Telegraph, Heliograph]], [[01-48 The Relay Computer]]).
 
-**Placement:** **immediately after the telegraph chapter** (ch. 40), before ch. 43 (the legion forms). **Resolves CO-32 flag 6** (SEMTECH's Book I chapter).
+**Placement:** **immediately after the telegraph chapter** (ch. 40), before ch. 44 (the legion forms). **Resolves CO-32 flag 6** (SEMTECH's Book I chapter).
 
 ### Beats
 

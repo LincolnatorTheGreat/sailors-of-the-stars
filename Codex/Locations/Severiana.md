@@ -35,7 +35,7 @@ tags:
 - [[Vipsania]] — fortress-witch; engineering-wing head; sheet tag already `Faction/Severiana`. Thematic parallel to [[Decimus Sertorius]] (two Severanian military professionals made obsolete by colonial air power).
 - [[Quintus Sertorius]] — Severiana strategic planner; tells Fulvia which nails need smashing (locked — 2026-09-22).
 - [[Decimus Sertorius]] — Severiana field commander and tactician; Quintus's son; Book II grief-speech naming [[Gnaeus Petronius]] (locked — 2026-09-22).
-- [[Gnaeus Petronius]] — Decimus's favorite centurion; deniable "mercenary" sent to the capital; ch. 79 combined-arms death; name not spoken in Book I (locked — 2026-09-22).
+- [[Gnaeus Petronius]] — Decimus's favorite centurion; deniable "mercenary" sent to the capital; ch. 81 combined-arms death; name not spoken in Book I (locked — 2026-09-22).
 
 ## Hooks that touch Book I / II
 

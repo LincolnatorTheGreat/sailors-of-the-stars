@@ -1,6 +1,6 @@
-### Scene notes — [[01-47 The Relay Computer]] (locked reference)
+### Scene notes — [[01-48 The Relay Computer]] (locked reference)
 
-> [!NOTE] Blocking and beats live here — the scene file is the manuscript. See [[01-47 The Relay Computer]] for the page. See [[Scene Index]] and [[Locked Scene Timeline]] for current timeline placement.
+> [!NOTE] Blocking and beats live here — the scene file is the manuscript. See [[01-48 The Relay Computer]] for the page. See [[Scene Index]] and [[Locked Scene Timeline]] for current timeline placement.
 
 ### Why a relay computer first (locked — 2026-09-29)
 

@@ -11,4 +11,4 @@
 - Report author = **same unnamed** household spy / future chain-shirt man (do not name).
 - Early panicked "sky-people at the manor" report (pre-flip or early in the pressure line — keep consistent with outline timing).
 - Post-flip traffic becomes **curated partial misinformation** (see [[Lucius Aurelian]] § Chain-shirt man — household spy flipped · [[Naevius]] § Household spy).
-- **Juicy morsel / orphanage extraction are not this chapter** — they ride ch. 78 with the garden strike ([[The Drone - Notes]]).
+- **Juicy morsel / orphanage extraction are not this chapter** — they ride ch. 80 with the garden strike ([[The Drone - Notes]]).

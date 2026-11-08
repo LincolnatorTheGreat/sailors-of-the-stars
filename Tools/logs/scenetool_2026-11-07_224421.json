@@ -1,0 +1,550 @@
+{
+  "date": "2026-11-07",
+  "renames": [
+    [
+      "Scenes/Act 1/01-72 The Crossbow Bolt.md",
+      "Scenes/Act 1/01-73 The Crossbow Bolt.md"
+    ],
+    [
+      "Scenes/Act 1/01-82 The Crown of Thorns.md",
+      "Scenes/Act 1/01-83 The Crown of Thorns.md"
+    ],
+    [
+      "Scenes/Act 1/01-75 That Night — the Yields.md",
+      "Scenes/Act 1/01-76 That Night — the Yields.md"
+    ],
+    [
+      "Scenes/Act 1/01-66 Faustina and the Coastal Houses.md",
+      "Scenes/Act 1/01-67 Faustina and the Coastal Houses.md"
+    ],
+    [
+      "Scenes/Act 1/01-48 The Road Ambush.md",
+      "Scenes/Act 1/01-49 The Road Ambush.md"
+    ],
+    [
+      "Scenes/Act 1/01-56 The Street Attack.md",
+      "Scenes/Act 1/01-57 The Street Attack.md"
+    ],
+    [
+      "Scenes/Act 1/01-46 The Killer Unleashed.md",
+      "Scenes/Act 1/01-47 The Killer Unleashed.md"
+    ],
+    [
+      "Scenes/Act 1/01-51 Photography, Microdot, fab.md",
+      "Scenes/Act 1/01-52 Photography, Microdot, fab.md"
+    ],
+    [
+      "Scenes/Act 1/01-65 The Jericho Demonstration.md",
+      "Scenes/Act 1/01-66 The Jericho Demonstration.md"
+    ],
+    [
+      "Scenes/Act 1/01-79 The Siege.md",
+      "Scenes/Act 1/01-80 The Siege.md"
+    ],
+    [
+      "Scenes/Act 1/01-69 The Ram's Horn Prototype.md",
+      "Scenes/Act 1/01-70 The Ram's Horn Prototype.md"
+    ],
+    [
+      "Scenes/Act 1/01-78 The Drone.md",
+      "Scenes/Act 1/01-79 The Drone.md"
+    ],
+    [
+      "Scenes/Act 1/01-74 The Terror Ladder.md",
+      "Scenes/Act 1/01-75 The Terror Ladder.md"
+    ],
+    [
+      "Scenes/Act 1/01-53 The Bible Drop.md",
+      "Scenes/Act 1/01-54 The Bible Drop.md"
+    ],
+    [
+      "Scenes/Act 1/01-71 The Proud Houses — the Mercy Battle.md",
+      "Scenes/Act 1/01-72 The Proud Houses — the Mercy Battle.md"
+    ],
+    [
+      "Scenes/Act 1/01-64 Competing for the Houses.md",
+      "Scenes/Act 1/01-65 Competing for the Houses.md"
+    ],
+    [
+      "Scenes/Act 1/01-45 Interlude — Cloudrunner's Escape.md",
+      "Scenes/Act 1/01-46 Interlude — Cloudrunner's Escape.md"
+    ],
+    [
+      "Scenes/Act 1/01-68 The Treasury Drained.md",
+      "Scenes/Act 1/01-69 The Treasury Drained.md"
+    ],
+    [
+      "Scenes/Act 1/01-41 Electrochemistry.md",
+      "Scenes/Act 1/01-42 Electrochemistry.md"
+    ],
+    [
+      "Scenes/Act 1/01-81 The Gates Open.md",
+      "Scenes/Act 1/01-82 The Gates Open.md"
+    ],
+    [
+      "Scenes/Act 1/01-77 The Poisoning.md",
+      "Scenes/Act 1/01-78 The Poisoning.md"
+    ],
+    [
+      "Scenes/Act 1/01-50 Attempts During the Talks.md",
+      "Scenes/Act 1/01-51 Attempts During the Talks.md"
+    ],
+    [
+      "Scenes/Act 1/01-83 Teach Me Magic.md",
+      "Scenes/Act 1/01-84 Teach Me Magic.md"
+    ],
+    [
+      "Scenes/Act 1/01-54 The Mail Machine.md",
+      "Scenes/Act 1/01-55 The Mail Machine.md"
+    ],
+    [
+      "Scenes/Act 1/01-47 The Relay Computer.md",
+      "Scenes/Act 1/01-48 The Relay Computer.md"
+    ],
+    [
+      "Scenes/Act 1/01-49 Helen's Optimism Cracks.md",
+      "Scenes/Act 1/01-50 Helen's Optimism Cracks.md"
+    ],
+    [
+      "Scenes/Act 1/01-84 Faustina's Mask Off.md",
+      "Scenes/Act 1/01-85 Faustina's Mask Off.md"
+    ],
+    [
+      "Scenes/Act 1/01-67 Interlude — Ploughshares.md",
+      "Scenes/Act 1/01-68 Interlude — Ploughshares.md"
+    ],
+    [
+      "Scenes/Act 1/01-80 Book I Closer — Abdication.md",
+      "Scenes/Act 1/01-81 Book I Closer — Abdication.md"
+    ],
+    [
+      "Scenes/Act 1/01-62 Turbines.md",
+      "Scenes/Act 1/01-63 Turbines.md"
+    ],
+    [
+      "Scenes/Act 1/01-61 Sasha's Fury.md",
+      "Scenes/Act 1/01-62 Sasha's Fury.md"
+    ],
+    [
+      "Scenes/Act 1/01-42 The Household Spy.md",
+      "Scenes/Act 1/01-43 The Household Spy.md"
+    ],
+    [
+      "Scenes/Act 1/01-59 Quiet Freeing.md",
+      "Scenes/Act 1/01-60 Quiet Freeing.md"
+    ],
+    [
+      "Scenes/Act 1/01-57 Interlude — Cloudrunner's Second Capture.md",
+      "Scenes/Act 1/01-58 Interlude — Cloudrunner's Second Capture.md"
+    ],
+    [
+      "Scenes/Act 1/01-63 Court — The Pamphlet Reveal.md",
+      "Scenes/Act 1/01-64 Court — The Pamphlet Reveal.md"
+    ],
+    [
+      "Scenes/Act 1/01-43 The Legion Forms.md",
+      "Scenes/Act 1/01-44 The Legion Forms.md"
+    ],
+    [
+      "Scenes/Act 1/01-58 The Chain Shirt.md",
+      "Scenes/Act 1/01-59 The Chain Shirt.md"
+    ],
+    [
+      "Scenes/Act 1/01-70 Mercenaries Destroyed.md",
+      "Scenes/Act 1/01-71 Mercenaries Destroyed.md"
+    ],
+    [
+      "Scenes/Act 1/01-55 Controlled Lightning.md",
+      "Scenes/Act 1/01-56 Controlled Lightning.md"
+    ],
+    [
+      "Scenes/Act 1/01-76 Tooling for the Offensive.md",
+      "Scenes/Act 1/01-77 Tooling for the Offensive.md"
+    ],
+    [
+      "Scenes/Act 1/01-60 Saxton's Trap.md",
+      "Scenes/Act 1/01-61 Saxton's Trap.md"
+    ],
+    [
+      "Scenes/Act 1/01-73 Constantine's Conversion.md",
+      "Scenes/Act 1/01-74 Constantine's Conversion.md"
+    ],
+    [
+      "Scenes/Act 1/01-52 The Ladies' Intelligence.md",
+      "Scenes/Act 1/01-53 The Ladies' Intelligence.md"
+    ],
+    [
+      "Scenes/Act 1/01-44 The Slavery Track Opens.md",
+      "Scenes/Act 1/01-45 The Slavery Track Opens.md"
+    ],
+    [
+      "SceneNotes/The Barn School - scene.md",
+      "Scenes/Act 1/01-41 The Barn School.md"
+    ]
+  ],
+  "links": {
+    "01-72 The Crossbow Bolt": "01-73 The Crossbow Bolt",
+    "01-82 The Crown of Thorns": "01-83 The Crown of Thorns",
+    "01-75 That Night — the Yields": "01-76 That Night — the Yields",
+    "01-66 Faustina and the Coastal Houses": "01-67 Faustina and the Coastal Houses",
+    "01-48 The Road Ambush": "01-49 The Road Ambush",
+    "01-56 The Street Attack": "01-57 The Street Attack",
+    "01-46 The Killer Unleashed": "01-47 The Killer Unleashed",
+    "01-51 Photography, Microdot, fab": "01-52 Photography, Microdot, fab",
+    "01-65 The Jericho Demonstration": "01-66 The Jericho Demonstration",
+    "01-79 The Siege": "01-80 The Siege",
+    "01-69 The Ram's Horn Prototype": "01-70 The Ram's Horn Prototype",
+    "01-78 The Drone": "01-79 The Drone",
+    "01-74 The Terror Ladder": "01-75 The Terror Ladder",
+    "01-53 The Bible Drop": "01-54 The Bible Drop",
+    "01-71 The Proud Houses — the Mercy Battle": "01-72 The Proud Houses — the Mercy Battle",
+    "01-64 Competing for the Houses": "01-65 Competing for the Houses",
+    "01-45 Interlude — Cloudrunner's Escape": "01-46 Interlude — Cloudrunner's Escape",
+    "01-68 The Treasury Drained": "01-69 The Treasury Drained",
+    "01-41 Electrochemistry": "01-42 Electrochemistry",
+    "01-81 The Gates Open": "01-82 The Gates Open",
+    "01-77 The Poisoning": "01-78 The Poisoning",
+    "01-50 Attempts During the Talks": "01-51 Attempts During the Talks",
+    "01-83 Teach Me Magic": "01-84 Teach Me Magic",
+    "01-54 The Mail Machine": "01-55 The Mail Machine",
+    "01-47 The Relay Computer": "01-48 The Relay Computer",
+    "01-49 Helen's Optimism Cracks": "01-50 Helen's Optimism Cracks",
+    "01-84 Faustina's Mask Off": "01-85 Faustina's Mask Off",
+    "01-67 Interlude — Ploughshares": "01-68 Interlude — Ploughshares",
+    "01-80 Book I Closer — Abdication": "01-81 Book I Closer — Abdication",
+    "01-62 Turbines": "01-63 Turbines",
+    "01-61 Sasha's Fury": "01-62 Sasha's Fury",
+    "01-42 The Household Spy": "01-43 The Household Spy",
+    "01-59 Quiet Freeing": "01-60 Quiet Freeing",
+    "01-57 Interlude — Cloudrunner's Second Capture": "01-58 Interlude — Cloudrunner's Second Capture",
+    "01-63 Court — The Pamphlet Reveal": "01-64 Court — The Pamphlet Reveal",
+    "01-43 The Legion Forms": "01-44 The Legion Forms",
+    "01-58 The Chain Shirt": "01-59 The Chain Shirt",
+    "01-70 Mercenaries Destroyed": "01-71 Mercenaries Destroyed",
+    "01-55 Controlled Lightning": "01-56 Controlled Lightning",
+    "01-76 Tooling for the Offensive": "01-77 Tooling for the Offensive",
+    "01-60 Saxton's Trap": "01-61 Saxton's Trap",
+    "01-73 Constantine's Conversion": "01-74 Constantine's Conversion",
+    "01-52 The Ladies' Intelligence": "01-53 The Ladies' Intelligence",
+    "01-44 The Slavery Track Opens": "01-45 The Slavery Track Opens",
+    "The Barn School - scene": "01-41 The Barn School"
+  },
+  "fields": [
+    [
+      "01-72 The Crossbow Bolt",
+      {
+        "sequence": 73,
+        "chapter": 73
+      }
+    ],
+    [
+      "01-82 The Crown of Thorns",
+      {
+        "sequence": 83,
+        "chapter": 83
+      }
+    ],
+    [
+      "01-75 That Night — the Yields",
+      {
+        "sequence": 76,
+        "chapter": 76
+      }
+    ],
+    [
+      "01-66 Faustina and the Coastal Houses",
+      {
+        "sequence": 67,
+        "chapter": 67
+      }
+    ],
+    [
+      "01-48 The Road Ambush",
+      {
+        "sequence": 49,
+        "chapter": 49
+      }
+    ],
+    [
+      "01-56 The Street Attack",
+      {
+        "sequence": 57,
+        "chapter": 57
+      }
+    ],
+    [
+      "01-46 The Killer Unleashed",
+      {
+        "sequence": 47,
+        "chapter": 47
+      }
+    ],
+    [
+      "01-51 Photography, Microdot, fab",
+      {
+        "sequence": 52,
+        "chapter": 52
+      }
+    ],
+    [
+      "01-65 The Jericho Demonstration",
+      {
+        "sequence": 66,
+        "chapter": 66
+      }
+    ],
+    [
+      "01-79 The Siege",
+      {
+        "sequence": 80,
+        "chapter": 80
+      }
+    ],
+    [
+      "01-69 The Ram's Horn Prototype",
+      {
+        "sequence": 70,
+        "chapter": 70
+      }
+    ],
+    [
+      "01-78 The Drone",
+      {
+        "sequence": 79,
+        "chapter": 79
+      }
+    ],
+    [
+      "01-74 The Terror Ladder",
+      {
+        "sequence": 75,
+        "chapter": 75
+      }
+    ],
+    [
+      "01-53 The Bible Drop",
+      {
+        "sequence": 54,
+        "chapter": 54
+      }
+    ],
+    [
+      "01-71 The Proud Houses — the Mercy Battle",
+      {
+        "sequence": 72,
+        "chapter": 72
+      }
+    ],
+    [
+      "01-64 Competing for the Houses",
+      {
+        "sequence": 65,
+        "chapter": 65
+      }
+    ],
+    [
+      "01-45 Interlude — Cloudrunner's Escape",
+      {
+        "sequence": 46,
+        "chapter": 46
+      }
+    ],
+    [
+      "01-68 The Treasury Drained",
+      {
+        "sequence": 69,
+        "chapter": 69
+      }
+    ],
+    [
+      "01-41 Electrochemistry",
+      {
+        "sequence": 42,
+        "chapter": 42
+      }
+    ],
+    [
+      "01-81 The Gates Open",
+      {
+        "sequence": 82,
+        "chapter": 82
+      }
+    ],
+    [
+      "01-77 The Poisoning",
+      {
+        "sequence": 78,
+        "chapter": 78
+      }
+    ],
+    [
+      "01-50 Attempts During the Talks",
+      {
+        "sequence": 51,
+        "chapter": 51
+      }
+    ],
+    [
+      "01-83 Teach Me Magic",
+      {
+        "sequence": 84,
+        "chapter": 84
+      }
+    ],
+    [
+      "01-54 The Mail Machine",
+      {
+        "sequence": 55,
+        "chapter": 55
+      }
+    ],
+    [
+      "01-47 The Relay Computer",
+      {
+        "sequence": 48,
+        "chapter": 48
+      }
+    ],
+    [
+      "01-49 Helen's Optimism Cracks",
+      {
+        "sequence": 50,
+        "chapter": 50
+      }
+    ],
+    [
+      "01-84 Faustina's Mask Off",
+      {
+        "sequence": 85,
+        "chapter": 85
+      }
+    ],
+    [
+      "01-67 Interlude — Ploughshares",
+      {
+        "sequence": 68,
+        "chapter": 68
+      }
+    ],
+    [
+      "01-80 Book I Closer — Abdication",
+      {
+        "sequence": 81,
+        "chapter": 81
+      }
+    ],
+    [
+      "01-62 Turbines",
+      {
+        "sequence": 63,
+        "chapter": 63
+      }
+    ],
+    [
+      "01-61 Sasha's Fury",
+      {
+        "sequence": 62,
+        "chapter": 62
+      }
+    ],
+    [
+      "01-42 The Household Spy",
+      {
+        "sequence": 43,
+        "chapter": 43
+      }
+    ],
+    [
+      "01-59 Quiet Freeing",
+      {
+        "sequence": 60,
+        "chapter": 60
+      }
+    ],
+    [
+      "01-57 Interlude — Cloudrunner's Second Capture",
+      {
+        "sequence": 58,
+        "chapter": 58
+      }
+    ],
+    [
+      "01-63 Court — The Pamphlet Reveal",
+      {
+        "sequence": 64,
+        "chapter": 64
+      }
+    ],
+    [
+      "01-43 The Legion Forms",
+      {
+        "sequence": 44,
+        "chapter": 44
+      }
+    ],
+    [
+      "01-58 The Chain Shirt",
+      {
+        "sequence": 59,
+        "chapter": 59
+      }
+    ],
+    [
+      "01-70 Mercenaries Destroyed",
+      {
+        "sequence": 71,
+        "chapter": 71
+      }
+    ],
+    [
+      "01-55 Controlled Lightning",
+      {
+        "sequence": 56,
+        "chapter": 56
+      }
+    ],
+    [
+      "01-76 Tooling for the Offensive",
+      {
+        "sequence": 77,
+        "chapter": 77
+      }
+    ],
+    [
+      "01-60 Saxton's Trap",
+      {
+        "sequence": 61,
+        "chapter": 61
+      }
+    ],
+    [
+      "01-73 Constantine's Conversion",
+      {
+        "sequence": 74,
+        "chapter": 74
+      }
+    ],
+    [
+      "01-52 The Ladies' Intelligence",
+      {
+        "sequence": 53,
+        "chapter": 53
+      }
+    ],
+    [
+      "01-44 The Slavery Track Opens",
+      {
+        "sequence": 45,
+        "chapter": 45
+      }
+    ],
+    [
+      "The Barn School - scene",
+      {
+        "act": 1,
+        "sequence": 41,
+        "chapter": 41
+      }
+    ]
+  ]
+}

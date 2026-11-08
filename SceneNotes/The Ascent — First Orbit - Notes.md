@@ -249,7 +249,7 @@ From [[Daisy]] (locked) — what she is when he meets her:
 ### The plate on stilts — drive clue 1 (locked — 2026-09-16)
 
 Source: [[Book I Contact#The drive stays hidden from the reader (locked — 2026-09-16)|Book I Contact § The drive stays hidden from the reader]] (= [[Book I — Structure Draft]] §23).
-- ***Astrassil*'s propulsion is hidden from the reader** until Lucius and Constantine reveal it at the terror ladder ([[01-74 The Terror Ladder]]).
+- ***Astrassil*'s propulsion is hidden from the reader** until Lucius and Constantine reveal it at the terror ladder ([[01-76 The Terror Ladder]]).
 - **Fair-play clue:** the ship has a **thick, flat plate on stilts at one end** (the Orion pusher plate on its shock absorbers). A rocket-literate reader can work it out early.
 - **"Constantine describes it first, on the ascent or in orbit."** Lucius describes it later (drive clue 2, on his own first ascent, [[Book I Outline]] ch. 31 — [[01-31 Two Catches Only]]).
 - Canon drive: Orion plus laser-sail boost ([[Core Premise]], [[Colonial Side]]). [[Medusa Drive]]: arrival in-system is "traditional Orion again — this is the phase … the 'thick flat plate on stilts' fair-play clue correctly describes."
@@ -261,9 +261,9 @@ PROPOSED writing rules from the Structure Draft (not locked):
 ### Forward consequences
 
 - **The ship question** (ch. 20, orbit): Constantine excitedly asks how the ship sailed between the stars; Marcus nervously says it is very complicated, then enthusiastically promises to teach him. PROPOSED: "The wonder-question asked in orbit is answered at the terror ladder: *the ship crossed the stars by riding bombs.*" ([[Book I — Structure Draft]]; [[Why Land - Notes]] — the ship question moved to ch. 21.)
-- **The terror ladder** (ch. 74, locked 2026-09-16): once past the terror of Bravo's fireball, **Constantine realises what the plate and the pistons are for**, quietly asks whether his guess is correct, and Marcus confirms it — the blow that breaks Lucius. This chapter is the plant for that payoff.
+- **The terror ladder** (ch. 76, locked 2026-09-16): once past the terror of Bravo's fireball, **Constantine realises what the plate and the pistons are for**, quietly asks whether his guess is correct, and Marcus confirms it — the blow that breaks Lucius. This chapter is the plant for that payoff.
 - **Contrast with Lucius's ascent** ([[Book I Contact]]): "Exhilarating guest ascent — **not Constantine's medevac**." Lucius's is a guest's ride with Brünnhild, [[Richter]] and [[Aelindoriel]]; Constantine's is terror, G-load and Ruth unconscious beside him.
-- **Daisy's long threads start here:** the shipping campaign; the street attack she calls through the glasses (ch. 56); the body-language training with [[Hayate]]; the old enemy of [[Narcissah]] ([[Daisy]]).
+- **Daisy's long threads start here:** the shipping campaign; the street attack she calls through the glasses (ch. 58); the body-language training with [[Hayate]]; the old enemy of [[Narcissah]] ([[Daisy]]).
 
 ### Open — nothing in the vault answers these
 

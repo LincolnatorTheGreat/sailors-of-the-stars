@@ -81,7 +81,7 @@ Jack Harlan is the primary security officer and field trauma medic for the away 
 
 ## Book I — soldier training (locked — 2026-09-16)
 
-Jack is the **mentor figure in the soldier-training sections** for Lucius's legion. Those sections detail **new gear designs pulled from Jack's experience**: **pack harnesses, rations, cookware**. He is also the POV watching Sasha build the V-1s after Saxton's near-dismemberment ([[Book I Outline]] ch. 61).
+Jack is the **mentor figure in the soldier-training sections** for Lucius's legion. Those sections detail **new gear designs pulled from Jack's experience**: **pack harnesses, rations, cookware**. He is also the POV watching Sasha build the V-1s after Saxton's near-dismemberment ([[Book I Outline]] ch. 63).
 
 ## Book I war — drone and "shoot the baby" (locked — 2026-09-16)
 
@@ -90,7 +90,7 @@ Source: [[Book I — Structure Draft]] §8.
 - **Kamikaze drone.** After seasons of knife attempts by the replacement killer, Jack has had enough and personally flies a **kamikaze drone** (Sasha's rage-built pulse-detonation V-1 analogue with remote video/control) into the killer on a balcony. Jack gets **command sign-off**. Restraint argument is about **neutral fear**, not collateral. Detail: [[Book I]] § V-1 drone.
 - **"Shoot the baby" lesson.** He once faced a religious-extremist militant enemy that shielded itself by strapping babies and young children to fighters' chests. Lesson: the correct moral answer is to *shoot the baby to prove the tactic doesn't work* — the enemy's sin forces the killing; you **cannot** let it stop you, or you prove the tactic works. Voiced in pre-ultimatum planning. [[Constantine Aurelian]] sees the logic and hates that it is correct. The bombardment never happens because Felix and the praetorians act first.
 
-- **The last straw (CO-34 Part 9.3, locked rev. 11):** the killer's **final attempt** is the poisoning of Constantine at the allied nobles' manors ([[Book I Outline#New chapter 75 — The Poisoning|Book I Outline § The Poisoning]], between ch. 74 and ch. 76; ch. 75). *(derived — CO-34)* It is the **last straw** that makes Jack fly the drone in ch. 76 The Drone. The earlier attempts now have their own chapters too (CO-34 Part 9).
+- **The last straw (CO-34 Part 9.3, locked rev. 11):** the killer's **final attempt** is the poisoning of Constantine at the allied nobles' manors ([[Book I Outline#New chapter 75 — The Poisoning|Book I Outline § The Poisoning]], between ch. 76 and ch. 78; ch. 77). *(derived — CO-34)* It is the **last straw** that makes Jack fly the drone in ch. 78 The Drone. The earlier attempts now have their own chapters too (CO-34 Part 9).
 
 ## Wyvern-rider special forces (locked — 2026-09-26; CO-34)
 

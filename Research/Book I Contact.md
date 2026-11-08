@@ -202,7 +202,7 @@ Interleave war and character beats between steps; **never stack** classrooms. So
 7. **Slide rules**, with photo-printed log scales.
 8. **Kepler and Newton** (the months-long curriculum). **Moved earlier (locked — 2026-09-16):** starts as soon as the math is understood, because Marcus is so eager to teach its beauty. Runs **alongside** the steps above rather than after them.
 9. **KKV** (Lucius derives it; the silence in months of talk). **Trigger (locked — 2026-09-16):** Lucius sees the **first Ram's Horn prototype** demonstrated; Sasha mentions that **inert kinetic warheads** are also a possible payload (spalling/fragmentation of a wall's back face); Lucius applies that to orbital mechanics and Newton and reaches the terrifying conclusion.
-10. **Terror ladder** → [[01-74 The Terror Ladder]]; the next morning, same breakfast, same pump.
+10. **Terror ladder** → [[01-76 The Terror Ladder]]; the next morning, same breakfast, same pump.
 
 *Supersedes 2026-09-16:* ~~the first thing printed is a math table, not a Bible~~ — tables are the **public** output; Scripture is printed alongside them in **secret**.
 
@@ -275,7 +275,7 @@ Source: [[Book I — Structure Draft]] §23.
 - **Constantine's deduction:** once he gets past the gibbering terror of Bravo's fireball, **Constantine realises what the plate and the pistons are for**.
 - **The final blow:** Lucius is at the end of his shaken, sweating horror at MAD. **Constantine quietly asks whether his guess about the plate and pistons is correct, and Marcus confirms it.**
 - **What breaks Lucius:** learning that the colonists **actually have** a nuclear arsenal, not just facing the abstract terror of one under MAD. He **flees the room in a cold sweat**.
-- *Supersedes in [[01-74 The Terror Ladder]]:* the colonists *telling* the drive as step 7, and Lucius's "Do you have one?" as the sole arsenal reveal. Constantine's question now does the drive reveal work. (The arsenal answer and civil-engineering purpose remain; see below for that night.)
+- *Supersedes in [[01-76 The Terror Ladder]]:* the colonists *telling* the drive as step 7, and Lucius's "Do you have one?" as the sole arsenal reveal. Constantine's question now does the drive reveal work. (The arsenal answer and civil-engineering purpose remain; see below for that night.)
 
 ### Later that night (locked — 2026-09-16)
 1. Lucius composes himself and **comes back to Marcus asking for details**.
@@ -286,7 +286,7 @@ Source: [[Book I — Structure Draft]] §23.
 6. **Lucius laughs hysterically, almost brokenly**, at the idea of ~~10 Mt~~ **~100 Mt** devices *(superseded — CO-46, 2026-09-30)* meant for **civil engineering**, excavating mountain ranges on a world expected to be lifeless.
 7. Then the next morning: same breakfast, same pump.
 
-*Supersedes:* [[01-74 The Terror Ladder]] and [[Jack Harlan]] ("Jack gives ground-effect numbers for the *small* end only; Lucius or Marcus scales up"). Jack now covers all three.
+*Supersedes:* [[01-76 The Terror Ladder]] and [[Jack Harlan]] ("Jack gives ground-effect numbers for the *small* end only; Lucius or Marcus scales up"). Jack now covers all three.
 
 ## Still open (do not invent)
 - Tutor names.

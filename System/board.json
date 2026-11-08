@@ -1674,6 +1674,416 @@
       "x": 960,
       "y": 4600,
       "z": 335
+    },
+    "StoryLine/sailors-of-the-stars/Scenes/Act 1/01-41 The Barn School.md": {
+      "x": 0,
+      "y": 2300,
+      "z": 336
+    },
+    "StoryLine/sailors-of-the-stars/Scenes/Act 1/01-42 Electrochemistry.md": {
+      "x": 320,
+      "y": 2300,
+      "z": 337
+    },
+    "StoryLine/sailors-of-the-stars/Scenes/Act 1/01-43 The Household Spy.md": {
+      "x": 640,
+      "y": 2300,
+      "z": 338
+    },
+    "StoryLine/sailors-of-the-stars/Scenes/Act 1/01-44 The Legion Forms.md": {
+      "x": 960,
+      "y": 2300,
+      "z": 339
+    },
+    "StoryLine/sailors-of-the-stars/Scenes/Act 1/01-45 The Slavery Track Opens.md": {
+      "x": 0,
+      "y": 2530,
+      "z": 340
+    },
+    "StoryLine/sailors-of-the-stars/Scenes/Act 1/01-46 Interlude — Cloudrunner's Escape.md": {
+      "x": 320,
+      "y": 2530,
+      "z": 341
+    },
+    "StoryLine/sailors-of-the-stars/Scenes/Act 1/01-47 The Killer Unleashed.md": {
+      "x": 640,
+      "y": 2530,
+      "z": 342
+    },
+    "StoryLine/sailors-of-the-stars/Scenes/Act 1/01-48 The Relay Computer.md": {
+      "x": 960,
+      "y": 2530,
+      "z": 343
+    },
+    "StoryLine/sailors-of-the-stars/Scenes/Act 1/01-49 The Road Ambush.md": {
+      "x": 0,
+      "y": 2760,
+      "z": 344
+    },
+    "StoryLine/sailors-of-the-stars/Scenes/Act 1/01-50 Helen's Optimism Cracks.md": {
+      "x": 320,
+      "y": 2760,
+      "z": 345
+    },
+    "StoryLine/sailors-of-the-stars/Scenes/Act 1/01-51 Attempts During the Talks.md": {
+      "x": 640,
+      "y": 2760,
+      "z": 346
+    },
+    "StoryLine/sailors-of-the-stars/Scenes/Act 1/01-52 Photography, Microdot, fab.md": {
+      "x": 960,
+      "y": 2760,
+      "z": 347
+    },
+    "StoryLine/sailors-of-the-stars/Scenes/Act 1/01-53 The Ladies' Intelligence.md": {
+      "x": 0,
+      "y": 2990,
+      "z": 348
+    },
+    "StoryLine/sailors-of-the-stars/Scenes/Act 1/01-54 The Bible Drop.md": {
+      "x": 320,
+      "y": 2990,
+      "z": 349
+    },
+    "StoryLine/sailors-of-the-stars/Scenes/Act 1/01-55 The Mail Machine.md": {
+      "x": 640,
+      "y": 2990,
+      "z": 350
+    },
+    "StoryLine/sailors-of-the-stars/Scenes/Act 1/01-56 Controlled Lightning.md": {
+      "x": 960,
+      "y": 2990,
+      "z": 351
+    },
+    "StoryLine/sailors-of-the-stars/Scenes/Act 1/01-57 The Street Attack.md": {
+      "x": 0,
+      "y": 3220,
+      "z": 352
+    },
+    "StoryLine/sailors-of-the-stars/Scenes/Act 1/01-58 Interlude — Cloudrunner's Second Capture.md": {
+      "x": 320,
+      "y": 3220,
+      "z": 353
+    },
+    "StoryLine/sailors-of-the-stars/Scenes/Act 1/01-59 The Chain Shirt.md": {
+      "x": 640,
+      "y": 3220,
+      "z": 354
+    },
+    "StoryLine/sailors-of-the-stars/Scenes/Act 1/01-60 Quiet Freeing.md": {
+      "x": 960,
+      "y": 3220,
+      "z": 355
+    },
+    "StoryLine/sailors-of-the-stars/Scenes/Act 1/01-61 Saxton's Trap.md": {
+      "x": 0,
+      "y": 3450,
+      "z": 356
+    },
+    "StoryLine/sailors-of-the-stars/Scenes/Act 1/01-62 Sasha's Fury.md": {
+      "x": 320,
+      "y": 3450,
+      "z": 357
+    },
+    "StoryLine/sailors-of-the-stars/Scenes/Act 1/01-63 Turbines.md": {
+      "x": 640,
+      "y": 3450,
+      "z": 358
+    },
+    "StoryLine/sailors-of-the-stars/Scenes/Act 1/01-64 Court — The Pamphlet Reveal.md": {
+      "x": 960,
+      "y": 3450,
+      "z": 359
+    },
+    "StoryLine/sailors-of-the-stars/Scenes/Act 1/01-65 Competing for the Houses.md": {
+      "x": 0,
+      "y": 3680,
+      "z": 360
+    },
+    "StoryLine/sailors-of-the-stars/Scenes/Act 1/01-66 The Jericho Demonstration.md": {
+      "x": 320,
+      "y": 3680,
+      "z": 361
+    },
+    "StoryLine/sailors-of-the-stars/Scenes/Act 1/01-67 Faustina and the Coastal Houses.md": {
+      "x": 640,
+      "y": 3680,
+      "z": 362
+    },
+    "StoryLine/sailors-of-the-stars/Scenes/Act 1/01-68 Interlude — Ploughshares.md": {
+      "x": 960,
+      "y": 3680,
+      "z": 363
+    },
+    "StoryLine/sailors-of-the-stars/Scenes/Act 1/01-69 The Treasury Drained.md": {
+      "x": 0,
+      "y": 3910,
+      "z": 364
+    },
+    "StoryLine/sailors-of-the-stars/Scenes/Act 1/01-70 The Ram's Horn Prototype.md": {
+      "x": 320,
+      "y": 3910,
+      "z": 365
+    },
+    "StoryLine/sailors-of-the-stars/Scenes/Act 1/01-71 Mercenaries Destroyed.md": {
+      "x": 640,
+      "y": 3910,
+      "z": 366
+    },
+    "StoryLine/sailors-of-the-stars/Scenes/Act 1/01-72 The Proud Houses — the Mercy Battle.md": {
+      "x": 960,
+      "y": 3910,
+      "z": 367
+    },
+    "StoryLine/sailors-of-the-stars/Scenes/Act 1/01-73 The Crossbow Bolt.md": {
+      "x": 0,
+      "y": 4140,
+      "z": 368
+    },
+    "StoryLine/sailors-of-the-stars/Scenes/Act 1/01-74 Constantine's Conversion.md": {
+      "x": 320,
+      "y": 4140,
+      "z": 369
+    },
+    "StoryLine/sailors-of-the-stars/Scenes/Act 1/01-75 The Terror Ladder.md": {
+      "x": 640,
+      "y": 4140,
+      "z": 370
+    },
+    "StoryLine/sailors-of-the-stars/Scenes/Act 1/01-76 That Night — the Yields.md": {
+      "x": 960,
+      "y": 4140,
+      "z": 371
+    },
+    "StoryLine/sailors-of-the-stars/Scenes/Act 1/01-77 Tooling for the Offensive.md": {
+      "x": 0,
+      "y": 4370,
+      "z": 372
+    },
+    "StoryLine/sailors-of-the-stars/Scenes/Act 1/01-78 The Poisoning.md": {
+      "x": 320,
+      "y": 4370,
+      "z": 373
+    },
+    "StoryLine/sailors-of-the-stars/Scenes/Act 1/01-79 The Drone.md": {
+      "x": 640,
+      "y": 4370,
+      "z": 374
+    },
+    "StoryLine/sailors-of-the-stars/Scenes/Act 1/01-80 The Siege.md": {
+      "x": 960,
+      "y": 4370,
+      "z": 375
+    },
+    "StoryLine/sailors-of-the-stars/Scenes/Act 1/01-81 Book I Closer — Abdication.md": {
+      "x": 0,
+      "y": 4600,
+      "z": 376
+    },
+    "StoryLine/sailors-of-the-stars/Scenes/Act 1/01-82 The Gates Open.md": {
+      "x": 320,
+      "y": 4600,
+      "z": 377
+    },
+    "StoryLine/sailors-of-the-stars/Scenes/Act 1/01-83 The Crown of Thorns.md": {
+      "x": 640,
+      "y": 4600,
+      "z": 378
+    },
+    "StoryLine/sailors-of-the-stars/Scenes/Act 1/01-84 Teach Me Magic.md": {
+      "x": 960,
+      "y": 4600,
+      "z": 379
+    },
+    "StoryLine/sailors-of-the-stars/Scenes/Act 1/01-85 Faustina's Mask Off.md": {
+      "x": 0,
+      "y": 4830,
+      "z": 380
+    },
+    "StoryLine/sailors-of-the-stars/Scenes/Act 1/01-50 The Orrery Lesson.md": {
+      "x": 320,
+      "y": 2760,
+      "z": 381
+    },
+    "StoryLine/sailors-of-the-stars/Scenes/Act 1/01-51 Helen's Optimism Cracks.md": {
+      "x": 640,
+      "y": 2760,
+      "z": 382
+    },
+    "StoryLine/sailors-of-the-stars/Scenes/Act 1/01-52 Attempts During the Talks.md": {
+      "x": 960,
+      "y": 2760,
+      "z": 383
+    },
+    "StoryLine/sailors-of-the-stars/Scenes/Act 1/01-53 Photography, Microdot, fab.md": {
+      "x": 0,
+      "y": 2990,
+      "z": 384
+    },
+    "StoryLine/sailors-of-the-stars/Scenes/Act 1/01-54 The Ladies' Intelligence.md": {
+      "x": 320,
+      "y": 2990,
+      "z": 385
+    },
+    "StoryLine/sailors-of-the-stars/Scenes/Act 1/01-55 The Bible Drop.md": {
+      "x": 640,
+      "y": 2990,
+      "z": 386
+    },
+    "StoryLine/sailors-of-the-stars/Scenes/Act 1/01-56 The Mail Machine.md": {
+      "x": 960,
+      "y": 2990,
+      "z": 387
+    },
+    "StoryLine/sailors-of-the-stars/Scenes/Act 1/01-57 Controlled Lightning.md": {
+      "x": 0,
+      "y": 3220,
+      "z": 388
+    },
+    "StoryLine/sailors-of-the-stars/Scenes/Act 1/01-58 The Street Attack.md": {
+      "x": 320,
+      "y": 3220,
+      "z": 389
+    },
+    "StoryLine/sailors-of-the-stars/Scenes/Act 1/01-59 Interlude — Cloudrunner's Second Capture.md": {
+      "x": 640,
+      "y": 3220,
+      "z": 390
+    },
+    "StoryLine/sailors-of-the-stars/Scenes/Act 1/01-60 The Chain Shirt.md": {
+      "x": 960,
+      "y": 3220,
+      "z": 391
+    },
+    "StoryLine/sailors-of-the-stars/Scenes/Act 1/01-61 Quiet Freeing.md": {
+      "x": 0,
+      "y": 3450,
+      "z": 392
+    },
+    "StoryLine/sailors-of-the-stars/Scenes/Act 1/01-62 Saxton's Trap.md": {
+      "x": 320,
+      "y": 3450,
+      "z": 393
+    },
+    "StoryLine/sailors-of-the-stars/Scenes/Act 1/01-63 Sasha's Fury.md": {
+      "x": 640,
+      "y": 3450,
+      "z": 394
+    },
+    "StoryLine/sailors-of-the-stars/Scenes/Act 1/01-64 Turbines.md": {
+      "x": 960,
+      "y": 3450,
+      "z": 395
+    },
+    "StoryLine/sailors-of-the-stars/Scenes/Act 1/01-65 Court — The Pamphlet Reveal.md": {
+      "x": 0,
+      "y": 3680,
+      "z": 396
+    },
+    "StoryLine/sailors-of-the-stars/Scenes/Act 1/01-66 Competing for the Houses.md": {
+      "x": 320,
+      "y": 3680,
+      "z": 397
+    },
+    "StoryLine/sailors-of-the-stars/Scenes/Act 1/01-67 The Jericho Demonstration.md": {
+      "x": 640,
+      "y": 3680,
+      "z": 398
+    },
+    "StoryLine/sailors-of-the-stars/Scenes/Act 1/01-68 Faustina and the Coastal Houses.md": {
+      "x": 960,
+      "y": 3680,
+      "z": 399
+    },
+    "StoryLine/sailors-of-the-stars/Scenes/Act 1/01-69 Interlude — Ploughshares.md": {
+      "x": 0,
+      "y": 3910,
+      "z": 400
+    },
+    "StoryLine/sailors-of-the-stars/Scenes/Act 1/01-70 The Treasury Drained.md": {
+      "x": 320,
+      "y": 3910,
+      "z": 401
+    },
+    "StoryLine/sailors-of-the-stars/Scenes/Act 1/01-71 The Ram's Horn Prototype.md": {
+      "x": 640,
+      "y": 3910,
+      "z": 402
+    },
+    "StoryLine/sailors-of-the-stars/Scenes/Act 1/01-72 Mercenaries Destroyed.md": {
+      "x": 960,
+      "y": 3910,
+      "z": 403
+    },
+    "StoryLine/sailors-of-the-stars/Scenes/Act 1/01-73 The Proud Houses — the Mercy Battle.md": {
+      "x": 0,
+      "y": 4140,
+      "z": 404
+    },
+    "StoryLine/sailors-of-the-stars/Scenes/Act 1/01-74 The Crossbow Bolt.md": {
+      "x": 320,
+      "y": 4140,
+      "z": 405
+    },
+    "StoryLine/sailors-of-the-stars/Scenes/Act 1/01-75 Constantine's Conversion.md": {
+      "x": 640,
+      "y": 4140,
+      "z": 406
+    },
+    "StoryLine/sailors-of-the-stars/Scenes/Act 1/01-76 The Terror Ladder.md": {
+      "x": 960,
+      "y": 4140,
+      "z": 407
+    },
+    "StoryLine/sailors-of-the-stars/Scenes/Act 1/01-77 That Night — the Yields.md": {
+      "x": 0,
+      "y": 4370,
+      "z": 408
+    },
+    "StoryLine/sailors-of-the-stars/Scenes/Act 1/01-78 Tooling for the Offensive.md": {
+      "x": 320,
+      "y": 4370,
+      "z": 409
+    },
+    "StoryLine/sailors-of-the-stars/Scenes/Act 1/01-79 The Poisoning.md": {
+      "x": 640,
+      "y": 4370,
+      "z": 410
+    },
+    "StoryLine/sailors-of-the-stars/Scenes/Act 1/01-80 The Drone.md": {
+      "x": 960,
+      "y": 4370,
+      "z": 411
+    },
+    "StoryLine/sailors-of-the-stars/Scenes/Act 1/01-81 The Siege.md": {
+      "x": 0,
+      "y": 4600,
+      "z": 412
+    },
+    "StoryLine/sailors-of-the-stars/Scenes/Act 1/01-82 Book I Closer — Abdication.md": {
+      "x": 320,
+      "y": 4600,
+      "z": 413
+    },
+    "StoryLine/sailors-of-the-stars/Scenes/Act 1/01-83 The Gates Open.md": {
+      "x": 640,
+      "y": 4600,
+      "z": 414
+    },
+    "StoryLine/sailors-of-the-stars/Scenes/Act 1/01-84 The Crown of Thorns.md": {
+      "x": 960,
+      "y": 4600,
+      "z": 415
+    },
+    "StoryLine/sailors-of-the-stars/Scenes/Act 1/01-85 Teach Me Magic.md": {
+      "x": 0,
+      "y": 4830,
+      "z": 416
+    },
+    "StoryLine/sailors-of-the-stars/Scenes/Act 1/01-86 Faustina's Mask Off.md": {
+      "x": 320,
+      "y": 4830,
+      "z": 417
     }
   }
 }

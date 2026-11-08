@@ -20,7 +20,7 @@ tags:
 
 ## Established canon (compiled from existing locks — nothing new)
 
-- **POV of ch. 66** ([[01-66 Faustina and the Coastal Houses]]). The coastal houses **did not see Jericho**; Faustina pleads with them to **rescue her son**, and her real plan sits underneath.
+- **POV of ch. 68** ([[01-68 Faustina and the Coastal Houses]]). The coastal houses **did not see Jericho**; Faustina pleads with them to **rescue her son**, and her real plan sits underneath.
 
 ## Related
 
