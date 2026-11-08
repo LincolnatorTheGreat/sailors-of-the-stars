@@ -1,3 +1,3 @@
-### Scene notes — [[01-51 The Bible Drop]] (locked reference)
+### Scene notes — [[01-53 The Bible Drop]] (locked reference)
 
-> [!NOTE] Blocking and beats live here — the scene file is the manuscript. See [[01-51 The Bible Drop]] for the page. See [[Scene Index]] and [[Locked Scene Timeline]] for current timeline placement.
+> [!NOTE] Blocking and beats live here — the scene file is the manuscript. See [[01-53 The Bible Drop]] for the page. See [[Scene Index]] and [[Locked Scene Timeline]] for current timeline placement.

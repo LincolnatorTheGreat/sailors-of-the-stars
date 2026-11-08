@@ -26,9 +26,9 @@ Content on this page is **only what is locked**. Do not invent further.
 
 ## Ch. 32 reveal and the letter (locked — 2026-09-24; CO-27)
 
-When [[Constantine Aurelian|Constantine]] meets Varro, Varro reveals that **Laelius has wanted to meet him again ever since, and never hated him**. The boy **begged his father for years** to be allowed to go play with Constantine. **At this point Varro sends Laelius a letter.** That letter is what makes Laelius **go AWOL** from the navy and arrive **some time later** (ch. 36, [[01-36 Laelius Arrives]]).
+When [[Constantine Aurelian|Constantine]] meets Varro, Varro reveals that **Laelius has wanted to meet him again ever since, and never hated him**. The boy **begged his father for years** to be allowed to go play with Constantine. **At this point Varro sends Laelius a letter.** That letter is what makes Laelius **go AWOL** from the navy and arrive **some time later** (ch. 38, [[01-38 Laelius Arrives]]).
 
-Chapter: [[01-32 The Local Noble]] · [[The Local Noble - Notes]] · [[Book I Outline]] ch. 32.
+Chapter: [[01-34 The Local Noble]] · [[The Local Noble - Notes]] · [[Book I Outline]] ch. 34.
 
 ## Open
 

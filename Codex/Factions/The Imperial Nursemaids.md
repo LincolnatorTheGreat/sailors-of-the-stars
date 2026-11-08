@@ -62,7 +62,7 @@ The official heir of the last great emperor — the man who publicly converted t
 
 **Primary location (locked — 2026-09-17):** the head nurse's office in the **attached palace orphanage** — the order's primary location.
 
-**Ch. 06 deduction (refined — 2026-09-17):** the head nurse treats the Empress's involvement as **most likely suspect, not confirmed** — analytic discipline, no unsupported assumptions, a contingency or three prepared. The on-page reader reveal in ch. 06 is suspicion only; confirmation lands elsewhere (timing open).
+**Ch. 06 deduction (refined — 2026-09-17):** the head nurse treats the Empress's involvement as **most likely suspect, not confirmed** — analytic discipline, no unsupported assumptions, a contingency or three prepared. The on-page reader reveal in ch. 8 is suspicion only; confirmation lands elsewhere (timing open).
 
 The Society was **too careful to give Constantine Scripture** in that house. They knew what the court does to a prince with a Bible.
 

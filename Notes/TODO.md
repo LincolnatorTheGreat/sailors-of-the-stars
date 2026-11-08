@@ -96,7 +96,7 @@ Name-hygiene correction 2026-09-20: Mining Base AI **is** [[Mimir]]. Bunny Dayca
 | Historical Empress (Caesar Aurelian's wife) | [[Caesar Aurelian]] | |
 | Previous Christian empress | which empress OPEN | |
 | Tamamo's successor daughter (working name "Suzu") | [[Suzu — Tamamo's successor daughter]] | Personal name OPEN |
-| Ch. 25 guard captain (duels Sasha) | [[Book I Outline]] ch. 25 | Unnamed; do not invent |
+| Ch. 25 guard captain (duels Sasha) | [[Book I Outline]] ch. 27 | Unnamed; do not invent |
 | First colonial aircraft carrier hull/class | [[Laelius Terentius]] § The carrier | Name OPEN |
 | That noble's huntsman | [[Lucius Aurelian]] § First ally | |
 | Assassin leader | [[Naevius]] § The two assassins | |

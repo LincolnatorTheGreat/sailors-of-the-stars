@@ -1,20 +1,20 @@
-### Scene file — [[01-28 The Courtyard Bolt]] (Scene 2)
+### Scene file — [[01-30 The Courtyard Bolt]] (Scene 2)
 
-> [!NOTE] Scene notes for the later sitting (ch. 28 Scene 2). Blocking and beats live here; the scene file is the manuscript. Compound page: [[01-28 The Courtyard Bolt]].
+> [!NOTE] Scene notes for the later sitting (ch. 30 Scene 2). Blocking and beats live here; the scene file is the manuscript. Compound page: [[01-30 The Courtyard Bolt]].
 
 ### Scene notes — later sitting / inevitable God (locked reference)
 
-> [!NOTE] Blocking and beats live here — the scene file is the manuscript. See [[01-28 The Courtyard Bolt]] for the page. See [[Scene Index]] and [[Locked Scene Timeline]] for current timeline placement.
+> [!NOTE] Blocking and beats live here — the scene file is the manuscript. See [[01-30 The Courtyard Bolt]] for the page. See [[Scene Index]] and [[Locked Scene Timeline]] for current timeline placement.
 
 ### Spine (Cycle 17 — 2026-09-22)
 
-After both have slept on the bolt: Lucius's rundown on local magic → Marcus explaining the inevitable God → **interrupted** by [[Saxton Hale]]'s first on-page appearance (unvoiced pastoral motive; costume = uninvited wyvern news / samples / bear hug / brotherhood shock). **The sitting does not finish that night.** Finish of the argument = ch. 29 Two Catches. Full interrupt texture: [[The Courtyard Bolt - Notes]].
+After both have slept on the bolt: Lucius's rundown on local magic → Marcus explaining the inevitable God → **interrupted** by [[Saxton Hale]]'s first on-page appearance (unvoiced pastoral motive; costume = uninvited wyvern news / samples / bear hug / brotherhood shock). **The sitting does not finish that night.** Finish of the argument = ch. 31 Two Catches. Full interrupt texture: [[The Courtyard Bolt - Notes]].
 
 Do **not** insert the Cycle 16 Watcher table-hypothesis here.
 
 ## Merged beat notes — moved verbatim from the scene file (CO-27, 2026-09-24)
 
-> [!NOTE] These blocks sat under duplicate `## Draft` headings in [[01-28 The Courtyard Bolt]]. Moved here unchanged (Part 3.5); the scene file keeps one empty `## Draft`.
+> [!NOTE] These blocks sat under duplicate `## Draft` headings in [[01-30 The Courtyard Bolt]]. Moved here unchanged (Part 3.5); the scene file keeps one empty `## Draft`.
 
 > [!NOTE] Merged from `01-15 The Later Sitting.md` — archived 2026-09-17 (canon preserved below)
 

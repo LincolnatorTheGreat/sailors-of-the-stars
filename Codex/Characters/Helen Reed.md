@@ -89,7 +89,7 @@ The unconscious sensuality above is real and unchanged. Layered on top of it is 
 
 ## The wonder crops (locked — 2026-09-18)
 
-Named specifics for her ch. 27 mandate (potatoes, industrial hemp, GM cocoa — see the ch. 27 bullet above). Cocoa/chocolate's full arc:
+Named specifics for her ch. 29 mandate (potatoes, industrial hemp, GM cocoa — see the ch. 29 bullet above). Cocoa/chocolate's full arc:
 
 1. **Acquisition, Book I back half:** [[Marcus Hale]] gives a history lesson on resource-extraction colonies mentioning cocoa/sugarcane/tobacco as historically important cash crops; [[Lucius Aurelian]] immediately asks for seeds to grow them (reuses Marcus's established "delighted student instantly derives a practical consequence" pattern — same shape as the orbital-mechanics→RKKV and relativity-textbook→K'Har'Inn beats — here in a benign register, and dovetails with Lucius's economic-reform arc). Sugarcane and tobacco stay as historical colour only; no introduction arc required for them.
 2. **Debut, early Book II:** chocolate is unveiled as a luxury good at a court function, becoming the first of the wonder crops to be high-society-exclusive (potatoes and hemp already spread earlier as utilitarian goods with no status baggage).
@@ -105,7 +105,7 @@ Named specifics for her ch. 27 mandate (potatoes, industrial hemp, GM cocoa — 
 ### Penicillin program (locked — 2026-09-18)
 
 Book I: Helen begins scaling **penicillin** by old-fashioned vat culture-growth-and-harvest, **specifically in preparation for thunder-run casualties** (the workshop-scale manual vats exist to ready this — see [[Richter]] § Thunder-run medevac escort), in preparation for battles to come (bootstrapping mass local production rather than relying on a finite ship stockpile of modern synthesized antibiotics). She then works with **unnamed microbiology specialists aboard [[Astrassil]]** (currently a stub — no named characters needed) to engineer a new culture species for more modern antibiotics, using the same vats. **The only live penicillin culture they had was earmarked for the planned colony-infrastructure history museum; her program repurposes it as the founding strain instead.** Optional connective tissue: a history museum as planned colony infrastructure fits [[Marcus Hale]]'s already-locked university-founding dream.
-- *(derived — CO-33)* **Sterile water and heat:** the concentrators' waste heat boils water for **water treatment**, giving sterile water and heat for Helen's doctoring and her penicillin vats — from the first mansion concentrator (ch. 26, [[01-26 The Workshop]]) onward. See [[Orbital Mirrors and Solar Power#Part 1 — Concentrator photovoltaics (locked — 2026-09-26; CO-33)|Orbital Mirrors and Solar Power § Part 1]].
+- *(derived — CO-33)* **Sterile water and heat:** the concentrators' waste heat boils water for **water treatment**, giving sterile water and heat for Helen's doctoring and her penicillin vats — from the first mansion concentrator (ch. 28, [[01-28 The Workshop]]) onward. See [[Orbital Mirrors and Solar Power#Part 1 — Concentrator photovoltaics (locked — 2026-09-26; CO-33)|Orbital Mirrors and Solar Power § Part 1]].
 
 ## The all-natural hypocrisy (locked — 2026-09-12)
 She is proudest of her body for being **all-natural** — no cosmetic surgery, ever, unlike [[Rebecca Foster]] — and privately believes this means she passed a basilisk test that Rebecca failed. She has not examined this closely enough to see that it is wrong twice over. Rebecca's fall was to **lust**, not to vanity — the pregnancy fetish and the sex drive, not the mirror. And what Rebecca actually had done to her body was **fertility surgery** (wide hips, permanent heavy lactation, to carry what the biomods demanded), not cosmetic surgery — the bunny ears and tail were a joke to her, not a beauty choice. Helen is measuring Rebecca against her own temptation and getting the wrong answer. Realizing this — placement genuinely open, floats until it finds its scene — deepens the friendship and recontextualizes how she sees Rebecca: not a cosmetic-vanity cautionary tale, but a woman whose fall and recovery are close kin to Helen's own, just through a different door.
@@ -113,7 +113,7 @@ She is proudest of her body for being **all-natural** — no cosmetic surgery, e
 ## The natalist duty they skip (locked — 2026-09-27)
 
 *Locked — 2026-09-27.* [[Sam Reed|Sam]] is aboard *[[Astrassil]]*, so distance is no excuse: **Sam could be sending a sperm sample down once a year, and Helen can perform artificial insemination herself.** **They can fulfil their natalist duty, but they prefer to indulge in their vanity instead, and leave Helen's waistline trim.**
-- On the page: later in [[Book I]] (ch. 50, [[01-50 The Ladies' Intelligence]] — locked 2026-09-28), [[Ruth the Maid|Ruth]] asks why Helen is not with child yet after nearly a year, as she has a happily married husband — and [[Rebecca Foster|Rebecca]] pipes in through the call with her critique that lost human potential is a sin ([[Rebecca Foster#Lost human potential — Rebecca's critique (locked — 2026-09-27)|Rebecca Foster § Lost human potential]]).
+- On the page: later in [[Book I]] (ch. 52, [[01-52 The Ladies' Intelligence]] — locked 2026-09-28), [[Ruth the Maid|Ruth]] asks why Helen is not with child yet after nearly a year, as she has a happily married husband — and [[Rebecca Foster|Rebecca]] pipes in through the call with her critique that lost human potential is a sin ([[Rebecca Foster#Lost human potential — Rebecca's critique (locked — 2026-09-27)|Rebecca Foster § Lost human potential]]).
 - *(Consistent with, not new: the shared "vanity layer" — [[Sam Reed]] § Backstory; Helen's pride in her body as craftsmanship — § Pride and self-deception; § The all-natural hypocrisy.)*
 
 ## Personality & Manner
@@ -157,7 +157,7 @@ Helen brought [[Sam Reed]] to the ball **specifically to stop the court campaign
 - **[[Inari Haruka]]**: The person on the altar when the freeze finally breaks.
 - **[[Richter]]**: Fires so she and Haruka live.
 - Primary medical support for the [[Away Team]] and assisted locals (notably the life-saving surgery on [[Ruth the Maid]], Constantine’s wet nurse, ~~a member of the Christian [[The Imperial Nursemaids]]~~ *(superseded — CO-27, 2026-09-24)* an Imperial Nursemaid ([[The Imperial Nursemaids]]) and secretly one of the Christian [[The Imperial Nursemaids#Ladies of Our Martyr|Ladies of Our Martyr]]).
-- **[[Restituta]] (locked — 2026-09-28; CO-37):** asks to be Helen's **apprentice or assistant** when Helen begins doctoring (ch. 27); taught to read, and more, by [[Montague Hargreaves|Monty]] through the screens on Helen's medical equipment.
+- **[[Restituta]] (locked — 2026-09-28; CO-37):** asks to be Helen's **apprentice or assistant** when Helen begins doctoring (ch. 29); taught to read, and more, by [[Montague Hargreaves|Monty]] through the screens on Helen's medical equipment.
 
 ## Local AR Agent
 **[[Montague Hargreaves]]** – White python wearing a pith helmet and pince-nez. Victorian British naturalist / explorer personality.

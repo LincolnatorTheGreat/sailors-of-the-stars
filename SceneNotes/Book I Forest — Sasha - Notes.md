@@ -1,6 +1,6 @@
-### Scene file — [[01-16 Book I Forest — Sasha]]
+### Scene file — [[01-18 Book I Forest — Sasha]]
 
-> [!NOTE] Scene notes for [[01-16 Book I Forest — Sasha]]. Blocking and beats live here; the scene file is the manuscript. **Cycle 24 (2026-09-23):** full blocking for forest collision through [[Taillights]] / Ruth's pulse. Former outline ch. 17 ("Taillights: Ruth's pulse") and [[01-17 Taillights — Ruth's Pulse]] (now archived — CO-27) consolidate into these notes — do not leave a contradictory second pulse chapter.
+> [!NOTE] Scene notes for [[01-18 Book I Forest — Sasha]]. Blocking and beats live here; the scene file is the manuscript. **Cycle 24 (2026-09-23):** full blocking for forest collision through [[Taillights]] / Ruth's pulse. Former outline ch. 17 ("Taillights: Ruth's pulse") and [[01-17 Taillights — Ruth's Pulse]] (now archived — CO-27) consolidate into these notes — do not leave a contradictory second pulse chapter.
 
 ### Scene blocking (2026-09-23 — Cycle 24)
 
@@ -20,7 +20,7 @@
 
 #### Jack's sword-catch, second beat (locked — 2026-09-16)
 
-Out of ammunition, [[Jack Harlan]]'s cybernetic hand catches a blade. This is the **second** instance of the motif. ~~The first was the failed first-contact de-escalation before guns.~~ *(superseded — CO-35 (Lincoln's ruling 2026-09-27))* The first was the sword catch at the caravan (the one disastrous first contact), which came before [[Marcus Hale|Marcus]]'s revolver shot — [[Why Land - Notes#The caravan — the disastrous first contact|Why Land - Notes § The caravan]]. The reader already heard this described as confused second-hand intelligence in ch. 15 (the caravan report: cross tattoo, metal arm catching a sword — [[Interlude — The Chess Humiliation - Notes]]). They will see the first instance clearly in ~~ch. 18~~ ch. 19 *(moved 2026-09-27)* (colonists' POV flashback — [[01-19 Why Land]] / [[Why Land - Notes]]). The ordering — confused report first, clear view second — is deliberate and locked. **Do not reorder.**
+Out of ammunition, [[Jack Harlan]]'s cybernetic hand catches a blade. This is the **second** instance of the motif. ~~The first was the failed first-contact de-escalation before guns.~~ *(superseded — CO-35 (Lincoln's ruling 2026-09-27))* The first was the sword catch at the caravan (the one disastrous first contact), which came before [[Marcus Hale|Marcus]]'s revolver shot — [[Why Land - Notes#The caravan — the disastrous first contact|Why Land - Notes § The caravan]]. The reader already heard this described as confused second-hand intelligence in ch. 15 (the caravan report: cross tattoo, metal arm catching a sword — [[Interlude — The Chess Humiliation - Notes]]). They will see the first instance clearly in ~~ch. 18~~ ch. 19 *(moved 2026-09-27)* (colonists' POV flashback — [[01-21 Why Land]] / [[Why Land - Notes]]). The ordering — confused report first, clear view second — is deliberate and locked. **Do not reorder.**
 
 #### The assassin leader's PTSD trigger (locked — 2026-09-13)
 
@@ -52,7 +52,7 @@ Controlled pulses of electricity into a stopped heart show no visible arc — Co
 
 #### VR training flashback — NOT in this chapter (locked — Cycle 24)
 
-The beat of Marcus jumping into Sasha's VR to find her fighting gladiators belongs in ch. 18 ([[01-18 Arrival at Astrassil]] / colonists' POV flashback on [[Astrassil]], while Ruth is in surgery), not here. Ch. 16 runs straight through from the forest collision to Ruth's pulse stabilizing with **no flashback interruption**.
+The beat of Marcus jumping into Sasha's VR to find her fighting gladiators belongs in ch. 20 ([[01-20 Arrival at Astrassil]] / colonists' POV flashback on [[Astrassil]], while Ruth is in surgery), not here. Ch. 16 runs straight through from the forest collision to Ruth's pulse stabilizing with **no flashback interruption**.
 
 #### Open flags
 
@@ -61,10 +61,10 @@ The beat of Marcus jumping into Sasha's VR to find her fighting gladiators belon
 
 #### Handoff
 
-~~Ch. 17 — Ruth wakes in Heaven; colonists' POV flashback begins.~~ *superseded — CO-27 (2026-09-24):* Ch. 17 — the ascent ([[01-17 The Ascent — First Orbit]]). ~~Ch. 18 — Marcus and [[Admiral Elias Brandt|Brandt]] talk with Constantine; colonists' flashback with the clear view of the first blade-catch and related arrival material ([[01-18 Arrival at Astrassil]]), while Ruth is in surgery. Ch. 19 — Helen's defibrillator ([[01-19 Why Land]]).~~ *(superseded — CO-35 (Lincoln's ruling 2026-09-27))* Ch. 18 — the arrival at *[[Astrassil]]*, Ruth's surgery and Sasha's defibrillator explanation ([[01-18 Arrival at Astrassil]]; [[Arrival at Astrassil - Notes#Sasha explains the defibrillator — controlled lightning (moved from ch. 19)|Arrival at Astrassil - Notes § Sasha explains the defibrillator]]); ends on Brandt's land-grant request. Ch. 19 — the why; the colonists' flashback with the clear view of the first blade-catch ([[01-19 Why Land]]). **Heaven is ch. 20** — Ruth wakes; reunion; ends with the realization they are not dead. See [[01-20 Heaven]] / [[Heaven - Notes]].
+~~Ch. 17 — Ruth wakes in Heaven; colonists' POV flashback begins.~~ *superseded — CO-27 (2026-09-24):* Ch. 17 — the ascent ([[01-19 The Ascent — First Orbit]]). ~~Ch. 18 — Marcus and [[Admiral Elias Brandt|Brandt]] talk with Constantine; colonists' flashback with the clear view of the first blade-catch and related arrival material ([[01-20 Arrival at Astrassil]]), while Ruth is in surgery. Ch. 19 — Helen's defibrillator ([[01-21 Why Land]]).~~ *(superseded — CO-35 (Lincoln's ruling 2026-09-27))* Ch. 18 — the arrival at *[[Astrassil]]*, Ruth's surgery and Sasha's defibrillator explanation ([[01-20 Arrival at Astrassil]]; [[Arrival at Astrassil - Notes#Sasha explains the defibrillator — controlled lightning (moved from ch. 19)|Arrival at Astrassil - Notes § Sasha explains the defibrillator]]); ends on Brandt's land-grant request. Ch. 19 — the why; the colonists' flashback with the clear view of the first blade-catch ([[01-21 Why Land]]). **Heaven is ch. 20** — Ruth wakes; reunion; ends with the realization they are not dead. See [[01-22 Heaven]] / [[Heaven - Notes]].
 
 #### Consolidation (Cycle 24 — 2026-09-23)
 
 - Outline formerly split "16. The forest" and "17. Taillights: Ruth's pulse." **Superseded:** forest collision through Ruth pulse stabilizing lives in **this** chapter's notes.
-- [[01-17 Taillights — Ruth's Pulse]] and [[Taillights — Ruth's Pulse - Notes]] point here; do not draft a second pulse chapter. **Both moved to Archive — CO-27 (2026-09-24).** File number `01-17` is now [[01-17 The Ascent — First Orbit]].
-- Scene Index / Locked Scene Timeline pointers that still cite ✱01-18 / ✱01-19 as the forest files are stale (after CO-27 those file numbers are [[01-18 Arrival at Astrassil]] / [[01-19 Why Land]], or the archived Vespera merge); live forest scene is [[01-16 Book I Forest — Sasha]].
+- [[01-17 Taillights — Ruth's Pulse]] and [[Taillights — Ruth's Pulse - Notes]] point here; do not draft a second pulse chapter. **Both moved to Archive — CO-27 (2026-09-24).** File number `01-17` is now [[01-19 The Ascent — First Orbit]].
+- Scene Index / Locked Scene Timeline pointers that still cite ✱01-18 / ✱01-19 as the forest files are stale (after CO-27 those file numbers are [[01-20 Arrival at Astrassil]] / [[01-21 Why Land]], or the archived Vespera merge); live forest scene is [[01-18 Book I Forest — Sasha]].

@@ -1,14 +1,14 @@
-### Scene file — [[01-05 Funded Debates]]
+### Scene file — [[01-07 Funded Debates]]
 
-> [!NOTE] Scene notes for [[01-05 Funded Debates]]. Blocking and beats live here; the scene file is the manuscript.
+> [!NOTE] Scene notes for [[01-07 Funded Debates]]. Blocking and beats live here; the scene file is the manuscript.
 
-### Scene notes — [[01-05 Funded Debates]] (locked reference)
+### Scene notes — [[01-07 Funded Debates]] (locked reference)
 
-> [!NOTE] Blocking and beats live here — the scene file is the manuscript. See [[01-05 Funded Debates]] for the page. See [[Scene Index]] and [[Locked Scene Timeline]] for current timeline placement.
+> [!NOTE] Blocking and beats live here — the scene file is the manuscript. See [[01-07 Funded Debates]] for the page. See [[Scene Index]] and [[Locked Scene Timeline]] for current timeline placement.
 
 ### Scene blocking (approved — 2026-09-17)
 
-**POV:** [[Constantine Aurelian]] · **Setting:** palace lesson rooms; his room at night · **Timeframe:** a few weeks after [[01-04 Tutor Two — Secondary Sources]].
+**POV:** [[Constantine Aurelian]] · **Setting:** palace lesson rooms; his room at night · **Timeframe:** a few weeks after [[01-06 Tutor Two — Secondary Sources]].
 
 **Reading detail (locked — 2026-09-17):** the Scripture text he holds is **Greek**; he reads it **aloud in Latin**; the reader receives it rendered in English. **Draft wording: Young's Literal Translation (YLT).**
 
@@ -20,7 +20,7 @@
 
 **2. The wall, discovered.** The pattern settles: he wins every claim he can check, loses every claim he can't. Money = access. The confiscations mean the relevant primary material is not in the library at all. His arsenal depletes — 01-04's research was enough to be useful, not enough to be conclusive.
 
-**3. The last lesson — attrition.** The tutor states one tired refutation, dismisses him. Constantine has nothing new to answer with; he "loses" without the tutor ever engaging the mathematics. Math — the one place tutors cannot lie — has just lied by omission, and the dismissal lands on his standing wound (see [[01-01 The Tutor's Proof]] beat 8).
+**3. The last lesson — attrition.** The tutor states one tired refutation, dismisses him. Constantine has nothing new to answer with; he "loses" without the tutor ever engaging the mathematics. Math — the one place tutors cannot lie — has just lied by omission, and the dismissal lands on his standing wound (see [[01-03 The Tutor's Proof]] beat 8).
 
 **4. Despair.** Alone, post-lesson: his magnum opus is undefeated but indefensible; if the proof isn't worth defending, **he isn't worth anything at all**. Self-worth fused to the proof. The crash is quiet and complete: the detour failed and the battlefield was rigged.
 
@@ -34,9 +34,9 @@
 
 **9. World-tilt — the double:** (a) the court's portrait of the cult is a portrait he doesn't recognize; the anti-Christian argument is false at every level he can check; the math still stands. (b) The book has its own genuine horror — the 1 Sam 15 passage niggles at him on its own merits, not on the court's say-so. Seed: *what else have they lied about.*
 
-**10. He shows Ruth — his confession (corrected — 2026-09-17).** The day before ch. 06's meeting, he comes to her, shaky, and tells her himself: what the book actually is, that he has read it, and his plan — **to debate his tutor using Scripture as the authoritative source that proves his proof correct once and for all**. She is quietly terrified for him; she tells him **not to** — wait, think about the risks. He **backs off noncommittally** (the settlement reasserts at the close — see beat 11). Her terror is now specific: she knows the plan's shape. [Default: he sees her fear and does not take it in.] This confession is what triggers her report to the head nurse (ch. 06).
+**10. He shows Ruth — his confession (corrected — 2026-09-17).** The day before ch. 8's meeting, he comes to her, shaky, and tells her himself: what the book actually is, that he has read it, and his plan — **to debate his tutor using Scripture as the authoritative source that proves his proof correct once and for all**. She is quietly terrified for him; she tells him **not to** — wait, think about the risks. He **backs off noncommittally** (the settlement reasserts at the close — see beat 11). Her terror is now specific: she knows the plan's shape. [Default: he sees her fear and does not take it in.] This confession is what triggers her report to the head nurse (ch. 8).
 
-**11. Closer:** the settlement reasserts; he returns to the book. Her side hands to ch. 07 (she intends to take it quietly, a day too late); ch. 06 is the Society/library report on the head nurse's side; ch. 08's "Well, I have" waits downstream.
+**11. Closer:** the settlement reasserts; he returns to the book. Her side hands to ch. 9 (she intends to take it quietly, a day too late); ch. 8 is the Society/library report on the head nurse's side; ch. 10's "Well, I have" waits downstream.
 
 ### The refutation table (approved — 2026-09-17; draft wording per YLT)
 
@@ -53,8 +53,8 @@ The tutor's claims, and the passages that kill each one (largest first). Constan
 
 **Meta-refutation of the mathematician's objection** ("the theory resembles work by Christians, so it must be wrong"): Scripture cannot answer an ad hominem — what kills it is the **credibility collapse**: every specific thing the tutor said the book says, the book does not say. The proof stands because the objection to it was a slander wearing a citation.
 
-### Thread — the Amalekite niggle (seeded here; payoff ch. 77)
+### Thread — the Amalekite niggle (seeded here; payoff ch. 79)
 
 - **Seeds in this chapter:** the 1 Sam 15 passage is the one refutation that refuses to close — a God who commands the death of infants. It **niggles at Constantine for the whole book**, unresolved and un-parkable.
-- **Payoff (locked — ch. 77, [[01-77 The Siege]]):** Jack's "shoot the baby" lesson — more moral to shoot the babies and kill the monstrous people using them as body armor than to let those monsters learn the tactic of babies-as-body-armor **works** (because if it works, *they will keep doing it*). The moral crime is on the users, not the shooter. Take the hostage shot when it can save them — but never let it make you hesitate against a mortal enemy. This clarifies the Amalekite passage: **Constantine knows it is right, and hates it, as he should.** (See also [[Constantine Aurelian#Book I war — mercy battle kit and Jack's lesson]].)
-- **Contract:** do not resolve or reuse the niggle anywhere between ch. 5 and ch. 77.
+- **Payoff (locked — ch. 79, [[01-79 The Siege]]):** Jack's "shoot the baby" lesson — more moral to shoot the babies and kill the monstrous people using them as body armor than to let those monsters learn the tactic of babies-as-body-armor **works** (because if it works, *they will keep doing it*). The moral crime is on the users, not the shooter. Take the hostage shot when it can save them — but never let it make you hesitate against a mortal enemy. This clarifies the Amalekite passage: **Constantine knows it is right, and hates it, as he should.** (See also [[Constantine Aurelian#Book I war — mercy battle kit and Jack's lesson]].)
+- **Contract:** do not resolve or reuse the niggle anywhere between ch. 7 and ch. 79.

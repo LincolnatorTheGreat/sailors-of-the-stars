@@ -1,10 +1,10 @@
-### Scene notes — [[01-17 The Ascent — First Orbit]] (locked reference)
+### Scene notes — [[01-19 The Ascent — First Orbit]] (locked reference)
 
-> [!NOTE] Blocking and beats live here — the scene file is the manuscript. See [[01-17 The Ascent — First Orbit]] for the page. See [[Scene Index]] and [[Locked Scene Timeline]] for current timeline placement.
+> [!NOTE] Blocking and beats live here — the scene file is the manuscript. See [[01-19 The Ascent — First Orbit]] for the page. See [[Scene Index]] and [[Locked Scene Timeline]] for current timeline placement.
 
 ### Chapter spine (CO-27 — 2026-09-24)
 
-**[[Book I Outline]] ch. 17** (was ch. 18 — renumbered by CO-27). POV: [[Constantine Aurelian]]. The ascent; [[Daisy]]; the plate on stilts (drive clue 1). Follows ch. 16 ([[01-16 Book I Forest — Sasha]]); precedes ch. 18 ([[01-18 Arrival at Astrassil]]), where Ruth is in surgery aboard *[[Astrassil]]*.
+**[[Book I Outline]] ch. 17** (was ch. 18 — renumbered by CO-27). POV: [[Constantine Aurelian]]. The ascent; [[Daisy]]; the plate on stilts (drive clue 1). Follows ch. 16 ([[01-18 Book I Forest — Sasha]]); precedes ch. 18 ([[01-20 Arrival at Astrassil]]), where Ruth is in surgery aboard *[[Astrassil]]*.
 
 ## Scene blocking (locked — 2026-09-26)
 
@@ -12,7 +12,7 @@
 
 ### Setting — the truck, after the chase
 
-*Locked — 2026-09-26.* The chapter opens in [[Taillights]] **after they have kept driving for some time**. They have **fully left the horsemen chasing them far behind** and are **no longer in immediate danger**. (Picks up from ch. 16, where Taillights opens the throttle on the road and leaves the horsemen.)
+*Locked — 2026-09-26.* The chapter opens in [[Taillights]] **after they have kept driving for some time**. They have **fully left the horsemen chasing them far behind** and are **no longer in immediate danger**. (Picks up from ch. 18, where Taillights opens the throttle on the road and leaves the horsemen.)
 
 ### Jack's verdict on Ruth
 
@@ -215,10 +215,10 @@
 
 ### Chapter spine
 
-**[[Book I Outline]] ch. 17** — Movement One. **POV: [[Constantine Aurelian]]** (Movement One POV lock: Constantine's POV runs "from the assassination attempt in his room all the way to the rescue" — [[Book I Contact]] § Movement One POV structure, locked 2026-09-16).
+**[[Book I Outline]] ch. 19** — Movement One. **POV: [[Constantine Aurelian]]** (Movement One POV lock: Constantine's POV runs "from the assassination attempt in his room all the way to the rescue" — [[Book I Contact]] § Movement One POV structure, locked 2026-09-16).
 
-- Precedes: ch. 16 [[01-16 Book I Forest — Sasha]] — the forest rescue, [[Taillights]] crashing through the canopy, and Ruth's pulse / defibrillation in the truck. The forest notes end with her "stable enough for ascent" ([[Book I Forest — Sasha - Notes]]; [[Book I Contact]] § Ruth's pulse, locked 2026-09-11).
-- Follows: ch. 18 [[01-18 Arrival at Astrassil]] — [[Marcus Hale|Marcus]] and [[Admiral Elias Brandt|Brandt]] talk with Constantine aboard *[[Astrassil]]* while [[Ruth the Maid|Ruth]] is in surgery; ~~the ship question; the CNC demonstration.~~ *(superseded — CO-35 / Lincoln's ruling 2026-09-27: the ship question and the CNC demonstration are both in ch. 19, [[01-19 Why Land]]; [[Why Land - Notes#The CNC demonstration and packing (locked — 2026-09-26; CO-33 rev. 3; placement resolved — CO-34 flag 20)|Why Land - Notes § The CNC demonstration and packing]].)*
+- Precedes: ch. 18 [[01-18 Book I Forest — Sasha]] — the forest rescue, [[Taillights]] crashing through the canopy, and Ruth's pulse / defibrillation in the truck. The forest notes end with her "stable enough for ascent" ([[Book I Forest — Sasha - Notes]]; [[Book I Contact]] § Ruth's pulse, locked 2026-09-11).
+- Follows: ch. 18 [[01-20 Arrival at Astrassil]] — [[Marcus Hale|Marcus]] and [[Admiral Elias Brandt|Brandt]] talk with Constantine aboard *[[Astrassil]]* while [[Ruth the Maid|Ruth]] is in surgery; ~~the ship question; the CNC demonstration.~~ *(superseded — CO-35 / Lincoln's ruling 2026-09-27: the ship question and the CNC demonstration are both in ch. 19, [[01-21 Why Land]]; [[Why Land - Notes#The CNC demonstration and packing (locked — 2026-09-26; CO-33 rev. 3; placement resolved — CO-34 flag 20)|Why Land - Notes § The CNC demonstration and packing]].)*
 - Structure Draft role (PROPOSED, 2026-09-16): "The ascent and Daisy (slot 13) become the **reader's first sustained look at colonial tech, through Constantine's eyes**." Slot label there: "Ascent: AR glasses, [[Daisy]], Mach 3, 3–4 G." ([[Book I — Structure Draft]] § A and Movement One list.)
 
 ### The ascent (canon — [[Book I]] §3b Medevac to Orbit)
@@ -249,9 +249,9 @@ From [[Daisy]] (locked) — what she is when he meets her:
 ### The plate on stilts — drive clue 1 (locked — 2026-09-16)
 
 Source: [[Book I Contact#The drive stays hidden from the reader (locked — 2026-09-16)|Book I Contact § The drive stays hidden from the reader]] (= [[Book I — Structure Draft]] §23).
-- ***Astrassil*'s propulsion is hidden from the reader** until Lucius and Constantine reveal it at the terror ladder ([[01-72 The Terror Ladder]]).
+- ***Astrassil*'s propulsion is hidden from the reader** until Lucius and Constantine reveal it at the terror ladder ([[01-74 The Terror Ladder]]).
 - **Fair-play clue:** the ship has a **thick, flat plate on stilts at one end** (the Orion pusher plate on its shock absorbers). A rocket-literate reader can work it out early.
-- **"Constantine describes it first, on the ascent or in orbit."** Lucius describes it later (drive clue 2, on his own first ascent, [[Book I Outline]] ch. 29 — [[01-29 Two Catches Only]]).
+- **"Constantine describes it first, on the ascent or in orbit."** Lucius describes it later (drive clue 2, on his own first ascent, [[Book I Outline]] ch. 31 — [[01-31 Two Catches Only]]).
 - Canon drive: Orion plus laser-sail boost ([[Core Premise]], [[Colonial Side]]). [[Medusa Drive]]: arrival in-system is "traditional Orion again — this is the phase … the 'thick flat plate on stilts' fair-play clue correctly describes."
 
 PROPOSED writing rules from the Structure Draft (not locked):
@@ -260,10 +260,10 @@ PROPOSED writing rules from the Structure Draft (not locked):
 
 ### Forward consequences
 
-- **The ship question** (ch. 18, orbit): Constantine excitedly asks how the ship sailed between the stars; Marcus nervously says it is very complicated, then enthusiastically promises to teach him. PROPOSED: "The wonder-question asked in orbit is answered at the terror ladder: *the ship crossed the stars by riding bombs.*" ([[Book I — Structure Draft]]; [[Why Land - Notes]] — the ship question moved to ch. 19.)
-- **The terror ladder** (ch. 72, locked 2026-09-16): once past the terror of Bravo's fireball, **Constantine realises what the plate and the pistons are for**, quietly asks whether his guess is correct, and Marcus confirms it — the blow that breaks Lucius. This chapter is the plant for that payoff.
+- **The ship question** (ch. 20, orbit): Constantine excitedly asks how the ship sailed between the stars; Marcus nervously says it is very complicated, then enthusiastically promises to teach him. PROPOSED: "The wonder-question asked in orbit is answered at the terror ladder: *the ship crossed the stars by riding bombs.*" ([[Book I — Structure Draft]]; [[Why Land - Notes]] — the ship question moved to ch. 21.)
+- **The terror ladder** (ch. 74, locked 2026-09-16): once past the terror of Bravo's fireball, **Constantine realises what the plate and the pistons are for**, quietly asks whether his guess is correct, and Marcus confirms it — the blow that breaks Lucius. This chapter is the plant for that payoff.
 - **Contrast with Lucius's ascent** ([[Book I Contact]]): "Exhilarating guest ascent — **not Constantine's medevac**." Lucius's is a guest's ride with Brünnhild, [[Richter]] and [[Aelindoriel]]; Constantine's is terror, G-load and Ruth unconscious beside him.
-- **Daisy's long threads start here:** the shipping campaign; the street attack she calls through the glasses (ch. 54); the body-language training with [[Hayate]]; the old enemy of [[Narcissah]] ([[Daisy]]).
+- **Daisy's long threads start here:** the shipping campaign; the street attack she calls through the glasses (ch. 56); the body-language training with [[Hayate]]; the old enemy of [[Narcissah]] ([[Daisy]]).
 
 ### Open — nothing in the vault answers these
 
@@ -273,7 +273,7 @@ PROPOSED writing rules from the Structure Draft (not locked):
 - ~~Does Brünnhild's avatar appear to him?~~ **Answered (locked — 2026-09-26):** yes, in the front seat. See § Brünnhild's avatar.
 - ~~Where the plate is seen.~~ **Answered (locked — 2026-09-27):** not in this chapter. **Ch. 18 starts with the arrival at *Astrassil*** — drive clue 1 goes there ([[Arrival at Astrassil - Notes#Opening — arrival at Astrassil (locked — 2026-09-27)|Arrival at Astrassil - Notes § Opening]]). Still "in orbit", so within the [[Book I Contact]] lock.
 - ~~Title and synopsis now stale.~~ **Resolved (2026-09-27):** retitled **The Ascent — First Orbit** (was "The Ascent — Daisy and the Plate"); synopsis updated.
-- **Can Daisy explain the ship?** The drive is hidden from the reader, and the Structure Draft's discipline rule covers *colonist POVs*. Whether Daisy dodges or deflects the drive (a first, comic version of Marcus's nervousness in ch. 18) is not decided.
+- **Can Daisy explain the ship?** The drive is hidden from the reader, and the Structure Draft's discipline rule covers *colonist POVs*. Whether Daisy dodges or deflects the drive (a first, comic version of Marcus's nervousness in ch. 20) is not decided.
 
 ### Flag — check, not reconciled here
 

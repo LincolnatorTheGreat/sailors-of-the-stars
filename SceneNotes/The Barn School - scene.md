@@ -22,7 +22,7 @@ sourceNote: "[[Book I Outline]]"
 > [!NOTE] Scene notes — [[The Barn School - Notes]]
 > [!NOTE] POV — [[Galla]] (locked — 2026-09-29; CO-37).
 
-> [!NOTE] Beat notes — CO-37 (locked — 2026-09-28/29). Full beats in [[The Barn School - Notes]]. Working title; Lincoln may retitle. Intended position: after [[01-38 Circuits, Telegraph, Heliograph]], before [[01-39 Electrochemistry]].
+> [!NOTE] Beat notes — CO-37 (locked — 2026-09-28/29). Full beats in [[The Barn School - Notes]]. Working title; Lincoln may retitle. Intended position: after [[01-40 Circuits, Telegraph, Heliograph]], before [[01-41 Electrochemistry]].
 
 The village school in the old barn; Galla, headmistress; the prince who teaches.
 

@@ -1,10 +1,10 @@
-### Scene file — [[01-29 Two Catches Only]]
+### Scene file — [[01-31 Two Catches Only]]
 
-> [!NOTE] Scene notes for [[01-29 Two Catches Only]]. Blocking and beats live here — the scene file is the manuscript.
+> [!NOTE] Scene notes for [[01-31 Two Catches Only]]. Blocking and beats live here — the scene file is the manuscript.
 
 ## Merged beat notes — moved verbatim from the scene file (CO-27, 2026-09-24)
 
-> [!NOTE] These blocks sat under duplicate `## Draft` headings in [[01-29 Two Catches Only]]. Moved here unchanged (Part 3.5); the scene file keeps one empty `## Draft`.
+> [!NOTE] These blocks sat under duplicate `## Draft` headings in [[01-31 Two Catches Only]]. Moved here unchanged (Part 3.5); the scene file keeps one empty `## Draft`.
 
 > [!NOTE] Merged from `01-09 First Astrassil.md` — archived 2026-09-17 (canon preserved below)
 
@@ -24,4 +24,4 @@ It takes him time to understand Dori *is the ship*. After the arrogance-laugh, t
 - **The fitting is not shown on the page.**
 - **[[Lucius Aurelian|Lucius]] certainly notices the hardpoint racks and the new turrets on Richter's hull when getting back into [[Brunnhild|Brünnhild]]** for the return.
 
-Until then his only weapon is the forward-firing belt-fed rifle fitted in ch. 19 ([[Why Land - Notes#Richter demands a gun (locked — 2026-09-29)|Why Land § Richter demands a gun]]).
+Until then his only weapon is the forward-firing belt-fed rifle fitted in ch. 21 ([[Why Land - Notes#Richter demands a gun (locked — 2026-09-29)|Why Land § Richter demands a gun]]).

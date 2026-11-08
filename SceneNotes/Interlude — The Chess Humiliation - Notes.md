@@ -1,6 +1,6 @@
-### Scene file — [[01-15 Interlude — The Chess Humiliation]]
+### Scene file — [[01-17 Interlude — The Chess Humiliation]]
 
-> [!NOTE] Scene notes for [[01-15 Interlude — The Chess Humiliation]]. Blocking and beats live here; the scene file is the manuscript.
+> [!NOTE] Scene notes for [[01-17 Interlude — The Chess Humiliation]]. Blocking and beats live here; the scene file is the manuscript.
 
 ### Scene blocking (2026-09-23 — Cycle 23)
 
@@ -44,7 +44,7 @@ The spymaster is a petty, arrogant man with a deep inferiority complex. Every me
 
 #### Structural note (locked 2026-09-16)
 
-The caravan report in this chapter is how the reader first hears about the away team — as confused, second-hand intelligence from a spy who doesn't understand what he saw. The reader will see Jack's first blade-catch first-hand in the colonists' own flashback later (ch. 18, Marcus's Story). The sequence is deliberate: confused report first, clear view second. (Away-team blade catch = Jack — metal arm / cross tattoo — per this structural note → ~~ch. 18~~ ch. 19 *(moved 2026-09-27)* [[01-19 Why Land]] / [[Why Land - Notes]].)
+The caravan report in this chapter is how the reader first hears about the away team — as confused, second-hand intelligence from a spy who doesn't understand what he saw. The reader will see Jack's first blade-catch first-hand in the colonists' own flashback later (ch. 18, Marcus's Story). The sequence is deliberate: confused report first, clear view second. (Away-team blade catch = Jack — metal arm / cross tattoo — per this structural note → ~~ch. 18~~ ch. 19 *(moved 2026-09-27)* [[01-21 Why Land]] / [[Why Land - Notes]].)
 
 #### Chess mechanics note
 

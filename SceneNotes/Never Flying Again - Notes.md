@@ -1,14 +1,14 @@
-### Scene file — [[01-21 Never Flying Again]]
+### Scene file — [[01-23 Never Flying Again]]
 
-> [!NOTE] Scene notes for [[01-21 Never Flying Again]]. Blocking and beats live here — the scene file is the manuscript.
+> [!NOTE] Scene notes for [[01-23 Never Flying Again]]. Blocking and beats live here — the scene file is the manuscript.
 
 ### Chapter repurposed — the descent (locked — 2026-09-27)
 
-*Locked — 2026-09-27.* **The fertility offer moved to ch. 20** ([[Heaven - Notes#The fertility offer — egg extraction (locked — 2026-09-13; moved from ch. 21 — 2026-09-27)|Heaven - Notes § The fertility offer]]), together with the forward pointer on Ruth's first husband. **Ch. 21 is now Ruth meeting the AIs, and the journey from *[[Astrassil]]* down to the road to [[Lucius Aurelian|Lucius]]'s manor.** POV: [[Ruth the Maid|Ruth]]. Retitled **Never Flying Again** (2026-09-27; was "Ruth's Fertility Offer").
+*Locked — 2026-09-27.* **The fertility offer moved to ch. 22** ([[Heaven - Notes#The fertility offer — egg extraction (locked — 2026-09-13; moved from ch. 23 — 2026-09-27)|Heaven - Notes § The fertility offer]]), together with the forward pointer on Ruth's first husband. **Ch. 21 is now Ruth meeting the AIs, and the journey from *[[Astrassil]]* down to the road to [[Lucius Aurelian|Lucius]]'s manor.** POV: [[Ruth the Maid|Ruth]]. Retitled **Never Flying Again** (2026-09-27; was "Ruth's Fertility Offer").
 
 ### Placement (CO-27 — 2026-09-24)
 
-[[Book I Outline]] ch. 21 — right after the Heaven misunderstanding clears ([[01-20 Heaven]], ch. 20), before the spymaster's court liquidation of the assassin leader (ch. 22, [[01-22 Court — The Leader Liquidated]]) and the manor door (ch. 23). POV: [[Ruth the Maid|Ruth]].
+[[Book I Outline]] ch. 23 — right after the Heaven misunderstanding clears ([[01-22 Heaven]], ch. 24), before the spymaster's court liquidation of the assassin leader (ch. 24, [[01-24 Court — The Leader Liquidated]]) and the manor door (ch. 25). POV: [[Ruth the Maid|Ruth]].
 
 ### ~~Forward pointer — Ruth's first husband~~ — moved to [[Heaven - Notes]] (2026-09-27)
 
@@ -31,7 +31,7 @@
 
 #### Who she meets
 
-*Locked — 2026-09-27.* **Aboard *[[Astrassil]]*,** she meets **[[Aelindoriel|Dori]]**, **[[Daisy]]**, **[[Jīnshū]]** — where **she barely comprehends what she is seeing in her robes** (the animated industrial embroidery; cf. Constantine's reaction in ch. 19) — and **[[Brunnhild]]**.
+*Locked — 2026-09-27.* **Aboard *[[Astrassil]]*,** she meets **[[Aelindoriel|Dori]]**, **[[Daisy]]**, **[[Jīnshū]]** — where **she barely comprehends what she is seeing in her robes** (the animated industrial embroidery; cf. Constantine's reaction in ch. 21) — and **[[Brunnhild]]**.
 
 ### The party going down (locked — 2026-09-27)
 
@@ -89,6 +89,6 @@
 
 - ~~Does Ruth get her own agent?~~ **Answered (locked — 2026-09-27):** spare glasses, no agent; can see Daisy; a non-sapient AI tablet. See § Ruth's kit.
 - ~~Which AIs she meets, and where.~~ **Answered (locked — 2026-09-27):** Dori, Daisy, Jīnshū, Brünnhild — **aboard *Astrassil***.
-- ~~The workshop load.~~ **Answered (locked — 2026-09-27):** **Brünnhild lands it separately, later, once they have paid maps for rent** ([[01-25 Maps as Rent]]). **[[Lucius Aurelian|Lucius]]'s household gets to see Brünnhild land — to their astonishment and no small amount of terror.** **The landing is in [[01-26 The Workshop]]** (locked — 2026-09-27).
+- ~~The workshop load.~~ **Answered (locked — 2026-09-27):** **Brünnhild lands it separately, later, once they have paid maps for rent** ([[01-27 Maps as Rent]]). **[[Lucius Aurelian|Lucius]]'s household gets to see Brünnhild land — to their astonishment and no small amount of terror.** **The landing is in [[01-28 The Workshop]]** (locked — 2026-09-27).
 - ~~Who rides down.~~ **Answered (locked — 2026-09-27):** **the full away team — [[Marcus Hale|Marcus]], [[Jack Harlan|Jack]], [[Helen Reed|Helen]], [[Sasha Veld|Sasha]] — plus Constantine and Ruth.**
 - ~~Chapter end.~~ **Answered (locked — 2026-09-27):** on the truck tearing off toward the manor.

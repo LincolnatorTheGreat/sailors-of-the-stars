@@ -66,7 +66,7 @@ Marcus Hale is the expedition’s designated historian and classicist. His forma
 
 ## Courtyard bolt (locked — 2026-09-11 / theology 2026-09-12)
 
-Moved to scene → [[01-28 The Courtyard Bolt]]
+Moved to scene → [[01-30 The Courtyard Bolt]]
 
 ## Pride and blind spot (locked — 2026-09-12)
 Marcus's pride is in his wisdom and understanding of history and civilization — well-earned, not delusional. He is the genuine best on the away team at high-level political strategy and at designing legal systems. His blind spot is **execution**: [[Helen Reed]] is better than he is at actually *convincing* the politicians in the room, because she grew up inside a dynasty run on internal status games close enough to real court politics to give her the instinct — he has only read about that world in detail. It takes him a while to admit this.

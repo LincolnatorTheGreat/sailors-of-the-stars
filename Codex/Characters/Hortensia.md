@@ -39,7 +39,7 @@ tags:
 - **She has long practice in using a subtler version of it to make her appear the smartest person in the room**, **and to win debates with logical fallacies that no one calls out, due to their awe at her debating skills.**
 - **Constantine is an immovable wall of impeccable logic that finds every fallacy she tries to use and tears it apart.** **He is the perfect counter to her: he spent the formative years of his life winning debates against tutors thrice his age, countering every manner of dishonest sophistry imaginable.**
 - **Worse, her aura making him doubt his own intelligence is irrelevant to Constantine: math does not care about his own intelligence.** **The proof is without flaw, and he knows it.**
-- **It is the original proof that breaks Euclid from the first book** ([[01-01 The Tutor's Proof]]), **refined with the help of [[Marcus Hale|Marcus]] and the knowledge of the colonists to remove all flaws.**
+- **It is the original proof that breaks Euclid from the first book** ([[01-03 The Tutor's Proof]]), **refined with the help of [[Marcus Hale|Marcus]] and the knowledge of the colonists to remove all flaws.**
 - **She eventually snaps and turns the aura full blast to make him admit he is wrong, *and he does not.*** **She has just outed herself as a powerful witch, for nothing.**
 
 ### Derived (CO-47; for review)

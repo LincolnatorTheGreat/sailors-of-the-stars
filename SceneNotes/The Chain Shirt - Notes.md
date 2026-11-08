@@ -1,21 +1,21 @@
-### Scene file — [[01-56 The Chain Shirt]]
+### Scene file — [[01-58 The Chain Shirt]]
 
-> [!NOTE] Scene notes for [[01-56 The Chain Shirt]]. Blocking and beats live here; the scene file is the manuscript.
+> [!NOTE] Scene notes for [[01-58 The Chain Shirt]]. Blocking and beats live here; the scene file is the manuscript.
 
-### Scene notes — [[01-56 The Chain Shirt]] (locked reference)
+### Scene notes — [[01-58 The Chain Shirt]] (locked reference)
 
-> [!NOTE] Blocking and beats live here — the scene file is the manuscript. See [[01-56 The Chain Shirt]] for the page. See [[Scene Index]] and [[Locked Scene Timeline]] for current timeline placement.
+> [!NOTE] Blocking and beats live here — the scene file is the manuscript. See [[01-58 The Chain Shirt]] for the page. See [[Scene Index]] and [[Locked Scene Timeline]] for current timeline placement.
 
 ### Beats (locked — 2026-09-22; extraction timing clarified — Cycle 17 / 2026-09-22)
 
 - **Same unnamed man** as household spy / slavery-track POV (do not name).
 - Morning: Lucius sees the purchased chain shirt → moral turn complete; begins quiet freeing.
-- He is already **flipped** (ch. 42); feeding curated misinfo to [[Naevius]]. Family extraction is **not** complete here — it lands ch. 76 (same hour as the garden strike), after the juicy morsel and the orphanage cover request.
+- He is already **flipped** (ch. 44); feeding curated misinfo to [[Naevius]]. Family extraction is **not** complete here — it lands ch. 78 (same hour as the garden strike), after the juicy morsel and the orphanage cover request.
 - **Same evening:** foils the killer → **first proven loyalty after the flip**.
 - Jewish (assimilated); Exodus 21:5–6 ear-to-door vow if family saved.
-- Pointers: [[Lucius Aurelian]] § Chain-shirt man — household spy flipped · [[Book I Outline]] ch. 56–57 / 76 · [[The Drone - Notes]] · [[The Slavery Track Opens - Notes]].
+- Pointers: [[Lucius Aurelian]] § Chain-shirt man — household spy flipped · [[Book I Outline]] ch. 58–57 / 76 · [[The Drone - Notes]] · [[The Slavery Track Opens - Notes]].
 
 ### The saber (derived — CO-31)
 
-- The saber the chain-shirt man uses comes off the ch. 52 **forge line** (flywheel-driven crank press-forges with progressive dies; crucible blade steel), sold alongside the cheap galvanised mail. This beat is what forces sabers into mass production by ch. 56. See [[Book I Industry#Part 2 — The forge line, ch. 52 (locked — 2026-09-26; CO-31)|Book I Industry § Part 2 — The forge line]] · [[Sasha Veld]] § Saber.
-- Compound crossbows and ordinary bolts are also on public sale by now (from ch. 45).
+- The saber the chain-shirt man uses comes off the ch. 54 **forge line** (flywheel-driven crank press-forges with progressive dies; crucible blade steel), sold alongside the cheap galvanised mail. This beat is what forces sabers into mass production by ch. 58. See [[Book I Industry#Part 2 — The forge line, ch. 54 (locked — 2026-09-26; CO-31)|Book I Industry § Part 2 — The forge line]] · [[Sasha Veld]] § Saber.
+- Compound crossbows and ordinary bolts are also on public sale by now (from ch. 47).

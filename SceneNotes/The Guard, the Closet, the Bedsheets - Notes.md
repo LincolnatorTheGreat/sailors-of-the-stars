@@ -1,6 +1,6 @@
-### Scene file — [[01-10 The Guard, the Closet, the Bedsheets]]
+### Scene file — [[01-12 The Guard, the Closet, the Bedsheets]]
 
-> [!NOTE] Scene notes for [[01-10 The Guard, the Closet, the Bedsheets]]. Blocking and beats live here; the scene file is the manuscript.
+> [!NOTE] Scene notes for [[01-12 The Guard, the Closet, the Bedsheets]]. Blocking and beats live here; the scene file is the manuscript.
 
 ### Scene blocking (2026-09-22 — Cycle 21 densify; staging correction locked)
 
@@ -8,13 +8,13 @@
 
 **Setting (locked — 2026-09-22):** Constantine's palace bedroom → the spymaster's private office ([[Naevius]]).
 
-**Timeframe (locked — 2026-09-22):** same night as ch. 9 ([[01-09 The Palace Escape]]), shortly after Constantine and Ruth have left.
+**Timeframe (locked — 2026-09-22):** same night as ch. 11 ([[01-11 The Palace Escape]]), shortly after Constantine and Ruth have left.
 
 **Tone (locked — 2026-09-22):** dark comedy throughout; dramatic irony runs the full scene. The reader knows what happens to people the spymaster is done with. The guard does not, until the very end, and even then only begins to.
 
 **Spine:** a man who knows exactly how the game is played arrives to collect what he believes is a very large, very easy bribe, and ends the scene having realized he has become exactly the kind of loose end the game eliminates.
 
-**Cross-link (locked — 2026-09-22):** bedsheets/knots payoff from [[01-09 The Palace Escape]] / [[The Palace Escape - Notes]] and [[The Planted Book - Notes]] (seaman's-knots). Ch. 9's off-page frame (guards find assassins + bedsheets) is now on-page here.
+**Cross-link (locked — 2026-09-22):** bedsheets/knots payoff from [[01-11 The Palace Escape]] / [[The Palace Escape - Notes]] and [[The Planted Book - Notes]] (seaman's-knots). Ch. 9's off-page frame (guards find assassins + bedsheets) is now on-page here.
 
 #### Beats (CORRECTED OPENING — locked 2026-09-22)
 

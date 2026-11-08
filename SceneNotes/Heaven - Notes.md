@@ -1,15 +1,15 @@
-### Scene notes — [[01-20 Heaven]] (outline ch. 20 — CO-27)
+### Scene notes — [[01-22 Heaven]] (outline ch. 22 — CO-27)
 
-> [!NOTE] Blocking and beats live here — the scene file is the manuscript. See [[01-20 Heaven]] for the page. [[Book I Outline]] ch. 20 (CO-27). ~~File `01-20` is stable. [[Book I Outline]] Cycle 24: this is outline **ch. 17** — Ruth wakes in Heaven; colonists' POV flashback begins (supersedes former outline ch.17 = Taillights/Ruth pulse, which now lives in [[Book I Forest — Sasha - Notes]]).~~ *superseded — CO-27.* Blocking still thin — do not invent. Clear first blade-catch / VR colosseum = ch. 18 ([[01-18 Arrival at Astrassil]]), not ch. 16. Ruth's pulse / defibrillation lives in [[Book I Forest — Sasha - Notes]] (ch. 16).
+> [!NOTE] Blocking and beats live here — the scene file is the manuscript. See [[01-22 Heaven]] for the page. [[Book I Outline]] ch. 20 (CO-27). ~~File `01-20` is stable. [[Book I Outline]] Cycle 24: this is outline **ch. 17** — Ruth wakes in Heaven; colonists' POV flashback begins (supersedes former outline ch.17 = Taillights/Ruth pulse, which now lives in [[Book I Forest — Sasha - Notes]]).~~ *superseded — CO-27.* Blocking still thin — do not invent. Clear first blade-catch / VR colosseum = ch. 18 ([[01-20 Arrival at Astrassil]]), not ch. 16. Ruth's pulse / defibrillation lives in [[Book I Forest — Sasha - Notes]] (ch. 16).
 
 ### Chapter spine (locked — 2026-09-24; CO-27)
 
 **Heaven is ONE chapter.** It contains the reunion with [[Constantine Aurelian|Constantine]] and **ends with the realization that they are not dead**.
 
 - **Ch. 20 — Heaven:** [[Ruth the Maid|Ruth]] wakes; the misunderstanding; reunion with Constantine; **ends with the realization they are not dead**. POV: Ruth.
-- ~~**Heaven comes after the colonists' flashback** (ch. 18, [[01-18 Arrival at Astrassil]]), which happens while Ruth is being operated on in *[[Astrassil]]*'s medbay, and after [[Helen Reed|Helen]]'s defibrillator explanation (ch. 19, [[01-19 Why Land]]).~~ *Corrected 2026-09-27:* **Heaven comes after** Ruth's surgery and Sasha's defibrillator explanation (ch. 18, [[01-18 Arrival at Astrassil]]) and **after the colonists' flashback** (ch. 19, [[01-19 Why Land]]), which happens while Ruth is still unconscious after surgery. *(2026-09-27: the defibrillator explanation moved to ch. 18 (Sasha); ch. 19 now holds the telling, the ship question and the packing — [[Why Land - Notes]].)*
+- ~~**Heaven comes after the colonists' flashback** (ch. 18, [[01-20 Arrival at Astrassil]]), which happens while Ruth is being operated on in *[[Astrassil]]*'s medbay, and after [[Helen Reed|Helen]]'s defibrillator explanation (ch. 19, [[01-21 Why Land]]).~~ *Corrected 2026-09-27:* **Heaven comes after** Ruth's surgery and Sasha's defibrillator explanation (ch. 18, [[01-20 Arrival at Astrassil]]) and **after the colonists' flashback** (ch. 19, [[01-21 Why Land]]), which happens while Ruth is still unconscious after surgery. *(2026-09-27: the defibrillator explanation moved to ch. 18 (Sasha); ch. 19 now holds the telling, the ship question and the packing — [[Why Land - Notes]].)*
 - ~~colonists' POV flashback begins~~ *superseded — CO-27:* the flashback belongs to ~~ch. 18~~ ch. 19 *(2026-09-27)*, not Heaven.
-- Next: ch. 21, [[01-21 Never Flying Again]] ~~(Rebecca's offer, right after the Heaven misunderstanding clears).~~ *(2026-09-27: the offer moved into this chapter; ch. 21 is now the descent.)*
+- Next: ch. 21, [[01-23 Never Flying Again]] ~~(Rebecca's offer, right after the Heaven misunderstanding clears).~~ *(2026-09-27: the offer moved into this chapter; ch. 21 is now the descent.)*
 
 ## Scene blocking (locked — 2026-09-27)
 
@@ -19,7 +19,7 @@
 
 ### Ruth's voice
 
-*Locked — 2026-09-27.* **Ruth can speak, but only croakily at first.** (Her throat has just been rebuilt — ch. 18.)
+*Locked — 2026-09-27.* **Ruth can speak, but only croakily at first.** (Her throat has just been rebuilt — ch. 20.)
 
 ### Translation — Dori's parametric speakers
 
@@ -30,7 +30,7 @@
 *Locked — 2026-09-27.*
 - **Ruth is staring at Helen taking off her doctor's robes as well.** **Until then she had only seen Helen's face and the general outline of her form.**
 - **The full experience of Helen in all her glory, for the first time, is something that even perfectly straight women double-take at**, simply due to **the unbelievable aesthetic perfection of her form**.
-- *(This is the same moment ch. 19 ends on from Constantine's side — Helen taking off her coat; he stops and bluescreens before Ruth sees him — [[Why Land - Notes]]. Both of them are staring at Helen as he arrives.)*
+- *(This is the same moment ch. 21 ends on from Constantine's side — Helen taking off her coat; he stops and bluescreens before Ruth sees him — [[Why Land - Notes]]. Both of them are staring at Helen as he arrives.)*
 
 ### The reunion — he breaks first
 
@@ -53,7 +53,7 @@
 1. Ruth wakes: white walls, tile floors, the finest white sheets she has ever seen. Helen, in white robes, attending. She believes she is dead and in Heaven; does not say so.
 2. She speaks — croakily at first. Dori translates, live, through parametric speakers into her hearing space.
 3. Helen takes off her doctor's robes. Ruth stares — the first full sight of her.
-4. Constantine arrives (ch. 19's end, from her side), staring too. He breaks first — he has seen her before — and leaps at Ruth to hug her.
+4. Constantine arrives (ch. 21's end, from her side), staring too. He breaks first — he has seen her before — and leaps at Ruth to hug her.
 5. She thinks: they are both dead. She sobs aloud: they are in a better place now.
 6. Constantine: they are going back to Lucius's mansion to introduce the sky-people; they are colonists from another star.
 7. Beyond her comprehension — and the record-scratch: she somehow *isn't dead*, after her throat was cut open. *(Was the chapter end; superseded 2026-09-27.)*
@@ -66,7 +66,7 @@
 
 ### Chapter extended — the fertility offer moves here (locked — 2026-09-27)
 
-*Locked — 2026-09-27.* **Ch. 20 is Ruth's perspective, and it now includes the fertility beat** (moved from ch. 21, which becomes the descent — [[01-21 Never Flying Again]]). *Supersedes* the CO-27 spine's "**ends with the realisation they are not dead**": the not-dead record-scratch is now the turn *into* the chapter's second half, not its end. ~~Chapter end: not yet stated.~~ *(superseded — Lincoln's ruling 2026-09-27; see the locked chapter end — [[#Chapter end (locked — 2026-09-27)|§ Chapter end]].)*
+*Locked — 2026-09-27.* **Ch. 20 is Ruth's perspective, and it now includes the fertility beat** (moved from ch. 21, which becomes the descent — [[01-23 Never Flying Again]]). *Supersedes* the CO-27 spine's "**ends with the realisation they are not dead**": the not-dead record-scratch is now the turn *into* the chapter's second half, not its end. ~~Chapter end: not yet stated.~~ *(superseded — Lincoln's ruling 2026-09-27; see the locked chapter end — [[#Chapter end (locked — 2026-09-27)|§ Chapter end]].)*
 
 ### Rebecca walks in — Ruth asks (locked — 2026-09-27)
 
@@ -75,7 +75,7 @@
 - **While Constantine is staring at the vision of motherly beauty in front of him**,
 - **Ruth connects the fact that they can heal a fatal neck wound to the fact that they maybe could heal her infertility** — and **weakly asks**.
 - **Rebecca lights up and starts talking about options, to Ruth's tearful joy.**
-- **Constantine already knows her history** — the miscarriages, and her husband exposing her only daughter — **from [[01-14 The Road]]** (see [[The Road - Notes]]). It is not news to him here.
+- **Constantine already knows her history** — the miscarriages, and her husband exposing her only daughter — **from [[01-16 The Road]]** (see [[The Road - Notes]]). It is not news to him here.
 - *Supersedes, as to who starts it:* "Ruth's intake history … reaches Rebecca the way any patient history would … She offers" (below). **Ruth asks first.**
 
 ### Medicine, not magic — and why would it matter?
@@ -116,9 +116,9 @@
 
 *Locked — 2026-09-27.* **Ch. 20 ends with Ruth leaving with Rebecca to have her eggs extracted.**
 
-### The fertility offer — egg extraction (locked — 2026-09-13; moved from ch. 21 — 2026-09-27)
+### The fertility offer — egg extraction (locked — 2026-09-13; moved from ch. 23 — 2026-09-27)
 
-Source: [[Ruth the Maid#Fertility beat — egg extraction (locked — 2026-09-13)|Ruth the Maid § Fertility beat]]; beat text as it stood on the ch. 21 page:
+Source: [[Ruth the Maid#Fertility beat — egg extraction (locked — 2026-09-13)|Ruth the Maid § Fertility beat]]; beat text as it stood on the ch. 23 page:
 
 Ruth's intake history — the miscarriages, the exposed daughter, the loveless marriage — reaches [[Rebecca Foster]] the way any patient history would. Rebecca is cheerfully relentless about fertility, but she does not treat this casually; she knows better than most what an offer like this can cost someone unprepared for it.
 
@@ -139,8 +139,8 @@ She agrees to the extraction. ~~Whether to ever use what's banked is a question 
 ### Chapter frame
 
 - **POV: [[Ruth the Maid|Ruth]]** (locked — [[Book I Contact]] § Clarifications, 2026-09-16). After Heaven, POV alternates between Constantine and Ruth, with a few away-team interludes.
-- **Handoff from ch. 19 (locked 2026-09-27):** [[Daisy]] tells Constantine that Ruth is starting to come back to consciousness; he rushes to the medbay; Helen is taking off her coat; he stops and bluescreens — **ch. 19 ends before Ruth sees him** ([[Why Land - Notes]]). Ch. 20 therefore begins with Ruth waking *before* the reunion; its opening overlaps his rush from her side.
-- **Next (2026-09-27):** ch. 21 — Ruth meets the AIs through AR glasses; undocking; the void; Terra as a ball; re-entry; Richter's drop; the truck to the manor ([[Never Flying Again - Notes]]). The fertility offer is now in this chapter (above).
+- **Handoff from ch. 21 (locked 2026-09-27):** [[Daisy]] tells Constantine that Ruth is starting to come back to consciousness; he rushes to the medbay; Helen is taking off her coat; he stops and bluescreens — **ch. 21 ends before Ruth sees him** ([[Why Land - Notes]]). Ch. 20 therefore begins with Ruth waking *before* the reunion; its opening overlaps his rush from her side.
+- **Next (2026-09-27):** ch. 23 — Ruth meets the AIs through AR glasses; undocking; the void; Terra as a ball; re-entry; Richter's drop; the truck to the manor ([[Never Flying Again - Notes]]). The fertility offer is now in this chapter (above).
 
 ### The chapter as locked — [[Book I]] §3c Ruth's Awakening ("Heaven")
 
@@ -157,7 +157,7 @@ She agrees to the extraction. ~~Whether to ever use what's banked is a question 
 - Publicly an **Imperial Nursemaid**; secretly a **Christian** operative of the [[The Imperial Nursemaids#Ladies of Our Martyr|Ladies of Our Martyr]]. (So "Heaven" is, to her, the Christian Heaven — and she has spent her life keeping that faith hidden.)
 - A series of miscarriages; her only live-born child, a daughter, was **exposed by her husband**; the marriage has been loveless since (still married in this chapter). She witnessed the exposure of unwanted newborn daughters while serving.
 - Her last memories: the forest — **she took a sword meant for him** (opened throat + paralytic poison); in [[Taillights]] Constantine held her hand on her pulse; her heart stopped and restarted several times ([[Book I Forest — Sasha - Notes]]). She was unconscious from then on.
-- Her throat was rebuilt by robotic surgeons (ch. 18). Jack's verdict (ch. 17): without medevac she might never talk again.
+- Her throat was rebuilt by robotic surgeons (ch. 20). Jack's verdict (ch. 19): without medevac she might never talk again.
 
 ### What the reader already knows that Ruth does not
 

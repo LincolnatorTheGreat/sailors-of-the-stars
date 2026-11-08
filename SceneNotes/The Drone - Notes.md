@@ -1,10 +1,10 @@
-### Scene file — [[01-76 The Drone]]
+### Scene file — [[01-78 The Drone]]
 
-> [!NOTE] Scene notes for [[01-76 The Drone]]. Blocking and beats live here; the scene file is the manuscript.
+> [!NOTE] Scene notes for [[01-78 The Drone]]. Blocking and beats live here; the scene file is the manuscript.
 
-### Scene notes — [[01-76 The Drone]] (locked reference)
+### Scene notes — [[01-78 The Drone]] (locked reference)
 
-> [!NOTE] Blocking and beats live here — the scene file is the manuscript. See [[01-76 The Drone]] for the page. See [[Scene Index]] and [[Locked Scene Timeline]] for current timeline placement.
+> [!NOTE] Blocking and beats live here — the scene file is the manuscript. See [[01-78 The Drone]] for the page. See [[Scene Index]] and [[Locked Scene Timeline]] for current timeline placement.
 
 ### Chapter spine (Cycle 17 — 2026-09-22)
 
@@ -22,10 +22,10 @@
 
 **4. The juicy morsel and the cover.** The household spy (the chain-shirt man: unnamed, Jewish, flipped; family already marked for extraction by the Imperial Nursemaids) asks, as a **requested reward**, that his family be allowed to go to the orphanage to **"help the children."** He asks after giving the [[Naevius]] a genuinely juicy morsel of intelligence. Once the family is in the orphanage, they are **secreted away by the imperial nursemaids**. Do **not** invent which orphanage city. Do **not** invent a decoy variant or a false path.
 
-**5. What the morsel actually is.** **The day the colonists start their thunder run from Lucius's manor to the capital**, which is **correct**, because **the protagonists supplied it directly**. It is supplied **along with the approximate path of advance**. The colonists knew the spymaster could know this entirely accurate information **and not matter at all**, because they are just **running straight past the fortified cities** in their advance, relying on **airborne logistics** and **advanced engineering vehicles** the whole way. The spy can give **essentially a perfectly accurate summary of the war plans**, and **descriptions of the engineering vehicles and new weapons**, and the spymaster will still be **caught completely off guard** by them. This is a **sanctioned true leak**, not a stolen paper and not a false path. The flip can stay early (ch. 42); **this leak cannot** exist in Season 2 — there is no thunder-run day yet. The morsel rides the offensive, once the protagonists actually have a day and a path to hand him.
+**5. What the morsel actually is.** **The day the colonists start their thunder run from Lucius's manor to the capital**, which is **correct**, because **the protagonists supplied it directly**. It is supplied **along with the approximate path of advance**. The colonists knew the spymaster could know this entirely accurate information **and not matter at all**, because they are just **running straight past the fortified cities** in their advance, relying on **airborne logistics** and **advanced engineering vehicles** the whole way. The spy can give **essentially a perfectly accurate summary of the war plans**, and **descriptions of the engineering vehicles and new weapons**, and the spymaster will still be **caught completely off guard** by them. This is a **sanctioned true leak**, not a stolen paper and not a false path. The flip can stay early (ch. 44); **this leak cannot** exist in Season 2 — there is no thunder-run day yet. The morsel rides the offensive, once the protagonists actually have a day and a path to hand him.
 
 **6. Same hour.** The **extraction happens right as the drone strike on the replacement killer is executed**. The slave spy's family disappearing into an orphanage is **lost among the panicked noise of a man being turned to chopped meat by a drone strike from hundreds of miles away**.
 
 ### Pointers
 
-- [[Book I Outline]] backbone item 9 / ch. 42 / ch. 76 · [[Lucius Aurelian]] § Chain-shirt man · [[Sasha Veld]] § V-1 · [[The Imperial Nursemaids]] · [[Naevius]] · [[Saxton Hale]] § The killer's trap · [[The Slavery Track Opens - Notes]] · [[The Chain Shirt - Notes]].
+- [[Book I Outline]] backbone item 9 / ch. 44 / ch. 78 · [[Lucius Aurelian]] § Chain-shirt man · [[Sasha Veld]] § V-1 · [[The Imperial Nursemaids]] · [[Naevius]] · [[Saxton Hale]] § The killer's trap · [[The Slavery Track Opens - Notes]] · [[The Chain Shirt - Notes]].

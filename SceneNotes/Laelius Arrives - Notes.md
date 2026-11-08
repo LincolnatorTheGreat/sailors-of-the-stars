@@ -1,13 +1,13 @@
-### Scene file — [[01-36 Laelius Arrives]]
+### Scene file — [[01-38 Laelius Arrives]]
 
-> [!NOTE] Scene notes for [[01-36 Laelius Arrives]]. Blocking and beats live here — the scene file is the manuscript. See [[Book I Outline]] ch. 36 for current placement.
+> [!NOTE] Scene notes for [[01-38 Laelius Arrives]]. Blocking and beats live here — the scene file is the manuscript. See [[Book I Outline]] ch. 38 for current placement.
 
 ### Chapter spine (locked — 2026-09-24; CO-27)
 
 **Ch. 36 (new):** [[Laelius Terentius|Laelius]] arrives, from [[Constantine Aurelian|Constantine]]'s POV. This is where the [[Naevius|spymaster]]'s lie is fully overturned. Do not invent further beats. Blocking beyond "arrives; the lie is overturned" is OPEN.
 
 - **POV:** [[Constantine Aurelian]].
-- **Placement:** immediately before [[Saxton Hale|Saxton]]'s later visit ([[01-37 Saxton's Later Visit]]).
+- **Placement:** immediately before [[Saxton Hale|Saxton]]'s later visit ([[01-39 Saxton's Later Visit]]).
 - **Title:** "Laelius arrives" is a working title only; do not treat it as a locked title.
 
 ### Setup (locked — 2026-09-24; CO-27)

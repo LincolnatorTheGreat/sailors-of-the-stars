@@ -81,7 +81,7 @@ Jack Harlan is the primary security officer and field trauma medic for the away 
 
 ## Book I — soldier training (locked — 2026-09-16)
 
-Jack is the **mentor figure in the soldier-training sections** for Lucius's legion. Those sections detail **new gear designs pulled from Jack's experience**: **pack harnesses, rations, cookware**. He is also the POV watching Sasha build the V-1s after Saxton's near-dismemberment ([[Book I Outline]] ch. 59).
+Jack is the **mentor figure in the soldier-training sections** for Lucius's legion. Those sections detail **new gear designs pulled from Jack's experience**: **pack harnesses, rations, cookware**. He is also the POV watching Sasha build the V-1s after Saxton's near-dismemberment ([[Book I Outline]] ch. 61).
 
 ## Book I war — drone and "shoot the baby" (locked — 2026-09-16)
 

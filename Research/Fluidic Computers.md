@@ -19,14 +19,14 @@ tags:
 ## The rung between relays and nuvistors (locked — 2026-09-29)
 
 *Locked — 2026-09-29 (Lincoln).*
-- An **intermediary technology between the relay computers** ([[01-45 The Relay Computer]]) **and the nuvistor computers** ([[Jīnshū#Sealed nuvistors for Terra (locked — 2026-09-28)|Jīnshū § Sealed nuvistors for Terra]]): **FLODAC-type fluidic computers with electropneumatic I/O**.
+- An **intermediary technology between the relay computers** ([[01-47 The Relay Computer]]) **and the nuvistor computers** ([[Jīnshū#Sealed nuvistors for Terra (locked — 2026-09-28)|Jīnshū § Sealed nuvistors for Terra]]): **FLODAC-type fluidic computers with electropneumatic I/O**.
 - **The CPU and memory can be injection-moulded**, with **the moulds made by modern CNC machining**, **for the basic logic gates**.
 - **The name:** the **FLODAC** was a **historical experimental fluidic binary computer** (§ The historical FLODAC).
 
 ## Order, and why fluidics win production (locked — 2026-09-29)
 
 *Locked — 2026-09-29 (Lincoln).*
-- **The relay computer comes first, to show [[Lucius Aurelian|Lucius]] the principle of the computer** ([[01-45 The Relay Computer]]).
+- **The relay computer comes first, to show [[Lucius Aurelian|Lucius]] the principle of the computer** ([[01-47 The Relay Computer]]).
 - **The FLODACs go into production early in [[Book II]]** (Lincoln, 2026-09-29, correcting his "early in Book I"). The reasons:
   - **They are easier to mass-manufacture than relay computers.**
   - **They can operate at slightly higher clock speeds than electromechanical relays.**
@@ -72,7 +72,7 @@ tags:
 *Locked — 2026-09-29 (Lincoln).*
 - **[[Sasha Veld|Sasha]], being Sasha, takes the opportunity to replace Arabic numerals with the binary logographic versions, even in base-10 use.**
 - **Extending to base 16 is then just a matter of extending the numerals to their full intended set.**
-- **They are in print from Book I:** the ch. 31 tables use the hexadecimal logographic numerals, and **large-precision tables are hexadecimal by default**. Full lock: [[The Press and the Tables - Notes#Hexadecimal tables — "do it right the first time" (locked — 2026-09-29)|The Press and the Tables § Hexadecimal tables]].
+- **They are in print from Book I:** the ch. 33 tables use the hexadecimal logographic numerals, and **large-precision tables are hexadecimal by default**. Full lock: [[The Press and the Tables - Notes#Hexadecimal tables — "do it right the first time" (locked — 2026-09-29)|The Press and the Tables § Hexadecimal tables]].
 - **The glyphs (locked — 2026-09-29):** the numerals are **the symbols proposed by MacKenzie Cumings and Valdis Vītoliņš, "New Symbols for Base-16 and Base-256 Numerals"**, *International Journal of Computer Science & Engineering Technology* (IJCSET), Vol. 8, No. 6, June 2017, pp. 205–212, ISSN 2229-3345 (also arXiv:1707.03751).
   - *(reference — from the paper; check the exact stroke-to-bit layout against its figures before drawing them)*
     - The digit shapes are **based on binary numerals**: a **"stick matrix"**, where the positions of the lines encode the bits and "the number a symbol encodes is the sum of these powers of two".
@@ -80,7 +80,7 @@ tags:
     - Each digit takes **no more than two pen strokes**, and the set is **seven-segment-display compatible**.
     - **Pairs of hex digits combine by ligature into single base-256 symbols.**
     - The authors released **open-source fonts** for the symbols.
-- Context: Lucius's baseline is **Roman numerals and the abacus**; the printed tables are what spreads positional notation ([[Book I — Structure Draft]], the "Positional numerals" bullet; [[01-72 The Terror Ladder]]).
+- Context: Lucius's baseline is **Roman numerals and the abacus**; the printed tables are what spreads positional notation ([[Book I — Structure Draft]], the "Positional numerals" bullet; [[01-74 The Terror Ladder]]).
 
 ## The first fluidic computer — on the page (locked — 2026-09-29)
 
@@ -126,7 +126,7 @@ tags:
 - **There is enough thermal and electrical power to make syngas into larger hydrocarbons by Fischer–Tropsch, and by tar distillation.**
 - That **allows phenolic resins and other polymers, such as polystyrene and engineering plastics**.
 - **The colonists have modern chemical-engineering knowledge, and can make small quantities of advanced catalysts when needed.**
-- *(derived — CO-43)* Syngas is already on the ground in Book I: the water-gas plant in the turbines chapter ([[01-60 Turbines]]).
+- *(derived — CO-43)* Syngas is already on the ground in Book I: the water-gas plant in the turbines chapter ([[01-62 Turbines]]).
 
 ## The historical FLODAC (reference — checked 2026-09-29)
 
@@ -151,4 +151,4 @@ From the original paper (Gluskin, Jacoby and Reader, UNIVAC Division of Sperry R
 
 ## Related
 
-[[Colonial Side]] · [[Mimir]] · [[Jīnshū]] · [[01-45 The Relay Computer]] · [[Book I]] · [[Book II]]
+[[Colonial Side]] · [[Mimir]] · [[Jīnshū]] · [[01-47 The Relay Computer]] · [[Book I]] · [[Book II]]

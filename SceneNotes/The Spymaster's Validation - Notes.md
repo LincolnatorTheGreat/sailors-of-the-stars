@@ -1,6 +1,6 @@
-### Scene file — [[01-02 The Spymaster's Validation]]
+### Scene file — [[01-04 The Spymaster's Validation]]
 
-> [!NOTE] Scene notes for [[01-02 The Spymaster's Validation]]. Blocking and beats live here; the scene file is the manuscript.
+> [!NOTE] Scene notes for [[01-04 The Spymaster's Validation]]. Blocking and beats live here; the scene file is the manuscript.
 
 ### Scene blocking (2026-09-17)
 
@@ -27,4 +27,4 @@
 #### Open / proposed (not locked — flag for Lincoln)
 
 - **Timeframe between meetings:** left unspecified (days, unstated on-page).
-- **The tutor's beat-3 objection:** kept generic/unspecified rather than inventing mathematical content, so nothing here contradicts the actual proof in [[01-01 The Tutor's Proof]]. Flag if a specific failed objection should be dramatised.
+- **The tutor's beat-3 objection:** kept generic/unspecified rather than inventing mathematical content, so nothing here contradicts the actual proof in [[01-03 The Tutor's Proof]]. Flag if a specific failed objection should be dramatised.

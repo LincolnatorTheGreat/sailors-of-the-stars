@@ -1,6 +1,6 @@
-### Scene notes — [[01-77 The Siege]] (locked reference)
+### Scene notes — [[01-79 The Siege]] (locked reference)
 
-> [!NOTE] Blocking and beats live here — the scene file is the manuscript. See [[01-77 The Siege]] for the page. See [[Scene Index]] and [[Locked Scene Timeline]] for current timeline placement.
+> [!NOTE] Blocking and beats live here — the scene file is the manuscript. See [[01-79 The Siege]] for the page. See [[Scene Index]] and [[Locked Scene Timeline]] for current timeline placement.
 
 ### POV (locked — Cycle 20 / 2026-09-22)
 

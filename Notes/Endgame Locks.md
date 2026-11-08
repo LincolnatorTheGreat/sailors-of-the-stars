@@ -254,7 +254,7 @@ The MRBM system is **[[Longinus]]**; its drone payload is **[[Dragonfly]]**. Ful
   - A number of Longinus missiles have **extremely high security** and are kept at **permanent operational status**, so almost everyone on the site crews knows.
   - The **pioneer crew** knows they have nuclear warheads and knows how [[Astrassil]]'s engine works (see CO-29 Part 6, item 2). They know it would not be hard to put a nuclear RV in the tip of this missile. The guess is obvious, but **officially they aren't supposed to know**.
 - **Locals who know:**
-  - **[[Constantine Aurelian|Constantine]] and [[Lucius Aurelian|Lucius]]**, from the Book I terror ladder ([[01-72 The Terror Ladder]]).
+  - **[[Constantine Aurelian|Constantine]] and [[Lucius Aurelian|Lucius]]**, from the Book I terror ladder ([[01-74 The Terror Ladder]]).
   - **[[Laelius Terentius|Laelius]]**, told by Constantine **when he is promoted to admiral**, because he needs the **ship lockdown procedures for a nearby nuclear detonation**. He is told **before** his harbor entrance in the [[Kitsune Empire]].
 - **The carrier** also carries a **small magazine of nuclear gravity bombs** its aircraft can drop ([[Laelius Terentius#The carrier (locked — 2026-09-20)|Laelius Terentius § The carrier]]).
   - Some **locals aboard** know there are secret, very special bombs that must be kept absolutely secret. They **don't know what a nuke is** or how destructive these are.

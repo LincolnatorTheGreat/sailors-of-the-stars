@@ -1,13 +1,13 @@
-### Scene file — [[01-60 Turbines]]
+### Scene file — [[01-62 Turbines]]
 
-> [!NOTE] Scene notes for [[01-60 Turbines]]. Blocking and beats live here; the scene file is the manuscript. Outline placement: **ch. 60** ([[Book I Outline#New chapter 60 — Turbines|Book I Outline § New chapter 60 — Turbines]]), after [[01-59 Sasha's Fury]] and before [[01-61 Court — The Pamphlet Reveal]]. **Status: idea.** Created 2026-09-26 (CO-34 Part 10, applied with Lincoln's rulings). **POV:** the house smith; unnamed — do not invent a name (CO-34 Part 10 row 59).
+> [!NOTE] Scene notes for [[01-62 Turbines]]. Blocking and beats live here; the scene file is the manuscript. Outline placement: **ch. 62** ([[Book I Outline#New chapter 60 — Turbines|Book I Outline § New chapter 60 — Turbines]]), after [[01-61 Sasha's Fury]] and before [[01-63 Court — The Pamphlet Reveal]]. **Status: idea.** Created 2026-09-26 (CO-34 Part 10, applied with Lincoln's rulings). **POV:** the house smith; unnamed — do not invent a name (CO-34 Part 10 row 59).
 
 ### Beats (copied in full from [[Book I Outline]], 2026-09-26)
 
-**Working title "Turbines"** (NEW chapter — steam and turbines; CO-34 Part 5.2, locked rev. 2; placement locked rev. 13). **Position:** immediately after ch. 59 Sasha's Fury ([[01-59 Sasha's Fury]]), before ch. 61 Court — The Pamphlet Reveal ([[01-61 Court — The Pamphlet Reveal]]). **Renumbered (applied — 2026-09-26; CO-34 Part 10 with Lincoln's rulings):** ch. 60 — [[01-60 Turbines]] · [[Turbines - Notes]] (Part 10 row 59; status: idea). [POV: **the house smith** (Claude's suggestion, accepted rev. 12).] Powertrain: [[Engineering Vehicle Powertrain]]. Chemistry and by-products: [[Fertilisers]].
+**Working title "Turbines"** (NEW chapter — steam and turbines; CO-34 Part 5.2, locked rev. 2; placement locked rev. 13). **Position:** immediately after ch. 59 Sasha's Fury ([[01-61 Sasha's Fury]]), before ch. 61 Court — The Pamphlet Reveal ([[01-63 Court — The Pamphlet Reveal]]). **Renumbered (applied — 2026-09-26; CO-34 Part 10 with Lincoln's rulings):** ch. 60 — [[01-62 Turbines]] · [[Turbines - Notes]] (Part 10 row 59; status: idea). [POV: **the house smith** (Claude's suggestion, accepted rev. 12).] Powertrain: [[Engineering Vehicle Powertrain]]. Chemistry and by-products: [[Fertilisers]].
 
 - **Placement (locked — 2026-09-26; CO-34 rev. 13): immediately after ch. 59 Sasha's Fury** (ch. 60; Part 10's "new ch. 59", +1 for Laelius Arrives), before ch. 61 Court: The Pamphlet Reveal. *(Supersedes the rev. 12 "immediately before Jericho" placement.)*
-  - **Why (locked — 2026-09-26; CO-34 rev. 13):** the **V-1 pulse detonation engines** Sasha builds in her fury are **what remind her how she could make a compact engine**. The stationary PDE–Tesla plant follows from that idea, and is later **miniaturised for vehicles** (ch. 74 Tooling for the Offensive).
+  - **Why (locked — 2026-09-26; CO-34 rev. 13):** the **V-1 pulse detonation engines** Sasha builds in her fury are **what remind her how she could make a compact engine**. The stationary PDE–Tesla plant follows from that idea, and is later **miniaturised for vehicles** (ch. 76 Tooling for the Offensive).
   - *(derived — CO-34)* It still comes before Jericho, so the scaled-up nitrate supply feeds the Jericho rockets.
 - **POV:** the house smith (Claude's suggestion, accepted rev. 12).
 
@@ -30,7 +30,7 @@
   - *(derived — CO-34)* Real precedents:
     - rotating detonation combustors for gas turbines (active research, 2010s–2020s);
     - turbine road vehicles (the Chrysler Turbine Car; 1960s turbine trucks; the M1 Abrams tank's gas turbine).
-  - This answers flag 7 (resolved rev. 4): the chapter **foreshadows** vehicle use through the colonial examples. The locals' own miniaturised vehicle engine comes later (ch. 74 Tooling for the Offensive).
+  - This answers flag 7 (resolved rev. 4): the chapter **foreshadows** vehicle use through the colonial examples. The locals' own miniaturised vehicle engine comes later (ch. 76 Tooling for the Offensive).
 - **Fuel (locked — 2026-09-26; CO-34 rev. 3): water gas.**
 - **Gas plant cycle (locked — 2026-09-26; CO-34 rev. 3).**
   1. A charge of **wood is pyrolysed** in a retort. The **producer gas** made during pyrolysis **heats both retorts** and **raises steam**.

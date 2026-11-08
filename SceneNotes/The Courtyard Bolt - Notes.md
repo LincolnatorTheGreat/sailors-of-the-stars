@@ -1,10 +1,10 @@
-### Scene file — [[01-28 The Courtyard Bolt]]
+### Scene file — [[01-30 The Courtyard Bolt]]
 
-> [!NOTE] Scene notes for [[01-28 The Courtyard Bolt]]. Blocking and beats live here; the scene file is the manuscript.
+> [!NOTE] Scene notes for [[01-30 The Courtyard Bolt]]. Blocking and beats live here; the scene file is the manuscript.
 
-### Scene notes — [[01-28 The Courtyard Bolt]] (locked reference)
+### Scene notes — [[01-30 The Courtyard Bolt]] (locked reference)
 
-> [!NOTE] Blocking and beats live here — the scene file is the manuscript. See [[01-28 The Courtyard Bolt]] for the page. See [[Scene Index]] and [[Locked Scene Timeline]] for current timeline placement.
+> [!NOTE] Blocking and beats live here — the scene file is the manuscript. See [[01-30 The Courtyard Bolt]] for the page. See [[Scene Index]] and [[Locked Scene Timeline]] for current timeline placement.
 
 ### Chapter spine
 
@@ -37,17 +37,17 @@ After both have slept on the bolt:
 - He greets his brother with a crushing bear hug and a booming laugh.
 - He does **not** confess the pastoral motive.
 
-**Do not dump ch. 37's later cargo into this interruption:** frying-pan sparring match with Sasha, Bucephalus arriving as a foal, riding lessons, TF2 comics gift. Those stay on the later manor visit ([[Saxton's Later Visit - Notes]]).
+**Do not dump ch. 39's later cargo into this interruption:** frying-pan sparring match with Sasha, Bucephalus arriving as a foal, riding lessons, TF2 comics gift. Those stay on the later manor visit ([[Saxton's Later Visit - Notes]]).
 
 **Ch. 29 Two Catches, then first *Astrassil*** stays the next teaching night — where Marcus actually finishes the argument the sitting did not get to finish. Do **not** fold Two Catches into the interrupted evening.
 
 ### Pointers
 
-- [[Book I Outline]] ch. 28 / 29 / 37 · [[Saxton Hale]] § First appearance · [[Lucius Aurelian]] Relationships · [[Book I Contact]] courtyard-bolt lead-up · [[The Later Sitting - Notes]] · [[Saxton's Later Visit - Notes]].
+- [[Book I Outline]] ch. 30 / 29 / 37 · [[Saxton Hale]] § First appearance · [[Lucius Aurelian]] Relationships · [[Book I Contact]] courtyard-bolt lead-up · [[The Later Sitting - Notes]] · [[Saxton's Later Visit - Notes]].
 
 ## Merged beat notes — moved verbatim from the scene file (CO-27, 2026-09-24)
 
-> [!NOTE] These blocks sat under duplicate `## Draft` headings in [[01-28 The Courtyard Bolt]]. Moved here unchanged (Part 3.5); the scene file keeps one empty `## Draft`.
+> [!NOTE] These blocks sat under duplicate `## Draft` headings in [[01-30 The Courtyard Bolt]]. Moved here unchanged (Part 3.5); the scene file keeps one empty `## Draft`.
 
 > [!NOTE] Merged from `01-13 Marcus and the Bolt.md` — archived 2026-09-17 (canon preserved below)
 

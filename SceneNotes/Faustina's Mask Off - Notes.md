@@ -1,10 +1,10 @@
-### Scene file — [[01-82 Faustina's Mask Off]]
+### Scene file — [[01-84 Faustina's Mask Off]]
 
-> [!NOTE] Scene notes for [[01-82 Faustina's Mask Off]]. Blocking and beats live here; the scene file is the manuscript.
+> [!NOTE] Scene notes for [[01-84 Faustina's Mask Off]]. Blocking and beats live here; the scene file is the manuscript.
 
 ### Continuity pointer — Greek curse irony (Cycle 21 — 2026-09-22)
 
-In [[01-11 The Interrogation]] / [[The Interrogation - Notes]], Faustina claims she reads only Latin, not Greek; the maid's own lived experience (years of translating Greek for her) confirms the claim as true from the maid's memory. At mask-off, Faustina **curses in multiple languages including Greek**, which retroactively confirms the Latin-only claim was a lie throughout. The maid was manipulated not by a story she couldn't check, but by her own memory. Keep this irony deliberate and precise when drafting both scenes. Character sheet: [[Faustina Aurelian]] § Mask-off detail / § Confrontation with Nursemaids.
+In [[01-13 The Interrogation]] / [[The Interrogation - Notes]], Faustina claims she reads only Latin, not Greek; the maid's own lived experience (years of translating Greek for her) confirms the claim as true from the maid's memory. At mask-off, Faustina **curses in multiple languages including Greek**, which retroactively confirms the Latin-only claim was a lie throughout. The maid was manipulated not by a story she couldn't check, but by her own memory. Keep this irony deliberate and precise when drafting both scenes. Character sheet: [[Faustina Aurelian]] § Mask-off detail / § Confrontation with Nursemaids.
 
 ### What the reader knows about Faustina's plant (locked — 2026-09-24; CO-27)
 
@@ -15,7 +15,7 @@ In [[01-11 The Interrogation]] / [[The Interrogation - Notes]], Faustina claims 
 
 ## Merged beat notes — moved verbatim from the scene file (CO-27, 2026-09-24)
 
-> [!NOTE] These blocks sat under duplicate `## Draft` headings in [[01-82 Faustina's Mask Off]]. Moved here unchanged (Part 3.5); the scene file keeps one empty `## Draft`.
+> [!NOTE] These blocks sat under duplicate `## Draft` headings in [[01-84 Faustina's Mask Off]]. Moved here unchanged (Part 3.5); the scene file keeps one empty `## Draft`.
 
 > [!NOTE] Merged from `01-25 Book I Coda — First Succubus.md` — archived 2026-09-17 (canon preserved below)
 
@@ -27,7 +27,7 @@ In [[01-11 The Interrogation]] / [[The Interrogation - Notes]], Faustina claims 
 > This is locked canon, not prose. Draft the scene below the rule; keep
 > the locks intact or update the codex entry to match.
 
-Last movement of Book I with [[01-82 Faustina's Mask Off]]. **After** proposal/acceptance, Faustina’s tears exit, and [[01-80 The Crown of Thorns]] (Faustina absent from the execution). Consolidation candidate with 01-22.
+Last movement of Book I with [[01-84 Faustina's Mask Off]]. **After** proposal/acceptance, Faustina’s tears exit, and [[01-82 The Crown of Thorns]] (Faustina absent from the execution). Consolidation candidate with 01-22.
 
 Private chambers. She steps from a shadow in the courtesan dress, pins [[Faustina Aurelian]], is demanded as the beast, reveals the cock. Miscarriage talk. Gekker, hilt, flood. The nameless girl is six and not ripe. Shadow out.
 

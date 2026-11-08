@@ -1,16 +1,16 @@
-### Scene file — [[01-04 Tutor Two — Secondary Sources]]
+### Scene file — [[01-06 Tutor Two — Secondary Sources]]
 
-> [!NOTE] Scene notes for [[01-04 Tutor Two — Secondary Sources]]. Blocking and beats live here; the scene file is the manuscript.
+> [!NOTE] Scene notes for [[01-06 Tutor Two — Secondary Sources]]. Blocking and beats live here; the scene file is the manuscript.
 
-### Scene notes — [[01-04 Tutor Two — Secondary Sources]] (locked reference)
+### Scene notes — [[01-06 Tutor Two — Secondary Sources]] (locked reference)
 
-> [!NOTE] Blocking and beats live here — the scene file is the manuscript. See [[01-04 Tutor Two — Secondary Sources]] for the page. See [[Scene Index]] and [[Locked Scene Timeline]] for current timeline placement.
+> [!NOTE] Blocking and beats live here — the scene file is the manuscript. See [[01-06 Tutor Two — Secondary Sources]] for the page. See [[Scene Index]] and [[Locked Scene Timeline]] for current timeline placement.
 
 ### Chapter spine (2026-09-17 — director's revision)
 
 **POV:** [[Constantine Aurelian]] · **Setting:** the palace; primarily his own room
 
-**The tutor (name locked — 2026-09-19):** tutor two — **Quintus** (the same man as [[01-08 Well, I Have]] *(link corrected — CO-27; was 01-01, which is tutor one)*; the failed replacement after tutor one, **Heliodorus**, vanished over the Euclid break). Interchangeable enough that the door-slam stays the point.
+**The tutor (name locked — 2026-09-19):** tutor two — **Quintus** (the same man as [[01-10 Well, I Have]] *(link corrected — CO-27; was 01-01, which is tutor one)*; the failed replacement after tutor one, **Heliodorus**, vanished over the Euclid break). Interchangeable enough that the door-slam stays the point.
 
 **The real shape of this chapter:** Constantine has concluded — privately, quietly, with mathematical certainty — that the *only* objection left to his proof is not mathematical. It's that the geometer was Christian. He can't dismiss that without understanding something about Christianity, and the moment he has that thought, it stalls against the book sitting in his room. He knows what it is. He hasn't opened it. And the thought of opening it frightens him in a way he can't fully explain to himself yet.
 
@@ -48,4 +48,4 @@ So he finds a detour: secondary sources. Histories, philosophical critiques, cou
 
 - **The book's physical location** — it stays **hidden in his room**, among his possessions. Confirmed (which is what makes Ruth's interruption land: she's in his room, not the library).
 - **Tutor Two's on-page presence** — **light**: a brief opening, then background. Most of his arguments are rehashed in Constantine's own head as he searches through his books in his library, trying to find a way to refute them.
-- **Whether the secondary sources yield anything definitive** — they **don't**. The inconclusiveness is what drives him to finally read Scripture (the natural escalation into ch. 05).
+- **Whether the secondary sources yield anything definitive** — they **don't**. The inconclusiveness is what drives him to finally read Scripture (the natural escalation into ch. 7).

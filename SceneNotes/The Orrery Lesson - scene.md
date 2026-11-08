@@ -21,7 +21,7 @@ sourceNote: "[[Book I Outline]]"
 > [!NOTE] Scene notes — [[The Orrery Lesson - Notes]]
 > [!NOTE] POV — [[Galla]] (locked — 2026-09-29; CO-37).
 
-> [!NOTE] Beat notes — CO-37 (locked — 2026-09-29). Full beats in [[The Orrery Lesson - Notes]]. Working title; Lincoln may retitle. Intended position: after [[01-46 The Road Ambush]], immediately before [[01-47 Helen's Optimism Cracks]].
+> [!NOTE] Beat notes — CO-37 (locked — 2026-09-29). Full beats in [[The Orrery Lesson - Notes]]. Working title; Lincoln may retitle. Intended position: after [[01-48 The Road Ambush]], immediately before [[01-49 Helen's Optimism Cracks]].
 
 The orrery lesson; the walk home; the assassin.
 

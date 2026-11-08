@@ -1,6 +1,6 @@
-### Scene file — [[01-78 Book I Closer — Abdication]]
+### Scene file — [[01-80 Book I Closer — Abdication]]
 
-> [!NOTE] Scene notes for [[01-78 Book I Closer — Abdication]]. Blocking and beats live here — the scene file is the manuscript.
+> [!NOTE] Scene notes for [[01-80 Book I Closer — Abdication]]. Blocking and beats live here — the scene file is the manuscript.
 
 
 ### The embrace (locked — 2026-10-02; CO-49)

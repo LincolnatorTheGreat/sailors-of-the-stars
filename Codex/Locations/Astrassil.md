@@ -20,7 +20,7 @@ Main pioneer ship. Holds the arsenal; the magazine is the engine.
 
 ## Station — Terra–Selene L1 (locked — 2026-09-27)
 
-*Locked — 2026-09-27.* *Astrassil* is stationed at **[[Terra]]–[[Selene]] L1**. Transfers from low orbit **take some time**. First on the page: [[01-17 The Ascent — First Orbit]] ends in low orbit, with the transfer to L1 still to come ([[The Ascent — First Orbit - Notes]]).
+*Locked — 2026-09-27.* *Astrassil* is stationed at **[[Terra]]–[[Selene]] L1**. Transfers from low orbit **take some time**. First on the page: [[01-19 The Ascent — First Orbit]] ends in low orbit, with the transfer to L1 still to come ([[The Ascent — First Orbit - Notes]]).
 
 ## Where the crew is (locked — 2026-09-28)
 

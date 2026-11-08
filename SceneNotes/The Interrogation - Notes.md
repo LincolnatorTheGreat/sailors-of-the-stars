@@ -1,6 +1,6 @@
-### Scene file — [[01-11 The Interrogation]]
+### Scene file — [[01-13 The Interrogation]]
 
-> [!NOTE] Scene notes for [[01-11 The Interrogation]]. Blocking and beats live here; the scene file is the manuscript.
+> [!NOTE] Scene notes for [[01-13 The Interrogation]]. Blocking and beats live here; the scene file is the manuscript.
 
 ### Scene blocking (2026-09-22 — Cycle 21 densify)
 
@@ -8,7 +8,7 @@
 
 **Setting (locked — 2026-09-22):** Faustina's private chambers.
 
-**Timeframe (locked — 2026-09-22):** right after Constantine's escape, same night as chs. 9–10 ([[01-09 The Palace Escape]], [[01-10 The Guard, the Closet, the Bedsheets]]).
+**Timeframe (locked — 2026-09-22):** right after Constantine's escape, same night as chs. 9–10 ([[01-11 The Palace Escape]], [[01-12 The Guard, the Closet, the Bedsheets]]).
 
 **Spine:** the Nursemaids come to this interrogation primarily to eliminate Faustina as a suspect, not because they seriously suspect her. The logic is already working against suspicion before the maid enters the room: what possible motive could the empress have to assassinate her only son, her only heir, and trigger a succession crisis with no discernible benefit to herself? The interrogation is a procedural closure of an absurd hypothesis. Faustina's performance — aided by evidence the maid can personally verify from years of lived experience — confirms what they expected to find. The maid leaves satisfied. This is the scene's horror: Faustina doesn't need to defeat a suspicious interrogator. She needs to perform for one who already wants to believe her.
 
@@ -28,7 +28,7 @@
 
 #### Mask-off continuity note
 
-Faustina claims here that she reads only Latin, not Greek, and this claim is backed by the maid's own lived experience as evidence. In ch. 82's mask-off scene ([[01-82 Faustina's Mask Off]] / [[Faustina's Mask Off - Notes]]), Faustina curses in multiple languages including Greek, which retroactively confirms the Latin-only claim was a lie throughout. The maid was manipulated not by a story she couldn't check, but by her own memory. Keep this irony deliberate and precise in both scenes when drafting.
+Faustina claims here that she reads only Latin, not Greek, and this claim is backed by the maid's own lived experience as evidence. In ch. 84's mask-off scene ([[01-84 Faustina's Mask Off]] / [[Faustina's Mask Off - Notes]]), Faustina curses in multiple languages including Greek, which retroactively confirms the Latin-only claim was a lie throughout. The maid was manipulated not by a story she couldn't check, but by her own memory. Keep this irony deliberate and precise in both scenes when drafting.
 
 #### Open / proposed (not locked — flag for Lincoln)
 

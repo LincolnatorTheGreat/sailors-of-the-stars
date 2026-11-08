@@ -1,23 +1,23 @@
-### Scene notes — [[01-19 Why Land]] (locked reference)
+### Scene notes — [[01-21 Why Land]] (locked reference)
 
-> [!NOTE] Blocking and beats live here — the scene file is the manuscript. See [[01-19 Why Land]] for the page. See [[Scene Index]] and [[Locked Scene Timeline]] for current timeline placement.
+> [!NOTE] Blocking and beats live here — the scene file is the manuscript. See [[01-21 Why Land]] for the page. See [[Scene Index]] and [[Locked Scene Timeline]] for current timeline placement.
 
 ### Chapter spine (locked — 2026-09-24; CO-27)
 
 **[[Book I Outline]] ch. 19** (was ch. 21 — renumbered by CO-27). POV: [[Constantine Aurelian]].
 
-~~**Helen's Defibrillator:** [[Helen Reed|Helen]] comes out of [[Ruth the Maid|Ruth]]'s surgery and explains the defibrillator; Constantine privately connects it to the lightning spell (still before the bolt).~~ ~~Orbit is the natural place.~~ ~~*superseded — CO-27:* after Ruth's surgery, in orbit (aboard *[[Astrassil]]*).~~ *(superseded — CO-35 (Lincoln's ruling 2026-09-27))* Sasha explains the defibrillator in ch. 18, [[01-18 Arrival at Astrassil]] — [[Arrival at Astrassil - Notes#Sasha explains the defibrillator — controlled lightning (moved from ch. 19)|Arrival at Astrassil - Notes § Sasha explains the defibrillator]]. Ch. 19 is **Why Land?**
+~~**Helen's Defibrillator:** [[Helen Reed|Helen]] comes out of [[Ruth the Maid|Ruth]]'s surgery and explains the defibrillator; Constantine privately connects it to the lightning spell (still before the bolt).~~ ~~Orbit is the natural place.~~ ~~*superseded — CO-27:* after Ruth's surgery, in orbit (aboard *[[Astrassil]]*).~~ *(superseded — CO-35 (Lincoln's ruling 2026-09-27))* Sasha explains the defibrillator in ch. 18, [[01-20 Arrival at Astrassil]] — [[Arrival at Astrassil - Notes#Sasha explains the defibrillator — controlled lightning (moved from ch. 19)|Arrival at Astrassil - Notes § Sasha explains the defibrillator]]. Ch. 19 is **Why Land?**
 
-- Follows ch. 18 ([[01-18 Arrival at Astrassil]]), during which Ruth is in surgery throughout. Precedes ch. 20, [[01-20 Heaven]].
+- Follows ch. 22 ([[01-20 Arrival at Astrassil]]), during which Ruth is in surgery throughout. Precedes ch. 22, [[01-22 Heaven]].
 
 ### Chapter restructured (locked — 2026-09-27)
 
-*Locked — 2026-09-27.* Ch. 19 was thin, so it now takes the second half of the orbital stay. **It starts immediately after ch. 18's end — Brandt's land-grant request — with Constantine's "why?"** The sections below were moved here from [[Arrival at Astrassil - Notes]].
+*Locked — 2026-09-27.* Ch. 19 was thin, so it now takes the second half of the orbital stay. **It starts immediately after ch. 20's end — Brandt's land-grant request — with Constantine's "why?"** The sections below were moved here from [[Arrival at Astrassil - Notes]].
 - ~~Helen comes out of Ruth's surgery and explains the defibrillator.~~ **The defibrillator explanation moved to ch. 18: [[Sasha Veld|Sasha]] gives it while Constantine watches in the operating theatre** ([[Arrival at Astrassil - Notes#Sasha explains the defibrillator — controlled lightning (moved from ch. 19)|Arrival at Astrassil - Notes § Sasha explains the defibrillator]]). The Courtyard-Bolt payoff line below now points there.
 - **Retitled (2026-09-27):** **Why Land?** (was "Helen's Defibrillator"). Filename `01-19 Why Land` — Obsidian does not allow "?" in filenames.
 - ~~Where Helen's post-op coat moment falls.~~ **Answered (locked — 2026-09-27):** the chapter's last beat — see § Helen out of post-op.
 
-- **In the room at the start (from ch. 18, locked 2026-09-27):** [[Admiral Elias Brandt|Brandt]], [[Marcus Hale|Marcus]], [[Jack Harlan|Jack]], [[Sasha Veld|Sasha]], [[Aelindoriel]], [[Daisy]].
+- **In the room at the start (from ch. 20, locked 2026-09-27):** [[Admiral Elias Brandt|Brandt]], [[Marcus Hale|Marcus]], [[Jack Harlan|Jack]], [[Sasha Veld|Sasha]], [[Aelindoriel]], [[Daisy]].
 
 #### Beats (in order, as blocked so far)
 
@@ -25,7 +25,7 @@
     - VR colosseum: the first telescope sight of an Earthlike garden world on approach; Marcus runs to Sasha, finds her fighting gladiators in VR.
     - The caravan — the disastrous first contact: peaceful at first (a trader, not a raider; fine clothes smell of profit; he wants to linger near Helen) → he sees Jack's cross tattoo, yells "cross-worshippers!" → the guards go for the men and for Sasha and Helen as prizes → Jack catches a sword with the metal arm → Marcus's golden revolver takes the head merchant's hat off → "invisible lightning" — the merchant calls off his guards; they leave in peace.
     - Only the one failure. After it: parabolic microphones aimed at taverns from the forest edge, at night, on night vision.
-    - Helen's botanical samples — day-blooming and night-blooming flowers — which is why they were in the wilderness when they ran into Constantine. *(→ the rescue; the reader has lived it in ch. 16.)*
+    - Helen's botanical samples — day-blooming and night-blooming flowers — which is why they were in the wilderness when they ran into Constantine. *(→ the rescue; the reader has lived it in ch. 18.)*
 2. Mission architecture described. Constantine's Deku mumble: no stellar parallax solstice-to-solstice; the aqueduct book's best survey angle; the sine he once worked out from boredom; Daisy gives Terra's orbital diameter in miles; a minimum distance in miles, in huge exponents.
 3. How did you propel yourselves that far? Marcus defers, but promises to teach him when he is ready for such a complicated subject.
 4. His answer to Brandt: yes, in a heartbeat — but he is unlikely to be worthy of the throne, and his own court just tried to have him assassinated twice and nearly killed his maid.
@@ -37,23 +37,23 @@
 
 ### Helen out of post-op — the coat comes off (locked — 2026-09-27)
 
-*Locked — 2026-09-27.* Ruth's surgery ends in ch. 18 (she is recovering, still unconscious, when Constantine leaves the theatre for the Brandt meeting — [[Arrival at Astrassil - Notes]]). **Helen comes out of post-op later.**
+*Locked — 2026-09-27.* Ruth's surgery ends in ch. 20 (she is recovering, still unconscious, when Constantine leaves the theatre for the Brandt meeting — [[Arrival at Astrassil - Notes]]). **Helen comes out of post-op later.**
 
 #### When — Ruth stirring, and the chapter's end
 
 *Locked — 2026-09-27.*
 - The coat moment comes when **[[Daisy]] tells him that Ruth is starting to come back to consciousness**, and **he rushes to the medbay**.
 - There, **Helen is taking off her coat**, and **he stops and bluescreens**.
-- **This is the end of ch. 19 — before Ruth sees him.** *(Ch. 20, [[01-20 Heaven]], is Ruth's POV: she wakes, the misunderstanding, the reunion.)* **Finally the infernal covering doctor's coat is coming off and no longer hiding her body** — which **makes him start losing track of the conversation again**. *(Callback to ch. 17, where Helen strikes him speechless and Jack has to snap his fingers — [[The Ascent — First Orbit - Notes]].)*
-- ~~Payoff: this is where the defibrillator-as-lightning explanation reaches him~~ *(moved to ch. 18, Sasha, 2026-09-27 — [[01-18 Arrival at Astrassil]]; [[Arrival at Astrassil - Notes#Sasha explains the defibrillator — controlled lightning (moved from ch. 19)|Arrival at Astrassil - Notes § Sasha explains the defibrillator]])* Payoff: the defibrillator-as-lightning explanation reaches him — before [[01-28 The Courtyard Bolt]] (see [[The Courtyard Bolt - Notes]] / [[Constantine Aurelian]] § The Performance payoff chain). Defibrillation shows no visible arc; he did not recognise it as lightning until this explanation.
+- **This is the end of ch. 21 — before Ruth sees him.** *(Ch. 20, [[01-22 Heaven]], is Ruth's POV: she wakes, the misunderstanding, the reunion.)* **Finally the infernal covering doctor's coat is coming off and no longer hiding her body** — which **makes him start losing track of the conversation again**. *(Callback to ch. 19, where Helen strikes him speechless and Jack has to snap his fingers — [[The Ascent — First Orbit - Notes]].)*
+- ~~Payoff: this is where the defibrillator-as-lightning explanation reaches him~~ *(moved to ch. 18, Sasha, 2026-09-27 — [[01-20 Arrival at Astrassil]]; [[Arrival at Astrassil - Notes#Sasha explains the defibrillator — controlled lightning (moved from ch. 19)|Arrival at Astrassil - Notes § Sasha explains the defibrillator]])* Payoff: the defibrillator-as-lightning explanation reaches him — before [[01-30 The Courtyard Bolt]] (see [[The Courtyard Bolt - Notes]] / [[Constantine Aurelian]] § The Performance payoff chain). Defibrillation shows no visible arc; he did not recognise it as lightning until this explanation.
 
-## Moved from ch. 18 — the telling, the answer, the packing (2026-09-27)
+## Moved from ch. 20 — the telling, the answer, the packing (2026-09-27)
 
 > [!NOTE] Moved verbatim from [[Arrival at Astrassil - Notes]] on 2026-09-27 (chapter split). Lock dates are the originals.
 
 ### Constantine's answer — "in a heartbeat", but
 
-*Locked — 2026-09-27.* To Brandt's question, Constantine says **yes, he would, in a heartbeat** — **but he is unlikely to be worthy of the throne**, and **his own court just tried to have him assassinated twice and nearly killed his maid**. *(The worth wound: [[Constantine Aurelian#Character Arc|Constantine Aurelian § Character Arc]]. The two attempts: the palace escape, ch. 9, and the forest, ch. 16.)*
+*Locked — 2026-09-27.* To Brandt's question, Constantine says **yes, he would, in a heartbeat** — **but he is unlikely to be worthy of the throne**, and **his own court just tried to have him assassinated twice and nearly killed his maid**. *(The worth wound: [[Constantine Aurelian#Character Arc|Constantine Aurelian § Character Arc]]. The two attempts: the palace escape, ch. 11, and the forest, ch. 18.)*
 
 ### The offer he can make — an introduction to Lucius
 
@@ -61,12 +61,12 @@
 
 ### Sasha and the historical smith — packing (the CNC demonstration placed)
 
-*Locked — 2026-09-27.* **That is when [[Sasha Veld|Sasha]] gets excited about meeting a real historical smith**, as **Constantine confirms that Lucius's manor almost certainly has a skilled smith**. **This is when she starts "packing" and showing Constantine all the cool toys**, and **he gets to see the CNC machine and the DED printer**. *(This places § The CNC demonstration and packing: after the land-grant talk, in this chapter, while Ruth is still unconscious. The manor's smiths: [[Book I Outline]] ch. 35, "a local smith (unnamed)".)*
+*Locked — 2026-09-27.* **That is when [[Sasha Veld|Sasha]] gets excited about meeting a real historical smith**, as **Constantine confirms that Lucius's manor almost certainly has a skilled smith**. **This is when she starts "packing" and showing Constantine all the cool toys**, and **he gets to see the CNC machine and the DED printer**. *(This places § The CNC demonstration and packing: after the land-grant talk, in this chapter, while Ruth is still unconscious. The manor's smiths: [[Book I Outline]] ch. 37, "a local smith (unnamed)".)*
 
 ### Richter demands a gun (locked — 2026-09-29)
 
 *Locked — 2026-09-29 (Lincoln).* **A short beat inside the packing sequence, aboard *[[Astrassil]]*.**
-- **[[Richter]] *demands* armament** after the experience they have just had. In the forest ([[Book I Forest — Sasha - Notes]]; [[01-16 Book I Forest — Sasha]]), **he was limited to performing a distracting airshow while his charges were running for their lives from assassins on the ground**.
+- **[[Richter]] *demands* armament** after the experience they have just had. In the forest ([[Book I Forest — Sasha - Notes]]; [[01-18 Book I Forest — Sasha]]), **he was limited to performing a distracting airshow while his charges were running for their lives from assassins on the ground**.
 - **He can deal with fixed guns and magazines at first**, but he **demands at least one fixed gun with a drum magazine to be fixed to his hull before descending**.
 - **[[Sasha Veld|Sasha]] obliges him.**
 
@@ -119,7 +119,7 @@
 - **Then [[Marcus Hale|Marcus]]**, having drawn his revolver, and shot the head slave merchant's hat off his head with the golden revolver** — **arguably more of a shock to them than the metal arm**. *(The golden revolver = his **Australium Ambassador** — [[Marcus Hale]] § Spy-class gear, locked 2026-09-19.)*
 - **The head slave merchant sees what he thinks is a mage with invisible lightning magic**, **does not want the smoke**, and **calls off the guards**.
 - **They let the away team leave in peace.**
-- *(Consistent with, not new: they landed out of sight and met the caravan on foot; they did not realise it was a slave caravan until contact — [[Book I Contact]] § Clarifications. The spy's report in ch. 15: no speeches, no attempt to free anyone, left peacefully — [[Interlude — The Chess Humiliation - Notes]].)*
+- *(Consistent with, not new: they landed out of sight and met the caravan on foot; they did not realise it was a slave caravan until contact — [[Book I Contact]] § Clarifications. The spy's report in ch. 17: no speeches, no attempt to free anyone, left peacefully — [[Interlude — The Chess Humiliation - Notes]].)*
 - See § Flags for what this supersedes or strains.
 
 ### Why the VTOL stays hidden — a precaution from the start
@@ -143,7 +143,7 @@
 - **The baseline:** he **asks [[Daisy]] what Terra's orbital diameter is, in miles**.
 - **The result:** with some mental math he gets **a minimum estimate of the distance to any star, in miles**. He can **only express it in exponents — very large exponents**. The stars must be **incomprehensibly far away**.
 - **This is what makes him ask how they propelled themselves such a distance** → the ship question (below).
-- *(Pays forward ch. 17's airspeed estimate and the mile/second exchange — [[The Ascent — First Orbit - Notes]].)*
+- *(Pays forward ch. 19's airspeed estimate and the mile/second exchange — [[The Ascent — First Orbit - Notes]].)*
 
 ### The VR colosseum — the garden world on the telescope
 
@@ -167,7 +167,7 @@
 - Full technical detail: [[Orbital Mirrors and Solar Power#Preparation in orbit (locked — 2026-09-26; CO-33 rev. 3)|Orbital Mirrors and Solar Power § Preparation in orbit]].
 - *(derived)* This sits naturally alongside the chapter's existing away-team interludes and Constantine's POV: the CNC demonstration is one more thing he watches and doesn't yet have the framework to be impressed by correctly.
 
-## Compiled from the vault — what the telling has to cover (moved from ch. 18)
+## Compiled from the vault — what the telling has to cover (moved from ch. 20)
 
 ### What Marcus's story has to cover (in canon)
 
@@ -194,8 +194,8 @@
 - **They did not realise it was a slave caravan until they made contact** (locked).
 - A caravan guard **drew steel**; [[Jack Harlan|Jack]]'s **cybernetic hand caught the sword** — ~~"before guns are drawn … as **de-escalation**. The sight of a metal arm that moves as flesh lets the team **talk into an escape and a second chance elsewhere**" ([[Jack Harlan]]).~~ *(superseded — CO-35 (Lincoln's ruling 2026-09-27))* (locked — 2026-09-27; CO-35): the sword catch came first; they see the metal arm; then [[Marcus Hale|Marcus]], having drawn his revolver, shoots the head merchant's hat off; the merchant calls off the guards and they let the away team leave in peace. See [[#The caravan — the disastrous first contact|§ The caravan]].
 - Jack: **Jerusalem cross tattoo** on the organic forearm.
-- As the spy reported it (ch. 15): they made **no speeches**, **did not attempt to free anyone**, and **left peacefully** — "not the slavering, John-Brown-style abolitionists most Christians are" ([[Interlude — The Chess Humiliation - Notes]]).
-- Motif order (do not reorder): heard second-hand ch. 15 → second catch lived ch. 16 → **first catch seen clearly here**.
+- As the spy reported it (ch. 17): they made **no speeches**, **did not attempt to free anyone**, and **left peacefully** — "not the slavering, John-Brown-style abolitionists most Christians are" ([[Interlude — The Chess Humiliation - Notes]]).
+- Motif order (do not reorder): heard second-hand ch. 17 → second catch lived ch. 18 → **first catch seen clearly here**.
 
 **The ship question (locked — 2026-09-16)** — [[Book I Contact]] § Clarifications:
 - Constantine **excitedly asks how the ship sailed between the stars**.

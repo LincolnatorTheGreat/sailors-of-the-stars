@@ -80,20 +80,20 @@ Extension of item 1. Because Faustina moves to attempt the sacrifice before her 
 
 ### Felix as a target too
 
-*Locked — 2026-09-13.* Step 3 requires his death, not just his graft's extraction while conveniently alive — she does not need to act directly if she can arrange for someone else's hand to do it. After Constantine's escape, she engineers circumstances expecting Felix to attempt a brave, fatal declaration of his son's worth to the spymaster, gambling on the spymaster killing him for it. He is too much of a coward to take the risk. Her rage in [[01-12 The Peace Offering]] is this plan failing, not grief over her son — deliberately written to read as the latter on first pass.
+*Locked — 2026-09-13.* Step 3 requires his death, not just his graft's extraction while conveniently alive — she does not need to act directly if she can arrange for someone else's hand to do it. After Constantine's escape, she engineers circumstances expecting Felix to attempt a brave, fatal declaration of his son's worth to the spymaster, gambling on the spymaster killing him for it. He is too much of a coward to take the risk. Her rage in [[01-14 The Peace Offering]] is this plan failing, not grief over her son — deliberately written to read as the latter on first pass.
 
 **Trap reading (preferred until changed):** she planted Scripture so the court would treat the only son as treason. The spymaster's knife is the court being itself. She does not have to have ordered that specific false-flag.
 
 ## Scripture and the opening walk (locked — 2026-09-11)
 
-Moved to scene → [[01-03 The Planted Book]]
+Moved to scene → [[01-05 The Planted Book]]
 
 
 ## Planted-copy provenance (locked — 2026-09-16)
 
 **Answered (LOCKED 2026-09-16):** Faustina found a **hidden copy of Scripture in her own chambers, left by a previous Christian empress**. Finding it is when her plan to have [[Constantine Aurelian]] assassinated **untraceably** took shape.
 
-- She then planted that copy in the imperial library and walked him to that section (see [[01-03 The Planted Book]]; § Scripture and the opening walk).
+- She then planted that copy in the imperial library and walked him to that section (see [[01-05 The Planted Book]]; § Scripture and the opening walk).
 - **Which previous empress:** OPEN. Do not invent a name. Do **not** lock the PROPOSED identification with [[Caesar Aurelian]]'s wife / Nursemaids' founder as canon (see [[Appendix A]]; [[Book I — Structure Draft]] §3).
 
 *Trap reading already locked under § Long game stands: she baited the court into treating the only son as treason.*
@@ -127,7 +127,7 @@ Once the spymaster had **crushed Constantine, Lucius, and the sky-people**, she 
 - **Told in the interrogation (Movement One), not at the Bible drop.**
 
 ### Mask-off detail (locked — 2026-09-16)
-In the reveal scene Faustina **curses in multiple languages, including Greek**. This exposes her "Latin only" claim from the interrogation as a lie. Scene: [[01-82 Faustina's Mask Off]].
+In the reveal scene Faustina **curses in multiple languages, including Greek**. This exposes her "Latin only" claim from the interrogation as a lie. Scene: [[01-84 Faustina's Mask Off]].
 
 ### Confrontation with Nursemaids (locked — 2026-09-16)
 - Nursemaids knew Faustina planted the book. Her maid **pressingly demands why** she put Scripture in the library.
@@ -136,7 +136,7 @@ In the reveal scene Faustina **curses in multiple languages, including Greek**. 
 
 ## The coastal houses — Faustina's court chapter (locked — 2026-09-26; CO-34)
 
-> [!NOTE] From CO-34 (rev. 39) Part 8, in Lincoln's wording ("rev. N" = CO-34's revisions). The chapter is **[[Book I Outline#New chapter 64 — Faustina and the Coastal Houses|Faustina and the Coastal Houses]]** (working title; immediately after ch. 63 The Jericho Demonstration, before ch. 65 Interlude — Ploughshares; POV an unnamed coastal noble; ch. 64). **Relation to § Real plan (locked — 2026-09-16) above:** that plan (false-flag assassination of Felix once the spymaster had crushed Constantine, Lucius and the sky-people) is **not struck**; CO-34's plan below is how she tries to reach the same end through the coastal houses. Flagged as a tension for Lincoln, not resolved. Flag 13 (open): where her real plan is revealed.
+> [!NOTE] From CO-34 (rev. 39) Part 8, in Lincoln's wording ("rev. N" = CO-34's revisions). The chapter is **[[Book I Outline#New chapter 64 — Faustina and the Coastal Houses|Faustina and the Coastal Houses]]** (working title; immediately after ch. 65 The Jericho Demonstration, before ch. 67 Interlude — Ploughshares; POV an unnamed coastal noble; ch. 66). **Relation to § Real plan (locked — 2026-09-16) above:** that plan (false-flag assassination of Felix once the spymaster had crushed Constantine, Lucius and the sky-people) is **not struck**; CO-34's plan below is how she tries to reach the same end through the coastal houses. Flagged as a tension for Lincoln, not resolved. Flag 13 (open): where her real plan is revealed.
 
 - **A new Faustina court chapter.** [[Faustina Aurelian|Faustina]] pleads with the **"loyal" coastal houses**, in whose lands she ran her **pamphlet print shops**, to **rescue her son** ([[Constantine Aurelian]]).
 - **Her offer:** the coastal houses **capture him and reinstall him as rightful heir**. She **buys their loyalty** by offering them the role of his **new "advisers"**, **replacing the traitorous spymaster**.
@@ -144,7 +144,7 @@ In the reveal scene Faustina **curses in multiple languages, including Greek**. 
 - **Neither Faustina nor the coastal houses see the Jericho demonstration.** They are on the coast, **mobilising**, while it happens. She is there pleading with them.
 - **That is why the coastal houses send their legions even after Jericho**, while the inland houses that watched it step far away from the spymaster (Part 7).
 - **The irony (Lincoln's framing):** *once again, by trying to help her boy, Faustina has sent enemies after him.*
-- **Placement (locked — 2026-09-26; CO-34 rev. 12): immediately after ch. 63 The Jericho Demonstration.** The inland houses recoil; then cut to the coast, where Faustina, who never saw it, is rallying the coastal houses.
+- **Placement (locked — 2026-09-26; CO-34 rev. 12): immediately after ch. 65 The Jericho Demonstration.** The inland houses recoil; then cut to the coast, where Faustina, who never saw it, is rallying the coastal houses.
   - **Supersedes** the 2026-09-16 lock that ch. 65 Interlude — Ploughshares comes "right after Jericho". Ploughshares now follows **this** chapter, still in Jericho's wake. The old wording is struck through on [[Book I Outline]] ch. 65 (superseded — CO-34).
 - **POV (locked — 2026-09-26; CO-34 rev. 12): an unnamed coastal noble.** Do not invent a name.
   - He is **more focused on Faustina's generous cleavage than on what she is saying**, until she starts promising him the role of Constantine's **"adviser"**. Then he listens.
@@ -154,14 +154,14 @@ In the reveal scene Faustina **curses in multiple languages, including Greek**. 
 ### How this fits existing canon (derived — CO-34)
 
 - **The proud houses are the coastal houses.** The Book I Structure Draft already says the coastal houses were "the same houses that sent legions and were humiliated by mercy". Later they flee, burning the ports and sacking their own city rather than give up their slaves. This chapter supplies **why** they came: Faustina's plea, and their absence from Jericho.
-  - So ch. 69 The Proud Houses — the Mercy Battle is fought against Faustina's coastal legions. ([[Book I Outline]] ch. 69 carries a see-also.)
+  - So ch. 71 The Proud Houses — the Mercy Battle is fought against Faustina's coastal legions. ([[Book I Outline]] ch. 71 carries a see-also.)
 - **Two separate marches converge on the estate:**
-  - the **spymaster's** bought Severianan mercenaries (ch. 68 Mercenaries Destroyed), and
-  - **Faustina's** coastal house legions (ch. 69, the mercy battle).
+  - the **spymaster's** bought Severianan mercenaries (ch. 70 Mercenaries Destroyed), and
+  - **Faustina's** coastal house legions (ch. 71, the mercy battle).
   - Rival aims: the spymaster wants Constantine back in his control. Faustina wants him captured, with herself and the coastal houses as his "advisers" in the spymaster's place.
 - **Consistent with Faustina's locked threads:**
   - her print shops in the art parlours (run by coven girls) now sit in the coastal houses' lands;
-  - her pamphlets attacking the spymaster (ch. 61 Court: The Pamphlet Reveal) set up her pitch to replace him;
+  - her pamphlets attacking the spymaster (ch. 63 Court: The Pamphlet Reveal) set up her pitch to replace him;
   - her locked coastal-raid collusion with [[Tullia]] gives her existing coastal ties.
 
 ### Her real plan — the coastal houses (locked — 2026-09-26; CO-34 rev. 9)
@@ -173,16 +173,16 @@ In the reveal scene Faustina **curses in multiple languages, including Greek**. 
   3. The murders are **blamed on the spymaster**, as **one last traitorous plot against the crown**. Her pamphlets have already primed the court to believe it.
   4. This allows her **ascendance as empress dowager**.
   5. She will have **Felix's graft**, so she can **impregnate herself**. As a **pregnant empress**, she offers the court **one last hope of a true heir** while she **solidifies her rule**.
-- *(derived — CO-34)* Consistent with her locked goals (drain Felix, take his graft, become the succubus and immortal god-empress), her locked alias "the Dowager", and her long game of making the court treat her only son as a traitor (the ch. 11 Scripture plant *[ambiguous by number: vault ch. 11 is [[01-11 The Interrogation]]; by title most likely the planted book, vault ch. 3, [[01-03 The Planted Book]]; Lincoln's wording kept]*).
+- *(derived — CO-34)* Consistent with her locked goals (drain Felix, take his graft, become the succubus and immortal god-empress), her locked alias "the Dowager", and her long game of making the court treat her only son as a traitor (the ch. 13 Scripture plant *[ambiguous by number: vault ch. 13 is [[01-13 The Interrogation]]; by title most likely the planted book, vault ch. 5, [[01-05 The Planted Book]]; Lincoln's wording kept]*).
 - *(derived — CO-34)* The coastal houses' "adviser" roles would last only as long as they were useful to her.
 - *(derived — CO-34)* Dramatic irony: the "loyal" coastal lords believe they are rescuing the heir. In fact they are escorting him to his murder. The mercy battle (ch. 69 The Proud Houses — the Mercy Battle) that humiliates and spares them also, unknown to them, saves Constantine from his mother's plan.
-- *(derived — CO-34)* Where she reveals it (the ch. 82 Faustina's Mask Off rant, [[01-82 Faustina's Mask Off]], or kept for Book II) is flag 13 (open).
+- *(derived — CO-34)* Where she reveals it (the ch. 84 Faustina's Mask Off rant, [[01-84 Faustina's Mask Off]], or kept for Book II) is flag 13 (open).
 
 ## Book I closer (locked — 2026-09-11; engagement trigger RULED — 2026-09-16)
 
-Moved to scene → [[01-82 Faustina's Mask Off]]
+Moved to scene → [[01-84 Faustina's Mask Off]]
 
-**Engagement / reveal order — RULED (2026-09-16):** [[Constantine Aurelian]] proposes to [[Sasha Veld]] late in Book I (after his conversion); she accepts; Faustina runs out in tears that first read as joy for her boy — **those tears are rage**. Direct trigger for the mask-off line “blacksmith barbarian… supposed to be Empress.” Then: [[01-80 The Crown of Thorns]] (Faustina **absent** from the execution) → Faustina’s reveal / mask-off. Rhymes with the Ch1 walk, where her tears also read as love. ~~Wedding itself: TO CONFIRM (presumably after Book I).~~ **Wedding (locked — 2026-09-18):** same day as Constantine's acclamation ceremony (Book II; see § Book II below) — resolves the TO-CONFIRM flag. Faustina attends, shaking and sobbing through nearly the whole thing; everyone reads it as a proud mother overcome, but privately she knows that if she weren't sobbing she'd be screaming obscenities. Show the acclamation and wedding through her POV, disparaging everything, nearly breaking into screamed obscenities at the sight of purple silk in delighted, muddy street urchins' hands. No contradiction with the private mask-off reveal ([[01-82 Faustina's Mask Off]]) — that scene is witnessed only by the courtesan and the reader, so the public/court still believes her performance at the time of this later scene. Third iteration of the already-locked recurring device (tears misread as love/pride when they are actually rage — Ch1 walk; engagement-tears exit) — keep the rhyme deliberate when drafted.
+**Engagement / reveal order — RULED (2026-09-16):** [[Constantine Aurelian]] proposes to [[Sasha Veld]] late in Book I (after his conversion); she accepts; Faustina runs out in tears that first read as joy for her boy — **those tears are rage**. Direct trigger for the mask-off line “blacksmith barbarian… supposed to be Empress.” Then: [[01-82 The Crown of Thorns]] (Faustina **absent** from the execution) → Faustina’s reveal / mask-off. Rhymes with the Ch1 walk, where her tears also read as love. ~~Wedding itself: TO CONFIRM (presumably after Book I).~~ **Wedding (locked — 2026-09-18):** same day as Constantine's acclamation ceremony (Book II; see § Book II below) — resolves the TO-CONFIRM flag. Faustina attends, shaking and sobbing through nearly the whole thing; everyone reads it as a proud mother overcome, but privately she knows that if she weren't sobbing she'd be screaming obscenities. Show the acclamation and wedding through her POV, disparaging everything, nearly breaking into screamed obscenities at the sight of purple silk in delighted, muddy street urchins' hands. No contradiction with the private mask-off reveal ([[01-84 Faustina's Mask Off]]) — that scene is witnessed only by the courtesan and the reader, so the public/court still believes her performance at the time of this later scene. Third iteration of the already-locked recurring device (tears misread as love/pride when they are actually rage — Ch1 walk; engagement-tears exit) — keep the rhyme deliberate when drafted.
 
 ## Book II
 

@@ -18,5 +18,5 @@ question this note originally left open, and explaining how eggs are available
 for the already-locked "accepts Rebecca's IVF" after she marries Felix.
 
 Now on: [[Ruth the Maid#Fertility beat — egg extraction (locked — 2026-09-13)|Ruth the Maid § Fertility beat]] — egg extraction · scene
-[[01-21 Never Flying Again]] · [[Rebecca Foster]] § Relationships ·
+[[01-23 Never Flying Again]] · [[Rebecca Foster]] § Relationships ·
 [[Felix Aurelian]] § Ruth.

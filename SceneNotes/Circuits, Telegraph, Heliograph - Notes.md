@@ -1,10 +1,10 @@
-### Scene file — [[01-38 Circuits, Telegraph, Heliograph]]
+### Scene file — [[01-40 Circuits, Telegraph, Heliograph]]
 
-> [!NOTE] Scene notes for [[01-38 Circuits, Telegraph, Heliograph]]. Blocking and beats live here; the scene file is the manuscript.
+> [!NOTE] Scene notes for [[01-40 Circuits, Telegraph, Heliograph]]. Blocking and beats live here; the scene file is the manuscript.
 
-### Scene notes — [[01-38 Circuits, Telegraph, Heliograph]] (locked reference)
+### Scene notes — [[01-40 Circuits, Telegraph, Heliograph]] (locked reference)
 
-> [!NOTE] Blocking and beats live here — the scene file is the manuscript. See [[01-38 Circuits, Telegraph, Heliograph]] for the page. See [[Scene Index]] and [[Locked Scene Timeline]] for current timeline placement.
+> [!NOTE] Blocking and beats live here — the scene file is the manuscript. See [[01-40 Circuits, Telegraph, Heliograph]] for the page. See [[Scene Index]] and [[Locked Scene Timeline]] for current timeline placement.
 
 ### Chapter spine (Cycle 17 — 2026-09-22)
 
@@ -27,4 +27,4 @@
 
 ### Pointers
 
-- [[Book I Outline]] ch. 38 · [[Book II]] § Satcom before ground radio · [[Book I Contact]] teaching track.
+- [[Book I Outline]] ch. 40 · [[Book II]] § Satcom before ground radio · [[Book I Contact]] teaching track.

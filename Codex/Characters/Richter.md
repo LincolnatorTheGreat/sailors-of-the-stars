@@ -44,8 +44,8 @@ Battle-hungry and eager for duels of honor, otherwise a perfect noble gentleman 
 ### First armament — the belt-fed rifle (locked — 2026-09-29)
 
 *Locked — 2026-09-29 (Lincoln).*
-- **In the forest ambush (ch. 16) he could do nothing but perform a distracting airshow** while his charges ran for their lives from assassins on the ground.
-- **Aboard *[[Astrassil]]*, during Sasha's packing (ch. 19), he *demands* armament.** He can deal with **fixed guns and magazines at first**, but demands **at least one fixed gun with a drum magazine fixed to his hull before descending**. **[[Sasha Veld|Sasha]] obliges.**
+- **In the forest ambush (ch. 18) he could do nothing but perform a distracting airshow** while his charges ran for their lives from assassins on the ground.
+- **Aboard *[[Astrassil]]*, during Sasha's packing (ch. 21), he *demands* armament.** He can deal with **fixed guns and magazines at first**, but demands **at least one fixed gun with a drum magazine fixed to his hull before descending**. **[[Sasha Veld|Sasha]] obliges.**
 - **The gun:**
   - a **simple assault rifle with a thickened barrel**, on a **belt-fed upper that [[Jack Harlan|Jack]] still had the plans to**;
   - **why a belt:** Sasha has no reliable drum-magazine design to hand, asks the crew's gun nuts for designs, and **Jack has a belt-fed upper he saved**, so she gives Richter **more than he asked for**;
@@ -53,7 +53,7 @@ Battle-hungry and eager for duels of honor, otherwise a perfect noble gentleman 
   - **solenoids on the trigger mechanism and on the safety**;
   - mounted **forward-firing**. With **four tilting rotors** he can hover nose-up or nose-down relatively easily, so a forward gun gives him more flexibility than it would a normal helicopter or airplane.
 - **Ch. 21 — Ruth notices it** as a new protrusion that wasn't there before, but doesn't process what it is until Sasha jokes that they'll have a minimum of air support if they run into assassins before meeting Lucius ([[Never Flying Again - Notes#Ruth notices the gun (locked — 2026-09-29)|Never Flying Again § Ruth notices the gun]]).
-- **Later — turrets and hardpoints:** installed aboard *Astrassil* on the **second ascent, Lucius's first** (ch. 29, [[01-29 Two Catches Only]]), **probably by Sasha**, together with **hardpoints for rocket pods**. Not shown on the page; **Lucius notices the racks and turrets on Richter's hull when getting back into Brünnhild**.
+- **Later — turrets and hardpoints:** installed aboard *Astrassil* on the **second ascent, Lucius's first** (ch. 31, [[01-31 Two Catches Only]]), **probably by Sasha**, together with **hardpoints for rocket pods**. Not shown on the page; **Lucius notices the racks and turrets on Richter's hull when getting back into Brünnhild**.
 
 Sources: [[Why Land - Notes#Richter demands a gun (locked — 2026-09-29)|Why Land § Richter demands a gun]] · [[Two Catches Only - Notes#Richter's turrets and hardpoints (locked — 2026-09-29)|Two Catches Only § Richter's turrets and hardpoints]].
 

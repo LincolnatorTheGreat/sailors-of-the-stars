@@ -1,10 +1,10 @@
-### Scene file — [[01-07 Ruth's Morning]]
+### Scene file — [[01-09 Ruth's Morning]]
 
-> [!NOTE] Scene notes for [[01-07 Ruth's Morning]]. Blocking and beats live here; the scene file is the manuscript.
+> [!NOTE] Scene notes for [[01-09 Ruth's Morning]]. Blocking and beats live here; the scene file is the manuscript.
 
-### Scene notes — [[01-07 Ruth's Morning]] (locked reference)
+### Scene notes — [[01-09 Ruth's Morning]] (locked reference)
 
-> [!NOTE] Blocking and beats live here — the scene file is the manuscript. See [[01-07 Ruth's Morning]] for the page. See [[Scene Index]] and [[Locked Scene Timeline]] for current timeline placement.
+> [!NOTE] Blocking and beats live here — the scene file is the manuscript. See [[01-09 Ruth's Morning]] for the page. See [[Scene Index]] and [[Locked Scene Timeline]] for current timeline placement.
 
 ### Ch. 07 — POV switch + wrist habit (locked — Cycle 25 — 2026-09-23)
 
@@ -14,13 +14,13 @@
 
 ### Ch. 07 opening — facts retained; POV vehicle superseded (Cycle 25)
 
-**Locked facts (from 2026-09-17 director; still true):** Ruth went to retrieve the book in the lesson-hour and **did not find it** — realization, to her horror: **he took it to the lesson with him.** Direct handoff from ch. 06's coda promise. Straight into ch. 08's "Well, I Have."
+**Locked facts (from 2026-09-17 director; still true):** Ruth went to retrieve the book in the lesson-hour and **did not find it** — realization, to her horror: **he took it to the lesson with him.** Direct handoff from ch. 8's coda promise. Straight into ch. 10's "Well, I Have."
 
 **POV vehicle (superseded — Cycle 25):** the 2026-09-17 "opens with Ruth searching his room" was Ruth-POV staging. Under Constantine POV that search stays **off-page / reader-known** from the ch. 06 promise and from her presence outside the lesson door; do not open inside her head or dramatize the empty hiding place as her interior sequence.
 
 ### Scene blocking (Cycle 25 — 2026-09-23; supersedes 2026-09-17 Ruth-POV blocking)
 
-**POV:** [[Constantine Aurelian]] · **Setting:** palace — morning with Ruth, then the corridor outside the lesson room · **Timeframe:** the lesson-day morning after ch. 06's coda.
+**POV:** [[Constantine Aurelian]] · **Setting:** palace — morning with Ruth, then the corridor outside the lesson room · **Timeframe:** the lesson-day morning after ch. 8's coda.
 
 **Spine:** Constantine takes the book to the lesson. He emerges into the corridor where Ruth is waiting — the reader knows why; he does not fully. The exchange and the walk carry the wrist habit. Her dread and station-powerlessness read only as external signs he half-notices and misreads.
 
@@ -28,7 +28,7 @@
 
 **1. Morning — wrist habit (NEW locked — Cycle 25).** Before the lesson: ordinary contact. He holds Ruth's wrist; she lets him; long-practiced, unremarkable to both. He leaves for the lesson with the book (toga-weight; ch. 08 owns the deposition texture). Any unease on her face he misreads — nerves, fondness, a servant's morning — not Nursemaids mission.
 
-**2. Ellipsis — lesson underway.** Interior deposition / quote / bolt belong to ch. 08 ([[Well, I Have - Notes]]). Do not dramatize the lesson from inside here.
+**2. Ellipsis — lesson underway.** Interior deposition / quote / bolt belong to ch. 10 ([[Well, I Have - Notes]]). Do not dramatize the lesson from inside here.
 
 **3. Emergence.** The door; he comes out haunted. Ruth is right outside the door she wasn't supposed to be outside. He does not fully process why a random servant would be there; he's all in his own echo.
 

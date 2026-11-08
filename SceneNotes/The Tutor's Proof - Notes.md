@@ -1,6 +1,6 @@
-### Scene file — [[01-01 The Tutor's Proof]]
+### Scene file — [[01-03 The Tutor's Proof]]
 
-> [!NOTE] Scene notes for [[01-01 The Tutor's Proof]]. Blocking and beats live here; the scene file is the manuscript.
+> [!NOTE] Scene notes for [[01-03 The Tutor's Proof]]. Blocking and beats live here; the scene file is the manuscript.
 
 > [!NOTE] **Preceded by (locked — 2026-10-03; CO-49):** a two-chapter prologue — [[The Pillow - Notes|The Pillow]] (the childhood flashback, ending on the wish to break Euclid) and [[Breaking Euclid - Notes|Breaking Euclid]] (Constantine explains the proof, and why it matters, to Ruth).
 
@@ -10,7 +10,7 @@
 
 **Presentation method (locked — 2026-09-17):** Constantine works the proof live at the slate board, talking as he goes — not a handed-over written proof.
 
-**The tutor (name locked — 2026-09-19):** this is tutor two, **Quintus** — the replacement who later rejects the proof and bolted when the heir pulled the book ([[01-04 Tutor Two — Secondary Sources]]); tutor one, **Heliodorus**, vanished after the Euclid door-slam.
+**The tutor (name locked — 2026-09-19):** this is tutor two, **Quintus** — the replacement who later rejects the proof and bolted when the heir pulled the book ([[01-06 Tutor Two — Secondary Sources]]); tutor one, **Heliodorus**, vanished after the Euclid door-slam.
 
 **Constantine's read on the tutor (locked — 2026-09-17):** he is confused. The tutor's composure holds, but only barely, and Constantine reads the strain as anger/dismissal at him personally, not fear of the mathematics.
 
@@ -31,5 +31,5 @@
 #### Open / proposed (not locked — flag for Lincoln)
 
 - **Provenance of the geometer's proof:** proposed as an unattributed old scroll/folio in the palace archive, no religious context in Constantine's telling. Alternative sourcings are open.
-- **The "consult" line:** kept as a single ambiguous phrase rather than spelling out "send it to a colleague," since that intent is confirmed later from [[Naevius]]'s POV (ch. 2) — do not make it explicit here.
+- **The "consult" line:** kept as a single ambiguous phrase rather than spelling out "send it to a colleague," since that intent is confirmed later from [[Naevius]]'s POV (ch. 4) — do not make it explicit here.
 - **No physical danger to the tutor is shown or hinted at in this scene.** It surfaces only later, from the spymaster's side.

@@ -1,6 +1,6 @@
-### Scene notes — [[01-69 The Proud Houses — the Mercy Battle]] (locked reference)
+### Scene notes — [[01-71 The Proud Houses — the Mercy Battle]] (locked reference)
 
-> [!NOTE] Blocking and beats live here — the scene file is the manuscript. See [[01-69 The Proud Houses — the Mercy Battle]] for the page. See [[Scene Index]] and [[Locked Scene Timeline]] for current timeline placement.
+> [!NOTE] Blocking and beats live here — the scene file is the manuscript. See [[01-71 The Proud Houses — the Mercy Battle]] for the page. See [[Scene Index]] and [[Locked Scene Timeline]] for current timeline placement.
 
 ### No crossbows (locked — 2026-09-26; CO-31)
 

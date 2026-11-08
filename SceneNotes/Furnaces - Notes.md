@@ -1,22 +1,22 @@
-### Scene file — [[01-33 Furnaces]]
+### Scene file — [[01-35 Furnaces]]
 
-> [!NOTE] Scene notes for [[01-33 Furnaces]]. Blocking and beats live here; the scene file is the manuscript.
+> [!NOTE] Scene notes for [[01-35 Furnaces]]. Blocking and beats live here; the scene file is the manuscript.
 
-### Scene notes — [[01-33 Furnaces]] (locked reference)
+### Scene notes — [[01-35 Furnaces]] (locked reference)
 
-> [!NOTE] Blocking and beats live here — the scene file is the manuscript. See [[01-33 Furnaces]] for the page. See [[Scene Index]] and [[Locked Scene Timeline]] for current timeline placement.
+> [!NOTE] Blocking and beats live here — the scene file is the manuscript. See [[01-35 Furnaces]] for the page. See [[Scene Index]] and [[Locked Scene Timeline]] for current timeline placement.
 
 ### Chapter spine
 
-**POV:** the same unnamed local smith as ch. 35 (and 45, 53, 54, 61) · **Setting:** industrial smithing · **Cargo:** [[Sasha Veld]] helps the local smiths build **blast furnaces** and **puddling furnaces** for **cheap bulk steel**.
+**POV:** the same unnamed local smith as ch. 37 (and 45, 53, 54, 61) · **Setting:** industrial smithing · **Cargo:** [[Sasha Veld]] helps the local smiths build **blast furnaces** and **puddling furnaces** for **cheap bulk steel**.
 
 ### Scale, not revelation (Cycle 17 — 2026-09-22)
 
-By this chapter the house smith has **already** seen wood-gas make a working forge and melt **bronze** on a joke of fuel — [[Sasha Veld]]'s **own workshop gas forge** first-light in Season 1 (~~late ch. 25 / [[Maps as Rent - Notes]]~~ *superseded — CO-33*: ch. 26 / [[01-26 The Workshop]], [[The Workshop - Notes]]). Ch. 33 is **industrial scale** (blast + puddling), not the first lighting of a gas forge. Do **not** re-stage first-light here. Do **not** invent a personal name for the smith.
+By this chapter the house smith has **already** seen wood-gas make a working forge and melt **bronze** on a joke of fuel — [[Sasha Veld]]'s **own workshop gas forge** first-light in Season 1 (~~late ch. 25 / [[Maps as Rent - Notes]]~~ *superseded — CO-33*: ch. 26 / [[01-28 The Workshop]], [[The Workshop - Notes]]). Ch. 33 is **industrial scale** (blast + puddling), not the first lighting of a gas forge. Do **not** re-stage first-light here. Do **not** invent a personal name for the smith.
 
 ### Crucible steel (locked — 2026-09-26; CO-31)
 
-CO-31 places this in "ch. 33, 'Furnaces'" — its pre-CO-27 number for **this** chapter (vault ch. 33). Full text: [[Book I Industry#Part 1 — Crucible steel (locked — 2026-09-26; CO-31)|Book I Industry § Part 1 — Crucible steel]].
+CO-31 places this in "ch. 35, 'Furnaces'" — its pre-CO-27 number for **this** chapter (vault ch. 35). Full text: [[Book I Industry#Part 1 — Crucible steel (locked — 2026-09-26; CO-31)|Book I Industry § Part 1 — Crucible steel]].
 
 - **Placement:** alongside the blast and puddling furnaces (locked rev. 1).
 - **Blade steel is crucible steel.** Puddled steel is **remelted in crucibles** in a **gas-fired furnace** with **Siemens regenerative heat recovery**. Exhaust heat is stored in brick chambers, and the flow is switched periodically so incoming air (and gas) is preheated by the stored heat.
@@ -28,4 +28,4 @@ CO-31 places this in "ch. 33, 'Furnaces'" — its pre-CO-27 number for **this** 
 
 ### Pointers
 
-- [[Book I Outline]] ch. 25 / 33 / 35 · [[Maps as Rent - Notes]] · [[Metrology Before Machines - Notes]] · [[Sasha Veld]].
+- [[Book I Outline]] ch. 27 / 33 / 35 · [[Maps as Rent - Notes]] · [[Metrology Before Machines - Notes]] · [[Sasha Veld]].

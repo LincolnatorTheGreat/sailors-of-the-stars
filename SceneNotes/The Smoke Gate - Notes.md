@@ -14,7 +14,7 @@ Working title; Lincoln may retitle.
 
 ## Context
 
-- The relay computer came first, to show Lucius the principle ([[01-45 The Relay Computer]]; [[The Relay Computer - Notes#Why a relay computer first (locked — 2026-09-29)|The Relay Computer § Why a relay computer first]]).
+- The relay computer came first, to show Lucius the principle ([[01-47 The Relay Computer]]; [[The Relay Computer - Notes#Why a relay computer first (locked — 2026-09-29)|The Relay Computer § Why a relay computer first]]).
 - Why fluidics win production: easier to mass-produce, slightly faster, and more reliable than relays when well designed ([[Fluidic Computers]]).
 
 ## Open

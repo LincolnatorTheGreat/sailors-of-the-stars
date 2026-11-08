@@ -1,6 +1,6 @@
-### Scene file — [[01-14 The Road]]
+### Scene file — [[01-16 The Road]]
 
-> [!NOTE] Scene notes for [[01-14 The Road]]. Blocking and beats live here; the scene file is the manuscript.
+> [!NOTE] Scene notes for [[01-16 The Road]]. Blocking and beats live here; the scene file is the manuscript.
 
 ### Scene blocking (2026-09-22 — Cycle 21 densify; palace-feet Cycle 25 — 2026-09-23)
 
@@ -8,9 +8,9 @@
 
 **Setting (locked — 2026-09-22):** on foot, on the road away from the capital.
 
-**Timeframe (locked — 2026-09-22):** the day or days after the palace escape ([[01-09 The Palace Escape]]).
+**Timeframe (locked — 2026-09-22):** the day or days after the palace escape ([[01-11 The Palace Escape]]).
 
-**Spine:** the journey on foot is the space where Ruth answers the question Constantine asked at the dead-drop in ch. 9 — what was that, who are these people, what is behind all of this? The Shattering history comes from Ruth's perspective, which is personal and devotional rather than academic, and it serves simultaneously as world-history exposition for the reader.
+**Spine:** the journey on foot is the space where Ruth answers the question Constantine asked at the dead-drop in ch. 11 — what was that, who are these people, what is behind all of this? The Shattering history comes from Ruth's perspective, which is personal and devotional rather than academic, and it serves simultaneously as world-history exposition for the reader.
 
 #### Palace feet / shoes (locked — Cycle 25 — 2026-09-23)
 
@@ -28,7 +28,7 @@ Ruth's voice in this account is not a lecture. This is her faith and her vocatio
 
 #### Ruth's own history (locked — 2026-09-27)
 
-*Locked — 2026-09-27.* On the road, **Ruth explains her history** — **her miscarriages, and her husband exposing her only daughter** — **as a way of explaining why she converted to Christianity**. So when she asks [[Rebecca Foster|Rebecca]] about her infertility in ch. 20 ([[Heaven - Notes]]), it is not news to Constantine. *(Sits naturally with § Ruth's account — the Imperial Nursemaids, founded to protect imperial children from exposure.)*
+*Locked — 2026-09-27.* On the road, **Ruth explains her history** — **her miscarriages, and her husband exposing her only daughter** — **as a way of explaining why she converted to Christianity**. So when she asks [[Rebecca Foster|Rebecca]] about her infertility in ch. 22 ([[Heaven - Notes]]), it is not news to Constantine. *(Sits naturally with § Ruth's account — the Imperial Nursemaids, founded to protect imperial children from exposure.)*
 
 #### Handoff
 

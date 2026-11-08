@@ -16,6 +16,6 @@ tags:
   - sailors-of-the-stars/Book/I
 ---
 > [!NOTE] Consolidated — Cycle 24 (2026-09-23)
-> Full blocking for [[Taillights]] / Ruth's pulse / defibrillation is in [[Book I Forest — Sasha - Notes]] (ch. 16). This file is retained as a stable scene-ID pointer only. Outline ch. 17 handoff: Ruth wakes in Heaven; colonists' POV flashback begins — see [[01-20 Heaven]].
+> Full blocking for [[Taillights]] / Ruth's pulse / defibrillation is in [[Book I Forest — Sasha - Notes]] (ch. 16). This file is retained as a stable scene-ID pointer only. Outline ch. 17 handoff: Ruth wakes in Heaven; colonists' POV flashback begins — see [[01-22 Heaven]].
 
 ## Draft

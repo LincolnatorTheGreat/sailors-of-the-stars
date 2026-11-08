@@ -12,14 +12,14 @@ tags:
 
 # Engineering Vehicle Powertrain
 
-Used by [[Sasha Veld]]'s engineering and armoured vehicles (see [[Book I Outline]] ch. 74, where the smith narrates the engine designs).
+Used by [[Sasha Veld]]'s engineering and armoured vehicles (see [[Book I Outline]] ch. 76, where the smith narrates the engine designs).
 
 ## The stationary ancestor and the colonial RDE turbines (locked — 2026-09-26; CO-34)
 
-> [!NOTE] From CO-34 (rev. 39) Part 5.2, in Lincoln's wording; "rev. N" markers are CO-34's own revisions. The new Book I chapter **Turbines** (working title; immediately after ch. 59 Sasha's Fury, before ch. 61 Court — The Pamphlet Reveal; POV the house smith) is **ch. 60** ([[01-60 Turbines]]; renumbering applied 2026-09-26) — see [[Book I Outline#New chapter 60 — Turbines|Book I Outline § Turbines]]. CO-34's "pages to update" line said the design reveal "moves to the new turbine chapter (Part 5.2), once it is placed"; ~~that move~~ — superseded — CO-34 rev. 3: **the vehicle engine designs stay in ch. 74**, and the turbine chapter shows the **stationary ancestor** and the colonial RDE-turbine reveal.
+> [!NOTE] From CO-34 (rev. 39) Part 5.2, in Lincoln's wording; "rev. N" markers are CO-34's own revisions. The new Book I chapter **Turbines** (working title; immediately after ch. 59 Sasha's Fury, before ch. 61 Court — The Pamphlet Reveal; POV the house smith) is **ch. 60** ([[01-62 Turbines]]; renumbering applied 2026-09-26) — see [[Book I Outline#New chapter 60 — Turbines|Book I Outline § Turbines]]. CO-34's "pages to update" line said the design reveal "moves to the new turbine chapter (Part 5.2), once it is placed"; ~~that move~~ — superseded — CO-34 rev. 3: **the vehicle engine designs stay in ch. 74**, and the turbine chapter shows the **stationary ancestor** and the colonial RDE-turbine reveal.
 
 - **One chapter covering three things (CO-34 Part 5.2):** (1) **solar concentrators for pure steam power** driving **Tesla turbines**; (2) the **reveal of the Tesla turbine for vehicle propulsion**, in the **same chapter**; (3) a **large stationary model of the PDE–Tesla turbine** running on **producer gas**, for **real industrial electricity production** to **scale up nitrates** ([[Fertilisers]]).
-- **Why there (locked rev. 13):** the **V-1 pulse detonation engines** Sasha builds in her fury are **what remind her how she could make a compact engine**. The stationary PDE–Tesla plant follows from that idea, and is later **miniaturised for vehicles** (ch. 74 Tooling for the Offensive).
+- **Why there (locked rev. 13):** the **V-1 pulse detonation engines** Sasha builds in her fury are **what remind her how she could make a compact engine**. The stationary PDE–Tesla plant follows from that idea, and is later **miniaturised for vehicles** (ch. 76 Tooling for the Offensive).
 - **Order (locked — 2026-09-26; CO-34 rev. 3): the power plant comes first; vehicles later.** The **stationary PDE power plant** is built **first**. It is **later miniaturised for vehicle use**.
   - *(derived — CO-34)* So [[Engineering Vehicle Powertrain]] and **ch. 74 Tooling for the Offensive** keep the **vehicle** engine designs: the miniaturised version. This chapter shows the stationary ancestor.
   - *(Supersedes the rev. 2 derived note that the vehicle design reveal would move out of ch. 74.)*
@@ -35,7 +35,7 @@ Used by [[Sasha Veld]]'s engineering and armoured vehicles (see [[Book I Outline
   - *(derived — CO-34)* Real precedents:
     - rotating detonation combustors for gas turbines (active research, 2010s–2020s);
     - turbine road vehicles (the Chrysler Turbine Car; 1960s turbine trucks; the M1 Abrams tank's gas turbine).
-  - This answers flag 7 (resolved rev. 4): the chapter **foreshadows** vehicle use through the colonial examples. The locals' own miniaturised vehicle engine comes later (ch. 74 Tooling for the Offensive).
+  - This answers flag 7 (resolved rev. 4): the chapter **foreshadows** vehicle use through the colonial examples. The locals' own miniaturised vehicle engine comes later (ch. 76 Tooling for the Offensive).
 - **Fuel (locked — 2026-09-26; CO-34 rev. 3): water gas.**
 - **Gas plant cycle (locked — 2026-09-26; CO-34 rev. 3).**
   1. A charge of **wood is pyrolysed** in a retort. The **producer gas** made during pyrolysis **heats both retorts** and **raises steam**.
@@ -150,7 +150,7 @@ The engineering and armoured vehicles carry many attachments in the spirit of **
 - **Sasha's special delivery:** **rocket artillery that launches barbed wire**, so a fire mission can remotely reshape the battlefield.
 - **The Crabs (flails)** and **Bobbins** open paths through the deployed wire.
   - *Engineering note (not locked):* historically, flails cut and cleared wire, while Bobbins laid mat roadways. So flails break the wire, and Bobbins lay a crossing over the flattened wire and soft ground.
-- **Placement (locked — 2026-09-16):** part of the siege chapter ([[Book I Outline]] ch. 77), **before the mole**.
+- **Placement (locked — 2026-09-16):** part of the siege chapter ([[Book I Outline]] ch. 79), **before the mole**.
 - **POV (locked — 2026-09-22 Cycle 20):** [[Gnaeus Petronius]] — the already-locked ch. 77 mercenary legionary POV now named ([[Book I Outline]] ch. 77). **Name not spoken in Book I.** Supersedes Appendix A OPEN "Mercenary POV."
 
 Related: [[Sasha Veld]] · [[Book I]] · [[Book I Outline]] · [[Appendix A]]
@@ -169,7 +169,7 @@ Related: [[Sasha Veld]] · [[Book I]] · [[Book I Outline]] · [[Appendix A]]
   - *(derived — CO-30)* It uses this powertrain (PDE → Tesla turbine → AC generator → 3-phase induction motors) with the cables run further back. Precedent: the LeTourneau Overland Train.
 - Wagons carry **lead-acid batteries** for **limited movement when uncoupled**. The tractor recharges them when coupled.
 - The wagon's electrical system powers **ignition coils for arc lighters** and the swivel gun's **electric soldering-iron** touchhole igniter.
-- The specialist engineering vehicles (Crabs, Bobbins, dozers, bridgelayers) keep their own engines ([[Book I Outline]] ch. 74).
+- The specialist engineering vehicles (Crabs, Bobbins, dozers, bridgelayers) keep their own engines ([[Book I Outline]] ch. 76).
 - The **Albatross** loitering bomber's powerplant is the same family: a Tesla turbine driven by PDEs, direct-driving the propeller shaft through one gear reduction ([[Air Arm#2.2 Albatross — loitering bomber (Books III–IV)|Air Arm § 2.2 Albatross]]).
 
 Full lock: [[Land Trains#Land trains and the thunder run (locked — 2026-09-26; CO-30)|Land Trains § Land trains and the thunder run]].

@@ -1,6 +1,6 @@
-### Scene file — [[01-13 Interlude — The Assassin Leader]]
+### Scene file — [[01-15 Interlude — The Assassin Leader]]
 
-> [!NOTE] Scene notes for [[01-13 Interlude — The Assassin Leader]]. Blocking and beats live here; the scene file is the manuscript.
+> [!NOTE] Scene notes for [[01-15 Interlude — The Assassin Leader]]. Blocking and beats live here; the scene file is the manuscript.
 
 ### Scene blocking (2026-09-22 — Cycle 21 densify)
 
@@ -8,13 +8,13 @@
 
 **Setting (locked — 2026-09-22):** on the road, tracking.
 
-**Timeframe (locked — 2026-09-22):** after the palace escape (ch. 9 / [[01-09 The Palace Escape]]), before the forest ambush (ch. 16).
+**Timeframe (locked — 2026-09-22):** after the palace escape (ch. 11 / [[01-11 The Palace Escape]]), before the forest ambush (ch. 18).
 
-**Important:** the caravan report does not appear in this chapter; it belongs in ch. 15 ([[Interlude — The Chess Humiliation - Notes]]). Do not include it here. Word from the spymaster about something odd on the road arrives from that chapter — do not move the caravan report into ch. 13.
+**Important:** the caravan report does not appear in this chapter; it belongs in ch. 17 ([[Interlude — The Chess Humiliation - Notes]]). Do not include it here. Word from the spymaster about something odd on the road arrives from that chapter — do not move the caravan report into ch. 15.
 
 #### Character context for the writer (not to be dramatized directly)
 
-Grizzled, eyepatch, scars radiating from under it — the same man [[Kyouka]] maimed. He was promoted rather than liquidated after that encounter because something in the shared unspoken terror of having faced the same woman made the spymaster ([[Naevius]]) actually listen to him. Neither has told the other what actually happened to them; they have never discussed it. His PTSD trigger — a hand catching a sword — is the direct mechanical cause of the forest ambush failing in ch. 16.
+Grizzled, eyepatch, scars radiating from under it — the same man [[Kyouka]] maimed. He was promoted rather than liquidated after that encounter because something in the shared unspoken terror of having faced the same woman made the spymaster ([[Naevius]]) actually listen to him. Neither has told the other what actually happened to them; they have never discussed it. His PTSD trigger — a hand catching a sword — is the direct mechanical cause of the forest ambush failing in ch. 18.
 
 #### Beats
 

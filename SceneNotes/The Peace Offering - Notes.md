@@ -1,6 +1,6 @@
-### Scene file — [[01-12 The Peace Offering]]
+### Scene file — [[01-14 The Peace Offering]]
 
-> [!NOTE] Scene notes for [[01-12 The Peace Offering]]. Blocking and beats live here; the scene file is the manuscript.
+> [!NOTE] Scene notes for [[01-14 The Peace Offering]]. Blocking and beats live here; the scene file is the manuscript.
 
 ### Scene blocking (2026-09-22 — Cycle 21 densify; formalizes locked 2026-09-16 + new opening beat)
 
@@ -47,9 +47,9 @@ Faustina lost another pregnancy earlier that same week — one more in the alrea
 
 #### Nested — The Performance (flashback interior; locked 2026-09-13; merged from former 01-05)
 
-Inside the reward-night flashback: Felix, under direct threat of death from [[Naevius]], berates his own son as a failure. He knows exactly what Constantine actually is — brilliant, good, of genuinely impeccable moral character — and says the opposite anyway, because refusing means dying and leaving the boy with nothing at all. Afterward the spymaster's cruel congratulations and the courtesan reward follow (beats above). This supplies the cause behind the assassin leader's PTSD trigger at the forest ambush (ch. 16): the reward encounter produced a pregnancy that became a political liability the spymaster tried to eliminate.
+Inside the reward-night flashback: Felix, under direct threat of death from [[Naevius]], berates his own son as a failure. He knows exactly what Constantine actually is — brilliant, good, of genuinely impeccable moral character — and says the opposite anyway, because refusing means dying and leaving the boy with nothing at all. Afterward the spymaster's cruel congratulations and the courtesan reward follow (beats above). This supplies the cause behind the assassin leader's PTSD trigger at the forest ambush (ch. 18): the reward encounter produced a pregnancy that became a political liability the spymaster tried to eliminate.
 
-#### Connection to ch. 16 (forest ambush) — writer note
+#### Connection to ch. 18 (forest ambush) — writer note
 
 The reward-night encounter produced ~~the pregnancy that eventually became Kyouka~~ the pregnancy that became the nameless girl *(corrected — CO-27)*, which became a political liability the spymaster tried to eliminate, which is the direct origin of the assassin leader's PTSD trigger (ordered to dispose of the pregnant courtesan; she caught his blade and tore out his eye).
 

@@ -39,7 +39,7 @@ The spaceplane itself has nuclear-hybrid jet engines: below ~Mach 2.5 the nuclea
 
 ## Avatar look — overcoat and boots; rigging when active (locked — 2026-09-27; Lincoln's ruling)
 
-*Locked — 2026-09-27; Lincoln's ruling.* Reconciles the ch. 17 coat and boots ([[The Ascent — First Orbit - Notes#Brünnhild's avatar|The Ascent — First Orbit - Notes § Brünnhild's avatar]]) with the spacer dress uniform and hull-feature rigging:
+*Locked — 2026-09-27; Lincoln's ruling.* Reconciles the ch. 19 coat and boots ([[The Ascent — First Orbit - Notes#Brünnhild's avatar|The Ascent — First Orbit - Notes § Brünnhild's avatar]]) with the spacer dress uniform and hull-feature rigging:
 - **Most of the time** her avatar is **just in the well-fitted overcoat and boots**.
 - The **spacer dress uniform with spaceplane hull features as rigging** is her look **when she activates the rigging**.
 - She is **like a kanmusu, but the rigging is decorative**.
@@ -68,7 +68,7 @@ Nuclear lightbulb engine, detailed in [[Nuclear Lightbulb Engines]]. Propellant 
 
 ### Air-breathing limit — cruise vs sprint (locked — 2026-09-26)
 
-*Locked — 2026-09-26.* Her **maximum *cruising* speed on atmosphere is Mach 2.5**, but she **can go faster for short periods**. Using external air as **propellant and coolant**, her thrust limit is **thermal, not power**; there is a **safety factor** in it. On ascent she spends that margin to reach **just under Mach 3** before **switching to internal propellant**, and uses the same interval to **precool the turbopumps and prepare the engines for the propellant switch**. First on the page: [[01-17 The Ascent — First Orbit]] ([[The Ascent — First Orbit - Notes]]). Refines, does not replace, "below ~Mach 2.5" in § Overview and [[Colonial Side]].
+*Locked — 2026-09-26.* Her **maximum *cruising* speed on atmosphere is Mach 2.5**, but she **can go faster for short periods**. Using external air as **propellant and coolant**, her thrust limit is **thermal, not power**; there is a **safety factor** in it. On ascent she spends that margin to reach **just under Mach 3** before **switching to internal propellant**, and uses the same interval to **precool the turbopumps and prepare the engines for the propellant switch**. First on the page: [[01-19 The Ascent — First Orbit]] ([[The Ascent — First Orbit - Notes]]). Refines, does not replace, "below ~Mach 2.5" in § Overview and [[Colonial Side]].
 
 ### Water for VTOL, drogue pumping, desalinator (locked — 2026-09-27)
 
@@ -84,11 +84,11 @@ Nuclear lightbulb engine, detailed in [[Nuclear Lightbulb Engines]]. Propellant 
 
 ## Air-dropping Richter (locked — 2026-09-27)
 
-*Locked — 2026-09-27.* After re-entry she can **eject [[Richter]] (with [[Taillights]] inside) in flight**; he **falls freely for a moment before his fans finish deploying**, then flies under his own power. First on the page: [[01-21 Never Flying Again]] — the moment [[Ruth the Maid|Ruth]] decides she is done with flying ([[Never Flying Again - Notes]]).
+*Locked — 2026-09-27.* After re-entry she can **eject [[Richter]] (with [[Taillights]] inside) in flight**; he **falls freely for a moment before his fans finish deploying**, then flies under his own power. First on the page: [[01-23 Never Flying Again]] — the moment [[Ruth the Maid|Ruth]] decides she is done with flying ([[Never Flying Again - Notes]]).
 
 ## The first workshop load (locked — 2026-09-26; CO-33)
 
-- **Everything is loaded onto Brünnhild for the descent** (locked — 2026-09-26; CO-33 rev. 3): the first concentrator [[Sasha Veld]] prepared in orbit for setting up a local workshop at [[Lucius Aurelian]]'s mansion — the **PV panel** ([[Jīnshū]] heat-tolerant polysilicon), the CNC-machined **cooling block**, **hoses**, **basalt-fibre insulation**, the DED-printed **titanium water-heater tank**, and the **SEMTECH membranes** for iron-salt batteries. See [[Orbital Mirrors and Solar Power#Preparation in orbit (locked — 2026-09-26; CO-33 rev. 3)|Orbital Mirrors and Solar Power § Preparation in orbit]]; the workshop goes up in ch. 26 ([[01-26 The Workshop]]).
-- **Delivered separately, later (locked — 2026-09-27):** the load does **not** come down with [[Richter]] on the first descent ([[01-21 Never Flying Again]]). **Brünnhild lands it separately, later, once they have paid maps for rent** ([[01-25 Maps as Rent]]). **[[Lucius Aurelian|Lucius]]'s household gets to see Brünnhild land — to their astonishment and no small amount of terror.** **The landing is in [[01-26 The Workshop]], near the beginning** (locked — 2026-09-27). With the concentrator kit she brings **Sasha's workshop tools**: her favourite hand-tool sets, an FDM 3D printer with reels of filament, a PolyJet printer, a resin UV printer, and a filament extruder for recycled or virgin thermoplastics ([[The Workshop - Notes]]).
+- **Everything is loaded onto Brünnhild for the descent** (locked — 2026-09-26; CO-33 rev. 3): the first concentrator [[Sasha Veld]] prepared in orbit for setting up a local workshop at [[Lucius Aurelian]]'s mansion — the **PV panel** ([[Jīnshū]] heat-tolerant polysilicon), the CNC-machined **cooling block**, **hoses**, **basalt-fibre insulation**, the DED-printed **titanium water-heater tank**, and the **SEMTECH membranes** for iron-salt batteries. See [[Orbital Mirrors and Solar Power#Preparation in orbit (locked — 2026-09-26; CO-33 rev. 3)|Orbital Mirrors and Solar Power § Preparation in orbit]]; the workshop goes up in ch. 28 ([[01-28 The Workshop]]).
+- **Delivered separately, later (locked — 2026-09-27):** the load does **not** come down with [[Richter]] on the first descent ([[01-23 Never Flying Again]]). **Brünnhild lands it separately, later, once they have paid maps for rent** ([[01-27 Maps as Rent]]). **[[Lucius Aurelian|Lucius]]'s household gets to see Brünnhild land — to their astonishment and no small amount of terror.** **The landing is in [[01-28 The Workshop]], near the beginning** (locked — 2026-09-27). With the concentrator kit she brings **Sasha's workshop tools**: her favourite hand-tool sets, an FDM 3D printer with reels of filament, a PolyJet printer, a resin UV printer, and a filament extruder for recycled or virgin thermoplastics ([[The Workshop - Notes]]).
 
 Related: [[Away Team]]

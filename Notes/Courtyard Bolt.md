@@ -9,7 +9,7 @@ tags:
 
 # Courtyard Bolt
 
-Moved to scene → [[01-28 The Courtyard Bolt]]
+Moved to scene → [[01-30 The Courtyard Bolt]]
 
 Kept as a redirect so existing `[[Courtyard Bolt]]` links across the World Bible
 and plot outline still resolve.

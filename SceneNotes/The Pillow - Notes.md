@@ -1,4 +1,4 @@
-> [!NOTE] **Intended scene position (locked — 2026-10-03; CO-49): Prologue, chapter one of two — before [[Breaking Euclid - Notes|Breaking Euclid]] and [[01-01 The Tutor's Proof]]. Existing chapter numbers unchanged.**
+> [!NOTE] **Intended scene position (locked — 2026-10-03; CO-49): Prologue, chapter one of two — before [[Breaking Euclid - Notes|Breaking Euclid]] and [[01-03 The Tutor's Proof]]. Existing chapter numbers unchanged.**
 
 # The Pillow — notes
 
@@ -20,12 +20,12 @@ Working title; Lincoln may retitle.
 - **The cast night** (locked — 2026-09-24; CO-27): at his 11–12 birthday party Lucius demonstrates the lightning bolt, offers to tutor him, and is maneuvered out. That night Constantine figures the spell out and shows Laelius on a wooden target; a nameless adult chaperone separates the boys and reports to the spymaster.
 - **What came after:** [[Naevius]] ejects Laelius from the palace permanently and tells Constantine **his friend hates him now for scaring him**; [[Felix Aurelian|Felix]]'s coerced berating and the magic ban follow, the first and only time his father was ever angry with him ([[Constantine Aurelian#The Performance — lightning berating (locked — 2026-09-16)|§ The Performance]]).
 - **Why geometry:** Platonic magic relies on precise visualization of geometric solids ([[Constantine Aurelian#The block — his father's scream (locked — 2026-09-16)|§ The block]]). His geometry is his magic, and his magic just cost him both.
-- The truth about Laelius comes much later (ch. 32 and 36, [[Laelius Terentius]]); here the boy believes the lie.
+- The truth about Laelius comes much later (ch. 34 and 36, [[Laelius Terentius]]); here the boy believes the lie.
 
 ## Derived (CO-49; for review)
 
 - **The lightbulb is literal geometry.** A woven pattern of straight lines, pressed and stretched over the curve of a pillow, is a picture of geometry on a curved surface, where Euclid's parallels no longer hold. The child's wish and the man's proof are the same image.
-- **Two sides of one night.** [[01-12 The Peace Offering]] is Felix's POV; this prologue is the boy's remembered side of the berating.
+- **Two sides of one night.** [[01-14 The Peace Offering]] is Felix's POV; this prologue is the boy's remembered side of the berating.
 - **The pillow night is the proof's night.** If the frame is the night before The Tutor's Proof, the lightbulb at the end of Prologue I is the proof he is still at the slate with, "up much of the night", the next morning; Breaking Euclid with Ruth would sit between them.
 - **The wish answered by the book.** The prologue ends on "if only I could break Euclid"; the second prologue chapter shows that he did.
 

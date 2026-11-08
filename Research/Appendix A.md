@@ -47,7 +47,7 @@ tags:
 | Dominicus's wife (Restituta's birth mother) | [[Dominicus Aurelian]] · [[Restituta]] — **unnamed** (CO-28). Not [[Caesar Aurelian]]'s wife; not the previous Christian empress |
 | Orithyia's daughter | [[Orithyia]] · fate OPEN |
 | Tamamo's successor daughter (working name "Suzu") | [[Suzu — Tamamo's successor daughter]] — **personal name OPEN; do not invent** |
-| Ch. 25 guard captain (duels Sasha) | [[Book I Outline]] ch. 25 — **unnamed; do not invent** |
+| Ch. 25 guard captain (duels Sasha) | [[Book I Outline]] ch. 27 — **unnamed; do not invent** |
 | First colonial aircraft carrier hull/class | [[Laelius Terentius]] § The carrier — **name OPEN** |
 | Ruth's first husband | [[Ruth the Maid]] |
 | Gunship variants of the Sumpter and Clydesdale (Book IV onward) | [[Air Arm#Part 15 — Cargo aircraft with tail ramps (locked — 2026-09-26; CO-34 rev. 28)\|Air Arm § Part 15]] — **names OPEN; do not invent** (CO-34 flag 32) |
@@ -71,7 +71,7 @@ Namelessness here is intentional (see [[Canon Locks and Open Names]]). Do not in
 | Role | Where the marker lives |
 |---|---|
 | The cast-night chaperone (the nameless adult who witnesses Constantine's night cast for [[Laelius Terentius\|Laelius]], separates the boys, and reports to the spymaster) | [[Constantine Aurelian]] § The lightning cast night (locked — 2026-09-24; CO-27) |
-| The nameless assassin who kills Vigilius entering the assassin order's building (ch. 22) | [[Court — The Leader Liquidated - Notes]] |
+| The nameless assassin who kills Vigilius entering the assassin order's building (ch. 24) | [[Court — The Leader Liquidated - Notes]] |
 
 ## Named later on the page — do not invent now
 

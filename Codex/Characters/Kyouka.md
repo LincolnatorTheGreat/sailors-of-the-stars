@@ -70,7 +70,7 @@ internalMotivation: To be accepted and loved by her mother
 
 ## Book I coda (locked — 2026-09-11)
 
-Moved to scene → [[01-82 Faustina's Mask Off]]
+Moved to scene → [[01-84 Faustina's Mask Off]]
 
 ## What she is
 Tamamo's **first child**, not [[Inari Haruka]]. Campaign child of Tamamo's first love: a noble, loyal [[Tetsuyama]] oni general (clan ancestor of [[Tetsuyama Kurenai]]; personal name **open**). Already married. His only moral weakness was beautiful women. Tamamo did not count that a flaw. His wife did.
@@ -202,7 +202,7 @@ She can be a **mother**. She cannot be the living **father**. One known *carried
 
 ### The reward, the pregnancy, and the assassination attempt
 
-*Locked — 2026-09-13.* She is not chosen for Felix by chance — the [[Naevius]] hands her to him as a reward for coercing him into berating Constantine (see [[01-12 The Peace Offering]], [[Naevius#The reward|Court Spymaster § The reward]]. The resulting pregnancy becomes a target: the spymaster expected her to be on contraceptives like every other courtesan, and his actual motive for the order to "dispose of the pregnant courtesan" (see [[Book I Contact]] § forest ambush) was not political liability but his own established inferiority complex — one more insufferably capable Aurelian bastard was more than he could stand. She survives by tearing the assassin leader's eye out mid-fight and keeping it as a keepsake rather than destroying it — the origin of his already-locked PTSD trigger, and the instrument she later uses against the spymaster himself. See [[Naevius#The office (locked — 2026-09-13)|Court Spymaster § The office]]. She becomes entangled with [[Faustina Aurelian]] later, not from this incident directly but from Felix panic-offering her as a slave after Constantine's escape — see [[01-12 The Peace Offering]]. This is the actual origin of the "occasional lover after her marriage" relationship already locked on Faustina's sheet.
+*Locked — 2026-09-13.* She is not chosen for Felix by chance — the [[Naevius]] hands her to him as a reward for coercing him into berating Constantine (see [[01-14 The Peace Offering]], [[Naevius#The reward|Court Spymaster § The reward]]. The resulting pregnancy becomes a target: the spymaster expected her to be on contraceptives like every other courtesan, and his actual motive for the order to "dispose of the pregnant courtesan" (see [[Book I Contact]] § forest ambush) was not political liability but his own established inferiority complex — one more insufferably capable Aurelian bastard was more than he could stand. She survives by tearing the assassin leader's eye out mid-fight and keeping it as a keepsake rather than destroying it — the origin of his already-locked PTSD trigger, and the instrument she later uses against the spymaster himself. See [[Naevius#The office (locked — 2026-09-13)|Court Spymaster § The office]]. She becomes entangled with [[Faustina Aurelian]] later, not from this incident directly but from Felix panic-offering her as a slave after Constantine's escape — see [[01-14 The Peace Offering]]. This is the actual origin of the "occasional lover after her marriage" relationship already locked on Faustina's sheet.
 
 [[Tullia]] is her favorite succubus (“stallion”). Faustina's mother sits in Tullia's coven.
 

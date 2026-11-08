@@ -1,10 +1,10 @@
-### Scene file — [[01-25 Maps as Rent]]
+### Scene file — [[01-27 Maps as Rent]]
 
-> [!NOTE] Scene notes for [[01-25 Maps as Rent]]. Blocking and beats live here; the scene file is the manuscript. Outline placement: **ch. 25** ([[Book I Outline]]; CO-27 — file number `01-25` now matches the chapter).
+> [!NOTE] Scene notes for [[01-27 Maps as Rent]]. Blocking and beats live here; the scene file is the manuscript. Outline placement: **ch. 27** ([[Book I Outline]]; CO-27 — file number `01-25` now matches the chapter).
 
-### Scene notes — [[01-25 Maps as Rent]] (locked reference)
+### Scene notes — [[01-27 Maps as Rent]] (locked reference)
 
-> [!NOTE] Blocking and beats live here — the scene file is the manuscript. See [[01-25 Maps as Rent]] for the page. See [[Scene Index]] and [[Locked Scene Timeline]] for current timeline placement.
+> [!NOTE] Blocking and beats live here — the scene file is the manuscript. See [[01-27 Maps as Rent]] for the page. See [[Scene Index]] and [[Locked Scene Timeline]] for current timeline placement.
 
 ### Chapter spine
 
@@ -12,7 +12,7 @@
 
 ### Gas forge first-light (locked — Cycle 17 / 2026-09-22)
 
-> [!NOTE] *superseded — CO-33 (2026-09-26):* this beat has **moved in full** to its own chapter, **ch. 26** — [[01-26 The Workshop]] ([[The Workshop - Notes]]). The instruction "do not invent a new chapter number" is superseded by CO-33 Part 4. Ch. 25 keeps maps as rent, the rifle demo, the sword duel and Helen's offer. The struck text below is kept for the record.
+> [!NOTE] *superseded — CO-33 (2026-09-26):* this beat has **moved in full** to its own chapter, **ch. 26** — [[01-28 The Workshop]] ([[The Workshop - Notes]]). The instruction "do not invent a new chapter number" is superseded by CO-33 Part 4. Ch. 25 keeps maps as rent, the rifle demo, the sword duel and Helen's offer. The struck text below is kept for the record.
 
 ~~**Placement:** late in this Season 1 stretch — sanctuary is real and [[Sasha Veld]] has a room. Natural ride-along here; **do not** invent a new chapter number; **do not** leave first-light inside ch. 33.~~
 

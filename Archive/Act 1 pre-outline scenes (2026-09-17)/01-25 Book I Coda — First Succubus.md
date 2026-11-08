@@ -25,7 +25,7 @@ wordcount: 109
 > This is locked canon, not prose. Draft the scene below the rule; keep
 > the locks intact or update the codex entry to match.
 
-Last movement of Book I with [[01-82 Faustina's Mask Off]]. **After** proposal/acceptance, Faustina’s tears exit, and [[01-80 The Crown of Thorns]] (Faustina absent from the execution). Consolidation candidate with 01-22.
+Last movement of Book I with [[01-84 Faustina's Mask Off]]. **After** proposal/acceptance, Faustina’s tears exit, and [[01-82 The Crown of Thorns]] (Faustina absent from the execution). Consolidation candidate with 01-22.
 
 Private chambers. She steps from a shadow in the courtesan dress, pins [[Faustina Aurelian]], is demanded as the beast, reveals the cock. Miscarriage talk. Gekker, hilt, flood. The nameless girl is six and not ripe. Shadow out.
 

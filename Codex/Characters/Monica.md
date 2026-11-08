@@ -20,7 +20,7 @@ tags:
 
 ## Established canon (compiled from existing locks — nothing new)
 
-- **POV of Book I ch. 6** ([[01-06 The Society Meeting]]), the Society meeting with [[Ruth the Maid|Ruth]], before the POV shifts to Ruth for the closing coda (locked — 2026-09-16/17; [[The Society Meeting - Notes]]).
+- **POV of Book I ch. 8** ([[01-08 The Society Meeting]]), the Society meeting with [[Ruth the Maid|Ruth]], before the POV shifts to Ruth for the closing coda (locked — 2026-09-16/17; [[The Society Meeting - Notes]]).
 - **Her office is in the attached palace orphanage** — the order's primary location (locked — 2026-09-17; [[The Imperial Nursemaids]]).
 - She connects the planted book to an earlier report that **the Empress went into the library just before Constantine arrived** after his lesson (locked — 2026-09-16).
 - **Analytic discipline (refined — 2026-09-17):** she treats [[Faustina Aurelian|the Empress]] as the **most likely suspect, not confirmed** — no unsupported assumptions; she prepares **a contingency or three**.
@@ -30,4 +30,4 @@ tags:
 
 ## Related
 
-[[The Imperial Nursemaids]] · [[Ruth the Maid]] · [[01-06 The Society Meeting]] · [[Name Roster]]
+[[The Imperial Nursemaids]] · [[Ruth the Maid]] · [[01-08 The Society Meeting]] · [[Name Roster]]

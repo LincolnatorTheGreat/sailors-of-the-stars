@@ -1,10 +1,10 @@
-### Scene notes — [[01-65 Interlude — Ploughshares]] (locked reference)
+### Scene notes — [[01-67 Interlude — Ploughshares]] (locked reference)
 
-> [!NOTE] Blocking and beats live here — the scene file is the manuscript. See [[01-65 Interlude — Ploughshares]] for the page. See [[Scene Index]] and [[Locked Scene Timeline]] for current timeline placement.
+> [!NOTE] Blocking and beats live here — the scene file is the manuscript. See [[01-67 Interlude — Ploughshares]] for the page. See [[Scene Index]] and [[Locked Scene Timeline]] for current timeline placement.
 
 ### The machines (locked — 2026-09-26; CO-31)
 
-**POV:** the same unnamed local smith — do not invent a name. These machines are the "mechanical farming equipment" in the already-locked ch. 65 beat. Full text, including all engineering detail: [[Book I Industry#Part 5 — Farm machinery, ch. 65 (locked — 2026-09-26; CO-31)|Book I Industry § Part 5 — Farm machinery]].
+**POV:** the same unnamed local smith — do not invent a name. These machines are the "mechanical farming equipment" in the already-locked ch. 67 beat. Full text, including all engineering detail: [[Book I Industry#Part 5 — Farm machinery, ch. 67 (locked — 2026-09-26; CO-31)|Book I Industry § Part 5 — Farm machinery]].
 
 1. **Reaper**, animal-drawn. Lincoln called it the "Carolina reaper"; the historical machine is McCormick's **Virginia Reaper** (1831), and Hussey's reaper was its rival.
    - *(derived — CO-31)* A reciprocating sickle bar with steel knife sections, a reel, and drive from the ground wheel. The knife sections are hardened blanks from the ch. 52 forge line.
