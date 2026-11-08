@@ -23,7 +23,7 @@ secrets: "Does not know Uncle Marcus is her father (and he does not know until t
 startingPoint: "Authentic monster for centuries — gleefully filled the mold; molded in, not a secret good girl. Inverted basilisk: wants you to fail; sculpture betrayal is a known test; open mockery then praise for passing; some pass and she breaks them again; greatest glaring lie — honest truth actively refused."
 expectedChange: "Third pole of the Basilisk-dive: looks back when the love-lie collapses. Square: appreciates artistry while screaming; one last scheme — extract Constantine's world-saving forgiveness, then laugh in his face. When he forgives, sees herself in his eyes; actual repentance (not an act). Holy Light ladder (A9); ash / Apotheosis filming."
 created: 2026-09-12
-modified: 2026-10-05
+modified: 2026-11-07
 tags:
   - sailors-of-the-stars/Book/Endgame
   - sailors-of-the-stars/Canon/Locked
@@ -105,7 +105,7 @@ The one time she comes closest to what she believes is genuine fatherly pride: t
 
 **The book.** A single combined autobiography, published under both their names: *The Grandeur of Villainy*, by II'red'uss and Narcissah. On its cover, ordinary business-biography framing — the two of them, their rise, their success. Inside, laid out as thesis: how they intend to become the model archetype of all future villains, augmented by II'red'uss's argument that grandeur on a truly universal scale is inevitable, by the colonists' own cosmology run in the opposite direction. Deliberately written as a dark mirror of [[The Martyrdom of Man|*The Martyrdom of Man*]], the colonists' own holy book. Nearly anyone who reads and understands it is genuinely shaken.
 
-**Release and mass mailing (locked — 2026-09-24; CO-27):** *[[The Grandeur of Villainy]]* and *[[The Herald of Sacrifice]]* are released **at the end of the business (labor-firm) scheme**. This mirrors wealthy, successful entrepreneurs having biographies written about them, or writing their own autobiographies. The labor firm is the **last pre-bat scheme**, so [[07-09 II'red'uss's Death]] comes after the books. They also **"generously" send copies to random people all over the empire** to "help drive sales from the release." **The [[Cissa]] handover stays OPEN:** the mass mailing makes "sent" plausible, but Lincoln has **not** ruled — do not resolve it.
+**Release and mass mailing (locked — 2026-09-24; CO-27):** *[[The Grandeur of Villainy]]* and *[[The Herald of Sacrifice]]* are released **at the end of the business (labor-firm) scheme**. This mirrors wealthy, successful entrepreneurs having biographies written about them, or writing their own autobiographies. The labor firm is the **last pre-bat scheme**, so [[07-09 II'red'uss's Death]] comes after the books. They also **"generously" send copies to random people all over the empire** to "help drive sales from the release." **The [[Narcissah|Cissa]] handover stays OPEN:** the mass mailing makes "sent" plausible, but Lincoln has **not** ruled — do not resolve it.
 
 ## The worthy rival (locked — 2026-09-13)
 
@@ -129,7 +129,7 @@ She is [[Constantine Aurelian]]'s villainous mirror in the one place it matters 
 
 Her own solo continuation of [[The Grandeur of Villainy]], published as a direct sequel and framed in-world as a proud grandfather's pride: the cosmic horror the first book pronounces is II'red'uss's grandchild, because she is the one who devised the mechanism of its creation. Where the first book is philosophy and pronouncement, this one is the "why you should" and the "how to buy your way out" — the buyout doctrine, the counter-doctrine to colonist Hell-as-deletion, and the documented, ongoing conversion of readers into actual sacrificial cultists. Full detail, including an explicit note on what this vault will not dramatize: [[The Herald of Sacrifice]].
 
-**How Constantine got his copy (LOCKED — CO-26 rev / 2026-09-24):** ~~proxies plant the villains' book in his library~~ *as delivery lock superseded where it lived — CO-26 rev / 2026-09-24.* She sent him the books, or gave them to him personally when she visited as **[[Cissa]]**. **Which one is OPEN.** The personal handover fits the existing Cissa court visit in the labor-firm scheme ([[05-04 Pre-bat — Narcissah]]); do not lock it without Lincoln. See [[Endgame Locks#Watchers table scene (LOCKED — CO-26 / 2026-09-24; rev 2026-09-24)|Endgame Locks § How the Herald reached him]].
+**How Constantine got his copy (LOCKED — CO-26 rev / 2026-09-24):** ~~proxies plant the villains' book in his library~~ *as delivery lock superseded where it lived — CO-26 rev / 2026-09-24.* She sent him the books, or gave them to him personally when she visited as **[[Narcissah|Cissa]]**. **Which one is OPEN.** The personal handover fits the existing Cissa court visit in the labor-firm scheme ([[05-04 Pre-bat — Narcissah]]); do not lock it without Lincoln. See [[Endgame Locks#Watchers table scene (LOCKED — CO-26 / 2026-09-24; rev 2026-09-24)|Endgame Locks § How the Herald reached him]].
 
 ## Signature art (locked — 2026-09-10; willing-blood final phase locked — 2026-09-16; known-betrayal test locked — 2026-09-16)
 

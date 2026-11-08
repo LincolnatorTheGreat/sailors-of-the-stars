@@ -2,7 +2,7 @@
 type: note
 title: Endgame Locks
 created: 2026-09-12
-modified: 2026-10-05
+modified: 2026-11-07
 tags:
   - sailors-of-the-stars/Arc/Salting_Clock
   - sailors-of-the-stars/Book/Endgame
@@ -39,7 +39,7 @@ Escalation, in this order, because local governance is implemented before public
 1. **Election.** Isolated freed-beastmen town. No one hurt directly. Political disruption. Court audience. Impromptu beheading. Skull rule learned here.
 2. **School.** Children unharmed. Teachers and administrators are sculptures. Parents keep children home.
 3. **Labor firm.** Doorstopper contracts that are valid under the law as written. Living-pose jobs and executed-option stone sculptures. Founders invited to court. Daisy catch. Tuxedo lecture. Financial crisis and stock-market crash. Contract unwind takes a long time.
-   - **Final act — the book release and mass mailing (locked — 2026-09-24; CO-27):** *[[The Grandeur of Villainy]]* and *[[The Herald of Sacrifice]]* are released **at the end of the business (labor-firm) scheme**. This mirrors wealthy, successful entrepreneurs having biographies written about them, or writing their own autobiographies. The labor firm is the **last pre-bat scheme**, so [[07-09 II'red'uss's Death]] comes after the books. They also **"generously" send copies to random people all over the empire** to "help drive sales from the release." **The [[Cissa]] handover stays OPEN:** the mass mailing makes "sent" plausible, but Lincoln has **not** ruled — do not resolve it.
+   - **Final act — the book release and mass mailing (locked — 2026-09-24; CO-27):** *[[The Grandeur of Villainy]]* and *[[The Herald of Sacrifice]]* are released **at the end of the business (labor-firm) scheme**. This mirrors wealthy, successful entrepreneurs having biographies written about them, or writing their own autobiographies. The labor firm is the **last pre-bat scheme**, so [[07-09 II'red'uss's Death]] comes after the books. They also **"generously" send copies to random people all over the empire** to "help drive sales from the release." **The [[Narcissah|Cissa]] handover stays OPEN:** the mass mailing makes "sent" plausible, but Lincoln has **not** ruled — do not resolve it.
 
 **Between the three, and after storytime:** they outsource a further undermining that does not need their artistry to the **other lich-generals**. Those generals run industrial sabotage and a constant terrorist campaign. [[IIreduss|II'red'uss]] points that campaign at the enshrined right to bear arms: repeated mass-casualty shootings with legally obtained firearms. Do not write purchase, planning, or method. The page is aftermath, the political argument, and the intended erosion of trust in the right itself.
 
@@ -58,7 +58,7 @@ Phylactery / skull: [[Magic Systems]] §5.
 **Declaration placement (locked — 2026-09-24; CO-28):** **"Book V, final third — after the book release that closes the labour-firm scheme, after the Watchers table and the vow; long before the bats (Book VI finale)."** Mirrors [[Constantine Aurelian]] § The inversion and [[The Herald of Sacrifice]]. This is consistent with §5.7 timing (after [[The Grandeur of Villainy]] / [[The Herald of Sacrifice]]).
 
 **How the Herald reached him** (LOCKED — CO-26 rev / 2026-09-24 — **supersedes** the lock that [[Narcissah]]'s proxies plant the villains' book in his library, in [[Constantine Aurelian#Direct mirror of the Tutor's Proof (locked — 2026-09-16; full lead-up rhyme locked — 2026-09-16)|Constantine § Direct mirror]] and the Tutor's Proof endgame-mirror notes):
-- [[Narcissah]] sent him the books, or gave them to him personally when she visited as **[[Cissa]]**. **Which one is OPEN.** The personal handover fits the existing Cissa court visit in the labor-firm scheme; do not lock it without Lincoln.
+- [[Narcissah]] sent him the books, or gave them to him personally when she visited as **[[Narcissah|Cissa]]**. **Which one is OPEN.** The personal handover fits the existing Cissa court visit in the labor-firm scheme; do not lock it without Lincoln.
 - As with Scripture in Book I, he kept *[[The Herald of Sacrifice]]* hidden, terrified of it once he realized what it was.
 
 **Sequence:**

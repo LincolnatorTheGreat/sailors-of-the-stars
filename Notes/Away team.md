@@ -1,8 +1,11 @@
 ---
 type: note
 title: Away team
+aliases:
+  - Away Team
+  - Away team
 created: 2026-09-12
-modified: 2026-09-12
+modified: 2026-11-07
 tags:
   - sailors-of-the-stars/Flow/Index
 ---

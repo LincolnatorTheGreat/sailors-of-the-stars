@@ -22,7 +22,7 @@ accomplishments: Co-author of The Grandeur of Villainy; first herald to succeed 
 secrets: Knows about the resistance caves under his estate and lets them grow. Wrote Marcus's tracking enchantment into the book as a calculated human-shield bet.
 startingPoint: Jumped down the Basilisk's throat whole and never looked back — fully cognizant, unrepentant.
 created: 2026-09-12
-modified: 2026-10-05
+modified: 2026-11-07
 tags:
   - sailors-of-the-stars/Book/Endgame
   - sailors-of-the-stars/Canon/Locked
@@ -91,7 +91,7 @@ He is not capable of love, and nothing here changes that. What happens the day [
 
 **The book.** *The Grandeur of Villainy*, credited to both of them. He supplies the argument that universal-scale grandeur is inevitable by the colonists' own cosmological logic, run in the opposite direction. When Narcissah brings him the term "paperclip maximizer" for what her thesis is actually describing, he is delighted by the concept the way he is delighted by any genuinely novel piece of craft. See [[Narcissah#The Grandeur of Villainy — the book, and her father's pride (locked — 2026-09-13)|Narcissah § The Grandeur of Villainy]], [[Techno-Puritanism]] § Inoculation reading.
 
-**Release and mass mailing (locked — 2026-09-24; CO-27):** *[[The Grandeur of Villainy]]* and *[[The Herald of Sacrifice]]* are released **at the end of the business (labor-firm) scheme**. This mirrors wealthy, successful entrepreneurs having biographies written about them, or writing their own autobiographies. The labor firm is the **last pre-bat scheme**, so [[07-09 II'red'uss's Death]] comes after the books. They also **"generously" send copies to random people all over the empire** to "help drive sales from the release." **The [[Cissa]] handover stays OPEN:** the mass mailing makes "sent" plausible, but Lincoln has **not** ruled — do not resolve it.
+**Release and mass mailing (locked — 2026-09-24; CO-27):** *[[The Grandeur of Villainy]]* and *[[The Herald of Sacrifice]]* are released **at the end of the business (labor-firm) scheme**. This mirrors wealthy, successful entrepreneurs having biographies written about them, or writing their own autobiographies. The labor firm is the **last pre-bat scheme**, so [[07-09 II'red'uss's Death]] comes after the books. They also **"generously" send copies to random people all over the empire** to "help drive sales from the release." **The [[Narcissah|Cissa]] handover stays OPEN:** the mass mailing makes "sent" plausible, but Lincoln has **not** ruled — do not resolve it.
 
 ### How he learns, and why it isn't enough
 

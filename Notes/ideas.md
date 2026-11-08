@@ -1,8 +1,11 @@
 ---
 type: note
 title: ideas
+aliases:
+  - Ideas
+  - ideas
 created: 2026-09-12
-modified: 2026-09-27
+modified: 2026-11-07
 tags:
   - sailors-of-the-stars/Flow/Fleeting
 ---
