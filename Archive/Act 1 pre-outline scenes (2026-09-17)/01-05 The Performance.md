@@ -13,7 +13,7 @@ characters:
   - "[[Naevius]]"
   - "[[Kyouka]]"
 location: ""
-notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Performance - Notes.md
+notesFile: StoryLine/sailors-of-the-stars/SceneNotes/The Performance - Notes.md
 created: 2026-09-13
 modified: 2026-09-17
 sourceNote: "[[Felix Aurelian]]"

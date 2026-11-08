@@ -9,7 +9,7 @@ pov: "[[Lucius Aurelian]]"
 synopsis: "Satan line, self-correction, basic Basilisk, spaceship-maintenance, empirical alibi kicked out. Body: Courtyard Bolt."
 characters:
 location: ""
-notesFile: StoryLine/Sailors of the Stars/SceneNotes/Same Night — the Satan Line - Notes.md
+notesFile: StoryLine/sailors-of-the-stars/SceneNotes/Same Night — the Satan Line - Notes.md
 created: 2026-09-12
 modified: 2026-09-16
 sourceNote: "[[Sanctuary Theology]]"

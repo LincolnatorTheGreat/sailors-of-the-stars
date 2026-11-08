@@ -39,10 +39,10 @@ tags:
   - sailors-of-the-stars/Theme/Succession
   - sailors-of-the-stars/Theme/Worth
 gallery:
-  - path: StoryLine/Sailors of the Stars/Images/Constantine Aurelian.jpg
+  - path: StoryLine/sailors-of-the-stars/Images/Constantine Aurelian.jpg
     caption: ""
 caseSensitive: false
-image: StoryLine/Sailors of the Stars/Images/Constantine Aurelian.jpg
+image: StoryLine/sailors-of-the-stars/Images/Constantine Aurelian.jpg
 ---
 
 # Constantine Aurelian

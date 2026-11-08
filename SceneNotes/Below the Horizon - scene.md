@@ -8,7 +8,7 @@ characters:
   - "[[Publius Gloriosus Pulcher]]"
 location: ""
 tags: []
-notesFile: StoryLine/Sailors of the Stars/SceneNotes/Below the Horizon - Notes.md
+notesFile: StoryLine/sailors-of-the-stars/SceneNotes/Below the Horizon - Notes.md
 created: 2026-10-02
 modified: 2026-10-02
 sourceNote: "[[Publius Gloriosus Pulcher]]"

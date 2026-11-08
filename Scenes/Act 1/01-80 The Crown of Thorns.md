@@ -15,7 +15,7 @@ location: "[[The Imperial Capital]]"
 tags:
   - sailors-of-the-stars/Plot/Naevius_Downfall
   - sailors-of-the-stars/Plot/Kyoukas_Secret
-notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Crown of Thorns - Notes.md
+notesFile: StoryLine/sailors-of-the-stars/SceneNotes/The Crown of Thorns - Notes.md
 created: 2026-09-13
 modified: 2026-09-30
 sourceNote: "[[Naevius]]"

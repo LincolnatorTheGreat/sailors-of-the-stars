@@ -13,7 +13,7 @@ characters:
   - "[[IIreduss]]"
   - "[[Sasha Veld]]"
 location: ""
-notesFile: StoryLine/Sailors of the Stars/SceneNotes/Pre-bat — Constantine - Notes.md
+notesFile: StoryLine/sailors-of-the-stars/SceneNotes/Pre-bat — Constantine - Notes.md
 created: 2026-09-12
 modified: 2026-09-30
 sourceNote: "[[Constantine Aurelian]]"

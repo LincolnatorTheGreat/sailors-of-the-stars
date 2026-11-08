@@ -12,7 +12,7 @@ characters:
 location: "[[The Imperial Capital]]"
 tags:
   - sailors-of-the-stars/Plot/Constantine_Conversion
-notesFile: StoryLine/Sailors of the Stars/SceneNotes/Funded Debates - Notes.md
+notesFile: StoryLine/sailors-of-the-stars/SceneNotes/Funded Debates - Notes.md
 created: 2026-09-17
 modified: 2026-09-30
 sourceNote: "[[Book I Outline]]"

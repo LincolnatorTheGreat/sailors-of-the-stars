@@ -18,7 +18,7 @@ tags:
   - sailors-of-the-stars/Plot/The_Drive_Mystery
   - sailors-of-the-stars/Plot/Lucius_Realization
   - sailors-of-the-stars/Plot/Constantine_Learns_Science
-notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Terror Ladder - Notes.md
+notesFile: StoryLine/sailors-of-the-stars/SceneNotes/The Terror Ladder - Notes.md
 created: 2026-09-12
 modified: 2026-10-05
 sourceNote: "[[Lucius Aurelian]]"

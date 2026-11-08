@@ -10,7 +10,7 @@ synopsis: After the bat ritual, II'red'uss slings the head under himself with ro
 characters:
   - "[[Richter]]"
 location: ""
-notesFile: StoryLine/Sailors of the Stars/SceneNotes/Bat Crossing - Notes.md
+notesFile: StoryLine/sailors-of-the-stars/SceneNotes/Bat Crossing - Notes.md
 created: 2026-09-12
 modified: 2026-09-30
 sourceNote: "[[Richter]]"

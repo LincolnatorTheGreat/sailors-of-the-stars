@@ -14,7 +14,7 @@ characters:
 location: ""
 tags:
   - sailors-of-the-stars/Plot/Stopping_Lanius
-notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Road Ambush - Notes.md
+notesFile: StoryLine/sailors-of-the-stars/SceneNotes/The Road Ambush - Notes.md
 created: 2026-09-26
 modified: 2026-09-30
 sourceNote: "[[Book I Outline]]"

@@ -14,7 +14,7 @@ location: "[[Coastal Regions]]"
 tags:
   - sailors-of-the-stars/Plot/Faustina_Scheme
   - sailors-of-the-stars/Plot/Winning_the_Houses
-notesFile: StoryLine/Sailors of the Stars/SceneNotes/Faustina and the Coastal Houses - Notes.md
+notesFile: StoryLine/sailors-of-the-stars/SceneNotes/Faustina and the Coastal Houses - Notes.md
 created: 2026-09-26
 modified: 2026-09-30
 sourceNote: "[[Book I Outline]]"

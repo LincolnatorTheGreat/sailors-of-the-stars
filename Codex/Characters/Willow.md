@@ -6,7 +6,7 @@ aliases:
   - Willow
   - the nameless elf
   - Blush
-image: StoryLine/Sailors of the Stars/Images/willow.jpg
+image: StoryLine/sailors-of-the-stars/Images/willow.jpg
 created: 2026-09-12
 modified: 2026-09-12
 tags:

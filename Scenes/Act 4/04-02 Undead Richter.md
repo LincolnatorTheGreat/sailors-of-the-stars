@@ -11,7 +11,7 @@ characters:
   - "[[Richter]]"
   - "[[Narcissah]]"
 location: ""
-notesFile: StoryLine/Sailors of the Stars/SceneNotes/Undead Richter - Notes.md
+notesFile: StoryLine/sailors-of-the-stars/SceneNotes/Undead Richter - Notes.md
 created: 2026-09-12
 modified: 2026-10-05
 sourceNote: "[[Richter]]"

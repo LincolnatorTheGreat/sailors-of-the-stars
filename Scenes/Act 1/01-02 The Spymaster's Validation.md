@@ -13,7 +13,7 @@ location: "[[The Imperial Capital]]"
 tags:
   - sailors-of-the-stars/Plot/Naevius_Downfall
   - sailors-of-the-stars/Plot/Hunting_Constantine
-notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Spymaster's Validation - Notes.md
+notesFile: StoryLine/sailors-of-the-stars/SceneNotes/The Spymaster's Validation - Notes.md
 created: 2026-09-12
 modified: 2026-09-30
 sourceNote: "[[Naevius]]"

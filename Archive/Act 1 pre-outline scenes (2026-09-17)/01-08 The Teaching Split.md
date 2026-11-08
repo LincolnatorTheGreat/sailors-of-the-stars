@@ -12,7 +12,7 @@ characters:
   - "[[Marcus Hale]]"
   - "[[Gregorius]]"
 location: ""
-notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Teaching Split - Notes.md
+notesFile: StoryLine/sailors-of-the-stars/SceneNotes/The Teaching Split - Notes.md
 created: 2026-09-12
 modified: 2026-09-16
 sourceNote: "[[Lucius Aurelian]]"

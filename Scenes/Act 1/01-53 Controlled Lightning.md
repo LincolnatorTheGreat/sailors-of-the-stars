@@ -14,7 +14,7 @@ location: "[[Lucius' Country Seat]]"
 tags:
   - sailors-of-the-stars/Plot/House_Smith_Craft
   - sailors-of-the-stars/Plot/Learning_Magic
-notesFile: StoryLine/Sailors of the Stars/SceneNotes/Controlled Lightning - Notes.md
+notesFile: StoryLine/sailors-of-the-stars/SceneNotes/Controlled Lightning - Notes.md
 created: 2026-09-26
 modified: 2026-09-30
 sourceNote: "[[Book I Outline]]"

@@ -11,9 +11,9 @@ nickname: Tetsuyama Kurenai, The Oni Guard, Princess's Sword, The Straight Man
 tagline: occupation
 occupation: Personal guard, sworn sword, closest servant and friend to Inari Haruka
 role: Oni samurai guard; emotional anchor and straight man to the princess; eventual romantic interest of Jack Harlan
-image: StoryLine/Sailors of the Stars/Images/Tetsuyama Kurenai.jpg
+image: StoryLine/sailors-of-the-stars/Images/Tetsuyama Kurenai.jpg
 gallery:
-  - path: StoryLine/Sailors of the Stars/Images/Tetsuyama Kurenai.jpg
+  - path: StoryLine/sailors-of-the-stars/Images/Tetsuyama Kurenai.jpg
     caption: ""
 appearance: Female oni; 6'3"; tall muscular amazon build; dark red skin. Long dark hair usually in a practical warrior's knot (or loose off-duty). Sharp bright eyes — intense, observant. Practical armor or sturdy combat clothing; twin swords (katana and wakizashi). Expression usually neutral or mildly annoyed; genuine warmth for the princess or, later, Jack.
 distinguishingFeatures: One small sharp horn protruding from forehead — mark of high-status oni warriors; pointed oni horns visible, unhidden (pride and status); twin swords designed for tight quarters; Australium kanabo (gift from Saxton).

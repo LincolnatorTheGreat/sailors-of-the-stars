@@ -15,7 +15,7 @@ location: ""
 tags:
   - sailors-of-the-stars/Plot/Pursuing_Cloudrunner
   - sailors-of-the-stars/Plot/Stopping_Lanius
-notesFile: StoryLine/Sailors of the Stars/SceneNotes/Saxton's Trap - Notes.md
+notesFile: StoryLine/sailors-of-the-stars/SceneNotes/Saxton's Trap - Notes.md
 created: 2026-09-17
 modified: 2026-09-30
 sourceNote: "[[Book I Outline]]"

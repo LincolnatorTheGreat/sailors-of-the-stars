@@ -16,7 +16,7 @@ location: "[[Lucius' Country Seat]]"
 tags:
   - sailors-of-the-stars/Plot/House_Smith_Craft
   - sailors-of-the-stars/Plot/The_Drive_Mystery
-notesFile: StoryLine/Sailors of the Stars/SceneNotes/Turbines - Notes.md
+notesFile: StoryLine/sailors-of-the-stars/SceneNotes/Turbines - Notes.md
 created: 2026-09-26
 modified: 2026-09-30
 sourceNote: "[[Book I Outline]]"

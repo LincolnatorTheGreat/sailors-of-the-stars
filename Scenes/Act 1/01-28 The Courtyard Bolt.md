@@ -17,7 +17,7 @@ characters:
 location: "[[The Training Courtyard]]"
 tags:
   - sailors-of-the-stars/Plot/Learning_Magic
-notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Courtyard Bolt - Notes.md
+notesFile: StoryLine/sailors-of-the-stars/SceneNotes/The Courtyard Bolt - Notes.md
 created: 2026-09-12
 modified: 2026-09-30
 sourceNote: "[[Courtyard Bolt]]"

@@ -1,8 +1,8 @@
 ---
 name: Vestia
-image: StoryLine/Sailors of the Stars/Images/Vestia.jpg
+image: StoryLine/sailors-of-the-stars/Images/Vestia.jpg
 gallery:
-  - path: StoryLine/Sailors of the Stars/Images/Vestia.jpg
+  - path: StoryLine/sailors-of-the-stars/Images/Vestia.jpg
     caption: ""
 type: character
 title: Vestia

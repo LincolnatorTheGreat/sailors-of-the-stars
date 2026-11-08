@@ -18,7 +18,7 @@ tags:
   - sailors-of-the-stars/Plot/Hunting_Constantine
   - sailors-of-the-stars/Plot/Ruth_Rescue
   - sailors-of-the-stars/Plot/The_Nursemaids_Network
-notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Palace Escape - Notes.md
+notesFile: StoryLine/sailors-of-the-stars/SceneNotes/The Palace Escape - Notes.md
 created: 2026-09-12
 modified: 2026-09-30
 sourceNote: "[[Ruth the Maid]]"

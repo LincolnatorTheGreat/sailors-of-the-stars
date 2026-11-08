@@ -1,9 +1,9 @@
 ---
 type: character
 name: Gregorius
-image: StoryLine/Sailors of the Stars/Images/Gregorius.jpg
+image: StoryLine/sailors-of-the-stars/Images/Gregorius.jpg
 gallery:
-  - path: StoryLine/Sailors of the Stars/Images/Gregorius.jpg
+  - path: StoryLine/sailors-of-the-stars/Images/Gregorius.jpg
     caption: ""
 group: Ship & Base AI
 aliases:

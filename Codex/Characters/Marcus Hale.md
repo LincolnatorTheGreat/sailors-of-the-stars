@@ -9,9 +9,9 @@ nickname: Marcus, Hale
 tagline: occupation
 occupation: Expedition Historian / Classicist / Theoretical Physicist / Official Chronicler
 role: Away Team chronicler; mentor and father-figure to Constantine
-image: StoryLine/Sailors of the Stars/Images/marcus_hale.jpg
+image: StoryLine/sailors-of-the-stars/Images/marcus_hale.jpg
 gallery:
-  - path: StoryLine/Sailors of the Stars/Images/marcus_hale.jpg
+  - path: StoryLine/sailors-of-the-stars/Images/marcus_hale.jpg
     caption: ""
 appearance: "Pale blonde hair; very well-groomed handlebar mustache; round-lens half-rimmed glasses with thin wire frames; lean but competent scholar-athlete build; mid-to-late 30s / early 40s. Typical clothing: button-up long-sleeve collared shirts, no tie, top buttons undone."
 distinguishingFeatures: Handlebar mustache; thin wire half-rimmed glasses; intelligent, slightly sharp face that tends to look serious even when amused.

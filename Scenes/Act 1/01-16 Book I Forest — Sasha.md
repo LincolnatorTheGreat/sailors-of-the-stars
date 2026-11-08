@@ -23,7 +23,7 @@ tags:
   - sailors-of-the-stars/Plot/Hunting_Constantine
   - sailors-of-the-stars/Plot/Meeting_the_Sky_People
   - sailors-of-the-stars/Plot/Ruth_Rescue
-notesFile: StoryLine/Sailors of the Stars/SceneNotes/Book I Forest — Sasha - Notes.md
+notesFile: StoryLine/sailors-of-the-stars/SceneNotes/Book I Forest — Sasha - Notes.md
 created: 2026-09-12
 modified: 2026-09-30
 sourceNote: "[[Sasha Veld]]"

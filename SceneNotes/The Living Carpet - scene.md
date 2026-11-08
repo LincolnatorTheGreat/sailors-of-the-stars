@@ -9,7 +9,7 @@ characters:
   - "[[Narcissah]]"
 location: ""
 tags: []
-notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Living Carpet - Notes.md
+notesFile: StoryLine/sailors-of-the-stars/SceneNotes/The Living Carpet - Notes.md
 created: 2026-10-01
 modified: 2026-10-01
 sourceNote: "[[Restituta]]"

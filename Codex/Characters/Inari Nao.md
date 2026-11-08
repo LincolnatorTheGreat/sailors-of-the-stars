@@ -6,7 +6,7 @@ aliases:
   - Inari Nao
   - Nao
   - Ao
-image: StoryLine/Sailors of the Stars/Images/Inari Nao.jpg
+image: StoryLine/sailors-of-the-stars/Images/Inari Nao.jpg
 created: 2026-09-12
 modified: 2026-09-12
 tags:

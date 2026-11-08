@@ -13,7 +13,7 @@ characters:
 location: "[[Lucius' Country Seat]]"
 tags:
   - sailors-of-the-stars/Plot/House_Smith_Craft
-notesFile: StoryLine/Sailors of the Stars/SceneNotes/Furnaces - Notes.md
+notesFile: StoryLine/sailors-of-the-stars/SceneNotes/Furnaces - Notes.md
 created: 2026-09-17
 modified: 2026-09-30
 sourceNote: "[[Book I Outline]]"

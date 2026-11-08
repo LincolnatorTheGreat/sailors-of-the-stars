@@ -13,7 +13,7 @@ characters:
 location: ""
 tags:
   - sailors-of-the-stars/Plot/Pursuing_Cloudrunner
-notesFile: StoryLine/Sailors of the Stars/SceneNotes/Interlude — Cloudrunner's Second Capture - Notes.md
+notesFile: StoryLine/sailors-of-the-stars/SceneNotes/Interlude — Cloudrunner's Second Capture - Notes.md
 created: 2026-09-17
 modified: 2026-09-30
 sourceNote: "[[Book I Outline]]"

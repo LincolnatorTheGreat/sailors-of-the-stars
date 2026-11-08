@@ -16,7 +16,7 @@ tags:
   - sailors-of-the-stars/Plot/House_Smith_Craft
   - sailors-of-the-stars/Plot/Constantine_Learns_Science
   - sailors-of-the-stars/Plot/Lucius_Realization
-notesFile: StoryLine/Sailors of the Stars/SceneNotes/Metrology Before Machines - Notes.md
+notesFile: StoryLine/sailors-of-the-stars/SceneNotes/Metrology Before Machines - Notes.md
 created: 2026-09-12
 modified: 2026-09-30
 sourceNote: "[[Sasha Veld]]"

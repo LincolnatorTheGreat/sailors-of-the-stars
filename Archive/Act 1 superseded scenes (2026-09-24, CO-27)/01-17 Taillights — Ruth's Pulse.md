@@ -8,7 +8,7 @@ status: idea
 pov: "[[Constantine Aurelian]]"
 synopsis: "CONSOLIDATED Cycle 24 — Taillights extraction, Ruth's pulse, and defibrillation live in ch.16 notes ([[Book I Forest — Sasha - Notes]]). Outline ch.17 is now Heaven wake / colonists' POV flashback start. Do not draft a second pulse chapter here."
 location: ""
-notesFile: StoryLine/Sailors of the Stars/SceneNotes/Book I Forest — Sasha - Notes.md
+notesFile: StoryLine/sailors-of-the-stars/SceneNotes/Book I Forest — Sasha - Notes.md
 created: 2026-09-17
 modified: 2026-09-23
 sourceNote: "[[Book I Outline]]"

@@ -16,7 +16,7 @@ tags:
   - sailors-of-the-stars/Plot/Meeting_the_Sky_People
   - sailors-of-the-stars/Plot/Lucius_Realization
   - sailors-of-the-stars/Plot/The_Drive_Mystery
-notesFile: StoryLine/Sailors of the Stars/SceneNotes/Maps as Rent - Notes.md
+notesFile: StoryLine/sailors-of-the-stars/SceneNotes/Maps as Rent - Notes.md
 created: 2026-09-17
 modified: 2026-09-30
 sourceNote: "[[Book I Outline]]"

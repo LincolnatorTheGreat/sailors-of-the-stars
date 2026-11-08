@@ -34,7 +34,7 @@ The scene page-to-be, with **every custom field filled**:
 | `characters` | List of wikilinks to **every character on the page**. Create missing sheets as above. |
 | `location` | Wikilink to a `Codex/Locations/` page. **If none fits, create a location stub** (`type: location`, `name`). |
 | `synopsis` | One line. |
-| `notesFile` | `StoryLine/Sailors of the Stars/SceneNotes/<Title> - Notes.md` |
+| `notesFile` | `StoryLine/sailors-of-the-stars/SceneNotes/<Title> - Notes.md` |
 | `sourceNote` | The page the beats came from (usually `"[[Book I Outline]]"` or the CO's canon page). |
 | `created` / `modified` | Today. |
 | `tags` | **Plot threads only**: `sailors-of-the-stars/Plot/<Thread>` for every thread in [[Plot Threads]] the scene moves. No facet tags on scenes ([[Tag Scheme]]). |

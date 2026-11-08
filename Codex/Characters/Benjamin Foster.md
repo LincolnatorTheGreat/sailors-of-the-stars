@@ -6,7 +6,7 @@ aliases:
   - Security Operator Husband
   - bunny's husband
   - the security husband
-image: StoryLine/Sailors of the Stars/Images/security_operator_husband.jpg
+image: StoryLine/sailors-of-the-stars/Images/security_operator_husband.jpg
 created: 2026-09-12
 modified: 2026-09-12
 tags:

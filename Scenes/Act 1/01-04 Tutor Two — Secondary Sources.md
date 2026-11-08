@@ -14,7 +14,7 @@ location: "[[The Imperial Capital]]"
 tags:
   - sailors-of-the-stars/Plot/Constantine_Conversion
   - sailors-of-the-stars/Plot/Constantine_Worthiness
-notesFile: StoryLine/Sailors of the Stars/SceneNotes/Tutor Two — Secondary Sources - Notes.md
+notesFile: StoryLine/sailors-of-the-stars/SceneNotes/Tutor Two — Secondary Sources - Notes.md
 created: 2026-09-17
 modified: 2026-09-30
 sourceNote: "[[Book I Outline]]"

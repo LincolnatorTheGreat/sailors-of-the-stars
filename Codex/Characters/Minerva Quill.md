@@ -4,7 +4,7 @@ name: Minerva Quill
 group: Ship & Base AI
 aliases:
   - Minerva
-image: StoryLine/Sailors of the Stars/Images/minerva_quill.jpg
+image: StoryLine/sailors-of-the-stars/Images/minerva_quill.jpg
 created: 2026-09-12
 modified: 2026-09-12
 tags:

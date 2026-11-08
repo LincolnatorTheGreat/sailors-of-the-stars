@@ -12,7 +12,7 @@ characters:
 location: "[[Lucius' Country Seat]]"
 tags:
   - sailors-of-the-stars/Plot/The_Nursemaids_Network
-notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Ladies' Intelligence - Notes.md
+notesFile: StoryLine/sailors-of-the-stars/SceneNotes/The Ladies' Intelligence - Notes.md
 created: 2026-09-26
 modified: 2026-09-30
 sourceNote: "[[Book I Outline]]"

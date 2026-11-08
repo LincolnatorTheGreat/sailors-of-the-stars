@@ -1,9 +1,9 @@
 ---
 type: character
 name: Brünnhild
-image: StoryLine/Sailors of the Stars/Images/Brunnhild.jpg
+image: StoryLine/sailors-of-the-stars/Images/Brunnhild.jpg
 gallery:
-  - path: StoryLine/Sailors of the Stars/Images/Brunnhild.jpg
+  - path: StoryLine/sailors-of-the-stars/Images/Brunnhild.jpg
     caption: ""
 group: Ship & Base AI
 aliases:

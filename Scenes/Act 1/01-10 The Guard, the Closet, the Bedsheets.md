@@ -13,7 +13,7 @@ characters:
 location: "[[The Imperial Capital]]"
 tags:
   - sailors-of-the-stars/Plot/Hunting_Constantine
-notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Guard, the Closet, the Bedsheets - Notes.md
+notesFile: StoryLine/sailors-of-the-stars/SceneNotes/The Guard, the Closet, the Bedsheets - Notes.md
 created: 2026-09-17
 modified: 2026-09-30
 sourceNote: "[[Book I Outline]]"

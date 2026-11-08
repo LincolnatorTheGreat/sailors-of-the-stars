@@ -9,7 +9,7 @@ characters:
   - "[[Laelius Terentius]]"
 location: "[[The Imperial Capital]]"
 tags: []
-notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Pillow - Notes.md
+notesFile: StoryLine/sailors-of-the-stars/SceneNotes/The Pillow - Notes.md
 created: 2026-10-03
 modified: 2026-10-03
 sourceNote: "[[Constantine Aurelian]]"

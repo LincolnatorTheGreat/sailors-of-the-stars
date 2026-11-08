@@ -11,7 +11,7 @@ characters:
   - "[[Isolde]]"
   - "[[Kyouka]]"
 location: ""
-notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Snow-Elf Princess — Origin - Notes.md
+notesFile: StoryLine/sailors-of-the-stars/SceneNotes/The Snow-Elf Princess — Origin - Notes.md
 created: 2026-09-24
 modified: 2026-09-30
 sourceNote: "[[Snow Elves]]"

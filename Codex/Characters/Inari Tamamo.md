@@ -6,7 +6,7 @@ aliases:
   - Empress Tamamo
   - Inari Tamamo
   - The Empress of Foxes
-image: StoryLine/Sailors of the Stars/Images/Inari Tamamo.jpg
+image: StoryLine/sailors-of-the-stars/Images/Inari Tamamo.jpg
 created: 2026-09-12
 modified: 2026-09-24
 tags:

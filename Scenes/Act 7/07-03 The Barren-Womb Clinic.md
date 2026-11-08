@@ -10,7 +10,7 @@ synopsis: Rebecca Foster takes the wrecked womb as a personal challenge. She doe
 characters:
   - "[[Rebecca Foster]]"
 location: ""
-notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Barren-Womb Clinic - Notes.md
+notesFile: StoryLine/sailors-of-the-stars/SceneNotes/The Barren-Womb Clinic - Notes.md
 created: 2026-09-12
 modified: 2026-09-30
 sourceNote: "[[Snow Elves]]"

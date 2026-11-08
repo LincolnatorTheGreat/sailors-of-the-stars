@@ -9,9 +9,9 @@ nickname: Jack, Harlan
 tagline: occupation
 occupation: Security Veteran / Field Medic (trauma-focused)
 role: Primary security officer and field trauma medic for the Away Team
-image: StoryLine/Sailors of the Stars/Images/jack_harlan.jpg
+image: StoryLine/sailors-of-the-stars/Images/jack_harlan.jpg
 gallery:
-  - path: StoryLine/Sailors of the Stars/Images/jack_harlan.jpg
+  - path: StoryLine/sailors-of-the-stars/Images/jack_harlan.jpg
     caption: ""
 appearance: "Close-cropped silver military haircut; well-muscled and broad-shouldered; clean-shaven; weathered stern face in a perpetual frown. Typical field clothing: camo cargo pants, tank top, dog tags."
 distinguishingFeatures: Cybernetic arm (lost the original in the line of duty; prosthetic moves naturally as flesh); Jerusalem cross tattoo on the organic forearm.

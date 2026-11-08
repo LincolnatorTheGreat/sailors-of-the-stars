@@ -14,7 +14,7 @@ characters:
   - "[[Aelindoriel]]"
   - "[[Willow]]"
 location: ""
-notesFile: StoryLine/Sailors of the Stars/SceneNotes/First Astrassil - Notes.md
+notesFile: StoryLine/sailors-of-the-stars/SceneNotes/First Astrassil - Notes.md
 created: 2026-09-12
 modified: 2026-09-16
 sourceNote: "[[Lucius Aurelian]]"

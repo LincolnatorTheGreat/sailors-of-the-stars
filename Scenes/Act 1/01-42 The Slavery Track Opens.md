@@ -15,7 +15,7 @@ location: "[[Lucius' Country Seat]]"
 tags:
   - sailors-of-the-stars/Plot/Freeing_the_Slaves
   - sailors-of-the-stars/Plot/The_Spy_Who_Turned
-notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Slavery Track Opens - Notes.md
+notesFile: StoryLine/sailors-of-the-stars/SceneNotes/The Slavery Track Opens - Notes.md
 created: 2026-09-17
 modified: 2026-09-30
 sourceNote: "[[Book I Outline]]"

@@ -12,7 +12,7 @@ characters:
   - "[[Narcissah]]"
   - "[[Constantine Aurelian]]"
 location: ""
-notesFile: StoryLine/Sailors of the Stars/SceneNotes/Square Fuel - Notes.md
+notesFile: StoryLine/sailors-of-the-stars/SceneNotes/Square Fuel - Notes.md
 created: 2026-09-12
 modified: 2026-09-30
 sourceNote: "[[Faustina Aurelian]]"

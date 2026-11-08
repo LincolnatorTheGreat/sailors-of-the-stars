@@ -15,7 +15,7 @@ location: "[[Lucius' Country Seat]]"
 tags:
   - sailors-of-the-stars/Plot/House_Smith_Craft
   - sailors-of-the-stars/Plot/Lucius_Realization
-notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Mail Machine - Notes.md
+notesFile: StoryLine/sailors-of-the-stars/SceneNotes/The Mail Machine - Notes.md
 created: 2026-09-17
 modified: 2026-09-30
 sourceNote: "[[Book I Outline]]"

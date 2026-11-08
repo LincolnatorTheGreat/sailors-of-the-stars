@@ -16,7 +16,7 @@ The Storyline plugin takes no folder settings. In `main.js` it computes every
 path from the project file's own location:
 
 ```
-baseFolder       = StoryLine/Sailors of the Stars
+baseFolder       = StoryLine/sailors-of-the-stars
 sceneFolder      = <base>/Scenes
 characterFolder  = <base>/Codex/Characters
 locationFolder   = <base>/Codex/Locations

@@ -22,7 +22,7 @@ location: ""
 tags:
   - sailors-of-the-stars/Plot/Meeting_the_Sky_People
   - sailors-of-the-stars/Plot/Ruth_Rescue
-notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Ascent — First Orbit - Notes.md
+notesFile: StoryLine/sailors-of-the-stars/SceneNotes/The Ascent — First Orbit - Notes.md
 created: 2026-09-17
 modified: 2026-09-30
 sourceNote: "[[Book I Outline]]"

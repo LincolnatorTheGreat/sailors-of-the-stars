@@ -19,7 +19,7 @@ tags:
   - sailors-of-the-stars/Plot/Constantine_and_Sasha
   - sailors-of-the-stars/Plot/Freeing_the_Slaves
   - sailors-of-the-stars/Plot/Faustina_Scheme
-notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Gates Open - Notes.md
+notesFile: StoryLine/sailors-of-the-stars/SceneNotes/The Gates Open - Notes.md
 created: 2026-09-17
 modified: 2026-09-30
 sourceNote: "[[Book I Outline]]"

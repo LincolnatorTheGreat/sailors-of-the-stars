@@ -4,7 +4,7 @@ name: Daisy
 group: Ship & Base AI
 aliases:
   - Daisy
-image: StoryLine/Sailors of the Stars/Images/daisy_mischievous.jpg
+image: StoryLine/sailors-of-the-stars/Images/daisy_mischievous.jpg
 created: 2026-09-12
 modified: 2026-09-27
 tags:

@@ -14,7 +14,7 @@ tags:
   - sailors-of-the-stars/Plot/The_Drive_Mystery
   - sailors-of-the-stars/Plot/Lucius_Realization
   - sailors-of-the-stars/Plot/Retaking_the_Capital
-notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Ram's Horn Prototype - Notes.md
+notesFile: StoryLine/sailors-of-the-stars/SceneNotes/The Ram's Horn Prototype - Notes.md
 created: 2026-09-17
 modified: 2026-09-30
 sourceNote: "[[Book I Outline]]"

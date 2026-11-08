@@ -1,8 +1,8 @@
 ---
 name: Glyke
-image: StoryLine/Sailors of the Stars/Images/Glyke.jpg
+image: StoryLine/sailors-of-the-stars/Images/Glyke.jpg
 gallery:
-  - path: StoryLine/Sailors of the Stars/Images/Glyke.jpg
+  - path: StoryLine/sailors-of-the-stars/Images/Glyke.jpg
     caption: ""
 type: character
 title: Glyke

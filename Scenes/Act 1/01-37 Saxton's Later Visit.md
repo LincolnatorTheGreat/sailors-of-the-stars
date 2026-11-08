@@ -13,7 +13,7 @@ characters:
   - "[[Sasha Veld]]"
   - "[[Bucephalus]]"
 location: "[[Lucius' Country Seat]]"
-notesFile: StoryLine/Sailors of the Stars/SceneNotes/Saxton's Later Visit - Notes.md
+notesFile: StoryLine/sailors-of-the-stars/SceneNotes/Saxton's Later Visit - Notes.md
 created: 2026-09-17
 modified: 2026-09-30
 sourceNote: "[[Book I Outline]]"

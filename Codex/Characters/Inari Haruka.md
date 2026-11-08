@@ -5,7 +5,7 @@ group: Local
 aliases:
   - Kitsune Princess
   - The Blonde Nine-Tail
-image: StoryLine/Sailors of the Stars/Images/Inari Haruka.jpg
+image: StoryLine/sailors-of-the-stars/Images/Inari Haruka.jpg
 created: 2026-09-12
 modified: 2026-09-30
 tags:

@@ -18,12 +18,12 @@ tags:
   - sailors-of-the-stars/Location/Astrassil
   - sailors-of-the-stars/Theme/Worth
 gallery:
-  - path: StoryLine/Sailors of the Stars/Images/Mother Edith.jpg
+  - path: StoryLine/sailors-of-the-stars/Images/Mother Edith.jpg
     caption: ""
-  - path: StoryLine/Sailors of the Stars/Images/Mother Edith Glare.jpg
+  - path: StoryLine/sailors-of-the-stars/Images/Mother Edith Glare.jpg
     caption: ""
 caseSensitive: false
-image: StoryLine/Sailors of the Stars/Images/Mother Edith.jpg
+image: StoryLine/sailors-of-the-stars/Images/Mother Edith.jpg
 ---
 
 # Mother Edith

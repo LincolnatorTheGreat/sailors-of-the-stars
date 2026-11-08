@@ -22,9 +22,9 @@ tags:
   - sailors-of-the-stars/Race/Human
 caseSensitive: false
 gallery:
-  - path: StoryLine/Sailors of the Stars/Images/Saxton Hale.jpg
+  - path: StoryLine/sailors-of-the-stars/Images/Saxton Hale.jpg
     caption: ""
-image: StoryLine/Sailors of the Stars/Images/Saxton Hale.jpg
+image: StoryLine/sailors-of-the-stars/Images/Saxton Hale.jpg
 ---
 
 # Saxton Hale

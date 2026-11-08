@@ -12,7 +12,7 @@ characters:
   - "[[Inari Tamamo]]"
   - "[[Mother Edith]]"
 location: ""
-notesFile: StoryLine/Sailors of the Stars/SceneNotes/Kyouka — Wandering, Surrender, Seppuku - Notes.md
+notesFile: StoryLine/sailors-of-the-stars/SceneNotes/Kyouka — Wandering, Surrender, Seppuku - Notes.md
 created: 2026-09-24
 modified: 2026-09-30
 sourceNote: "[[Kyouka]]"

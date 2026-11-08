@@ -14,7 +14,7 @@ location: "[[The Imperial Capital]]"
 tags:
   - sailors-of-the-stars/Plot/The_Nursemaids_Network
   - sailors-of-the-stars/Plot/Faustina_Scheme
-notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Society Meeting - Notes.md
+notesFile: StoryLine/sailors-of-the-stars/SceneNotes/The Society Meeting - Notes.md
 created: 2026-09-17
 modified: 2026-09-30
 sourceNote: "[[Book I Outline]]"

@@ -11,7 +11,7 @@ characters:
   - "[[Kyouka]]"
   - "[[Willow]]"
 location: ""
-notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Glacier Knight - Notes.md
+notesFile: StoryLine/sailors-of-the-stars/SceneNotes/The Glacier Knight - Notes.md
 created: 2026-09-12
 modified: 2026-09-30
 sourceNote: "[[Snow Elves]]"

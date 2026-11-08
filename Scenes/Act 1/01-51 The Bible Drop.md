@@ -14,7 +14,7 @@ location: "[[The Imperial Capital]]"
 tags:
   - sailors-of-the-stars/Plot/Faustina_Scheme
   - sailors-of-the-stars/Plot/The_Nursemaids_Network
-notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Bible Drop - Notes.md
+notesFile: StoryLine/sailors-of-the-stars/SceneNotes/The Bible Drop - Notes.md
 created: 2026-09-17
 modified: 2026-09-30
 sourceNote: "[[Book I Outline]]"

@@ -1,8 +1,8 @@
 ---
 name: Hilaria
-image: StoryLine/Sailors of the Stars/Images/Hilaria.jpg
+image: StoryLine/sailors-of-the-stars/Images/Hilaria.jpg
 gallery:
-  - path: StoryLine/Sailors of the Stars/Images/Hilaria.jpg
+  - path: StoryLine/sailors-of-the-stars/Images/Hilaria.jpg
     caption: ""
 type: character
 title: Hilaria

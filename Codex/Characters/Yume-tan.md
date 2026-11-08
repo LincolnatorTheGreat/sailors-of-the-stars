@@ -7,7 +7,7 @@ aliases:
   - Magical Girl Yume-tan
   - Yumebari
   - Second Ship AI
-image: StoryLine/Sailors of the Stars/Images/yume-tan.jpg
+image: StoryLine/sailors-of-the-stars/Images/yume-tan.jpg
 created: 2026-09-12
 modified: 2026-09-29
 tags:

@@ -16,7 +16,7 @@ tags:
   - sailors-of-the-stars/Plot/Stopping_Lanius
   - sailors-of-the-stars/Plot/Constantine_Worthiness
   - sailors-of-the-stars/Plot/Constantine_and_Sasha
-notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Street Attack - Notes.md
+notesFile: StoryLine/sailors-of-the-stars/SceneNotes/The Street Attack - Notes.md
 created: 2026-09-26
 modified: 2026-09-30
 sourceNote: "[[Book I Outline]]"

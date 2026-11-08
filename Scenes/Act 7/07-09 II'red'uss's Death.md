@@ -14,7 +14,7 @@ characters:
   - "[[Richter]]"
   - "[[Narcissah]]"
 location: ""
-notesFile: StoryLine/Sailors of the Stars/SceneNotes/II'red'uss's Death - Notes.md
+notesFile: StoryLine/sailors-of-the-stars/SceneNotes/II'red'uss's Death - Notes.md
 created: 2026-09-12
 modified: 2026-09-30
 sourceNote: "[[IIreduss]]"

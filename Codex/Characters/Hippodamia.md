@@ -1,8 +1,8 @@
 ---
 name: Hippodamia
-image: StoryLine/Sailors of the Stars/Images/Hippodamia.jpg
+image: StoryLine/sailors-of-the-stars/Images/Hippodamia.jpg
 gallery:
-  - path: StoryLine/Sailors of the Stars/Images/Hippodamia.jpg
+  - path: StoryLine/sailors-of-the-stars/Images/Hippodamia.jpg
     caption: ""
 type: character
 title: Hippodamia

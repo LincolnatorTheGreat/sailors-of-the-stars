@@ -10,7 +10,7 @@ synopsis: "Last conceit: a neck that can nod, on a bat-sized rocking chair. II'r
 characters:
   - "[[Richter]]"
 location: ""
-notesFile: StoryLine/Sailors of the Stars/SceneNotes/Dead-Man's Doves - Notes.md
+notesFile: StoryLine/sailors-of-the-stars/SceneNotes/Dead-Man's Doves - Notes.md
 created: 2026-09-12
 modified: 2026-09-30
 sourceNote: "[[Richter]]"

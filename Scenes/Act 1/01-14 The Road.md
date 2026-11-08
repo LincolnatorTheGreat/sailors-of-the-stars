@@ -14,7 +14,7 @@ location: "[[The Forest Road]]"
 tags:
   - sailors-of-the-stars/Plot/The_Nursemaids_Network
   - sailors-of-the-stars/Plot/Constantine_Conversion
-notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Road - Notes.md
+notesFile: StoryLine/sailors-of-the-stars/SceneNotes/The Road - Notes.md
 created: 2026-09-17
 modified: 2026-09-30
 sourceNote: "[[Book I Outline]]"

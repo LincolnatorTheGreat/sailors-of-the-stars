@@ -23,7 +23,7 @@ location: "[[Astrassil]]"
 tags:
   - sailors-of-the-stars/Plot/Ruth_Rescue
   - sailors-of-the-stars/Plot/Meeting_the_Sky_People
-notesFile: StoryLine/Sailors of the Stars/SceneNotes/Never Flying Again - Notes.md
+notesFile: StoryLine/sailors-of-the-stars/SceneNotes/Never Flying Again - Notes.md
 created: 2026-09-13
 modified: 2026-09-30
 sourceNote: "[[Ruth the Maid]]"

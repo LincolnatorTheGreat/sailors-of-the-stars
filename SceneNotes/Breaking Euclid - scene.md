@@ -9,7 +9,7 @@ characters:
   - "[[Ruth the Maid]]"
 location: "[[The Imperial Capital]]"
 tags: []
-notesFile: StoryLine/Sailors of the Stars/SceneNotes/Breaking Euclid - Notes.md
+notesFile: StoryLine/sailors-of-the-stars/SceneNotes/Breaking Euclid - Notes.md
 created: 2026-10-03
 modified: 2026-10-03
 sourceNote: "[[Constantine Aurelian]]"

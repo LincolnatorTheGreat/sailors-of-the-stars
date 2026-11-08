@@ -1,8 +1,8 @@
 ---
 name: Tsubaki
-image: StoryLine/Sailors of the Stars/Images/Tsubaki_catgirl_pirate_ninja.jpg
+image: StoryLine/sailors-of-the-stars/Images/Tsubaki_catgirl_pirate_ninja.jpg
 gallery:
-  - path: StoryLine/Sailors of the Stars/Images/Tsubaki_catgirl_pirate_ninja.jpg
+  - path: StoryLine/sailors-of-the-stars/Images/Tsubaki_catgirl_pirate_ninja.jpg
     caption: ""
 type: character
 title: Tsubaki

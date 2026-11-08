@@ -17,7 +17,7 @@ location: "[[The Imperial Capital]]"
 tags:
   - sailors-of-the-stars/Plot/Constantine_Conversion
   - sailors-of-the-stars/Plot/Faustina_Scheme
-notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Planted Book - Notes.md
+notesFile: StoryLine/sailors-of-the-stars/SceneNotes/The Planted Book - Notes.md
 created: 2026-09-12
 modified: 2026-09-30
 sourceNote: "[[Faustina Aurelian]]"

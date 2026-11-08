@@ -18,7 +18,7 @@ tags:
   - sailors-of-the-stars/Plot/Retaking_the_Capital
   - sailors-of-the-stars/Plot/Winning_the_Houses
   - sailors-of-the-stars/Plot/Lucius_Realization
-notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Jericho Demonstration - Notes.md
+notesFile: StoryLine/sailors-of-the-stars/SceneNotes/The Jericho Demonstration - Notes.md
 created: 2026-09-12
 modified: 2026-09-30
 sourceNote: "[[Sasha Veld]]"

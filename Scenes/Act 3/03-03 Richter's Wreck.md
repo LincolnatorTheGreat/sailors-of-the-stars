@@ -14,7 +14,7 @@ characters:
   - "[[Inari Haruka]]"
   - "[[Tetsuyama Kurenai]]"
 location: ""
-notesFile: StoryLine/Sailors of the Stars/SceneNotes/Richter's Wreck - Notes.md
+notesFile: StoryLine/sailors-of-the-stars/SceneNotes/Richter's Wreck - Notes.md
 created: 2026-09-12
 modified: 2026-09-30
 sourceNote: "[[Richter]]"

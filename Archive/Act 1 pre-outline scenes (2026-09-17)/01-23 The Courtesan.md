@@ -10,7 +10,7 @@ synopsis: He knows, and idly suspects, that the courtesan he had such an incredi
 characters:
   - "[[Felix Aurelian]]"
 location: ""
-notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Courtesan - Notes.md
+notesFile: StoryLine/sailors-of-the-stars/SceneNotes/The Courtesan - Notes.md
 created: 2026-09-12
 modified: 2026-09-15
 sourceNote: "[[Felix Aurelian]]"

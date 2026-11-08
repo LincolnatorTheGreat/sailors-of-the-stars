@@ -4,7 +4,7 @@ name: Vito_Costa
 group: Ship & Base AI
 aliases:
   - Vito
-image: StoryLine/Sailors of the Stars/Images/vito_costa.jpg
+image: StoryLine/sailors-of-the-stars/Images/vito_costa.jpg
 created: 2026-09-12
 modified: 2026-09-12
 tags:

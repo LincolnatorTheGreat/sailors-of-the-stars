@@ -2,7 +2,7 @@
 """scenetool — reorder, insert and renumber StoryLine scenes, and rewrite every
 wikilink to the renamed files, in one step.
 
-Lives at  StoryLine/Sailors of the Stars/Tools/scenetool.py
+Lives at  StoryLine/sailors-of-the-stars/Tools/scenetool.py
 Docs:     [[Working With AI Assistants#Reordering and inserting scenes — scenetool]]
 
 Numbering model (locked — 2026-09-29, Lincoln):

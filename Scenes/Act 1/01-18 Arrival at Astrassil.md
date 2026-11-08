@@ -22,7 +22,7 @@ tags:
   - sailors-of-the-stars/Plot/Ruth_Rescue
   - sailors-of-the-stars/Plot/The_Drive_Mystery
   - sailors-of-the-stars/Plot/Learning_Magic
-notesFile: StoryLine/Sailors of the Stars/SceneNotes/Arrival at Astrassil - Notes.md
+notesFile: StoryLine/sailors-of-the-stars/SceneNotes/Arrival at Astrassil - Notes.md
 created: 2026-09-17
 modified: 2026-09-30
 sourceNote: "[[Book I Outline]]"

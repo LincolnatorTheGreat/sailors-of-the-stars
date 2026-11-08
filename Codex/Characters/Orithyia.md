@@ -1,9 +1,9 @@
 ---
 type: character
 name: Orithyia
-image: StoryLine/Sailors of the Stars/Images/Orithyia.jpg
+image: StoryLine/sailors-of-the-stars/Images/Orithyia.jpg
 gallery:
-  - path: StoryLine/Sailors of the Stars/Images/Orithyia.jpg
+  - path: StoryLine/sailors-of-the-stars/Images/Orithyia.jpg
     caption: ""
 group: Local
 aliases:

@@ -14,7 +14,7 @@ location: "[[Lucius' Country Seat]]"
 tags:
   - sailors-of-the-stars/Plot/Constantine_Conversion
   - sailors-of-the-stars/Plot/Constantine_and_Sasha
-notesFile: StoryLine/Sailors of the Stars/SceneNotes/Constantine's Conversion - Notes.md
+notesFile: StoryLine/sailors-of-the-stars/SceneNotes/Constantine's Conversion - Notes.md
 created: 2026-09-17
 modified: 2026-09-30
 sourceNote: "[[Book I Outline]]"

@@ -17,7 +17,7 @@ tags:
   - sailors-of-the-stars/Plot/Constantine_Learns_Science
   - sailors-of-the-stars/Plot/Constantine_Conversion
   - sailors-of-the-stars/Plot/The_Nursemaids_Network
-notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Press and the Tables - Notes.md
+notesFile: StoryLine/sailors-of-the-stars/SceneNotes/The Press and the Tables - Notes.md
 created: 2026-09-17
 modified: 2026-09-30
 sourceNote: "[[Book I Outline]]"

@@ -13,7 +13,7 @@ location: "[[The Imperial Capital]]"
 tags:
   - sailors-of-the-stars/Plot/Hunting_Constantine
   - sailors-of-the-stars/Plot/The_Spy_Who_Turned
-notesFile: StoryLine/Sailors of the Stars/SceneNotes/Court — The Spy's Report - Notes.md
+notesFile: StoryLine/sailors-of-the-stars/SceneNotes/Court — The Spy's Report - Notes.md
 created: 2026-09-17
 modified: 2026-09-30
 sourceNote: "[[Book I Outline]]"

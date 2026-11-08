@@ -13,7 +13,7 @@ characters:
 location: "[[Lucius' Country Seat]]"
 tags:
   - sailors-of-the-stars/Plot/Stopping_Lanius
-notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Killer Unleashed - Notes.md
+notesFile: StoryLine/sailors-of-the-stars/SceneNotes/The Killer Unleashed - Notes.md
 created: 2026-09-26
 modified: 2026-09-30
 sourceNote: "[[Book I Outline]]"

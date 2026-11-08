@@ -12,7 +12,7 @@ tags:
 
 # Aphrodite
 
-A Venus-analog world in the same system as [[Terra]] (the colonists' name, Latin for Earth, for the inhabited world of [[Sailors of the Stars]]). Named for the goddess Venus corresponds to in Greek myth — deliberately not "Venus," to avoid confusion with Sol's own planet. Second economic pillar of the colonial supply chain, alongside [[Jīnshū]]'s lunar/asteroid industry.
+A Venus-analog world in the same system as [[Terra]] (the colonists' name, Latin for Earth, for the inhabited world of [[sailors-of-the-stars|Sailors of the Stars]]). Named for the goddess Venus corresponds to in Greek myth — deliberately not "Venus," to avoid confusion with Sol's own planet. Second economic pillar of the colonial supply chain, alongside [[Jīnshū]]'s lunar/asteroid industry.
 
 ## Physical basics (locked — 2026-09-17)
 
@@ -71,7 +71,7 @@ Collectors draw from the cloud deck the way a solar-powered air-liquefaction pla
 
 ## Naming (locked — 2026-09-17)
 
-- **Terra** — the colonists' name (Latin for Earth) for the inhabited world where [[Sailors of the Stars]] takes place.
+- **Terra** — the colonists' name (Latin for Earth) for the inhabited world where [[sailors-of-the-stars|Sailors of the Stars]] takes place.
 - **Aphrodite** — this page's planet.
 - **[[Selene]]** — [[Terra]]'s moon (NEW NAME, locked — 2026-09-25; CO-29). [[Jīnshū]]'s base and vacuum fabs are on Selene; the [[Mimir]]'s pet name for Jīnshū, *Chang'e*, stays as the pet name.
 - Add both to `Research/Name Roster.md`.

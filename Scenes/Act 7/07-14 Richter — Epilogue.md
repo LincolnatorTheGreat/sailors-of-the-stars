@@ -10,7 +10,7 @@ synopsis: End of the last book. Someone walks into the cave. He is still on the 
 characters:
   - "[[Richter]]"
 location: ""
-notesFile: StoryLine/Sailors of the Stars/SceneNotes/Richter — Epilogue - Notes.md
+notesFile: StoryLine/sailors-of-the-stars/SceneNotes/Richter — Epilogue - Notes.md
 created: 2026-09-12
 modified: 2026-09-30
 sourceNote: "[[Richter]]"

@@ -10,13 +10,13 @@ tagline: occupation
 occupation: Doctor / Botanist
 role: Away Team physician and botanist
 family: Happily married to Sam Reed (shy software engineer / machinist; off-page presence via gifts and letters).
-image: StoryLine/Sailors of the Stars/Images/helen_reed.jpg
+image: StoryLine/sailors-of-the-stars/Images/helen_reed.jpg
 gallery:
-  - path: StoryLine/Sailors of the Stars/Images/helen_reed.jpg
+  - path: StoryLine/sailors-of-the-stars/Images/helen_reed.jpg
     caption: Without glasses
-  - path: StoryLine/Sailors of the Stars/Images/helen_reed_glasses.jpg
+  - path: StoryLine/sailors-of-the-stars/Images/helen_reed_glasses.jpg
     caption: Field glasses (thin wire rims)
-  - path: StoryLine/Sailors of the Stars/Images/helen palace gala.jpg
+  - path: StoryLine/sailors-of-the-stars/Images/helen palace gala.jpg
     caption: ""
 appearance: Extremely physically attractive — full, very well-endowed and perfectly proportioned figure (genetic enhancement + natural lottery) and a gorgeous face that does not require makeup. Summer field clothing often daisy dukes and tight bikini tops (work clothes plus craftsman's pride). Wide-brim field hat; hiking boots and slouch socks. Peak-human health and fitness.
 distinguishingFeatures: AR glasses with thin gold/wire rims (field kit, not always on); passively, unconsciously sensual posture from childhood beauty optimization — not intent.

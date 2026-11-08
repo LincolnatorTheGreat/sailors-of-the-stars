@@ -37,16 +37,16 @@ tags:
   - sailors-of-the-stars/Theme/Worth
   - sailors-of-the-stars/Tradition/Necromancers
 gallery:
-  - path: StoryLine/Sailors of the Stars/Images/Narcissah.jpg
+  - path: StoryLine/sailors-of-the-stars/Images/Narcissah.jpg
     caption: court lady
-  - path: StoryLine/Sailors of the Stars/Images/Narcissah_priestess.jpg
+  - path: StoryLine/sailors-of-the-stars/Images/Narcissah_priestess.jpg
     caption: priestess
-  - path: StoryLine/Sailors of the Stars/Images/Narcissah_sculptures.jpg
+  - path: StoryLine/sailors-of-the-stars/Images/Narcissah_sculptures.jpg
     caption: sculptures
-  - path: StoryLine/Sailors of the Stars/Images/Narcissah_casual_home.jpg
+  - path: StoryLine/sailors-of-the-stars/Images/Narcissah_casual_home.jpg
     caption: home casual
 caseSensitive: false
-image: StoryLine/Sailors of the Stars/Images/Narcissah_sculptures.jpg
+image: StoryLine/sailors-of-the-stars/Images/Narcissah_sculptures.jpg
 ---
 
 # Nar'ciss'ah

@@ -4,7 +4,7 @@ name: Vespera
 group: Ship & Base AI
 aliases:
   - Vespera
-image: StoryLine/Sailors of the Stars/Images/vespera.jpg
+image: StoryLine/sailors-of-the-stars/Images/vespera.jpg
 created: 2026-09-12
 modified: 2026-09-26
 tags:

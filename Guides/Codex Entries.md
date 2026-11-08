@@ -20,7 +20,7 @@ looks one level into the character folder for its codex list.
 
 Required: `type`, `name`. Useful: `group`, `aliases`, `image`, `gallery`.
 `image:` takes a **vault-relative path**, not a wikilink:
-`StoryLine/Sailors of the Stars/Images/willow.jpg`.
+`StoryLine/sailors-of-the-stars/Images/willow.jpg`.
 
 A character page holds standing truth: what they are, want, wound, appearance,
 relationships, and locked backstory. It holds **pointers** to their scenes, not

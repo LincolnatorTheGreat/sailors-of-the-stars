@@ -16,7 +16,7 @@ tags:
   - sailors-of-the-stars/Plot/Stopping_Lanius
   - sailors-of-the-stars/Plot/Helen_Optimism
   - sailors-of-the-stars/Plot/Galla_and_Restituta
-notesFile: StoryLine/Sailors of the Stars/SceneNotes/Helen's Optimism Cracks - Notes.md
+notesFile: StoryLine/sailors-of-the-stars/SceneNotes/Helen's Optimism Cracks - Notes.md
 created: 2026-09-17
 modified: 2026-09-30
 sourceNote: "[[Book I Outline]]"

@@ -13,7 +13,7 @@ characters:
 location: "[[Lucius' Country Seat]]"
 tags:
   - sailors-of-the-stars/Plot/Constantine_Learns_Science
-notesFile: StoryLine/Sailors of the Stars/SceneNotes/Electrochemistry - Notes.md
+notesFile: StoryLine/sailors-of-the-stars/SceneNotes/Electrochemistry - Notes.md
 created: 2026-09-26
 modified: 2026-09-30
 sourceNote: "[[Orbital Mirrors and Solar Power]]"

@@ -20,7 +20,7 @@ tags:
 
 **Read this before editing anything. This page is binding on me and on any AI
 assistant working in the vault.** Human landing page: [[Welcome]]. Reading order:
-[[Scene Index]]. Story index: [[Sailors of the Stars]].
+[[Scene Index]]. Story index: [[sailors-of-the-stars|Sailors of the Stars]].
 
 Restructured 2026-09-12 onto the No Boilerplate *Writers* vault layout and the
 folder contract the **Storyline** plugin requires.
@@ -33,8 +33,8 @@ Storyline does not read folder names from settings. It derives every path from
 where the project file sits:
 
 ```
-StoryLine/Sailors of the Stars/
-├── Sailors of the Stars.md   ← project file; everything below is derived from it
+StoryLine/sailors-of-the-stars/
+├── sailors-of-the-stars.md   ← project file; everything below is derived from it
 ├── Scenes/Act N/             ← scene pages, "AA-SS Title.md"
 ├── SceneNotes/               ← one notes file per scene
 ├── Codex/Characters/         ← character sheets

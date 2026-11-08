@@ -12,21 +12,21 @@ tagline: role
 occupation: First succubus; courtesan and glamoured-druid cover identities on the human continent
 role: Personal antagonist; inverted daughter of Inari Tamamo; Book II on-page threat
 family: "Tamamo's first child (not Haruka). Campaign child of Tamamo's first love: a noble loyal Tetsuyama oni general (personal name open). Clan ancestor of Tetsuyama Kurenai."
-image: StoryLine/Sailors of the Stars/Images/Kyouka.jpg
+image: StoryLine/sailors-of-the-stars/Images/Kyouka.jpg
 gallery:
-  - path: StoryLine/Sailors of the Stars/Images/Kyouka.jpg
+  - path: StoryLine/sailors-of-the-stars/Images/Kyouka.jpg
     caption: Standing / unglamoured
-  - path: StoryLine/Sailors of the Stars/Images/Kyouka glamoured druid.jpg
+  - path: StoryLine/sailors-of-the-stars/Images/Kyouka glamoured druid.jpg
     caption: Glamoured druid identity
-  - path: StoryLine/Sailors of the Stars/Images/Kyouka courtesan.jpg
+  - path: StoryLine/sailors-of-the-stars/Images/Kyouka courtesan.jpg
     caption: Courtesan identity
-  - path: StoryLine/Sailors of the Stars/Images/Kyouka pounce.jpg
+  - path: StoryLine/sailors-of-the-stars/Images/Kyouka pounce.jpg
     caption: Mask off / hunt
-  - path: StoryLine/Sailors of the Stars/Images/Kyouka pounce bloody.jpg
+  - path: StoryLine/sailors-of-the-stars/Images/Kyouka pounce bloody.jpg
     caption: Mask off / hunt
-  - path: StoryLine/Sailors of the Stars/Images/Kyouka strut bloody.jpg
+  - path: StoryLine/sailors-of-the-stars/Images/Kyouka strut bloody.jpg
     caption: Mask off / hunt
-  - path: StoryLine/Sailors of the Stars/Images/Kyouka crawl bloody.jpg
+  - path: StoryLine/sailors-of-the-stars/Images/Kyouka crawl bloody.jpg
     caption: Mask off / hunt
 appearance: Predatory warlike reflection of Tamamo. Same wide childbearing hips; heavy round breasts a few steps under Tamamo's; visible muscle and amazon stature from oni father. Dark hair and tail like mother; more tanned from traveling unglamoured. Slitted yellow-orange eyes; long pointed tongue. Shadow-clothes as default; cock hidden in shadow/spatial pocket under crotch tattoo until wanted seen.
 distinguishingFeatures: Slitted yellow-orange eyes; long pointed tongue; two faces — courtesan/druid (tongue put away, glamour on) vs mask off (wide grin, tongue hanging, blood on claws; gekkers like a fox when fully unrestrained).

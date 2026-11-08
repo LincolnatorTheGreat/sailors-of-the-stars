@@ -8,12 +8,12 @@ tags:
   - sailors-of-the-stars/Character
   - sailors-of-the-stars/Faction/Amazons
 gallery:
-  - path: StoryLine/Sailors of the Stars/Images/Thalestris.jpg
+  - path: StoryLine/sailors-of-the-stars/Images/Thalestris.jpg
     caption: ""
-  - path: StoryLine/Sailors of the Stars/Images/Thalestris_boarding.jpg
+  - path: StoryLine/sailors-of-the-stars/Images/Thalestris_boarding.jpg
     caption: ""
 caseSensitive: false
-image: StoryLine/Sailors of the Stars/Images/Thalestris.jpg
+image: StoryLine/sailors-of-the-stars/Images/Thalestris.jpg
 ---
 
 # Thalestris (locked — 2026-09-19)

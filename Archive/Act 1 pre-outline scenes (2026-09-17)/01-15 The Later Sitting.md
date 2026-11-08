@@ -10,7 +10,7 @@ synopsis: A second conversation, after both men have slept on it. Not the catech
 characters:
   - "[[Kyouka]]"
 location: ""
-notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Later Sitting - Notes.md
+notesFile: StoryLine/sailors-of-the-stars/SceneNotes/The Later Sitting - Notes.md
 created: 2026-09-12
 modified: 2026-09-16
 sourceNote: "[[Sanctuary Theology]]"

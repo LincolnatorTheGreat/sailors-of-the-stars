@@ -15,7 +15,7 @@ location: "[[Lucius' Country Seat]]"
 tags:
   - sailors-of-the-stars/Plot/Winning_the_Houses
   - sailors-of-the-stars/Plot/Hunting_Constantine
-notesFile: StoryLine/Sailors of the Stars/SceneNotes/Laelius Arrives - Notes.md
+notesFile: StoryLine/sailors-of-the-stars/SceneNotes/Laelius Arrives - Notes.md
 created: 2026-09-24
 modified: 2026-09-30
 sourceNote: "[[Book I Outline]]"

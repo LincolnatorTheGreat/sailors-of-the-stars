@@ -16,7 +16,7 @@ tags:
   - sailors-of-the-stars/Plot/Freeing_the_Slaves
   - sailors-of-the-stars/Plot/The_Spy_Who_Turned
   - sailors-of-the-stars/Plot/Stopping_Lanius
-notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Chain Shirt - Notes.md
+notesFile: StoryLine/sailors-of-the-stars/SceneNotes/The Chain Shirt - Notes.md
 created: 2026-09-17
 modified: 2026-09-30
 sourceNote: "[[Book I Outline]]"

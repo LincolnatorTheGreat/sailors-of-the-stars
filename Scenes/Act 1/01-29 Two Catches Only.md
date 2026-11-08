@@ -15,7 +15,7 @@ tags:
   - sailors-of-the-stars/Plot/Learning_Magic
   - sailors-of-the-stars/Plot/Freeing_the_Slaves
   - sailors-of-the-stars/Plot/Lucius_Realization
-notesFile: StoryLine/Sailors of the Stars/SceneNotes/Two Catches Only - Notes.md
+notesFile: StoryLine/sailors-of-the-stars/SceneNotes/Two Catches Only - Notes.md
 created: 2026-09-12
 modified: 2026-09-30
 sourceNote: "[[Lucius Aurelian]]"

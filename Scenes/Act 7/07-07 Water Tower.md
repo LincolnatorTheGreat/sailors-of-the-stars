@@ -11,7 +11,7 @@ characters:
   - "[[Vito_Costa]]"
   - "[[Jack Harlan]]"
 location: ""
-notesFile: StoryLine/Sailors of the Stars/SceneNotes/Water Tower - Notes.md
+notesFile: StoryLine/sailors-of-the-stars/SceneNotes/Water Tower - Notes.md
 created: 2026-09-12
 modified: 2026-09-30
 sourceNote: "[[Vito_Costa]]"

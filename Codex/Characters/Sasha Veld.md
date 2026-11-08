@@ -9,9 +9,9 @@ nickname: Sasha, Veld
 tagline: occupation
 occupation: Engineer / Mechanic / Tinkerer / Bladesmith
 role: Away Team primary engineer; eventual romantic interest and wife of Constantine (engaged end of Book I; wedding on Constantine's acclamation day (locked — 2026-09-18))
-image: StoryLine/Sailors of the Stars/Images/sasha_veld.jpg
+image: StoryLine/sailors-of-the-stars/Images/sasha_veld.jpg
 gallery:
-  - path: StoryLine/Sailors of the Stars/Images/sasha_veld.jpg
+  - path: StoryLine/sailors-of-the-stars/Images/sasha_veld.jpg
     caption: ""
 appearance: "Height 6'9\" (Martian upbringing + labor + Martian growth medicines). Properly black skin; naturally dark iridescent purple hair, long. Extremely muscular and amazonian yet well-proportioned. Typical clothing: skintight leggings, loose tank tops and/or sports bras; wraparound safety glasses when working. Often sweaty and forge-sooted."
 distinguishingFeatures: 6'9" Martian stature; iridescent purple hair; can casually lift and carry a grown man over her head.

@@ -11,7 +11,7 @@ characters:
   - "[[Rebecca Foster]]"
   - "[[Kyouka]]"
 location: ""
-notesFile: StoryLine/Sailors of the Stars/SceneNotes/Rebecca and the Princess - Notes.md
+notesFile: StoryLine/sailors-of-the-stars/SceneNotes/Rebecca and the Princess - Notes.md
 created: 2026-09-12
 modified: 2026-09-30
 sourceNote: "[[Rebecca Foster]]"

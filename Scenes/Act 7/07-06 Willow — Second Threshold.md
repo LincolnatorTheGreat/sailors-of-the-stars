@@ -12,7 +12,7 @@ characters:
   - "[[Kyouka]]"
   - "[[Inari Nao]]"
 location: ""
-notesFile: StoryLine/Sailors of the Stars/SceneNotes/Willow — Second Threshold - Notes.md
+notesFile: StoryLine/sailors-of-the-stars/SceneNotes/Willow — Second Threshold - Notes.md
 created: 2026-09-12
 modified: 2026-09-30
 sourceNote: "[[Willow]]"

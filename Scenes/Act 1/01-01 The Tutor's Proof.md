@@ -12,7 +12,7 @@ characters:
 location: "[[The Imperial Capital]]"
 tags:
   - sailors-of-the-stars/Plot/Constantine_Worthiness
-notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Tutor's Proof - Notes.md
+notesFile: StoryLine/sailors-of-the-stars/SceneNotes/The Tutor's Proof - Notes.md
 created: 2026-09-12
 modified: 2026-11-07
 sourceNote: "[[Constantine Aurelian]]"

@@ -17,7 +17,7 @@ location: "[[The Imperial Capital]]"
 tags:
   - sailors-of-the-stars/Plot/Felix_Covering_Constantine
   - sailors-of-the-stars/Plot/Naevius_Downfall
-notesFile: StoryLine/Sailors of the Stars/SceneNotes/Book I Closer — Abdication - Notes.md
+notesFile: StoryLine/sailors-of-the-stars/SceneNotes/Book I Closer — Abdication - Notes.md
 created: 2026-09-12
 modified: 2026-09-30
 sourceNote: "[[Constantine Aurelian]]"

@@ -13,7 +13,7 @@ characters:
   - "[[Inari Nao]]"
   - "[[Shizune]]"
 location: ""
-notesFile: StoryLine/Sailors of the Stars/SceneNotes/Willow at the Wood-Elf Court - Notes.md
+notesFile: StoryLine/sailors-of-the-stars/SceneNotes/Willow at the Wood-Elf Court - Notes.md
 created: 2026-09-12
 modified: 2026-09-30
 sourceNote: "[[Willow]]"

@@ -1,9 +1,9 @@
 ---
 type: character
 name: Hayate
-image: StoryLine/Sailors of the Stars/Images/Hayate.jpg
+image: StoryLine/sailors-of-the-stars/Images/Hayate.jpg
 gallery:
-  - path: StoryLine/Sailors of the Stars/Images/Hayate.jpg
+  - path: StoryLine/sailors-of-the-stars/Images/Hayate.jpg
     caption: ""
 created: 2026-09-18
 modified: 2026-09-27

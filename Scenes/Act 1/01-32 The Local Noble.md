@@ -14,7 +14,7 @@ characters:
 location: "[[Lucius' Country Seat]]"
 tags:
   - sailors-of-the-stars/Plot/Winning_the_Houses
-notesFile: StoryLine/Sailors of the Stars/SceneNotes/The Local Noble - Notes.md
+notesFile: StoryLine/sailors-of-the-stars/SceneNotes/The Local Noble - Notes.md
 created: 2026-09-17
 modified: 2026-09-30
 sourceNote: "[[Book I Outline]]"

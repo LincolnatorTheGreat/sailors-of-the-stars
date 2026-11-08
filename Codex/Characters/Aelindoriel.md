@@ -7,7 +7,7 @@ aliases:
   - Dori
   - the elf
   - Main Ship AI
-image: StoryLine/Sailors of the Stars/Images/aelindoriel.jpg
+image: StoryLine/sailors-of-the-stars/Images/aelindoriel.jpg
 created: 2026-09-12
 modified: 2026-09-29
 tags:
@@ -15,7 +15,7 @@ tags:
   - sailors-of-the-stars/Book/I
   - sailors-of-the-stars/Canon/Locked
 gallery:
-  - path: StoryLine/Sailors of the Stars/Images/aelindoriel.jpg
+  - path: StoryLine/sailors-of-the-stars/Images/aelindoriel.jpg
     caption: ""
 caseSensitive: false
 ---

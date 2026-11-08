@@ -14,7 +14,7 @@ characters:
 location: "[[The Forest Road]]"
 tags:
   - sailors-of-the-stars/Plot/Hunting_Constantine
-notesFile: StoryLine/Sailors of the Stars/SceneNotes/Interlude — The Assassin Leader - Notes.md
+notesFile: StoryLine/sailors-of-the-stars/SceneNotes/Interlude — The Assassin Leader - Notes.md
 created: 2026-09-17
 modified: 2026-09-30
 sourceNote: "[[Book I Outline]]"

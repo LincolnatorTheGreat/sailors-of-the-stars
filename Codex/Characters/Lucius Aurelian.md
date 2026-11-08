@@ -32,10 +32,10 @@ tags:
   - sailors-of-the-stars/Theme/Sanctuary
   - sailors-of-the-stars/Tradition/Platonic_Mages
 gallery:
-  - path: StoryLine/Sailors of the Stars/Images/Lucius Aurelian.jpg
+  - path: StoryLine/sailors-of-the-stars/Images/Lucius Aurelian.jpg
     caption: ""
 caseSensitive: false
-image: StoryLine/Sailors of the Stars/Images/Lucius Aurelian.jpg
+image: StoryLine/sailors-of-the-stars/Images/Lucius Aurelian.jpg
 ---
 
 # Lucius Aurelian

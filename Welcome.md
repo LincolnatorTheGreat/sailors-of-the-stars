@@ -14,14 +14,14 @@ folder contract the **Storyline** plugin actually expects.
 
 | Folder | What it holds | Storyline calls it |
 |---|---|---|
-| `StoryLine/Sailors of the Stars/Scenes/Act N/` | Scene pages, `NN-NN Title.md` | scene folder |
-| `StoryLine/Sailors of the Stars/SceneNotes/` | One notes file per scene | scene notes |
-| `StoryLine/Sailors of the Stars/Codex/Characters/` | Character sheets | codex characters |
-| `StoryLine/Sailors of the Stars/Codex/Locations/` | Places | codex locations |
-| `StoryLine/Sailors of the Stars/Codex/Factions/` | Factions (custom category) | codex |
-| `StoryLine/Sailors of the Stars/Research/` | World Bible, Techno-Puritanism, magic | research |
-| `StoryLine/Sailors of the Stars/Notes/` | Plot outline, TODO, `#sailors-of-the-stars/Flow/Fleeting` ideas | notes |
-| `StoryLine/Sailors of the Stars/Archive/` | Superseded session logs | archive |
+| `StoryLine/sailors-of-the-stars/Scenes/Act N/` | Scene pages, `NN-NN Title.md` | scene folder |
+| `StoryLine/sailors-of-the-stars/SceneNotes/` | One notes file per scene | scene notes |
+| `StoryLine/sailors-of-the-stars/Codex/Characters/` | Character sheets | codex characters |
+| `StoryLine/sailors-of-the-stars/Codex/Locations/` | Places | codex locations |
+| `StoryLine/sailors-of-the-stars/Codex/Factions/` | Factions (custom category) | codex |
+| `StoryLine/sailors-of-the-stars/Research/` | World Bible, Techno-Puritanism, magic | research |
+| `StoryLine/sailors-of-the-stars/Notes/` | Plot outline, TODO, `#sailors-of-the-stars/Flow/Fleeting` ideas | notes |
+| `StoryLine/sailors-of-the-stars/Archive/` | Superseded session logs | archive |
 | `templates/` | Scene / Character / Location / Research / Fleeting | — |
 
 These paths are **not** a style preference. Storyline derives every one of them
@@ -32,7 +32,7 @@ from the project file's location, so renaming a folder disconnects that view.
 1. Open this folder as a vault.
 2. Settings → Community plugins → enable **Storyline**.
 3. Storyline settings → root `StoryLine`, active project
-   `StoryLine/Sailors of the Stars/Sailors of the Stars.md`. (Already written to `data.json`.)
+   `StoryLine/sailors-of-the-stars/sailors-of-the-stars.md`. (Already written to `data.json`.)
 4. Codex → Add category → **Factions**, folder `Codex/Factions`.
 5. `ctrl-p` → *Storyline: Open Storyline view*. Scenes appear in reading order.
 
@@ -49,4 +49,4 @@ from the project file's location, so renaming a folder disconnects that view.
 
 [[README]] is the maintenance contract. Guides: [[Vault Structure]] · [[Adding a Scene]] · [[Codex Entries]] · [[Canon Locks and Open Names]] · [[Notes, Ideas and the FLAP Loop]] · [[Tag Scheme]] · [[Storyline Field Reference]] · [[Working With AI Assistants]] · [[Export and Publish]]
 
-Related: [[Scene Index]] · [[Sailors of the Stars]] · [[Characters]] · [[World Bible]] · [[TODO]]
+Related: [[Scene Index]] · [[sailors-of-the-stars|Sailors of the Stars]] · [[Characters]] · [[World Bible]] · [[TODO]]

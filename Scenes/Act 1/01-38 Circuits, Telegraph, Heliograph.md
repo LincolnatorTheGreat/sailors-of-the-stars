@@ -14,7 +14,7 @@ location: "[[Lucius' Country Seat]]"
 tags:
   - sailors-of-the-stars/Plot/Constantine_Learns_Science
   - sailors-of-the-stars/Plot/Lucius_Realization
-notesFile: StoryLine/Sailors of the Stars/SceneNotes/Circuits, Telegraph, Heliograph - Notes.md
+notesFile: StoryLine/sailors-of-the-stars/SceneNotes/Circuits, Telegraph, Heliograph - Notes.md
 created: 2026-09-17
 modified: 2026-09-30
 sourceNote: "[[Book I Outline]]"
