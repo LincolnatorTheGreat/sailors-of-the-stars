@@ -37,7 +37,7 @@ Propulsion, weapons/production limits, medicine, AR kit, household table, impuls
 Capsule notes for Marcus, Jack, Helen, Sasha, Brandt, and the Second Pioneer Admiral. Full field-team page: [[Away Team]].
 
 ### 4. [[Local World]]
-Successor-state politics, House Aurelian, Society, Mountain Kingdom, Kitsune Empire. Map skeleton: [[Geography]]. Elven polities: [[Wood Elves]] · [[Snow Elves]]. Genealogy: [[The Augustinian Family Tree — Genealogy & The Schism]]. **The lizardmen are now a fully developed threat, not a footnote (2026-09-13):** portal-origin worldbuilding, the manned-RKKV honor system and its Silent Rider precedent, the entanglement-swap breakthrough, and the villains' two published books — see [[Lizardmen]], [[K'Har'Inn]], [[The Grandeur of Villainy]], [[The Herald of Sacrifice]].
+Successor-state politics, House Aurelian, Society, Mountain Kingdom, Kitsune Empire. Map skeleton: [[Geography]]. Elven polities: [[Wood Elves]] · [[Snow Elves]]. Genealogy: [[the-augustinian-family-tree-genealogy-the-schism|The Augustinian Family Tree — Genealogy & The Schism]]. **The lizardmen are now a fully developed threat, not a footnote (2026-09-13):** portal-origin worldbuilding, the manned-RKKV honor system and its Silent Rider precedent, the entanglement-swap breakthrough, and the villains' two published books — see [[Lizardmen]], [[K'Har'Inn]], [[The Grandeur of Villainy]], [[The Herald of Sacrifice]].
 
 ### 5. [[Magic Systems Overview]]
 One-page tradition table (human sigils, elven bonds, kitsune seals, holy magic, lizard necromancy). Full rules stay on [[Magic Systems]].

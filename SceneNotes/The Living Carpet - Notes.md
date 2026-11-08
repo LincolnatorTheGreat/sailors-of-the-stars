@@ -30,7 +30,7 @@ Working title; Lincoln may retitle.
 
 - **One of the first views into lizardman culture the reader has** (locked — 2026-10-03). Before it the reader knows only what orbital ISR and Brünnhild's overflights showed: a continent of lizardmen, pyramids, agriculture, and great stepped-pyramid temples on wheels ([[Lizardmen]]).
 - In the Book IV side story, Restituta introduces the lizardmen to the reader, along with Nar'ciss'ah, II'red'uss and [[Marcus Aurelian|Marcus the chair]] ([[Restituta]]; [[Book IV]]).
-- The same voyage carries Richter back to II'red'uss: [[05-34 Undead Richter]] · [[Undead Richter - Notes]].
+- The same voyage carries Richter back to II'red'uss: [[04-02 Undead Richter]] · [[Undead Richter - Notes]].
 
 ## Derived (CO-47; for review)
 
@@ -40,7 +40,7 @@ Working title; Lincoln may retitle.
 ## Open
 
 - ~~**Exact position** in early Book IV~~ *locked — 2026-10-03: near the start of Book IV*; exact chapter, and whether this opens Restituta's side story.
-- **Where the pickup shore is.** Nar'ciss'ah was **incognito in the empire** when she recovered Richter ([[05-34 Undead Richter]]), so the shore is presumably on the human continent (derived).
+- **Where the pickup shore is.** Nar'ciss'ah was **incognito in the empire** when she recovered Richter ([[04-02 Undead Richter]]), so the shore is presumably on the human continent (derived).
 - ~~**POV:** Restituta (derived above). Confirm.~~ *Confirmed — 2026-10-03: the reader learns of the lizardmen through Restituta's eyes.*
 - **The lizardman captain's name:** OPEN; do not invent ([[Appendix A]]).
 - ~~**Plot thread tag:** no Book IV thread exists yet ([[Plot Threads]] covers Book I). Name one when Book IV's threads are set.~~ *Locked — 2026-10-03: the thread is the lizardmen's culture, and the personal introduction of the big bads of the series.* The tag itself waits until Book IV's threads are set up in [[Plot Threads]]. Book IV is too soon to structure fully (2026-10-03).

@@ -12,7 +12,7 @@ tags:
 
 # Successor States
 
-Durable home for the six imperial successors. Structure locked 2026-09-16. Geography skeleton: [[Geography]]. Human-continent overview: [[Local World]] §4.1. Genealogy: [[The Augustinian Family Tree — Genealogy & The Schism]].
+Durable home for the six imperial successors. Structure locked 2026-09-16. Geography skeleton: [[Geography]]. Human-continent overview: [[Local World]] §4.1. Genealogy: [[the-augustinian-family-tree-genealogy-the-schism|The Augustinian Family Tree — Genealogy & The Schism]].
 
 ## Compass grid (locked — 2026-09-16; revised and confirmed the same day)
 
@@ -29,7 +29,7 @@ A schematic compass grid, not a surveyed map. **Revision:** [[Aurelia]] sits **b
 
 ## Successor states — working skeleton (structure locked 2026-09-16)
 
-Six imperial successors: **1 Aurelian + 2 cousin-claimant + 3 sister-marriage** (see [[The Augustinian Family Tree — Genealogy & The Schism]]). **Some**, not all, have a signature philosophical school, used when Constantine's tutors cite philosophers by state of origin.
+Six imperial successors: **1 Aurelian + 2 cousin-claimant + 3 sister-marriage** (see [[the-augustinian-family-tree-genealogy-the-schism|The Augustinian Family Tree — Genealogy & The Schism]]). **Some**, not all, have a signature philosophical school, used when Constantine's tutors cite philosophers by state of origin.
 
 | # | Type | Position (working) | Identity (working) | Hooks (pointer) |
 |---|---|---|---|---|

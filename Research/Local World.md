@@ -26,7 +26,7 @@ tags:
 #### Map skeleton
 
 [[Geography]] — six wedge-shaped successor regions, capital-corners, the beastman steppe, and the Christian Mountain Kingdom's pass position.
-**Locked background:** [[The Shattering of the Empire]] · [[The Augustinian Family Tree — Genealogy & The Schism]] (full genealogy + schism sequence)
+**Locked background:** [[The Shattering of the Empire]] · [[the-augustinian-family-tree-genealogy-the-schism|The Augustinian Family Tree — Genealogy & The Schism]] (full genealogy + schism sequence)
 
 
 #### Languages and literacy (locked — 2026-09-16)
@@ -42,7 +42,7 @@ The original New World empire was founded by a lost Roman legion transported thr
 
 #### Shattering (brief)
 
-The empire eventually split after the **official, legitimate heir** of the last great emperor publicly converted to Christianity upon reading Scripture. That man was the lawful successor. Unlike Constantine in terrestrial history, he lacked the power base to impose tolerance; the resulting civil war shattered the empire. Christianity is now almost universally reviled among the successor states. Open Christians are liable to arrest and crucifixion. Tolerance for private/secret practice varies. Full sequence: [[The Shattering of the Empire]] · [[The Augustinian Family Tree — Genealogy & The Schism]].
+The empire eventually split after the **official, legitimate heir** of the last great emperor publicly converted to Christianity upon reading Scripture. That man was the lawful successor. Unlike Constantine in terrestrial history, he lacked the power base to impose tolerance; the resulting civil war shattered the empire. Christianity is now almost universally reviled among the successor states. Open Christians are liable to arrest and crucifixion. Tolerance for private/secret practice varies. Full sequence: [[The Shattering of the Empire]] · [[the-augustinian-family-tree-genealogy-the-schism|The Augustinian Family Tree — Genealogy & The Schism]].
 
 #### Capital State and the six
 

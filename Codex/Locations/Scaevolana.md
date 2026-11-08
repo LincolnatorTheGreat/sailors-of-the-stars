@@ -58,4 +58,4 @@ tags:
 
 ## Related
 
-- [[Geography]] · [[Successor States]] · [[Local World]] · [[Severiana]] · [[Aurelia]] · [[Sulpicia]] · [[Orithyia]] · [[Platonic Mage-Witches]] · [[The Augustinian Family Tree — Genealogy & The Schism]]
+- [[Geography]] · [[Successor States]] · [[Local World]] · [[Severiana]] · [[Aurelia]] · [[Sulpicia]] · [[Orithyia]] · [[Platonic Mage-Witches]] · [[the-augustinian-family-tree-genealogy-the-schism|The Augustinian Family Tree — Genealogy & The Schism]]

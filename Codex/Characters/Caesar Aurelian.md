@@ -41,7 +41,7 @@ The Empress remains an open figure for naming. She was a private Christian who p
 ## Related
 - [[Augustinian Aurelius]] — the converted official heir (his son)
 - [[Marcus Aurelian]] — the younger brother forced into the usurpation
-- [[The Augustinian Family Tree — Genealogy & The Schism]]
+- [[the-augustinian-family-tree-genealogy-the-schism|The Augustinian Family Tree — Genealogy & The Schism]]
 - [[The Shattering of the Empire]] — the event that followed his death
 - [[House Aurelian]] — the surviving imperial line
 

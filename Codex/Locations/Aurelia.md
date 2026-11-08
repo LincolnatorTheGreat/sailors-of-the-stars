@@ -30,7 +30,7 @@ Copied from locked sources; do not invent borders or a seventh successor.
 - Six imperial successors exist; Aurelia is **#1**, the Aurelian Capital State ([[Successor States]] skeleton).
 - **Identity (working skeleton):** court eclecticism; censorship; figurehead rule ([[Successor States]]).
 - Capitals sit in defensible northern **corners** with lake-river logistics; riverine logistics dominate; coastal edges are fluid ([[Geography]]).
-- The Capital State — formal Latin name Aurelia — is ruled by **[[House Aurelian]]**, the surviving line of the converted legitimate heir ([[Local World]] §4.1; [[The Shattering of the Empire]]; [[The Augustinian Family Tree — Genealogy & The Schism]]).
+- The Capital State — formal Latin name Aurelia — is ruled by **[[House Aurelian]]**, the surviving line of the converted legitimate heir ([[Local World]] §4.1; [[The Shattering of the Empire]]; [[the-augustinian-family-tree-genealogy-the-schism|The Augustinian Family Tree — Genealogy & The Schism]]).
 - Open Christians are liable to arrest and crucifixion; tolerance for private/secret practice varies ([[Local World]] §4.1).
 - ~~The [[The Imperial Nursemaids]] (public name: **Imperial Nursemaids** / Ladies of Our Martyr) operates openly~~ *(superseded — CO-27, 2026-09-24)* The [[The Imperial Nursemaids]] (public name: **Imperial Nursemaids**; the **[[The Imperial Nursemaids#Ladies of Our Martyr|Ladies of Our Martyr]]** is the secret Christian order at its leadership and is **not** a public name) operates openly through charities and orphanages spread across the central capital state; hidden purpose (the Ladies of Our Martyr's): save imperial children ordered exposed, preserve Scripture, protect the legitimate Christian succession; orphanage basements as underground-railroad stations; occasional contact with [[The Mountain Kingdom|Mountain Kingdom]] agents ([[Local World]] §4.1; [[The Imperial Nursemaids]]).
 - [[Lucius Aurelian]] is capital-born of House Aurelian; holds the family's **country seat in Aurelia's hinterland** (extra-capital estates), not a foreign prince ([[Lucius Aurelian]]; CO-18).
@@ -66,4 +66,4 @@ The imperial capital — court, palace, library — is the seat of House Aurelia
 
 ## Related
 
-- [[Geography]] · [[Successor States]] · [[Local World]] · [[House Aurelian]] · [[The Imperial Capital]] · [[Lucius' Country Seat]] · [[Occidens]] · [[Severiana]] · [[The Mountain Kingdom]] · [[The Shattering of the Empire]] · [[The Augustinian Family Tree — Genealogy & The Schism]]
+- [[Geography]] · [[Successor States]] · [[Local World]] · [[House Aurelian]] · [[The Imperial Capital]] · [[Lucius' Country Seat]] · [[Occidens]] · [[Severiana]] · [[The Mountain Kingdom]] · [[The Shattering of the Empire]] · [[the-augustinian-family-tree-genealogy-the-schism|The Augustinian Family Tree — Genealogy & The Schism]]

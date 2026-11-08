@@ -35,7 +35,7 @@ The initial coalition to resist the official heir's conversion tried to install 
 
 **Caesar's Plan:** The father had kept Augustinian fully in confidence with the gradual Christian-tolerance plan. The son intended to continue it peacefully. After the murder (staged as a false-flag Christian attack), Augustinian publicly converted and immediately tried to have the courtiers arrested and tried for high treason for murdering his father. The courtiers — unaware he was Christian until he revealed himself — used their Praetorian Guard influence to confine him to quarters. This spiraled into the empire-wide revolt.
 
-See [[The Augustinian Family Tree — Genealogy & The Schism]] for the full genealogical framework.
+See [[the-augustinian-family-tree-genealogy-the-schism|The Augustinian Family Tree — Genealogy & The Schism]] for the full genealogical framework.
 - Marcus once discussed with others (including the future [[Narcissah]]) the Scripture that Augustinian had been reading and debating before the voyage that led to Marcus’s capture.
 
 ## Narrative Function
