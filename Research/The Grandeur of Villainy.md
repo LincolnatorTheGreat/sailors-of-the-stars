@@ -8,7 +8,7 @@ tags:
   - sailors-of-the-stars/Theme/Pride
   - sailors-of-the-stars/Theme/Contact
 created: 2026-09-13
-modified: 2026-11-07
+modified: 2026-11-12
 ---
 
 # The Grandeur of Villainy
@@ -47,7 +47,7 @@ The book's mirroring of the colonists' holy book runs deeper than tone. It also 
 
 *Locked — 2026-09-13; range/pairing reading locked 2026-09-15.*
 
-0. **Already handed to him, before any of it needed inventing.** The colonists' own main colony ships are a full working concept for a planet-cracker, requiring no theft or reverse-engineering — a multistage Medusa-drive vessel, millions of tons of mass, built for one purpose: accelerate that mass to as high a relativistic velocity as physically possible. That is already, functionally, a planet-cracking kinetic weapon, pointed at travel instead of destruction. The colonists demonstrated the concept themselves, in full view, the moment their ships arrived. This is the same insight already locked elsewhere in this vault as "the same technology that enables destruction also enables sailing amongst the stars" (see [[Civilization Encounter — Industrial Ladder Thesis]]) — II'red'uss did not need to derive this one. It was always the same object.
+0. **Already handed to him, before any of it needed inventing.** The colonists' own Main Colony Ship is a full working concept for a planet-cracker, requiring no theft or reverse-engineering — a multistage Medusa-drive vessel, millions of tons of mass, built for one purpose: accelerate that mass to as high a relativistic velocity as physically possible. That is already, functionally, a planet-cracking kinetic weapon, pointed at travel instead of destruction. The colonists demonstrated the concept themselves, in full view, the moment their ships arrived. This is the same insight already locked elsewhere in this vault as "the same technology that enables destruction also enables sailing amongst the stars" (see [[Civilization Encounter — Industrial Ladder Thesis]]) — II'red'uss did not need to derive this one. It was always the same object.
 1. **Close approach, weak spark.** Send dreams and revelations to cultures already practicing similar rituals — the Mexica are his named example — when the source is near enough, or powerful enough, for the seeking signal to plant a spark. Teaching them to perform those rituals correctly is the prophetic claim; the locked physics only guarantee the spark's range-limited reach.
 2. **Answered spark → built pair.** Once a world answers with ritual practice, both ends construct a real paired temple. Only that completed pair yields genuine, range-independent communication — spreading the truth of the gods and technological information to distant allies. There is no general network; every working link is one temple physically built at each of two locations.
 3. **Paired swap as taught craft.** With matching rituals completed at both ends, the same mechanism II'red'uss personally demonstrated becomes teachable craft rather than a singular feat: physical exchange by **swap** through a completed pairing. Prophetic language may still say a herald "steps through"; the physics are the swap.

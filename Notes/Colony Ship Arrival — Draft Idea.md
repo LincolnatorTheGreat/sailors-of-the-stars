@@ -2,7 +2,7 @@
 type: note
 title: Colony Ship Arrival — Draft Idea
 created: 2026-09-12
-modified: 2026-09-12
+modified: 2026-11-12
 tags:
   - sailors-of-the-stars/Arc/Society_Reveal
   - sailors-of-the-stars/Book/Endgame
@@ -12,7 +12,7 @@ tags:
 
 # Colony Ship Arrival — Draft Idea (NOT LOCKED)
 
-Draft scene idea for the arrival of the **first main colony ship** (a very large Medusa-drive vessel — millions of tons of mass, miles in length). Placed after the first lizardman invasion has been foiled by the first use of thermonuclear weapons. This is a sketch to consider; nothing here is canon until locked.
+Draft scene idea for the arrival of **the Main Colony Ship** (a very large Medusa-drive vessel — millions of tons of mass, miles in length). Placed after the first lizardman invasion has been foiled by the first use of thermonuclear weapons. This is a sketch to consider; nothing here is canon until locked.
 
 ## The Scene (as sketched)
 - The arrival is **clearly visible from the ground** to anyone looking at the sky during the deceleration into orbit of the world.
@@ -32,10 +32,10 @@ Draft scene idea for the arrival of the **first main colony ship** (a very large
 - **Reaction texture:** awe vs. terror vs. religious interpretation; what the Secret Society and the Mountain Kingdom make of it; whether anyone reads it as a sign about Constantine's claim.
 - **Pod transition collision:** the waking of the main-fleet colonists out of full-dive VR pods is canonically **not necessarily immediate** — does the arrival scene imply mass pod-opening, or does pod life continue while infrastructure comes online? Decide before writing.
 - **Prophecy/omen foreshadowing:** do any earlier scenes plant the arrival (seers, wyvern-riders' reports, the Kitsune Empress's omens) — or is it a pure sky-splitting surprise?
-- **Yield/delivery detail:** the deceleration burn uses multi-megaton pulse units — confirm this matches the locked Medusa-drive numbers (main ships: 50–100+ Mt devices for the interstellar leg; in-system braking profile still open).
+- **Yield/delivery detail:** the deceleration burn uses multi-megaton pulse units — confirm this matches the locked Medusa-drive numbers (Main Colony Ship: 50–100+ Mt devices for the interstellar leg; in-system braking profile still open).
 
 ## Related
 - [[Ideas]] — idea index (unconnected drafts)
 - [[World Bible]] §1 (mission architecture, voyage posture, O'Neill fallback) · §2.2 (propulsion concealment)
-- [[Plot Outline]] — Long-Term/Endgame (main ships arrive after the failed lizardman invasions)
+- [[Plot Outline]] — Long-Term/Endgame (the Main Colony Ship arrives after the failed lizardman invasions)
 - [[Lizardmen]] — war sequence (first nuclear release, then main-fleet arrival)

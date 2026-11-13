@@ -22,11 +22,11 @@ strengths: Advanced engineering and tinkering; traditional fine craftsmanship; m
 flaws: "Youth fame/credit-hogging pride is resolved by conversion. Current blind spot: pride in engineering and craftsmanship first, strength and traditional-weapons skill second — hates politics, would rather win through technological power or raw might than subtlety; in modern weapons pushes for bigger effect while Jack correctly argues for sharper tools."
 formativeMemories: Relatively poor Martian orphan obsessed with blacksmithing/industrial history; taught herself bloomery-to-forge with almost no money. Succumbed to well-earned pride before twenty; public apologies after mistreating collaborators; converted to Techno-Puritanism. Martian anti-atrophy dose miscalibrated for her workouts — poverty left a physical mark; corrected before mission.
 accomplishments: YouTube historical blacksmithing and DIY machine tools; capstone industrial CNC from first principles (rocks and hands); shortlisted for pioneer mission because she personally built an industrial base from almost nothing.
-startingPoint: Techno-Puritan convert, young and still unmatched when the pioneer ship launched; expected to enter the marriage market when main colony ships arrived.
+startingPoint: Techno-Puritan convert, young and still unmatched when the pioneer ship launched; expected to enter the marriage market when main colony ship arrived.
 goal: Teach and build — climbing the ladder of mechanical precision; later, a people rather than an audience.
 expectedChange: Mentor → admirer over ~2 years; fiancée at end of Book I after his late conversion (RULED 2026-09-16); wedding on the acclamation day (locked — 2026-09-18); he lands a hero-consort role. Pride lesson is why she can teach him without being worshipped.
 created: 2026-09-12
-modified: 2026-11-04
+modified: 2026-11-12
 tags:
   - sailors-of-the-stars/Arc/Constantine
   - sailors-of-the-stars/Book/Endgame
@@ -46,7 +46,7 @@ tags:
 ## Overview
 Sasha Veld is the away team’s primary engineer, mechanic, and tinkerer. She has a serious hobby of traditional fine craftsmanship with hand tools and “climbing the ladder of mechanical precision.” She is an excitable genki motormouth whose first instinct is to start chattering at the nearest blacksmith or carpenter about whether her knowledge of traditional historical craftsmanship is accurate. She is also a highly skilled HEMA practitioner and master bladesmith who hand-forges intricate pictorial Damascus steel.
 
-She is a **Techno-Puritan convert**, young and still unmatched when the pioneer ship launched. She expected to enter the marriage market when the main colony ships arrived. She is the eventual romantic interest of [[Constantine Aurelian]] (see Character Arc).
+She is a **Techno-Puritan convert**, young and still unmatched when the pioneer ship launched. She expected to enter the marriage market when the main colony ship arrived. She is the eventual romantic interest of [[Constantine Aurelian]] (see Character Arc).
 
 ## Character Arc
 - **Pride → humiliation → conversion:** She succumbs to well-earned pride before twenty; after poorly considered words to a collaborator, she recognizes she was being a dick and that hogging credit was sabotaging the project. She makes public apologies that are personally humiliating but restore her image. One of those collaborators introduces her to [[Techno-Puritanism]]; she converts.

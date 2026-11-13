@@ -14,7 +14,7 @@ characters:
 location: ""
 notesFile: StoryLine/sailors-of-the-stars/SceneNotes/Kyouka — Wandering, Surrender, Seppuku - Notes.md
 created: 2026-09-24
-modified: 2026-09-30
+modified: 2026-11-12
 sourceNote: "[[Kyouka]]"
 wordcount: 345
 ---
@@ -26,7 +26,7 @@ wordcount: 345
 > [!NOTE] Split — CO-28 (2026-09-24)
 > Book V half of the original [[04-05 Kyouka's Fake Death]] (which keeps the Book IV half: trigger, fake death, disguise, unfinished womb, lock breaking). Lines moved verbatim; working title only, not a locked title.
 
-She wanders as an ordinary person and sees what she threw away. A discarded newspaper photo: Tamamo doting on the nameless granddaughter. Nuclear release against the lizardmen. Arrival of the first main colony ship. She understands she never had a chance of overpowering her mother allied to that. She goes home and surrenders.
+She wanders as an ordinary person and sees what she threw away. A discarded newspaper photo: Tamamo doting on the nameless granddaughter. Nuclear release against the lizardmen. Arrival of the **Main Colony Ship**. She understands she never had a chance of overpowering her mother allied to that. She goes home and surrenders.
 
 **Elaboration (locked — 2026-09-19; no contradiction, precision only):**
 - **The wandering (full span):** she wanders for years as an **illiterate prostitute**, still secretly training in **oni ki** as "one last delusional attempt" to finish her quest against her mother. She learns to read **specifically to understand newspapers**.

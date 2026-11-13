@@ -4,7 +4,7 @@ title: Book VI
 aliases:
   - Book 6
 created: 2026-09-24
-modified: 2026-09-24
+modified: 2026-11-12
 tags:
   - sailors-of-the-stars/Book/VI
   - sailors-of-the-stars/Canon/Locked
@@ -15,7 +15,7 @@ tags:
 
 # Book VI — The Death Star of David and the Slave Revolt
 
-> [!NOTE] Created 2026-09-24 (CO-28). The series is **seven books**; **Act N = Book N** (this page = Act 6). Takes over the boost-laser half of [[Endgame]] § Main Colony Ships & Boost Laser and the bat-ritual half of § Final Gambit ([[Endgame]] is now a redirect stub). Locked content moved here from other pages is copied verbatim and cites where it came from; book labels and pointers added by CO-28 are marked.
+> [!NOTE] Created 2026-09-24 (CO-28). The series is **seven books**; **Act N = Book N** (this page = Act 6). Takes over the boost-laser half of [[Endgame]] § Main Colony Ship & Boost Laser and the bat-ritual half of § Final Gambit ([[Endgame]] is now a redirect stub). Locked content moved here from other pages is copied verbatim and cites where it came from; book labels and pointers added by CO-28 are marked.
 
 ## Spine (locked — 2026-09-24; CO-28)
 
@@ -31,9 +31,9 @@ Lincoln's words, condensed (CO-28 Part 1):
 | 86 | [[06-02 Vampire-Bat Opera]] | Book VI finale |
 | 87 | [[06-03 Bat Crossing]] | Book VI finale |
 
-## Main Colony Ships & Boost Laser — the laser campaign
+## Main Colony Ship & Boost Laser — the laser campaign
 
-*Moved from [[Endgame]] § Main Colony Ships & Boost Laser (CO-28). The arrival bullets are in [[Book V#Main Colony Ships & Boost Laser — the arrival|Book V]].*
+*Moved from [[Endgame]] § Main Colony Ship & Boost Laser (CO-28). The arrival bullets are in [[Book V#Main Colony Ship & Boost Laser — the arrival|Book V]].*
 
 - This is what finally lets the colonists finish the subterranean war.
 - New **mobile AI cores** can be poured after this arrival. [[Richter]] returns in the SF spaceplane. See his sheet.

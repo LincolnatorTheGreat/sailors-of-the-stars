@@ -3,7 +3,7 @@ type: codex
 codexCategory: factions
 title: Lizardmen
 created: 2026-09-12
-modified: 2026-10-05
+modified: 2026-11-12
 tags:
   - sailors-of-the-stars/Book/IV
   - sailors-of-the-stars/Book/V
@@ -321,7 +321,7 @@ This has produced a **deep network of subterranean bunkers** into which producti
 - Surface pyramids become priority targets; underground bunker network and later underground pyramids blunt the campaign — and, unknown to targeting planners at first, risk crushing cells of [[Marcus Aurelian]]'s escaped-slave resistance network hidden beneath many of them (see [[IIreduss#The published hostage, not vanity|II'red'uss § The published hostage]], not vanity)
 - Nuclear winter constraint prevents the pioneers from simply glassing the subterranean system
 
-### Phase 2 — Main colony ships arrive
+### Phase 2 — Main Colony Ship arrives
 
 *Book placement (CO-28, 2026-09-24):* main colony ship arrival → [[Book V]] (*[[Lucerna Davidis]]* arrives before the declaration); boost-laser / Death Star of David campaign → [[Book VI]] (finale: the last underground fortresses drilled and breached; open slave revolt).
 

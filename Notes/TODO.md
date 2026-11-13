@@ -2,7 +2,7 @@
 type: note
 title: TODO
 created: 2026-09-12
-modified: 2026-09-29
+modified: 2026-11-12
 tags:
   - sailors-of-the-stars/Arc/Kitsune_First_Contact
   - sailors-of-the-stars/Arc/Lucius_Realization
@@ -33,6 +33,13 @@ tags:
 ## Flag for Lincoln (2026-09-18, Cycle 3)
 
 - ~~Amazon consort-succubus vs the "about twelve" count~~ **SUPERSEDED — 2026-09-20:** "about twelve" is the order of magnitude for *all* lasting succubi. Limiting factor is [[Kyouka]] — every lasting graft comes from her. Named grafts: [[Tullia]], [[Otrera]], [[Thalestris]], [[Fulvia]], [[Vestia]], [[Fabia]], [[Hippodamia]], [[Orithyia]], [[Hortensia]], [[Vipsania]], [[Sulpicia]], [[Hilaria]]. Faustina's mother still unnamed. Cycle 4 "sit outside the twelve" is dead. **Reaffirmed (locked — 2026-09-24; CO-27):** there are no succubi outside the ~twelve; all of them were made by Kyouka personally.
+
+## Flag for Lincoln (2026-11-12)
+
+- **Full second-opinion review parked for review:** [[Second-Opinion Review 2026-11-12]] (external review material, not canon; findings W1–W7, C1–C9, suggested CO order).
+
+- **Mission-physics calc (OPEN — numbers ruled provisional 2026-11-12):** run the real acceleration/deceleration accounting for both ships — launch pulse counts, cruise speeds, inter-ship arrival gap — consistent with ship masses and the locked **remaining** *Astrassil* stock in destination orbit (hundreds of 30 kt / dozens ~100 Mt, [[Book I Contact]]). Current ~0.5c / ~25% c / "decades earlier" are by-vibes placeholders (Lincoln, 2026-11-12). Ruling home: [[Medusa Drive#Remaining inventory and provisional numbers (ruled — 2026-11-12)|Medusa Drive § Remaining inventory and provisional numbers]].
+- **Staging-model conflict (OPEN — flagged 2026-11-12):** [[Core Premise]] "launched after the main ship finishes its acceleration burn" vs [[Medusa Drive]] staging "carried, separates at cruise velocity". Rule together with the calc task.
 
 ## Priority Legend
 

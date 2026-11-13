@@ -4,7 +4,7 @@ title: Book V
 aliases:
   - Book 5
 created: 2026-09-24
-modified: 2026-09-29
+modified: 2026-11-12
 tags:
   - sailors-of-the-stars/Book/V
   - sailors-of-the-stars/Canon/Locked
@@ -17,7 +17,7 @@ tags:
 
 # Book V — The Organ Room, the Nuclear Release, the Lizardman War
 
-> [!NOTE] Created 2026-09-24 (CO-28). The series is **seven books**; **Act N = Book N** (this page = Act 5). Act 5 **no longer means "endgame"**. Takes over [[Endgame]] § Lizardmen Invasion & Nuclear Reveal and the arrival half of § Main Colony Ships & Boost Laser ([[Endgame]] is now a redirect stub). Locked content moved here from other pages is copied verbatim and cites where it came from; book labels and pointers added by CO-28 are marked.
+> [!NOTE] Created 2026-09-24 (CO-28). The series is **seven books**; **Act N = Book N** (this page = Act 5). Act 5 **no longer means "endgame"**. Takes over [[Endgame]] § Lizardmen Invasion & Nuclear Reveal and the arrival half of § Main Colony Ship & Boost Laser ([[Endgame]] is now a redirect stub). Locked content moved here from other pages is copied verbatim and cites where it came from; book labels and pointers added by CO-28 are marked.
 
 ## Spine (locked — 2026-09-24; CO-28)
 
@@ -61,7 +61,7 @@ Sources: the organ room and the lunch — [[Thalestris#Saxton relationship (lock
 - This is the point at which the *world* learns how much the pioneer teams have held back out of mercy — that they had an arsenal of bottled suns the entire time. This stance of restraint with weapons of apocalyptic power is incomprehensible to local statecraft norms, except in the Christian kingdom.
 - **Strategic bombing** of the lizardman homeland starts. Surface ritual pyramids become priority targets; deep zombie-mined bunker networks and later underground pyramids blunt conventional and nuclear options (full subterranean destruction risks nuclear winter).
 - The war acquires a face in **[[IIreduss|II'red'uss]]** — an eccentric, affable lich-general who treats eternal conscious torment as art and is delighted that the colonists are real heroes worth monologuing at.
-- [[Kyouka]], wandering after the fake death, has her break here: newspaper of Tamamo with the granddaughter, then the first main-ship arrival visible in the sky a few years after first nuclear use. She understands she never had a chance. Surrender follows that arrival. Womb/lock detail: [[Kyouka]].
+- [[Kyouka]], wandering after the fake death, has her break here: newspaper of Tamamo with the granddaughter, then the **Main Colony Ship** arrival visible in the sky a few years after first nuclear use. She understands she never had a chance. Surrender follows that arrival. Womb/lock detail: [[Kyouka]].
 
 **Strategic air campaign — phasing (derived — CO-28):** Book V is the ISR-only surface-pyramid phase (it accelerates under [[Curt Lemon]]). The relay-enabled campaign against underground targets reaches full scale by [[Book VI]]. Prerequisites and pyramids: [[Lizardmen#Ritual Power Projection|Lizardmen § Ritual Power Projection]] · [[Lizardmen#Strategic bombing — prerequisites, pyramids, phasing (locked — 2026-09-24; CO-28)|Lizardmen § Strategic bombing — prerequisites, pyramids, phasing]]. Whether the bathysphere relay is running by late Book V is CO-28 Part 6 item 11 — open.
 
@@ -77,12 +77,12 @@ Full specifications: [[Air Arm]]. Book labels are CO-30's own.
 
 - **Vacuum microelectronics in mass quantity continues (locked — 2026-09-28; CO-37)** — see [[Jīnshū#Cold-cathode vacuum microelectronics (locked — 2026-09-28)|Jīnshū § Cold-cathode vacuum microelectronics]].
 
-## Main Colony Ships & Boost Laser — the arrival
+## Main Colony Ship & Boost Laser — the arrival
 
-*Moved from [[Endgame]] § Main Colony Ships & Boost Laser (CO-28). Main colony ship arrival → Book V; the boost-laser / Death Star of David campaign → [[Book VI#Main Colony Ships & Boost Laser — the laser campaign|Book VI]].*
+*Moved from [[Endgame]] § Main Colony Ship & Boost Laser (CO-28). Main colony ship arrival → Book V; the boost-laser / Death Star of David campaign → [[Book VI#Main Colony Ship & Boost Laser — the laser campaign|Book VI]].*
 
-- Main colony ships arrive after the failed invasions. They bring the original **boost laser** (tens of GW continuous; >100 m³/s rock vaporization). Precision drilling into underground fortresses becomes possible without nuclear winter.
-- **Draft idea (NOT locked):** The arrival of the first main ship is clearly visible from the ground — a miles-long flying mountain decelerating into low orbit with flashing bursts of multi-megaton miniature suns. Because it happens after the first nuclear release against the lizardmen, locals instantly connect the ship's propulsion to the nukes. Full sketch + open questions: [[Colony Ship Arrival — Draft Idea]].
+- The **Main Colony Ship** ([[Mother Edith]] / *Lucerna Davidis*) arrives after the failed invasions. It brings the original **boost laser** (tens of GW continuous; >100 m³/s rock vaporization). Precision drilling into underground fortresses becomes possible without nuclear winter.
+- **Draft idea (NOT locked):** The arrival of the Main Colony Ship is clearly visible from the ground — a miles-long flying mountain decelerating into low orbit with flashing bursts of multi-megaton miniature suns. Because it happens after the first nuclear release against the lizardmen, locals instantly connect the ship's propulsion to the nukes. Full sketch + open questions: [[Colony Ship Arrival — Draft Idea]].
 
 **Book label (locked — 2026-09-24; CO-28):** ***[[Lucerna Davidis]]* arrives before the declaration.** [[Mother Edith]] and her terminator gynoids make it increasingly impractical for the lich-generals to have any effect in their attacks.
 

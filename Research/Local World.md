@@ -3,7 +3,7 @@ type: research
 title: Local World
 researchType: worldbuilding
 created: 2026-09-12
-modified: 2026-09-26
+modified: 2026-11-12
 tags:
   - sailors-of-the-stars/Book/Endgame
   - sailors-of-the-stars/Canon/Locked
@@ -90,7 +90,7 @@ Full note: [[Lizardmen]] · staging: [[Endgame Locks]]
 - **Ritual projection:** Stepped surface pyramids with intricate carvings + mass sacrifice project earthquakes and storms at intercontinental range. Built before the pioneers; not designed against strategic bombing. After bombing begins, smaller, weaker **underground pyramids** are built in panic and come online later. [[IIreduss|II'red'uss]] is master of long-distance disaster projection (fief-trap craft — locked — 2026-09-15).
 - **War sequence (locked):**
   1. Several invasions rebuffed by holy magic + pioneer nuclear use; strategic bombing of the homeland begins.
-  2. Main colony ships arrive with the original **boost laser** (tens of GW continuous). Sustained rock vaporization at >100 m³/s lets them carve into mountain ranges and drill fortress networks without nuclear winter.
+  2. The **Main Colony Ship** ([[Mother Edith]] / *Lucerna Davidis*) arrives with the original **boost laser** (tens of GW continuous). Sustained rock vaporization at >100 m³/s lets them carve into mountain ranges and drill fortress networks without nuclear winter.
   3. Final gambit: lich-generals sacrifice phylacteries and become **necromantic vampire bats** carrying a blood/saliva/waterborne (**not airborne**) contagious zombie plague. Small enough to cross undetected; each bite can create a new patient zero. Their deaths are final. Bat plague non-airborne **kept**.
   3b. **Distinct later airborne work (locked — 2026-09-15):** Narcissah's masterpiece after arrival is a separate **airborne** necromantic plague (not a retcon of the bat vector); adoptive mother sacrifices herself and phylactery to empower it. Full: [[Lizardmen]] § Final plague airborne; [[Narcissah]] § Crossing mirror and the plague workshop.
   4. Endgame is medical mobilization and continent-wide hunt — an enemy that cannot simply be nuked while intelligent, tireless bat-carriers remain at large — plus the separate airborne plague announced in the final podium monologue.

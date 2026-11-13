@@ -3,7 +3,7 @@ type: research
 title: Medusa Drive
 researchType: worldbuilding
 created: 2026-09-17
-modified: 2026-10-05
+modified: 2026-11-12
 tags:
   - sailors-of-the-stars/Canon/Locked
   - sailors-of-the-stars/Canon/Open
@@ -46,7 +46,7 @@ One physical structure does three jobs across the mission phases above:
 ## Single Main Colony Ship (locked — 2026-09-17)
 
 - There is **one** Main Colony Ship, [[Mother Edith]] / *Lucerna Davidis* — **not** a pair. **Supersedes** [[Core Premise]]'s "a pair of very large vessels."
-- **Vault sweep needed (flag for the agent, not resolved in this batch):** [[Core Premise]] repeats "both vessels" language and describes passenger population as dominated by "the colony ships'" (plural) complement; `Notes/Colony Ship Arrival — Draft Idea.md` explicitly describes "the pair of very large Medusa-drive vessels." All of these need updating to a single ship. Do this as a deliberate sweep, not a blind find-replace — some "both vessels" phrasing may be referring to Astrassil-plus-Lucerna-Davidis as the pair (which would now be correct, just needs care to confirm which reading applies at each occurrence) rather than two colony ships.
+- ~~**Vault sweep needed (flag for the agent, not resolved in this batch):** [[Core Premise]] repeats "both vessels" language and describes passenger population as dominated by "the colony ships'" (plural) complement; `Notes/Colony Ship Arrival — Draft Idea.md` explicitly describes "the pair of very large Medusa-drive vessels." All of these need updating to a single ship. Do this as a deliberate sweep, not a blind find-replace — some "both vessels" phrasing may be referring to Astrassil-plus-Lucerna-Davidis as the pair (which would now be correct, just needs care to confirm which reading applies at each occurrence) rather than two colony ships.~~ **Sweep complete — 2026-11-12:** singularized on [[Core Premise]] (label + the voyage-posture freighter line), [[Local World]], [[Lizardmen]] § Phase 2, [[Techno-Puritanism]], [[Sasha Veld]], [[Book I]], [[Book V]] and [[Book VI]] (sections renamed *Main Colony Ship & Boost Laser*, live anchor links updated), [[Endgame]] pointers, [[Colony Ship Arrival — Draft Idea]], [[The Grandeur of Villainy]]. Every "both vessels" / "both ships" occurrence checked individually: each denotes *Astrassil* + *Lucerna Davidis*, which the single-ship lock keeps as the correct pair — left unchanged.
 
 ## King David and the Death Star of David (locked — 2026-09-17)
 
@@ -75,6 +75,15 @@ Resolves the naming already reserved on [[Mother Edith]]'s sheet ("the laser is 
   - The main colony ship's "50–100+ Mt" devices ([[Core Premise]]) are the same class, so both ships' Medusa drives share one unit size.
   - **Tether stock:** a Medusa sail for ~100 Mt units hangs on **thousands of tethers, each kilometres long**, an aggregate of **thousands to tens of thousands of kilometres of high-strength line**.
   - The two skyhooks are presumably the two already locked: Terra's and [[Aphrodite]]'s (online by mid-early Book II).
+## Remaining inventory and provisional numbers (ruled — 2026-11-12)
+
+*Ruled — 2026-11-12 (Lincoln, in chat; recorded same day).*
+
+- **Remaining inventory (locked):** the *Astrassil* warhead figures cited in [[Book I Contact]] — "hundreds of pulse units at 30 kt and dozens at ~100 Mt" — are her **remaining** stock in orbit at the destination, **after** spending the acceleration and deceleration pulses. Not the launch inventory.
+- **Number status (locked):** the mission numbers — cruise speeds, pulse-unit counts — were chosen by vibes, deliberately, with the stated intent to run the real calculation later and derive solid numbers for both. The lock standard so far has been that the mission architecture is plausible hard SF *as a concept*; that was the intentional precondition for developing the rest of the story.
+- **OPEN (calc task):** the real Δv accounting — launch pulse counts, cruise speeds, and the inter-ship arrival gap, consistent with ship masses and the locked *remaining* stock. Until it runs, "~0.5c", "~25% c" and "decades earlier" are provisional placeholders, not locks.
+- **OPEN (flagged, not resolved here):** [[Core Premise]] "launched after the main ship finishes its acceleration burn" and § Acceleration & staging above ("once at cruise velocity, *Astrassil* separates") describe two different stagings. Rule together with the calc task.
+
 ## Historical context — the home-system panic (locked — 2026-09-17)
 
 - The **Techno-Puritan faction** of the home system built this mission architecture openly. From outside, it was physically indistinguishable from a first-strike military buildup: **thousands of ~100 Mt-class thermonuclear pulse units**, a **flagship carrying the largest ship-mounted laser ever built**, and a **stationary home-system laser installation of ludicrous size and power**, in a well-protected site.

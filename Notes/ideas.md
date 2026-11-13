@@ -5,7 +5,7 @@ aliases:
   - Ideas
   - ideas
 created: 2026-09-12
-modified: 2026-11-07
+modified: 2026-11-12
 tags:
   - sailors-of-the-stars/Flow/Fleeting
 ---
@@ -24,7 +24,7 @@ tags:
 
 | Idea | Status | Relevant to |
 |------|--------|-------------|
-| [[Colony Ship Arrival — Draft Idea]] | draft (NOT locked) | World Bible §1/§2.2 (mission architecture, propulsion concealment) · Plot Outline endgame (main ships arrive) · [[Lizardmen]] war sequence · TODO §10 |
+| [[Colony Ship Arrival — Draft Idea]] | draft (NOT locked) | World Bible §1/§2.2 (mission architecture, propulsion concealment) · Plot Outline endgame (Main Colony Ship arrives) · [[Lizardmen]] war sequence · TODO §10 |
 | [[Lucius AR Agent — Oogway Sage]] | draft (NOT locked) | [[Lucius Aurelian]] · [[AI Roster]] · World Bible §2.4/§4.1 · [[Daisy]] · TODO §2.4 |
 | [[Ruth Fertility Treatment Beat]] | resolved — locked 2026-09-13 | [[Ruth the Maid]] · [[Rebecca Foster]] · [[Felix Aurelian]] · [[01-23 Never Flying Again]] |
 | [[Helen Optimism Cracks Beat]] | draft (NOT locked) | [[Helen Reed]] · [[Marcus Hale]] · Plot Outline early sequence · World Bible §2.3 · TODO §10 |

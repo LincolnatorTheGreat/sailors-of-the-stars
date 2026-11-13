@@ -3,7 +3,7 @@ type: research
 title: Techno-Puritanism
 researchType: worldbuilding
 created: 2026-09-12
-modified: 2026-10-05
+modified: 2026-11-12
 tags:
   - sailors-of-the-stars/Book/I
   - sailors-of-the-stars/Canon/Locked
@@ -184,7 +184,7 @@ The colonial duty is to treat the substrate as unknown technology: detect it, me
 The evolved rule is **endogamy that accepts spouses who convert**. The people a Techno-Puritan pursues outside the existing pool are the people who will read the tracts and actually agree once the *why* is explained. That is how the cultivar grows faster than closed blood-endogamy without dissolving.
 
 Story application:
-- [[Sasha Veld]] is already a convert and was young and unmatched on the pioneer ship. She expected to marry after the main colony ships arrived and the market opened. She instead marries [[Constantine Aurelian]].
+- [[Sasha Veld]] is already a convert and was young and unmatched on the pioneer ship. She expected to marry after the main colony ship arrived and the market opened. She instead marries [[Constantine Aurelian]].
 - Constantine converts later — after the colonists save him, restore him, and make the reunification of the successor states possible. He is the kind of outsider the rule is built for: already morally serious, already reading Scripture, then shown a working civilization that matches the tracts.
 - The marriage is therefore convert-endogamy, not an unequally-yoked exception. They found a House together. Court shock is political and aesthetic (a 6'9" Martian tomboy bladesmith as consort), not a doctrinal scandal inside the crew.
 
