@@ -98,6 +98,10 @@ Once retrocausal upload is live, the same "join or be destroyed" logic is no lon
 
 **The in-world crediting is deliberate, not an authorial slip.** II'red'uss openly, gleefully cites real fictional works as his inspiration for stages 4 and 5. This is consistent with a villain whose entire late arc is about consciously wanting to *be* the archetype every future villain is cut from — of course he'd recognize and credit the media that already understood the shape he's reaching for.
 
+### How Constantine got his copy (locked — 2026-12-05; CO-53)
+
+*Locked — 2026-12-05 (Lincoln; CO-53).* **The signed copies of this book and of *[[The Herald of Sacrifice]]* are both hidden from Constantine by [[Argus]]**, his guard captain, who **read enough of this book to know the shape of just how dangerous the Herald was, and chose to hide them.** **So Constantine has to find his own copy of this book, which comes to him from the copy that his uncle [[Lucius Aurelian|Lucius]] received.** **Lucius was deliberately not sent the Herald.** See [[Argus#The two signed copies (locked — 2026-12-05; CO-53)|Argus § The two signed copies]].
+
 ### Constantine's counter, part of the same declaration
 
 *Locked — 2026-09-13.* This ladder is also part of what Constantine answers at the book-banning press conference (see [[Constantine Aurelian#The archetype declared, and the fall (locked — 2026-09-13)|Constantine Aurelian § The archetype declared]], and the fall). His argument: the lizardmen have not learned the lesson the colonists already have — that mystic ritual is a shortcut to the substrate, already locked doctrine as "seeking the mystic shortcut is presumption" (see [[Techno-Puritanism]] § 5.5). The lizardmen will spread faster. The colonists will *advance* faster. Spread through shortcut is not the same as genuine advancement, and the doctrine that took discipline over presumption gets a real, concrete competitive stake here rather than staying abstract theology — this is what the whole future war between the two civilizations' trajectories is actually about.

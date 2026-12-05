@@ -225,6 +225,11 @@ Full text: [[Orbital Mirrors and Solar Power#Part 0 — The first power, Sasha's
 - **SEMTECH-membrane iron-salt batteries** store the day's solar power for night use (locked — 2026-09-26; CO-33 rev. 4).
 - *(derived — CO-33, candidate)* Silvering the later ground mirrors uses silver from Lucius's mine through SEMTECH (see § The silver and gold mine above).
 
+## His copy of the Grandeur (locked — 2026-12-05; CO-53)
+
+*Locked — 2026-12-05 (Lincoln; CO-53).* **Lucius receives a copy of *[[The Grandeur of Villainy]]*** in the mass mailing that follows the books' release ([[Endgame Locks#Pre-bat trilogy (locked — 2026-09-11)|Endgame Locks § Pre-bat trilogy]]). **He was deliberately not sent *[[The Herald of Sacrifice]]*.** **[[Constantine Aurelian|Constantine]]'s own Grandeur comes to him from Lucius's copy**, because [[Argus]] is sitting on the signed pair ([[Argus#The two signed copies (locked — 2026-12-05; CO-53)|Argus § The two signed copies]]).
+- *(Derived — CO-53; for review.)* Whether Lucius hands it over, or Constantine asks for it after hearing his uncle has one, is open — as is whether Lucius ever learns he was spared the second book on purpose (CO-53 Part 14 item 5).
+
 ## Relationships
 - **[[Saxton Hale]]**: first appearance **interrupts the ch. 28 Scene 2 theological session** after the courtyard bolt — unvoiced motive to cheer up Marcus; costume = uninvited wyvern news / samples for Helen / bear hug / shock at the brotherhood (locked — Cycle 17 / 2026-09-22; supersedes 2026-09-16 "wyvern news only" as the whole of first appearance).
 - **[[Constantine Aurelian]]**: Brother’s son; the child who showed promise the court wanted to smother. Destination of the flight. Will resume, in earnest, the education the courtiers stole. In the Bravo room he is the one who may have to explain deterrence to the boy after he understands it himself.

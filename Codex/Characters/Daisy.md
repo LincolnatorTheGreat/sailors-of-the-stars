@@ -59,6 +59,15 @@ Daisy is the one recurring, effective counter to [[Narcissah]]'s court manipulat
 
 - In [[Book I Outline#New chapter 54 — The Street Attack|The Street Attack]] (ch. 56; suggested slot after Controlled Lightning, shortly before ch. 58 The Chain Shirt), an attempt **on the street** is foiled by **AI awareness through the AR glasses**. *(derived — CO-34)* That means Daisy, Constantine's AR agent, calling the threat. He is also wearing some of the new galvanised mail, and he defeats **two or even three assassins** with **comparative ease** using the **Japanese sword quickdraw** [[Sasha Veld]] taught him. *(derived — CO-34)* A practised draw-cut, started early on Daisy's warning, can land first. Full beats: [[Constantine Aurelian#Book I — the killer's attempts — the street attack and the poisoning (locked — 2026-09-26; CO-34)|Constantine Aurelian § the killer's attempts]].
 
+## The personhood trial — the catch (locked — 2026-12-04; CO-53)
+
+*Locked — 2026-12-04 (Lincoln; CO-53).* The content of her locked "Daisy catch" at the labour-firm audience.
+- At the trial on the legal personhood of the leftover undead employees, **[[Narcissah|Nar'ciss'ah]] asks [[Constantine Aurelian|Constantine]] how he liked the books they sent him**, **and Daisy realises the implications of the head bodyguard having not told him about them.**
+- **Daisy is socially intelligent enough to predict this outcome, or something similar, if the guard read the book.**
+- **Once she realises this, she communicates back to the palace, and sees that [[Argus]] has ordered a lockdown of the palace as part of his sacrifice plan.**
+- Beats: [[Book V#Argus's fall (locked — 2026-12-04/05; CO-53)|Book V § Argus's fall]].
+- *(Derived — CO-53; for review.)* It is her locked role as the one effective counter to Nar'ciss'ah's court manipulations, doing the one thing no human in the room can: reading a social implication and querying the palace in the same second.
+
 ## Ruth's tech support (locked — 2026-09-27)
 
 *Locked — 2026-09-27.* [[Ruth the Maid|Ruth]] has spare glasses with no agent of her own, but she can see Daisy. **Daisy often plays tech support** when Ruth **calls her asking how to close something or turn something off** — Ruth's running gag as the absolute boomer with voice-controlled glasses ([[Never Flying Again - Notes]]).

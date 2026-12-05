@@ -197,6 +197,10 @@ The MRBM system is **[[Longinus]]**; its drone payload is **[[Dragonfly]]**. Ful
 - **Primary showpiece:** Nearly 5-foot zweihander (~4 feet of blade) with a repeating detailed scene of dolphins jumping through flaming rings over ocean waves. Vibrant colors from oxides, selective anodization, and different alloys.
 - Smaller pieces include a celestial dagger (crescent moon + Milky Way) and a vulgar “bollocks” dagger with swordfighting-penises pattern and bulbous mushroom profile.
 
+## Guiding the children, remotely (locked — 2026-12-04; CO-53)
+
+*Locked — 2026-12-04 (Lincoln; CO-53).* When [[Argus]] locks down the palace for his sacrifice, **her and [[Constantine Aurelian|Constantine]]'s children escape into the palace's secret passages and enter her workshop**, **and she remotely has to guide them through extracting and synthesising a breathable psychedelic hallucinogen, and releasing it into the ritual chamber through the palace's new HVAC system**, to render the ritual party insensate long enough for the ritual to be stopped. Beats, and the reasoning behind the choice of compound: [[Book V#Argus's fall (locked — 2026-12-04/05; CO-53)|Book V § Argus's fall]].
+
 ## Relationships
 - **[[Saxton Hale]]**: beats her barehanded; she is the better knife fighter; he is better at throwing knives and axes (locked — 2026-09-16). Sword against his Australium frying pan, she wins, but he gives her a good sparring workout; manor onlookers are shocked (locked — 2026-09-16).
 - **[[Constantine Aurelian]]**: mentor → fiancée at Book I end after his late conversion; wedding on the acclamation day (locked — 2026-09-18). [[Daisy]] ships them.

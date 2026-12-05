@@ -475,6 +475,27 @@ See [[Book II#The land war with Severiana, and Naevius's blackout (locked — 20
 - **He tells [[Laelius Terentius|Laelius]]** **when Laelius is promoted to admiral**, because Laelius needs the **ship lockdown procedures for a nearby nuclear detonation**. Laelius is told **before** his harbor entrance in the [[Kitsune Empire]].
 - Context: the warheads are **classified, but an open secret among the pioneers**. A number of [[Longinus]] missiles (the MRBM system) have **extremely high security** and are kept at **permanent operational status**; **at least two missiles at each launch site** carry warheads on a bus that looks identical from outside. The carrier also carries a **small magazine of nuclear gravity bombs**. Full text: [[Endgame Locks#Who knows about the warheads (locked — 2026-09-25; CO-29)|Endgame Locks § Who knows about the warheads]] · [[Longinus]].
 
+## Argus — friend, then betrayer (locked — 2026-12-04/05; CO-53)
+
+*Locked — 2026-12-04/05 (Lincoln; CO-53).* **[[Argus]]**, the head of his *Scholae Palatinae* (the **His guard** bullet under § Kit from Sasha Veld, CO-51). Full sheet: [[Argus]]; beats: [[Book V#Argus's fall (locked — 2026-12-04/05; CO-53)|Book V § Argus's fall]].
+
+- **He becomes a trusted confidant and friend of Constantine's**, **but he ends up being a major character death and betrayal later in the series, after *[[The Herald of Sacrifice]]* is published.**
+- **He hides the signed copies of both villain books from Constantine**, to protect him. **Constantine has to find his own copy of *[[The Grandeur of Villainy]]*, which comes to him from the copy his uncle [[Lucius Aurelian|Lucius]] received.**
+- **Constantine hauntingly explains to him the details of what was written in the Grandeur** — and that is what sends Argus to the Herald, out of his obsessive diligence about Constantine's security. He is converted, concludes the imperial family is doomed to eternal torment, and plans the buyout sacrifice.
+- **This is a terrible, personal blow to Constantine**: his own most loyal guard captain, turned into a slavering cultist by a book.
+- **He could have saved him by being in the room (locked — 2026-12-05).** **Argus takes the rituals working as advertised as evidence of the lizardmen's ultimate victory in the future**, a **logical fallacy Nar'ciss'ah designed**, **which would have been dodged if he had read the book with Constantine, who would have seen through it with his debating skills.** **Argus chose to take the responsibility fully on his own shoulders and hide it, so he fell for the trap, not being a trained scholar familiar with dismantling logical fallacies.**
+- *(Derived — CO-53; for review.)* It gives the locked declaration entry its full charge — "Have you read it?" / "...no..." / "Well, I have." ([[#The archetype declared, and the fall (locked — 2026-09-13)|§ The archetype declared]]) — because by then Constantine knows exactly what the book did to the man who guarded his children's doors.
+
+## Calling the bluff — the undead-personhood trial (locked — 2026-12-05; CO-53)
+
+*Locked — 2026-12-05 (Lincoln; CO-53).* Full beats: [[Book V#Argus's fall (locked — 2026-12-04/05; CO-53)|Book V § Argus's fall]].
+
+- **The courtroom and reasoned legal debate are something Constantine is genuinely better at than [[IIreduss|II'red'uss]] and [[Narcissah|Nar'ciss'ah]]**, **as he was raised from childhood drowning in legalistic and philosophical sophistry, whereas legalistic argument in Roman law is a comparatively new field for them.**
+- **He deliberately, eagerly agreed for the case to go on and let them argue it** — **under close guard when out of the courtroom** — **instead of just executing them on the spot**, **as a way of reinforcing the image of the fairness of the legal system he has built**, **being rightfully confident in his ability to argue them into a corner.**
+- **This is really the first time Constantine is able to proactively turn one of their schemes on its head by calling the bluff**, **because it locks them into the promise of being under guard for the months of litigation, which he deliberately draws out to tie up his greatest and most effective foes in endless legal debate.**
+- **Nar'ciss'ah's answer is to engineer the schedule of [[Argus]]'s sacrifice scheme to sabotage him.** **Argus's own documentation of his accomplices then exposes her network, breaks the promise that let them keep their place as counsel, and gets the case thrown out as a mistrial** — relitigated with them as advocates again for several more months, after which **they concede defeat and leave their bodies to reform at their phylacteries.**
+- *(Derived — CO-53; for review.)* This is his childhood training paying its largest dividend, and the same engine as the defeats of [[Sulpicia]] and [[Hortensia]] (CO-47): trained logic against designed sophistry. It is also the exact capability Argus lacked, alone with the Herald — the book beat the guard and lost to the man the guard was protecting.
+
 ## Pre-bat humiliation (locked — 2026-09-11; election almost-sister superseded — CO-26 / 2026-09-24)
 
 Moved to scene → [[05-02 Pre-bat — Constantine]].

@@ -73,6 +73,7 @@ Open personal names are **not** listed here. See [[Appendix A]] and [[TODO]].
 | Taillights | Stig-successor | [[Taillights]] |
 | Constantine's full sister | Sabina Aurelian (locked — 2026-09-19) | [[Sabina Aurelian]] |
 | Constantine's full sister | Lucilla Aurelian (locked — 2026-09-19) | [[Lucilla Aurelian]] |
+| Constantine's head bodyguard; head of the *Scholae Palatinae*; later his confidant, then his betrayer | Argus (locked — 2026-12-05; CO-53) | [[Argus]] |
 | Tutor one (the failed Euclid-door tutor) | Heliodorus (locked — 2026-09-19) | [[Heliodorus]] · [[Constantine Aurelian]] § Court Politics & Childhood |
 | Tutor two (the replacement / secondary-sources tutor) | Quintus (locked — 2026-09-19) | [[Quintus]] · [[Constantine Aurelian]] § Court Politics & Childhood |
 | Sword of Christ | Gideon (locked — 2026-09-19) | [[Gideon]] |

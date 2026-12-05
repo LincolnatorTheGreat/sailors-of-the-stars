@@ -68,6 +68,12 @@ Victory and captives brought home are how a living warrior pays down his blood-d
 
 *Locked — 2026-09-13.* One specific practice within this economy — silent chariot-riders extracting tribute from tributary tribes, drawn by golden-scaled sun-beasts, diverting to ride past in glory or trampling and giving chase if tribute falls short — turns out to already be the exact template the interstellar RKKV ritual scales up rather than invents. Full detail: [[K'Har'Inn#The Silent Riders (locked — 2026-09-13)|K'Har'Inn § The Silent Riders]].
 
+## Sabotaging internal rivals — the normal practice (locked — 2026-12-05; CO-53)
+
+*Locked — 2026-12-05 (Lincoln; CO-53).* **Lizardman culture is zero-sum psychopathy scaled to a civilizational level.** **A lich sending secrets about his internal rivals to their enemies, just to sabotage them, is completely normal — even expected — in their culture.**
+- *(Derived — CO-53; for review.)* It follows the locked zero-sum luck of [[Xolvashtor|Xol'vash'tor]] (§ Domains and zero-sum luck) and the inward turn of the Ritual Combat Economy above: with no external target left, every rival's loss is your gain, and arming his enemies costs you nothing you were going to keep.
+- This is what makes [[IIreduss|II'red'uss]]'s standing practice of helpful-and-poisonous gifts and letters to the human heroes unremarkable at home, rather than a betrayal of his own side ([[IIreduss#Gifts and letters — helpful and poisonous (locked — 2026-12-05; CO-53)|II'red'uss § Gifts and letters]]).
+
 ## The Red-Team Legion (locked — 2026-09-13)
 [[K'Har'Inn]] is ready to launch the undersea invasion on centuries of undefeated continental dominance and nothing else. [[IIreduss|II'red'uss]] — recently given a reason to care about the empire's actual survival for the first time since his purpose reignited (see [[IIreduss|II'red'uss]] § The shipwreck books) — proposes a test first: a captured Roman military commander and a handful of praetorian guards, given resources to train a legion-style force as a red team, before a single real warrior crosses the ocean floor.
 
