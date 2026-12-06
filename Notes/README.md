@@ -6,7 +6,7 @@ Up: [Front page](../README.md) · Chapter files: [Scenes](../Scenes/README.md)
 
 ## The seven books
 
-- [Overview](Overview.md): the seven-book spine on one page. Read this first.
+- [Overview](Overview.md): the seven-book spine on one page. Partly stale: its "Tone" paragraph carries the outdated review thesis, and its Book II row predates the locked Severiana invasion.
 - [Book I](Book%20I.md): contact, sanctuary and industry.
 - [Book I Outline](Book%20I%20Outline.md): the chapter-by-chapter plan of Book I, with every locked beat. Very long.
 - [Book II](Book%20II.md): Faustina's court war, the naval war, Severiana's invasion, abolition and the constitution.
@@ -30,11 +30,13 @@ Up: [Front page](../README.md) · Chapter files: [Scenes](../Scenes/README.md)
 - [Open Questions](Open%20Questions.md): plot-facing gaps.
 - [Second-Opinion Review 2026-11-12](Second-Opinion%20Review%202026-11-12.md): the latest outside review, waiting for rulings. Not canon.
 
-## Themes from early reviews
+## Early review framings (outdated)
 
-- [Civilization Encounter — Industrial Ladder Thesis](Civilization%20Encounter%20%E2%80%94%20Industrial%20Ladder%20Thesis.md): the central thesis: what a better civilization owes a worse one.
-- [Moral Framework — What Better Civilization Means](Moral%20Framework%20%E2%80%94%20What%20Better%20Civilization%20Means.md): the moral question behind it.
-- [Lucius Period — Thesis-Bearing Section](Lucius%20Period%20%E2%80%94%20Thesis-Bearing%20Section.md): why the sanctuary period carries the thesis.
+Written from the first outside review (September 2026). They frame the series as "what a better civilization owes a worse one", which is **not** the series' central question; see the front page and [Techno-Puritanism](../Research/Techno-Puritanism.md) § 5.3–5.5 for the actual pillar: magic as a test of faith. Due for revision or archiving.
+
+- [Civilization Encounter — Industrial Ladder Thesis](Civilization%20Encounter%20%E2%80%94%20Industrial%20Ladder%20Thesis.md): the review's "industrial ladder" thesis.
+- [Moral Framework — What Better Civilization Means](Moral%20Framework%20%E2%80%94%20What%20Better%20Civilization%20Means.md): the review's moral framing.
+- [Lucius Period — Thesis-Bearing Section](Lucius%20Period%20%E2%80%94%20Thesis-Bearing%20Section.md): the review's case for a long sanctuary period (since adopted).
 
 ## Beat pages and worksheets
 
