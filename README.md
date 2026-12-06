@@ -9,7 +9,7 @@ This repository is the series' **story bible**: an [Obsidian](https://obsidian.m
 
 ## The premise
 
-A sublight colony mission from a future Earth sets out for Alpha Centauri on nuclear-pulse drives. Its people are **Techno-Puritans**, Christians who hold that humanity becomes God through generations of recursive self-improvement. The main colony ship carries tens of thousands of colonists living awake in a shared virtual world for the voyage; they cannot have children until they land, and their faith commands them to. A small pioneer ship, *Astrassil*, goes ahead with a couple of hundred people and an arsenal of nuclear pulse units, to prepare the way. The trip is one-way.
+A sublight colony mission from a future Earth sets out for Alpha Centauri. Its people are **Techno-Puritans**, Christians who hold that humanity becomes God through generations of recursive self-improvement. The main colony ship carries tens of thousands of colonists living awake in a shared virtual world for the voyage; they cannot have children until they land, and their faith commands them to. A small pioneer ship, *Astrassil*, goes ahead with a couple of hundred people and the tools to build the colony's infrastructure before the main ship arrives. The trip is one-way.
 
 The world they find, which the colonists call Terra, is inhabited. A Roman legion was carried there through an ancient portal nearly two thousand years ago and built an empire. Terra has had as much time, intelligence, mathematics and trade as Earth, and it is still premodern.
 
