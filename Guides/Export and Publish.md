@@ -47,4 +47,4 @@ The vault is a git repo (`git-vault-sync` plugin is installed). Commit before an
 structural change. `System/*.json` and `.obsidian/workspace.json` churn
 constantly; check `.gitignore` before complaining about noise.
 
-Related: [[README]] · [[Vault Structure]]
+Related: [[Vault Contract]] · [[Vault Structure]]

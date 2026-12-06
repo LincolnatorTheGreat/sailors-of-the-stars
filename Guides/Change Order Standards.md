@@ -169,4 +169,13 @@ Use only these forms. Each one names its anchor exactly.
 4. Run any tool commands exactly as given, with the plan-then-apply-then-check routine.
 5. Report: the Parts applied, any anchor failures, and the tool output.
 
+## Keeping the front page and indexes current (added — 2026-12-05; pending Lincoln's review)
+
+The root `README.md` is the human front page on GitHub, and each folder has a `README.md` index written in **relative markdown links** (GitHub does not render wikilinks). Storyline ignores these files because they carry no `type:` frontmatter.
+
+- **After any `Tools/scenetool --apply`**, run `python3 Tools/build_scene_index.py .` from the vault root. It regenerates `Scenes/README.md` and `SceneNotes/README.md`. Never hand-edit those two files.
+- **A new codex, research or notes page** gets one line in its folder's `README.md`: `- [Title](File%20Name.md): when to read it.` A deleted or archived page loses its line.
+- **A CO that changes the premise, the world summary, a book's one-line plot or the main cast** includes a Part that updates the matching passage of the root `README.md`, and moves its "Summary current as of" line to that CO.
+- Inside the indexes, link with relative markdown links, URL-encoded (spaces as `%20`), never wikilinks.
+
 Related: [[Working With AI Assistants]] · [[Canon Locks and Open Names]] · [[Adding a Scene]] · [[Appendix A]] · [[Name Roster]]

@@ -55,4 +55,4 @@ lives on fifty other pages. It is now rebuilt by reading those pages. When it
 next looks wrong, re-derive it — grep for `open`, `unnamed`, `do not invent` —
 rather than patching.
 
-Related: [[README]] · [[TODO]] · [[Name Roster]] · [[Appendix A]]
+Related: [[Vault Contract]] · [[TODO]] · [[Name Roster]] · [[Appendix A]]

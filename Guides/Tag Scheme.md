@@ -171,4 +171,4 @@ Scene `tags:` now carry **narrative plot threads**, and only those: `sailors-of-
 Tag Wrangler is installed. Right-click a tag in the tag pane → Rename, and it
 propagates across every page. Never find-and-replace tags by hand.
 
-Related: [[README]] · [[Notes, Ideas and the FLAP Loop]] · [[Canon Locks and Open Names]]
+Related: [[Vault Contract]] · [[Notes, Ideas and the FLAP Loop]] · [[Canon Locks and Open Names]]

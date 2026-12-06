@@ -31,5 +31,5 @@ tags:
 | [[Kitsune Cultural Gifts — Draft Ideas]] | draft (NOT locked) | World Bible §4.3 (Eastern Kitsune Empire) · [[Marcus Hale]] · [[Sasha Veld]] · TODO §3.4 |
 
 ## Related
-- [[README]] · [[World Bible]] · [[Plot Outline]] · [[TODO]]
+- [[Vault Contract]] · [[World Bible]] · [[Plot Outline]] · [[TODO]]
 - Archived / superseded drafts: `Archive/` (do not treat as current)
