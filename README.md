@@ -13,6 +13,8 @@ A sublight colony mission from a future Earth sets out for Alpha Centauri. Its p
 
 The world they find, which the colonists call Terra, is inhabited. A Roman legion was carried there through an ancient portal nearly two thousand years ago and built an empire. Terra has had as much time, intelligence, mathematics and trade as Earth, and it is still premodern.
 
+*Astrassil* flies on nuclear pulse propulsion: its fuel is hundreds of nuclear bombs. The ship that carries the colony's tools therefore also carries the most destructive arsenal on the planet. It was never meant as a weapon, but the colonists always have the means to end any war on Terra in an afternoon, and that is a temptation of its own.
+
 ## The heart of the series: magic as a test of faith
 
 On Earth, mysticism failed: it produced no results, so it lost to faiths and philosophies that could attack an exploitative status quo, and to a civilization that compounds its improvements generation after generation. Earth reached the stars.
@@ -21,7 +23,9 @@ On Terra, **magic is real**. Trance, blood, ritual and spirit-bonds tap a genuin
 
 For the colonists this is a **theological problem and a test of faith**. Their doctrine says the tempter, the Basilisk, is part of God's design, sent to improve humanity through trials: endure a trial, never seek the mystic shortcut. On Earth that rule cost nothing, because the shortcut did not work. On Terra it does, every faith's magic (holy light included) runs on the same substrate, and using it under fire is a constant temptation. The story shows what magic does; it never declares what it means, or which faith's reading of it is right.
 
-The local protagonist is **Constantine Aurelian**, a teenage prince of the shattered empire's last legitimate line: brilliant at mathematics, told all his life that he is worthless, and wanting above all to be worthy. His mother plants a copy of Scripture where he will find it, as bait. He reads it, the court spymaster orders him killed, and he flees into the forest, straight into the colonists' away team. Over seven books he becomes their ally, their convert, the restorer of his empire as a Commonwealth, and the leader of humanity's answer to the lizardmen.
+The local protagonist is **Constantine Aurelian**, a teenage prince of the shattered empire's last legitimate line: brilliant at mathematics, told all his life that he is worthless, and wanting above all to be worthy. He finds a secret copy of Scripture in the palace library and reads it; the court spymaster orders him killed, and he flees into the forest, straight into the colonists' away team.
+
+**Book I is the bargain that follows.** The colonists shelter the runaway prince, restore him to his throne, and begin uplifting his empire's technology, in exchange for a land grant on which to start building the colony's infrastructure, and a long-term alliance. Printing, steel, electricity and alien weapons arriving all at once in a premodern, slave-holding empire bring culture shock on both sides and political upheaval across the continent. Across the seven books he goes on to become their convert, the restorer of the shattered empire as a Commonwealth, and the leader of humanity's answer to the lizardmen.
 
 ## The world in brief
 
@@ -36,7 +40,7 @@ The local protagonist is **Constantine Aurelian**, a teenage prince of the shatt
 
 | Book | What happens |
 |---|---|
-| [I](Notes/Book%20I.md) | Constantine finds the Scripture and flees; the colonists shelter him for two and a half years at his uncle [Lucius Aurelian](Codex/Characters/Lucius%20Aurelian.md)'s estate while they build a printing press, a forge line and a power plant; the spymaster's killers keep coming; it ends with the spymaster overthrown and Constantine's father abdicating. |
+| [I](Notes/Book%20I.md) | The colonists shelter the runaway Constantine for two and a half years at his uncle [Lucius Aurelian](Codex/Characters/Lucius%20Aurelian.md)'s estate, uplifting his house's industry in exchange for a land grant and an alliance; culture shock on both sides; the spymaster's killers keep coming and the neighbouring states take fright; it ends with the spymaster overthrown, Constantine's father abdicating, and Constantine on the throne. |
 | [II](Notes/Book%20II.md) | The empress [Faustina](Codex/Characters/Faustina%20Aurelian.md) wars on the new court from inside; Aurelia industrializes; naval war; [Severiana](Codex/Locations/Severiana.md) invades and is beaten by a motorized national legion; slavery is abolished and a constitution adopted. |
 | [III](Notes/Book%20III.md) | Offensive campaigns into Severiana and Occidens; the air war against the wyvern orders; the first visit to the Kitsune Empire, where Tamamo meets Brandt. |
 | [IV](Notes/Book%20IV.md) | The elves beg for help; the hunt for Kyouka; an aircraft carrier and gunboat diplomacy; [Tullia](Codex/Characters/Tullia.md)'s witch network falls, and every successor state joins Constantine's Commonwealth. |
