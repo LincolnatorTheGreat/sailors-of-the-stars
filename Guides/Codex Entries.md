@@ -64,4 +64,4 @@ research as a tree.
 - A thing that happens → Scene.
 - A thing I have not decided → Note, tagged `#fleeting`.
 
-Related: [[README]] · [[Canon Locks and Open Names]] · [[Adding a Scene]]
+Related: [[Vault Contract]] · [[Canon Locks and Open Names]] · [[Adding a Scene]]

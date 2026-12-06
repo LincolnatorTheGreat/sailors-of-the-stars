@@ -2,7 +2,7 @@
 
 Working directory: this folder only (Sailors of the Stars).
 
-Binding contract: [[README]]
+Binding contract: [[Vault Contract]] (Guides/Vault Contract.md — moved from the root README.md on 2026-12-05 so the root README can be the human front page)
 Also read: [[Welcome]], [[TODO]], [[Open Questions]], [[Working With AI Assistants]]
 
 I am the director. Plan first. Do not draft unless I say draft.

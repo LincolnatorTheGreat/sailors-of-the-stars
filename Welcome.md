@@ -47,6 +47,6 @@ from the project file's location, so renaming a folder disconnects that view.
 
 ## Guides
 
-[[README]] is the maintenance contract. Guides: [[Vault Structure]] · [[Adding a Scene]] · [[Codex Entries]] · [[Canon Locks and Open Names]] · [[Notes, Ideas and the FLAP Loop]] · [[Tag Scheme]] · [[Storyline Field Reference]] · [[Working With AI Assistants]] · [[Export and Publish]]
+[[Vault Contract]] is the maintenance contract. Guides: [[Vault Structure]] · [[Adding a Scene]] · [[Codex Entries]] · [[Canon Locks and Open Names]] · [[Notes, Ideas and the FLAP Loop]] · [[Tag Scheme]] · [[Storyline Field Reference]] · [[Working With AI Assistants]] · [[Export and Publish]]
 
 Related: [[Scene Index]] · [[sailors-of-the-stars|Sailors of the Stars]] · [[Characters]] · [[World Bible]] · [[TODO]]

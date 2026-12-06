@@ -45,4 +45,4 @@ cover six unrelated locks are the failure mode — split them and link.
 Name a note with enough detail to recognise it while scrolling past next month —
 `Lucius Period — Thesis-Bearing Section`, not `lucius idea 3`. No dates, no IDs.
 
-Related: [[README]] · [[Tag Scheme]] · [[TODO]] · [[ideas]]
+Related: [[Vault Contract]] · [[Tag Scheme]] · [[TODO]] · [[ideas]]

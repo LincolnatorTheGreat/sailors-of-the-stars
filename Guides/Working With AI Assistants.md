@@ -145,4 +145,4 @@ bucket is the one that gets skipped and causes the most damage.
 Lists like [[Appendix A]] rot when maintained by editing. Re-derive them by
 reading the pages the markers live on, then cite each row.
 
-Related: [[README]] · [[Canon Locks and Open Names]] · [[Change Order Standards]]
+Related: [[Vault Contract]] · [[Canon Locks and Open Names]] · [[Change Order Standards]]
